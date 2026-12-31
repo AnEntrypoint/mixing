@@ -375,7 +375,8 @@
   "Before a frequency shifter, which makes low body muddy, a low shelf down keeps more weight than a low cut. Set the shelf where the body turns ugly with the shift turned up, then go back to the normal shift.",
   "In a squelch or an effect, broad lifts at 1 to 10 kHz sound like a sheet of plastic, thin ones like a throat or a hollow body. Below 1 kHz use small cuts: broad ones take too much of the structure.",
   "To learn what an equalizer or filter really does, put an analyser before and after it and look at level and phase. Then you can copy a curve into another tool.",
-  "No narrow notches on a full mix or on parts that change notes: the note moves and the notch misses it."
+  "No narrow notches on a full mix or on parts that change notes: the note moves and the notch misses it.",
+  "Phase trouble cannot be mended with more filters. Every normal band shifts the phase itself, so each correction moves the sound further from what it was. Go back to the oscillator, the sample or the start point and change it there."
  ],
  "refs": [
   {

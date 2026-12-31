@@ -503,6 +503,10 @@
   {
    "name": "A time for each frequency range",
    "change": "Lows with a slow simple echo or none, highs with the short dotted one. Keeps the low end clean and the top lively."
+  },
+  {
+   "name": "Echo from two copies",
+   "change": "Instead of a delay, duplicate the track twice. Shift one copy by a quarter note and pan it left, shift the other by a different note value and pan it right. Each echo now has its own EQ, filter and fades, and can be muted where words or notes crowd. Set the copies clearly below the original. Works on voices and lead lines."
   }
  ],
  "notes": [

@@ -1,0 +1,74 @@
+[
+ {
+  "file": "mix-01-what-a-mix-does",
+  "title": "What a mix does",
+  "says": "The same six parts, piled up and then mixed, at equal loudness.",
+  "seconds": 83
+ },
+ {
+  "file": "mix-02-balance-first",
+  "title": "Balance first",
+  "says": "Start from one anchor, bring the parts in one by one, and find the level of the lead.",
+  "seconds": 97
+ },
+ {
+  "file": "mix-03-make-room-with-eq",
+  "title": "Make room with EQ",
+  "says": "Two parts in the same range: cut the one that supports, and hear the lead come forward.",
+  "seconds": 89
+ },
+ {
+  "file": "mix-04-mud-and-harshness",
+  "title": "Mud and harshness",
+  "says": "Where a mix gets cloudy, where it hurts, and why to mend it on the part.",
+  "seconds": 114
+ },
+ {
+  "file": "mix-05-kick-and-bass",
+  "title": "Kick and bass",
+  "says": "One floor for two parts: polarity, notes that wait, and ducking.",
+  "seconds": 98
+ },
+ {
+  "file": "mix-06-what-attack-does",
+  "title": "What the attack does",
+  "says": "The same drums through the same compressor, with a fast and a slow attack.",
+  "seconds": 90
+ },
+ {
+  "file": "mix-07-ducking",
+  "title": "Ducking",
+  "says": "The pad gives way to the kick: too little, right, and far too much.",
+  "seconds": 83
+ },
+ {
+  "file": "mix-08-clip-the-tips",
+  "title": "Clip the tips",
+  "says": "A few dB off the shortest peaks make drums louder at the same peak level.",
+  "seconds": 91
+ },
+ {
+  "file": "mix-09-near-and-far",
+  "title": "Near and far",
+  "says": "Reverb as distance: how much, how late, and what makes a sound step back.",
+  "seconds": 105
+ },
+ {
+  "file": "mix-10-echo-in-time",
+  "title": "Echo in time",
+  "says": "An echo tied to the tempo, one that isn’t, and how to keep it out of the way.",
+  "seconds": 87
+ },
+ {
+  "file": "mix-11-width-that-holds",
+  "title": "Width that holds",
+  "says": "Two wide mixes. One of them falls apart in mono.",
+  "seconds": 95
+ },
+ {
+  "file": "mix-12-check-it-elsewhere",
+  "title": "Check it elsewhere",
+  "says": "Mono, a small speaker, low volume, and a bass that a phone can play.",
+  "seconds": 108
+ }
+]
