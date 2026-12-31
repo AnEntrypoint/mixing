@@ -284,7 +284,7 @@
   },
   {
    "name": "Early part of a reverb used alone",
-   "sweet": "above 100 ms for a gated effect, 50 to 100 ms for a tight loud drum room",
+   "sweet": "50 to 100 ms for a tight loud drum room, above 100 ms for a gated effect",
    "range": "10 to 250 ms",
    "below": "only width or a small space",
    "above": "clear stop, separate from the hit",
@@ -293,8 +293,8 @@
   },
   {
    "name": "Return under the dry hit",
-   "sweet": "3 to 6 dB",
-   "range": "0 to 15 dB",
+   "sweet": "-6 to -3 dB against the dry hit (peaks)",
+   "range": "-15 to 0 dB",
    "below": "an ordinary room",
    "above": "the hit loses its front",
    "moves": "lower in fast songs",
@@ -320,8 +320,8 @@
   },
   {
    "name": "Peak of the swell under the note",
-   "sweet": "3 to 8 dB",
-   "range": "0 to 15 dB",
+   "sweet": "-8 to -3 dB against the note (peaks)",
+   "range": "-15 to 0 dB",
    "below": "no pull",
    "above": "the arrival is an anticlimax",
    "moves": "louder before a drop",
@@ -372,6 +372,11 @@
    "fix": "pre-delay to 0, line up the peak by eye, then by ear"
   },
   {
+   "hear": "the first kick after a reversed hit is weak",
+   "cause": "the swell runs right up to the bar and takes the contrast, above all when it was made from a kick with lows in it",
+   "fix": "end it 20 to 60 ms before the downbeat with a quick fade, low cut at 200 Hz, and don't lay it over a fill that is full of lows"
+  },
+  {
    "hear": "the reverse swell smears the line before",
    "cause": "too long or too dark",
    "fix": "a quarter note, low cut 300 to 500 Hz, duck it with the line"
@@ -396,11 +401,11 @@
   },
   {
    "name": "Space opened by another part",
-   "change": "The gate or an envelope on the tail is keyed by a second rhythm, for example a hat pattern. The room of one sound then plays the rhythm of the other."
+   "change": "The gate or an envelope on the tail is keyed by a second rhythm, for example a hat pattern or the kick. The room of one sound then plays the rhythm of the other. A compressor behind it brings the open pieces up."
   },
   {
    "name": "Duck instead of gate",
-   "change": "A compressor or a drawn volume shape on the return. Softer than a gate, and it can open late: the space blooms after the hit (drawn-volume-shapes)."
+   "change": "A compressor or a drawn volume shape on the return. Softer than a gate, and it can open late: the space blooms after the hit (drawn-volume-shapes). Or let the level of the dry part itself lower the tail soon after each hit, with attack and release set by ear on the loop with kick and bass running. Leave size and decay large in both cases: the impression of size stays, only the tail gets short."
   },
   {
    "name": "Reverse without printing",

@@ -7,14 +7,14 @@
  "why": "The ear notices a difference long before you can say what it is. Naming is memory, and memory comes from many short repeats with an answer straight after. Large changes teach the sound of a thing, small ones teach the amount you use in a mix. Without practice you also hear changes that aren't there, because you expect them.",
  "steps": [
   "Fix the setting: same speakers or headphones, same moderate level, ten minutes, always before work. Keep a list of right and wrong answers for each drill.",
-  "Frequencies, big. Loop pink noise or a full mix, let a bell of +10 dB, Q 2, land at random on one of the ten octave bands from 31 Hz to 16 kHz. Name the band, then look. Ask someone to set it, or let a training program do it.",
+  "Frequencies, big. Loop pink noise or a full mix, let a bell (an EQ boost around one frequency) of +10 dB, Q 2 (medium width), land at random on one of the ten octave bands from 31 Hz to 16 kHz. Name the band, then look. Ask someone to set it, or let a training program do it.",
   "When you get 8 of 10, go to +6 dB, then to third octaves, then to cuts of -6 dB. Cuts are harder. Later +3 dB, on a voice, on drums, on your own mixes.",
   "Levels. Two copies of a loop, one louder by 3 dB, then 1 dB, then 0.5 dB. Say which. Then in a mix: change only the snare or the voice by 1 dB.",
-  "Compression, exaggerated. Automatic make-up and soft knee off, ratio at the top, threshold far down, output turned up by hand to the level of the input. Lower the speakers first. Turn attack and release slowly and hear how much of each hit gets through. Bypass at equal level.",
+  "Compression, exaggerated. Automatic make-up gain and soft knee (a gradual start of the compression) off, ratio at the top, threshold far down, output turned up by hand to the level of the input. Lower the speakers first. Turn attack and release slowly and hear how much of each hit gets through. Bypass at equal level.",
   "Space. Two versions of the same sound with reverbs that differ in one thing: decay, then pre-delay, then level by 2 dB. Say which is longer, nearer, wetter.",
   "Copy an EQ. Play a sound through an EQ whose settings are hidden. Set your own until both sound alike. Then open the first one and compare.",
   "Rebuild a balance. Take a session with finished separate tracks, listen to the mix three times, pull all faders down and set them from memory. Compare level by level. Judge balance and overall level as two things.",
-  "After two weeks look at the list. Give half the time to the drill with the worst score.",
+  "After two weeks look at the list. Give half the time to the drill with the worst score. The ear is good at what it does daily: people who match an EQ quickly can be weak at rebuilding a balance, and a few repeats already help.",
   "Once a week use it on real music: a finished track, one page of notes. Lowest note, loudest thing, driest thing, widest thing, what changes in the chorus."
  ],
  "charts": [
@@ -333,7 +333,7 @@
   },
   {
    "name": "Judge other people's mixes",
-   "change": "Give notes on work that isn't yours. You are free of the hours spent, and learn to say things so that somebody can act on them."
+   "change": "Give notes on work that isn't yours. You are free of the hours spent, and learn to say things so that somebody can act on them. Then listen to your own mix as if it were theirs. If you hear a fault and have no word for it, solo one band after another: that shows at least where it sits."
   },
   {
    "name": "Eyes and ears in turns",

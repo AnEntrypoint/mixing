@@ -6,15 +6,15 @@
  "choose": "For songs in which a tune and its words are the point, over programmed or mixed drums, mostly at 90 to 130 beats a minute. When guitars are the wall of sound take rock, when the voice raps take hip-hop-and-trap, when it is one singer and one instrument take acoustic-and-folk, when the floor comes first take house-and-garage. If you only get the voice and a finished beat, see voice-over-a-finished-beat.",
  "why": "Listeners follow a voice before anything else, and pop is mixed for small speakers, cars and earphones, where only the middle is sure to arrive. So the voice is held at one distance from the first word to the last, and all other parts are arranged around the 1 to 5 kHz in which words live. The rest of the work is contrast: verse narrow and near, chorus wide and full. Loudness is high in this music, so it is built up in single channels and parallel copies, not pressed out of the sum at the end.",
  "steps": [
-  "Prepare: comp, tune and level the voice, clean its gaps (vocal-chain has the whole path). Groups: drums, bass, music, lead voice, backing voices, effects. Times at 120: beat 500 ms, eighth 250, dotted eighth 375, bar 2000.",
+  "Prepare: comp the voice (choose the best takes), tune and level it, clean its gaps (vocal-chain has the whole path). Groups: drums, bass, music, lead voice, backing voices, effects. Times at 120: beat 500 ms, eighth 250, dotted eighth 375, bar 2000.",
   "Loop the last chorus. Bring in the voice alone at -12 dBFS peak and leave it. Then drums until snare and voice stand in one row, then bass, then chords. Others are built under the voice, never against it.",
   "Kick and bass: decide which is in front. Kick forward with the bass thinned to make room, some sub left in it, is the usual present form. Kick weight 50 to 80 Hz, bass peak 1 to 3 dB under it, a dip of 3 to 6 dB on a held synth bass at each kick, back by the off-beat. If the bass has several layers, treat them as one track: a dynamic cut at 70 Hz of 2 to 4 dB holds the notes that swell.",
   "Loudness of the voice from a second path: send the lead to a copy with about 20 dB of gain reduction and bring it up 15 to 20 dB under the lead. Soft syllables come up, loud ones hardly move. Do the same with drums: 12 to 15 dB of reduction, 12 to 15 dB under. You should miss them when muted and not hear them when on.",
   "Room for the words: a dynamic cut (it works only while the voice sounds) on keys and guitars, 2 to 3 dB, wide, at about 900 Hz and at 2 kHz, and in very bright synths at 3 to 4 kHz. Listen to the voice: it steps forward without its fader.",
   "Width: doubles 30 % each side, harmonies 50 to 100 %, chords in pairs at 50 to 80 %. Verse at about half of that. Nothing below 120 to 150 Hz is wide.",
-  "Space, less than you think: echo at an eighth or a quarter, low cut 300 to 400 Hz, ducked by the voice by 4 to 10 dB. A plate of 1.2 to 2.4 s with 60 to 100 ms of pre-delay (the gap before it begins), 15 to 20 dB under, with a de-esser in front of it. In a very dense song echoes alone do it.",
+  "Space, less than you think: echo at an eighth or a quarter, low cut 300 to 400 Hz, ducked by the voice by 4 to 10 dB. A plate (a dense, bright reverb) of 1.2 to 2.4 s with 60 to 100 ms of pre-delay (the gap before it begins), 15 to 20 dB under, with a de-esser (it turns down sharp s sounds) in front of it. In a very dense song echoes alone do it.",
   "Chorus: voice +0.5 to +1.5 dB, drum copies up by 2 dB, room microphones or a long clap room up, pads and stacks in, bass an octave fuller. Take 1 dB out of everything in the last bar before it. If the chorus still doesn't open, make the verse smaller.",
-  "Bus: 2:1, attack 10 to 30 ms, release automatic, 1 to 2 dB. Voice partly past it. Ride the level into it by no more than 1 dB between sections, or the compressor changes its character.",
+  "Bus: 2:1, attack 10 to 30 ms, release automatic, 1 to 2 dB. Send about a third to half of the voice past it, straight to the output, if the words dip with the kick. Ride the level in front of it, not behind it, by no more than 1 dB between sections, or the compressor changes its character.",
   "Check at a whisper: voice, snare, bass line. Then mono, phone, earphones, and the song from start to end once without stopping. Compare with two songs of this year at equal loudness."
  ],
  "charts": [
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance in the last chorus",
    "basis": "estimate",
-   "text": "Each part alone on a loudness meter, against the lead voice. With all of them the voice lies about 3 LU under the whole mix. what-a-mix-does shows a general song in which the voice stands deeper in the band. In a verse with half the parts the same fader gives -2 to -1.5.",
+   "text": "Each part alone on a loudness meter, against the lead voice. LU is 1 dB on a loudness meter, which reads LUFS. Here the voice lies about 3 LU under the whole mix. what-a-mix-does shows a general song in which the voice stands deeper in the band. In a verse with half the parts the same fader gives -2 to -1.5.",
    "unit": "LU against the lead voice, short-term loudness of each part alone",
    "rows": [
     {
@@ -91,7 +91,7 @@
    "kind": "field",
    "name": "Places in the chorus",
    "basis": "estimate",
-   "text": "From above. Only four things in the middle. In the verse draw the wide items in to about half.",
+   "text": "From above. In the verse draw the wide items in to about half.",
    "items": [
     {
      "name": "Lead voice",
@@ -574,7 +574,7 @@
   }
  ],
  "right": [
-  "Someone who hears it once, softly, can repeat a line of the chorus.",
+  "After one soft hearing someone can repeat a line of the chorus.",
   "At the change from verse to chorus the song gets wider and fuller, and the voice doesn't get smaller.",
   "Mute the voice: a full but calm track with a hole in the middle.",
   "The meter shows the lead 1.5 to 3 LU under the mix in every section.",
@@ -638,7 +638,7 @@
   },
   {
    "name": "Ballad",
-   "change": "Voice -2 to -1 LU, reverb 2 s and more at 10 to 14 dB under, pre-delay 80 to 100 ms, piano or guitar 5 to 7 LU under the voice, drums late in the song. Range 8 LU and more. Bus 1 dB."
+   "change": "Voice -2 to -1 LU, reverb 2 s and more at 10 to 14 dB under, pre-delay 80 to 100 ms, piano or guitar 5 to 7 LU under the voice, drums late in the song. Verse and last chorus lie 8 LU or more apart, the bus compressor takes 1 dB."
   },
   {
    "name": "Slow and bass-led",
@@ -655,10 +655,9 @@
  ],
  "notes": [
   "Tone: the average slope of number one pop songs from 100 Hz to 10 kHz lies between hip-hop, which is brighter, and folk and jazz, which are clearly darker. The top differs by more than 10 dB between styles, so choose references from pop only.",
-  "Pop, rap and rock have the smallest gap between loud and soft moments of ten styles measured, and the strongest treble. A pop voice with 10 dB of level change sounds like a mistake there and would be normal in jazz.",
+  "Pop, rap and rock have the smallest gap between loud and soft moments of ten styles measured. A voice with 10 dB of level change sounds like a mistake here and normal in jazz.",
   "Loud and lively is possible: loudness and range were hardly linked in the top songs of 2024. The loudest passage lay 2 to 4 LU over the average.",
-  "Ride before the bus compressor, not after it, when you want sections to press into it. 1 dB is plenty.",
-  "The print for mastering in one hit lay only 1 dB under the loudest approved version. If the artist knows the song with a limiter, send that version too, as a guide.",
+  "The print for mastering in one hit lay only 1 dB under the loudest approved version. If the artist knows the song with a limiter, send that version too.",
   "Send for mastering: main mix, voice +0.5 dB, voice -0.5 dB, instrumental, voice alone. See exporting-the-mix.",
   "Myth: pop is loud because of the last limiter. It is loud because each part has few useless peaks, the lows are under control and the middle is full.",
   "Left for mastering: 0.5 to 1.5 dB of tone, 2 to 4 dB of limiting, the ceiling. If the voice needs moving, it comes back to you."

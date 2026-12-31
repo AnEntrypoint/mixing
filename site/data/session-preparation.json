@@ -8,13 +8,13 @@
  "steps": [
   "Save a copy under a new name with a number or date, and leave the writing version alone. Copy all audio into the project's own folder, so that nothing hangs on a drive that may be missing.",
   "Export or import the rough mix, the version everyone has been hearing, and put it on its own track straight to the output. Listen to it once from start to end and write down what must not be lost. That is the first thing your mix has to beat.",
-  "Check the basics: tempo, start point, sample rate, pan law (how far a sound is turned down in the middle). Files from others must all begin at the same moment. Play them together once and listen for flams, missing parts and wrong lengths. Mark verse, chorus, drop and break on the timeline.",
+  "Check the basics: tempo, start point, sample rate, pan law (how far a sound is turned down in the middle). Files from others must all begin at the same moment. Play them together once and listen for flams (one hit heard as two), missing parts and wrong lengths. Mark verse, chorus, drop and break on the timeline.",
   "Name every track by what one hears (\"snare top\", \"pad high\", not \"audio 27\"). Colour by family and sort from left to right: drums, bass, music, leads, voices, effects. Switch off and hide what is not used. Delete nothing in this copy that exists nowhere else.",
   "Read the mixer from left to right and look at the output of each channel. Send each to its group (a channel that collects several others). Tracks slip past their groups in the rush of writing. Before you move a channel into a group, read that group's fader and effects: at -6 dB on the group the part drops by 6 dB.",
   "Open every EQ, compressor and widener left from writing. Look for large boosts and raised faders set in a hurry. Bypass each one with the whole track playing. If you don't miss it, take it off. Removing an old boost comes before any new cut elsewhere.",
   "Print (render to audio) parts that are heavy on the computer or change on every pass. Add 8 bars of tail for echo and reverb, 16 for very long sounds, none for short dry ones. If the effect matters to the part, print it with a dry copy beside it. A part with chance in it (random modulation) gets several prints: choose one, or the balance of today won't fit tomorrow. Check that the print holds the effect. Keep the editable original, off and hidden, in a group of its own.",
-  "Play the loudest part and bring all channels to a sane level, see gain-staging. Then do the repairs: clean-up-and-editing, noise-and-hum, timing-and-tuning. Gate or expand noisy sources at the start of their chain: each later compressor with make-up lifts what is left (noise-and-hum).",
-  "Turn the buffer up, switch delay compensation on, load two or three reference-tracks on a track that bypasses the output chain, save, and take a break. The next thing you touch is a fader. Set the clips of the references to raw, without fitting to the tempo of the project, or they sound slower, lower and duller than they are."
+  "Play the loudest part and turn down every channel that peaks over about -12 dBFS (the peak meter), see gain-staging for the exact levels. Then do the repairs: clean-up-and-editing, noise-and-hum, timing-and-tuning. Gate or expand noisy sources at the start of their chain: each later compressor with make-up lifts what is left (noise-and-hum).",
+  "Turn the audio buffer up to 512 or 1024 samples, switch delay compensation on (the program then lines up tracks whose effects answer late), load two or three reference-tracks on a track that bypasses the output chain, save, and take a break. The next thing you touch is a fader. Set the clips of the references to raw, without fitting to the tempo of the project, or they sound slower, lower and duller than they are."
  ],
  "charts": [
   {
@@ -112,7 +112,7 @@
     [
      "Drums",
      "kick, snare, hats, toms, room",
-     "check polarity between microphones"
+     "check polarity between microphones (that none is inverted against another)"
     ],
     [
      "Percussion",
@@ -177,7 +177,7 @@
    "range": "-6 to -3 dB",
    "below": "hard-panned parts jump forward against the middle",
    "above": "the middle gets loud in mono",
-   "moves": "keep the law the project was written with",
+   "moves": "keep the law the project was written with and write it in the session notes",
    "basis": "once"
   },
   {
@@ -202,7 +202,7 @@
    "name": "Sample rate",
    "sweet": "that of the recordings, 44.1 or 48 kHz",
    "range": "44.1 to 96 kHz",
-   "below": "lost top octave, aliasing",
+   "below": "the top octave is lost",
    "above": "load without audible gain",
    "moves": "48 kHz when film or video will use it",
    "basis": "estimate"
@@ -244,7 +244,7 @@
  ],
  "faults": [
   {
-   "hear": "one part ignores the group's ducking or EQ",
+   "hear": "one part ignores the group's EQ or ducking (being turned down while the kick or voice plays)",
    "cause": "its output goes straight to the main output",
    "fix": "read the mixer left to right and look at every output"
   },
@@ -286,7 +286,7 @@
   },
   {
    "name": "Files from someone else",
-   "change": "Ask for the rough mix, tempo and key, all files from bar 1 at the same rate, 24 bit or 32-bit float, dry versions of anything with heavy reverb, and no processing on the output. Check mono parts that come as two-channel files: turn them back into one channel."
+   "change": "Ask for the rough mix, tempo and key, all files from bar 1 at the same rate, 24 bit or 32-bit float (a format that keeps peaks over 0 dBFS intact), dry versions of anything with heavy reverb, and no processing on the output. Check mono parts that come as two-channel files: turn them back into one channel."
   },
   {
    "name": "Work inside one group",

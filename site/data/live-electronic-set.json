@@ -207,7 +207,7 @@
  "settings": [
   {
    "name": "Number of parts",
-   "sweet": "4",
+   "sweet": "4 to 8",
    "range": "2 to 8",
    "below": "you can only turn everything up or down",
    "above": "hands and eyes can't follow",
@@ -245,9 +245,9 @@
    "name": "Volume knob",
    "sweet": "-30 to 0 dB",
    "range": "-60 to 0 dB",
-   "below": "never quite gone",
+   "below": "most of the travel is silence",
    "above": "over 0 dB: clips, and creeps up during the set",
-   "moves": "",
+   "moves": "at -30 dB a part is not quite gone: use its mute for silence",
    "basis": "once"
   },
   {
@@ -264,7 +264,7 @@
    "sweet": "-6 dBFS peak",
    "range": "-18 to -3 dBFS",
    "below": "hiss",
-   "above": "the converter clips, for ever",
+   "above": "the converter clips, and that can't be repaired later",
    "moves": "resonant filters need more room",
    "basis": "estimate"
   },
@@ -345,7 +345,7 @@
   },
   {
    "hear": "the tail is cut when the part stops",
-   "cause": "the effect sits as an insert behind the mute",
+   "cause": "the effect sits as an insert (in the path of the part itself), so the mute stops it too",
    "fix": "move it to a send with a channel of its own"
   },
   {

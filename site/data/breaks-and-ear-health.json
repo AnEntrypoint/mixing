@@ -6,13 +6,13 @@
  "choose": "In every session, planned from the start. A pause is the right tool when you keep changing the same thing, when you add treble or level again and again, or when nothing seems to help. It is not the right tool for a mix that was never balanced: start that again from the faders (static-mix). For ringing, dullness or pain after sound that lasts to the next day, see a doctor or a hearing specialist, not a guide.",
  "why": "Two things tire. The inner ear itself: after loud sound its threshold rises, most of all near 4 kHz, so bright things seem dull and you add treble. That passes in hours, but repeated often it leaves lasting damage. And attention: at any level the brain takes what it hears for normal after some minutes. A bass-heavy hour makes the next sound seem thin. A dull mix seems right after an evening. Quiet and other music reset both.",
  "steps": [
-  "Set the level once and mark the knob. An average of 70 to 78 dB at the seat is enough for nearly all work (monitoring-level). If you have to raise your voice to somebody an arm's length away, it is probably over 85.",
+  "Set the level once and mark the knob. An average of 70 to 76 dB at the seat is enough for nearly all work (monitoring-level). If you have to raise your voice to somebody an arm's length away, it is probably over 85.",
   "Plan the pauses. After 45 to 50 minutes go out of the room for 10. No music, no screen with sound. Drink something, walk a little.",
   "Put the longer pauses between kinds of work: after the round of EQ, after the round of compression, before reverb. 5 to 10 minutes there, then two or three finished tracks at matched level, then your mix.",
   "In the first half minute after the pause write down what strikes you. Change only that. The first impression is the best measurement of the day.",
   "Go loud only to check: one to two minutes for the feel of the kick, then back to the mark. Do fine work on brightness before the loud check, not after it.",
   "Put the hard decisions into the first three hours of a day: balance, bass, voice. Later hours are good for editing, naming, printing.",
-  "End the day before you are finished with it. Export, close, listen the next morning at normal level, once through, without stopping, with paper. Then decide.",
+  "End the day before you are finished with it. Export, close, listen the next morning at normal level, once through, without stopping, with the screen covered or off, and note on paper what must change. Then work through the list and touch nothing that is not on it. With no control in reach you listen better, and with paper you don't forget the other faults while you repair the first.",
   "Wear plugs at rehearsals, clubs and on stage. After such a night do no EQ work the next morning.",
   "Put a limiter last before the speakers and the headphones, and turn down before you load an unknown sound, start a render through the speakers, or plug cables."
  ],
@@ -238,7 +238,7 @@
  "settings": [
   {
    "name": "Average level while mixing",
-   "sweet": "70 to 78 dB",
+   "sweet": "70 to 76 dB",
    "range": "60 to 85 dB",
    "below": "bass and top seem weak, you overdo both",
    "above": "fatigue within the hour, later harm",
@@ -283,7 +283,7 @@
   },
   {
    "name": "Loud check",
-   "sweet": "1 to 2 minutes at 83 to 88 dB",
+   "sweet": "1 to 2 minutes at 82 to 85 dB",
    "range": "30 seconds to 5 minutes",
    "below": "no feel for the kick",
    "above": "shifts your hearing for the rest of the day",
@@ -363,7 +363,7 @@
   {
    "hear": "back or neck ends the session",
    "cause": "chair, desk or screen height",
-   "fix": "a good chair is mixing gear: you use it every minute of the work"
+   "fix": "a good chair is mixing gear: you use it every minute of the work. Put the top of the screen slightly high and aim the speakers at your upright ears: slumping then sounds and looks worse, and you sit up again (speaker-placement)"
   }
  ],
  "variants": [
@@ -378,6 +378,10 @@
   {
    "name": "Apart, then together",
    "change": "Build two parts separately with the other one muted, and hear them together an hour later. Fresh ears judge a pair better."
+  },
+  {
+   "name": "A list for a whole album",
+   "change": "Export every song, put the files on a phone or in an empty project, and play each once on speakers and once on headphones, perhaps on a walk. Only write. Then one session per list, and the song is done."
   },
   {
    "name": "Quiet shift",
@@ -395,13 +399,14 @@
  "notes": [
   "There is no medical number for a pause while mixing. Ear fatigue is a word from practice. The hour with ten quiet minutes is borrowed from advice for loud events.",
   "In a study with four hours of music at 93 to 95 dB no clear shift was found afterwards. That doesn't make it safe over years.",
+  "A display doesn't tire. Look at the spectrum and the loudness meter from time to time to bring the ear back, above all after an hour of heavy bass (meters-and-analysers).",
   "Most of a shift goes back within about four hours, the rest by the next day. Judging brightness in that time leads to too much treble.",
   "The rule for venues is at most 100 dB averaged over 15 minutes. By the weekly table that is safe for about 20 minutes. Whoever works there needs plugs every night. See live-sound-basics.",
   "Level in clubs creeps up by 10 to 15 dB in a night if nobody watches it. The same happens on a small scale in your room.",
   "Weighted sound level meters (dBA) hardly count sub. Phone apps are often several dB off, good enough to notice that you are far too loud.",
   "Personal players: under 60 % of full volume is the usual advice. In a noisy train use sealed or noise-cancelling headphones instead of more level.",
   "A render faster than real time can send a burst of noise to the speakers if it is fed from the master. A separate listening path, lowered while rendering, avoids it.",
-  "Food, a walk and sleep work on a mix more than another plugin. The day after a long night everything takes longer.",
+  "Food, a walk and sleep help a mix more than another plugin. Don't mix hungry. The day after a long night everything takes longer.",
   "It is a myth that you must mix loud to feel it. Loud flatters every mix."
  ],
  "refs": [

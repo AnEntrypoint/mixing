@@ -2,17 +2,17 @@
  "slug": "acoustic-kick",
  "title": "Recorded kick drum",
  "section": "parts",
- "summary": "A kick from a real drum has weight, a boxy middle and a beater click, spread over one to three microphones and full of spill. Line the microphones up, clear the box, hold the level, and make its length fit the tempo.",
+ "summary": "A kick from a real drum has weight, a boxy middle and a beater click, spread over one to three microphones and full of spill (the other drums heard in the same microphone). Line the microphones up, clear the box, hold the level, and make its length fit the tempo.",
  "choose": "For drums played by a person: rock, metal, pop, funk, soul, folk, country, jazz. Drum-machine and synthesized kicks have no spill, no box and a tuned tail: electronic-kick. If the drum itself is wrong for the song (too long, too dull, badly hit), a layered sample does more than any EQ.",
  "why": "The shell rings at about 50 to 100 Hz, the head and the air inside give 150 to 400 Hz, the beater 2 to 5 kHz. A microphone inside the drum hears mostly beater and box, one outside the front head mostly weight, and the overheads hear the drum 3 to 6 ms later. Each player hits with a varying force, so the level moves by 3 to 8 dB. The ear takes the kick for one sound only when these parts arrive together and at a steady level.",
  "steps": [
-  "Listen to the overheads with the kick microphones muted. That is the drum's place in the kit. Then add the outside or front microphone, then the inside one, each time flipping its polarity once: keep the side with more weight. If neither is good, move the later one by samples until the lows add (phase-and-polarity).",
+  "Listen to the overheads with the kick microphones muted. That is the drum's place in the kit. Then add the outside or front microphone, then the inside one, each time flipping its polarity once (turning the wave upside down): keep the side with more weight. If neither is good, move the later one by samples until the lows add (phase-and-polarity).",
   "Give the microphones two jobs. Inside: click. Outside: tail and weight. Don't treat them the same way, or the second one is wasted.",
-  "Clean the gaps if spill disturbs. A gate with its detector low-passed at 2 to 3 kHz, range 10 to 15 dB, hold 40 to 100 ms, release as long as the drum rings. A copy of the track moved 10 ms earlier as key opens the gate before the hit. In jazz and folk leave it out.",
+  "Clean the gaps if spill disturbs. A gate (it shuts the track between the hits) with its detector, the path that opens it, low-passed at 2 to 3 kHz, range 10 to 15 dB, hold 40 to 100 ms, release as long as the drum rings. A copy of the track moved 10 ms earlier as key opens the gate before the hit. In jazz and folk leave it out.",
   "High-pass at 30 to 40 Hz, 12 to 24 dB an octave, up to 50 if there is rumble. In fast metal 60 to 80 Hz.",
   "Take the box out: a bell of 3 to 6 dB, Q 1 to 1.5, somewhere from 250 to 450 Hz. Sweep it with the bass and guitars playing. Stop when the cardboard is gone but the drum still sounds like wood and air.",
   "Now decide on weight and click. Weight: +2 to 3 dB at 60 to 100 Hz, wide. Click: +3 to 6 dB at 3 to 5 kHz. Turn the monitor down: if the kick can be followed there, there is enough click.",
-  "Compress: 4:1, attack 5 to 10 ms, release 50 to 100 ms, 6 to 10 dB of gain reduction on the loudest hits, less in soft music. Listen to two hits close together: the second must be as strong as the first. If it is weaker, shorten the release.",
+  "Compress: 4:1, attack 5 to 10 ms, release 50 to 100 ms, 6 to 10 dB of gain reduction on the loudest hits, less in soft music. In fast metal use 20 to 30 ms of attack, so that the click passes whole. Listen to two hits close together: the second must be as strong as the first. If it is weaker, shorten the release.",
   "If power is missing, lay a sample under the drum. Choose it for what is missing, filter the rest away, line up the first stroke by eye, then by ear in steps under 1 ms. The knock must get stronger when you switch it on.",
   "Bring in the bass and set the level of both (electric-bass). Kick peaks mostly 2 to 5 dB over the bass. Then check the kick again inside the whole kit, where the overheads add their own share."
  ],
@@ -241,7 +241,7 @@
    "below": "rumble from pedal and floor",
    "above": "the drum loses its size",
    "moves": "higher with fast double kicks",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Weight",
@@ -285,7 +285,7 @@
    "range": "2 to 30 ms",
    "below": "the click is shaved off",
    "above": "the compressor misses the hit",
-   "moves": "15 to 20 ms on a microphone that supplies click",
+   "moves": "15 to 20 ms on a microphone that supplies click, 20 to 30 ms in metal",
    "basis": "several"
   },
   {
@@ -396,8 +396,8 @@
    "change": "Usual in fast metal, where weak hits get lost at sixteenths around 240 beats a minute. Give the sampler the player's strength in about five steps and more than one sample for each. In other styles blend, with the real drum above."
   },
   {
-   "name": "Fast FET compressor",
-   "change": "Its slowest attack is still under 1 ms, so it always touches the front. Good for a hard, short knock. For an untouched click take a VCA or digital one (compressor-types)."
+   "name": "Fast FET (transistor) compressor",
+   "change": "Its slowest attack is still under 1 ms, so it always touches the front. Good for a hard, short knock. For an untouched click take a VCA (chip type) or digital one (compressor-types)."
   },
   {
    "name": "Crushed with the snare",

@@ -11,7 +11,7 @@
   "Switch the detector's high-pass on and raise it slowly from 20 Hz. The needle calms down. On a mix or a full group stop at about 100 Hz. On a drum group, where the kick should pass and the snare should steer, go to just below the snare's body: with a snare at about 300 Hz that is about 200 Hz.",
   "The compressor now sees less, so lower the threshold by 1 to 3 dB until the reduction is the same as before. Skip this and you compare two amounts.",
   "Listen to the kick and to the hats behind it. The kick should be fuller, the hats steady. If the low end now swells against the rest, the cut is too high: go down to 60 to 80 Hz.",
-  "Check with the difference monitor (only what is taken away). Without the filter you hear thumps, with it mainly snare, percussion and loud mid parts.",
+  "Check with the difference monitor (only what is taken away). Without the filter you hear thumps, with it mainly snare, percussion and loud mid parts. If the punch of the kick is still in it, raise the filter a little more.",
   "No filter in your compressor? Feed its external detector input from a copy of the sound with an EQ on it. The copy itself must stay silent: mix at zero or no output to the master. See routing-and-groups.",
   "Compare filter on and off at equal loudness, then note the setting in your template."
  ],
@@ -20,7 +20,7 @@
    "kind": "eq",
    "name": "What the detector hears",
    "basis": "once",
-   "text": "Three filters for the detector path only, never for the sound. The 100 and 200 Hz corners are taught, the slope is ours. The tilt is that of a known bus compressor: 10 dB for each tenfold frequency, the mirror image of pink noise, so that each range has an equal say.",
+   "text": "Three filters for the detector path only, never for the sound. The 100 and 200 Hz corners are taught, the slope is ours. The tilt is that of a known bus compressor: 10 dB for each tenfold frequency, the mirror image of pink noise (noise with equal energy in each octave), so that each range has an equal say.",
    "curves": [
     {
      "name": "Mix or group",
@@ -257,7 +257,7 @@
     },
     {
      "name": "Ducker on the bass or group",
-     "set": "external input: the copy, look-ahead 1 to 2 ms if needed",
+     "set": "external input: the copy, look-ahead (the detector hears the sound early) 1 to 2 ms if needed",
      "why": "makes up for the small shift a steep filter brings"
     }
    ]
@@ -301,12 +301,12 @@
    "basis": "measured"
   },
   {
-   "name": "Tilt, from 20 Hz to 20 kHz",
-   "sweet": "-15 to +15 dB",
-   "range": "half of it: -7 to +7 dB",
+   "name": "Tilt of the detector at its two ends",
+   "sweet": "-15 dB at 20 Hz, +15 dB at 20 kHz",
+   "range": "5 to 15 dB each way",
    "below": "kick and bass lead",
-   "above": "cymbals and sibilants begin to lead",
-   "moves": "the milder form suits bright mixes",
+   "above": "cymbals and sibilants (s and t sounds) begin to lead",
+   "moves": "less tilt suits bright mixes",
    "basis": "published"
   },
   {
@@ -389,6 +389,10 @@
   {
    "name": "Let the kick breathe through the mix",
    "change": "The other direction: take the top off the detector and lift the lows, so that only the kick counts. Clearer and more rhythmic than when the whole mix triggers. Variant: leave the middle almost alone and let this signal press only the sides. The width breathes, kick and bass stand still."
+  },
+  {
+   "name": "A trace of room for the low end",
+   "change": "First on the mix bus: a compressor whose detector hears only the range from about 40 to 120 Hz, 1.5:1 to 2:1, attack 10 ms, release 100 to 150 ms. Everything steps back by 0.5 to 1 dB when kick and bass are strong, which makes the lows feel rounder without an audible pump. It is the reverse of the usual low cut, so stop as soon as you hear the mix move."
   },
   {
    "name": "A transient shaper on the trigger",

@@ -7,14 +7,14 @@
  "why": "Four things make the era: hits that are large and stop at once, chords that shimmer because left and right are detuned against each other, a middle left to kick, snare, bass and tune, and a tone with less sub and more upper middle than today. Large and short is the trick behind it. The tail of the snare is as loud as a room can be and gone before the next eighth, so the beat stays open although it sounds like a hall. The bass repeats one note in even eighths, so it needs no space of its own beyond a small dip under each kick.",
  "steps": [
   "Note the times. At 100: beat 600 ms, dotted eighth 450, eighth 300, dotted sixteenth 225, sixteenth 150. No swing. Groups: drums, bass, chords and arps, leads (or voice), effects, and three returns: gated room, hall, echo.",
-  "Kick and bass: kick with its weight at 60 to 80 Hz, 120 to 200 ms long, peak -12 dBFS. Bass peak 1 to 2 dB lower, start phase of the oscillators fixed, or each note begins with another level and another attack. If kick and bass sit on the same beat, a compressor on the bass keyed by the kick at 4:1 takes 3 to 4 dB and is back after an eighth.",
+  "Kick and bass: kick with its weight at 60 to 80 Hz, 120 to 200 ms long, peak -12 dBFS. Bass peak 1 to 2 dB lower, start phase of the oscillators fixed, or each note begins with another level and another attack. If kick and bass sit on the same beat, a compressor on the bass keyed by the kick (the kick steers it) at 4:1 takes 3 to 4 dB and is back after an eighth.",
   "Bass in two lanes: sub alone below about 110 Hz, mono. Above it the layer with the tone, low cut at 112 Hz, some drive, a little chorus only from 250 Hz up. Shorten each note until you hear a small gap before the next. With only one kick on beats 1 and 3 the bass carries the drive: then it may be as loud as the kick.",
-  "Snare: dry hit in the middle, low cut 120 to 150 Hz, body near 200 Hz. Send it to a dense room of 2 s, 100 % wet, and put a gate behind that room, keyed by the dry snare (it opens when the snare sounds, not when the room does): attack at once, hold about 250 ms, fitted to 225 or 300 at this tempo, release 10 to 30 ms. Raise it until it is 3 to 6 dB under the dry snare. Add the clap to the same send, the toms too, a trace of the kick at -15 dB.",
+  "Snare: dry hit in the middle, low cut 120 to 150 Hz, body near 200 Hz. Send it to a dense room of 2 s, 100 % wet, and put a gate behind that room (it lets sound through only while it is open), keyed by the dry snare: it opens when the snare sounds, not when the room does. Set the threshold about 10 dB under the softest wanted hit, so that each hit opens it once. Attack at once, hold about 250 ms, fitted to 225 or 300 at this tempo, release 10 to 30 ms. Raise it until it is 3 to 6 dB under the dry snare. Add the clap to the same send, the toms too, a trace of the kick at -15 dB.",
   "Hats: small and dull. Low cut 300 Hz, 2 dB out at 3.5 kHz, 10 to 15 dB under the kick at the peaks. They keep time, nothing more.",
   "Chords: up to four sounds share one chord, one low and dark, one high and airy, two in the middle range. Chorus on the middle ones: base delay 10 to 30 ms, 0.5 to 0.8 Hz, left and right in opposite directions, its wet part cut below 150 to 300 Hz. Low cut 200 Hz on the group, 300 to 400 Hz in the middle, a wide dip of 2 dB at 1 to 3 kHz for the lead. Fader up until the picture gets wide, then stop: wide sounds seem louder than they are.",
-  "Lead or voice in the middle, near mono and in front. Echo at a dotted eighth (450 ms), two or three repeats, low cut 300 Hz, high cut 5 kHz. Hall of 2 to 3 s with a gap of 25 to 40 ms in front, 15 dB under the dry lead. Shorten the gap and the tail if words or fast notes blur.",
+  "Lead or voice in the middle, near mono and in front. Echo at a dotted eighth (450 ms), two or three repeats, low cut 300 Hz, high cut 5 kHz. Hall of 2 to 3 s with a gap of 25 to 40 ms in front, low cut 300 Hz, 15 dB under the dry lead. Shorten the gap and the tail if words or fast notes blur.",
   "Arp on one side at 40 to 60 %, its echo on the other. If it fills every sixteenth, thin it: low cut 400 Hz, 2 to 3 dB lower when the lead plays.",
-  "One layer of age over all, small: tape on groups with peaks 1 dB lower, a gentle high cut from 14 to 16 kHz, hiss 60 dB under the music. On the bus 2:1, attack 30 ms, 1 to 2 dB.",
+  "One layer of age over all, small: tape on groups with peaks 1 dB lower, a gentle high cut from 14 to 16 kHz, hiss 60 dB under the music. On the bus (the channel all groups run through) a compressor at 2:1, attack 30 ms, release automatic or 100 to 300 ms, 1 to 2 dB of gain reduction.",
   "Check: mute the gated return, and the drums should shrink to a small box. Mute the chords, and the picture should fold to the middle. Then mono: chords lose 2 to 4 dB, the tune stays. Then measure the lows against a modern dance track: 2 to 4 dB less below 60 Hz is right here."
  ],
  "charts": [
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance in the fullest section",
    "basis": "estimate",
-   "text": "Each part alone on a loudness meter, against the kick. In a song the voice takes the place of the lead and stands about 3 LU over the kick: that is near -4 LU against the whole mix. Go up from there if words get lost.",
+   "text": "Each part alone on a loudness meter, against the kick (LU: 1 dB on a loudness meter, which reads LUFS). In a song the voice takes the place of the lead and stands about 4 LU over the kick: that is near -4 LU against the whole mix. Go up from there if words get lost.",
    "unit": "LU against the kick, short-term loudness of each part alone",
    "rows": [
     {
@@ -197,7 +197,7 @@
     },
     {
      "name": "Clipper",
-     "set": "3 to 5 dB off the tips",
+     "set": "3 to 5 dB off the tips of the peaks",
      "why": "the tail can come nearer to the hit"
     },
     {
@@ -467,8 +467,8 @@
   {
    "name": "Chorus on chords",
    "sweet": "10 to 30 ms, 0.5 to 0.8 Hz, sides opposed",
-   "range": "0.2 to 1 Hz, slow; up to 40 ms",
-   "below": "under 10 ms it becomes a flanger",
+   "range": "10 to 40 ms, 0.2 to 1 Hz",
+   "below": "under 10 ms it becomes a flanger, a hollow sweeping tone",
    "above": "seasick pitch",
    "moves": "wet part low-cut at 150 to 300 Hz",
    "basis": "several"

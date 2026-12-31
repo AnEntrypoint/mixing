@@ -7,12 +7,12 @@
  "why": "Old gear was built to be clean, and at normal level it is. A good studio tape makes 0.1 % distortion at its reference level. Three things give the colour. Pushed harder, the wave bends, in low notes first, because both tape and transformers run out at the bottom before they do on top. The head and the speed change the tone: a small rise at 50 to 120 Hz and a soft fall above 12 to 15 kHz. And the motor is never quite steady, so held notes float a little. The ear knows this mixture from sixty years of records.",
  "steps": [
   "Say which part of it you want: weight, softer top, movement, noise, or density. Then you can switch off the rest. Most models let you.",
-  "Feed the tool the level it was built for. An average of -18 dBFS is usually its 0 VU. Hotter means more bend. This one number matters more than the choice of machine (gain-staging).",
+  "Feed the tool the level it was built for. An average of -18 dBFS is usually its 0 VU (the normal mark on an old needle meter). Hotter means more bend. This one number matters more than the choice of machine (gain-staging).",
   "Turn the input up by 6 to 10 dB and the output down by the same. Now you hear what drive does at equal loudness: hits rounder, quiet notes closer. Go back until it is just a little.",
   "Set the speed. 15 inches a second gives more bottom bump and a softer top, 30 is cleaner with more air. 7.5 and slower is an effect.",
   "Set wobble. For an instrument in a serious mix as low as it goes, or off. On a pad or echo a trace that you notice only when you listen to a held note.",
   "Hiss off, unless you want it as a sound. Ten channels with hiss are 10 dB more hiss than one.",
-  "Listen to the lows after it. If the bump makes them thick, take 1 to 2 dB out near 80 to 100 Hz in front of the tool, not behind it.",
+  "Listen to the lows after it. If the bump makes them thick, take 1 to 2 dB out at the bump (about 60 Hz at 15 inches a second, 110 Hz at 30) in front of the tool, not behind it.",
   "Bypass at matched loudness, in the whole mix, on two or three parts together. Keep it where the parts sit closer. If you need solo and closed eyes to hear it, it costs only computer time."
  ],
  "charts": [
@@ -270,7 +270,7 @@
   {
    "name": "Hiss",
    "sweet": "off, or 60 dB under the music",
-   "range": "off to -45 dB",
+   "range": "off to 45 dB under the music",
    "below": "no fault",
    "above": "heard in each pause",
    "moves": "each doubling of channels adds 3 dB",
@@ -278,10 +278,10 @@
   },
   {
    "name": "Correction of the bump, in front of the tool",
-   "sweet": "-1 to -2 dB near 80 to 100 Hz",
-   "range": "0 to -4 dB",
-   "below": "thick lows",
-   "above": "thin",
+   "sweet": "-2 to -1 dB at the bump, 60 to 110 Hz",
+   "range": "-4 to 0 dB",
+   "below": "thin",
+   "above": "thick lows",
    "moves": "",
    "basis": "estimate"
   },
@@ -362,13 +362,13 @@
   },
   {
    "name": "Same model on all channels",
-   "change": "Light settings, one click to switch them all. Only to learn what it adds. Then keep it on the parts that gain."
+   "change": "Light settings, one click to switch them all. Only to learn what it adds. Then keep it on the parts that gain. Working for one song with one equalizer, one gate and one compressor per channel, as on a desk, is a good exercise in discipline, but it brings no console colour."
   }
  ],
  "notes": [
   "Myth: digital is cold and a desk adds glue by summing. Adding numbers is exact, and a real desk adds next to nothing until it is pushed. What people miss is drive, small level errors and the EQ of the desk.",
-  "Why -18: studio line level is +4 dBu. Desks clipped 18 to 20 dB above, near +22 to +24 dBu. The same room in a program means an average near -18 to -20 dBFS and peaks about -12. Digital tools with no model inside don't care, apart from thresholds.",
-  "European practice puts 0 dBu at -18 dBFS, American +4 dBu at -20. So one model may expect 4 dB more than another. If the manual is silent, send in a 1 kHz tone and raise it until the overtones show.",
+  "Why -18: studio line level is +4 dBu (dBu counts analogue voltage). Desks clipped 18 to 20 dB above, near +22 to +24 dBu. The same room in a program means an average near -18 to -20 dBFS and peaks about -12. Digital tools with no model inside don't care, apart from thresholds.",
+  "European practice puts 0 dBu at -18 dBFS, American +4 dBu at -20. So +4 dBu lands at -14 dBFS in one and at -20 in the other, and one model may expect 6 dB more than another. If the manual is silent, send in a 1 kHz tone and raise it until the overtones show.",
   "Tape reaches its limit 1 to 1.5 dB earlier at 10 kHz than in the middle. Hot hats get softer before the snare does. That is the famous smooth top.",
   "Its noise lies about 76 to 80 dB under the maximum. A 16-bit file is quieter than that.",
   "Even or odd: a lopsided curve adds the 2nd overtone and shifts the zero line, so a filter below 20 Hz should follow. See saturation for the curves.",
@@ -380,16 +380,6 @@
   {
    "name": "Studio tape SM 900, data sheet",
    "url": "https://www.fullcompass.com/common/files/6782-RMGISM900.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Analogue Warmth, February 2010",
-   "url": "https://www.soundonsound.com/techniques/analogue-warmth",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Digital problems, practical solutions (desk headroom)",
-   "url": "https://www.soundonsound.com/techniques/digital-problems-practical-solutions",
    "read": "31 Dec 2026"
   },
   {

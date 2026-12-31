@@ -6,23 +6,23 @@
  "choose": "For acoustic jazz from duo to big band, swing, bebop, ballads, Latin jazz, and for singers with a jazz group. Fusion, jazz-funk and electric groups lie between this page and rock: see the variants. For beats made from jazz samples take lo-fi or hip-hop-and-trap. If the band was recorded with one good pair, you may have nothing to do but set the level.",
  "why": "The players have balanced themselves while they played, by listening. A mix that keeps this balance sounds like a band, one that builds each instrument new from close tracks sounds like a collection. Jazz lives on touch: ghost notes, brushes, the difference between a soft and a hard note. Compression takes exactly that. In a study of ten styles jazz lay between pop, which has the least spread of loud and quiet, and orchestras, which have the most. And its spectrum is the darkest of all: the ride cymbal shimmers, it does not lead.",
  "steps": [
-  "Listen through once with all faders level and note who leads when: theme, solos in order, trading of fours, last theme. Choose the anchor, the tracks that hold the picture: the pair in front of the band, or else the overheads of the kit.",
+  "Listen through once with all faders level and note who leads when: theme, solos in order, the place where players answer each other every four bars, last theme. Choose the anchor, the tracks that hold the picture: the pair in front of the band, or else the overheads of the kit.",
   "Open the anchor alone. Bring overheads in to about 50 % width: a kit as wide as the speakers next to a piano as wide as the speakers is not a band. Low cut 30 to 40 Hz at most, no compressor.",
-  "Fit the close tracks of the kit behind it. Kick and snare each from silence until the drum gets a clear edge, then back 1 dB. Flip the polarity of each once and keep the fuller side. No gates: spill is part of the kit here.",
-  "Double bass: line up microphone and pickup first, then use as little pickup as possible, 6 to 10 dB under. Low cut 35 to 40 Hz, 2 to 3 dB out at 150 to 250 Hz if notes boom, +1 to 2 dB near 1 kHz for the finger. 2 to 3 dB of slow compression, 2:1 to 3:1. Every note of the walking line should be there at low volume.",
+  "Fit the close tracks of the kit behind it. Kick and snare each from silence until the drum gets a clear edge, then back 1 dB. Flip the polarity of each once (turn the wave upside down) and keep the fuller side. No gates: spill (the other drums in each microphone) is part of the kit here.",
+  "Double bass: line up microphone and pickup first, then use as little pickup as possible, 6 to 10 dB under. Low cut 30 to 35 Hz (the lowest string sounds at 41 Hz), 2 to 3 dB out at 150 to 250 Hz if notes boom, +1 to 2 dB near 1 kHz for the finger. 2 to 3 dB of slow compression, 2:1 to 3:1. Every note of the walking line should be there at low volume.",
   "Piano: check it in mono, shift one microphone up to 2 ms against the other until the low middle is full (1.4 ms did it in one mix). Set the width at half to three quarters. Low cut 40 to 60 Hz with a bass. No boost at 2 to 5 kHz: that is where a bright solo starts to hurt.",
   "Horns and guitar: low cut under their lowest note, 2 to 3 dB out near 300 Hz if a saxophone is boxy, a moving cut on hard notes at 2 to 5 kHz. Level by hand before any compressor (brass-and-woodwind).",
   "Seat them. Bass near the middle, a horn a little left, guitar a little right, piano opposite to whoever plays chords with it. Everybody inside 60 %. Pan a close track where the anchor shows the instrument.",
   "One room for everybody, a small club or a dark studio: sent lightly from all, less from the bass, nothing from the kick. Cut its lows below 200 Hz step by step and take 2 dB out near 4.8 kHz, so that cymbals don't light it up. Raise it until you hear a place, then back 5 dB.",
   "Solos: raise the soloist by 1 to 2 dB from the first note, and take the other chord instrument down by 1 dB. Back on the last note. Draw it, don't compress it. The bass solo needs more, 3 to 4 dB, and quieter drums.",
-  "Output: nothing, or 2:1 that moves 2 to 3 dB only in the loudest passages, or 1.1:1 with a very low threshold. Compare at matched level: if the ride comes up or solos lie flatter, take it off."
+  "Output: nothing, or a compressor at 2:1, attack 30 ms, release 200 to 400 ms, that moves 2 to 3 dB only in the loudest passages, or 1.1:1 with a very low threshold. Compare at matched level: if the ride comes up or solos lie flatter, take it off."
  ],
  "charts": [
   {
    "kind": "levels",
    "name": "Balance during a saxophone solo",
    "basis": "estimate",
-   "text": "Quintet, each part alone on a loudness meter over a chorus, against the soloist. Added up, the soloist lies about 3.4 LU under the whole mix. The order is common practice, the figures are ours.",
+   "text": "Quintet, each part alone on a loudness meter over a chorus, against the soloist (LU: 1 dB on a loudness meter, which reads LUFS). Added up, the soloist lies about 3.4 LU under the whole mix. The order is common practice, the figures are ours.",
    "unit": "LU against the soloist, short-term loudness of each part alone",
    "rows": [
     {
@@ -504,7 +504,7 @@
   },
   {
    "name": "Fusion and jazz-funk",
-   "change": "Close tracks lead the kit, bass is electric with 4 to 6 dB of compression, keys wide, bus 2 dB. Kick and bass from rock, solos as here."
+   "change": "The close tracks lead the kit. The bass is electric with 4 to 6 dB of compression, keys stand wide, the bus compressor takes 2 dB. Set kick and bass as in rock, solos as here."
   },
   {
    "name": "Straight from two microphones",

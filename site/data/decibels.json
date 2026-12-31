@@ -12,7 +12,7 @@
   "Change levels in useful steps. Fader: 1 to 2 dB to try, 0.5 dB to finish. Equalizer: 2 to 4 dB. If you cannot hear a move of 2 dB on a part, something covers it (see masking), and more of it will not help.",
   "Check your loudness meter in one minute. Make a sine of 1 kHz at -18 dBFS peak on both channels of a stereo track. It must read -18 LUFS within 0.1. With only one channel playing it reads 3 lower, -21.",
   "Check your averaging meter with the same sine. If its RMS (average power) reads -21, it shows true values. If it reads -18, it follows the convention that lifts all figures by 3 dB. Note which, before you compare with figures from others.",
-  "With outboard gear, find the \"maximum output at 0 dBFS\" in the interface's data sheet, for example +18 or +24 dBu. Take that figure from the device's level: a signal of +4 dBu then sits at -14 or -20 dBFS. Send at that level and return at the same level.",
+  "With outboard gear, find the \"maximum output at 0 dBFS\" in the interface's data sheet, for example +18 or +24 dBu. Subtract it from the device's level: +4 dBu less 18 gives -14 dBFS, less 24 gives -20 dBFS. Send at that level and return at the same level.",
   "If the balance is right but the output is over 0 dBFS, link all group faders and pull them down together by the overshoot plus 3 dB. The balance stays exactly as it was, unless compressors sit behind the faders."
  ],
  "charts": [
@@ -100,16 +100,12 @@
    "lines": [
     {
      "name": "Identical copy, in step",
-     "points": [
-      [0, 6.02], [1, 5.53], [2, 5.08], [3, 4.65], [4, 4.25], [5, 3.88], [6, 3.53], [7, 3.21], [8, 2.91], [9, 2.64], [10, 2.39], [11, 2.16], [12, 1.95], [13, 1.75], [14, 1.58], [15, 1.42], [16, 1.28], [17, 1.15], [18, 1.03], [19, 0.92], [20, 0.83]
-     ],
+     "points": [[0, 6.02], [1, 5.53], [2, 5.08], [3, 4.65], [4, 4.25], [5, 3.88], [6, 3.53], [7, 3.21], [8, 2.91], [9, 2.64], [10, 2.39], [11, 2.16], [12, 1.95], [13, 1.75], [14, 1.58], [15, 1.42], [16, 1.28], [17, 1.15], [18, 1.03], [19, 0.92], [20, 0.83]],
      "text": "+6 dB when equal, +2.4 when 10 dB under"
     },
     {
      "name": "Unrelated sound",
-     "points": [
-      [0, 3.01], [1, 2.54], [2, 2.12], [3, 1.76], [4, 1.46], [5, 1.19], [6, 0.97], [7, 0.79], [8, 0.64], [9, 0.51], [10, 0.41], [11, 0.33], [12, 0.27], [13, 0.21], [14, 0.17], [15, 0.14], [16, 0.11], [17, 0.09], [18, 0.07], [19, 0.05], [20, 0.04]
-     ],
+     "points": [[0, 3.01], [1, 2.54], [2, 2.12], [3, 1.76], [4, 1.46], [5, 1.19], [6, 0.97], [7, 0.79], [8, 0.64], [9, 0.51], [10, 0.41], [11, 0.33], [12, 0.27], [13, 0.21], [14, 0.17], [15, 0.14], [16, 0.11], [17, 0.09], [18, 0.07], [19, 0.05], [20, 0.04]],
      "text": "+3 dB when equal, +0.4 when 10 dB under"
     }
    ]
@@ -254,10 +250,10 @@
   },
   {
    "name": "Level of a sound that no longer matters to the peak",
-   "sweet": "20 dB under the loudest",
-   "range": "15 dB under and lower",
+   "sweet": "-20 dB against the loudest, or lower",
+   "range": "up to -15 dB",
    "below": "nothing wrong, it only adds no peak",
-   "above": "at 6 dB under it still adds 1 to 3.5 dB",
+   "above": "at -6 dB it still adds 1 to 3.5 dB",
    "moves": "",
    "basis": "worked"
   },
@@ -272,12 +268,12 @@
   },
   {
    "name": "Line level from studio to home gear",
-   "sweet": "lower by 12 dB",
-   "range": "11.8 dB exactly",
+   "sweet": "12 dB lower (11.8 by arithmetic)",
+   "range": "10 to 14 dB lower",
    "below": "the home input overloads",
    "above": "thin and hissy",
    "moves": "use the +4 / -10 switch if there is one",
-   "basis": "published"
+   "basis": "worked"
   },
   {
    "name": "Noise used to set speakers",
@@ -360,11 +356,6 @@
   {
    "name": "dB and volt calculator",
    "url": "https://sengpielaudio.com/calculator-db-volt.htm",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "All about digital audio, part 2 (alignment levels)",
-   "url": "https://www.soundonsound.com/sound-advice/all-about-digital-audio-part-2",
    "read": "31 Dec 2026"
   },
   {

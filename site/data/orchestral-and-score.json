@@ -4,18 +4,18 @@
  "section": "styles",
  "summary": "A complete mix plan for orchestral pieces and for film, television and game score, played or built from samples: distance first, one hall, full dynamics, and a version that leaves room for speech.",
  "choose": "For whole pieces: symphonic music, trailers, hybrid score with synths and drums, cues under dialogue. Single sections, their low cuts and the seats of the players stand on strings-and-orchestra and brass-and-woodwind. For the game engine around the music take game-audio, for strings inside a song pop.",
- "why": "An orchestra is heard from a distance, through a hall. Depth, blend and size come from that air, not from the instruments up close. The composer has already made the balance by choosing who plays what. And its loudness is a change of colour as much as of level: from very soft to very loud the range at 400 Hz to 2 kHz grows by about 7 dB, the range at 2 to 8 kHz by more than 15. So the mixer guards three things: distances that make sense, soft passages that stay soft, and climaxes that open at the top. Score adds a fourth, the words of the actors, which own the middle.",
+ "why": "An orchestra is heard from a distance, through a hall. Depth, blend and size come from that air, not from the instruments up close. The composer has already made the balance by choosing who plays what. Its loudness is a change of colour as much as of level: from very soft to very loud the range at 400 Hz to 2 kHz grows by about 7 dB, the range at 2 to 8 kHz by more than 15. So the mixer guards three things: distances that make sense, soft passages that stay soft, and climaxes that open at the top. Score adds a fourth, the words of the actors, which own the middle.",
  "steps": [
   "Ask where it goes: concert recording or album, cinema, television, game, trailer. That decides how much dynamics you may keep and which stems (part mixes that add up to the whole) are due. Set the monitor level once and leave it, or you will flatten the piece by hand.",
-  "Balance from far to near. Main microphones alone, then the high or wide array, then far ambience, then close microphones, each from silence until you notice it. A taught share: half main, 30 % high array, 10 % close, 10 % far. Delay close tracks by 2.9 ms for each metre to the main array (strings-and-orchestra).",
+  "Balance from far to near. Main microphones alone, then the high or wide array, then far ambience, then close microphones, each from silence until you notice it. A taught share: half main, 30 % high, 10 % close, 10 % far. Delay close tracks by 2.9 ms for each metre to the main array (strings-and-orchestra).",
   "From samples: build that same picture. Choose the hall positions of the library and not only the close ones. Correct velocity layers and expression before faders. A soft layer turned up stays soft in tone: use the louder layer, or open a shelf from 3 kHz by up to 4 dB as it grows.",
-  "Seat the sections, none further out than about half way. High strings in front, winds behind, brass and percussion at the back. What stands further back is not only softer: give it less low end below 150 Hz and less top above 5 kHz.",
+  "Seat the sections as in the chart, none further out than half way. What stands further back is not only softer: give it 1 to 3 dB less below 150 Hz and above 5 kHz.",
   "Listen for the leading line of each passage and write it down. It is the only one that gets help: 1 to 2 dB by a ride of its section and a little more close microphone. Lower the accompaniment by 1 dB before you raise the line.",
-  "EQ in steps of 1 dB. Cloud at 200 to 500 Hz: thin one of the sections that meet there. Hard brass: a moving cut at 0.9 to 1.5 kHz, trumpets also at 2 to 5 kHz. Shrill violins: 2 to 2.5 kHz.",
-  "Room. A recording from a good hall needs hardly any. Dry samples: one hall for all, 1.7 to 2 s for concert music, 2.2 to 3 s for film size, early reflections spread over 10 to 80 ms. Samples that already hold a hall: only a tail. Dry over reverb +4 to +6 dB for the whole.",
+  "EQ in steps of 1 dB. Cloud at 200 to 500 Hz: take 1 to 2 dB out of one of the sections that meet there. Hard brass: a moving cut at 0.9 to 1.5 kHz, trumpets also at 2 to 5 kHz. Shrill violins: 2 to 2.5 kHz.",
+  "Room. A recording from a good hall needs hardly any. Dry samples: one hall for all, 1.7 to 2 s for concert music, 2.2 to 3 s for film size, early reflections spread over 10 to 80 ms. Samples that already hold a hall: only a tail. Dry over reverb +4 to +6 dB for the whole, counting the hall in the recording. So with dry samples the return lies about 6 LU under the whole (LU: 1 dB on a loudness meter, which reads LUFS). On top of a recorded hall it stays near 14.",
   "Hybrid parts: synths, drums and sub get their own groups. Join them to the orchestra with one common plate of about 1.5 s, low. Sub under 60 Hz is mono and comes from synths and designed drums, seldom from the orchestra. Low percussion and sub take turns.",
   "Under speech: keep solo lines and dense chords out of the middle at 1 to 4 kHz, then lower the score until it lies 10 to 15 LU under the words. Up again in gaps longer than about 2 s, with slopes of 1 to 2 s.",
-  "Draw the long line: the climax is the loudest place, the bars before it 1 to 2 dB lower than you like. No compressor in concert music. In hybrid score 1.2:1 with a very low threshold over the orchestra, or 2:1 with 2 dB at climaxes.",
+  "Draw the long line: the climax is the loudest place, the bars before it 1 to 2 dB lower than you like. No compressor in concert music. In hybrid score a compressor at 1.2:1 with a very low threshold over the orchestra, or 2:1 with 2 dB at climaxes.",
   "Export the whole and the stems, each stem with its own reverb. Check that the stems add up to the mix, and that nothing of a muted stem hangs in the air."
  ],
  "charts": [
@@ -23,8 +23,8 @@
    "kind": "levels",
    "name": "Balance at a climax of a hybrid cue",
    "basis": "estimate",
-   "text": "Each group alone on a loudness meter over the loudest eight bars, against the leading line. Added up, the whole lies about 5 LU over the leading line. For pure orchestra leave out the synths, and let percussion come up only in hits.",
-   "unit": "LU against the leading line, short-term loudness of each group alone",
+   "text": "Each group alone over the loudest eight bars, against the leading line. Added up, the whole lies about 5 LU over it. For pure orchestra leave out the synths, and let percussion come up only in hits.",
+   "unit": "LU against the leading line, short-term",
    "rows": [
     {
      "name": "Leading line, horns or violins",
@@ -69,7 +69,7 @@
     {
      "name": "Added reverb",
      "db": -9,
-     "note": "about 14 LU under the whole"
+     "note": "about 14 LU under the whole, 6 with dry samples"
     },
     {
      "name": "Synth bass and sub",
@@ -92,7 +92,7 @@
    "kind": "field",
    "name": "Seats",
    "basis": "estimate",
-   "text": "From the conductor's side. Seats of the orchestra are the common ones, the last three rows are our addition for score. Nothing stands at the edge except the room and the synths.",
+   "text": "From the conductor's side. The seats are the common ones, the last three rows are our addition for score.",
    "items": [
     {
      "name": "Violins 1",
@@ -191,7 +191,7 @@
    "kind": "chain",
    "name": "Orchestra group, from the hall to the stem",
    "basis": "estimate",
-   "text": "The share of the microphones, the light ratio, the plate and the cut on brass are taught, each in one real production.",
+   "text": "The microphone shares, the light ratio, the plate and the cut on brass are taught.",
    "blocks": [
     {
      "name": "Main array",
@@ -239,7 +239,7 @@
    "kind": "bands",
    "name": "Who owns what",
    "basis": "estimate",
-   "text": "Few orchestral instruments reach below 40 Hz, and above 5 kHz there is only bow, breath and metal. When people speak, the third row from below belongs to them alone.",
+   "text": "Few orchestral instruments reach below 40 Hz, and above 5 kHz there is only bow, breath and metal. While people speak, their row belongs to them alone.",
    "rows": [
     {
      "name": "Sub, synth and designed drums",
@@ -337,7 +337,7 @@
    "kind": "time",
    "name": "A cue with a dialogue scene",
    "basis": "estimate",
-   "text": "Loudness of the score against the speech, which stands at 0. It rises a little in a long pause and has its climax when nobody talks. The distance rests on a listening study, the course is ours.",
+   "text": "Loudness of the score against the speech, which stands at 0. It rises a little in a long pause and has its climax when nobody talks.",
    "x": "seconds",
    "y": "LU against the speech",
    "low": -16,
@@ -379,24 +379,12 @@
        -12
       ],
       [
-       38,
-       -6
-      ],
-      [
-       44,
-       2
-      ],
-      [
        50,
        6
       ],
       [
        54,
        6
-      ],
-      [
-       58,
-       -2
       ],
       [
        62,
@@ -545,7 +533,7 @@
   {
    "hear": "brass covers everything when it enters",
    "cause": "bark at 0.9 to 1.5 kHz and its width",
-   "fix": "moving cut of 2 to 4 dB there, trombones back by one row, strings up 1 dB only in that place"
+   "fix": "moving cut of 2 to 4 dB there, trombones back by one row, strings up 1 dB there"
   },
   {
    "hear": "climax no larger than what came before",
@@ -571,19 +559,19 @@
  "variants": [
   {
    "name": "Concert recording",
-   "change": "One main pair or array, few spots 6 to 12 dB lower, no compression, no added hall. 1 dB rides for solos. Everything else is editing."
+   "change": "One main pair or array, few spots 6 to 12 dB lower, no compression, no added hall, 1 dB rides for solos."
   },
   {
    "name": "Hybrid and trailer",
-   "change": "Close microphones 3 to 4 dB higher, 2:1 on groups, clipped drums, sub drops, silence of half a beat before hits. Loud on purpose, soon tiring."
+   "change": "Close microphones 3 to 4 dB higher, 2:1 on groups, clipped drums, sub drops, half a beat of silence before hits."
   },
   {
    "name": "Cinema",
-   "change": "Score mostly in left, right and surrounds, since the centre loudspeaker carries the speech. Even percussion can be spread over four points without the centre. Full dynamics and heavy sub."
+   "change": "Score mostly in left, right and surrounds, since the centre loudspeaker carries the speech. Full dynamics and heavy sub."
   },
   {
    "name": "Album version of a score or musical",
-   "change": "A mix of its own for homes and earbuds: less sub, less range. In the film version voices are ridden and hardly compressed, and their reverb fits the place of the scene, so that speech can turn into song without a jump."
+   "change": "A mix of its own for homes and earbuds: less sub, less range. In the film version voices are ridden, hardly compressed, and their reverb fits the scene, so that speech turns into song without a jump."
   },
   {
    "name": "Music steps back without getting softer",
@@ -591,7 +579,7 @@
   },
   {
    "name": "Opera and choir with orchestra",
-   "change": "Trained voices have a peak at 2 to 3 kHz, where the orchestra has already fallen off. They need little level. Leave that peak, and don't fill it with trumpets or a shelf on the strings."
+   "change": "Trained voices have a peak at 2 to 3 kHz, where the orchestra has already fallen off. They need little level. Don't fill that peak with trumpets or a shelf on the strings."
   },
   {
    "name": "Chamber music",
@@ -599,13 +587,13 @@
   }
  ],
  "notes": [
-  "Stems for a dub: strings and brass, percussion, synths, solo parts, voices, each with its own reverb. A musical may also need drums, bass, piano, guitars and backing voices apart. Large films ran to 60 or 70 stems. Agree on the list first (stem-mixing).",
-  "Rooms as a measure: big pop drums 0.5 to 1.2 s, a small music studio 0.9 s, a scoring stage 2 to 2.4 s, a great hall 2 s. A preset called hall with 3.5 s is an effect.",
-  "In a hall 34 m wide a reflection that came 110 ms late was heard as a double image.",
-  "In a listening study music under a commentator lay best at 10 LU or more below, ambience at 15. More than 15 and 20 seemed empty. Twelve documentaries had 10 to 15 LU under commentary, 14 to 17 under dialogue. You know the script, so go 2 LU further.",
-  "A film at -17 LUFS with speech at -29 has speech 12 LU down. The broadcasters' example for the home brings it to -21 with speech at -26.",
-  "Of ten styles measured, orchestra, opera and chamber music have the largest spread of loud and quiet, mostly in the low bands.",
-  "Left for mastering: level between pieces, 0.5 dB of tone, single peaks. For film nothing: the dubbing stage does the rest.",
+  "Stems for a dub: strings and brass, percussion, synths, solo parts, voices, each with its own reverb. A musical may also need drums, bass, piano, guitars and backing voices apart. Agree on the list first (stem-mixing).",
+  "Rooms as a measure: a small music studio 0.9 s, a scoring stage 2 to 2.4 s, a great hall 2 s. A preset called hall with 3.5 s is an effect.",
+  "In a hall 34 m wide a reflection 110 ms late was heard as a double image.",
+  "In a listening study music under a commentator lay best at 10 LU or more below, ambience at 15. More than 15 and 20 seemed empty. Twelve documentaries had 14 to 17 LU under dialogue. You know the script: go 2 LU further.",
+  "The broadcasters' example for the home brings a film from -17 LUFS with speech at -29 to -21 with speech at -26.",
+  "Of ten styles measured, orchestra, opera and chamber music have the largest spread of loud and quiet.",
+  "Left for mastering: level between pieces, 0.5 dB of tone, single peaks. Film goes to the dubbing stage instead.",
   "For a program: give each section a level curve and a brightness curve from the same expression value, keep the ratio of 7 dB in the middle to 15 dB in the top, and test score against speech in windows of 3 s."
  ],
  "refs": [

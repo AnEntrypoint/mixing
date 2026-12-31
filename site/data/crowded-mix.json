@@ -9,19 +9,19 @@
   "Loop the fullest 8 bars. Mute one part after another for a full round each, starting with the ones added last. Ask one question: did I miss it? No: leave it muted. A little: turn it down by 3 to 6 dB instead, or let it play every second time. Percussion loops, ghost layers and doubled melodies go first. This often solves half.",
   "Name one main part for this section. If you hesitate between two, that is the fault: let them alternate, call and answer, or give each its own section. A second musical part may stand far back.",
   "Write for each part that is left its main octave and its rhythm. Parts that share both are one too many, or one of them moves: an octave up or down, half as often, into the gaps. Test for each: does the mix get fuller when it enters? If not, change its octave before you turn it up.",
-  "Listen to the first 20 ms of each beat. What strikes together with the kick or lead? Take the front off the less important one, start it a few ms later, or give it another place in the bar. A lead that sank when sharp plucks came in gets a clearer start of its own (+2 to +4 dB of attack), or the plucks give way.",
-  "Shorten. Envelopes of percussion and stabs tight, one voice for lead lines instead of overlapping notes, unison voices off where many parts play. Halve the number of notes before you turn down the delay: the echo fills the time between.",
-  "Mute all returns. If the crowd thins out, tails fill the gaps. One part may carry an audible echo, the others get a short room or nothing.",
+  "Listen to the first 20 ms of each beat. What strikes together with the kick or lead? To be sure that the front is the trouble and not the range, shift the suspect 30 to 50 ms later for a test. If the lead steps forward, it was the front: put the part back and go on here. If nothing changes, both share a range (step 7). Then take the front off the less important one, start it a few ms later, or give it another place in the bar. A lead that sank when sharp plucks came in gets a clearer start of its own (+2 to +4 dB of attack), or the plucks give way.",
+  "Shorten. Envelopes of percussion and stabs tight, one voice for lead lines instead of overlapping notes, unison voices (detuned copies inside a synth) off where many parts play. Halve the number of notes before you turn down the delay: the echo fills the time between.",
+  "Mute all returns (the channels of the reverbs and echoes). If the crowd thins out, tails fill the gaps. One part may carry an audible echo, the others get a short room or nothing.",
   "Now the equalizer, small and on many: low cut on everything but kick and bass, also on each layer of snare and clap, then 1 to 3 dB at the main range of the leading part out of the others. Switch all of these on and off together in the full section. That sum is what counts, not the single cut.",
   "Listen to the middle alone (left plus right). Kick, bass, snare and lead stand there. Any other part in the middle moves to 30 to 70 % aside, or loses 2 to 3 dB in its middle. On a wide part with clicks, take 3 to 6 dB of attack off its sides only.",
-  "Last, movement: side parts duck 2 to 4 dB from the kick, for no longer than the kick needs. Then play the whole song. If a new layer comes in, decide what leaves or drops back."
+  "Last, movement: side parts duck 2 to 4 dB from the kick (a compressor on them listens to the kick), for no longer than the kick needs. Then play the whole song. If a new layer comes in, decide what leaves or drops back."
  ],
  "charts": [
   {
    "kind": "table",
    "name": "Find the cause",
    "basis": "estimate",
-   "text": "The mute button is the first tool. An equalizer appears only in the sixth row.",
+   "text": "The mute button is the first tool. An equalizer appears only in the sixth and seventh rows.",
    "head": [
     "Test",
     "If this happens",
@@ -54,10 +54,16 @@
      "other octave, other rhythm, or none"
     ],
     [
-     "Plucks or percussion muted",
+     "Plucks or percussion shifted 30 to 50 ms for a test",
      "the lead comes forward",
      "attacks at the same instant",
      "move, soften or thin them"
+    ],
+    [
+     "The same",
+     "no change, but muting them helps",
+     "they hold the range of the lead",
+     "-3 to -1 dB there on them, or another octave"
     ],
     [
      "All percussion EQs on and off together",
@@ -89,7 +95,7 @@
    "kind": "bands",
    "name": "The same six parts, crowded and sorted",
    "basis": "estimate",
-   "text": "Main weight of each part. First all of the music lies between 130 and 600 Hz. After moving two parts by an octave, thinning one chord and cutting lows, each has a stretch where it leads. No sound was changed.",
+   "text": "Main weight of each part. First all of the music lies between 130 and 700 Hz. The lead moved up one octave, the arpeggio two, one chord was thinned and lows were cut. Now each has a stretch where it leads. No other sound was chosen.",
    "rows": [
     {
      "name": "Before: bass",
@@ -183,13 +189,13 @@
     },
     {
      "name": "After: arpeggio",
-     "from": 900,
+     "from": 700,
      "to": 10000,
      "core": [
       1200,
-      3000
+      2400
      ],
-     "note": "an octave up, 50 % aside, 6 dB lower"
+     "note": "two octaves up, low cut 700 Hz, 50 % aside, 6 dB lower"
     }
    ]
   },
@@ -290,8 +296,8 @@
   },
   {
    "name": "Level of a filler you keep",
-   "sweet": "15 to 20 LU under the lead",
-   "range": "10 to 25 LU",
+   "sweet": "-20 to -15 LU against the lead",
+   "range": "-25 to -10 LU (loudness units, 1 LU is 1 dB)",
    "below": "gone, so mute it",
    "above": "it becomes a part",
    "moves": "",

@@ -13,9 +13,9 @@
   "High-pass, 12 dB an octave. Alone: 30 to 40 Hz, rumble only. With a voice: 70 to 90 Hz. In a band: go up from 100 Hz until the part gets small, then back. It mostly ends at 120 to 180 Hz.",
   "Find the boom. Lift a bell of Q 3 by 6 dB, sweep 100 to 300 Hz while the guitar plays, stop where one note roars, and turn the lift into a cut of 2 to 3 dB. If only one or two notes boom, use a band that moves only on them (dynamic-eq).",
   "Compress if the level wanders: 2:1 to 4:1, attack 10 to 25 ms, release 50 to 150 ms, 1 to 3 dB on loud strums. Listen to the pick: if the strumming goes limp, make the attack longer.",
-  "If the pick clicks, put a de-esser on it: 5 to 10 kHz, fast release, 2 to 4 dB. If it is dull instead, a shelf of +1 to +3 dB from 8 to 10 kHz.",
+  "If the pick clicks, put a de-esser on it (a compressor that turns down only a band of the treble): 5 to 10 kHz, fast release, 2 to 4 dB. If it is dull instead, a shelf of +1 to +3 dB from 8 to 10 kHz.",
   "Place it. With one voice: near the middle, voice on top, or 20 to 30 % aside with a little room on the other side. In a band: one take half way out against hats or keys, or two takes hard left and right.",
-  "Space last. Short reflections place it better than a long tail: a burst of about 20 ms that begins 20 ms after the sound. Raise it until you notice it, then take it back by 3 dB."
+  "Space last. Short reflections place it better than a long tail: a burst of about 20 ms that begins 20 ms after the sound. Raise it until you notice it, then take it back by 3 dB. It mostly ends 12 to 16 dB under the dry guitar."
  ],
  "charts": [
   {
@@ -611,7 +611,7 @@
     },
     {
      "name": "Dynamic cut",
-     "set": "2 to 4 kHz, 2 dB, keyed by the voice",
+     "set": "2 to 4 kHz, 2 dB, triggered by the voice",
      "why": "words stay in front"
     },
     {
@@ -740,8 +740,8 @@
   },
   {
    "name": "Early reflections as its room",
-   "sweet": "a burst of 20 ms, 20 ms late, 12 to 16 dB under",
-   "range": "10 to 80 ms long, 6 to 24 dB under",
+   "sweet": "a burst of 20 ms, 20 ms late, at -16 to -12 dB against the dry guitar",
+   "range": "10 to 80 ms long, -24 to -6 dB",
    "below": "pasted on",
    "above": "boxy, too near a wall",
    "moves": "add a tail of 1 to 1.5 s when it plays alone",
@@ -753,7 +753,7 @@
    "range": "0 to 10 LU",
    "below": "accompaniment leads",
    "above": "voice stands naked",
-   "moves": "equal in instrumental lines",
+   "moves": "this is for guitar and voice alone. As a rhythm part in a full band 8 to 14 LU under the voice (LU: a step of loudness, equal to 1 dB)",
    "basis": "estimate"
   }
  ],
@@ -798,7 +798,7 @@
   {
    "hear": "chords cover the words",
    "cause": "same range of 1 to 4 kHz",
-   "fix": "dynamic cut keyed by the voice, or strum softer and higher on the neck"
+   "fix": "dynamic cut triggered by the voice, or strum softer and higher on the neck"
   },
   {
    "hear": "guitar disappears when the band enters",

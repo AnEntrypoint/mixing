@@ -10,11 +10,11 @@
   "Put kick, bass, lead voice and snare in the middle. They carry most of the energy and must reach every listener.",
   "Pair the rest. For each part that goes left find one of similar weight, register and activity for the right: two guitars, hats against shaker, keys against percussion. Start with hard left and hard right for doubled parts.",
   "Place single supporting parts about half way, 30 to 70 %, the opposite partner likewise. If you can't say where a part sits, the picture is crowded there: change the register or thin it, don't just pan harder.",
-  "Pan small accents with the groove running: call on one side, answer on the other. Not in a row from left to right.",
+  "Place small accents last, when the pattern is written and kick and bass are running: call on one side, answer on the other, 10 to 20 % out for a light touch, 30 to 60 % for a plain exchange. A row from left to right doesn't follow the groove. Do this again after each change of the pattern.",
   "Follow the pitch: the lower, the closer to the middle. Under about 200 Hz stay in the centre, hats and high percussion may go out to the edge.",
   "Pan the dry sound before its reverb and delay. The room then stays where it is and the source moves inside it. A sound at the side gets a little of its reverb or echo on the other side, so that no ear is left empty.",
   "Check the balance: turn the monitors down, close your eyes. Does the picture lean? Compare the loudness of left and right over the whole song. More than 1 dB apart deserves a second look.",
-  "Listen in mono. Parts at the sides drop by up to 3 dB against the middle. If one disappears, raise it 1 to 2 dB or move it inwards."
+  "Listen in mono (both sides summed into one). Parts at the sides drop by up to 3 dB against the middle. If one disappears, raise it 1 to 2 dB or move it inwards."
  ],
  "charts": [
   {
@@ -158,7 +158,7 @@
     [
      "10 %",
      "1.4 dB",
-     "about 11 % out"
+     "about 12 % out"
     ],
     [
      "25 %",
@@ -448,7 +448,11 @@
   },
   {
    "name": "Steps in time",
-   "change": "A stepped random or drawn shape at sixteenths, in step with the rhythm gate, gives each hit its own fixed place. Sounds like several players. A smooth cycle sounds like one swinging source."
+   "change": "A stepped random or drawn shape at sixteenths, in step with the rhythm gate, gives each hit its own fixed place. Let the shape last a quarter note or a bar, so that the groove repeats with it. Sounds like several players. A smooth cycle sounds like one swinging source."
+  },
+  {
+   "name": "Echoes with places",
+   "change": "Dry sound in the middle, single echoes (feedback 0, one delay each) at 3, 5, 7 and 10 sixteenths, panned left, right, left, centre at 50 to 100 %, each with another filter. One hit becomes a percussion part. If you play notes along with a ping-pong echo (echoes that alternate sides), put them on the side where that echo falls. See delay-times."
   },
   {
    "name": "Opposed pair",
@@ -466,11 +470,14 @@
  "notes": [
   "In measured mixes panning grew wider from about 50 Hz up to 400 Hz and stayed level above. So the middle is for lows, not only for the lead.",
   "About a third of panning choices in studied professional work are hard left or right. Fear of the edges is not needed.",
-  "Myth: nobody can tell where low notes come from. In tests people could, down to about 60 Hz with tones and lower with noise. Centred bass is about headroom, clubs, records and single speakers, not about deaf ears.",
+  "Myth: nobody can tell where low notes come from. In tests without room echoes people could, down to about 60 Hz with pure tones and lower with noise. In small rooms the room blurs it. Centred bass is about headroom, clubs, records and single speakers, not about deaf ears.",
   "The middle is fragile: about 34 cm off the axis gives the nearer speaker a lead of 1 ms, and a centred sound jumps into it. Nothing essential may depend on an exact place between the speakers.",
+  "Contrast makes size: plain dry voices in mono in front and centre, textures and noises far out. If both are wide, or both central, neither has a place.",
   "Drums are panned from the audience's view (hats on the right for a right-handed player) or the drummer's. Both are fine. Stay with one, and match the toms to it.",
   "In a small jazz group everyone stands on one stage: piano across the left with its high strings a little right, bass 20 % to the right, solos raised by 1 to 2 dB, not moved.",
-  "Percussion in four groups can go one left and three right, two and two, or the reverse. A different low cut for each group separates them a second time.",
+  "Percussion in four groups can go one left and three right, two and two, or the reverse. A slightly different low cut for each group (say 150, 250, 400 and 600 Hz) separates them a second time. Set the cuts roughly, then once more when the groove runs.",
+  "In a loop of about eight short hits give each hit its own band with a filter and its own place. Two hits that share neither hardly cover each other. The one with the most punch in the low mids stays in the middle.",
+  "Fills and off-beat snares go 10 to 20 % off the centre, or on two tracks, one left and one right, with the hits shared between them. The main snare stays in the middle.",
   "In psychedelic and ambient music slow separate movement of each voice brings a still texture to life better than another part. Leave the bass out of it. Set the rate in Hz, not in beats, if it should not become part of the groove.",
   "Don't move a finished stereo mix or a full-range loop around the room: the lows lose weight. Keep what is under 250 Hz still and move the rest.",
   "Pan can follow playing strength or be written per note. Reduce it until you only notice when it is off.",
@@ -503,8 +510,8 @@
    "read": "31 Dec 2026"
   },
   {
-   "name": "Subwoofer Location Sensitivity For Music Soundstage Reproduction, The Absolute Sound, 11 Sept 2025",
-   "url": "https://www.theabsolutesound.com/articles/subwoofer-location-sensitivity-for-music-soundstage-reproduction/",
+   "name": "Subjective evaluation of an emerging theory of low-frequency sound source localization, Hill and Hawksford, Proc. Institute of Acoustics 36(2), 2014",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/aj_hill_moj_hawksford_subjective_evaluation_of_an_emerging_theory_of_low-frequency_sound_source_localization_in_clos.pdf",
    "read": "31 Dec 2026"
   }
  ],

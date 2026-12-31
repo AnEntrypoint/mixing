@@ -3,7 +3,7 @@
  "title": "Haas and micro delay",
  "section": "stereo",
  "summary": "Making a narrow sound wide by letting one side arrive 1 to 35 ms later than the other. Fast, cheap and strong, and the method that suffers most in mono. This page gives the times, the safe ways to do it, and the parts it fits.",
- "choose": "For parts the song can afford to lose a little: extra backing voices, a mono guitar or synth sample, pads, noise, effect returns, the top layer of a bass. Take it when no second take exists and you don't want the movement of a chorus. Not for the lead, kick, sub, snare or anything that must stay strong on one speaker. A second real take is always better (doubles-and-layers). To place a sound at one side use level, not time (panning).",
+ "choose": "For parts the song can afford to lose a little: extra backing voices, a mono guitar or synth sample, pads, noise, effect returns (channels that carry only echo or reverb), the top layer of a bass. Take it when no second take exists and you don't want the movement of a chorus. Not for the lead, kick, sub, snare or anything that must stay strong on one speaker. A second real take is always better (doubles-and-layers). To place a sound at one side use level, not time (panning).",
  "why": "Two equal copies left and right are one sound in the middle. If one copy comes later by less than 1 ms, the sound moves towards the earlier speaker. From about 1 ms up to the echo threshold the ear still hears one event, at the place of the first arrival (the precedence effect). The later copy is not heard as a second sound, it adds size and colour. That is the width. The price is in the sum: where both sides are added, a delay cancels some frequencies and doubles others, evenly spaced like the teeth of a comb. No delay time avoids that, only the level or the wiring of the copy does.",
  "steps": [
   "Check that the part is really mono: press mono, nothing should change. If it is already stereo, a delay on one side adds a second layer of trouble. Use stereo-width instead.",
@@ -298,7 +298,7 @@
     },
     {
      "name": "Width lane: invert",
-     "set": "polarity of the right side flipped",
+     "set": "polarity of the right side flipped (wave upside down)",
      "why": "the copy cancels when left and right are added"
     },
     {
@@ -348,17 +348,17 @@
   },
   {
    "name": "Late copy that may stay in mono",
-   "sweet": "10 to 15 dB under the dry sound",
-   "range": "6 to 20 dB under",
-   "below": "hollow: holes of 6 dB at 6 dB under",
-   "above": "no width left",
+   "sweet": "-15 to -10 dB against the dry sound",
+   "range": "-20 to -6 dB",
+   "below": "no width left",
+   "above": "hollow: holes of 6 dB at -6 dB, deeper above it",
    "moves": "may be louder when its tone differs",
    "basis": "worked"
   },
   {
    "name": "Copy in the side signal only",
-   "sweet": "6 to 10 dB under the dry lane",
-   "range": "3 to 20 dB under",
+   "sweet": "-10 to -6 dB against the dry lane",
+   "range": "-20 to -3 dB",
    "below": "not noticed",
    "above": "sound outside the speakers, soft middle",
    "moves": "louder on pads",
@@ -393,7 +393,7 @@
   }
  ],
  "right": [
-  "In stereo the part is broad and one event. No flam, no slap on t, k and p.",
+  "In stereo the part is broad and one event. No flam (a hit heard as two close hits), no slap on t, k and p.",
   "In mono it keeps its name and tone, at most 3 dB quieter. In side-only wiring it sounds exactly like the dry lane.",
   "The left and right meters of the part read within 3 dB of each other and the picture feels level.",
   "Below 200 Hz a scope of left against right shows a line, on every note.",
@@ -447,6 +447,10 @@
    "change": "The mono-safe form, see the chain above. Any delay time works, also 30 ms, since mono never hears it. Wins almost always."
   },
   {
+   "name": "Dry and late lane side by side",
+   "change": "For the top layer of a bass that gets lost in the mix: split off everything above 550 Hz, run one lane plain and one with 5 to 15 ms on one side, each at -3 dB so that together they are not much louder. The top cuts through and fills more space, and mono always keeps the dry lane. The early side comes out up to 3 dB louder: balance it, then compare at equal loudness. Never on the sub or the punch."
+  },
+  {
    "name": "Delay with a little pitch",
    "change": "The late copy 5 to 7 cents (hundredths of a semitone) off: the holes in mono keep moving and are less hollow. For voices see vocal-doubles, for the full pitch pair see modulation-for-width."
   },
@@ -459,8 +463,12 @@
    "change": "Layered claps: each layer its own time between 1 and 8 ms and its own side. The stack spreads instead of leaning."
   },
   {
+   "name": "Longer, for one guitar take",
+   "change": "A single strummed or driven guitar can take 60 to 100 ms on the other side, 6 dB or more under the dry sound. It reads as size, not as a clear echo, and mono has no hollow tone because the holes lie too close together (every 10 to 17 Hz). The 12 to 20 ms of the steps are for soft starts such as pads and voices, where nothing may be heard twice. See electric-guitars."
+  },
+  {
    "name": "Two musical times",
-   "change": "From about 60 ms on you are in echo land: one side at 66 %, the other at 100 % of a dotted eighth gives width by rhythm. See delay-times."
+   "change": "From about 60 ms on it is an echo: one side at 66 %, the other at 100 % of a dotted eighth gives width by rhythm. See delay-times."
   },
   {
    "name": "Short taps as a room",
@@ -473,7 +481,7 @@
  ],
  "notes": [
   "Myth: with the right time a delay between left and right is mono-safe. The first hole lies at 500 divided by the ms, further ones every 1000 divided by the ms. At 12 ms that is 42 Hz and then every 83 Hz: many narrow holes, less obvious than the few broad ones at 1 ms, but the loss is the same.",
-  "Measured on our own test music: one side of the whole piece late by 12 ms cost 3.3 to 3.8 LU in mono, and the correlation fell below -0.2. Never do it to a mix or a full group.",
+  "Measured on our own test music: one side of the whole piece late by 12 ms cost 3.3 to 3.8 LU (loudness units, 1 LU = 1 dB) in mono, and the correlation fell below -0.2. Never do it to a mix or a full group.",
   "Myth: this is double tracking. Two takes differ in pitch, time and tone from note to note, a copy differs by one fixed number. Compare with a recording of real guitars and it shows at once.",
   "In samples: 20 are too few to change more than tone (0.4 ms), 300 are 6 to 7 ms, 2000 are plainly heard as late (over 40 ms). Read the ms, not the samples, because samples depend on the rate.",
   "A thin lead made from one wave with much movement gets broad and fat this way. If it carries the tune, keep a dry lane in the middle.",

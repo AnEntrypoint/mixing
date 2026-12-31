@@ -12,7 +12,7 @@
   "Say in one word what is wrong: boomy, boxy, nasal, harsh, hissing, dull. Look the word up in the first chart and put a bell (a rounded lift or cut) there, Q about 2 (Q is the narrowness: 1 is wide, 8 is a slit).",
   "Lift the bell by 6 dB, sweep slowly across the band at low volume and note where the fault becomes strongest. Then turn the lift into a cut of 2 to 4 dB. Check with the bypass button at equal loudness.",
   "Give each part one place where it may be strongest, a zone about an octave wide, and trim others there. A family helps: pads high and wide, squelching lines in the upper middle, gritty deep sounds in the low middle.",
-  "Watch the sum. In the two ranges where most parts pile up, 200 to 800 Hz and 2 to 6 kHz, ask for each part whether it has to be there. Lower the ones that do not.",
+  "Watch the sum. In the two ranges where most parts pile up, 150 to 800 Hz and 2 to 6 kHz, ask for each part whether it has to be there. Lower the ones that do not.",
   "Leave the very top to percussion and breath. If everything reaches above 10 kHz, nothing sparkles: put a gentle low-pass at 8 to 12 kHz on pads, bass and dull keys."
  ],
  "charts": [
@@ -51,11 +51,18 @@
      "note": "warm in one part, boomy in five"
     },
     {
-     "name": "Mud, box",
-     "from": 200,
-     "to": 500,
-     "core": [250, 400],
-     "note": "cardboard, closed rooms, crowded low chords"
+     "name": "Mud",
+     "from": 150,
+     "to": 450,
+     "core": [200, 350],
+     "note": "a veil over the bass, crowded low chords, several parts at once"
+    },
+    {
+     "name": "Box",
+     "from": 250,
+     "to": 700,
+     "core": [350, 550],
+     "note": "cardboard, closed rooms, drum shells"
     },
     {
      "name": "Body, honk",
@@ -215,7 +222,7 @@
     ],
     [
      "Electronic kick",
-     "45 to 60 Hz, thump to 120",
+     "45 to 60 Hz, thump to 120. Drum and bass 80 to 110, trap to 150",
      "150 to 350 Hz",
      "click 2 to 6 kHz",
      "rarely needed above 10 kHz"
@@ -268,7 +275,7 @@
    "kind": "eq",
    "name": "The two shallow dips of a finished dance track",
    "basis": "estimate",
-   "text": "Drawn against a straight falling line, not against flat. That the dips lie at about 200 to 800 Hz and 2 to 6 kHz is taught; the depths are ours. It is a picture of what well sorted parts add up to, not a curve to put on the mix.",
+   "text": "Drawn against a straight falling line, not against flat. That the dips lie just above the bass, mostly at 200 to 300 Hz, and somewhere within 2 to 6 kHz is taught; the depths are ours. It is a picture of what well sorted parts add up to, not a curve to put on the mix.",
    "curves": [
     {
      "name": "Tendency",
@@ -281,9 +288,9 @@
       },
       {
        "shape": "bell",
-       "hz": 400,
+       "hz": 280,
        "db": -2,
-       "q": 0.7
+       "q": 0.8
       },
       {
        "shape": "bell",
@@ -329,29 +336,29 @@
   },
   {
    "name": "Dip of the whole mix, low middle",
-   "sweet": "200 to 800 Hz, shallow",
-   "range": "0 to 4 dB under the straight line",
-   "below": "muddy, kick and bass have no room",
-   "above": "hollow, no body on small speakers",
+   "sweet": "200 to 300 Hz, 1 to 3 dB under the straight line",
+   "range": "150 to 800 Hz, 0 to 4 dB deep",
+   "below": "without a dip: muddy, kick and bass have no room",
+   "above": "too deep or too wide: hollow, no body on small speakers",
    "moves": "a style habit of dance music. Rock, folk and jazz keep more here",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Dip of the whole mix, upper middle",
-   "sweet": "2 to 6 kHz, shallow",
-   "range": "0 to 4 dB under the straight line",
-   "below": "tires and hurts when loud",
-   "above": "voices and snares lose their words and crack",
+   "sweet": "about 3 kHz, within 2 to 6 kHz, 1 to 2 dB under the straight line",
+   "range": "0 to 4 dB deep",
+   "below": "without a dip: tires and hurts when loud",
+   "above": "too deep: voices and snares lose their words and crack",
    "moves": "deeper for loud play in clubs",
    "basis": "once"
   },
   {
    "name": "Search range for mud and box",
-   "sweet": "150 to 400 Hz",
-   "range": "100 to 600 Hz",
+   "sweet": "250 to 450 Hz",
+   "range": "150 to 700 Hz",
    "below": "you are in the boom",
    "above": "you are in the honk",
-   "moves": "lower for big drums, higher for small guitars",
+   "moves": "low for mud and big drums, high for box and small guitars",
    "basis": "several"
   },
   {
@@ -391,22 +398,22 @@
    "basis": "once"
   },
   {
-   "name": "Weight of a dance kick and sub",
-   "sweet": "45 to 60 Hz",
-   "range": "35 to 80 Hz",
+   "name": "Weight of an electronic kick",
+   "sweet": "45 to 60 Hz in house, techno and trance",
+   "range": "35 to 110 Hz, to 150 Hz in trap",
    "below": "most systems do not play it",
-   "above": "small and boxy",
-   "moves": "key of the piece: F1 is 43.7, G1 49, A1 55 Hz",
+   "above": "small and boxy, unless a separate sub plays below it",
+   "moves": "80 to 110 Hz in drum and bass and dubstep, 80 to 150 in trap, where the sub bass owns the range below. Key: F1 is 43.7, G1 49, A1 55 Hz",
    "basis": "estimate"
   },
   {
    "name": "Slope of the whole mix on an analyser",
-   "sweet": "-4.5 dB per octave from 100 Hz to 10 kHz",
+   "sweet": "-5 dB per octave from 100 Hz to 4 kHz",
    "range": "-6 to -3 dB per octave",
-   "below": "bright, thin, tiring",
-   "above": "dull, muffled",
-   "moves": "brighter in pop and rock, darker in jazz and dub",
-   "basis": "estimate"
+   "below": "dull, muffled",
+   "above": "bright, thin, tiring",
+   "moves": "electronic music and pop brighter, jazz, folk and dub darker. To 10 kHz -4.5 is a good round figure for the tilt of the analyser",
+   "basis": "published"
   }
  ],
  "right": [
@@ -423,7 +430,7 @@
   },
   {
    "hear": "muddy though each part is fine",
-   "cause": "five parts with some warmth each at 150 to 400 Hz",
+   "cause": "five parts with some warmth each at 150 to 450 Hz",
    "fix": "leave it in one or two, take 2 to 4 dB from the rest, see mud-and-boxiness"
   },
   {
@@ -509,6 +516,11 @@
   {
    "name": "The Singing Formant, Georgia State University, undated",
    "url": "https://hyperphysics.gsu.edu/hbase/Music/singfor.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Spectral Characteristics of Popular Commercial Recordings 1950 to 2010, AES convention paper, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
    "read": "31 Dec 2026"
   }
  ],

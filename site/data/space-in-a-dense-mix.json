@@ -9,9 +9,9 @@
   "Mute all reverbs and delays. Play the fullest section and note which parts really feel stuck on the speaker. Only those get space at first.",
   "Give every part one of three places: front (dry or a slap), middle, back. Three planes are about what a dense mix can hold. Kick, bass, lead and snare front, most of the rest middle, pads and effects back.",
   "Build two shared returns instead of one per track: a short bright room or plate of 0.4 to 1 s for drums and middle parts, a longer darker one of 1.5 to 2.5 s for the back and the lead. Add one synced echo. That is enough for most mixes.",
-  "Cut every return: low cut 300 to 600 Hz, high cut 5 to 8 kHz. If a return still clouds the voice, take 2 to 4 dB out around 1 to 3 kHz (reverb-eq-and-ducking).",
+  "Cut every return: low cut 250 to 400 Hz, up to 600 Hz for guitars and keys in dense pop, high cut 5 to 8 kHz. If a return still clouds the voice, take 2 to 4 dB out around 1 to 3 kHz (reverb-eq-and-ducking).",
   "Set the sends in steps of 2 to 3 dB. Smaller steps are not heard at medium amounts. Keep at least 6 dB between the wet-to-dry ratios of neighbouring planes.",
-  "Fit the decay to the gaps. The tail should fall by 20 dB before the same part plays again: decay time at most three times the gap. Listen for the moment of silence between hits, it has to be there.",
+  "Fit the decay to the gaps. The tail should fall by 20 dB before the same part plays again: decay time at most three times the gap, and that only on a very low or ducked return, shorter when it is loud. Listen for the moment of silence between hits, it has to be there.",
   "Duck the returns by 3 to 6 dB with the kick or the lead, whichever they get in the way of. The space then shows in the gaps.",
   "Measure. Solo all returns together in the fullest section, read the loudness, subtract the reading of the whole mix. Aim at -14 LU or less, and don't go past -9.",
   "Automate. Take the sends down 2 to 4 dB when parts enter, up when they leave. The end of a phrase or section is where the big space belongs (throws-and-tails)."
@@ -114,7 +114,7 @@
    "kind": "table",
    "name": "Longest decay that still leaves a gap",
    "basis": "worked",
-   "text": "For a drop of 20 dB before the next hit: decay = 3 x gap. Shorter is always allowed. A part on running sixteenths can take almost no reverb, a snare on 2 and 4 plenty.",
+   "text": "For a drop of 20 dB before the next hit: decay = 3 x gap. These are limits, not aims, and they hold only for a return that is very low (20 dB or more under the hit) or ducked by 3 to 6 dB. The 2.1 s for a snare at 174 beats a minute is such a case. Otherwise a snare in fast, full music gets 0.5 to 0.9 s, and any loud return 1.5 to 2 times the gap at most (pre-delay-and-decay). A part on running sixteenths can take almost no reverb.",
    "head": [
     "Tempo",
     "Snare every 2 beats",
@@ -193,7 +193,7 @@
      "bands": [
       {
        "shape": "high-pass",
-       "hz": 450,
+       "hz": 400,
        "slope": 12
       },
       {
@@ -260,11 +260,11 @@
   },
   {
    "name": "Low cut on returns",
-   "sweet": "300 to 600 Hz",
-   "range": "150 Hz to 1 kHz",
+   "sweet": "250 to 400 Hz",
+   "range": "150 to 600 Hz",
    "below": "grey low mids",
    "above": "tail without connection to the sound",
-   "moves": "lower for a voice alone, higher for many parts",
+   "moves": "200 Hz for a voice alone, up to 600 Hz for guitars and keys in dense pop",
    "basis": "estimate"
   },
   {
@@ -331,7 +331,7 @@
   {
    "hear": "the same echo everywhere",
    "cause": "one tempo delay on many tracks",
-   "fix": "one part keeps it, the others get a room, written repeats or nothing"
+   "fix": "one part keeps it, the others get a room, written repeats or nothing. Then atmospheres and small sounds have a place again"
   },
   {
    "hear": "the space collapses in mono",
@@ -345,8 +345,16 @@
    "change": "A huge reverb cut after 150 to 300 ms: size with no tail. Best for stabs and snares in full drops (gated-and-reverse-reverb)."
   },
   {
+   "name": "Large room, short tail",
+   "change": "Don't shrink the room to win space. Leave size and decay large and let the level of the dry part pull the wet share down 6 to 10 dB soon after each hit. The size is still heard, the tail no longer fills the gap. For plucks and stabs over kick and bass, see reverb-eq-and-ducking."
+  },
+  {
    "name": "Echo only",
    "change": "No reverb at all on leads, one or two dark repeats. The clearest way in fast, full music (delay-as-space)."
+  },
+  {
+   "name": "Single hits only",
+   "change": "The part stays dry and the send opens for one hit every few bars. The echo becomes an event and the mix stays clear (throws-and-tails)."
   },
   {
    "name": "Early reflections only",
@@ -374,6 +382,7 @@
   "Listeners notice a change of about 2 to 3 dB in wet against dry around equal levels, and need 6 to 8 dB when a sound is already very dry or very wet.",
   "Myth: a dense mix needs more reverb to glue it. Glue comes from parts that share the same short space and from balance. More reverb takes the edges off, which sounds like glue for a minute.",
   "When notes drop out by chance or by arrangement, use the freed gaps: raise echo and reverb there, then cut the lows again at the end of the chain.",
+  "Print loops and groups dry. Room printed into each layer adds up with every layer and cannot be taken away. On percussion groups get character from drive or compression, and place the finished loop near or far in the mix.",
   "Heavy effects suit a pluck when only kick, bass and percussion play beside it. Add parts, and take the wet level down.",
   "Orchestral and acoustic music is the exception: all players share one room with a long decay, and depth comes from different distances in that room, not from different rooms (orchestral-and-score).",
   "Headphones show small amounts of reverb more clearly than speakers in a room. Set the amount on speakers, or allow 1 to 2 dB more on headphones."

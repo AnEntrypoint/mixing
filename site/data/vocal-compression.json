@@ -12,8 +12,8 @@
   "Attack: turn it down towards 0.5 ms and listen to t, k and p. They get blunt and the voice steps back. Turn it up until the words have their edge again, mostly at 5 to 15 ms. If the edge clicks or jumps, go lower.",
   "Release: too short and you hear flutter and hiss between syllables, too long and the word after a loud one is too quiet. Set it so that the meter comes back to near 0 in the gaps between lines, and moves with the words. 50 to 150 ms for fast text, 200 to 350 ms or automatic for long notes.",
   "Bring the output up until it is as loud as in bypass, and switch. The voice should be easier to follow and still breathe. If it only got duller and smaller, less.",
-  "Need more than 6 dB? Add a second one instead of turning the first further. Slow and gentle for the phrases (2:1, attack 20 to 60 ms, release 300 ms and more), fast and firm for single words (4:1 or more, attack 1 to 5 ms, release 50 to 100 ms), each 2 to 4 dB. Try both orders (serial-compression).",
-  "Still thin at soft word ends? Add a parallel copy: high ratio, low threshold, 20 dB of reduction, quick times, 15 to 20 dB below the lead. De-ess that copy harder than you would the lead (parallel-compression).",
+  "Need more than 6 dB? Add a second one instead of turning the first further. Slow and gentle for the phrases (2:1 to 3:1, attack 10 to 60 ms, release 300 ms and more or automatic), fast and firm for single words (4:1 or more, attack 1 to 5 ms, release 50 to 100 ms), each 2 to 4 dB. Try both orders (serial-compression).",
+  "Still thin at soft word ends? Add a parallel copy (the same voice on a second channel, crushed and mixed in low): ratio 10:1, threshold down until it takes 20 dB off loud words, attack 1 to 3 ms, release 60 ms. Raise it until soft endings stay audible: on loud words it then lies 15 to 20 dB below the lead. De-ess that copy harder than you would the lead (parallel-compression).",
   "Listen to what came up: breaths, room, esses. Turn breaths down by 3 to 7 dB on the clip, put a de-esser behind the compressor.",
   "Play the song and ride what is left by hand, behind the compressor. Three rides of 1 dB beat 3 dB more compression."
  ],
@@ -22,7 +22,7 @@
    "kind": "level",
    "name": "Three ways to hold a voice",
    "basis": "worked",
-   "text": "Input against output. The gentle one leans on everything above -24 dB, the firm one takes shouts, the parallel one leaves loud words alone and lifts the softest syllables, under -40 dB, by up to 4 dB. Thresholds are for a voice with loud words near -8 dB: move them with the level of your take.",
+   "text": "Input against output. The gentle one leans on everything above -24 dB, the firm one takes shouts, the parallel one leaves loud words nearly alone (+0.8 dB) and lifts all that lies under -30 dB by 6 dB. On a loud word at -8 dB its copy is held down by 20 dB and lies 20 dB under the dry voice. Thresholds are for a voice with loud words near -8 dB: move them with the level of your take.",
    "lines": [
     {
      "name": "Gentle, whole phrases",
@@ -39,12 +39,12 @@
      "knee": 6
     },
     {
-     "name": "Parallel copy, 10:1 from -40 dB",
+     "name": "Parallel copy, 10:1 from -30 dB",
      "kind": "parallel",
-     "threshold": -40,
+     "threshold": -30,
      "ratio": 10,
      "knee": 6,
-     "blend": -5
+     "blend": 0
     }
    ]
   },
@@ -493,7 +493,7 @@
     },
     {
      "name": "Slow compressor",
-     "set": "3:1, attack 10 ms or optical type, release automatic, 2 to 4 dB",
+     "set": "2:1 to 3:1, attack 10 ms or optical type, release automatic, 2 to 4 dB",
      "why": "one distance for all lines"
     },
     {
@@ -551,7 +551,7 @@
     [
      "Rap",
      "5 to 10 dB",
-     "2:1, percussive delivery 4:1",
+     "1.5:1 to 2:1, percussive delivery 4:1",
      "about a 32nd note, 60 to 110 ms"
     ],
     [
@@ -632,7 +632,7 @@
    "sweet": "6 to 10 dB",
    "range": "0 to 20 dB",
    "below": "you hear the moment it grabs",
-   "above": "works on all words, never lets go",
+   "above": "it leans on every word and never lets go",
    "moves": "hard for rock as a sound",
    "basis": "estimate"
   },
@@ -694,7 +694,7 @@
   },
   {
    "hear": "crackle or roughness on low notes",
-   "cause": "attack and release under about 10 and 40 ms follow the single waves",
+   "cause": "a very short attack together with a release under about 40 ms follows the single waves (one wave at 100 Hz lasts 10 ms)",
    "fix": "lengthen both, or switch the detector to average"
   },
   {
@@ -720,7 +720,7 @@
   },
   {
    "name": "Fast type and optical type in a row",
-   "change": "A transistor type with attack under 1 ms takes single peaks, an optical type with about 10 ms and a release that starts quickly and ends slowly holds the line. The optical one is uneven by nature, some peaks pass: that is part of its charm on a single voice."
+   "change": "A transistor type with attack under 1 ms takes single peaks. An optical type (a lamp and a light sensor set the gain) with about 10 ms and a release that starts quickly and ends slowly holds the line. The optical one is uneven by nature, some peaks pass: that is part of its charm on a single voice."
   },
   {
    "name": "Slow first",
@@ -736,7 +736,7 @@
   },
   {
    "name": "Voice through group and mix",
-   "change": "Leave 1 to 2 dB for the group of all voices and 1 dB for the mix bus. The singer and the band then share one movement."
+   "change": "Leave 1 to 2 dB for the group of all voices and 1 dB for the mix bus (the channel all parts run through). The singer and the band then share one movement."
   },
   {
    "name": "Crushed on purpose",

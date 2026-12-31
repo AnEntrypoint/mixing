@@ -6,14 +6,14 @@
  "choose": "Go immersive when a service, label, film or game asks for it, or when the music has many layers that a stereo picture cannot hold. You need the multitracks or stems made from them. Finish the stereo mix first: it is what most people hear, and the balance carries over. For sound around the head in a stereo song use binaural placement or slow movement on a few parts, not on the whole mix. If only width is missing, stereo-width is enough.",
  "why": "With two speakers everything is placed on a line. More speakers put real sources at the sides, behind and above, so parts mask each other less and need less EQ and compression. Object formats store a sound with its coordinates, and the player at home works out which speaker plays it. On headphones a renderer imitates what head and ears do: a sound from the side reaches the far ear up to 0.66 ms later, quieter and duller, and the outer ear colours it by height. The imitation uses an average head, so it fits some people well and others badly. That is why the tone changes and why front and back are easily confused.",
  "steps": [
-  "Print stems from the finished stereo mix or open its session: drums, bass, lead voice, backing voices, guitars, keys, pads, effects, each with its own processing, starting at the same sample. Take the mix bus processing off. Do not split a finished stereo file, services refuse that.",
-  "Set the session to 48 kHz (or 96), 24 bit, and choose the monitoring: speakers in 7.1.4 (seven around, one low effect channel, four above) or headphones with a binaural renderer.",
+  "Print stems (one audio file for each group) from the finished stereo mix or open its session: drums, bass, lead voice, backing voices, guitars, keys, pads, effects, each with its own processing, starting at the same sample. Take the mix bus processing off. Do not split a finished stereo file, services refuse that.",
+  "Set the session to 48 kHz (or 96), 24 bit, and choose the monitoring: speakers in 7.1.4 (seven around, one low effect channel, four above) or headphones with a binaural renderer (software that turns the layout into two headphone channels).",
   "Build the front first. Lead voice, kick, snare, bass, hook: in the front left, centre and right, at the balance of the stereo mix. The song must work with these alone.",
   "Bass and kick go into the front speakers at full range. Send at most a copy to the low effect channel, low-passed at 120 Hz, 6 to 10 dB lower. Muting that channel may not hurt the song.",
   "Open to the sides and back: backing voices, doubles, pads, percussion answers, reverb. Above: air, high pads, room, single effects. Put still parts on a speaker position, not half way between two that are far apart.",
   "Decide bed or object. Bed (fixed channels): groups that need one compressor, rooms, drums. Object (a mono sound with coordinates): what moves, or must sit at an exact point. Move little: one or two slow paths at a time.",
   "Give each bed channel and object its headphone distance: off or near for lead, kick and bass, middle for backing voices, far for pads, rears and tops. Listen on headphones after each change, since it alters tone.",
-  "Measure. Integrated loudness at most -18 LKFS, true peak at most -1 dBTP. If it is too loud, turn everything down. Do not press objects with limiters.",
+  "Measure. Integrated loudness at most -18 LKFS (the same unit as LUFS, measured over the whole song and all channels), true peak at most -1 dBTP. If it is too loud, turn everything down. Do not press objects with limiters.",
   "Check the folds: 5.1, stereo, mono and both kinds of headphone rendering. Parts from behind and above may sink: raise them 1 to 2 dB or bring them forward.",
   "Play it beside the stereo version at equal loudness. The hook, the words and the drums must be as strong. Export with exactly the same length as the stereo file."
  ],
@@ -194,7 +194,7 @@
    "kind": "table",
    "name": "Headphone distance for each part",
    "basis": "estimate",
-   "text": "Every bed channel and object carries one of four settings. It cannot be automated: for a change use a second object. Lead, kick, bass, backing voices and pads as taught, the other rows are ours.",
+   "text": "Every bed channel and object carries one of four settings. It cannot be automated: for a change use a second object. The choices for lead, kick, bass, backing voices and pads are common practice, the other rows are ours.",
    "head": [
     "Part",
     "Setting",
@@ -251,7 +251,7 @@
     },
     {
      "name": "Middle band",
-     "set": "250 Hz to 4 kHz: slow auto-pan, 0.05 to 0.15 Hz, middle taken out of the moving part, 30 % mix",
+     "set": "250 Hz to 4 kHz: slow auto-pan, 0.04 to 0.1 Hz (10 to 25 s a turn), middle taken out of the moving part, 30 % mix",
      "why": "the edges travel, hits and lead stand"
     },
     {
@@ -315,7 +315,7 @@
    "range": "5.1.4 to 9.1.6, headphones for a start",
    "below": "no proof of height and rear",
    "above": "more speakers, same rules",
-   "moves": "often quoted, not confirmed by us: at least 50 cubic metres of room, tops from 2.4 m up",
+   "moves": "figures often quoted without a primary text: at least 50 cubic metres of room, tops from 2.4 m up",
    "basis": "once"
   },
   {
@@ -502,16 +502,6 @@
   {
    "name": "Advanced tips and tricks for mixing Dolby Atmos music, 7 July 2021",
    "url": "https://www.avid.com/resource-center/advanced-tips-and-tricks-for-mixing-dolby-atmos-music",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Best practices for Dolby Atmos mixing, 8 January 2026",
-   "url": "https://vintageking.com/blog/best-practices-dolby-atmos-mixing/",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Setting up an Atmos mixing room",
-   "url": "https://www.soundonsound.com/techniques/setting-atmos-mixing-room",
    "read": "31 Dec 2026"
   },
   {

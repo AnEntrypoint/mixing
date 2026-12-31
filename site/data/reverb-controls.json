@@ -417,6 +417,11 @@
      "plate or hall"
     ],
     [
+     "Toms",
+     "0.7 to 1.2 s",
+     "plate or room"
+    ],
+    [
      "Drum kit as a whole",
      "0.5 to 1.2 s",
      "room"
@@ -616,7 +621,7 @@
   },
   {
    "name": "From an echo to a room",
-   "change": "Start from one plain delay. Shift its repeats off the even grid, then smear each one with diffusion, then add slow modulation. You hear at each step what makes a room out of an echo, and the states in between are useful effects. Clear the buffer after each change."
+   "change": "Build the room from delays and you hear what each knob stands for. One delay, fully wet, no feedback: that is the pre-delay. Behind it 4 to 8 short delays of 5 to 40 ms, no two alike, each moving a little: early reflections and diffusion. Then a delay with feedback: the tail. Longer times in the stack and more feedback: size. A smoothing filter in the chain takes off the roughness. The states in between, an echo that dissolves into a cloud, are useful effects. Clear the buffer after each change."
   },
   {
    "name": "Tune on everything, then split",
@@ -633,19 +638,25 @@
   {
    "name": "Shape instead of decay",
    "change": "Shape at zero starts at once and falls, like a plate. At a quarter to a half the level holds before it falls, which feels like the back wall of a hall. Near the top it swells, an effect."
+  },
+  {
+   "name": "All wet, with the attack put back",
+   "change": "For a hit that should be nothing but space and still have a start. Leave the reverb at 100 % wet and draw a volume shape behind it: full level for the first 20 to 50 ms, then 4 to 8 dB lower for the rest. Lowering the wet share instead would bring the dry sound back. The reverse, a slow attack of 100 to 300 ms behind a very large hall, turns a short high pluck into a pad. At 100 % wet take the output down first: presets are levelled for a partial mix and can be much louder alone."
   }
  ],
  "notes": [
-  "Decay and loudness trade places. A 2 s tail that starts about 15 dB lower is gone under a mix at the same moment as a 1 s tail, see pre-delay-and-decay.",
+  "Two mix controls can work against each other. When filters, drive or a widener follow the reverb, set the reverb itself to 100 % and balance only with the mix of the whole chain or with the send. At a partial mix every later effect hits the dry sound too. Check this first when a preset sounds dull or washed out.",
+  "Decay and loudness trade places. A 2 s tail that starts 12 to 15 dB lower is gone under a mix at the same moment as a 1 s tail, see pre-delay-and-decay.",
   "Presets called hall often stand at 2.5 to 3.5 s. That is a film space. Real halls rarely pass 4 s, and 2 s is mostly long enough in a mix.",
   "Large rooms used for famous drum sounds had 0.4 to 1.2 s, the room for film orchestras about 2.4 s. \"Big\" on drums is a matter of level and compression, not of length.",
-  "Clubs that musicians rate best have about 0.6 s at 1000 cubic metres and 1.2 s near 6000. Bad ones ring in the lows. A mix with long low tails gets worse there.",
+  "Clubs that musicians rate best have about 0.6 s at 1000 cubic metres and 1.2 s near 6000. Bad ones ring in the lows. A mix with long low tails gets worse there. Outdoors nothing bounces back, so a mix with no space of its own sounds bare. For both: short tails in the lows, enough room in the mids.",
   "On older style digital units size, decay and spread are linked. Set size first, then correct the other two.",
   "The stereo width of a tail comes from different delay times left and right. That is why it is wide, and why part of it is lost in mono.",
   "Fast breaks at 166 BPM were built with 0.87 s at 11 % on the snare and 0.6 s at 24 % on the hats. At 174 BPM a beat is 345 ms, so an audible tail longer than two beats runs into the next snare.",
   "Percussion in synth music of the 1980s kind takes about 1 s or less, the synths more.",
   "A small amount of a big reverb gives a dry drum its place. The same reverb at a high level is a sound of its own. Both are right, in between is mostly mud.",
-  "Myth: longer means bigger. A room feels big through pre-delay, size and late energy. Decay only decides how long it stays in the way."
+  "Myth: longer means bigger. A room feels big through pre-delay, size and late energy. Decay only decides how long it stays in the way.",
+  "Feedback from the output of a reverb back to its input gives a ringing tone and can grow without end when decay and size are large. Let the level of the played note open it (an envelope follower), so the ring comes with the hit and dies with it, and put a limiter behind it."
  ],
  "refs": [
   {

@@ -139,7 +139,7 @@
     },
     {
      "name": "Safety limiter on the listening path",
-     "set": "-1 dBFS, normally idle",
+     "set": "-3 dBFS peak, normally idle",
      "why": "large boosts can't hurt"
     }
    ]

@@ -11,10 +11,10 @@
   "Bass: one root, short notes in sixteenths, fixed start phase, each silent before the next. Peak 1 to 2 dB under the kick. Silent for one sixteenth (100 ms) at each kick by a drawn shape. This pair stays unchanged, so spend the time here: everything above it will be uncertain.",
   "Print the textures (record them as audio). Ones driven by chance never play the same twice, and a mix needs something that stands still. Then cut the best bars and set each piece with clip gain so that loud jumps are gone. A limiter that catches 3 to 6 dB of the worst jumps does the rest.",
   "Low cut on every texture: 225 to 250 Hz, 24 dB an octave, resonance off. Croaks and growls made from very low notes put energy into the sub that small speakers hide. After it, mute and open the texture group: the bass must not get smaller.",
-  "Take the needles out. A band-pass that sweeps (it lets only one narrow zone through) sounds focused and pushes sharp highs. Behind it use a high shelf of -4 to -8 dB from 7 kHz, and a moving band at 2 to 5 kHz that reacts only to peaks, 3 to 6 dB (dynamic-eq).",
+  "Take the needles out. A band-pass that sweeps (it lets only one narrow zone through) sounds focused and pushes sharp highs. Behind it use a high shelf of -8 to -4 dB from 7 kHz, and a moving band at 2 to 5 kHz that reacts only to peaks, 3 to 6 dB (dynamic-eq).",
   "Stage them. One texture leads: middle or slightly aside, dry, 5 dB under the kick. One answers: 9 dB under, aside, more room. All others go to the back: -14 dB or lower, darker, wide. When the next one takes over, swap the places by 4 to 6 dB within a bar.",
   "Odd single sounds go into holes. Place each somewhere else, 40 to 80 % out, with one or two echoes at a dotted eighth. If a shot masks the snare or the first bass note, move it by a sixteenth before you touch its level.",
-  "Space: one short dark room (0.4 to 0.6 s) near, one long dark hall (3 to 5 s) far. Both low cut 300 to 400 Hz, high cut 4 to 5 kHz. Duck the hall, the atmosphere and the texture group from the kick: hall 6 dB, textures 3 dB, back after a sixth of the beat (67 ms).",
+  "Space: one short dark room (0.4 to 0.6 s) near, one long dark hall (3 to 5 s) far. Both low cut 300 to 400 Hz, high cut 4 to 5 kHz. Duck the hall, the atmosphere and the texture group (turn them down for a moment at each kick): hall 6 dB, textures 3 dB, back after a sixth of the beat (67 ms).",
   "Listen for five minutes without stopping. This style tires by its middle range. If you want to turn it down, find the texture that does it and lower it at 2 to 5 kHz. Then check in mono, since wide textures can vanish there."
  ],
  "charts": [
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance while one texture leads",
    "basis": "estimate",
-   "text": "Peak of each part alone, the kick as measure. The order of the lower half changes with each scene, the first two rows never. Numbers are ours.",
+   "text": "Peak of each part alone, the kick as measure. The order of the lower half changes with each scene, the first two rows never. Numbers are ours. dBFS counts down from full scale, LU are the dB of a loudness meter, a slow meter shows the average (RMS) and not the peak.",
    "unit": "dB peak, kick = 0",
    "rows": [
     {
@@ -43,7 +43,7 @@
     {
      "name": "Snare or clap",
      "db": -7,
-     "note": "short, dark, low cut 200 Hz"
+     "note": "short, dark, low cut 250 Hz"
     },
     {
      "name": "Croaks, odd shots",
@@ -212,7 +212,7 @@
     },
     {
      "name": "EQ",
-     "set": "shelf -4 to -8 dB from 7 kHz, moving band 2 to 5 kHz up to 6 dB",
+     "set": "shelf -8 to -4 dB from 7 kHz, moving band 2 to 5 kHz up to 6 dB",
      "why": "focus without needles"
     },
     {
@@ -424,10 +424,10 @@
   },
   {
    "name": "Top behind a band-pass sweep",
-   "sweet": "shelf -4 to -8 dB from 7 kHz",
-   "range": "0 to -15 dB",
-   "below": "needles at each turn of the filter",
-   "above": "dull, no focus",
+   "sweet": "shelf -8 to -4 dB from 7 kHz",
+   "range": "-15 to 0 dB",
+   "below": "dull, no focus",
+   "above": "needles at each turn of the filter",
    "moves": "that it should be firm is taught, the figure is ours",
    "basis": "estimate"
   },
@@ -488,12 +488,21 @@
    "name": "Echo on odd shots",
    "sweet": "dotted eighth, 300 ms, 1 to 3 repeats",
    "range": "sixteenth (100 ms) to dotted quarter (600 ms)",
-   "below": "sounds like a flam",
+   "below": "blurs into one doubled hit",
    "above": "fills the next hole",
    "basis": "estimate"
   },
   {
-   "name": "Peak over loudness of the mix, before any limiter, full part",
+   "name": "All returns against the whole mix",
+   "sweet": "-15 to -12 LU",
+   "range": "-20 to -9 LU",
+   "below": "a dry strip, right for hard night styles",
+   "above": "fog, the leading texture loses its place",
+   "moves": "wetter in breaks and in slow, organic kinds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak (dBFS) minus loudness (LUFS, 3 s) of the mix, no limiter, full part",
    "sweet": "10 to 12 dB",
    "range": "8 to 14 dB",
    "below": "dense beyond repair",
@@ -591,9 +600,9 @@
   "The kick's shape decides how early the bass may return. A short stab of tail lets it back after 80 to 100 ms, a longer one after 110 to 130.",
   "Random panning per note fills the picture for free. Keep it within 40 % each way on the leading sound, or it has no place.",
   "Clip shots and wood hits by 4 to 8 dB. They differ so much in level that clipping glues them.",
-  "Noise from old recordings adds up in ten layers. Cut below 400 Hz and above 10 kHz on nature sounds and gate the rest.",
+  "The noise of ten recorded layers adds up. Cut below 400 Hz and above 10 kHz on nature sounds and gate the rest.",
   "References differ widely in tone here. Compare the low end and the 2 to 5 kHz zone with two or three finished tracks, not the whole curve.",
-  "Left for mastering: loudness, 1 to 3 dB of limiting, a wide move of 1 dB at 3 kHz if it still tires. A needle in one texture can't be removed there without dulling the snare."
+  "Left for mastering: loudness, the last 3 to 5 dB off the peaks by clipper and limiter together, a wide move of 1 dB at 3 kHz if it still tires. A needle in one texture can't be removed there without dulling the snare."
  ],
  "related": [
   "dynamic-eq",

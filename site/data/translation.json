@@ -69,39 +69,39 @@
   {
    "kind": "levels",
    "name": "What softer playback takes away",
-   "basis": "published",
-   "text": "Loudness lost against 1 kHz when a mix balanced at about 80 dB is played at about 60. Worked from the published curves of equal loudness. A bass set right at one level isn't right at all levels, so choose one and stay.",
-   "unit": "dB of loudness against 1 kHz",
+   "basis": "worked",
+   "text": "When a mix balanced at about 80 dB is played at about 60, the lows lose more loudness than the middle. The bars show the boost each frequency would need to keep its place against 1 kHz, calculated from the standard for equal loudness. A bass set right at one level is not right at all levels, so choose one and stay.",
+   "unit": "dB of boost needed",
    "rows": [
+    {
+     "name": "20 Hz",
+     "db": 10.5,
+     "note": "nothing left to hear"
+    },
+    {
+     "name": "40 Hz",
+     "db": 8.8,
+     "note": "low sub"
+    },
+    {
+     "name": "50 Hz",
+     "db": 8.2,
+     "note": "sub of most dance music"
+    },
+    {
+     "name": "63 Hz",
+     "db": 7.6,
+     "note": "weight"
+    },
+    {
+     "name": "100 Hz",
+     "db": 6.2,
+     "note": "body of kick and bass"
+    },
     {
      "name": "1 kHz",
      "db": 0,
      "note": "the measure"
-    },
-    {
-     "name": "100 Hz",
-     "db": -6,
-     "note": "body of kick and bass"
-    },
-    {
-     "name": "63 Hz",
-     "db": -7.5,
-     "note": "weight"
-    },
-    {
-     "name": "50 Hz",
-     "db": -8,
-     "note": "sub of most dance music"
-    },
-    {
-     "name": "40 Hz",
-     "db": -9,
-     "note": "low sub"
-    },
-    {
-     "name": "20 Hz",
-     "db": -10.5,
-     "note": "nothing left to hear"
     }
    ]
   },
@@ -222,7 +222,7 @@
   {
    "name": "Quiet check",
    "sweet": "50 to 60 dB",
-   "range": "45 to 65 dB",
+   "range": "40 to 65 dB",
    "below": "room noise wins",
    "above": "no news",
    "moves": "voice and snare must stay clear",
@@ -302,6 +302,11 @@
    "hear": "after ten corrections the mix has lost its character",
    "cause": "you mixed for every place in turn",
    "fix": "back to the version before, only complaints from two or more places"
+  },
+  {
+   "hear": "on a big system the kick loses weight on some bass notes only",
+   "cause": "kick and bass were lined up on the root note; on other notes the bass meets the ringing kick tail at another pitch and cancels part of it. Small speakers and headphones hide this",
+   "fix": "play every bass note of the song against the kick on an oscilloscope, shorten the kick tail or line up again for that section (kick-and-bass-phase)"
   }
  ],
  "variants": [
@@ -311,11 +316,11 @@
   },
   {
    "name": "Simulated places",
-   "change": "Programs that imitate cars, phones and clubs on headphones. Good for a hint, not for a verdict. A real phone is quicker."
+   "change": "Programs that imitate cars, phones and clubs on headphones. They copy the tone, not the room or the distortion. Good for a hint, not for a verdict. A real phone is quicker."
   },
   {
    "name": "The floor as teacher",
-   "change": "Play your track between others on a real system. Every rig is tuned in its own way, so judge only against the tracks before and after it. Watch which sounds people react to. One night teaches more than weeks at home."
+   "change": "Play your track between others on a real system. Every rig is tuned in its own way, so judge only against the tracks before and after it. Watch which sounds people react to. One night teaches more than weeks at home, and it needs no finished master: play unfinished work, ask a friend who plays out, or test in a club before the doors open."
   },
   {
    "name": "Friends' systems",
@@ -327,9 +332,11 @@
   }
  ],
  "notes": [
-  "People who can't fix their room can still make mixes that travel. They need more stops, more references and more rounds.",
-  "After a room is evened out, old mixes reveal at the desk the faults you knew from the car. Give yourself some days with finished tracks before you trust the new sound.",
-  "The middle is safe because all players have it, and because the ear's balance between 500 Hz and 5 kHz changes by less than 1 dB with level.",
+  "People who can't fix their room can still make mixes that travel. They need more stops, more references and more rounds, and they learn how their tracks come out elsewhere. New furniture or a move wipes out that knowledge.",
+  "After a room is evened out, old mixes reveal at the desk the faults you knew from the car. Open a few: that is the best proof that the listening place got better. Give yourself some days with finished tracks before you trust the new sound.",
+  "The middle is safe because all players have it, and because the ear's balance from about 600 Hz to 6 kHz changes by less than 1 dB when you turn down by 20.",
+  "Indoors the walls add a tail of their own, above all in the bass. In the open air there is nearly none, so the same mix sounds drier and clearer. For both, keep the ends of kick and bass short and give the parts enough space of their own not to sound bare outside.",
+  "Money for translation goes first into the room, then into speakers, then into instruments. A laptop in a treated room comes before a rack of gear in a bare one (room-treatment).",
   "A club's own sub adds what a mix at home seems to lack. Don't push the lowest octave to feel it on small speakers.",
   "Mastering can move the whole tone by a dB or two. It can't mend a balance that is right in one room only (what-mastering-can-fix).",
   "It is a myth that a good mix sounds the same everywhere. It sounds like a finished track sounds there."

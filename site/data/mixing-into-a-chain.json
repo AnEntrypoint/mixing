@@ -3,17 +3,17 @@
  "title": "Mixing into a chain",
  "section": "bus",
  "summary": "Compressor, EQ or limiter are on the output from early on, and every fader move is made through them. What that changes, how to set it up so that it helps, and how to leave it again without the balance falling over.",
- "choose": "For loud electronic music, where the push of kick and bass into the last stage is part of the sound, and for rock and pop engineers who know their bus compressor and always use the same one. Not for beginners: a heavy chain flatters the sound and hides what is wrong in the channels. Not for recorded acoustic music, where each part should be taken as clean as it is. In between lies the best habit for most: limiter loaded but off, switched on for a minute now and then.",
+ "choose": "For loud electronic music, where the push of kick and bass into the last stage is part of the sound, and for rock and pop engineers who know their bus compressor and always use the same one. Not for beginners and not in a room you can't trust: a heavy chain flatters the sound and hides what is wrong in the channels, and what you correct through it is off once it goes. Not for recorded acoustic music, where each part should be taken as clean as it is. In between lies the best habit for most: limiter loaded but off, switched on for a minute now and then.",
  "why": "A compressor on the output answers each move. Raise the kick by 3 dB and at 2:1 it comes up by only half of that, while everything beside it goes down by the rest. You hear this at once and balance accordingly, so the finished mix fits its compressor. Added at the end the same compressor would overturn a balance that was made without it. The danger is the other side of the same coin: the balance is only right with the chain on, and loud plus dense seems better than it is.",
  "steps": [
   "Build a rough balance with an empty output, for the fullest section. Peaks at -10 to -6 dBFS.",
-  "Load the chain, light: a compressor with 2:1, 30 ms, automatic release, detector high-passed at 100 Hz. Set the threshold for 1 to 2 dB in the fullest section. No loudness gain. If it takes 5 dB, your levels are too hot: turn all channels down together, not the threshold up.",
+  "Load the chain, light: a compressor with ratio 2:1, attack 30 ms, automatic release, its detector (the part that measures the level) high-passed at 100 Hz. Set the threshold for 1 to 2 dB of gain reduction in the fullest section. No loudness gain. If it takes 5 dB, your levels are too hot: turn all channels down together, not the threshold up.",
   "Behind it a limiter, switched off, with a simple ready setting. While you write or mix, its fine controls don't matter.",
-  "Lower the output of the chain until on and off are equally loud. Put the chain's bypass where you reach it with one key.",
+  "Lower the output of the chain until on and off are equally loud, and set this again now and then while the track grows. Put the chain's bypass where you reach it with one key.",
   "Mix. When a part won't come forward although you raise it, look at the meter: the chain is pushing back. Lower the others instead, or give the part EQ or a shorter length.",
   "Every 20 to 30 minutes watch the reduction in the fullest section. It creeps up with every new part. Pull all channels down by the difference with one control in front of the bus, so that it returns to 1 to 2 dB.",
-  "Once an hour, and after each change to kick, bass or snare, switch the limiter on for a minute: 3 to 6 dB of drive, monitor down by the same. Does the kick keep its body? Does the snare still speak? Does the bass growl? Mend it in the channels, switch it off.",
-  "Once an hour bypass the whole chain at matched level. A small loss is right. If the mix collapses, a channel fault is being covered.",
+  "Once an hour, and after each change to kick, bass or snare, switch the limiter on for a minute: 3 to 6 dB of gain in front of it, monitor down by the same. This is the normal push of a finished track. The crush test at the end goes to 6 to 10 dB and looks for what breaks first (final-checks). Does the kick keep its body? Does the snare still speak? Does the bass growl? Mend it in the channels, switch it off.",
+  "Once an hour bypass the whole chain at matched level. A small loss is right: a little less roundness below, a little less held together. If the mix collapses, a channel fault is being covered.",
   "Check the step from break to full part with and without the chain. The full part is held down and the break is not, so without the chain the step is larger by the amount of reduction.",
   "At the end: limiter and clipper off for the file that goes to mastering, the light compressor stays if you mixed through it. Then listen to that file from start to end. Send a second one with everything on as a guide."
  ],
@@ -55,7 +55,7 @@
    "kind": "table",
    "name": "When to have what on",
    "basis": "estimate",
-   "text": "Working producers were asked about a limiter on the output while writing: some have it always on, some never, some only at the end, and several keep it loaded and switch it on for a check. The recommendations are ours.",
+   "text": "All habits exist among working producers: limiter always on while writing, never, only at the end, or loaded and switched on for a check. The recommendations are ours.",
    "head": [
     "Stage",
     "Compressor",
@@ -111,7 +111,7 @@
    "kind": "time",
    "name": "Break and drop, with and without the chain",
    "basis": "estimate",
-   "text": "Loudness of a break and the full part that follows. The chain holds the full part by 3 dB and leaves the break alone. Take it off and the step grows from 4 to 7 dB. If the file goes out without the chain, set the break again for that.",
+   "text": "Loudness of a break and the full part that follows. The chain holds the full part down by 2 dB and leaves the break alone. Take it off and the step grows from 4 to 6 dB. If the file goes out without the chain, set the break again for that.",
    "x": "seconds",
    "y": "LU, full part with chain = 0",
    "low": -6,
@@ -152,14 +152,14 @@
       ],
       [
        16.1,
-       3
+       2
       ],
       [
        40,
-       3
+       2
       ]
      ],
-     "text": "step of 7 dB"
+     "text": "step of 6 dB"
     }
    ]
   },
@@ -167,7 +167,7 @@
    "kind": "chain",
    "name": "A chain to write into",
    "basis": "once",
-   "text": "As one producer of electronic music runs it, each device doing very little and the whole matched to its bypass. It comes off for the final render.",
+   "text": "One working chain for loud electronic music, each device doing very little and the whole matched to its bypass. It comes off for the final render.",
    "blocks": [
     {
      "name": "Compressor",
@@ -208,7 +208,7 @@
    "sweet": "1 to 2 dB in the fullest section",
    "range": "0.5 to 4 dB",
    "below": "you may as well leave it off",
-   "above": "faders stop answering",
+   "above": "parts stop answering their faders",
    "moves": "",
    "basis": "several"
   },
@@ -231,12 +231,12 @@
    "basis": "estimate"
   },
   {
-   "name": "Drive of the limiter in a test",
+   "name": "Gain into the limiter in an hourly test",
    "sweet": "3 to 6 dB, matched",
    "range": "2 to 10 dB",
    "below": "kick faults stay hidden",
    "above": "all breaks, no hint",
-   "moves": "crush tests go further, see clip-to-zero",
+   "moves": "the crush tests on final-checks and clip-to-zero go further",
    "basis": "estimate"
   },
   {
@@ -252,8 +252,8 @@
    "name": "When to switch the chain on",
    "sweet": "after the rough balance",
    "range": "from the first sound to the last hour",
-   "below": "nothing to react to, thresholds never fit",
-   "above": "it overturns the balance",
+   "below": "from the first sound: nothing to react to, thresholds never fit",
+   "above": "in the last hour: it overturns the balance",
    "moves": "from the start only with a template you know",
    "basis": "estimate"
   },
@@ -352,7 +352,7 @@
   },
   {
    "name": "Write into it, take it off, begin again",
-   "change": "The chain keeps the mood up while you write. For the mix it is bypassed, and half of its EQ turns out not to be needed."
+   "change": "The chain keeps the mood up while you write and shows roughly how the end will sound. Then it goes off, the track is rendered without it and mastered anew from that file. With fresh ears part of its EQ often turns out not to be needed. The chain is a preview, never the final master."
   },
   {
    "name": "Listening copy only",
@@ -361,24 +361,13 @@
  ],
  "notes": [
   "The rule to keep the output empty comes from recording bands, where each part should be caught as clean as possible. In music where loud bass and groove are composed, hearing something near the end result helps to decide. Neither is wrong if you know what the device does.",
-  "Never boost loudness on the output while writing. Leave the volume knob to do that.",
+  "Never boost loudness on the output while writing. It is the most common fault in beginners' mixes: compression and distortion pile up there, and sounds and arrangement can't be judged under them. Use the volume knob of the monitors.",
   "Never fix on the output what belongs to one channel. A dip in the mids there also cuts kick, bass and lead.",
-  "First repair for a beginner's mix with a full output: take everything off and listen again.",
+  "First repair for such a mix: take everything off the output and build the balance again from the faders up.",
   "The meter just before the gain match tells how loud the master could get. Read it, then forget it.",
   "If a compressor stays on for the file to mastering, say so in the note that goes with it (preparing-for-mastering).",
-  "Chains with look-ahead delay the sound by several ms up to a tenth of a second. Take them off while anyone plays in (latency-and-alignment)."
- ],
- "refs": [
-  {
-   "name": "How & When To Use Mix Compression, June 1999",
-   "url": "https://www.soundonsound.com/techniques/how-when-use-mix-compression",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Crafting Loud Mixes That Sound Great",
-   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
-   "read": "31 Dec 2026"
-  }
+  "Chains with look-ahead delay the sound by several ms up to a tenth of a second. Take them off while anyone plays in (latency-and-alignment).",
+  "When you are new, keep one order: all sounds first, then the arrangement, then mix and master. Mixing into a chain while sounds are still missing means setting it again for each of them."
  ],
  "related": [
   "mix-bus-chain",

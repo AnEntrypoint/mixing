@@ -4,7 +4,7 @@
  "section": "space",
  "summary": "Plate, spring, chamber, room, hall, sampled space, shimmer and grain cloud: what each one is, how it sounds in a mix and which part it fits.",
  "choose": "Choose the type before you touch a knob: it decides whether a part gets a tail or a place. Plate for a tail that stays near. Room when parts must seem to stand together. Hall for size and distance. Spring for character. A sampled space when the place must be believed, a calculated one when the tail has to follow the tempo. Leave all of them out when a short echo does the job with less clutter (delay-as-space), or when the recording already holds a good room.",
- "why": "The types differ in their first 50 ms. A hall or room begins with separate echoes from the walls, and the ear reads size and distance from them. A plate, a sheet of steel shaken by a driver, is dense from the first moment and has no walls, so it names no place and pushes nothing back. A spring sends each hit along a wire as a chirp. A sampled space (convolution: the sound is multiplied with a recorded impulse response, the answer of the room to a click) repeats one real place exactly, but frozen. A calculated one builds taps and loops, so every part of it can be moved.",
+ "why": "The types differ in their first 50 ms. A hall or room begins with separate echoes from the walls, and the ear reads size and distance from them. A plate, a sheet of steel shaken by a driver, is dense from the first moment and has no walls, so it names no place and pushes nothing back. A spring sends each hit along a wire as a chirp. A sampled space works by convolution: every tiny slice of the sound sets off its own copy of a recorded impulse response, which is the answer of the room to a click. It repeats one real place exactly, but frozen. A calculated one builds taps and loops, so every part of it can be moved.",
  "steps": [
   "Say in one word what the part needs: tail, place, size, character. That word picks the type in the table below.",
   "Load one plate and one room or hall on two sends, both 100 % wet, both at 1.2 s. Send the same part to each in turn at the same loudness. Listen where the part goes: the plate leaves it in front, the hall takes it back.",
@@ -67,7 +67,7 @@
     [
      "Ambience",
      "no tail, only gloss",
-     "under 0.1 to 0.3 s",
+     "0.05 to 0.3 s",
      "voice in a full mix, dry samples",
      "sharp esses"
     ],
@@ -368,8 +368,8 @@
    "range": "1 to 5",
    "below": "all parts in one row",
    "above": "many buildings",
-   "moves": "",
-   "basis": "several"
+   "moves": "one short and bright, one longer and warmer cover most mixes",
+   "basis": "once"
   }
  ],
  "right": [
@@ -431,11 +431,15 @@
   },
   {
    "name": "A better plain reverb",
-   "change": "Put the missing parts around a simple one: filter in front, reverb at 100 % wet, then drive, EQ, widening, a gate or compression, slow modulation. Blend that lane with the dry sound. Judge a reverb in its chain, not alone."
+   "change": "Put the missing parts around a simple one: filter in front, reverb at 100 % wet, then drive, EQ, widening, a gate or compression, slow modulation. Blend that lane with the dry sound. Judge a reverb in its chain, not alone. Big units have filter, gate and movement built in, so a comparison is fair only when the plain one gets the same helpers."
   },
   {
    "name": "Make your own impulse",
    "change": "Turn the monitors down. Play a sine sweep through the room or box, record it with its tail, let an impulse tool divide it by exactly the same sweep, load the result. Any audio file can serve as an impulse, also a noise burst with a drawn fade, which is a smooth tail of any length."
+  },
+  {
+   "name": "Shimmer from parts",
+   "change": "Three lanes side by side for a lead. One dry, with its own gain. One fully wet reverb of about 1 s with its tail pitched up 12 semitones. One pitched up 24, about 6 dB lower. Cut both shifted lanes below 300 to 400 Hz before they are summed, because the shifter adds lows of its own. Behind the sum a ping-pong delay of three sixteenths so low that it is barely noticed, then one last small reverb over all. Keep the first tails short, the last one adds length."
   },
   {
    "name": "One room for a jazz trio",
@@ -446,15 +450,15 @@
    "change": "Drums through a spring with its lows rolled off, mixed under the dry drums for a metallic edge. Chops through spring, phaser and tape echo in a row, returned to the desk and fed back by hand."
   },
   {
-   "name": "Growl to rise",
-   "change": "Cut a growling bass until only its crunchy top is left, add a huge reverb, slow its movement: a background rise that never meets the real bass, see risers-and-impacts."
+   "name": "Impact or rise from the track itself",
+   "change": "Render the kick of the track, trim it and drown it in a very large reverb or a sampled church: an impact that fits, because its sound is already in the mix. It softens the step from a bare kick and bass part into a break. Print it, then fade, move or reverse it. The same with a growling bass: cut the lows until only the crunchy top is left, huge reverb, slower movement. That gives a background rise that never meets the real bass, see risers-and-impacts."
   }
  ],
  "notes": [
   "A plate damped at its longest rings 5.5 s, at its shortest 0.5 s. The original had only that damper and a fixed low cut in front of -4, -10 or -16 dB near 80 Hz. So a low cut before the reverb is no modern trick.",
   "Makers fought the twang of springs with oil, several springs, limiting and EQ. You can do the same in front of any spring model.",
   "Low diffusion on older digital halls was meant for voice, strings and horns, high for percussion.",
-  "Sampled spaces hold no movement: chorus inside a hardware reverb and tape wobble are lost. You can stretch or shorten the impulse without changing its tone as much as a size knob does.",
+  "Sampled spaces hold no movement: chorus inside a hardware reverb and tape wobble are lost. You can stretch or shorten the impulse without changing its tone as much as a size knob does. Give the unit a file in the rate and channel form that it expects.",
   "Test a unit by turning its size while a sound plays. A poor one crackles or adds ringing, a good one stays smooth. That matters if you want to automate it.",
   "Sparse, twinkling pads suit shimmer, spectral and pitch-shifting reverbs, which need clear partials to multiply. Broad saw pads get only denser.",
   "Folk and other intimate voices: one real-sounding plate, and less of it than you think. Glossy digital rooms make them sound pasted.",

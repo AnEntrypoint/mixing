@@ -9,7 +9,7 @@
   "Switch off the reverbs inside instruments, or at least know which parts have one. Presets often bring a long wide tail that no send can remove.",
   "Make a channel that receives a send (a tap that feeds a copy of a signal to it), put a reverb on it and set it to 100 % wet. The dry sound is already on its own channel. Any dry share in the return would only make the part louder.",
   "Set the send after the fader, so that the room follows when you turn the part down.",
-  "Put a low cut at 200 Hz in front of the reverb, or behind it, and a high cut at 5 to 8 kHz. See reverb-eq-and-ducking.",
+  "Before you set anything on the reverb itself put a low cut at 200 Hz in front of it, so that no bass gets into the room (with a plain reverb a cut behind it does exactly the same), and a high cut at 5 to 8 kHz behind it. See reverb-eq-and-ducking.",
   "Start with one short reverb (0.6 to 0.9 s, for drums and rhythm) and one longer (1.5 to 2 s, for voices, leads and pads). Leave the return faders at 0 dB and work with the sends.",
   "Set the send of the part that needs most room first. Turn it up until the reverb is plainly there, then back by 5 to 10 dB. Then place the others against it: front parts 10 to 15 dB lower. Move in steps of 2 to 3 dB, smaller ones are not heard.",
   "Play the full part and mute the return for two bars. The mix should get smaller and stay in balance. If parts jump forward you had too much, if nothing happens too little or no need.",
@@ -26,13 +26,13 @@
    "blocks": [
     {
      "name": "Send",
-     "set": "after the fader, 0 to -17 dB by part",
+     "set": "after the fader, -17 to 0 dB by part",
      "why": "amount is distance"
     },
     {
      "name": "EQ in front",
      "set": "low cut 200 Hz, 12 dB an octave",
-     "why": "no lows excite the room"
+     "why": "no bass in the room"
     },
     {
      "name": "De-esser, for voices",
@@ -164,8 +164,8 @@
  "settings": [
   {
    "name": "All reverb returns against the whole mix",
-   "sweet": "about 14 LU under it",
-   "range": "9 to 20 LU under it",
+   "sweet": "about -14 LU, both read in LUFS",
+   "range": "-20 to -9 LU",
    "below": "dry, parts side by side",
    "above": "too wet for nearly every listener",
    "moves": "lean to the dry side: mixes judged too wet were liked less than mixes judged too dry",
@@ -245,8 +245,8 @@
   },
   {
    "name": "Second reverb in the middle for mono",
-   "sweet": "6 to 10 dB under the wide one, pre-delay 5 ms shorter, a little brighter",
-   "range": "3 to 15 dB under",
+   "sweet": "-10 to -6 dB against the wide one, pre-delay 5 ms shorter, a little brighter",
+   "range": "-15 to -3 dB",
    "below": "no room in mono",
    "above": "narrow",
    "moves": "",
@@ -279,7 +279,7 @@
   },
   {
    "hear": "hiss in quiet moments",
-   "cause": "a noisy effect on the return, lifted by compression or drive behind it",
+   "cause": "a noisy effect on the return. The send only controls what goes in, so it hisses with the send at zero too, and compression or drive behind it lifts the hiss",
    "fix": "mute or gate after the effect, check it with the drive on"
   },
   {
@@ -330,7 +330,11 @@
   },
   {
    "name": "Dirty tail",
-   "change": "On the return: 100 % wet, then drive, filter or pitch shift. The part stays clean, the room gets dark or broken. A drum group can have two sends, reverb and distortion, with an amount for each drum."
+   "change": "On the return: 100 % wet, then drive, filter or pitch shift. The part stays clean, the room gets dark or broken. If the reverb has no filters of its own, this is also how a plain one gets them. A drum group can have two sends, reverb and distortion, with an amount for each drum."
+  },
+  {
+   "name": "A short clear hit into the room",
+   "change": "A transient shaper (it lifts or lowers the start of a sound against its body) in front of the reverb: attack up 3 to 6 dB, sustain down 6 to 10 dB. The room is set off by a short hit and answers more clearly. Best for short odd sampled spaces that smear the start. A gate does the same more harshly, since nothing after the attack gets through."
   },
   {
    "name": "A room that never stops",
@@ -339,12 +343,16 @@
   {
    "name": "Point of the tap",
    "change": "Take the send from the bare source for a bright tail under a dark sound, after its filter if the tail should follow the filter."
+  },
+  {
+   "name": "Room on a kick",
+   "change": "The clean kick in one lane, untouched. In the second the reverb at 100 % wet, then its own delay, EQ and ducking by the kick. A mix knob in a single lane fails as soon as you want to delay or filter the room alone. The recipe for the low rumble is in techno."
   }
  ],
  "notes": [
   "A big reverb over the whole mix is fine for ambience and wrong once drums play. Synths want it, drums mostly do not. Keep the choice per part.",
   "Before the fader is useful for a break: pull the dry sound down and the room is left. Remember afterwards that the fader no longer moves the room.",
-  "Print sounds dry, with every built-in effect at zero. Then they can be cut without chopped tails, and the room comes back on the return. Keep a wet file beside it if the effect is part of the sound.",
+  "Print sounds and loops dry, with every built-in effect at zero. Room printed into each layer piles up and cannot be taken away. Then they can be cut without chopped tails, and the room comes back on the return. Keep a wet file beside it if the effect is part of the sound, and make that range longer than the notes, or the tail is cut off.",
   "To judge a very quiet return put a gain of +12 dB behind it while you adjust, then take it out.",
   "A very wet sound keeps its place as long as its attack comes through first and the range from 1 to 6 kHz is not smeared.",
   "In a set or a dub mix keep dry and wet on two faders. Mute the dry part and its tail rings on, or send a hat into the room for a single splash.",

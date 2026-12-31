@@ -11,8 +11,8 @@
   "Now set the compressor or limiter. Switch the first equalizer off and on while you watch gain reduction. If it falls by several dB with the EQ on, the compressor was working on rubbish.",
   "If a compressor grabs the wrong part, use the EQ before it as a steering wheel: lower what should not trigger it by 2 to 3 dB. Listen to what is removed alone (delta). It should be the loose, floppy rest and not the good part. If you do not want to change the tone, filter only the detector instead (detector-filters).",
   "In front of a distortion cut the lows, starting at 100 to 200 Hz, and raise a bit what should bite, 2 to 4 dB at 1 to 3 kHz. Listen for mud going away and for chords that stay readable. The deep part goes around the distortion on a clean path.",
-  "Behind the distortion put a second equalizer: low cut again, because distortion makes new low difference tones, 1 to 3 dB out where it piled up, often near 200 Hz, and a low-pass at 8 to 12 kHz against fizz.",
-  "In front of a delay or reverb take the lows out at 150 to 300 Hz and any click you do not want to hear twenty times. If the effect sits in the channel itself, add one more low cut behind it, since long echoes fill the low middle again.",
+  "Behind the distortion put a second equalizer: low cut again, because distortion makes new low difference tones, 1 to 3 dB out where it piled up, often near 200 Hz, and a low-pass at 8 to 12 kHz against fizz. Multiband tools and phase-smearing effects thicken the middle in the same way, so plan an equalizer behind them too.",
+  "In front of a delay or reverb take the lows out at 150 to 300 Hz and any click you do not want to hear twenty times. A moving cut against a harsh tone belongs in front as well, or each echo repeats the harshness. Mute echo and reverb while you set it. If the effect sits in the channel itself, add one more low cut behind it, since long echoes fill the low middle again.",
   "Last in the chain comes the seating equalizer: wide moves of 1 to 2 dB while the full mix plays. Missing mids in a compressed kick are added here, not in front, because a lift in front would change the threshold you have just found.",
   "After adding any stage go back one step and check the tone. If you must change the first equalizer later, read the gain reduction again."
  ],
@@ -308,6 +308,10 @@
   {
    "name": "Two rounds around printing",
    "change": "For a bass that will be sampled: shape it (transient, bands, phase) before you print, fit it to this kick with fine EQ after. Then check timing once more."
+  },
+  {
+   "name": "Low-pass into a reverb",
+   "change": "For a dark boom after an impact put a low-pass between the hit and the reverb and close it, starting at 1 kHz and going down to 200 Hz, until the click is gone from the tail. The room never receives the sharp edge. Behind the reverb the same filter only dulls the whole. Leave some click in if the hit has to cut through."
   }
  ],
  "notes": [
@@ -317,14 +321,8 @@
   "An equalizer goes on nearly every channel, a compressor only where you can name the reason. A typical reason: a synth that gets louder as its filter opens. Loop the place where it begins to feel too loud, set the threshold there, then the ratio.",
   "A resonant filter that is to sweep: take the lowest lows out before it, or the resonance throws bursts into the low end.",
   "A percussion group, as an example of repair in front: bell of -6.5 dB at 4 kHz with Q 1.7, soft shelf down from 8 kHz, low cut at 250 Hz, then light seating at the end. It was right for one bright set of loops, not a recipe.",
-  "Each process costs something, most plainly in the lows (phase, ringing). A good order is also a short one."
- ],
- "refs": [
-  {
-   "name": "Filter placement around a reverb, null test, article of 16 November 2023",
-   "url": "https://www.production-expert.com/production-expert-1/abbey-road-reverb-trick-the-filter-placement-myth",
-   "read": "31 Dec 2026"
-  }
+  "Each process costs something, most plainly in the lows (phase, ringing). A good order is also a short one.",
+  "Precise cuts are best made inside the synth or in the sample. A steep, narrow equalizer on the channel rings and softens the front of the sound, so keep the channel for gentle tone."
  ],
  "related": [
   "compressor-controls",

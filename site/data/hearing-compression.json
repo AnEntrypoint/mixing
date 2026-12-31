@@ -7,13 +7,13 @@
  "why": "At 2 dB of reduction the change is smaller than the change in loudness that comes with it, so you hear loudness and call it compression. At 15 dB the shape of each hit is redrawn, and small moves of attack and release change the picture. Once you know the pressed sound, you find it again in small amounts, in your mix and in other people's.",
  "steps": [
   "Take a group with uneven levels: a drum loop with room, all synths together, a voice. Turn your speakers down by about 10 dB, since the next steps get loud.",
-  "Automatic make-up off, knee hard (0 dB), automatic release off: all three hide what happens. Use the plain compressor of your program.",
+  "Automatic make-up off, knee hard (0 dB, no soft start of the reduction), automatic release off: all three hide what happens. Use the plain compressor of your program.",
   "Ratio to the maximum, threshold down until 15 to 20 dB are taken off, release at its shortest, make-up up until it is as loud as before. The sound is now ruined on purpose.",
   "Switch bypass on and off at equal loudness. Listen in this order: does the start of the hit pass, what happens behind it, how loud is the room between hits, does the level move with the beat.",
-  "Turn attack from shortest to longest and back, slowly. You hear the start of each hit appear and sink. Leave it where the start is right. Then turn release: from nervous, through dancing, to flat and small. Leave it where the movement fits the groove.",
-  "Make-up down to about half first. Then raise the threshold and lower the ratio in turns, a little at a time. The squashing fades, the chosen movement stays. Do not touch attack and release again.",
+  "Turn attack from shortest to longest and back, slowly. You hear the start of each hit appear and sink. Leave it where the start is right, usually between 5 and 30 ms. Then turn release: from nervous, through dancing, to flat and small. Leave it where the movement fits the groove, usually between 50 and 200 ms.",
+  "Make-up down to about half first. Then raise the threshold and lower the ratio in turns, a little at a time. If you ease the threshold with the make-up still high, the level leaps up. The squashing fades, the chosen movement stays. Do not touch attack and release again.",
   "Stop when you hear the effect only by switching bypass. Then take off another 1 to 2 dB of reduction: the ear has got used to too much.",
-  "Listen to the difference (only what the compressor removes; some have a button, otherwise add an uncompressed copy with inverted polarity, both at equal level with no make-up). Short separate ticks are good. The body of the drum, or a steady pump, means too deep.",
+  "Listen to the difference (only what the compressor removes; some have a button, otherwise add an uncompressed copy with inverted polarity (the wave turned upside down), both at equal level with no make-up). Short separate ticks are good. The body of the drum, or a steady pump, means too deep.",
   "Match the level within 0.5 dB, compare in the full mix, and once more after a break or the next day."
  ],
  "charts": [
@@ -203,7 +203,7 @@
    "kind": "table",
    "name": "From crushed to finished",
    "basis": "estimate",
-   "text": "A drum group taken back in stages. The order is taught, the figures are ours. The two times never change after the second line.",
+   "text": "A drum group whose hits peak at about -20 dBFS, taken back in stages. The order is taught, the figures are ours. The two times never change after the second line.",
    "head": [
     "Stage",
     "Threshold",
@@ -242,12 +242,12 @@
      "-28 dB",
      "6:1",
      "12 ms, 90 ms",
-     "7 to 9 dB",
+     "5 to 7 dB",
      "+4 dB"
     ],
     [
      "Finished",
-     "-20 dB",
+     "-25 dB",
      "3:1",
      "12 ms, 90 ms",
      "2 to 4 dB",
@@ -409,7 +409,7 @@
   {
    "hear": "the removed part sounds good",
    "cause": "the compressor takes what you like",
-   "fix": "less reduction, a longer attack, a mix control, or another detector filter; or add that removed signal back as a layer of its own"
+   "fix": "less reduction, a longer attack, a mix control, or another detector filter; or add that removed signal over the untouched sound as a layer of its own, from about 12 dB under it upwards. Peaks rise, so check the level after it"
   },
   {
    "hear": "the setting does not work on another song",
@@ -421,6 +421,10 @@
   {
    "name": "Comparing compressors",
    "change": "Put each candidate into the same crushed state at equal loudness. Its own sound comes out: how it treats the start, how it returns, what it adds. Better than any description. Then take back the one you choose."
+  },
+  {
+   "name": "Two versions side by side",
+   "change": "Keep the version you like in slot A, copy it to B and change only B. Then each try is compared with your last good one, not just with bypass, and you can always go back. Match the loudness of both. If B is a little too strong, settle half way between the two."
   },
   {
    "name": "Finding release on a limiter",

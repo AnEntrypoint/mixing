@@ -8,7 +8,7 @@
  "steps": [
   "Play the finished mix with nothing on the output and write down what bothers you, each point in a few words.",
   "Ask of each point: is it one sound, or everything? One sound goes back to its channel. If the whole is a little dark, thin or loose, it may stay for the master.",
-  "Test the ones you are unsure of. Put a wide EQ (Q about 0.7) on the output and move it 1 to 2 dB. If the fault goes and nothing else suffers, it is a matter for the sum. If the voice or the snare changes with it, take the EQ off and mend the channel.",
+  "Test the ones you are unsure of. Put a wide EQ (Q about 0.7, which spans roughly two octaves) on the output and move it 1 to 2 dB. If the fault goes and nothing else suffers, it is a matter for the sum. If the voice or the snare changes with it, take the EQ off and mend the channel. For a loose low end, cut the side signal (what differs between left and right) below about 90 Hz on the output and switch the cut on and off. If the lows get firmer, find the tracks with stereo bass and clean them. The cut on the output was only the proof.",
   "Look at the size. More than 2 dB of EQ, 3 dB of compression or 4 dB of limiting to make it work means that the mix isn't ready.",
   "Test the peaks: a limiter with 6 to 7 dB of gain should reduce only a little, at single tips. If it works hard, find the sound that sets it off and tame it at its source. See final-checks.",
   "Give this pass half an hour to an hour. It saves more than any tool does later.",
@@ -242,8 +242,12 @@
    "change": "When the master shows a fault, change only that in the mix and send the file again, same length, same start. Cheaper and cleaner than any repair on the sum."
   },
   {
+   "name": "Only the file is left and its lows are too heavy",
+   "change": "A rescue in this order: cut the sides below about 90 Hz, then a low cut of 12 dB an octave at 25 to 30 Hz with a lift of 1 dB just above it, then 1 to 2 dB out at 200 to 300 Hz, wide. Peaks at 1 to 3 kHz are better held by a dynamic EQ (it cuts only while the band is too loud), up to 2 dB. The order is taught, the amounts are ours. With the project at hand, do all of it in the mix."
+  },
+  {
    "name": "Stems instead of a stereo file",
-   "change": "For a project that can't be opened any more. It invites a second mix by someone else's taste, which is why some engineers refuse it. See stem-mixing."
+   "change": "For a project that can't be opened any more. It invites a second mix by someone else's taste, which is why some producers give none away, not even when asked. It does help when a fault in the mix can't be mended any other way. See stem-mixing."
   },
   {
    "name": "Mastering chain on while you write",
@@ -253,6 +257,7 @@
  "notes": [
   "Myth: mastering makes a good mix out of a weak one. It makes a finished record out of a good mix. The weaker the mix, the more a master can only choose between faults.",
   "Two views meet here, and both hold. Mend everything in the mix and let the last limiter take only peaks. And: some of the sound is made on the sum, since all parts pass one processor together and join in a way that single channels can't. A little saturation, a little width, light dynamics, no repairs.",
+  "An empty output is the better default. A long chain of costly devices does hardly more than a plain limiter does. Put something there only if you can say what it is for (mix-bus-chain).",
   "An engineer who is good at it first assumes that what you did was meant, and asks for a new mix only when something really needs it.",
   "On one test mix, tips cut on kick, snare, hats, lead and bass in their own channels let the limiter work 3 dB less for the same loudness."
  ],

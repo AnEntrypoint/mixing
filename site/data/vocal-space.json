@@ -7,9 +7,9 @@
  "why": "The ear judges distance by the share of reflected sound and by brightness. A voice stays in front if the dry sound comes first, is brighter than its room, and has 15 dB or more over it. A pause before the reverb lets each word be understood before the tail begins. An echo leaves the gaps between its repeats free, so it gives size at a much lower price than a tail.",
  "steps": [
   "Decide the distance in one word: at the ear, on the stage, far away. That sets everything below. Pick at most three tools: one for closeness (ambience or slap), one for size (echo), one for the room (plate or hall).",
-  "Set each up as a send (a copy of the voice into a channel of its own, 100 % wet), taken behind compressor and EQ. Put a de-esser in front of each effect: 10 to 20 dB on the esses, far more than the lead itself could bear.",
-  "Slap first: one repeat, mono, 80 to 140 ms, no feedback, low cut 200 Hz, high cut 5 kHz. Raise it until you hear it as a second voice, then turn it down by 6 dB. The voice gets thicker, not further away.",
-  "Reverb: plate, decay 1.2 s, pre-delay (the pause before the tail) 60 ms. Listen to the gaps between lines: the tail should be gone when the next line begins. Shorter for many words, up to 2 s or a little more for a ballad.",
+  "Set each up as a send (a copy of the voice into a channel of its own, 100 % wet), taken behind compressor and EQ. Put a de-esser (it turns down s and t sounds only) in front of each effect: 10 to 20 dB on the esses, far more than the lead itself could bear.",
+  "Slap first (one short echo): one repeat, mono, 80 to 140 ms, no feedback (the share that goes round again and makes further repeats), low cut 200 Hz, high cut 5 kHz. Raise it until you hear it as a second voice, then turn it down by 6 dB. The voice gets thicker, not further away.",
+  "Reverb: a plate (the smooth, dense tail of a shaken steel sheet), decay 1.2 s, pre-delay (the pause before the tail) 60 ms. Listen to the gaps between lines: the tail should be gone when the next line begins. Shorter for many words, up to 2 s or a little more for a ballad.",
   "Tone of the tail: low cut 200 Hz, high cut 4 to 5 kHz, a dip of 3 dB near 2 kHz. Listen in the mix: the tail should be darker than the voice at once.",
   "Level: turn the return up until you hear a room, then down until you only notice when it is muted. For a lead in front that is about 15 to 20 dB under the dry voice.",
   "Echo in time: an eighth or an eighth triplet with one or two repeats for a constant one, a quarter for ends of lines. Low cut 300 to 400 Hz, high cut 3 to 5 kHz. The tempo table stands on delay-times.",
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "How far under the dry voice",
    "basis": "estimate",
-   "text": "Loudness of each return alone against the dry lead, for a voice that stands in front. Not all at once: two of them, at most three. A voice in the middle distance takes a reverb of -12 to -8 dB, a dream voice about 0.",
+   "text": "Loudness of each return alone against the dry lead, for a voice that stands in front. Not all at once: two of them, at most three. Slap and plate together come to about 15 dB under. A voice in the middle distance takes a reverb of -12 to -8 dB, a dream voice about 0.",
    "unit": "LU against the dry voice, measured while it sings",
    "rows": [
     {
@@ -32,23 +32,23 @@
     },
     {
      "name": "Slap",
-     "db": -12,
+     "db": -17,
      "note": "thicker, still near"
     },
     {
      "name": "Bright ambience under 0.1 s",
-     "db": -14,
+     "db": -18,
      "note": "gloss, de-essed in front"
-    },
-    {
-     "name": "Plate, 1.2 s",
-     "db": -17,
-     "note": "room"
     },
     {
      "name": "Echo in time, ducked",
      "db": -18,
      "note": "comes up to about -10 in the gaps"
+    },
+    {
+     "name": "Plate, 1.2 s",
+     "db": -19,
+     "note": "room"
     },
     {
      "name": "Hall, 2.5 s",
@@ -61,7 +61,7 @@
    "kind": "time",
    "name": "An echo that waits for the gap",
    "basis": "worked",
-   "text": "A line ends at 2 s, quarter echo of 600 ms at 40 % feedback. Without ducking the return must stay at -16 dB so as not to cover words. Ducked by 8 dB it may be set 6 dB higher: it is 2 dB quieter under the words and 6 dB louder in the gap.",
+   "text": "A line ends at 2 s, quarter echo of 600 ms (100 BPM) at 40 % feedback, so each repeat is 8 dB softer. Without ducking the return must stay at -16 dB so as not to cover words. Ducked by 8 dB it may be set 6 dB higher: it is 2 dB quieter under the words and 6 dB louder in the gap.",
    "x": "ms",
    "y": "dB against the dry voice",
    "low": -34,
@@ -238,7 +238,7 @@
    "rows": [
     [
      "Rap verse",
-     "ambience or 1 % of a short room",
+     "very short ambience, or a trace of a short room",
      "eighth or sixteenth echo, ducked",
      "long tails"
     ],
@@ -301,7 +301,7 @@
    "name": "Decay",
    "sweet": "under 1 s intimate, 1.2 to 2 s normal",
    "range": "0.3 to 3.5 s",
-   "below": "a room that calls attention to itself, boxy",
+   "below": "no space, or a small boxy room",
    "above": "words run together",
    "moves": "shorter with more words and higher tempo",
    "basis": "several"
@@ -310,9 +310,9 @@
    "name": "Reverb under the dry voice, lead in front",
    "sweet": "15 to 20 dB",
    "range": "8 to 26 dB",
-   "below": "dry, stuck to the speaker",
-   "above": "the voice walks backwards",
-   "moves": "about 20 % wet on an insert is in the same region",
+   "below": "the voice walks backwards",
+   "above": "dry, stuck to the speaker",
+   "moves": "ballads 10 to 14 dB. On an insert 20 % wet starts at 12 dB under, less what the reverb itself loses",
    "basis": "estimate"
   },
   {
@@ -330,8 +330,8 @@
    "range": "3 to 12 kHz",
    "below": "dull cloud",
    "above": "esses splash",
-   "moves": "3 to 4 kHz for a dark one that stays behind",
-   "basis": "several"
+   "moves": "3 to 4 kHz, the taught value, for a dark one that stays behind",
+   "basis": "estimate"
   },
   {
    "name": "Slap",
@@ -357,7 +357,7 @@
    "range": "2 to 15 dB, 80 to 400 ms",
    "below": "echo covers words",
    "above": "echo jumps up and calls attention",
-   "moves": "",
+   "moves": "the deep end for slow songs with loud echoes, 2 to 3 dB when nobody should notice",
    "basis": "several"
   },
   {
@@ -395,7 +395,7 @@
   {
    "hear": "spray after each s",
    "cause": "esses feed the reverb",
-   "fix": "de-esser in front of it, 10 to 20 dB, or the turned gate on reverb-eq-and-ducking"
+   "fix": "de-esser in front of it, 10 to 20 dB, or the reversed gate on reverb-eq-and-ducking"
   },
   {
    "hear": "words blur in fast lines",
@@ -430,7 +430,11 @@
   },
   {
    "name": "Uneven sides",
-   "change": "Left a single repeat at about 100 ms, right several hundred ms near the tempo with three or four repeats. Wide, and the middle stays free."
+   "change": "Left a single repeat at about 100 ms, right several hundred ms near the tempo with three or four repeats. Wide, and the middle stays free. Set the level with the whole track running: what is large in solo often vanishes in the mix."
+  },
+  {
+   "name": "Echo from two moved copies",
+   "change": "No delay tool: copy the voice twice, move one copy later by a quarter note and pan it left, move the other by another note value, such as a dotted eighth, and pan it right. The dry voice stays in the middle. Each side can now have its own EQ, filter and fades, and be muted where words get crowded. Start 12 to 18 dB under the lead. It works as well on a lead melody."
   },
   {
    "name": "Size without distance",
@@ -460,7 +464,7 @@
   "Raising early reflections while lowering the tail thickens a voice without filling the gaps (early-reflections).",
   "If a singer lives by quiet detail, reverb clouds it first. On sparse folk one plate, low, often is all.",
   "Use the same reverb as the snare or the band at a low level, and the voice stands in the same place as they do. Give it only its own echo.",
-  "Slap times come from tape: two inches between the heads take 133 ms at 15 inches a second, 67 ms at 30.",
+  "Slap times come from tape machines: two inches between record and play head take 133 ms at 15 inches a second, 67 ms at 30.",
   "For a program: solo the dry lead and its returns, read short-term loudness while the voice sounds, and flag returns closer than 8 LU in a style that wants the voice in front."
  ],
  "refs": [

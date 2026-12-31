@@ -6,15 +6,15 @@
  "choose": "Come here for sounds that should not be there. If the tone is only too bright, harsh-mix. For hum and hiss, noise-and-hum. If the dirt is wanted and only too much, saturation. A bass that needs its click to be followed on small speakers has no fault: see the last fault line below.",
  "why": "A click is a jump in the wave. It comes from a cut away from the zero line, a note that starts or ends without a fade, a gain that switches in an instant, or missing samples. Distortion is a bent wave: something ran into its ceiling, or a compressor followed the single swings of a low note. Bent low notes are heard at once, as buzz. Bent highs hide well, but in a digital tool their overtones fold back as tones that do not belong to the music.",
  "steps": [
-  "Play the place three times. Same spot each time: it is in the audio or the settings, go on. Another spot each time, or gone when you stop other programs: the computer drops samples. Export the passage offline and listen to the file. Clean: raise the audio buffer to 512 or 1024 samples while mixing, print heavy tracks. Nothing in the mix is wrong.",
+  "Play the place three times. Same spot each time: it is in the audio or the settings, go on. Another spot each time, or gone when you stop other programs: the computer drops samples. Export the passage offline and listen to the file. Clean: raise the audio buffer (samples collected before playing) to 512 or 1024 samples while mixing, print heavy tracks. Nothing in the mix is wrong. The file clicks too, but at other notes each time: a synth whose wave starts at a random point, step 5.",
   "Turn the monitor down by 10 dB, then try headphones on another device. If the distortion goes, it is the speaker, amplifier or the phone, not the mix. If a finished track at the same level rattles too, it is the system.",
   "Bring it to one track: mute groups, then tracks, until it stops. Then bypass the first half of the effects on that track, then the second half, and so on. In four or five moves you have the tool or the bare clip.",
   "It is the bare clip: zoom in at the spot. A step at a cut: fade in under 1 ms, fade out 2 to 5 ms, or crossfade. On short percussion at least 10 samples, one sample is too little. The same sample elsewhere in the song has the same fault: mend each one. A flat top in a recording is an overload that no fader can undo: use another take or a repair tool.",
   "It comes at each note of a synth: start phase away from zero, or attack or release at 0 ms. Phase to zero, attack 1 to 3 ms, release 5 to 10 ms. If the note then sits badly against the kick, shift the whole track by samples, do not turn the phase back.",
-  "It comes with a tool: lower the level in front of the tool by 6 dB and raise it by 6 behind. If it is clean now, it was overload. Do this at every stage that models hardware or clips. Between channels a floating point program does no harm above 0 dBFS, but the output, a fixed-point file and many tools clip there. Keep output peaks under -1 dBTP.",
-  "It buzzes on low notes only: bypass compressors, limiters and clippers. A release of 10 ms bends a 50 Hz tone by 8 %. Set it to 100 ms or more, or add a hold of at least 10 ms. Behind a clipper raise the threshold until only the click is cut, not the body.",
-  "It is sand on cymbals or a whistle that falls while the melody rises: false tones. Oversampling 4 to 8 times on clippers and drive, or a low-pass at 10 to 14 kHz in front.",
-  "It is a tick on each kick in a pad or a reverb: the ducker acts late or jumps. Look-ahead or trigger 2 to 5 ms early, corners rounded by 5 to 10 ms. In a drawn curve look at both ends for a stray point: solo the bass and watch its level.",
+  "It comes with a tool: lower the level in front of the tool by 6 dB and raise it by 6 behind. If it is clean now, it was overload. Do this at every stage that models hardware or clips. Between channels a floating point program does no harm above 0 dBFS, but the output, a fixed-point file and many tools clip there. Keep output peaks under -1 dBTP (true peak, the highest point also between the samples).",
+  "It buzzes on low notes only: set the release of the compressors and limiters to 100 ms or more, or add a hold of at least 10 ms. If the buzz goes, that was it: a release of 10 ms bends a 50 Hz tone by 8 %. If it stays, bypass the clippers and drive. With a clipper raise its threshold until only the click is cut, not the body.",
+  "It is sand on cymbals or a whistle that falls while the melody rises: false tones. Oversampling (a higher rate inside the tool) 4 to 8 times on clippers and drive, or a low-pass at 10 to 14 kHz in front.",
+  "It is a tick on each kick in a pad or a reverb: the ducker (it turns the pad down at each kick) acts late or jumps. Look-ahead or trigger 2 to 5 ms early, corners rounded by 5 to 10 ms. In a drawn curve look at both ends for a stray point: solo the bass and watch its level.",
   "Listen again after each big clean-up. When the low rumble and the tails are gone, small ticks come out that nobody noticed before."
  ],
  "charts": [
@@ -31,8 +31,8 @@
    ],
    "rows": [
     [
-     "Play it three times",
-     "another place each time",
+     "Play it three times, then listen to an offline export",
+     "another place each time, export clean",
      "dropped samples",
      "larger buffer, print heavy tracks"
     ],
@@ -67,10 +67,16 @@
      "keep it, make up behind"
     ],
     [
-     "Low notes only",
-     "buzz",
-     "release too short, or the body is clipped",
-     "100 ms or hold 10 ms, higher threshold"
+     "Buzz on low notes only, release set to 100 ms",
+     "clean",
+     "release was too short",
+     "keep it, or hold 10 ms"
+    ],
+    [
+     "The same",
+     "still there until the clipper is off",
+     "the body of the note is clipped",
+     "higher threshold"
     ],
     [
      "A rising glide",
@@ -326,6 +332,11 @@
    "hear": "a small burst of bass under each kick",
    "cause": "the drawn curve has a stray value at its end",
    "fix": "one more zero point at the end, or start the curve a degree later"
+  },
+  {
+   "hear": "a tick where a clip starts and ends, even over silence",
+   "cause": "the wave does not rest on the zero line (constant offset)",
+   "fix": "remove the offset, or low cut at 20 Hz, then a fade of 2 to 5 ms"
   },
   {
    "hear": "zipper noise when a control moves",

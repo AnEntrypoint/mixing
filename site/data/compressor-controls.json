@@ -3,15 +3,15 @@
  "title": "Compressor controls",
  "section": "dynamics",
  "summary": "A compressor turns the level down by itself when a sound gets loud. Threshold, ratio, knee, attack, release and make-up gain say when, how much, how fast, and how loud the result is.",
- "choose": "When a part jumps in level and you cannot fix it where it starts: a voice, a played bass, a drum take, a group that should move as one. If you own the notes (a programmed bass, single drum samples), change velocity or draw the volume instead, see drawn-volume-shapes. One hit too loud is an edit, one phrase too quiet is a ride (level-rides). An overdriven guitar is already compressed by its amp. An EQ is useful on nearly every channel, a compressor only where you can name the need. No name, no compressor.",
+ "choose": "When a part jumps in level and you cannot fix it where it starts: a voice, a played bass, a drum take, a group that should move as one. The classic case is a drummer who hits harder in the chorus: the compressor keeps the harder tone and takes away the jump in level. If you own the notes (a programmed bass, single drum samples), change velocity or draw the volume instead, see drawn-volume-shapes. One hit too loud is an edit, one phrase too quiet is a ride (level-rides). An overdriven guitar is already compressed by its amp. An EQ is useful on nearly every channel, a compressor only where you can name the need. If you cannot name it, leave the compressor out.",
  "why": "The detector (the part that measures the level) compares the sound with the threshold. Over it, the gain falls so that only a part of the excess is left: at 4:1, 12 dB too much become 3 dB too much. That alone makes the sound quieter. Make-up gain then lifts everything, so quiet parts end louder than they were: that is the half of compression that is often left out, and the reason for body, but also for loud breaths, room and tails. A programmed line in even strokes gives a compressor nothing to do. A sound whose level wanders does.",
  "steps": [
   "Say in one sentence what is wrong: \"the voice drops at line ends\", \"the synth gets louder as its filter opens\", \"the hits are uneven\". If the cure is a fader move, a velocity or a cut, do that and stop here.",
-  "Clean before you compress. High-pass what is not needed and cut a loud ring first, so that the threshold reacts to the part you hear (eq-before-or-after). Then loop the loudest 2 to 4 bars.",
-  "Switch automatic make-up off. Set ratio to 10:1 and lower the threshold until the meter shows 10 to 15 dB of gain reduction (how far the level is turned down at this moment). Far too much on purpose: now each control is easy to hear. Turn your speakers down a little first.",
+  "Clean before you compress. Cut the lows that the part does not need with a high-pass filter (it removes what lies under a set frequency) and cut a loud ring first, so that the threshold reacts to the part you hear (eq-before-or-after). Then loop the loudest 2 to 4 bars.",
+  "Switch automatic make-up off. Set ratio to 10:1 and lower the threshold until the meter shows 10 to 15 dB of gain reduction (how far the level is turned down at this moment). Turn your speakers down a little, then raise the make-up by hand until the sound is about as loud as before. This is far too much on purpose: now each control is easy to hear.",
   "Turn attack (how fast the gain falls) from long to short and listen to the first 20 ms of each hit. Stop where the hit is as sharp as you want. Try 10 ms first, 1 to 5 ms if the hit must be held, 20 to 30 ms if it must stay whole.",
-  "Turn release (how fast the gain comes back) until the needle moves with the rhythm and is close to zero before the next hit. Try 100 ms first. Details in attack-and-release.",
-  "Lower the make-up first, or the level leaps when the compressor lets go. Then bring the ratio down to 2:1 to 4:1 and raise the threshold, in turns and in small steps, until only the wanted effect is left: 2 to 5 dB of reduction on the loud moments of most parts. Leave attack and release where you found them.",
+  "Turn release (how fast the gain comes back) until the needle of the gain reduction meter moves with the rhythm and is close to zero before the next hit. Try 100 ms first. Details in attack-and-release.",
+  "Lower the make-up first, or the level leaps when the compressor lets go. Then bring the ratio down to 2:1 to 4:1 and raise the threshold, in turns and in small steps, until only the wanted effect is left: 2 to 5 dB of reduction on the loud moments of most parts. Leave attack and release where you found them: they set the shape, and that can only be heard clearly while the compression is strong. Ratio and threshold then decide how much of the shape stays.",
   "Set the make-up by hand until bypass and compressor are equally loud, within 0.5 dB. Switch back and forth with your eyes closed (level-matched-comparison).",
   "Play it in the whole mix. Keep the compressor only if the part is easier to follow or moves better. If you can hardly tell, take it off."
  ],
@@ -107,7 +107,7 @@
      "3:1",
      "1 ms",
      "up to 100 ms, shorter for 16ths",
-     "all but the softest hits"
+     "low, until all but the softest hits are touched"
     ],
     [
      "Electric bass",
@@ -140,8 +140,8 @@
     [
      "Saxophone",
      "3:1 to 5:1",
-     "not fast",
-     "not fast",
+     "10 to 20 ms (ours)",
+     "100 to 250 ms (ours)",
      "6 dB at most"
     ],
     [
@@ -178,7 +178,7 @@
    "sweet": "2 to 5 dB, recorded kick 6 to 10 dB",
    "range": "0.5 to 15 dB",
    "below": "ask why it is there",
-   "above": "breath, room and spill come up, the part loses shape",
+   "above": "breath, room and spill (other instruments in the same microphone) come up, the part loses shape",
    "moves": "1 to 2 dB on a whole mix, 10 dB and more as an audible effect",
    "basis": "several"
   },
@@ -242,7 +242,7 @@
    "range": "50 to 100 %",
    "below": "the middle wanders when one side is louder",
    "above": "a loud guitar on the left also ducks the right",
-   "moves": "less link on a very wide group, if the picture stays still",
+   "moves": "less link on a very wide group, if the picture stays still; full link when a side signal does the ducking, so that both sides move alike",
    "basis": "estimate"
   }
  ],
@@ -293,7 +293,7 @@
  "variants": [
   {
    "name": "A synth that grows as its filter opens",
-   "change": "Loop the bar where it starts to feel too loud. Threshold there or a few dB lower: with the loop reading -18 dB, about -22 dB. Then raise the ratio until the rest of the rise stays put. If it sounds brutal at full strength, mix the dry sound back in, with the filter moving while you set it. The times matter little on a dense sound."
+   "change": "Loop the bar where it starts to feel too loud. Threshold there or a few dB lower: with the loop reading -18 dBFS, about -22 dBFS, so that the loudest end also comes out near -18. Then raise the ratio until the rest of the rise stays put. If it sounds brutal at full strength, mix the dry sound back in, with the filter moving while you set it. The times matter little on a dense sound. Then listen to the whole rise in the mix: is it too loud or too quiet anywhere?"
   },
   {
    "name": "Threshold by eye",
@@ -304,8 +304,12 @@
    "change": "A range control caps how far the gain may fall, say 4 to 6 dB. One wild hit is then not crushed, although the threshold is low. It is not the same as a mix control, which adds the dry sound back (parallel-compression)."
   },
   {
+   "name": "A bass line with uneven notes",
+   "change": "Put kick and bass on a scope (a display of the wave) and mark the height that most notes reach. Compress until the tall notes come near that line, about 2 to 4 dB of reduction. A small rest of unevenness may stay as character. If you own the notes, set their levels one by one instead. A line on one repeated note needs none of this."
+  },
+  {
    "name": "A loop with uneven hits",
-   "change": "Set it on the softest good part, then widen the loop bit by bit. At the first distortion ease ratio or threshold."
+   "change": "Loop the softest part that still sounds good and set the compressor there, free of distortion. Then lengthen the loop bit by bit towards the loud hits. As soon as you hear distortion, ease the ratio or raise the threshold. For fast patterns shorten the release until it follows each hit."
   },
   {
    "name": "Softening instead of pumping up",
@@ -317,6 +321,7 @@
   "Attack and release also work while the sound stays over the threshold: attack whenever the reduction grows, release whenever it shrinks.",
   "Myth: a compressor makes peaks smaller. With a slow attack the peak passes and only the body falls, so after make-up the peak is higher than before. To take tips off, use clipping or limiting.",
   "Myth: a preset is a good start. Whoever made it did not know your level, so at least the threshold cannot fit.",
+  "Limits such as \"never more than 5 dB\" are a good start, not a law. If the part sounds right in the mix at equal loudness, a setting that looks wrong is fine.",
   "Myth: each channel needs one. That habit comes from the stage, where a compressor is a safety belt. In a program a part may have none, one or three.",
   "Old tables ask for more reduction and longer releases (voice 0.5 s, bass 0.5 s, clean guitar 8:1 with 5 to 15 dB). Newer advice from the same places is milder. Treat the old values as an effect.",
   "A true RMS reading needs a time window and lags. Most units smooth the squared signal instead, which acts like a peak detector with longer times.",

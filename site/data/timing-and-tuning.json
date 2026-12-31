@@ -6,14 +6,14 @@
  "choose": "Before the balance, when a part sounds sour, late or restless in the full mix. Look at the key first: a part that is \"a little off\" may simply be in another key. Not for making everything exact: small differences are what makes a choir wide and a band human. If most notes need repair, record again. Kick and bass timing in samples and waves is a job of its own, see kick-and-bass-phase, and for the pitch of kicks tuning-the-low-end.",
  "why": "Two notes a few cents apart (a cent is a hundredth of a semitone) beat against each other. In a solo line that is life, in ten layers it is blur. In time, two hits closer than some 10 ms melt into one, further apart they become a flam. So the same error can be charm on one part and a fault on another, depending on how open the part lies and what sounds with it.",
  "steps": [
-  "Find the root and key of the track. Loop a short part, take a plain sawtooth and step through all twelve notes. Wrong ones rub and sound distorted, one locks in. If a second one also sounds good it is mostly the fifth. Check every pitched part, drums and effects included, against that root.",
+  "Find the root and key of the track. Loop a short part, take a plain sawtooth and step through all twelve notes. Wrong ones rub and sound distorted, one locks in. If a second one also sounds good it is mostly the fifth. If nothing is clear, take a shorter loop or a passage with simpler harmony. Check every pitched part, drums and effects included, against that root.",
   "Decide what to move. If the drums and synths are exact and one recorded instrument is off as a whole, read its deviation in cents on a tuner and shift all synths by that amount. One setting, and the recording stays untouched. Do it the other way round only when the track is already printed.",
   "Tune fixed sounds: samples, resonators, percussion. Get near by whole notes, then fine tune by ear with the bass playing, until the beating stops. Within 4 to 5 cents is good.",
   "Tune voices and solo instruments note by note at moderate volume, because loud playback makes you judge flat. Take the worst notes first. Leave notes within about 10 cents, look at those from 10 to 50, repair those past 50. Keep slides, scoops and vibrato: move the centre of the note, not its shape.",
-  "If you use an automatic tool, set key and scale, start at a correction speed of 20 ms and slow it until long notes breathe. Set it by the note that suffers most, not by the average one.",
+  "If you use an automatic tool, set key and scale, start at a correction speed of 20 ms and slow it, up to 50 ms, until long notes breathe. Set it by the note that suffers most, not by the average one.",
   "Line up time with the drums, by ear first. Move whole words or phrases by cutting in the gaps and sliding, not by stretching. Stretch only where a hole would remain. Move the start of the vowel or the attack to the beat, not the first consonant or breath.",
   "Then the groups: put doubles and backing voices near the lead, not on it. Lead first, then the most audible layer, then the rest. Word ends matter more than starts: ten people saying \"t\" at ten moments is what one hears.",
-  "Play the whole song with eyes closed. Mark only what bothers you, repair that, and stop. Rest after 45 minutes of tuning, since the ear gets used to sour notes and to perfect ones."
+  "Play the edited parts once without the drums, which hide small timing errors, then the whole song with eyes closed. Mark only what bothers you, repair that, and stop. Rest after 45 minutes of tuning, since the ear gets used to sour notes and to perfect ones."
  ],
  "charts": [
   {
@@ -786,13 +786,16 @@
   }
  ],
  "notes": [
-  "Vibrato of trained singers turns about 5 to 7 times a second, a newer small study found 4.8 on average, with a swing of 20 to 75 cents. One turn takes 140 to 230 ms. A correction much faster than that flattens it, a slower one only shifts its centre.",
+  "Vibrato of trained singers turns about 5 to 7 times a second, a newer small study found 4.8 on average, with a swing of 20 to 75 cents. One turn takes 140 to 210 ms. A correction much faster than that flattens it, a slower one only shifts its centre.",
   "In a listening test with synthetic quartets extra unevenness was noticed from about 8 ms on average (as a standard deviation), with large differences between people. Older recordings of good groups spread 24 to 73 ms. So don't take zero as the aim.",
   "In a large arrangement bring parts a few cents closer to the root than you would in a solo. Everything sounds calmer.",
+  "Some instruments have one pitch only, a didgeridoo or a drone for example. Choose the sample or the length that matches the root of the bass before any mixing. EQ doesn't repair a drone in the wrong key.",
   "44 cents flat is a reference of about 429 Hz instead of 440. Tune all synths there and an old flute fits.",
+  "A finished track tuned to A = 432 Hz stands 32 cents under a project at 440 Hz. Side by side they seem to disagree, and it is no fault of yours.",
   "A sampled drum or bass has a sound that changes with pitch. Move it by at most 2 or 3 semitones and take another sample beyond that.",
   "Tune before compression and effects, on the clean track. A pitch tool misreads voices with reverb or a second voice in them.",
-  "Late by a fixed amount on every note is no playing fault but latency-and-alignment."
+  "Late by a fixed amount on every note is no playing fault but latency-and-alignment.",
+  "A hardware synth driven by the computer's clock lands a little early or late each time, which a fast bass against a kick shows at once. Use a steady master clock, or record the part and move its notes to the grid."
  ],
  "refs": [
   {

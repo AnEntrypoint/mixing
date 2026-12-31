@@ -7,11 +7,11 @@
  "why": "The ear reads size from the octave above the bass, about 100 to 400 Hz. It is also the range that everyone is told to clean, so ten sensible cuts leave a hole nobody made on purpose. The third way to lose it is addition: two copies of one sound that are a few ms apart cancel at regular distances, and with a delay of 1 to 5 ms the first hole falls right into the body. No equalizer can lift what cancels.",
  "steps": [
   "Set your monitor to its usual level, not quieter: at whisper level every mix loses its lows. Compare with a finished track at the same loudness, then on headphones. Thin only on your speakers: look at the distance to the wall behind them. 0.7 to 1.5 m takes the bass out of the seat, at 0.86 m near 100 Hz. If headphones agree that yours is thinner, go on.",
-  "Find the missing stretch. Put the same low-pass on both tracks, first 120 Hz, then a band from 120 to 500 Hz. Weaker in the first: kick, bass or sub are low (sub-level). Weaker in the second: go on with the next step. Equal in both: it is not thin, the top is too loud. Test: hats and cymbals 2 dB down, a shelf of -2 dB from 6 kHz. If the body is back, lower the loud parts of the top.",
+  "Find the missing stretch. Both tracks at equal loudness, both through the same filter: first only what lies under 120 Hz, then only 120 to 500 Hz. Weaker only in the first: kick, bass or sub are low (sub-level). Weaker only in the second: the body is missing, go on with the next step. Weaker in both by about the same: the top is too loud, because it uses up the loudness you matched. Test: hats and cymbals 2 dB down, a shelf of -2 dB from 6 kHz, then match again. If the body is back, lower the loud parts of the top. Equal in both: the tone is not thin, go to flat-mix.",
   "Bypass all low cuts and low middle dips of the mix together, at matched loudness. If the body comes back, you cut too much. Switch them on again one by one, and give one or two parts (voice, main guitar, pad or bass) theirs back. Take the rest of the dips to half their depth.",
-  "Mono for ten seconds. If the mix gets thinner and not only narrower, parts cancel. In stereo go through every pair that shares a source: two microphones on one drum, direct and amplifier bass, dry and parallel copy, kick layers. Flip the polarity of one. If the sum gets fuller, keep it. If neither way is full, one is late: move it until the attack of both starts together, to within 0.1 ms.",
-  "Mute the parts one by one with the band-pass 120 to 500 Hz on the mix bus. If the band is nearly empty with everything playing, nobody plays there. Double a part an octave lower, let the pad or the left hand come down, or let the bass speak higher with overtones at 100 to 400 Hz.",
-  "If the parts are there but small, first try their faders, 1 dB. Then a wide bell of +1 to +2 dB at 150 to 250 Hz, Q 0.7, on one or two of them, not on the sum. A little drive on bass, drums or voice fills the same range with overtones and sounds denser at equal level.",
+  "Mono for ten seconds. If the mix gets thinner and not only narrower, left and right cancel each other: look for wideners and delays. Copies in the same place cancel in stereo already and the mono button does not show them. So in any case go through every pair that shares a source: two microphones on one drum, direct and amplifier bass, dry and parallel copy, kick layers. Flip the polarity of one (turn its wave upside down). If the sum gets fuller, keep it. If neither way is full, one is late: move it until the attack of both starts together, to within 0.1 ms.",
+  "Mute the parts one by one with the band-pass 120 to 500 Hz on the mix bus (the channel everything runs through). If the band is nearly empty with everything playing, nobody plays there. Double a part an octave lower, let the pad or the left hand come down, or let the bass speak higher with overtones at 100 to 400 Hz.",
+  "If the parts are there but small, first try their faders, 1 dB. Then a wide bell of +1 to +2 dB at 150 to 250 Hz, Q 0.7 (Q is the narrowness, under 1 is wide), on one or two of them, not on the sum. A little drive on bass, drums or voice fills the same range with overtones and sounds denser at equal level.",
   "Bring the intro and the break under their own light. Parts taken from the main section lost their lows for kick and bass, so alone they are thin. Automate the low cuts down there, or add a low drone or pad that leaves when kick and bass come in.",
   "Compare again at equal loudness, then loud and soft. The mix should be bigger, not duller. If a veil comes back, one part too many has got its warmth: see muddy-mix."
  ],
@@ -35,14 +35,14 @@
      "closer than 0.2 m or farther than 2 m, or another seat"
     ],
     [
-     "Hats and cymbals 2 dB down",
+     "Hats and cymbals 2 dB down, loudness matched again",
      "the body is back",
      "top too loud",
      "lower hats, half of all air lifts"
     ],
     [
      "Low-pass 120 Hz against the reference",
-     "weaker",
+     "weaker here, equal from 120 to 500 Hz",
      "kick or bass low, or too deep to be heard",
      "sub-level, or an octave up"
     ],
@@ -55,11 +55,11 @@
     [
      "Mono",
      "thinner, hollow",
-     "copies that cancel",
+     "left and right cancel",
      "less widening, other method"
     ],
     [
-     "Polarity of one of a pair flipped",
+     "Polarity of one of a pair flipped, in stereo",
      "fuller",
      "one is upside down",
      "keep the flip"
@@ -243,9 +243,9 @@
    "basis": "worked"
   },
   {
-   "name": "Late copy that has to stay",
-   "sweet": "10 to 15 dB under the dry sound",
-   "range": "6 to 20 dB under",
+   "name": "Level of a late copy that has to stay",
+   "sweet": "-15 to -10 dB against the dry sound",
+   "range": "-20 to -6 dB",
    "below": "a filler nobody hears",
    "above": "dips deeper than 6 dB",
    "moves": "",
@@ -261,7 +261,7 @@
    "basis": "published"
   },
   {
-   "name": "Overtones of the bass, copy under the bass",
+   "name": "Overtones of the bass, copy against the bass",
    "sweet": "-14 to -8 dB",
    "range": "-20 to -3 dB",
    "below": "the line has weight and no size",
@@ -272,7 +272,7 @@
  ],
  "right": [
   "With the band 120 to 500 Hz on the mix bus you hear one or two warm parts and the upper half of the bass.",
-  "Mono makes the mix narrower, not smaller in the body. Its loudness falls by at most 1 LU.",
+  "Mono makes the mix narrower, not smaller in the body. Its loudness falls by at most 1 LU (loudness unit, the same step as 1 dB).",
   "Beside the reference you no longer turn up when yours starts.",
   "Muting the warmest part makes a gap you can name.",
   "At low volume the mix is still more than hats and edges."

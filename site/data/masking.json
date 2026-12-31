@@ -4,10 +4,10 @@
  "section": "basics",
  "summary": "A loud sound makes quieter sounds near it in frequency and time impossible to hear, although they are still there. Most mixing is the art of finding which part covers which, and changing the one that matters less.",
  "choose": "Think of masking when a part cannot be made out at any sensible level, when percussion sounds dull only in the full mix, or when each part is good alone and the sum is grey. Do not reach for a lift on the hidden part first: it covers the next one in turn. If two parts play the same octave at the same time, change notes, octave or rhythm. If the hidden part is itself drowned in reverb or has no attack, no cut elsewhere will bring it out (see front-to-back, transient-shaping).",
- "why": "The inner ear sorts sound into overlapping filters. Inside one filter only the stronger sound gets through. The filters are about 36 Hz wide at 100 Hz, 133 Hz at 1 kHz and 565 Hz at 5 kHz, so in the bass one filter spans a large part of an octave and there is room for one part only. Masking spreads mainly upward: a loud low sound hides what lies above it far more than what lies below. That spread grows faster than the level, so turning everything up makes it worse. Masking also reaches a little in time, about 100 ms after a loud hit and a few ms before it.",
+ "why": "The inner ear sorts sound into overlapping filters. Inside one filter only the stronger sound gets through. The filters are about 36 Hz wide at 100 Hz, 133 Hz at 1 kHz and 565 Hz at 5 kHz, so in the bass one filter spans a large part of an octave and there is room for one part only. Masking spreads mainly upward: a loud low sound hides what lies above it far more than what lies below. That spread grows faster than the level, so turning everything up makes it worse. Masking also reaches a little in time: about 100 ms after a loud hit and, much weaker, up to 20 ms before it.",
  "steps": [
   "Loop the fullest section at moderate volume. Name the part that should be heard and is not. Raise it by 3 dB for a moment. If that brings it out and nothing else suffers, it was only too low. If you need more than 3 dB, it is masked.",
-  "Find the culprit: mute the other parts one after another and listen only to the hidden one. When it suddenly steps forward, you have found what covers it. Start with wide pads and atmospheres, reverb returns, low percussion layers and distorted parts.",
+  "Find the culprit: mute the other parts one after another and listen only to the hidden one. When it suddenly steps forward, you have found what covers it. Start with wide pads and atmospheres, reverb returns, low percussion layers and distorted parts. A picture helps to guess: feed one analyser with four groups in four colours (kick and bass, percussion, synths, effects) and see whose colour lies on top in the range of the hidden part. The mute decides.",
   "Decide which of the two matters less at this moment. That one gets changed.",
   "Ask about notes first. Do both play in the same octave? Move one up or down an octave, thin out its chord, or shift it to a gap in the rhythm. This costs nothing and beats any equalizer.",
   "Then cut. On the less important part put a bell (rounded cut) with Q about 1 (Q is the narrowness, 1 is wide) where the hidden part has its focus, and lower it 2 to 4 dB while the full mix plays. Remember the upward spread: if a boomy bass at 100 Hz hides a guitar at 300 Hz, 2 dB less at 100 Hz can do more than 2 dB more at 300.",
@@ -83,16 +83,12 @@
    "lines": [
     {
      "name": "Loud tone at 85 dB",
-     "points": [
-      [-1.5, -68], [-1, -56], [-0.5, -34], [-0.2, -17], [0, -6], [0.2, -12], [0.5, -20], [1, -27], [1.5, -34], [2, -42]
-     ],
+     "points": [[-1.5, -68], [-1, -56], [-0.5, -34], [-0.2, -17], [0, -6], [0.2, -12], [0.5, -20], [1, -27], [1.5, -34], [2, -42]],
      "text": "an octave above, everything 27 dB down is gone"
     },
     {
      "name": "The same tone at 60 dB",
-     "points": [
-      [-1.5, -60], [-1, -52], [-0.5, -34], [-0.2, -18], [0, -6], [0.2, -17], [0.5, -31], [1, -44], [1.5, -52], [2, -57]
-     ],
+     "points": [[-1.5, -60], [-1, -52], [-0.5, -34], [-0.2, -18], [0, -6], [0.2, -17], [0.5, -31], [1, -44], [1.5, -52], [2, -57]],
      "text": "an octave above, 44 dB down can still be heard"
     }
    ]
@@ -101,14 +97,12 @@
    "kind": "time",
    "name": "Masking around a kick hit",
    "basis": "estimate",
-   "text": "How much a quiet sound in the same range is pushed under, before, during and after a hit that begins at 0 and lasts 60 ms. The spans of about 20 ms before and 100 ms after are reported in studies, the shape is ours.",
+   "text": "How much a quiet sound in the same range is pushed under, before, during and after a hit that begins at 0 and lasts 60 ms. The spans of about 20 ms before and 100 ms after are the usual textbook figures, the shape is ours.",
    "y": "hidden by, dB",
    "lines": [
     {
      "name": "Hidden by",
-     "points": [
-      [-30, 0], [-20, -1], [-10, -4], [-3, -12], [0, -30], [20, -30], [60, -27], [80, -19], [100, -13], [130, -6], [160, -2], [200, 0]
-     ],
+     "points": [[-30, 0], [-20, -1], [-10, -4], [-3, -12], [0, -30], [20, -30], [60, -27], [80, -19], [100, -13], [130, -6], [160, -2], [200, 0]],
      "text": "most in the hit, gone about 100 ms after it ends"
     }
    ]
@@ -162,6 +156,15 @@
    "above": "the covering part sounds hollow",
    "moves": "deeper on noise, pads and effects",
    "basis": "estimate"
+  },
+  {
+   "name": "Dip of everything but the bass, just above it",
+   "sweet": "200 to 300 Hz, 1 to 3 dB",
+   "range": "150 to 800 Hz, 0 to 4 dB",
+   "below": "without it the fundamental of the bass is hidden",
+   "above": "deeper: the mix turns hollow",
+   "moves": "a habit of dance music. Songs with guitars and piano need less",
+   "basis": "several"
   },
   {
    "name": "Distance between two parts that play together",
@@ -220,7 +223,7 @@
   {
    "name": "Highest peak of the spectrum",
    "sweet": "the fundamental of the bass or kick",
-   "range": "others 3 dB over it to 12 dB under it",
+   "range": "others 12 dB under it to 3 dB over it",
    "below": "the low end stands alone, the mix is dark",
    "above": "what stands above it covers the mix",
    "moves": "a rule of dance music. In a song the voice may stand higher",
@@ -279,7 +282,7 @@
  "variants": [
   {
    "name": "By register",
-   "change": "Another octave for one part. Wins whenever you can still change notes. An octave higher, the same notes are often heard at once."
+   "change": "Another octave for one part. Wins whenever you can still change notes. Test each new part: does the piece get fuller when it comes in? If not, its range is taken. A deep line that is fine alone may add nothing, and the same notes an octave higher are heard at once, without an equalizer."
   },
   {
    "name": "By rhythm",
@@ -307,11 +310,13 @@
   }
  ],
  "notes": [
+  "If every range is filled to the brim at once, the ear picks out none of them. Leaving a range half empty is what makes the next one heard.",
   "Demonstration: play white noise over speech and no word can be understood. Cut the middle out of the noise and the speech is clear, though the noise is still loud.",
   "Overlap is allowed. Aim for a clear focus of each part with little spill into the other's focus, not for separate boxes.",
   "Do these cuts on the channels, not on the whole mix. Every cut uncovers something else, and on the sum you cannot answer that part by part.",
   "To predict clashes compare the lowest harmonics, that is the written notes. The picture of a resonant sound on an analyser can mislead.",
   "A weak drum may be a good drum that is covered. Check that before you replace it.",
+  "Noise behind a sampled voice: under the words the voice hides it, in the pauses nothing does. So clean the pauses with a gate (it closes when the level drops), and judge that with the music running, not in solo. Do it before any heavy distortion, which lifts what is left.",
   "Masking is also useful: a quiet noise layer hides an edit, a kick hides the start of a bass note, percussion hides the hiss of a recording.",
   "A layer so quiet that nobody misses it when muted only covers others. Take it out, unless the groove falls apart without it.",
   "In mono everything shares one place, so masking is worst there. A balance that is clear in mono is nearly always clear in stereo."
@@ -325,11 +330,6 @@
   {
    "name": "Masking and frequency selectivity, University of Washington",
    "url": "https://faculty.washington.edu/akclee/PDF/Masking_Fequency_Selectivity.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Auditory masking, encyclopedia article",
-   "url": "https://en.wikipedia.org/wiki/Auditory_masking",
    "read": "31 Dec 2026"
   }
  ],

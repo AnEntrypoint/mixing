@@ -7,7 +7,7 @@
  "why": "A mix is hundreds of small settings that lean on each other. Turning a few knobs back by hand rarely brings you to the place you came from, so the good state has to be stored, not remembered. And a new version always seems better for a while because it is new. Only the old file beside it, at the same loudness, tells whether it is.",
  "steps": [
   "Give every version a number and never write over one: song_mix01, song_mix02. Save the project and the exported file under the same name on the same day. Never use the word final.",
-  "When a mix is good, freeze that state: save the project, store a mixer snapshot if your program has one, export the file. Render tracks with much automation first, because some snapshots overwrite automation when recalled.",
+  "When a mix is good, freeze that state: save the project, store a mixer snapshot (all fader and device settings under one name) if your program has one, export the file. Render tracks with much automation first, because some snapshots overwrite automation when recalled.",
   "Collect all wishes for one round in one list before you open anything. Each line: time, sound, what is wrong, how much. One person speaks for the group. Ask back where a word is vague. The table below gives first tries.",
   "Sort: things that contradict each other go back to the client, song changes are set apart, the rest goes from large to small. A voice moved by 1 dB can settle three other lines.",
   "Open the project and prove that it still plays the same. Export it again without any change and subtract the old file. Random modulation leaves something, everything else should cancel. If it doesn't, find out first which device or sample is missing.",
@@ -47,7 +47,7 @@
     [
      "harsh, hurts",
      "the loudest sound at 2 to 5 kHz -1 to -2 dB",
-     "de-esser or dynamic EQ on it"
+     "de-esser or dynamic EQ on it (both turn a band down only while it is too loud)"
     ],
     [
      "no punch",
@@ -353,11 +353,12 @@
   },
   {
    "name": "Plain tools",
-   "change": "Work with what comes with your program and use a special device only for a colour that you want. Projects then open complete after years and with other people. Print the tracks where you made an exception."
+   "change": "Work with what comes with your program and use a special device only for a colour that you want. They cost less computing power and no time for choosing. Projects then open complete after years and with other people, while a mix with ten missing devices is no longer the mix you left. Print the tracks where you made an exception."
   }
  ],
  "notes": [
-  "An older version of a device can distort in a way on which the sound was built, and a cleaner update removes it. Look for a legacy mode, or print the part before you update.",
+  "An older version of a device can distort in a way on which the sound was built, and a cleaner update removes it. Look for a legacy mode (the device then works like its old version), or print the part before you update, and compare the two versions by ear at equal level.",
+  "An effect hit that was right last month can be far too loud now, and a loop meant for eight bars may run through to the end. You stop hearing such things when you work on them daily. Let the whole track loop in a pause, listen without editing, and mend or write down each one at once, before the ear accepts it again.",
   "The history of a mixer is for small steps back in one sitting. It can be gone after you reopen the project. A saved snapshot or project is for whole states.",
   "Some makers measure the width of an EQ bell 3 dB under its peak, others at half of its gain, some change method at 6 dB. A quick test: a bell at 1 kHz of one octave, read the gain at 707 Hz.",
   "What a client calls a fault may be your choice. Say so once, with the reason, then do as they ask. It is their song.",

@@ -9,7 +9,7 @@
   "At home, choose lossless files at 44.1 or 48 kHz, 16 or 24 bit, WAV or AIFF: they load on every player, old ones too. Bring the tracks to one loudness by their gain value: read the full passage of each, and turn the loud ones down. Never raise a master, it clips.",
   "In the booth set all EQs to flat, all effects off, channel fader up, crossfader out of use. Listen to what is playing and note where its meter stands.",
   "Load the first track and go to its fullest passage: kick, bass, percussion and synths together, not the intro. Turn the gain until the channel meter stands around 0 with the highest peaks near +6, on mixers whose meter shows an average. On those that show peaks, highest peaks at 0. Set the output so that it reads the same, then leave the output alone.",
-  "Cue the next track on headphones while its fader is still down. Listen for effects left on. Then blend cue and output half and half and hear whether they fit. Set its gain by the meter first, then by ear against the running track.",
+  "Cue the next track on headphones while its fader is still down. Listen for effects left on. Then blend cue and output half and half and hear whether they fit. Set its gain by the meter first, then by ear against the running track. When you take over from someone, match their level, not your own habit.",
   "Before it comes in: low knob fully down, mid knob down to about a third. Start it on the first beat of a phrase of 8 or 16 bars. Raise the fader over 4 to 8 bars.",
   "Over the next 8 to 16 bars cross the mids slowly in opposite directions, correcting by ear. High knobs a little down on one of them if two hi-hats hiss together.",
   "Swap the lows in one move on the first beat of a phrase, a drop or a break: one hand down, one hand up. Never both up. This is the moment the room feels the change.",
@@ -283,7 +283,7 @@
    "below": "abrupt",
    "above": "two songs argue",
    "moves": "long in melodic styles, short in hip-hop",
-   "basis": "several"
+   "basis": "estimate"
   },
   {
    "name": "Boost by an EQ knob",
@@ -323,7 +323,7 @@
   },
   {
    "name": "Booth monitor",
-   "sweet": "just loud enough to beat without strain",
+   "sweet": "about 90 to 95 dBA, just loud enough to beat without strain",
    "range": "85 to 100 dBA",
    "below": "you turn up the headphones instead",
    "above": "ringing ears",
@@ -376,12 +376,12 @@
   {
    "hear": "grainy, soft kick",
    "cause": "tempo changed at fixed pitch",
-   "fix": "key lock off for small changes"
+   "fix": "key lock (tempo changes, pitch stays) off for small changes"
   },
   {
    "hear": "the bass of the closed track still comes through",
    "cause": "the EQ takes only about 16 dB",
-   "fix": "use the isolator setting, two EQs in a row, or the channel's filter"
+   "fix": "use the isolator setting (an EQ that takes a band out completely), two EQs in a row, or the channel's filter"
   },
   {
    "hear": "an old or open track sounds small after a loud one",

@@ -4,26 +4,26 @@
  "section": "styles",
  "summary": "A complete mix plan for a band with drums, bass, guitars and a singer: kit, bass and voice hold the middle, guitars hold the sides, and the chorus grows by rides of rooms and guitars.",
  "choose": "For bands played by hand: rock, indie, alternative, punk, garage, classic and hard rock. With down-tuned walls of distortion and fast double kicks take metal. With programmed drums and a voice far in front take pop, with acoustic instruments and little or no kit acoustic-and-folk.",
- "why": "Every part of a rock band fills the middle: snare, guitars, voice and the top of the bass all live between 200 Hz and 5 kHz. Distorted guitars are there all the time and at one level, so within an hour they take over if nobody holds them down. The plan therefore sorts by place before anything else: hits and words in the middle, sustained chords at the edges. Power is mostly contrast: a chorus sounds big because the verse was smaller.",
+ "why": "Snare, guitars, voice and the top of the bass all live between 200 Hz and 5 kHz. Distorted guitars are there all the time at one level, so within an hour they take over if nobody holds them down. The plan therefore sorts by place before anything else: hits and words in the middle, sustained chords at the edges. Power is mostly contrast: a chorus sounds big because the verse was smaller.",
  "steps": [
   "Make groups: close drums, overheads, rooms, all three into one drum group; bass; rhythm guitars; lead guitar and keys; lead voice; backing voices; two or three returns (channels that hold only reverb or echo). Mark who leads in each section.",
   "Drums first, from the outside in. Overheads alone at 70 to 100 % width, then rooms, then kick, snare and toms one by one. Flip the polarity of each once (turn the wave upside down) and keep the side with more body. If a drum gets bigger when you pull its fader down, it was cancelling: move it by samples until the lows add (overheads-and-rooms).",
-  "Balance the kit: snare peaks within 1 dB of the kick, toms 1 to 4 dB under, overheads 4 to 8 dB under. Snare low cut 80 to 100 Hz. Kick: weight at 60 to 90 Hz, 3 to 6 dB out at 250 to 450 Hz, click at 3 to 5 kHz. Listen at low volume: if you can follow the kick there, it has enough click.",
+  "Balance the kit: snare peaks within 1 dB of the kick, toms 1 to 4 dB under, overheads 4 to 8 dB under. Snare low cut 80 to 100 Hz. Kick weight at 60 to 90 Hz, 3 to 6 dB out at 250 to 450 Hz, click at 3 to 5 kHz. If you can follow the kick at low volume, it has enough click.",
   "Bass: low cut 30 Hz, compress 4 to 5 dB at 3:1, peaks 2 to 5 dB under the kick. Usual split: the kick is short and heavy at 60 to 90 Hz, the bass fills 50 to 100 Hz between its hits. If the kick is to stand well forward, thin the bass at 60 to 90 Hz. For a line that can be heard, lift 700 Hz to 1.5 kHz or add a driven copy 8 to 14 dB under.",
-  "Guitars: two real takes at 90 to 100 % left and right. Low cut 80 to 120 Hz, top closed from 8 to 12 kHz, 2 to 3 dB out near 300 Hz if chords are thick. Bring the group up from silence until the chords carry the song, then take 1 dB back. In solo they sound thin. With the bass they sound whole.",
-  "Voice into the running band. It ends 2.5 to 4 LU under the whole mix (LU is a step of loudness, equal to 1 dB), so nearly as loud as all the rest together. If words sink, first take 2 to 3 dB out of the guitars at 2 to 4 kHz, best only while there is singing, then raise the voice by 0.5 dB.",
-  "Dynamics in small steps: 3 to 5 dB on the snare, 6 to 10 dB on the loudest kicks, 2 to 4 dB on the drum group at 2:1 to 4:1. Then a crushed copy of kick, snare and toms without cymbals, 12 to 15 dB under the dry kit. Raise it until you miss it when muted, then back 1 to 2 dB.",
+  "Guitars: two real takes at 90 to 100 % left and right. Low cut 80 to 120 Hz, top closed from 8 to 12 kHz, 2 to 3 dB out near 300 Hz if chords are thick. Bring the group up from silence until the chords carry the song, then take 1 dB back. Thin in solo, they sound whole with the bass.",
+  "Voice into the running band. It ends 2.5 to 4 LU under the whole mix (LU: 1 dB on a loudness meter, which reads LUFS), so nearly as loud as all the rest together. If words sink, first take 2 to 3 dB out of the guitars at 2 to 4 kHz, best only while there is singing, then raise the voice by 0.5 dB.",
+  "Dynamics in small steps: 3 to 5 dB on the snare, 6 to 10 dB on the loudest kicks, 2 to 4 dB on the drum group at 2:1 to 4:1. On the kick 4:1 with 5 to 10 ms of attack and 50 to 100 ms of release, on the snare 5 to 10 ms and 100 to 200 ms. Then a crushed copy of kick, snare and toms without cymbals, 12 to 15 dB under the dry kit. Raise it until you miss it when muted, then back 1 to 2 dB.",
   "Space: the recorded room is the reverb of the kit. For the voice a slap (one short repeat, 80 to 120 ms) and an eighth echo, plus a low plate of 1 to 1.5 s if the song has gaps. Lead guitar: quarter or dotted eighth echo 12 to 18 dB under. Low cut 250 Hz on all returns. Bass stays dry.",
-  "Now make the song grow. From verse to chorus: rooms +2 to 6 dB, guitars +1 to 2 dB, second pair in, voice +0.5 to 1.5 dB, crushed copy +1 to 3 dB. Listen across the change without touching the monitor.",
-  "Bus compressor last or from the very start, but decide: 2:1, attack 30 ms or slower, automatic release, up to 3 dB at the loudest hits. Compare at matched level. If guitars rise while snare hits get smaller, take half. Then mono, small speaker, whisper level."
+  "Now make the song grow. From verse to chorus: rooms +2 to 6 dB, guitars +1 to 2 dB, second pair in, voice +0.5 to 1.5 dB, crushed copy +1 to 3 dB. Keep the monitor level.",
+  "Bus compressor last or from the very start, but decide: 2:1, attack 10 to 30 ms (30 or the slowest setting under heavy guitars), automatic release, 1 to 2 dB, 3 at the loudest hits. At matched level, if guitars rise while snare hits get smaller, take half. Then mono, small speaker, whisper level."
  ],
  "charts": [
   {
    "kind": "levels",
    "name": "Balance in the chorus",
    "basis": "estimate",
-   "text": "Each part alone, measured with a loudness meter over a full chorus, against the lead voice. Added up, the voice lies about 3.5 LU under the whole mix. Kick and bass read low on such a meter because it counts lows less.",
-   "unit": "LU against the lead voice, short-term loudness of each part alone",
+   "text": "Each part alone on a loudness meter over a full chorus, against the lead voice. Added up, the voice lies about 3.5 LU under the whole mix. Kick and bass read low: this meter counts lows less.",
+   "unit": "LU against the lead voice, short-term",
    "rows": [
     {
      "name": "Lead voice",
@@ -91,7 +91,7 @@
    "kind": "field",
    "name": "Places",
    "basis": "estimate",
-   "text": "From above, listener in front, drums as the audience sees them. The middle has five tenants and no guitars. The lead guitar moves in only when nobody sings.",
+   "text": "From above, drums as the audience sees them. No guitars in the middle: the lead guitar moves in only when nobody sings.",
    "items": [
     {
      "name": "Voice",
@@ -183,7 +183,7 @@
    "kind": "chain",
    "name": "The drum group",
    "basis": "estimate",
-   "text": "The group that carries the style. Times and ratios are taught, the amounts are mostly ours. Close tracks are cleaned before they arrive here.",
+   "text": "Times and ratios are taught, the amounts are mostly ours. Close tracks are cleaned before they arrive here.",
    "blocks": [
     {
      "name": "Balance",
@@ -226,7 +226,7 @@
    "kind": "bands",
    "name": "Who owns what",
    "basis": "estimate",
-   "text": "For guitars in standard tuning. Where two rows overlap, one gives way: guitars to the voice, bass to the kick for the length of a hit.",
+   "text": "Standard tuning. Where rows overlap, guitars give way to the voice, bass to the kick for the length of a hit.",
    "rows": [
     {
      "name": "Bass, root",
@@ -330,7 +330,7 @@
    "kind": "time",
    "name": "How the chorus gets bigger",
    "basis": "estimate",
-   "text": "Fader moves over verse, chorus, bare bridge and last chorus, eight bars each. That rooms are ridden by section is taught, the sizes are ours.",
+   "text": "Verse, chorus, bare bridge and last chorus, eight bars each. Riding rooms by section is taught, the sizes are ours.",
    "x": "bars",
    "y": "dB against the verse",
    "low": -4,
@@ -568,19 +568,19 @@
   "Mute the guitars: width and drive are gone, but voice and snare do not get clearer. If they do, trim the guitars.",
   "Mute the bass: the guitars turn thin at once.",
   "Going from verse to chorus at a fixed monitor level feels like a door opening. The meter shows 2 to 4 LU more, not 6.",
-  "In mono the guitars lose about 3 dB against the middle and keep their tone. The song still works.",
+  "In mono the guitars lose about 3 dB against the middle and keep their tone.",
   "Left and right guitars read within 1 dB over a chorus."
  ],
  "faults": [
   {
    "hear": "the guitars win and the drums get smaller by the hour",
    "cause": "the pair was raised each time something seemed weak",
-   "fix": "guitar group down 2 dB, then raise only what you miss. Keep a note of the level from step 5"
+   "fix": "guitar group down 2 dB, back to the level of step 5"
   },
   {
    "hear": "kick and bass are late and slow",
    "cause": "kick weight near 55 Hz arrives after the click, or the bass starts early or late",
-   "fix": "low cut nearer the weight, a sample with a short tail, shift the bass by up to 8 ms against the kick. Timing does more here than level"
+   "fix": "low cut nearer the weight, a sample with a short tail, shift the bass by up to 8 ms against the kick. Timing does more than level"
   },
   {
    "hear": "wall of mud in the chorus",
@@ -616,7 +616,7 @@
  "variants": [
   {
    "name": "Hard left, middle, hard right only",
-   "change": "No place in between. Two parts and a middle that never wander when the listener moves, while a part half way needs about 6.5 dB of difference and does wander. Costs 3 dB of the sides in mono at a pan law of -3 dB. Wins with one or two guitars and few tracks."
+   "change": "No place in between. These three places stay put when the listener moves. A part half way out needs about 6.5 dB more in one speaker than in the other, and it wanders. In mono the sides lose 3 dB against the middle (at a pan law of -3 dB). Wins with one or two guitars and few tracks."
   },
   {
    "name": "Kick forward, bass thin",
@@ -628,7 +628,7 @@
   },
   {
    "name": "Classic and blues rock",
-   "change": "One guitar left with its room on the right, organ against it. Overheads carry the kit, bass as loud as the kick, bus 1 to 2 dB, master at -12 to -10 LUFS."
+   "change": "One guitar left with its room on the right, organ against it. Overheads carry the kit, bass as loud as the kick, master at -12 to -10 LUFS."
   },
   {
    "name": "Hard rock with keys and choirs",
@@ -644,15 +644,14 @@
   }
  ],
  "notes": [
-  "In award-nominated rock songs from 1990 to 2020 the voice stood 0.2 dB over all other parts together (A-weighted). In pop it was 2.7, in metal -3.1. In rock, voice and band are equals.",
-  "A study of 1501 mixes of ten songs, mostly rock, found that they differed first in loudness, then in brightness, far less in bass, least in width. Check brightness against a reference right after loudness.",
-  "Nine charting rock and alternative songs measured -11.9 to -5.1 LUFS over the whole song, -8.1 on average, with choruses near -5.3 at the loudest. Rock is as loud as dance music today. These are masters: a mix reads 6 to 12 dB lower.",
-  "Rock records are a little darker than pop and clearly darker than electronic music. With a dance track as reference you overdo the cymbals.",
-  "Clients often expect a listening copy at -7 to -6 LUFS. Limit that copy only (preparing-for-mastering).",
-  "Among ten styles measured, rock, pop and rap have the smallest spread between loud and quiet moments. Spread that work over many small stages.",
-  "The bus compressor may take 2 to 3 dB from the bass in loud choruses. Ride it back.",
-  "Left for mastering: 1 dB of tone, 2 to 4 dB of limiting, the ceiling. Everything about balance is done here.",
-  "For a program: measure each group over the loudest chorus in LUFS, set the offsets of the chart, render, compute voice against mix, then correct guitars and not the voice until it reads -4 to -2.5 LU."
+  "In award-nominated rock songs from 1990 to 2020 the voice stood 0.2 dB over all other parts together (A-weighted). Voice and band are equals here.",
+  "A study of 1501 mixes of ten songs, mostly rock, found that they differed most in loudness, then in brightness, far less in bass and width. So check brightness right after loudness.",
+  "Nine charting rock and alternative songs measured -11.9 to -5.1 LUFS over the whole song, -8.1 on average, with choruses near -5.3 at the loudest. Rock is as loud as dance music today. These are masters: in the study above, mixes without mastering gathered near -12.9 LUFS. Clients often expect a listening copy at -7 to -6 LUFS: limit that copy only.",
+  "Rock records are clearly darker than electronic music. With a dance track as reference you overdo the cymbals.",
+  "Rock, pop and rap have the least spread between loud and quiet moments of ten styles measured. Get there in many small stages.",
+  "The bus compressor may take 2 to 3 dB from the bass in loud choruses: ride it back.",
+  "Left for mastering: 1 dB of tone, 2 to 4 dB of limiting, the ceiling.",
+  "For a program: set the offsets of the chart in LUFS over the loudest chorus, then correct the guitars, not the voice, until the voice reads -4 to -2.5 LU against the mix."
  ],
  "refs": [
   {

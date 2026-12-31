@@ -9,7 +9,7 @@
   "Listen first. High-pass the listening path at 200 Hz (laptop), then at 400 Hz (phone), in mono, softly (small-speaker-check). Can you sing the bass line? If yes, stop.",
   "Make a copy: a send, a second track, or a tool with a mix knob and filters on the wet part. Leave the original clean.",
   "If the bass is a pure sine or nearly, distort the copy first and filter behind. If you cut the lows first, nothing is left to distort. If the bass is rich, high-pass at 100 to 150 Hz first, then drive it: less mud.",
-  "Drive the copy hard. For a sine take a lopsided, tube-like curve, 9 to 12 dB over the end of the curve (the level where it stops rising). It gives the 2nd, 3rd, 4th and 5th overtones in a row, and the ear needs neighbours to name the pitch.",
+  "Drive the copy hard. For a sine take a lopsided, tube-like curve, 9 to 12 dB over the end of the curve (the level where it stops rising). It gives the 2nd, 3rd, 4th and 5th overtones in a row (counted as multiples: the note itself is the 1st), and the ear needs neighbours to name the pitch.",
   "Filter the copy: high-pass at 100 to 150 Hz with 24 dB an octave, low-pass at 1.5 to 3 kHz. For fuzz with an edge let it up to 6 kHz. The copy alone now sounds like a thin buzz with the right notes.",
   "Flip its polarity while original and copy play at like level. Keep the position with more low end. The filter turns the phase around the crossing.",
   "Pull the copy down, put the 400 Hz filter back on the listening path, play the whole mix and raise the copy until you can just follow the line.",
@@ -21,7 +21,7 @@
    "kind": "time",
    "name": "What drive makes out of a 50 Hz sine",
    "basis": "worked",
-   "text": "Each point is one overtone, lines only connect them. A soft curve gives odd ones only and dies out fast: at 350 Hz nothing useful is left. The lopsided curve, driven 12 dB over, gives each multiple and still has -21 dB at 200 and 250 Hz and about -30 at 350 to 400. A phone needs that much.",
+   "text": "Each point is one overtone, lines only connect them. A soft curve gives odd multiples only. At 6 dB over it dies out fast: -41 dB at 350 Hz is nothing useful. At 12 dB over it still has -26 there, but with gaps at 100, 200, 300 and 400 Hz, so the pitch is harder to name. The lopsided curve at 12 dB over fills these gaps: about -21 dB at 200 and 250 Hz, -30 at 350 to 400. A phone needs that much.",
    "x": "Hz",
    "y": "dB against the 50 Hz tone",
    "low": -60,
@@ -274,7 +274,7 @@
    "below": "weight, not clarity",
    "above": "buzz beside the bass",
    "moves": "the lower the notes, the more it takes above 200 Hz",
-   "basis": "several"
+   "basis": "estimate"
   },
   {
    "name": "High-pass on the copy, after the drive",
@@ -323,11 +323,11 @@
   },
   {
    "name": "Lift of the attack on a bass that is rich already",
-   "sweet": "+1 dB from 1.2 kHz up",
+   "sweet": "a little, about +1 dB, from 1.2 kHz up",
    "range": "+0.5 to +3 dB",
    "below": "lost in a full mix",
    "above": "it becomes an effect",
-   "moves": "choose it in the mix, alone it is hardly heard",
+   "moves": "choose it in the mix, alone it is hardly heard; the corner is taught, the dB are ours",
    "basis": "once"
   },
   {
@@ -404,7 +404,7 @@
   },
   {
    "name": "Tied noise",
-   "change": "A quiet noise layer with the envelope of the bass, band 200 to 1000 Hz. It shows rhythm, not pitch. Good under a steady sub."
+   "change": "A quiet noise layer, band 200 to 1000 Hz, with the envelope of the bass: it shows rhythm, not pitch. Multiply the noise with the bass tone (ring modulation) and it also pulses in step with the note, so the pitch comes through an octave up. Light drive behind it, then mix in just enough to follow the line. Good for a sine or a long low drum under 40 Hz, where even many subwoofers give little."
   },
   {
    "name": "A click",
@@ -426,19 +426,15 @@
  "notes": [
   "Devices differ by an octave or more. One guide puts phones at 800 Hz, tablets at 400, laptops at 200, another says that phones give little under 200. The safe rule: the line is readable from what it has above 200 Hz, better also above 400.",
   "After you strengthen the low end the ear hears more of the low mids too. Listen to them again before you correct them.",
+  "Some tools let you mix even and odd overtones. Set the drive first, then this balance (more even ones for round and an octave up, more odd ones for hard and hollow), then the filter on the driven part.",
   "Not each low sound needs this. If the sub only doubles a bass an octave higher, the phone plays the upper one and all is well.",
-  "If your speakers don't show the sub, put strong distortion on kick and sub for a minute. Gaps and timing faults become plain. Take it off again.",
+  "If your speakers don't show the sub, put strong distortion on kick and sub for a minute. Gaps, timing faults and the shape of the sub's envelope become plain, so set them now. Then take it off again.",
   "Percussion and kicks profit too: a pitch-swept sine that vanishes gets a trace of drive, and the overtones sweep with it."
  ],
  "refs": [
   {
-   "name": "8 tips for mixes on small speakers",
+   "name": "8 tips for great mixes on small speakers, Waves Audio",
    "url": "https://www.waves.com/tips-for-great-mixes-on-small-speakers",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Make bass audible on phone speakers",
-   "url": "https://blog.landr.com/make-bass-audible-phone-speakers",
    "read": "31 Dec 2026"
   }
  ],

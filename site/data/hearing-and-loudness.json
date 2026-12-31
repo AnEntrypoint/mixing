@@ -12,7 +12,7 @@
   "Then turn down by 20 dB. Bass and the very top will shrink, that is normal. Check only this: is the lead still clear, does the bass line still exist through its harmonics (overtones)? Do not add bass here.",
   "Turn up for one minute, 6 to 10 dB over the mark, and listen for pain between 2 and 5 kHz. What hurts there is too loud also at low volume, you just did not notice.",
   "After you removed an excess, for example 6 dB of sub, do not judge at once. The corrected version will seem thin. Rest 5 to 10 minutes or play a reference for one minute, then decide.",
-  "Once per hour let something fixed have a say: a reference piece, or its averaged curve on an analyser. Ears drift, the reference does not.",
+  "Once per hour let something fixed have a say: a reference piece, or its averaged curve on an analyser. After an hour of bass-heavy music the ear hears less of the lows and you add more without noticing. Look at the range under 120 Hz beside the reference, listen to it for a minute, and only then touch the bass. Ears drift, the display does not.",
   "Next morning, before you play anything else, listen once from start to end at the marked level and write down the first three thoughts. These are worth more than the last hour of the evening."
  ],
  "charts": [
@@ -130,7 +130,7 @@
    "kind": "levels",
    "name": "What a tone counts for on a loudness meter",
    "basis": "measured",
-   "text": "Tones of the same peak level, read in LUFS against 1 kHz. The meter also discounts bass, but far less than the ear does at moderate volume. Deep sub still uses the whole headroom (the free room under full scale).",
+   "text": "Tones of the same peak level, read on a loudness meter (LUFS) against 1 kHz. One LU is its step and equals 1 dB. The meter also discounts bass, but far less than the ear does at moderate volume. Deep sub still uses the whole headroom (the free room under full scale).",
    "unit": "LU, a tone at 1 kHz = 0",
    "rows": [
     {
@@ -200,9 +200,7 @@
    "lines": [
     {
      "name": "Burst against a long tone",
-     "points": [
-      [5, 16], [10, 13], [20, 10], [35, 7.5], [50, 6], [75, 4.3], [100, 3], [150, 1.3], [200, 0], [300, 0]
-     ],
+     "points": [[5, 16], [10, 13], [20, 10], [35, 7.5], [50, 6], [75, 4.3], [100, 3], [150, 1.3], [200, 0], [300, 0]],
      "text": "about 3 dB for each halving of the length under 200 ms"
     }
    ]
@@ -312,7 +310,7 @@
   {
    "hear": "a sweeping narrow lead is unbearable at some moments",
    "cause": "a resonance passes 1 to 5 kHz with unchanged level",
-   "fix": "lower the resonance or the level by 3 to 6 dB while it passes, by automation or dynamic-eq"
+   "fix": "lower it by 3 to 6 dB only while it passes: automation, dynamic-eq, or a de-esser whose band is moved down from the esses to about 2 to 4 kHz. A fixed cut there takes the life out of the sound"
   },
   {
    "hear": "the mix gets brighter from hour to hour",

@@ -7,12 +7,12 @@
  "why": "Dark is a comparison, not a property. The ear takes the balance it has heard for an hour as normal, so a missing top goes unnoticed until another track plays. And it weighs regions against each other: a hump at 250 Hz makes a sound top seem dull, and a hissing riser makes the drop behind it seem dark. An equalizer can only lift what is there. If no instrument plays above 8 kHz, a shelf raises noise.",
  "steps": [
   "Play 20 seconds of a finished track of the same kind at the same loudness, then yours. Rested ears, no loud work before. If both are dull, it is the speakers: tweeters below ear height, turned away, or a room full of curtains. Test on headphones.",
-  "Test the low middle before the top. Bell of -3 dB at 300 Hz, Q 0.8, on the mix bus for ten seconds. If the mix opens, the top was never missing: take the bell off and go to muddy-mix.",
-  "High-pass the whole mix at 8 kHz and turn up. What plays there? Nothing or only hiss: the arrangement has no top. Add a part that lives there (ride, shaker, a top loop, a noise layer on the snare or hat) or let an existing one through. Something is there but low: raise that part by 1 to 2 dB.",
+  "Two tests on the mix bus (the channel everything runs through), each for ten seconds and at matched loudness, because a cut anywhere below makes the top seem brighter. First a bell of -3 dB at 300 Hz, Q 0.8 (Q is the narrowness, under 1 is wide). Then in its place a shelf of +3 dB from 6 kHz. Which one brings your mix nearer to the finished track? The bell: the top was never missing, go to muddy-mix. The shelf: go on. If you cannot decide, read an analyser against the finished track, 200 to 500 Hz and above 6 kHz: the larger difference is the cause. Take both filters off.",
+  "High-pass the whole mix at 8 kHz and turn up, then do the same with the finished track. What plays there? Nothing or only hiss: the arrangement has no top. Add a part that lives there (ride, shaker, a top loop, a noise layer on the snare or hat) or let an existing one through. Something is there but low: raise that part by 1 to 2 dB.",
   "Look for what closed it. Bypass, one after another at matched level: low-passes, tape and tube drive, de-essers, resonance tools, the limiter. A de-esser or adaptive tool that works all the time is the usual find. Set it to act only on the hard moments.",
   "Listen to the hits. If they are dull rather than the tone, a compressor swallows the fronts: attack 10 to 30 ms instead of 1, or less reduction. A clipper that takes more than 5 dB off hats and snare does the same.",
-  "Dull only after a build: turn the riser or noise sweep down by 3 dB, then 6. If the drop now seems bright, the sweep was too loud. Do not answer with yet another sweep.",
-  "Now lift, by name. Words, picks and sticks unclear: +1 to +2 dB at 2 to 5 kHz on the lead part. Clear but closed: shelf from 10 kHz, +1 to +3 dB on the lead, and -1 to -3 dB on pads and backing. De-ess first.",
+  "Dull only after a build? Pause ten seconds and start right at the drop. Dull again: it is the drop itself, go on. Open now: the build spoiled it by contrast. Turn the riser or noise sweep down by 3 dB, then 6. If the drop now seems bright, the sweep was too loud. Do not answer with yet another sweep.",
+  "Now lift, by name. Words, picks and sticks unclear: +1 to +2 dB at 2 to 5 kHz on the lead part. Clear but closed: shelf from 10 kHz, +1 to +3 dB on the lead, and -3 to -1 dB on pads and backing. De-ess first.",
   "Everything right and still a shade dark: a very wide lift of 0.5 to 2 dB on the whole mix, from 10 kHz up. Compare at equal loudness, once loud, once soft, and again tomorrow morning."
  ],
  "charts": [
@@ -20,7 +20,7 @@
    "kind": "table",
    "name": "Find the cause",
    "basis": "estimate",
-   "text": "Two tests come before any lift: another track, and the low middle.",
+   "text": "Two tests come before any lift: another track, and the low middle against the top.",
    "head": [
     "Test",
     "If this happens",
@@ -35,10 +35,16 @@
      "tweeters to ear height, break, headphones"
     ],
     [
-     "Bell -3 dB at 300 Hz on the sum, for a test",
-     "the mix opens",
+     "Bell -3 dB at 300 Hz against shelf +3 dB from 6 kHz, loudness matched",
+     "the bell comes nearer to the finished track",
      "low middle covers the top",
      "muddy-mix"
+    ],
+    [
+     "The same",
+     "the shelf comes nearer",
+     "the top is low",
+     "next rows"
     ],
     [
      "High-pass at 8 kHz, listen to the rest",
@@ -65,10 +71,10 @@
      "10 to 30 ms, less reduction"
     ],
     [
-     "Riser or sweep 3 to 6 dB lower",
-     "the drop seems bright",
-     "contrast",
-     "leave it lower"
+     "Start right at the drop, then with its build",
+     "dull only after the build",
+     "contrast with a loud riser",
+     "riser 3 to 6 dB lower"
     ],
     [
      "Lead alone against a finished lead",

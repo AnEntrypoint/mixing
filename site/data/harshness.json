@@ -322,8 +322,8 @@
    "name": "Dip on a kick click that rides over the mix",
    "sweet": "-2 dB, wide, 6 to 8 kHz",
    "range": "-5 to 0 dB",
-   "below": "ticks over everything",
-   "above": "kick vanishes on small speakers",
+   "below": "kick vanishes on small speakers",
+   "above": "ticks over everything",
    "moves": "its attack usually sits at 1 to 5 kHz",
    "basis": "once"
   },
@@ -405,11 +405,15 @@
   },
   {
    "name": "Own moving band",
-   "change": "A bell on the harsh tone, its gain pulled down by an envelope follower on the same sound. Attack and release can be fitted to the movement of the part."
+   "change": "A bell on the harsh tone, its gain pulled down by an envelope follower on the same sound. Attack and release can be fitted to the movement of the part. A de-esser does it too, if its band can be set down to the 2 to 5 kHz of a synth, well below the esses of a voice. A range that is pulled down for good makes the synth lifeless."
   },
   {
    "name": "Less level",
    "change": "Two hats 1 dB lower hurt less than any filter helps. Try it first."
+  },
+  {
+   "name": "Another first moment",
+   "change": "If only the start stings, for example a fast fall of pitch that zaps like a laser, exchange the first 5 to 30 ms for a softer attack: from another sample, or a longer attack with a click under it. Body and tail stay as bright as they were, where a filter would dull all of it."
   }
  ],
  "notes": [

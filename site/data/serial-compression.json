@@ -4,10 +4,10 @@
  "section": "dynamics",
  "summary": "Two or more compressors in a row, each doing a small share. The slow one levels phrases, the fast one catches single peaks, and neither is heard working.",
  "choose": "When one compressor cannot do the job without being heard: a voice or a bass with both wandering phrases and sudden peaks, and drums that pass through track, group and mix. Take one compressor if 3 dB are enough. If the phrases differ by more than 6 to 10 dB, level the clips or ride the fader first (level-rides), since no chain makes up for that well. Programmed parts with even notes need neither.",
- "why": "A single compressor has one set of times. Fast enough for a shout, it flutters on the phrase. Slow enough for the phrase, it lets the shout pass. Two stages split that up. Each takes a few dB, so each works near its threshold, where the change in gain is small and slow to be noticed. The side effects also stay small at each step: spill and breath rise a little instead of a lot. But the reductions add up, and above both thresholds the ratios multiply.",
+ "why": "A single compressor has one set of times. Fast enough for a shout, it flutters on the phrase. Slow enough for the phrase, it lets the shout pass. Two stages split that up. Each takes a few dB, so each works near its threshold, where the change in gain is small and slow to be noticed. The side effects also stay small at each step: spill (other instruments in the same microphone) and breath rise a little instead of a lot. But the reductions add up, and above both thresholds the ratios multiply.",
  "steps": [
   "Level the clips so that no phrase is more than about 6 dB away from its neighbours. Do the corrective EQ now.",
-  "First stage, the leveller: ratio 2:1, soft knee, attack 20 to 60 ms, release 300 to 700 ms or automatic. Lower the threshold until loud phrases show 2 to 4 dB and quiet ones about none. The needle should lean in and out slowly, not jump.",
+  "First stage, the leveller: ratio 2:1, soft knee (the reduction begins gradually, 6 to 10 dB wide), attack 10 to 60 ms, release 300 to 700 ms or automatic. Lower the threshold until loud phrases show 2 to 4 dB of gain reduction and quiet ones about none. The needle should lean in and out slowly, not jump.",
   "Match the output of this stage to its input by ear. Otherwise the next threshold sees another level each time you change something here.",
   "Second stage, the catcher: ratio 4:1 to 6:1, attack 1 to 5 ms, release 50 to 100 ms. Set the threshold so high that it moves only on single words or hits, by 2 to 4 dB. Between them it rests at zero.",
   "Listen to each with the other in bypass, then to both. Then swap the order: with peaks first, the leveller is not dragged down by single shouts; with levelling first, the catcher gets an even feed. Keep the better one.",
@@ -433,7 +433,7 @@
  ],
  "settings": [
   {
-   "name": "Reduction for each stage",
+   "name": "Gain reduction for each stage",
    "sweet": "2 to 4 dB",
    "range": "0.5 to 6 dB",
    "below": "the stage can go",
@@ -461,11 +461,11 @@
   },
   {
    "name": "Times of the leveller",
-   "sweet": "attack 20 to 60 ms, release 300 to 700 ms",
+   "sweet": "attack 10 to 60 ms, release 300 to 700 ms",
    "range": "10 to 100 ms, 200 ms to 3 s",
    "below": "works on syllables, like the second stage",
    "above": "phrase ends stay low",
-   "moves": "optical types do this by themselves",
+   "moves": "optical types (a lamp and a light sensor set the gain) do this by themselves",
    "basis": "estimate"
   },
   {

@@ -6,14 +6,14 @@
  "choose": "For every song with a kick or bass that should carry on large systems, on one speaker or on vinyl: dance music, hip-hop, pop, rock. For chamber, folk, ambient and orchestral recordings a natural spread down to about 80 Hz is fine and part of the room: there check only that nothing cancels. A bass made of beating, spread voices (reese) may live wide in the low mids, but still wants a still sub under it. If the low end is mono and yet weak, the cause is another: kick-and-bass-phase, sub-level.",
  "why": "Two speakers that push the same low wave together add up to 6 dB. If the low end sits in one side only, that speaker must swing twice as far for the same level, so headroom is gone. If both sides carry it at different moments, parts of it cancel, and they cancel differently at each note and at each place in the room. Large systems often feed all subwoofers with one mono signal, there the loss is complete. The ear needs little width down there: size comes from the harmonics above 150 Hz and from the contrast with wide parts around a still bass.",
  "steps": [
-  "Look first. Put a display of stereo spread over frequency, or a correlation meter by band (+1 both sides equal, 0 unrelated, -1 opposite), on the mix bus. In sections with kick and bass everything under 120 Hz should be a line, +0.9 or more.",
+  "Look first. Put a display of stereo spread over frequency, or a correlation meter by band (+1 both sides equal, 0 unrelated, -1 opposite), on the mix bus (the channel everything runs through). In sections with kick and bass everything under 120 Hz should be a line, +0.9 or more.",
   "Listen: low-pass the mix at 120 Hz and switch between stereo and mono. If level or tone changes, something is stereo down there.",
-  "Find who it is. Mute kick and bass. What remains below 120 Hz comes from other parts, and these are the usual cause: atmospheres, pads, voices, effect returns, sampled hits. Solo them one by one.",
+  "Find who it is. Mute kick and bass. What remains below 120 Hz comes from other parts, and these are the usual cause: atmospheres, pads, voices, effect returns (channels that carry only reverb or echo), sampled hits. Solo them one by one. As long as their low side signal is there, kick and bass seem to fight at every hit.",
   "Clean these at the source: low cut at 150 to 250 Hz on pads and atmospheres, 200 to 250 Hz on reverb and delay returns. If a pad needs its body, cut only its side signal at 150 Hz (middle-and-sides). Take back old low boosts before you add new cuts.",
-  "Make the bass foundation mono: one oscillator, one voice, no unison, no chorus, no delay, no reverb, in the middle. If its effects have separate left and right values, type the same into both.",
+  "Make the bass foundation mono: one oscillator, one voice, no unison (stacked detuned copies), no chorus, no delay, no reverb, in the middle. If its effects have separate left and right values, type the same into both.",
   "If the bass should be wide, split it. Sub: up to 120 Hz, a sine or the low-passed bass, middle. Top: low cut at 120 to 150 Hz, two voices left and right with almost no detune, or any method from stereo-width. Set the top by ear while the notes change: the root must not walk.",
   "For drums keep the kick mono below 150 Hz and let only its click or room be wide. Toms and claps with low rests: low cut or narrow below 150 Hz.",
-  "Only as a last step put a side low cut on the group or the mix bus, 100 to 120 Hz, 12 dB an octave. Switch it off and on. If you hear a difference, go back to step 3 and repair the part.",
+  "Prove it: put a side low cut on the mix bus, 90 to 120 Hz, 12 dB an octave, and switch it off and on. If the low end gets firmer with it, go back to step 3 and repair the part. Leave the cut in only as a last resort.",
   "Repeat steps 1 and 2 in each section and after each new sound that brings an effect with it."
  ],
  "charts": [
@@ -305,7 +305,7 @@
     {
      "name": "Top",
      "set": "low cut at 120 Hz, 24 dB an octave",
-     "why": "no fundamental reaches the sides"
+     "why": "no fundamental (lowest partial) reaches the sides"
     },
     {
      "name": "Top: drive",
@@ -314,12 +314,12 @@
     },
     {
      "name": "Top: two voices",
-     "set": "detune 1 to 5 cents, 30 to 70 % left and right",
+     "set": "detune 1 to 5 cents (100 are a semitone), 30 to 70 % left and right",
      "why": "width without beating"
     },
     {
      "name": "Both together",
-     "set": "one compressor or ducker, no more band splits",
+     "set": "one compressor or ducker (dips under the kick), no more band splits",
      "why": "moves as one instrument"
     },
     {
@@ -337,7 +337,7 @@
    "range": "80 to 200 Hz",
    "below": "rests of stereo reach clubs and vinyl cutting",
    "above": "low mids lose their room",
-   "moves": "acoustic music at the low end, club music at the high end",
+   "moves": "acoustic music at the low end, club music at the high end. For clean electronic basses 90 Hz is the hard limit and up to 200 Hz the aim",
    "basis": "several"
   },
   {
@@ -409,7 +409,7 @@
    "range": "100 to 600 Hz",
    "below": "side signal in the lows, mud",
    "above": "room without warmth",
-   "moves": "higher in full mixes",
+   "moves": "250 to 400 Hz in full mixes",
    "basis": "several"
   },
   {
@@ -442,7 +442,7 @@
   },
   {
    "hear": "the bass line wanders like a piano heard from its stool",
-   "cause": "a widener of all-pass filters reaches the lows, each note leans elsewhere",
+   "cause": "a widener of all-pass filters (they turn phase, not level) reaches the lows, each note leans elsewhere",
    "fix": "lower limit at 125 Hz or higher"
   },
   {
@@ -483,7 +483,7 @@
   },
   {
    "name": "Side low cut",
-   "change": "One filter on the side signal, also called elliptical filter or mono maker. For groups, samples, loops and finished files. Costs nearly nothing when the lows are already central: on our own test pieces corners at 100, 150 and 250 Hz changed the loudness by 0 to 0.14 LU."
+   "change": "One filter on the side signal, also called elliptical filter or mono maker. For groups, samples, loops and finished files. Costs nearly nothing when the lows are already central: on our own test pieces corners at 100, 150 and 250 Hz changed the loudness by 0 to 0.14 LU (loudness units, 1 LU = 1 dB)."
   },
   {
    "name": "Low band folded to mono",
@@ -491,7 +491,7 @@
   },
   {
    "name": "Lower limit in the widener",
-   "change": "The widening simply begins above the set frequency. Better than splitting into bands first, because nothing else is touched."
+   "change": "The widening simply begins above the set frequency. Better than splitting into bands first, because nothing else is touched. A plain low cut in front of the widener also protects the lows, but throws them away: fine for leads and stabs, not for a bass."
   },
   {
    "name": "Two voices above a sine",
@@ -510,6 +510,8 @@
   "Myth: below 80 Hz nobody hears a direction. The figure is a cinema convention. In studies listeners could place pure tones from about 63 Hz up when no room was in the way, and in a hall-sized test 40 Hz as well. In small rooms standing waves hide it. Keep lows central for headroom, clubs, vinyl and single speakers, not because the ear is deaf there.",
   "Songs that reached number one keep what lies under about 200 Hz in the centre.",
   "One speaker alone needs 6 dB more signal for the low level that two reach together. That is the headroom a one-sided bass costs.",
+  "A low layer that is welcome in an intro has to go when kick and bass enter. Automate its low cut from open to 200 Hz at that bar, or use a second, thinner version of the layer for the full part.",
+  "In a rack that splits the sound into bands, send the low band past the last effects straight to the output. Bit reduction, drive and reverb then touch only mids and highs. A lower split near 170 Hz is a starting place.",
   "Vinyl: large opposite lows lift the cutting head and make the needle jump. Cutting engineers mono the lows if you do not.",
   "Two subwoofers apart give holes across the floor even with a mono signal: 3.7 m apart near 70 and 100 Hz, side by side none. Stereo bass adds more holes on top. If you can choose, put the subs together.",
   "A soft side filter reaches far: a 6 dB one at 150 Hz leaves only about 20 dB of separation at 1 kHz, a 12 dB one with matched phase about 35 dB.",
@@ -531,16 +533,6 @@
   {
    "name": "Subjective evaluation of an emerging theory of low-frequency sound source localization, Proceedings of the Institute of Acoustics 36(2), 2014",
    "url": "https://www.ioa.org.uk/system/files/proceedings/aj_hill_moj_hawksford_subjective_evaluation_of_an_emerging_theory_of_low-frequency_sound_source_localization_in_clos.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Subwoofer location sensitivity for music soundstage reproduction, 11 September 2025",
-   "url": "https://www.theabsolutesound.com/articles/subwoofer-location-sensitivity-for-music-soundstage-reproduction/",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Bass in its place",
-   "url": "https://www.soundonsound.com/techniques/bass-place",
    "read": "31 Dec 2026"
   }
  ],

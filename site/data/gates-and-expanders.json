@@ -9,8 +9,8 @@
   "Place it first in the chain, before compression, distortion and reverb, and before any filter that moves. The threshold fits one level only: a sweeping filter in front would change that level all the time.",
   "Loop a piece that holds only the unwanted sound: the room, the hum, the spill of the other drums. Raise the threshold until nothing opens the gate any more.",
   "Widen the loop to the whole take. Look for single louder noises that still open it and go up another 1 to 2 dB. Then listen for lost word ends and soft hits: if some are gone, you are too high. The threshold belongs halfway between the loudest rubbish and the softest wanted sound.",
-  "If these two are too close, help the detector (what the gate listens to), not the threshold. Filter its input so that it hears mostly the wanted sound: for a snare low-pass it at 3 kHz, for toms cut the lows below 80 to 100 Hz so that the kick stays out.",
-  "Set how fast it opens (attack): as fast as it goes without a click, 0.1 to 1 ms for drums, 1 to 5 ms for speech, 5 to 20 ms for singing. If the front of the hit is missing, use look-ahead of 1 to 5 ms or feed the detector a copy that is 5 to 10 ms early.",
+  "If these two are too close, help the detector (what the gate listens to, also called key or sidechain), not the threshold. Filter its input so that it hears mostly the wanted sound: for a snare low-pass it at 3 kHz, for toms cut the lows below 80 to 100 Hz so that the kick stays out.",
+  "Set how fast it opens (attack): as fast as it goes without a click, 0.1 to 1 ms for drums, 1 to 5 ms for speech, 5 to 20 ms for singing. If the front of the hit is missing, use look-ahead (the gate delays the sound a little, so it sees the hit before it comes) of 1 to 5 ms, or feed the detector a copy that is 5 to 10 ms early.",
   "Set hold (stays open after the level has fallen) and release (how fast it closes). Drums: hold 40 to 100 ms, release 80 to 200 ms. Speech: hold 50 to 100 ms, release 100 to 300 ms. Turn release up until you no longer hear the closing, and stop before the next noise comes through.",
   "Set the depth (range). Start with 10 to 15 dB, not with full silence. Go deeper only if the leftover still disturbs in the full mix.",
   "If it chatters (opens and closes many times), add hold or hysteresis (closes at a lower level than it opens) of 3 to 6 dB.",
@@ -452,6 +452,11 @@
    "fix": "half the depth on snare, no gate on the kick, use overheads-and-rooms"
   },
   {
+   "hear": "some hits of a fast roll are missing",
+   "cause": "the gate has not closed and opened again between two hits, or the soft ones stay under the threshold",
+   "fix": "set it on the fastest place of the part: hold and release together shorter than the gap between hits, threshold a few dB lower, and watch that every hit lights the display. If that fails, use a detector that reacts to attacks only"
+  },
+  {
    "hear": "the tail of the drum is cut short",
    "cause": "hold and release too short",
    "fix": "longer release: a cut tail is more obvious than a little spill"
@@ -481,6 +486,14 @@
    "change": "In front of the reverb: a gate that lowers instead of opening, its detector high-passed at 7 kHz, attack and release 1 ms, hold 50 ms, depth 20 dB. Each ess is kept out of the reverb while the dry voice stays untouched. See de-essing."
   },
   {
+   "name": "Taking the click off a snare",
+   "change": "A slow gate removes the snap, so that a slappy sample sits behind the kick. Alone, raise the threshold until only the click is left, lengthen the attack until the click is gone (often 5 to 15 ms), then lower the threshold so that body and noise return. It needs a snare with body: one that is all click leaves nothing. See snare-and-clap."
+  },
+  {
+   "name": "Keeping the kick out of a reverb lane",
+   "change": "For a room made from a whole drum loop: the kick closes the gain of the reverb lane while it strikes, and the lane opens again with a soft rise of 30 to 80 ms. It must close fully. If a rest passes, a delay behind it repeats it as a false second kick; two gain stages in a row shut it for sure. See reverb-eq-and-ducking."
+  },
+  {
    "name": "Click for a trigger",
    "change": "A gate with look-ahead, threshold just under the peak of a kick and hold at zero, cuts the first few ms out of a silent copy. That click then drives the duckers. See ducking."
   },
@@ -504,7 +517,7 @@
   "Noise adds up over channels: ten with the same amount of unrelated noise are 10 dB louder than one. Cleaning each track first pays off on the mix bus.",
   "A transient shaper with less sustain shortens tails too, needs no threshold and treats soft and loud hits alike (transient-shaping). Try it first when there is no real noise.",
   "Gates need a threshold in dBFS at that spot: changing the gain before them means setting them again.",
-  "The famous big snare that stops suddenly is a gate on the room or reverb, keyed by the dry snare. See gated-and-reverse-reverb."
+  "The famous big snare that stops suddenly is a gate on the room or reverb, keyed by the dry snare. The same gate keeps a big room from running into the next note, and another sample as the key, such as the kick, makes the room open and close in its rhythm. See gated-and-reverse-reverb."
  ],
  "refs": [
   {

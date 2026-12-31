@@ -11,8 +11,8 @@
   "Mute all microphones that nobody uses. Every halving of the number of open ones gives 3 dB. Eight open against one cost 9 dB.",
   "Set the low cut of the voice before anything else: raise it until the voice gets thin, 200 Hz at most, then a little back. Send it to the wedge from before the channel's fader (pre-fader), so that your moves in the hall don't change the stage.",
   "Build the wedge mix: the player's own voice or instrument first, then only what they need for pitch and time. Usually voice, one harmony instrument, a little kick or snare. Ask for one thing at a time: less of what, more of what. First take away, then add.",
-  "Ring it out, wedge first: with everyone warned, raise the send slowly until one tone just begins to hang on after words. Find it by its sound (table) or with an analyser, cut it by 3 dB on a graphic EQ (fixed bands) or 5 to 6 dB with a narrow band, Q 8 to 12. Raise again, find the next.",
-  "Stop after five to seven rounds, or when three tones ring together. More cuts take the voice apart and give nothing. Then bring the send down by 6 dB, or as far as the player allows. That is your margin for the show.",
+  "Ring it out, wedge first: with everyone warned, raise the send slowly until one tone just begins to hang on after words. Find it by its sound (table) or with an analyser, cut it by 3 dB on a graphic EQ (fixed bands) or 5 to 6 dB with a narrow band, Q 8 to 12 (the higher the Q, the narrower). Raise again, find the next.",
+  "Stop after five to seven rounds, or when more than three tones ring together. More cuts take the voice apart and give nothing. Then bring the send down by 6 dB, or as far as the player allows. That is your margin for the show.",
   "Do the same with the main speakers, usually two or three cuts. Then check with the full band and with the singer walking where they will walk, also in front of the main speakers.",
   "In the show: at the first hint of a ring pull down the send or channel that was raised last, by 3 dB, at once. Look for the frequency afterwards."
  ],
@@ -396,7 +396,7 @@
    "range": "2 to 8",
    "below": "margin left unused",
    "above": "hollow voice, no more level",
-   "moves": "stop when three tones ring together",
+   "moves": "stop when more than three tones ring together",
    "basis": "once"
   },
   {
@@ -449,7 +449,7 @@
   "At show level a clap and a hard \"tsch\" into the open microphone end at once, no tone hangs on.",
   "The send goes up by 3 dB without a ring, also with the singer turned sideways.",
   "With the wedge EQ switched off and on at equal loudness the voice is still the same person.",
-  "The player stops pointing at the ceiling after the second song.",
+  "After the second song the player stops asking for more.",
   "Muting all wedges makes the sound in the hall clearer, but the balance stays."
  ],
  "faults": [

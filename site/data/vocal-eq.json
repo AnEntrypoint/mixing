@@ -7,12 +7,12 @@
  "why": "A voice is a tone rich in overtones, shaped by the mouth. The mouth makes peaks that move with each vowel (formants), so a fixed cut changes some vowels more than others. The microphone adds its own part: close to it the lows swell (proximity effect), off its axis the highs fade. That is why wide, small moves sound natural, and why narrow or deep cuts should act only on the notes that need them.",
  "steps": [
   "Loop a passage with loud and soft words and the band running. Match the output of the EQ to its input, so that you never judge by loudness.",
-  "Low cut: 12 or 18 dB an octave. Start at 80 Hz for a deep voice, 100 Hz for others, and raise it slowly until the voice gets thinner. Go back by a tenth to a fifth. Listen for the chest of the voice, not for the rumble: that you find out by eye on the meter of the compressor, which should no longer jump at a p or b.",
-  "Search the box. A bell with +6 dB, Q 2 (Q is the narrowness, 2 is about two thirds of an octave), swept from 150 to 600 Hz at low volume. Where the voice sounds as if from a carton, turn it to -2 to -4 dB and widen it to Q 1 to 1.4. Do the same for a nasal tone between 800 Hz and 1.5 kHz, with -1 to -3 dB.",
+  "Low cut (a filter that removes what lies under its corner): 12 or 18 dB an octave. Start at 80 Hz for a deep voice, 100 Hz for others, and raise it slowly until the voice gets thinner. Go back by a tenth to a fifth. Listen to the chest of the voice. Whether the rumble is gone you see on the meter of the compressor: it should no longer jump at a p or b.",
+  "Search the box. A bell with +6 dB, Q 2 (Q is the narrowness, 2 is about two thirds of an octave), swept from 150 to 600 Hz at low volume. Any lift sounds worse, so look only for the place where the fault you already heard, a voice as if from a carton, gets much stronger. Turn it to a cut of 2 to 4 dB there and widen it to Q 1 to 1.4. Do the same for a nasal tone between 800 Hz and 1.5 kHz, with a cut of 1 to 3 dB. If you find no such place, cut nothing.",
   "Put your compressor behind these cuts. Then go on with the lifts behind the compressor, or it would fight them (eq-before-or-after).",
   "Presence: a wide bell, Q 0.7 to 1, +1 to +3 dB at 3 to 5 kHz. Turn it up until the words step out of the band, then back by 1 dB. If it gets hard first, take the same range down in guitars and synths by 2 dB instead.",
-  "Air: a shelf from 10 to 12 kHz, +1 to +3 dB. Listen for breath and closeness. If the esses jump, begin the shelf higher or de-ess behind it.",
-  "Harsh only when loud? Then no fixed cut. One moving band at 2 to 5 kHz: 4:1, attack 10 to 20 ms, release 50 to 100 ms, 4 to 6 dB on the shouted words and nothing on the soft ones.",
+  "Air: a shelf (it lifts everything above its corner) from 10 to 12 kHz, +1 to +3 dB. Listen for breath and closeness. If the esses jump, begin the shelf higher or de-ess behind it.",
+  "Harsh only when loud? Then no fixed cut. One moving band (dynamic EQ, or one band of a multiband compressor) at 2 to 5 kHz: 4:1, attack 10 to 20 ms, release 50 to 100 ms, 4 to 6 dB on the shouted words and nothing on the soft ones.",
   "Ringing notes: find the note that jumps out, mostly between 3 and 8 kHz, sweep with a narrow bell until it screams, and cut it by 3 to 6 dB with Q 6 to 10, only while that note sounds (dynamic-eq). More than three such cuts mean another problem.",
   "Compare with bypass at equal loudness in the full mix, not alone. Then take every move back by a quarter and compare again. Often that is better."
  ],
@@ -245,8 +245,8 @@
   },
   {
    "name": "Cut of box",
-   "sweet": "-2 to -4 dB at 200 to 500 Hz, Q 1 to 1.4",
-   "range": "0 to -8 dB, 180 to 600 Hz",
+   "sweet": "2 to 4 dB at 200 to 500 Hz, Q 1 to 1.4",
+   "range": "0 to 8 dB, 180 to 600 Hz",
    "below": "cloudy, as if from another room",
    "above": "hollow and cold",
    "moves": "deeper on close microphones and in small rooms",
@@ -254,8 +254,8 @@
   },
   {
    "name": "Cut of nasal tone",
-   "sweet": "-1 to -3 dB at 800 Hz to 1.5 kHz, Q 1.5 to 2",
-   "range": "0 to -5 dB, up to 3 kHz",
+   "sweet": "1 to 3 dB at 800 Hz to 1.5 kHz, Q 1.5 to 2",
+   "range": "0 to 5 dB, up to 3 kHz",
    "below": "sounds as with a cold",
    "above": "the voice loses its middle on small speakers",
    "moves": "",
@@ -281,7 +281,7 @@
   },
   {
    "name": "Moving band on harsh words",
-   "sweet": "4:1, 10 to 20 ms, 50 to 100 ms, 4 to 6 dB at 2 to 5 kHz",
+   "sweet": "4:1, attack 10 to 20 ms, release 50 to 100 ms, 4 to 6 dB at 2 to 5 kHz",
    "range": "1 to 8 dB",
    "below": "words still hurt",
    "above": "loud words get dull and small",
@@ -290,8 +290,8 @@
   },
   {
    "name": "Cut of a ringing note",
-   "sweet": "-3 to -6 dB, Q 6 to 10, only while it sounds",
-   "range": "-1 to -12 dB, Q 4 to 20",
+   "sweet": "3 to 6 dB, Q 6 to 10, only while it sounds",
+   "range": "1 to 12 dB, Q 4 to 20",
    "below": "the note pierces",
    "above": "phasey, lisping",
    "moves": "3 to 8 kHz mostly, lower with trained classical singers",
@@ -352,7 +352,7 @@
   {
    "hear": "one vowel sounds hollow, the rest is fine",
    "cause": "a fixed cut sits on the first formant of that vowel",
-   "fix": "wider and shallower, or move it by a third"
+   "fix": "wider and shallower, or move it by a third of an octave"
   },
   {
    "hear": "lisping and dull after a resonance tool",

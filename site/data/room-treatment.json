@@ -3,16 +3,16 @@
  "title": "Room treatment",
  "section": "listening",
  "summary": "Thick, soft material in the right places takes out the late copies of the sound and the ringing bass, so that you hear the speakers and not the room.",
- "choose": "Do it after the speakers stand in their best place (speaker-placement) and before correction software. Money spent here does more than dearer speakers, converters or tools, because in a bare room you can't hear the difference between those. If you may not hang anything, mix nearer to small speakers and check on headphones. Treatment does not keep sound in or out: that is isolation, a building job.",
+ "choose": "Do it after the speakers stand in their best place (speaker-placement) and before correction software. Money spent here does more than dearer speakers, converters or tools, because in a bare room you can't hear the difference between those. One sign that the room is not fit for decisions: a small move of the head gives another sound. If you may not hang anything, mix nearer to small speakers and check on headphones. Treatment does not keep sound in or out: that is isolation, a building job.",
  "why": "In a bare room each sound arrives once from the speaker and dozens of times from the walls. Copies within 15 ms change the tone and blur the place of each part, later ones lie over quiet detail like a reverb you didn't add. Wool and foam brake the moving air inside them, and air moves most a quarter of a wavelength away from a wall. High notes are short, so a few centimetres do. A note of 100 Hz is 3.4 m long, so it takes depth. That is the whole reason why thin foam makes rooms dull but not better.",
  "steps": [
-  "Clap once in the empty room and listen. A flutter, like a small spring, means two bare walls facing each other. Then measure each speaker alone at the seat: level curve and decay time by band. Keep the files for comparison.",
+  "Clap once in the empty room and listen. A flutter, like a small spring, means two bare walls facing each other. Then measure each speaker alone at the seat with a measuring microphone: level curve and decay time by band (room-correction shows how). Keep the files for comparison.",
   "Find the first bounces. Sit in your place while a helper slides a mirror along the side wall at ear height. Where you see a speaker in it, put a panel. Do the same on the other side, on the ceiling, and on the wall behind the speakers.",
   "Hang panels there: 10 cm of mineral wool with a gap of 10 cm behind, at least 60 x 120 cm each. The voice in the middle becomes a point at once. Do left and right in the same way.",
   "Fill the corners from floor to ceiling with material 20 to 40 cm deep, across the corner. Start with the two behind the speakers, then the two behind you.",
   "Cover the wall behind your head with the deepest panels you have room for, 15 to 20 cm and a gap. If your head is less than 1 m from it, this comes before the corners.",
   "Look at which walls are hard. Concrete throws bass back, a plasterboard partition swallows part of it. Put more on the hard side until left and right measure alike.",
-  "Measure again. Aim for a decay of 0.2 to 0.25 s, the same from 200 Hz to 4 kHz, longer in the bass by no more than half as much again.",
+  "Measure again. Aim for a decay of 0.2 to 0.25 s, the same from 200 Hz to 4 kHz. In the bass it may rise slowly, to about 0.3 s at 125 Hz and 0.4 s at 63 Hz.",
   "Stop when the highs get short before the lows. More thin material makes it worse. From here add only depth, or hard wood strips over some of the panels to give highs back.",
   "Then correct the last few dB with equalizing in the monitor path (room-correction), and learn the result with ten tracks you know."
  ],
@@ -65,35 +65,50 @@
      "name": "2.5 cm foam on the wall",
      "from": 1370,
      "to": 20000,
-     "core": [3430, 20000],
+     "core": [
+      3430,
+      20000
+     ],
      "note": "treble only, kills the shine and nothing else"
     },
     {
      "name": "5 cm on the wall",
      "from": 690,
      "to": 20000,
-     "core": [1720, 20000],
+     "core": [
+      1720,
+      20000
+     ],
      "note": "flutter and voice range"
     },
     {
      "name": "10 cm on the wall",
      "from": 340,
      "to": 20000,
-     "core": [860, 20000],
+     "core": [
+      860,
+      20000
+     ],
      "note": "first bounces"
     },
     {
      "name": "10 cm with a 10 cm gap",
      "from": 170,
      "to": 20000,
-     "core": [430, 20000],
+     "core": [
+      430,
+      20000
+     ],
      "note": "the standard panel"
     },
     {
      "name": "20 cm with a 20 cm gap",
      "from": 86,
      "to": 20000,
-     "core": [215, 20000],
+     "core": [
+      215,
+      20000
+     ],
      "note": "back wall, corners"
     }
    ]
@@ -183,7 +198,7 @@
     ],
     [
      "Plan above",
-     "0.45",
+     "0.4",
      "0.3",
      "0.25",
      "0.2",
@@ -219,7 +234,7 @@
    "below": "you give away an octave for nothing",
    "above": "a dip of effect near one band",
    "moves": "",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Area covered",
@@ -267,7 +282,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Depth of a diffuser",
+   "name": "Depth of a diffuser (a panel that scatters sound)",
    "sweet": "20 cm, works from about 500 Hz",
    "range": "10 to 40 cm",
    "below": "scatters only the treble",
@@ -352,7 +367,7 @@
   "Myth: egg boxes. Card of a few millimetres takes in a little treble and nothing else.",
   "Myth: a studio should be dead. A room without any life makes you mix too wet and tires you. Short and even is the aim.",
   "A thin film over the filling mostly costs treble. In a deep bass trap that can be welcome, on a first-bounce panel it is not.",
-  "A room you know well with its faults, and correct for from habit, is still better than a new one you don't know. Give yourself some weeks after each change.",
+  "A room you know well with its faults, and correct for from habit, is still better than a new one you don't know. After a change you hear boosts and holes that belong to the room. For some weeks trust an analyser and finished tracks you know more than the ear.",
   "Noise counts too: move the computer out of the room or behind a panel. Fan noise hides tails and hiss (monitoring-level)."
  ],
  "refs": [
@@ -374,11 +389,6 @@
   {
    "name": "Glass fibre board 703 and 705, data sheet, Owens Corning",
    "url": "https://www.owenscorning.com/dms/10021736",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Choosing and using porous absorbers, magazine article",
-   "url": "https://www.soundonsound.com/reviews/choosing-using-porous-absorbers",
    "read": "31 Dec 2026"
   }
  ],

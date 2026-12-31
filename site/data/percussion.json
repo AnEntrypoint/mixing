@@ -383,8 +383,8 @@
    "name": "Near room and far room",
    "sweet": "normal send to the near one, 9 dB less to the middle one",
    "range": "0 to 20 dB less",
-   "below": "too close to the voice",
-   "above": "drifts away",
+   "below": "drifts away",
+   "above": "too close to the voice",
    "moves": "mono parts: pan the second send to the other side",
    "basis": "once"
   }
@@ -409,8 +409,8 @@
   },
   {
    "hear": "the mix grows harsh or nasal with percussion",
-   "cause": "full-range effect hits pile up at 1.5 to 2 kHz with gritty synths, or a ring near 4 kHz",
-   "fix": "EQ on each channel, thinking of the sum; band-pass the effect hits"
+   "cause": "short hits and stabs pile up between 500 Hz and 2 kHz with gritty synths, or a ring sits near 4 to 5 kHz. They are too short for an averaged spectrum",
+   "fix": "read the peak display at the moment of the hit, then EQ on each channel, thinking of the sum; band-pass the effect hits"
   },
   {
    "hear": "the level of the group flutters",
@@ -458,7 +458,7 @@
   },
   {
    "name": "Four buses, four floors",
-   "change": "Split many samples into four buses, pan each differently and give each a slightly different low cut, for example 180, 250, 350 and 500 Hz. They differ in side and in lowest tone at once, and dense rhythms stay readable. Set roughly, then again when the groove plays."
+   "change": "Split many samples into four buses, pan each differently and give each a slightly different low cut, for example 180, 250, 350 and 500 Hz. They differ in side and in lowest tone at once, and dense rhythms stay readable. Each bus can have a colour of its own: light drive, compression, or a small frequency shift. One compressor follows on the sum. Print it dry, then add reverb and echo to the printed track. Set roughly, then again when the groove plays."
   },
   {
    "name": "One sample in all the gaps",
@@ -473,6 +473,14 @@
    "change": "A drawn gain curve on shakers and hats, 20 to 50 % deep, tightens the tails and lets the kick through. Seems small alone, decides in the mix (drawn-volume-shapes)."
   },
   {
+   "name": "Fresh hits after heavy distortion",
+   "change": "Strong drive lifts body and tail until the hits smear. Put a volume shape behind it on the fastest grid of the part, for example sixteenths, with a new attack and decay on every step. The colour stays, the hits are separate again."
+  },
+  {
+   "name": "One hit becomes a part",
+   "change": "Several echoes side by side, each with feedback 0 and fully wet, so that each gives one copy, beside the dry hit in the middle. 3, 6, 9 and 12 sixteenths give a plain repeat, 3, 5, 7 and 10 a rhythm. Pan the copies left, right, left, middle and filter each another way. Works on a bongo or a chopped voice (delay-times)."
+  },
+  {
    "name": "Two or more low drums in one song",
    "change": "Beside a surdo or big tom give the kick 100 Hz and lower the other drum near 200 Hz, or the other way round. Tune first: a narrow boost on a drum's own pitch adds punch."
   },
@@ -484,9 +492,10 @@
  "notes": [
   "Hold reverb and echo back while building the rhythm. Printed on each layer they add up and can't be removed; a dry loop can still be placed near or far.",
   "In a group of acoustic instruments one shared reverb often sounds more real than one for each. Hand drums get less of it, plucked strings more: rhythm stays in front.",
+  "Keep the main percussion equal on every beat. Give one or two other layers random velocities, narrow their spread until the groove moves, and loop the best half bar.",
   "A bit reducer takes the top away. Either give it back with an EQ behind it, or use it only as a sweep into a section.",
   "Not every hit gains from the same distortion. Run all samples through it, keep the ones that gain, send the rest through another chain, with a limiter at the end of each, and print them.",
-  "Small sweeps in pan: hold most of the pattern still and throw only a few hits aside. For a steady moving click run the pan slowly and free of the tempo, with smooth steps so that it doesn't click. A stepped shape locked to the beat can give each sixteenth its own place.",
+  "Small sweeps in pan: hold most of the pattern still and throw only a few hits aside. For a steady moving click run the pan slowly and free of the tempo, with smooth steps so that it doesn't click. A stepped shape locked to the beat, one quarter note long and going to both sides, gives each sixteenth its own place and wakes up a distorted lane.",
   "Many small hits are easier to balance in one sampler or rack with its own faders, pans and filters. Only the sum reaches the mix, and the next song needs only new samples.",
   "One tried chain for a tambourine: 10:1, 10 ms, 15 ms, 2 to 3 dB, then a limiter for 2 to 3 dB, then 2 to 3 dB of compression on 7 to 8 kHz only.",
   "Foley (recorded everyday noises) works as percussion: put copies between the beats with other EQ and room.",

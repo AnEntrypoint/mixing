@@ -219,7 +219,7 @@
    "range": "0 to +4 dB, 16 to 24 kHz",
    "below": "nothing to hear",
    "above": "glassy, peaks grow",
-   "moves": "check the analyser for room first",
+   "moves": "check the analyser for room first. At 44.1 kHz it needs an oversampled or analogue-matched equalizer, a plain digital bell collapses up there",
    "basis": "once"
   },
   {
@@ -349,6 +349,7 @@
   "Myth: lifts at 16 to 20 kHz are useless because hardly anyone hears there. A wide one reaches down to 8 kHz, and that part is heard. A narrow one up there is useless indeed.",
   "Myth: more top gives more detail. Detail comes from less masking. Most mixes gain more from muting one bright layer.",
   "Compression and saturation change the top. Fast compression dulls attacks, clipping and soft drive add edge and take a little air. Set brightness after them (eq-before-or-after).",
+  "Down-sampling (a lo-fi effect that lowers the sample rate) takes the top away. Lift the highs behind it, mix dry sound back in, or use it only for a transition: raise the rate over some bars, and the part opens like a filter and has its full tone in the main section.",
   "If no reference is given, err on the dark side by half a decibel. A listener can turn treble up, and a sharp mix is switched off.",
   "Styles differ by more than 10 dB at the top. Jazz and folk are much darker than electronic music, so take a reference of the same style (tonal-balance)."
  ],

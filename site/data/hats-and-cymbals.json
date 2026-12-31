@@ -12,8 +12,8 @@
   "Hunt for piercing tones. Boost a narrow bell, sweep 2 to 4 kHz for open hats, 3 to 10 kHz for rides and crashes. Where it hurts, cut 3 to 6 dB. If one narrow cut doesn't help, widen it: it may be a cluster.",
   "Only now brighten, if at all: +1 to 3 dB as a wide bell at 10 to 12 kHz or a shelf from 12 kHz. Harsh and dull at the same time means: cut at 3 to 6 kHz first.",
   "Set the level from silence, with the monitor low. The main hat peaks about 9 dB under the kick in dance music. Raise it until the groove moves, stop. Then go through other sections: hats that are right in the drop are often too loud in the break.",
-  "Give the repeated hits a shape: accents 2 to 4 dB apart by velocity, or a light duck of 2 to 4 dB in the rhythm of the kick on loops and shakers. A loop that breathes sounds played.",
-  "Hold the tips. A clipper takes up to 5 dB off a programmed main hat. On a loose percussion group a fast FET compressor catches single hats that jump out.",
+  "Give the repeated hits a shape: accents 2 to 4 dB apart by velocity (how hard each note is played), or a light duck of 2 to 4 dB in the rhythm of the kick on loops and shakers. A loop that breathes sounds played. With several layers keep the main one equal on every beat as the backbone and give only one or two others random velocities. Narrow the spread until the groove moves, then loop the best half bar. Alone you hardly hear it, in the mix it counts.",
+  "Hold the tips. A clipper takes up to 5 dB off a programmed main hat. On a loose percussion group a fast FET (transistor) compressor catches single hats that jump out.",
   "Place them: main hat in the middle or 10 to 20 % aside, a second one softer and shorter on the other side, shakers and rides 30 to 60 % out in pairs. Widen only the highest part.",
   "Turn the monitor up for ten seconds at the end. If you reach for the volume, the hats, not the voice, are the first to come down by 2 dB."
  ],
@@ -226,7 +226,7 @@
    "below": "snare and kick spill",
    "above": "thin tick",
    "moves": "550 Hz in dense metal",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Low cut, open hat in dense electronic music",
@@ -386,6 +386,10 @@
    "change": "Clean off-beat hat, a shaker loop ducked in the shape of the bass with a high low cut. Few parts, so each may be louder."
   },
   {
+   "name": "Hat as the backbeat",
+   "change": "Where a snare on 2 and 4 is too much, a hat or tambourine in its place keeps the clock and frees the middle. Set it 3 to 5 dB above the other hats, peak about 6 to 9 dB under the kick."
+  },
+  {
    "name": "Tambourine",
    "change": "10:1, attack 10 ms, release 15 ms, 2 to 3 dB, then a limiter for 2 to 3 dB, then 2 to 3 dB of compression above 7 to 8 kHz only. Judge its level by ear, the peak is far over the average."
   },
@@ -400,6 +404,7 @@
  ],
  "notes": [
   "Who gives what in dense electronic music: air from cymbals, some resonance from claps and snares, tones from synths and bass. Tonal rides fight the harmony.",
+  "Crashes make listeners count sections. Use few in a long track, about four and one at the start. Elsewhere a snare or kick with a long reverb marks the change: less bright and a little quieter. Don't put both on the same beat. A drop without any crash can hit harder.",
   "A kick's sweep starts below about 8 kHz. Sparkle above that meets it rarely and needs no ducking for clarity, only for groove.",
   "Good hat samples are short, clean and close to white noise. Rattling or lo-fi ones resist EQ. Too much hiss can be cut.",
   "A close hat microphone in a band is often 10 dB lower than expected or muted: the overheads and the snare microphone hold plenty.",

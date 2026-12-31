@@ -7,11 +7,11 @@
  "why": "Width is difference between left and right. A sound that is equal on both sides stands in the middle, however many effects it has. So width comes from different takes, different notes or different tone on each side, and from parts that stand in single places. It is judged against the narrow things: a dry mono bass and voice make the guitars seem wide.",
  "steps": [
   "Check your seat first. The two speakers and your head form a triangle with equal sides, both tweeters aimed at you. Speakers one metre apart at two metres distance make every mix narrow. Play a finished track: if it is wide here, go on.",
-  "Measure. Read the loudness of the sides alone (left minus right) and of the middle alone (left plus right) over the whole song with one tool. Hits lie about 8.5 LU apart, most between 6 and 11. More than 11 LU under the middle is narrow. No such tool: press mono. If only the reverb changes, the mix is nearly mono.",
+  "Measure. Read the loudness of the sides alone (left minus right) and of the middle alone (left plus right) over the whole song with one tool. In hits they lie about 8.5 LU apart (loudness units, 1 LU is 1 dB), in half of them between 6 and 11. Sides more than 11 LU under the middle are narrow. No such tool: press mono. If only the reverb changes, the mix is nearly mono.",
   "Write down where each part stands. Count what is in the middle besides kick, bass, snare and lead. Everything else there is your reserve.",
   "Put single parts in single places, 30 to 70 % out, each with a partner of like weight and range on the other side: guitar against keys, shaker against hat. This costs nothing in mono but a little level and needs no effect.",
   "Look at the parts that should be wide. Solo each and flip to mono. No change means both sides are equal: a panned pair of copies, or a stereo channel with a mono sound. Record or play a second take, use another voicing or another patch on one side, or put a short echo or a stereo room at the sides only.",
-  "Widen two or three parts, not ten: pads, backing voices, a second lead, returns. Begin above 120 to 150 Hz, raise until the part opens, then a quarter back, and lower its fader by 0.5 to 1 dB, since wide is also louder.",
+  "Widen two or three parts, not ten: pads, backing voices, a second lead, returns (the channels of the reverbs and echoes). Begin above 120 to 150 Hz, raise until the part opens, then a quarter back, and lower its fader by 0.5 to 1 dB, since wide is also louder.",
   "Look at the shared reverbs. Mono in and out, or both sides equal, makes a tunnel. Use a stereo return, wide open.",
   "Give it time. Verse narrow, chorus wide. Even 20 % less width in the verse makes the chorus open.",
   "Mono for a full pass. Lead, kick, bass and snare lose nothing, wide helpers at most 3 dB. If more goes, step 6 went too far."
@@ -289,11 +289,11 @@
   },
   {
    "name": "Loss of a hard-panned part in mono against the middle",
-   "sweet": "3 dB at a -3 dB pan law",
-   "range": "3 to 4.5 dB with the usual laws",
-   "below": "cannot be lower than the law gives",
+   "sweet": "3 dB at a pan law of -3 dB, 1.5 dB at -4.5 dB",
+   "range": "0 dB at a law of -6 dB, 6 dB with no law at all",
+   "below": "no fault, sides and middle stay equal",
    "above": "it sinks behind the voice",
-   "moves": "raise it by 1 dB if it matters",
+   "moves": "the pan law is how far the program turns a sound down in the middle. Raise the part by 1 dB if it matters",
    "basis": "worked"
   }
  ],

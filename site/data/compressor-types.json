@@ -4,9 +4,9 @@
  "section": "dynamics",
  "summary": "Clean digital, VCA, FET, tube and optical compressors differ in how fast they react, how softly they begin and what they add. Pick one by what it must do to the hit, not by its name.",
  "choose": "Start with the plain compressor of your program: clean, no tone of its own, usable on nearly anything. Reach for a modelled type when you want its speed or its colour, for instance a fast one for peaks on percussion or a slow one to carry a voice. Repairs belong to clean tools: a coloured one stamps its sound on a problem and makes it worse. Do not buy or swap types to solve a wrong threshold.",
- "why": "Hardware built its gain control from different parts, and each part has its own speed. A transistor reacts within a fraction of a millisecond, a lamp with a light sensor needs time and forgets slowly, a tube glides into reduction. Where the detector listens matters too. A feedback design reads its own output: it corrects itself, sounds smooth, and its times are less exact. A feed-forward design reads the input: exact, tight, more obvious, and able to look ahead. The added harmonics come on top and grow with level. Most of the rest is attack, release and knee, which a clean compressor can copy.",
+ "why": "Hardware built its gain control from different parts, and each part has its own speed. A transistor reacts within a fraction of a millisecond, a lamp with a light sensor needs time and forgets slowly, a tube glides into reduction. Where the detector listens matters too. A feedback design reads its own output: it corrects itself, sounds smooth, and its times are less exact. A feed-forward design reads the input: exact, tight, more obvious, and able to look ahead. The added harmonics (new overtones at multiples of each note) come on top and grow with level. Most of the rest is attack, release and knee (how gradually the reduction begins), which a clean compressor can copy.",
  "steps": [
-  "Name the job: level a phrase, catch single peaks, tie a group together, add weight, or crush for effect.",
+  "Name the job: level a phrase, catch single peaks, tie a group together, add weight, or crush for effect. Ask above all: do I want to repair something or add a sound? For a repair the answer is always the clean type, in a small amount.",
   "Read the row of the table below and take one type. If two fit, take the clean one.",
   "Check the controls before you trust them. On fast transistor types a higher number usually means faster, on some copies it is turned round. Turn the knob to both ends on a drum and listen.",
   "Feed it the level it was built for. Models of hardware expect about -18 dBFS on average (gain-staging). Many have a fixed threshold: you push the sound into it with the input knob and turn the output down by the same amount.",
@@ -19,7 +19,7 @@
    "kind": "table",
    "name": "The types side by side",
    "basis": "estimate",
-   "text": "The times of the fast transistor and the optical type come from their makers. Its use on drums, percussion and voices, of VCA types on groups and of slow tube types on whole mixes is taught in several places. The remaining cells are ours.",
+   "text": "The times of the fast transistor and the optical type come from their makers. That the fast transistor type suits drums, percussion and voices, VCA types groups, and slow tube types whole mixes is taught in several places. The remaining cells are ours.",
    "head": [
     "Type",
     "Attack",
@@ -317,7 +317,7 @@
    "sweet": "50 to 1,100 ms, the whole knob",
    "range": "50 to 1,100 ms",
    "below": "distortion on bass at the fast end",
-   "above": "pushes the part back",
+   "above": "the next notes start too quiet, the part moves back",
    "moves": "adapts to the sound whatever the knob says",
    "basis": "published"
   },
@@ -444,7 +444,7 @@
   },
   {
    "name": "Copy a type with a plain compressor",
-   "change": "Fast transistor: attack 0.2 ms, release 80 ms, ratio 4:1, a trace of saturation behind it. Optical: attack 10 ms, automatic release, ratio 3:1, knee 15 dB, RMS detector. Slow tube: attack 20 ms, release 500 ms, ratio 2:1, knee 24 dB, soft saturation."
+   "change": "Fast transistor: attack 0.2 ms, release 80 ms, ratio 4:1, a trace of saturation behind it. Optical: attack 10 ms, automatic release, ratio 3:1, knee 15 dB, detector on RMS (average level). Slow tube: attack 20 ms, release 500 ms, ratio 2:1 to 4:1, knee 24 dB, soft saturation."
   }
  ],
  "notes": [

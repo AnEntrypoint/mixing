@@ -6,12 +6,12 @@
  "choose": "For slow music at 60 to 110 beats a minute built on bass, space and echo: roots dub, dub reggae, psydub, psybient with a beat, downtempo with world instruments. For echo chords over a kick on every beat see techno, for a snare on 3 and growling basses dubstep-and-bass-music, for music without a beat ambient, for the vocal song with a reggae band rock and vocal-level.",
  "why": "At 90 a beat lasts 667 ms. Bass and drums fill perhaps a third of it, and the rest is meant to be heard as space. A chord struck once and repeated five times by an echo that gets darker each round is an event, and costs no new part. So the mix has two halves: a floor of bass and drums that never moves, high and dry, and everything else, which comes and goes by hand. The danger is that echoes feed themselves. Each round adds level and dirt, so the loop needs its own filter and its own limit.",
  "steps": [
-  "Note the times at 90: sixteenth 167 ms, eighth triplet 222, eighth 333, quarter triplet 444, dotted eighth 500, beat 667, bar 2667. Groups: bass, drums, chops and keys, melody, world instruments, atmosphere. Returns (channels that hold only an effect): spring, long reverb, two echoes. Each return on its own fader, reachable by hand.",
+  "Note the times at 90: sixteenth 167 ms, eighth triplet 222, eighth 333, quarter triplet 444, dotted eighth 500, beat 667, bar 2667. Groups: bass, drums, chops and keys, melody, world instruments, atmosphere. Returns (channels that hold only an effect): spring reverb (a coil that rings and twangs), long reverb, two echoes. Each return on its own fader, reachable by hand.",
   "Bass first, since it leads: weight at 41 to 100 Hz, round top, low-pass at 500 Hz to 1 kHz, notes with rests between them. Peak equal to the kick, on a slow meter 2 to 4 dB over it. A played line takes 3 to 5 dB of compression at 4:1, attack 20 to 30 ms. In mono, dry.",
-  "Kick: short and dry, weight 70 to 100 Hz, soft click, over after 120 to 200 ms, peak -12 dBFS. In psydub it may go down to 50 to 60 Hz when the bass plays in the gaps. Duck the bass by no more than 2 to 3 dB. If they collide, move a note.",
+  "Kick: short and dry, weight 70 to 100 Hz, soft click, over after 120 to 200 ms, peak -12 dBFS. In psydub it may go down to 50 to 60 Hz when the bass plays in the gaps. Duck the bass (turn it down at each kick) by no more than 2 to 3 dB. If they collide, move a note.",
   "Drums: snare or rimshot 3 dB under the kick, hats 12 dB under and dull. Leave them dry in front. For edge send them, lows rolled off, through a spring reverb and mix that 12 to 18 dB under the dry kit.",
   "Chops (short off-beat chords): low cut 200 to 300 Hz, high cut 4 to 6 kHz, 8 dB under the kick, one side. World instruments: low cut each just under its lowest note. A drone with one pitch must be on the root before you mix it. EQ doesn't repair a wrong note.",
-  "Echo: build the return as in the chain below. Own feedback only about 30 %, low cut 200 Hz, high cut 5 kHz, saturation, a limiter at -6 dBFS last. Then give that return channel a send into itself. That fader is the instrument: up, the echo grows, down, it dies.",
+  "Echo: build the return as in the chain below. Own feedback (the share fed back for the next repeat) only about 30 %, low cut 200 Hz, high cut 5 kHz, saturation, a limiter at -6 dBFS last. Then give that return channel a send into itself. That fader is the instrument: up, the echo grows, down, it dies.",
   "Feed it by single hits: one chop, the last snare of four bars, one word. Open the send 10 to 20 ms before the hit and close it after. Ride the feedback down before the echo gets louder than the drums.",
   "Add the rooms: spring 1.5 to 2.5 s for chops and snare, long dark reverb 3 to 6 s for melody and atmosphere, low cut 250 to 400 Hz. Send percussion little, drones a medium amount, struck and plucked strings most. Duck the long returns by 3 to 5 dB from the kick, slow, back within an eighth.",
   "Put in more parts than you need, then perform. Three passes with hands on mutes, sends, filters and group faders. Bass and drums stay, the rest is muted in and out, seldom more than two guests at once. Record the returns to tracks of their own, so that a pass can be cut later.",
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance of the full state",
    "basis": "estimate",
-   "text": "Peak of each part alone after its own processing. All of them play together only for a few bars. Bass and drums high and dry are taught, the numbers are ours. A thrown echo may pass the part that made it for a moment.",
+   "text": "Peak of each part alone after its own processing. All of them play together only for a few bars. Bass and drums high and dry are taught, the numbers are ours. A thrown echo may pass the part that made it for a moment. dBFS counts down from full scale, LU are the dB of a loudness meter, a slow meter shows the average (RMS) and not the peak.",
    "unit": "dB peak, kick = 0",
    "rows": [
     {
@@ -41,7 +41,7 @@
      "note": "dry, spring far below"
     },
     {
-     "name": "Voice or toasting",
+     "name": "Voice, sung or half spoken",
      "db": -4,
      "note": "a phrase, then its echo"
     },
@@ -51,7 +51,7 @@
      "note": ""
     },
     {
-     "name": "Chop, skank",
+     "name": "Chop (skank)",
      "db": -8,
      "note": "off-beat, one side"
     },
@@ -128,8 +128,7 @@
      "name": "Hats",
      "pan": 15,
      "width": 5,
-     "depth": 28,
-     "note": ""
+     "depth": 28
     },
     {
      "name": "Chop",
@@ -156,8 +155,7 @@
      "name": "Melodica",
      "pan": 25,
      "width": 15,
-     "depth": 35,
-     "note": ""
+     "depth": 35
     },
     {
      "name": "Struck strings",
@@ -170,8 +168,7 @@
      "name": "Hand drums",
      "pan": 50,
      "width": 20,
-     "depth": 45,
-     "note": ""
+     "depth": 45
     },
     {
      "name": "Didgeridoo, drone",
@@ -191,8 +188,7 @@
      "name": "Nature",
      "pan": 0,
      "width": 100,
-     "depth": 95,
-     "note": ""
+     "depth": 95
     }
    ]
   },
@@ -239,7 +235,7 @@
     },
     {
      "name": "Duck from the voice or chop",
-     "set": "3 to 6 dB, release 150 to 300 ms",
+     "set": "4 to 6 dB, release 150 to 300 ms",
      "why": "steps back while the dry part plays"
     },
     {
@@ -551,10 +547,10 @@
    "below": "a dry band",
    "above": "fog, the floor is gone",
    "basis": "estimate",
-   "moves": "wetter only while bass or drums rest"
+   "moves": "other styles stop at -9. Past that only while bass or drums rest"
   },
   {
-   "name": "Peak over loudness of the mix, before any limiter",
+   "name": "Peak (dBFS) minus loudness (LUFS, 3 s) of the mix, no limiter, full part",
    "sweet": "12 to 15 dB",
    "range": "10 to 18 dB",
    "below": "breath is gone",
@@ -666,11 +662,6 @@
   "Left for mastering: 2 to 4 dB of loudness, a ceiling, perhaps tape colour. Deep space suffers first from limiting, since the echoes rise. Runaways, boomy springs and a bass without harmonics belong here (preparing-for-mastering)."
  ],
  "refs": [
-  {
-   "name": "Tempo and genre, Learning Music, Ableton",
-   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
-   "read": "31 Dec 2026"
-  },
   {
    "name": "Roland RE-201 Space Echo Manual, Universal Audio",
    "url": "https://help.uaudio.com/hc/en-us/articles/33538271334164-Roland-RE-201-Space-Echo-Manual",

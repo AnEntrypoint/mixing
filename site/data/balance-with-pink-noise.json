@@ -4,7 +4,7 @@
  "section": "balance",
  "summary": "A way to a first balance: play steady pink noise and raise each part alone until it is just heard above it. It takes minutes and gives a neutral start, not a finished mix.",
  "choose": "When you have lost your judgement, sit in a strange room or on headphones, have forty tracks and no idea where to begin, or want a check on habits. A person with a clear picture of the piece is as fast with faders alone, see static-mix. Don't use it for the last balance, for music with large changes of level, or to decide who leads: noise has no taste.",
- "why": "Pink noise has the same energy in each octave, so it falls by 3 dB per octave on an analyser without tilt. It hides every part in the same way (masking), whatever range the part lives in. If each part just rises above it, all parts are about equally easy to hear. That is a fair start for many sounds of one rank. But records are darker than pink noise and have an order of rank. So the result is always too bright, too light in the bass and without a leader, and it must be corrected in a known direction.",
+ "why": "Pink noise has the same energy in each octave, so it falls by 3 dB per octave on an analyser without tilt. It hides every part in about the same way (masking), whatever range the part lives in. If each part just rises above it, all parts are about equally easy to hear. That is a fair start for many sounds of one rank. But records are darker than pink noise and have an order of rank. So the result is always too bright, too light in the bass and without a leader, and it must be corrected in a known direction.",
  "steps": [
   "Prepare the parts: repairs done, rough low cuts, levels sane, no effects on the output. Loop the fullest section. If the parts jump in level, even them roughly first by hand.",
   "Make a track with full-range pink noise, mono, at about -20 dBFS RMS (average level, not peak). Send it straight to the output. Set the monitor so that the noise is comfortable, as loud as quiet speech. Don't change either again.",
@@ -176,7 +176,7 @@
   },
   {
    "name": "Loudness in the room",
-   "sweet": "60 to 65 dBC",
+   "sweet": "60 to 65 dBC (a sound level meter set to C and slow)",
    "range": "50 to 75 dBC",
    "below": "lows are lost before they are masked",
    "above": "tiring within minutes",
@@ -240,10 +240,10 @@
   {
    "name": "Slope of the noise",
    "sweet": "-3 dB per octave",
-   "range": "-3 to -5 dB per octave",
-   "below": "white noise is flat, 0 dB: highs come out far too loud",
-   "above": "lows are masked too strongly and end too loud",
-   "moves": "with 4.5 dB per octave fewer corrections are needed",
+   "range": "-5 to -3 dB per octave",
+   "below": "lows are masked too strongly and end too loud",
+   "above": "towards white noise, which is flat at 0 dB: highs come out far too loud",
+   "moves": "at -4.5 dB per octave fewer corrections are needed",
    "basis": "published"
   }
  ],

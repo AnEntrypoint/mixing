@@ -44,13 +44,13 @@
     ],
     [
      "muddy",
-     "150 to 400 Hz",
+     "150 to 450 Hz",
      "-3 dB, Q 1",
      "it is another part, mute to find it"
     ],
     [
      "boxy",
-     "250 to 600 Hz",
+     "250 to 700 Hz",
      "-3 dB, Q 1.5",
      "too close or too small a room in the recording"
     ],
@@ -194,7 +194,7 @@
    "below": "you find a region, not the tone",
    "above": "clusters of tones go unnoticed",
    "moves": "",
-   "basis": "once"
+   "basis": "estimate"
   },
   {
    "name": "Cut that stays",
@@ -216,7 +216,7 @@
   },
   {
    "name": "Listening level while searching",
-   "sweet": "quiet speech, 60 to 70 dB SPL",
+   "sweet": "60 to 70 dB SPL, about the level of a talk across a table",
    "range": "55 to 75 dB SPL",
    "below": "lows and air are hard to judge",
    "above": "lifted tones hurt and tire",
@@ -262,7 +262,7 @@
  ],
  "right": [
   "The word from step 2 no longer comes to mind when the full mix plays.",
-  "Bypass at equal loudness: with the equalizer off you miss something, and you can say what.",
+  "Bypass at equal loudness: with the equalizer off you miss something, and you can say what. Do this for each correction, then once for all of them together in the fullest section.",
   "Muting the part still leaves the hole it should leave. If not, you cut its reason to be there.",
   "Squash test: drive the part 10 to 15 dB into a limiter. Every harsh tone jumps forward. If the crushed loop does not hurt, the equalizer before it is right. Take the drive and the limiter off again.",
   "The next day, before you touch anything, the part does not stand out as treated."
@@ -311,7 +311,7 @@
   },
   {
    "name": "By the notes",
-   "change": "On a part that stays on one note use its harmonics as a map: fundamental, 2 times, 3 times, 4 times. On a bass try a dip on the 3rd harmonic, then instead on the 4th, and keep the better one. It is a starting place, not a rule, and it fails when the notes change."
+   "change": "On a part that stays on one note use its harmonics as a map: fundamental, 2 times, 3 times, 4 times. On a bass try a dip on the 3rd harmonic, then instead on the 4th, and keep the better one. It is a starting place, not a rule, and it fails when the notes change: a dip set on the 4th harmonic of a low note hits the 3rd harmonic of the note a fourth above it, so the two notes get different tones. Loop the change of note with the equalizer on."
   },
   {
    "name": "By reference",
@@ -323,11 +323,15 @@
   },
   {
    "name": "Without a picture",
-   "change": "Close the window or use an equalizer without a display. You stop decorating the curve. Good for tone, poor for narrow faults."
+   "change": "Close the window or use an equalizer without a display. You stop decorating the curve. Good for tone, poor for narrow faults. The same for the whole piece: switch the screen off, play it through and only set a marker when something disturbs you. Look for the frequencies on a second pass."
   },
   {
    "name": "Other tone tools",
    "change": "Drive, a slow light chorus, a different microphone position or a filter in the synth change tone more softly than an equalizer. Try them when the sound needs character and not correction."
+  },
+  {
+   "name": "Too much, then back",
+   "change": "To hear what a move does at all, push it to an extreme, for example three times the gain you expect, name what changed, and then come back until the part only fits better. Good for moves too subtle to judge directly, such as a cut in the sides."
   }
  ],
  "notes": [
@@ -337,9 +341,10 @@
   "The same three passes on a snare that is too full in the middle: narrow dip on the ring, low cut, then either a high shelf up, or a small dip in the middle, or half of both.",
   "On groups equalize only roughly. Too much cleaning takes the life out of raw or recorded material.",
   "The ordinary equalizer of your program is enough for nearly everything. Take a special one only when a job needs it.",
-  "A large correction on a bass or a group is a message: go back to the patch, the layers or the levels.",
+  "A large correction on a bass or a group is a message: go back to the patch, the layers or the levels. The body of a bass lies under 500 Hz, and 6 dB less at 240 Hz already makes it another bass.",
   "For sounds with random or moving parts, sweep while the movement runs. With one frozen note you would tune the equalizer to that note.",
-  "A frequency from someone else's mix, yours from last year included, is a place to look, never a setting."
+  "A frequency from someone else's mix, yours from last year included, is a place to look, never a setting. One percussion sound that hits too hard at exactly 700 Hz wants its cut there, on its own channel. The next one has its fault elsewhere.",
+  "Personal limits such as \"never more than 6 dB\" are good first guesses. If the result is what you wanted at equal loudness, an odd-looking curve is no fault."
  ],
  "related": [
   "eq-shapes",

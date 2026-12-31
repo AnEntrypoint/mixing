@@ -8,9 +8,9 @@
  "steps": [
   "Decide what for: more overtones for small speakers, a denser body, softer peaks, or audible dirt. That decides the drive.",
   "Clean what goes in. Take rumble and ringing tones out first, de-ess a voice, and turn the sound's own reverb and delay off or down. Space comes behind the drive.",
-  "Keep the lows out if the part has any: high-pass at 100 to 200 Hz in front of the saturator and the clean lows beside it, or use a tool that works in bands. Leave a bass whole only when you want its lows to growl.",
+  "Keep the lows out if the part has any: high-pass at 100 to 200 Hz in front of the saturator and the clean lows beside it, or use a tool that works in bands. Leave a bass whole only when you want its lows to growl. One exception: a pure sine bass has nothing above its lows, so drive it whole on a copy and put the high-pass behind the drive (harmonics-for-small-speakers).",
   "Choose the type before the amount. Soft round curve for voice, bass, keys. Lopsided, tube-like for warmth. Hard clip for drums and saw-like sounds. Folding for sine-like and frequency-modulated sounds. Listen to each at the same output level.",
-  "Turn the drive up until you clearly hear it, then take it back by a third. While you do so turn the output down by as much as it gets louder. The loudness must stay the same, or you will pick the loudest.",
+  "Turn the drive up until you clearly hear it, then take it back by a third. While you do so turn the output down by as much as it gets louder. The loudness must stay the same, or you will pick the loudest. Automatic output gain helps while you choose, but it is only a guess, so check by ear.",
   "Behind it a second equalizer: 1 to 3 dB out where it piled up, often near 200 Hz, a low cut, and a low-pass at 8 to 12 kHz if it fizzes.",
   "Listen in the full mix. The part should be easier to follow at a lower fader. Then lower the fader by 1 to 2 dB.",
   "Check three things: the ends of notes (quiet tails come up, so shorten the decay if a drum has grown long), chords (sour? less drive, or drive each note alone), and high notes gliding upward (a second pitch running down means switch on oversampling).",
@@ -377,7 +377,7 @@
    "kind": "table",
    "name": "Two notes in one saturator",
    "basis": "worked",
-   "text": "Soft curve, both notes of equal level and driven firmly. Levels against each note. With half the level going in, the false notes fall by about 8 dB. This is why chords turn sour, and why a bass growls on the voice when both go through one drive.",
+   "text": "Soft curve, both notes of equal level, each peaking at the end of the curve. Levels against each note. With half the level going in, the false notes fall by about 8 dB. This is why chords turn sour, and why a bass growls on the voice when both go through one drive.",
    "head": [
     "Going in",
     "New tones",
@@ -484,7 +484,7 @@
    "below": "nobody hears it",
    "above": "clear colour from 3 % (-30 dB), dirt from 10 % (-20 dB)",
    "moves": "2 to 4 % on piano, more in deep lows. High overtones are heard sooner",
-   "basis": "published"
+   "basis": "once"
   },
   {
    "name": "Drive for warmth on one part",
@@ -525,7 +525,7 @@
   {
    "name": "Low-pass behind it",
    "sweet": "8 to 12 kHz, no resonance",
-   "range": "4 to 16 kHz",
+   "range": "3 to 16 kHz",
    "below": "dull",
    "above": "fizz",
    "moves": "for bass 3 to 6 kHz",
@@ -546,7 +546,7 @@
    "range": "8 to 14 bits",
    "below": "lo-fi, noise",
    "above": "nothing happens",
-   "moves": "single channels only: on the group it spoils cymbals",
+   "moves": "single channels only: on the group it spoils cymbals. A lower sample rate takes the highs: lift them behind it",
    "basis": "once"
   },
   {
@@ -629,6 +629,16 @@
    "hear": "the voice growls on each bass note",
    "cause": "both run through one saturator",
    "fix": "drive them apart, or in bands"
+  },
+  {
+   "hear": "digital crackle in a filter behind the drive",
+   "cause": "the drive's added level overloads it",
+   "fix": "a level control right behind the drive, down by as much as it got louder, then the filter"
+  },
+  {
+   "hear": "hiss rises with the drive",
+   "cause": "the recording's own noise is driven too",
+   "fix": "distort before you record, or cut the gaps clean before the drive (noise-and-hum)"
   }
  ],
  "variants": [
@@ -645,12 +655,24 @@
    "change": "Thickens one range and leaves the balance. See the curve in eq-before-or-after."
   },
   {
+   "name": "Dirt in one range only",
+   "change": "Put a low cut and a high cut on the driven part alone and mix it with the clean sound. Without its lows the bottom stays clean and the top gets grain, without its highs only the low part gets thick. It works by frequency, not by note: a saw has overtones everywhere, so each of its notes is touched."
+  },
+  {
+   "name": "Reshape hits after heavy drive",
+   "change": "Strong drive on a percussion part blows up the tails until hits smear. A volume curve in tempo behind it, on the sixteenth grid, gives each step a fresh start and decay. The overtones stay, the hits are short again (drawn-volume-shapes)."
+  },
+  {
+   "name": "Tame a filter's whistle",
+   "change": "A filter at high resonance leaves one thin, loud peak. Drive or bit reduction behind it flattens the peak and gives it overtones, so it becomes usable. Check the added highs."
+  },
+  {
    "name": "A second soft stage",
    "change": "A soft clipper behind a crunchy stage takes the crunch off. More distortion can sound softer."
   },
   {
    "name": "One voice first, wide later",
-   "change": "Drive a single oscillator and add chorus or unison behind. Thick and still clean. Chorus before the drive beats and growls: only when wanted, on single notes."
+   "change": "Drive a single oscillator and add chorus or unison behind. Thick and still clean. Chorus before the drive beats and growls: only when wanted, on single notes. A chorus with its movement stopped, set by hand, gives the drive an extra layer with no wash."
   },
   {
    "name": "In the wave",
@@ -658,7 +680,7 @@
   },
   {
    "name": "A filter as colour",
-   "change": "Many character filters saturate. Set as a notch at a place where the sound has nothing, you get the drive and next to no filtering."
+   "change": "Many character filters saturate. Set as a notch at a place where the sound has nothing, you get the drive and next to no filtering. Swept as a real filter many of them thin the lows, so keep a sub out of them."
   },
   {
    "name": "Hardware",
@@ -680,19 +702,10 @@
   "With one drive over several layers the loudest layer gets the dirt. Lower the tone and let the noise in at full level, and the body stays clean while the noise is driven.",
   "A little reverb or chorus in front of the drive, on purpose and at a low mix, gives a thicker, stranger tone. Low cut behind it, and a clean reverb last for the real space.",
   "A copy at -10 dB with all the drive gives overtones about 12 dB lower than the drive on the channel itself. A simple way to a very light dose.",
-  "For an old, worn colour keep added dirt between 100 Hz and 10 kHz and treat part by part. One filter over the whole mix only makes it dull (lo-fi)."
+  "For an old, worn colour keep added dirt between 100 Hz and 10 kHz and treat part by part. One filter over the whole mix only makes it dull (lo-fi).",
+  "Each device adds a little dirt besides its effect, and some change their tone with an update. Keep chains short and print parts that depend on one (revisions-and-recall)."
  ],
  "refs": [
-  {
-   "name": "Human Hearing: Distortion Audibility Part 3, summary of listening studies",
-   "url": "https://www.audioholics.com/room-acoustics/human-hearing-distortion-audibility-part-3",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Analogue Warmth, article of February 2010",
-   "url": "https://www.soundonsound.com/techniques/analogue-warmth",
-   "read": "31 Dec 2026"
-  },
   {
    "name": "Studio tape SM 900, data sheet",
    "url": "https://www.fullcompass.com/common/files/6782-RMGISM900.pdf",

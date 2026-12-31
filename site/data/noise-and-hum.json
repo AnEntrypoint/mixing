@@ -4,16 +4,16 @@
  "section": "prepare",
  "summary": "How to find and lower hiss, mains hum, buzz and room noise without hurting the music, and when to leave them in.",
  "choose": "When noise can be heard in gaps, quiet parts or tails of the full mix, or when a noisy track will be compressed or distorted. In dense music noise under a playing part is masked: clean only the gaps. Don't clean by habit. If the source can be recorded again, fix the cable, the pickup or the room instead, it beats every tool. A little steady noise can be wanted in ambient, dub and lo-fi.",
- "why": "Noise is always there, but the ear notices changes more than steady states. So a noise that stops between words is worse than one that goes on softly. Every decibel of make-up gain after a compressor, and every decibel of drive, lifts the noise by the same amount, because the noise lies under the threshold. Hum is not one tone but a row of partials (single tones at whole multiples), so one cut never removes it.",
+ "why": "Noise is always there, but the ear notices changes more than steady states. So a noise that stops between words is worse than one that goes on softly. Every decibel of make-up gain (the level added back after a compressor), and every decibel of drive into a distortion, lifts the noise by the same amount, because the noise lies under the threshold. Hum is not one tone but a row of partials (single tones at whole multiples), so one cut never removes it.",
  "steps": [
   "Listen to the bare noise. Loop a rest on headphones, raise it by 20 dB (take the level down again before the music starts) and name it: hiss (even, high), hum (a low steady note), buzz (hum with a rasp), rumble (below 60 Hz), clicks, or a room with people and machines. Each has its own cure.",
   "Decide in the mix. Play the full track at normal level and find the places where you still hear it. Only those need work.",
-  "Hum: look at a fine spectrum. The first line lies at 50 Hz, in North America at 60 Hz, with more at 100, 150, 200 or 120, 180, 240 Hz. Set a narrow cut on the first line, then on each next line you can see, less deep towards the top. Listen to only what is removed: if you hear notes in it, use fewer or narrower cuts.",
+  "Hum: look at a fine spectrum. The first line lies at 50 Hz, in North America at 60 Hz, with more at 100, 150, 200 or 120, 180, 240 Hz. Set a narrow cut on the first line, 12 to 18 dB deep with a Q near 8 (Q is the narrowness of a cut, higher is narrower), then on each next line you can see, less deep and narrower towards the top. Listen to only what is removed: if you hear notes in it, use fewer or narrower cuts.",
   "Hiss and room: use noise reduction that learns from a sample. Give it a few hundred milliseconds of pure noise and take off 6 to 10 dB, not all of it. Stop when the sound starts to chirp or the s-sounds lisp.",
-  "Then the gaps: a gate or expander (it lowers what falls under a threshold). Loop a section with noise only and raise the threshold until nothing opens it. Then play everything and correct until soft word ends survive. Lower the gap by 10 to 20 dB, don't close it.",
+  "Then the gaps: a gate or expander (it lowers what falls under a threshold). Loop a section with noise only and raise the threshold until nothing opens it. Then play everything. If a single louder noise still opens it, go up a little; if soft word ends vanish, go down. Cure starts and ends that sound chopped with the times of the next step, not with the threshold. Lower the gap by 10 to 20 dB, don't close it.",
   "Set the gate's times: opens within 1 to 5 ms for speech and drums, 5 to 20 ms for singing and pads, holds 50 to 150 ms, closes in 100 to 300 ms. You should not hear it move.",
   "Put all of this before compression, distortion and reverb. Play the chain again with those switched on and listen to the rests: that is the noise the listener gets.",
-  "Check returns and effects. A noisy echo or tape effect hisses also when nothing is sent to it. Put a mute or a gate after the effect and close it when nothing echoes.",
+  "Check returns and effects. A noisy echo or tape effect hisses also when nothing is sent to it. A return (the channel that carries a shared effect) stays open: the send only decides what goes in. Put a mute or a gate after the effect and close it when nothing echoes, or print the echoes and cut the gaps.",
   "Compare before and after at the same level in the mix. If the cleaned track sounds smaller or watery, go back half way."
  ],
  "charts": [
@@ -221,7 +221,7 @@
    "below": "no gain",
    "above": "watery chirping, dull s-sounds, attacks go soft",
    "moves": "more in dense music, less on a bare voice",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Noise sample to learn from",
@@ -288,16 +288,16 @@
   },
   {
    "name": "Wanted noise under music",
-   "sweet": "30 to 40 dB under the average of the music",
-   "range": "20 to 60 dB under",
+   "sweet": "-40 to -30 dB against the average of the music",
+   "range": "-60 to -20 dB",
    "below": "no use",
    "above": "sounds like a bad recording, tires the ear",
-   "moves": "louder in intros and lo-fi, ducked a little by the voice",
+   "moves": "up to -20 dB in lo-fi and intros, ducked a little by the voice",
    "basis": "estimate"
   },
   {
    "name": "Background noise in the listening room",
-   "sweet": "at or under NR 10",
+   "sweet": "at or under NR 10 (a rating curve for room noise, 10 is nearly silent)",
    "range": "up to NR 15",
    "below": "none",
    "above": "hiss, tails and fades are misjudged",
@@ -325,7 +325,7 @@
   },
   {
    "hear": "one bass note is weak",
-   "cause": "a hum cut on G (49 and 98 Hz) or near B (62 Hz)",
+   "cause": "the hum cut sits on that note: G (49 and 98 Hz) with 50 Hz mains, B (62 Hz) with 60 Hz mains",
    "fix": "automate the cut: full in rests, off while that note sounds"
   },
   {
@@ -335,13 +335,13 @@
   },
   {
    "hear": "attacks ring after the hum cuts",
-   "cause": "cuts too narrow and deep, or linear-phase filters on drums and plucks",
+   "cause": "cuts too narrow and deep, or linear-phase filters (they ring before the hit too) on drums and plucks",
    "fix": "normal (minimum-phase) filters, Q under 20, fewer cuts"
   },
   {
    "hear": "noise appears only with the distortion on",
    "cause": "drive lifts the quiet parts",
-   "fix": "clean before it, or distort inside the computer a sound made there; judge hiss with the drive on"
+   "fix": "clean the gaps before it. For an outside instrument use a distortion before the recording, or make and distort the sound inside the computer. Judge hiss with the drive on"
   },
   {
    "hear": "hiss with nothing playing",
@@ -377,8 +377,9 @@
   }
  ],
  "notes": [
-  "Record against noise first: closer microphone, computer out of the room, balanced cables, turn the guitar until the hum is lowest. A small lift of treble in the microphone does no harm, noise stays for ever.",
+  "Record against noise first: closer microphone, computer out of the room, balanced cables (two wires carry the signal so that noise cancels; outputs of modular synths are often unbalanced), turn the guitar until the hum is lowest. A small lift of treble in the microphone does no harm, noise stays for ever.",
   "A steady low note that keeps time with the mains and changes when you touch the strings or metal is a grounding or pickup fault. Repair it, don't filter it.",
+  "A low rumble or a strange reverb while you record is often an open microphone that is being monitored through the project. Mute open microphones before you suspect a track, and record with closed headphones, because open ones leak into the microphone.",
   "What plays at the same time as the noise can't be saved by a gate. In the full track it is masked, and only the gaps give it away.",
   "Quiet, beatless music has nothing to hide behind. Remove clicks and room noise there with more care than anywhere else.",
   "Layers of the same noisy recording, stretched or in grains, get noisier with each. Clean the source once, then multiply.",

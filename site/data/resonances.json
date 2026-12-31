@@ -329,6 +329,11 @@
    "fix": "slower attack, less depth, or a little clipping after it to bring the density back"
   },
   {
+   "hear": "a squelch, comb or resonant lead loses its whole character under a suppressor",
+   "cause": "the tool cannot tell a wanted peak from a fault, and this sound consists of peaks",
+   "fix": "leave the suppressor off, or limit it to the one narrow range that hurts"
+  },
+  {
    "hear": "piercing highs after a spectral or pitch effect",
    "cause": "snapping noise to a scale leaves whistling tones",
    "fix": "a dynamic resonance cut behind it, and automate the wet amount down when the part turns rhythmic"
@@ -346,7 +351,7 @@
   },
   {
    "name": "Dynamic band",
-   "change": "The bell moves only when the tone exceeds a threshold. For voices, bowed and blown instruments, basses that change notes. See dynamic-eq."
+   "change": "The bell moves only when the tone exceeds a threshold. For voices, bowed and blown instruments, basses that change notes. To place it, watch its reduction display and move the band until it works only at the moments when the tone is there and rests otherwise. If it moves all the time, it sits wrong, is too wide or starts too early. See dynamic-eq."
   },
   {
    "name": "Resonance suppressor",
@@ -362,11 +367,12 @@
   },
   {
    "name": "A little drive",
-   "change": "Light tube-like saturation on one band makes a rough range simpler and smoother. Try it when cuts only move the trouble."
+   "change": "Light tube-like saturation on one band makes a rough range simpler and smoother. Try it when cuts only move the trouble. On a filter whose own resonance whistles, drive or crushing behind the filter flattens the peak and gives it overtones, so it turns from a whistle into a tone with body. Some filters have a limiter inside for this: more of it holds the peak, less lets a clear whistle through. Check the top afterwards, crushing adds harsh tones."
   }
  ],
  "notes": [
   "Leave resonance to parts that should have a pitch. A useful rule for dance music: air from cymbals, some ring from claps and snares, tones from synths and bass. In jazz and acoustic music the ring of ride and snare is part of the music: cut half as much or not at all.",
+  "If two places in a piece show the same bad frequency, it is probably the same sound both times. Find it once, cut it on its own channel, and listen to the other places again before you treat them: often nothing is left to do.",
   "One partial of a bass at 200 to 300 Hz can carry a major third over the root (the 5th partial does). In a minor key it rubs. Taking it down 2 to 4 dB clears more than its size suggests.",
   "Combs and resonators in a row build up at single pitches very fast. Lower the level between the stages and put a limiter last. A wide dip in the middle, or a darker tilt, before any more reverb.",
   "A narrow band rings by itself: a lift of Q 10 at 100 Hz takes around 0.2 s to die away, at 1 kHz around 20 ms. In the lows that is longer than a sixteenth note.",

@@ -21,7 +21,7 @@
    "kind": "time",
    "name": "What each dB into a limiter gives back",
    "basis": "measured",
-   "text": "Two test mixes of ours with open peaks, ceiling -1 dBTP. The first 4 dB of drive give three quarters or more of themselves as loudness. From 10 to 14 dB the song gained only 0.6 LU for 4 dB. That bend is the point where the mix has to change, not the limiter.",
+   "text": "Two test mixes of ours with open peaks, ceiling -1 dBTP. The first 4 dB of drive give 2.9 and 3.4 LU, about three quarters of what they cost or more. From 10 to 14 dB the song gained only 0.6 LU for 4 dB. That bend is the point where the mix has to change, not the limiter.",
    "x": "dB that the peaks are pushed over the ceiling",
    "y": "LU louder",
    "low": 0,
@@ -410,7 +410,7 @@
      "Feedback, resonators, random settings",
      "0 dB, ceiling -6 dBFS",
      "any",
-     "protects ears and speakers"
+     "protects ears and speakers. Put it in before you raise feedback or press random"
     ],
     [
      "Group",
@@ -420,7 +420,7 @@
     ],
     [
      "Listening copy of the mix",
-     "3 to 6 dB, ceiling -1 dBTP",
+     "about 3 dB, 6 at most, ceiling -1 dBTP",
      "automatic",
      "comparable with other tracks"
     ]
@@ -444,7 +444,7 @@
    "below": "no harm",
    "above": "kick softens, a boxy tone, the mix breathes",
    "moves": "about 6 dB went unnoticed by trained listeners in one test: take it as the outer edge",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Look-ahead",
@@ -479,7 +479,7 @@
    "range": "-2 to -0.1 dBTP",
    "below": "loudness lost, no harm",
    "above": "lossy files and cheap converters distort",
-   "moves": "-2 when it is louder than about -14 LUFS, as one large service advises",
+   "moves": "-2 when it is louder than -14 LUFS, as Spotify advises",
    "basis": "published"
   },
   {
@@ -563,7 +563,7 @@
   },
   {
    "hear": "only one side of the wave is cut",
-   "cause": "the sound is lopsided",
+   "cause": "the sound leans to one side: that side hits the ceiling first while the other still has room, so loudness is lost, most of all on a bass",
    "fix": "remove an offset or turn the phase gently, then limit (phase-and-polarity)"
   },
   {
@@ -592,11 +592,11 @@
   },
   {
    "name": "Compressor as limiter",
-   "change": "10:1 or 20:1 with a fast attack. No true ceiling, but often a nicer sound on voices and basses."
+   "change": "10:1 or 20:1 with a fast attack. No true ceiling, but often a nicer sound on voices and basses. For live synths the last unit in front of an audio interface can be a compressor with an infinite ratio and its threshold just under full scale: it does nothing until a sweep goes too far, and then the input does not clip, which nothing can undo later. Try it first, since some units sound harsh when used like this."
   },
   {
    "name": "Limiter only for the test",
-   "change": "Loaded on the output, switched off, turned on once an hour for a minute. See mixing-into-a-chain."
+   "change": "Loaded on the output, switched off, turned on once an hour for a minute with 4 to 6 dB of work. That is a quick look while you mix. The 6 to 10 dB of step 8 are a harder test before the export. See mixing-into-a-chain."
   },
   {
    "name": "Level before slicing",
@@ -611,15 +611,11 @@
   "Limits of a finished record, for orientation: charting rock and alternative songs measured -11.9 to -5.1 LUFS over the whole song, on average -8.1. A metal song at -6.5 LUFS was judged worse by its own engineer than the version at -16 once both played equally loud. Such figures belong to masters. A mix without a limiter reads roughly 6 to 12 dB lower, and that is right.",
   "Limiting flattens hits, not the song. From the 1980s on records lost about 3 dB between peak and average, while the distance between verse and chorus stayed.",
   "A true peak meter is an estimate and may read a few tenths low. Two meters can differ by 0.3 dB or more, so leave that margin.",
+  "A limiter that works in several bands at once splits the sound, and the splits alone change the wave. On a mix output stay with one band, or use very little (multiband-compression).",
   "Anything after the limiter breaks the ceiling. On test files a low cut at 20 Hz behind it raised the true peak by 0.3 to 2.4 dB, although it takes something away.",
   "A DJ recording needs no second mastering: record with room, raise it afterwards, 1 to 3 dB of limiting (dj-levels). The mastering guide covers limiting for release."
  ],
  "refs": [
-  {
-   "name": "Is there more to a limiter than a compressor with an infinite ratio?, March 2026",
-   "url": "https://www.soundonsound.com/sound-advice/q-there-more-limiter-compressor-infinite-ratio",
-   "read": "31 Dec 2026"
-  },
   {
    "name": "Advanced settings, limiter manual (look-ahead, attack, release, link)",
    "url": "https://www.fabfilter.com/help/pro-l/using/advancedsettings",
@@ -643,11 +639,6 @@
   {
    "name": "Intelligent Audio Production Strategies Informed by Best Practices, AES 53rd Conference, 2014 (peak limiting unnoticed)",
    "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "A LUFS and tonal analysis of top-charting rock and alternative songs",
-   "url": "https://www.izotope.com/community/blog/rock-alternative-analysis",
    "read": "31 Dec 2026"
   }
  ],

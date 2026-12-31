@@ -13,7 +13,7 @@
   "Now measure. Solo the lead with its effects and read the loudness over the chorus (LUFS, the standard loudness figure), then read the whole mix over the same bars. The voice should lie 1 to 4 LU under the mix (1 LU is a step of 1 dB). At 3 LU it is exactly as loud as all the rest together.",
   "Leave the voice alone and move the rest. If the voice needs more than 1 dB beyond the upper mark, take chords and guitars down by 1 to 2 dB or make room at 2 to 4 kHz (making-room-with-eq). Listen for the voice coming forward although its fader stayed.",
   "Go through the song with the fader in hand. Ride single words by 0.5 to 3 dB: starts of lines that hide behind a drum, falling ends, one word that jumps. Listen to the meaning, not to the meter. This comes behind the compressor, or it would undo the ride.",
-  "Set the sections against each other. The voice in the chorus 0.5 to 1.5 dB higher than in the verse if the band grows a lot there, in a bare verse 1 to 2 dB lower than you first think.",
+  "Set the sections against each other. Raise the voice by 0.5 to 1.5 dB in the chorus if the band grows a lot there. In a bare verse set it 1 to 2 dB lower than you first think, since nothing covers it. Stop when it seems to stand at one distance through the whole song.",
   "Render three versions: as it is, voice up 0.5 dB, voice up 1 dB. Listen the next day on a phone, in a car and at a whisper, best with someone who does not know the words. Keep the lowest version in which that person can repeat the text."
  ],
  "charts": [
@@ -21,7 +21,7 @@
    "kind": "levels",
    "name": "The voice against the band in award-nominated songs",
    "basis": "published",
-   "text": "Mean level of the lead voice against everything else, in songs of 1990 to 2020. Measured as an A-weighted average after software had separated the voice, so it is not a LUFS figure. Read it as a direction: in country the voice rules, in metal it stands inside the guitars.",
+   "text": "Mean level of the lead voice against everything else, in songs of 1990 to 2020. Measured as an A-weighted average (a filter that counts the lows much less) after software had separated the voice, so it is not a LUFS figure. Read it as a direction: in country the voice rules, in metal it stands inside the guitars.",
    "unit": "dB against all other parts together, 0 = equally loud",
    "rows": [
     {
@@ -55,7 +55,7 @@
    "kind": "time",
    "name": "One line before and after riding",
    "basis": "estimate",
-   "text": "Loudness of each word of a sung line against the wanted level. After compression the words still differ by 7 dB. Rides of 1 to 3 dB bring all important words within 2 dB, the small word in the middle stays low on purpose.",
+   "text": "Loudness of each word of a sung line against the wanted level. After compression the words still differ by 7 dB. Rides of 0.5 to 3 dB bring all important words within 2.5 dB, the small word in the middle stays low on purpose.",
    "x": "seconds",
    "y": "dB against the wanted level",
    "low": -7,
@@ -211,7 +211,7 @@
     ],
     [
      "Dream pop, voice as texture",
-     "-8 to -5 LU",
+     "-7 to -5 LU",
      "words may get lost"
     ]
    ]
@@ -232,7 +232,7 @@
    "sweet": "0 to 3 dB higher",
    "range": "-5 to +5 dB",
    "below": "part of the band",
-   "above": "as on records of 1946",
+   "above": "the band is only an accompaniment, as on records of 1946",
    "moves": "bands lower, solo artists higher",
    "basis": "published"
   },
@@ -247,10 +247,10 @@
   },
   {
    "name": "Spread of important words after riding",
-   "sweet": "within 2 dB",
+   "sweet": "within 2 to 3 dB",
    "range": "1 to 5 dB",
    "below": "ironed flat, no expression",
-   "above": "words sink at low volume",
+   "above": "soft words sink at low volume",
    "moves": "jazz, folk and theatre wider, rap and pop narrower",
    "basis": "estimate"
   },
@@ -302,7 +302,7 @@
   {
    "hear": "the words are clear in the verse and gone in the chorus",
    "cause": "the band grows by 4 to 6 dB, the voice does not",
-   "fix": "+1 dB on the voice, -1 to -2 dB on guitars and pads in the chorus, or a moving dip at 2 to 4 kHz in them"
+   "fix": "+1 dB on the voice, -2 to -1 dB on guitars and pads in the chorus, or a moving dip at 2 to 4 kHz in them"
   },
   {
    "hear": "the voice is loud and still not in front",
@@ -346,7 +346,7 @@
   },
   {
    "name": "Loudness from a second path",
-   "change": "Leave the lead at a moderate level and bring up a heavily compressed copy, about 20 dB of reduction, 15 to 20 dB below it. The soft syllables come up, the loud ones do not. Usual in dense pop (parallel-compression)."
+   "change": "Leave the lead at a moderate level and bring up a heavily compressed copy, about 20 dB of gain reduction, until it lies 15 to 20 dB below the lead on loud words. The soft syllables come up, the loud ones do not. Usual in dense pop (parallel-compression)."
   },
   {
    "name": "Backing gives way",

@@ -76,7 +76,7 @@
    "kind": "eq",
    "name": "One gain, three widths",
    "basis": "worked",
-   "text": "All three are +6 dB at 1 kHz. At 500 Hz, one octave away, the wide one still gives 3 dB, the middle one 0.6 dB, the narrow one nothing. The width decides how much of the sound you change, not only the gain.",
+   "text": "All three are +6 dB at 1 kHz. At 500 Hz, one octave away, the wide one still gives 2.9 dB, the middle one 0.6 dB, the narrow one nothing. The width decides how much of the sound you change, not only the gain.",
    "curves": [
     {
      "name": "Q 0.7",
@@ -233,8 +233,8 @@
    "name": "Gain of a high shelf down",
    "sweet": "-4 to -2 dB",
    "range": "-10 to -1 dB",
-   "below": "no change",
-   "above": "dull, attack gone",
+   "below": "dull, attack gone",
+   "above": "no change",
    "moves": "lets the body of drums come forward",
    "basis": "estimate"
   },
@@ -364,8 +364,11 @@
   }
  ],
  "notes": [
-  "Bells in series add up in dB, so their order does not matter between themselves. Band-pass filters in series cut each other and leave almost nothing. To keep two bands, run them side by side (parallel) and add them.",
+  "Bells in series add up in dB, so their order does not matter between themselves. Band-pass filters in series cut each other and leave almost nothing. To keep two bands, run them side by side (parallel) and add them: two such bands make a vowel, and panned apart they make a stereo filter.",
   "To bring a range forward, lower the range just under it by 2 dB before you lift anything. It costs no headroom.",
+  "Slope counts in poles, the building blocks of a filter: one pole is 6 dB per octave, two 12, three 18, four 24. For a bass take a plain, clean filter. Ladder types with resonance and drive, and filters that distort, suit leads: their colour would blur a bass.",
+  "A moving filter on a whole bass keeps turning the phase of its lows against the kick. Put the fundamental on a layer of its own and filter only the layer above. If an effect there brings lows back, high-pass it again behind the effect, just above the fundamental.",
+  "For a snare-like or clap-like percussion hit use a high-pass alone and leave the top open, since that is its character. A small hit that has lost its lows and its highs has little left and vanishes in the mix.",
   "Cut or lift? In a minimum-phase equalizer +3 dB and -3 dB at the same place are exact mirrors. Cutting is preferred only because a lift makes the part louder and fools you, and because it uses headroom. Lift when something good is too weak.",
   "Numbers for the squeeze at the top: +6 dB, Q 1 at 12 kHz should still give 3.5 dB at 18 kHz. A plain digital bell gives 0.8 dB at 44.1 kHz and 3.0 at 96 kHz.",
   "Do not repair phase with an equalizer. Each band turns the phase again. Go back to the timing or the source.",

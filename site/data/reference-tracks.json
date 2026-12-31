@@ -3,11 +3,11 @@
  "title": "Reference tracks",
  "section": "listening",
  "summary": "Finished tracks you know, played at the same loudness beside your mix. They reset an ear that has got used to its own work, and show what your room and your habits hide.",
- "choose": "In every mix: before you start, after each break, and before you export. Not while you are still inventing the track: a reference then pulls you to a copy. A reference shows balance, tone, width and depth. It is no recipe for settings, since other sounds need other EQ. If nothing sounds like your track, take one reference for the low end, another for the voice, a third for the space.",
+ "choose": "In every mix: before you start, after each break, and before you export. Not while you are still inventing the track: a reference then pulls you to a copy. A reference shows balance, tone, width and depth. It is no recipe for settings: the same chain on other sounds gives another result. Compare the outcome, never copy the preset. If nothing sounds like your track, take one reference for the low end, another for the voice, a third for the space.",
  "why": "The ear adapts within minutes. After a bass-heavy hour a mix with still too much sub seems thin, and highs that are gone are not missed. Rooms and speakers add their own error. Both errors act on the reference and on your mix alike, so the difference between them is honest even where neither sounds right. A stored curve goes further: it doesn't get tired, and shows ranges your speakers don't play.",
  "steps": [
   "Pick three to five finished, mastered tracks. Same style, similar density, with a voice if yours has one, bass in a similar register. Take lossless files: streams with strong data reduction hide detail. Your own track, mastered by someone experienced, is a very good one.",
-  "Put them on a channel that goes straight to the outputs, past the processing of your mix bus. Otherwise your bus compressor works on them too.",
+  "Put them on a channel that goes straight to the outputs, past the processing of your mix bus (the channel where all parts meet). Switch off time-stretching for the file: many programs fit an imported track to the project tempo by themselves, and it then plays slower, lower and with another tone. Otherwise your bus compressor works on them too.",
   "Match the loudness. Measure the fullest part of the reference and of your mix with the short-term meter (3 seconds, LUFS). Turn the reference down until both agree within 0.5 dB. A reference at -8 LUFS against a mix at -18 needs 10 dB less.",
   "Listen to 10 seconds of the reference, then 10 of yours, same kind of section, then back. Ask one question each time: How loud is the kick against the bass? The voice against the snare? How bright, how wide, how dry, how far back is the pad? How much bigger is the chorus than the verse?",
   "Write the differences down in words before you touch anything. Three points are enough for a round.",
@@ -200,7 +200,7 @@
    "below": "you copy one track with its oddities",
    "above": "no clear target, time lost",
    "moves": "one per question is fine: low end, voice, space",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Loudness match",
@@ -329,7 +329,11 @@
   },
   {
    "name": "House curve",
-   "change": "The average of your own finished tracks as the target. Keeps an album in one tone."
+   "change": "The average of your own finished tracks as the target. Keeps an album in one tone. Store the curve and the loudness of each finished mix, and hold the next one against them."
+  },
+  {
+   "name": "Under your own drop",
+   "change": "Lay the reference on the timeline with its main drop or chorus exactly at yours, at the true tempo. Work backwards from there: you see which parts are absent when, and small shifts you would not notice by ear. Wins when the song feels wrong though the balance is right. Expect several rounds; the arrangement guide covers the rest."
   },
   {
    "name": "Working curve from noise",
@@ -341,14 +345,14 @@
   }
  ],
  "notes": [
-  "Two or three tracks you know by heart are also the way to judge an unknown room, a club system or new speakers: play them first.",
+  "Two or three tracks you know by heart are also the way to judge an unknown room, a club system or new speakers: play them first. What sounds odd in every track is the system. What is odd only in yours is your mix.",
   "After a move, new panels or new speakers trust references and analyser more than your ear for one or two weeks.",
   "Compare like with like: drop with drop, kick with kick, snare with snare. Start with the fullest part. Sparse parts need not match.",
   "A reference helps before mixing too. Name the kind of each sound in it (struck, plucked, blown), then search for that kind (sounds-that-fit). Often the difference is the note pattern or the key, not the patch.",
   "Lowest peak and the ones above it on the analyser: if they don't fit one pitch, the sub was layered or shifted. To copy a fast line, slow the loop to half or less and read each note.",
   "Compare a sampled guitar or piano with a recording of the real one. Missing width and movement show at once.",
-  "A missing top is often a missing part: a ride or a shaker, not an EQ lift.",
-  "Tracks of one scene resemble each other. In a study, level, crest factor and width measures alone told which of ten DJs played a track in 63 % of cases, against 10 % by chance. So take references from the scene you mix for.",
+  "A missing top is often a missing part. Ask first whether any instrument plays up there at all. If not, add a ride or a shaker instead of an EQ lift.",
+  "Tracks of one scene resemble each other. In a study, level, crest factor (distance from average to peak) and width measures alone told which of ten DJs played a track in 63 % of cases, against 10 % by chance. So take references from the scene you mix for.",
   "Hours spent on a sound make you like it more than it deserves. The reference has no such bonus.",
   "It is a myth that references kill originality. They fix the frame: how loud, how bright, how deep. What happens inside stays yours."
  ],

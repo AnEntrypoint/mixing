@@ -10,10 +10,10 @@
   "Look at one hit on an oscilloscope or in the editor. Read three things: height of the click against the body, where the tail ends, and the length of the last waves (20 ms is 50 Hz).",
   "Set the length with the volume shape. End it by one to two sixteenths, at most half a beat, so that the bass has room. Listen for the moment at which it turns from boom to punch.",
   "Round the first spike. If the very first instant stands out, pull it down with a tiny fade of 0.5 to 2 ms, zoomed in. Stop while the click is still there. Longer fades take the punch.",
-  "Balance click and body. Within 0 to 4 dB of each other is healthy, 10 dB is a fault. Too much click: clip it down to the body (clipping) or turn the click layer down. Too little: add a very short click sample, 10 to 18 dB under the peak of the kick, instead of more treble EQ.",
+  "Balance click and body. A click up to 4 dB taller than the body is healthy, 6 dB is the limit, 10 dB is a fault. Too much click: clip it down to the body (clipping) or turn the click layer down. Too little: add a very short click sample, 10 to 18 dB under the peak of the kick, instead of more treble EQ. A hi-hat, a ride or white noise cut to a few ms does it too. Start it at the same moment, and turn it down until it is heard as the kick's front, not as a hat. A kick with enough top needs none.",
   "Tune the tail to the bass if the two overlap (tuning-the-low-end). Then loop kick and bass and fit length and phase.",
   "EQ last and little, in the full mix. A wide dip of 2 to 4 dB at 250 to 400 Hz if it sounds like cardboard. A lift of 1 to 3 dB at 2.5 to 4 kHz if it gets lost. A wide dip of 2 dB at 6 to 8 kHz if it is sharp instead of punchy. Small narrow dips at the partials of the bass. No low cut unless the analyser shows something below the note.",
-  "Put it at a peak of about -12 dBFS in the middle of the picture and build the mix around it. Clip 1 to 3 dB off its tips so that it doesn't steer the bus.",
+  "Put it at a peak of about -12 dBFS in the middle of the picture and build the mix around it. Clip 1 to 3 dB off its tips so that it doesn't steer the compressor on the mix bus.",
   "Print it: render one hit at mix level and use that audio everywhere, fills too. Every hit is then the same, and the fit with the bass stays."
  ],
  "charts": [
@@ -21,7 +21,7 @@
    "kind": "bands",
    "name": "Parts of a dance kick",
    "basis": "estimate",
-   "text": "A house or trance kick with its tail near 50 Hz. In drum and bass and trap the weight moves up to 80 to 100 Hz. The useful click at 1 to 5 kHz is taught in several places, the other ends are partly ours.",
+   "text": "A house or trance kick with its tail near 50 Hz. In drum and bass and dubstep the weight moves up to 80 to 110 Hz, in trap to 80 to 150 Hz. The useful click at 1 to 5 kHz is taught in several places, the other ends are partly ours.",
    "rows": [
     {
      "name": "Weight, tail",
@@ -437,7 +437,7 @@
  "settings": [
   {
    "name": "Peak of the click against the body",
-   "sweet": "0 to 3 dB higher",
+   "sweet": "0 to 4 dB higher",
    "range": "equal to 6 dB higher",
    "below": "dull, gets lost among bright parts",
    "above": "peak meter full, thump missing",
@@ -447,10 +447,10 @@
   {
    "name": "Weight",
    "sweet": "45 to 60 Hz, 80 to 100 Hz above a sub bass",
-   "range": "40 to 110 Hz",
+   "range": "40 to 150 Hz",
    "below": "felt only on big systems",
    "above": "small, boxy",
-   "moves": "style decides",
+   "moves": "style decides: 80 to 110 Hz in drum and bass and dubstep, 80 to 150 Hz in trap",
    "basis": "several"
   },
   {
@@ -495,7 +495,7 @@
    "range": "1 to 6 dB, up to 600 Hz",
    "below": "cardboard",
    "above": "hollow, no body on small speakers",
-   "moves": "one published techno recipe: 3 dB at 500 Hz",
+   "moves": "one taught techno recipe: 3 dB at 500 Hz",
    "basis": "estimate"
   },
   {
@@ -529,8 +529,8 @@
    "name": "Added click sample against the kick, peak",
    "sweet": "10 to 18 dB under",
    "range": "6 to 24 dB under",
-   "below": "not heard",
-   "above": "two sounds",
+   "below": "two sounds",
+   "above": "not heard",
    "moves": "a click without low content, or it cancels",
    "basis": "estimate"
   }
@@ -581,8 +581,8 @@
   },
   {
    "hear": "loses its hit after the limiter",
-   "cause": "limiter works on spikes, body gets shaved",
-   "fix": "less limiting, round the first spike, more room for the pair"
+   "cause": "the limiter shaves the body and leaves the click, so the snare seems weaker too",
+   "fix": "in this order: ease the limiter, compare again at equal loudness, then round the first spike, and only then change kick or snare"
   },
   {
    "hear": "drop feels weak",
@@ -614,7 +614,7 @@
   },
   {
    "name": "Rumble behind a dry kick",
-   "change": "A copy into a fully wet reverb, shifted by an eighth, low-passed, ducked by the dry kick. The dry lane stays untouched. Full recipe on techno."
+   "change": "A copy into a fully wet reverb, shifted by an eighth, low-passed, ducked (pulled down) by the dry kick. The dry lane stays untouched. Full recipe on techno."
   },
   {
    "name": "Small gap after the click",

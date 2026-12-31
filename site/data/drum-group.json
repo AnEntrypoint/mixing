@@ -11,9 +11,9 @@
   "Balance with faders and note lengths only, no processing. Start low and bring parts up. Kick first, then snare, hat, the rest. Shorten the tails of samples until none runs across the next snare. Use the table below as a start.",
   "Clean each channel: a low cut with its own corner for each drum, since a snare may keep more than a hat. Take single ringing tones out there too. A drum that sounds thin alone after that is fine if the whole track sounds complete.",
   "Now the group. Equalizer first, for what all hits share: at most 1 to 3 dB. Listen for harshness that only appears when all of them play, mostly at 2 to 6 kHz, and for boxiness at 300 to 500 Hz.",
-  "Compressor: 2:1, attack 10 to 30 ms, release from 80 ms up but recovered before the next main hit, 2 to 4 dB at the loudest hits. Exaggerate first to find the times (group-compression shows how). If the kick pulls everything down, high-pass the detector (the path that only steers the compressor) at about 200 Hz: the sound itself is not filtered.",
+  "Compressor: 2:1, attack 10 to 30 ms, release from 80 ms up but recovered before the next main hit, 2 to 4 dB at the loudest hits. Exaggerate first to find the times (group-compression shows how). If the kick pulls everything down, high-pass the detector (the path that only steers the compressor) at about 200 Hz: the sound itself is not filtered. Listen to the difference signal, what the compressor takes away. Raise the filter until the punch of the kick is gone from it, and stay just under the body of the snare.",
   "If hits still stick out, put a clipper behind it that touches only the tips, 1 to 3 dB. Clip the secondary group harder, 4 to 8 dB. The main hits then stand above it at the same fader.",
-  "For more body or dirt, feed a parallel copy (a send, a second path beside the dry sound) and blend it in until you just miss it when muted: a compressed copy 12 to 15 dB under the dry drums, a distorted one 10 to 18 dB under. Bring the return back into the drum group, so that one fader still holds everything.",
+  "For more body or dirt, feed a parallel copy (a send, a second path beside the dry sound) and blend it in until you just miss it when muted: a compressed copy (12 to 20 dB of gain reduction) 12 to 15 dB under the dry drums, a distorted one 10 to 18 dB under. Bring the return back into the drum group, so that one fader still holds everything.",
   "Match the level of the group to bypass, listen to the whole track with bass, and change only the group fader. Each time the kick loses force under a snare or percussion hit, clip, duck or lower the secondary group instead of raising the kick."
  ],
  "charts": [
@@ -109,7 +109,7 @@
    "kind": "table",
    "name": "Balance inside the group, to begin with",
    "basis": "estimate",
-   "text": "Peaks against the kick in dB. Set these, then trust the ear: a peak meter underrates sustained parts and overrates clicks. In jazz the overheads carry the kit and the close microphones only help.",
+   "text": "Peaks against the kick in dB. Set these, then trust the ear: a peak meter underrates sustained parts and overrates clicks. In jazz the overheads carry the kit and the close microphones only help. Where the snare is the main event it stands higher: -1 to +1 in drum and bass, 0 to +2 in dubstep.",
    "head": [
     "Part",
     "Rock, pop",
@@ -135,7 +135,7 @@
     [
      "Toms",
      "-4 to -1",
-     "-10 to -6",
+     "-12 to -8",
      "rare",
      "-1 to +2"
     ],
@@ -412,12 +412,16 @@
   {
    "name": "A second drum group for a guest section",
    "change": "If one part of a song has another character, send its kick and snare to a group of their own with rougher processing. With a shared chain both sections would sound alike."
+  },
+  {
+   "name": "Clip depth on one knob",
+   "change": "For a clipper whose ceiling is fixed at 0 dBFS: a gain in front and the same gain negative behind it, both on one control, up to 30 dB for a group that peaks low. You hear the clipping without a jump in level. Deep in, trim the output by ear, since clipped drums no longer get louder with the input. There a little attack up and sustain down brings the hit back, and a mix control adds the dry drums for body (clipping)."
   }
  ],
  "notes": [
   "Order of work: level and length, then EQ, then compression, then colour. Effects on a wrong balance repair the wrong thing.",
   "Listen to what the compressor takes away (difference or delta monitor). If you like the removed part, there are three answers: less mix, another detector filter, or adding that removed signal as a layer of its own.",
-  "Very fast drums (165 to 180 beats a minute): the slowest attack, 2 to 3 dB, detector cut near 190 Hz, snare room under 0.7 s. At 174 the next backbeat comes after 690 ms, and any longer tail runs through it.",
+  "Very fast drums (165 to 180 beats a minute): the slowest attack, 2 to 3 dB, detector cut near 190 Hz, snare room 0.4 to 0.8 s. At 174 the next backbeat comes after 690 ms. A reverb of 0.7 s has died by then, one of 2 s has fallen by only 21 dB, so mix a long one very low or duck it.",
   "Metal cuts far higher than other styles: snare 110 to 170 Hz, rooms 80 to 250 Hz, ride 400 Hz, overheads up to 550 Hz. In rock and jazz the overheads carry the whole kit and get a gentle low cut or none (overheads-and-rooms).",
   "A gentle parallel copy (2:1, threshold 40 dB under the peaks) lifts detail; a hard one (4:1 up to limiting) adds dirt. More in parallel-compression.",
   "The main drum channel (kick and snare together) is a better trigger for ducking pads and reverbs than the kick alone: both hits get room at once (see ducking).",

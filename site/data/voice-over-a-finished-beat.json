@@ -6,15 +6,15 @@
  "choose": "When you have a beat, a karaoke track, a remix instrumental or a loop as one file and no way to get its parts. Always ask for the single tracks or stems (one file for each group) first: two stems, drums and rest, already make this page half as important. If the file is clipped or limited flat, ask for the version before mastering. If you can rebalance, use making-room-with-eq and lead-and-backing instead.",
  "why": "A finished beat was made to sound full by itself. Its middle channel holds kick, snare, bass and lead, just where the voice must stand, and its loudness leaves no headroom. A permanent cut would weaken the snare and the hook in every gap. A cut that acts only in the middle, only in the ranges of the voice and only while it sounds is hardly noticed, because the voice covers the place it leaves.",
  "steps": [
-  "Turn the beat down on the clip, before any plug-in, by 6 to 10 dB, until its peaks lie near -8 dBFS (full scale is 0). A mastered beat may read -7 to -10 LUFS (loudness units against full scale), so there is no room above it. Turn your monitor up to make up for it.",
+  "Turn the beat down on the clip, before any plug-in, by 6 to 10 dB, until its peaks lie near -8 dBFS (full scale is 0). A mastered beat may read -10 to -7 LUFS (loudness units against full scale), so there is no room above it. Turn your monitor up to make up for it.",
   "Find tempo and key. Set the session to the tempo, line up bar 1. Echo times and pitch correction depend on it. Check the end of the file too: some drift by a few ms.",
   "Prepare the voice as always: clean, low cut 90 to 120 Hz, compression with a quick attack and 50 ms of release, about 4 dB and up to 7 on loud words, de-esser about 4 dB between 6 and 14 kHz.",
   "Balance with two faders. Raise the voice until each word is clear at low volume. If the beat then feels small, you are too high, and the next steps give you back 1 to 2 dB.",
-  "Open the middle. A dynamic EQ on the beat, working on the middle channel only (what left and right have in common), listening to the voice: one band at 200 to 300 Hz, one at 2 to 5 kHz, each Q about 1, 2 to 4 dB at most, attack 10 to 20 ms, release 150 to 300 ms. Listen to the snare in the gaps: it must be as strong as before.",
+  "Open the middle. A dynamic EQ on the beat (its bands move only while something drives them), working on the middle channel only (what left and right have in common), driven by the voice (its sidechain input): one band at 200 to 300 Hz, one at 2 to 5 kHz, each Q about 1, 2 to 4 dB at most, attack 10 to 20 ms, release 150 to 300 ms. Listen to the snare in the gaps: it must be as strong as before.",
   "If the hook or a pad covers the voice from the sides, a small fixed cut there: 1 to 2 dB at 250 Hz and at 2 kHz, sides only.",
-  "Shape the voice against it: -2 dB somewhere in 200 to 700 Hz, +1 to +3 dB at 2 to 5 kHz where your dip lies, a little air from 12 kHz. The two moves meet in one place.",
+  "Shape the voice against it: 2 dB out somewhere in 200 to 700 Hz, +1 to +3 dB at 2 to 5 kHz where your dip lies, a little air from 12 kHz. The two moves meet in one place.",
   "Tie them together. Find how wet the beat is, and give the voice a room of the same length and tone at a low level, plus an echo in tempo, ducked. If the beat is dark, darken the voice slightly too.",
-  "Send both into one group with a slow compressor, 1.5:1 to 2:1, attack 30 ms, release automatic, 1 dB. Not more: the beat has been compressed already.",
+  "Send both into one group with a slow compressor, 1.5:1 to 2:1, attack 30 ms, release automatic, 1 dB of gain reduction. Not more: the beat has been compressed already.",
   "Automate the beat, since you have no parts to move: up 1 dB in the gaps and in the intro, down 1 dB in dense verses, a filter or a cut of two beats before the hook. Then a limiter at the end with 1 to 3 dB at most."
  ],
  "charts": [
@@ -68,17 +68,17 @@
    "blocks": [
     {
      "name": "Beat: clip gain",
-     "set": "-6 to -10 dB, peaks near -8 dBFS",
+     "set": "-10 to -6 dB, peaks near -8 dBFS",
      "why": "headroom for the voice"
     },
     {
      "name": "Beat: dynamic EQ, middle",
-     "set": "-2 to -4 dB at 250 Hz and 3.2 kHz, driven by the voice",
+     "set": "-4 to -2 dB at 250 Hz and 3.2 kHz, driven by the voice",
      "why": "a place only when needed"
     },
     {
      "name": "Beat: EQ, sides",
-     "set": "-1 to -2 dB at 250 Hz and 2 kHz",
+     "set": "-2 to -1 dB at 250 Hz and 2 kHz",
      "why": "if side synths cover words"
     },
     {
@@ -209,7 +209,7 @@
    "kind": "table",
    "name": "Levels before and after",
    "basis": "worked",
-   "text": "Why the beat has to come down. Loudness of two unrelated sounds adds as power, rounded. The voice stands at -2.5 to -3 LU against the sum in the last two rows, a normal place for a lead.",
+   "text": "Why the beat has to come down. Loudness of two unrelated sounds adds as power, rounded. The voice stands at -3 to -2.5 LU against the sum in the last two rows, a normal place for a lead.",
    "head": [
     "Beat",
     "Voice",
@@ -250,7 +250,7 @@
    "sweet": "6 to 10 dB",
    "range": "3 to 14 dB",
    "below": "no headroom, limiter crushes both",
-   "above": "none in floating point, only quiet monitors",
+   "above": "no fault in a program that calculates in floating point, only the monitors must go up",
    "moves": "until its peaks lie near -8 dBFS",
    "basis": "estimate"
   },
@@ -277,7 +277,7 @@
    "sweet": "1 to 2 dB at 250 Hz and 2 kHz",
    "range": "0 to 3 dB",
    "below": "no change",
-   "above": "beat narrow and flat",
+   "above": "the beat gets narrow and flat",
    "moves": "only if side parts cover the voice",
    "basis": "estimate"
   },
@@ -371,7 +371,7 @@
   {
    "hear": "the voice sounds out of tune",
    "cause": "the beat is tuned a little above or below 440 Hz",
-   "fix": "shift the reference of the tuner by 10 to 40 cents until the root note is still"
+   "fix": "shift the reference of the tuner by 10 to 40 cents (hundredths of a semitone) until the root note is still, and set pitch correction to the same reference"
   },
   {
    "hear": "the echo slips against the hats",
@@ -382,7 +382,7 @@
  "variants": [
   {
    "name": "Splitting the file",
-   "change": "Separation software makes drums, bass and rest out of the beat. Lower the \"rest\" by 1 to 2 dB while the voice sounds, and mix these files under the untouched beat rather than instead of it: they smear cymbals and leave traces."
+   "change": "Separation software makes drums, bass and rest out of the beat. Played instead of the beat they smear cymbals and leave traces. So keep the untouched beat and use only the rest, sample for sample in line and with its polarity turned over: 19 dB under its own full level it takes 1 dB off the rest, at 14 dB under it takes off 2 dB. Fade it in only while the voice sounds."
   },
   {
    "name": "Only two moves",
@@ -390,7 +390,7 @@
   },
   {
    "name": "Whole band ducker",
-   "change": "The voice turns the whole beat down by 1 to 1.5 dB, release 300 ms. Quick, but the kick goes too. Better with a high-pass at 200 Hz so that the lows stay."
+   "change": "The voice turns the whole beat down by 1 to 1.5 dB, release 300 ms. Quick, but the kick goes too. Better if only the range above 200 Hz is turned down, so that the lows stay."
   },
   {
    "name": "Voice into the sides",

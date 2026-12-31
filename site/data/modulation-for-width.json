@@ -3,7 +3,7 @@
  "title": "Modulation for width",
  "section": "stereo",
  "summary": "Width from movement: chorus, small pitch shifts, moving pans, filters and phasers whose left and right sides do different things. How slow, how deep, how loud, and how to keep the centre and the lows still.",
- "choose": "For synths, pads, electric piano, clean guitars, backing voices and effect returns that sound narrow or lifeless and may swim a little. Movement also makes a held chord interesting for longer. Not for kick, sub, the root of a bass, or a dry lead that must stand still. If the width should be firm and motionless, take two takes or split partials (doubles-and-layers, stereo-width). If the sound already has many detuned voices, more modulation turns it to mush.",
+ "choose": "For synths, pads, electric piano, clean guitars, backing voices and effect returns that sound narrow or lifeless and may swim a little. Movement also makes a held chord interesting for longer. Not for kick, sub, the root of a bass, or a dry lead that must stand still. If the width should be firm and motionless, take two takes or split partials, the single tones of a sound (doubles-and-layers, stereo-width). If the sound already has many detuned voices (unison), more modulation turns it to mush.",
  "why": "A chorus is a short delay whose time swings. While the time changes the pitch bends slightly, like a tape that runs a touch faster and slower. If left swings up while right swings down, both ears always get a different pitch and a different delay, so the sound spreads. Movement has an advantage over a fixed delay: the holes it makes in mono wander, so no note is hollow for long. It has a cost: two copies of the same tones at slightly different pitch beat against each other, faster for higher tones. Rate and depth work together: twice the rate bends the pitch twice as far.",
  "steps": [
   "Get the sound right in mono and dry first. Only then add movement, else you tune a moving target.",
@@ -386,7 +386,7 @@
    "name": "Chorus base delay",
    "sweet": "10 to 30 ms",
    "range": "7 to 40 ms",
-   "below": "turns into flanging, a metallic sweep",
+   "below": "turns into flanging (a metallic sweep)",
    "above": "a second hit is heard",
    "moves": "longer for voices, shorter for soft pads",
    "basis": "once"
@@ -422,7 +422,7 @@
    "name": "Delay of the pitch pair",
    "sweet": "about 10 ms, not equal on both sides",
    "range": "5 to 40 ms",
-   "below": "fixed comb",
+   "below": "fixed comb (hollow holes in the sound)",
    "above": "slap on consonants",
    "moves": "",
    "basis": "once"
@@ -562,8 +562,12 @@
    "change": "Two parts of a group panned by one slow wave in opposite directions. Always balanced. Add a slow random movement to a filter so that not everything follows the same clock."
   },
   {
+   "name": "Motion in the side only",
+   "change": "Two parallel lanes: the middle untouched, the side through auto-pan, phaser or chorus. The core stands still and mono loses only the motion. Works only on a part that is stereo already. See middle-and-sides."
+  },
+  {
    "name": "Auto-pan for a crowd",
-   "change": "A pan at 4 to 8 Hz, 20 to 40 % deep, gives one synth the feel of several players."
+   "change": "A pan at 4 to 8 Hz, 20 to 40 % deep, gives one synth the feel of several players. For rhythm draw the pan as steps inside a quarter note, to both sides of the middle, so that each hit gets its own place (panning)."
   },
   {
    "name": "Frequency shift apart",
@@ -575,7 +579,7 @@
   },
   {
    "name": "Decorrelation filters",
-   "change": "Chains of all-pass filters or sparse noise of 15 to 30 ms give both sides the same spectrum with other fine timing. For pads, noise, returns. They smear hits."
+   "change": "Chains of all-pass filters (they turn phase, not level) or sparse noise of 15 to 30 ms give both sides the same spectrum with other fine timing. For pads, noise, returns. They smear hits."
   },
   {
    "name": "Only some taps",
@@ -588,7 +592,7 @@
  ],
  "notes": [
   "Myth: chorus ruins mono. A chorus with a dry middle keeps it. One that has only two wet sides does not.",
-  "Order: drive, EQ, then chorus or pitch pair, then echo and reverb. Movement in front of drive or compression becomes level and grit.",
+  "Order: drive, EQ, then chorus or pitch pair, then echo and reverb. Movement in front of drive or compression becomes level and grit. That can be wanted on effect sounds and leads: a moving chorus before the drive makes it washy and lively, like many voices, and one with the rate stopped (0 Hz, position set by hand) gives colour without the wash. Turn the level down afterwards, the drive adds to it.",
   "Set slow rates in Hz, not in beats, so that they do not become part of the groove. Synced movement is a rhythm: then choose 1, 2 or 4 bars on purpose.",
   "A synth can widen at the source: give each stacked voice another pan, octave, filter offset or slow random movement. Keep the lowest octave in the middle. No widener is needed afterwards.",
   "One extra oscillator with a fixed small detune gives beating without width. Useful when a sound must stay central and be distorted, with width added behind.",

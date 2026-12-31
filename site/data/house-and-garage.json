@@ -6,14 +6,14 @@
  "choose": "For club music at 115 to 134 beats a minute with a kick on every beat, or a broken, swung kick in garage, in which the bass line and the chords carry feeling: deep, classic, tech, disco, piano, afro and pop house, UK garage. If the line hardly moves and the tone of the room leads take techno, if a wall of saws and a hook lead uplifting-trance, for a song with verses where the voice stands far in front pop.",
  "why": "At 124 a beat lasts 484 ms and there are few parts, often a loop, a bass, a kick, a chord and a voice. So nothing can hide, and what counts is how the parts lean on each other in time. The kick owns the bottom, the bass sits an octave above it and answers on the off-beat, the chords step back at each kick and return. That small push and pull is the groove. Swing is part of it, and any long tail, slow compressor or echo that lies across it takes it away.",
  "steps": [
-  "Note the times at 124: sixteenth 121 ms, eighth 242, dotted eighth 363, beat 484, bar 1935. At 130: 115, 231, 346, 462, 1846. Groups: kick, bass, main drums, tops and percussion, music (chords, stabs, samples), voices, returns (channels that hold only reverb or echo). If you start from loud stems, take them all down by 10 dB first.",
+  "Note the times at 124: sixteenth 121 ms, eighth 242, dotted eighth 363, beat 484, bar 1935. At 130: 115, 231, 346, 462, 1846. Groups: kick, bass, main drums, tops and percussion, music (chords, stabs, samples), voices, returns (channels that hold only reverb or echo). If you start from loud stems (finished groups as audio), take them all down by 10 dB first.",
   "Kick: weight 45 to 60 Hz, 150 to 230 ms long, soft to medium click. Channel peak -12 dBFS. One low lift is enough, 1 to 1.5 dB at its root, and light saturation for thickness. In garage cut under 30 Hz and dip a little near 2.5 and 5 kHz so that the swung hats have the top.",
   "Bass: main weight at 65 to 120 Hz, notes between the kicks, each one ended before the next kick. Peak 1 dB under the kick, fuller than in other club styles. Lift it by 1 to 2 dB near 700 Hz until you can follow the line on a phone. A sub layer stays in mono, a middle layer an octave higher is cut under 100 Hz.",
-  "Duck the bass by 4 to 6 dB, fastest attack that doesn't click (2 to 5 ms if it does), back by the off-beat. A compressor release of about 80 ms does that, a sixth of the beat. You should not hear it. If the pump is meant to be heard, decide so now: 10 to 20 dB, and let bass and chords go down together.",
-  "Main drums: clap low cut about 250 Hz, off-beat open hat, closed hats 12 dB under the kick. Tops up to 700 Hz can go when a warm chord plays below. Set the swing before the levels: late hits seem softer. Then the drum group: 2:1, 20 ms attack, no more than 2 to 3 dB, and a crushed parallel copy 12 to 15 dB under the dry drums.",
+  "Duck the bass (turn it down for a moment at each kick) by 4 to 6 dB, fastest attack that doesn't click (2 to 5 ms if it does), back by the off-beat. A compressor release of about 80 ms does that, a sixth of the beat. You should not hear it. If the pump is meant to be heard, decide so now: 10 to 20 dB, and let bass and chords go down together.",
+  "Main drums: clap low cut about 250 Hz, off-beat open hat, closed hats 12 dB under the kick. Loops and shakers lose everything under 700 Hz when a warm chord plays there. Set the swing (every second sixteenth late: 50 % is straight, 67 % a triplet) before the levels, since late hits seem softer. Then the drum group: 2:1, 20 ms attack, no more than 2 to 3 dB, and a crushed parallel copy (12 to 20 dB of gain reduction) 12 to 15 dB under the dry drums.",
   "Chords and stabs: low cut 100 to 150 Hz, higher for bright stabs. Keep one warm part at 200 to 500 Hz, not three. Split keys at about 140 Hz and duck only the lower part to the kick, 4 to 6 dB, so that the hands of the player are not heard to pump. If the pump is the style, duck all of it.",
-  "Voice: in the drop 5 to 3 LU under the whole mix, in the break -2 LU. Low cut 100 to 120 Hz. Let the chords give way by 2 dB at 1 to 4 kHz while the voice sings (making-room-with-eq). In the drop echo and reverb at 5 to 10 % with a pre-delay of 60 to 100 ms: big hooks work nearly dry. More in the break.",
-  "Space: dry drums and one echo do more than a hall. Mono echo at an eighth, about 40 % feedback, fed by hats a little, chords more, a bell most. Add one short room (0.6 s) for the clap and one plate (1.2 to 1.8 s) for voice and keys. Low cut 250 Hz on the returns.",
+  "Voice: in the drop 3 to 5 LU under the whole mix, in the break about 2. Low cut 100 to 120 Hz. Let the chords give way by 2 dB at 1 to 4 kHz while the voice sings (making-room-with-eq). In the drop echo and reverb at 5 to 10 % with a pre-delay of 60 to 100 ms: big hooks work nearly dry. More in the break.",
+  "Space: dry drums and one echo do more than a hall. Mono echo at an eighth, about 40 % feedback (the share fed back for the next repeat), fed by hats a little, chords more, a bell most. Add one short room (0.6 s) for the clap and one plate (1.2 to 1.8 s) for voice and keys. Low cut 250 Hz on the returns.",
   "Make the drop large by what comes before: cut everything under about 240 Hz from intro or break and give it back on beat one. The first kick then feels far bigger at the same level.",
   "Check: kick and bass alone for 16 bars, then add the chord, then the voice. If the groove gets stiffer with a part, that part is too long or too early, and seldom too loud. Then mono, small speaker, low volume."
  ],
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance in the drop",
    "basis": "estimate",
-   "text": "Peak of each part alone after its own processing. Bass, clap and percussion follow what is taught for club music, the rest are starting points of ours. In an instrumental the stab or the organ takes the place of the voice.",
+   "text": "Peak of each part alone after its own processing. Bass, clap and percussion follow what is taught for club music, the rest are ours. In an instrumental the stab or the organ takes the place of the voice. dBFS counts down from full scale, LU are the dB of a loudness meter, a slow meter shows the average (RMS) and not the peak.",
    "unit": "dB peak, kick = 0",
    "rows": [
     {
@@ -38,7 +38,7 @@
     {
      "name": "Lead voice",
      "db": -4,
-     "note": "5 to 3 LU under the whole mix"
+     "note": "3 to 5 LU under the whole mix"
     },
     {
      "name": "Clap or snare",
@@ -142,8 +142,7 @@
      "name": "Open hat",
      "pan": 12,
      "width": 10,
-     "depth": 32,
-     "note": ""
+     "depth": 32
     },
     {
      "name": "Shaker",
@@ -156,8 +155,7 @@
      "name": "Congas, loop",
      "pan": -45,
      "width": 20,
-     "depth": 42,
-     "note": ""
+     "depth": 42
     },
     {
      "name": "Piano or organ",
@@ -192,7 +190,7 @@
      "pan": 0,
      "width": 95,
      "depth": 78,
-     "note": "low cut 250 Hz"
+     "note": "low cut 300 Hz"
     }
    ]
   },
@@ -530,7 +528,7 @@
    "sweet": "54 to 60 % in house, about 68 % in garage",
    "range": "50 to 70 %",
    "below": "straight",
-   "above": "limps like a triplet",
+   "above": "the late hit crowds the next beat",
    "basis": "estimate",
    "moves": "at 68 % every second sixteenth comes 42 ms late at 130"
   },
@@ -562,7 +560,7 @@
    "moves": "deep kinds -13 to -11"
   },
   {
-   "name": "Peak over loudness of the mix, before any limiter, drop",
+   "name": "Peak (dBFS) minus loudness (LUFS, 3 s) of the mix, no limiter, drop",
    "sweet": "10 to 12 dB",
    "range": "8 to 15 dB",
    "below": "flat already",
@@ -645,7 +643,7 @@
   },
   {
    "name": "Pump from the mix bus",
-   "change": "No ducker anywhere: the kick drives a bus compressor on the whole mix, 4:1, release to the beat, 3 to 6 dB, no filter in its detector. Works only if the kick is clearly the loudest thing in the lows. Hold a layered bass by a moving cut near 70 Hz ahead of it. Shape sections by rides of up to 1 dB in front of the compressor. See mix-bus-chain."
+   "change": "No ducker anywhere: the kick drives a bus compressor on the whole mix, 4:1, release to the beat, 3 to 6 dB, no low cut in its detector (the path that steers it). Works only if the kick is clearly the loudest thing in the lows. Hold a layered bass by a moving cut near 70 Hz ahead of it. Shape sections by rides of up to 1 dB in front of the compressor. See mix-bus-chain."
   },
   {
    "name": "Disco and sample house",
@@ -661,34 +659,19 @@
   }
  ],
  "notes": [
-  "Few parts is normal here. A track that seems full is often a loop, a bass, a kick and one voice, and the work lies in groove and balance.",
+  "Few parts are normal. A track that seems full is often a loop, a bass, a kick and one voice.",
   "With swing an echo at an even number of sixteenths keeps the feel, one at an odd number breaks it: late hits are repeated on early places and the reverse.",
   "A chord that is too busy for the voice needs fewer notes or a longer gap, not a deeper dip.",
   "A sampled kick rarely needs compression. One maker's recipe is 4:1, 3 to 4 ms attack, 150 to 200 ms release, 3 to 4 dB.",
   "In one measured set of ten charting dance songs the loudest passages averaged -6.1 LUFS short-term (from -8.6 to -4.5), the whole files -8.3. Finished house masters in two worked mixes stood at -7 to -5 dB RMS, but the mixes they began with at no more than -15. Loudness comes last.",
-  "The leading low part at -10 or -12 dBFS is only a start. Whichever leads, kick or bass, is set first and stays the loudest peak.",
+  "The kick at -10 or -12 dBFS is only a start. Whichever leads, kick or bass, is set first and stays the loudest peak.",
   "Leave an intro and an outro of 16 to 32 bars with drums, and keep the bass out of them, so that two tracks never sound two bass lines at once.",
   "Left for mastering: loudness, ceiling, 1 dB of tone. The bounce between kick and bass, muddy chords and the level of the voice are settled here (preparing-for-mastering)."
  ],
  "refs": [
   {
-   "name": "Tempo and genre, Learning Music, Ableton",
-   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Tempo in music, Native Instruments",
-   "url": "https://blog.native-instruments.com/tempo-in-music/",
-   "read": "31 Dec 2026"
-  },
-  {
    "name": "How to mix low end in dance music, Audient",
    "url": "https://audient.com/hi/tutorial/how-to-mix-low-end-in-dance-music/",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "How to mix electronic music, Waves",
-   "url": "https://www.waves.com/how-to-mix-electronic-music",
    "read": "31 Dec 2026"
   }
  ],

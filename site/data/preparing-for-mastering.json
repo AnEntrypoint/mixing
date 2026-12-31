@@ -7,12 +7,12 @@
  "why": "A limiter on the output cuts the peaks for good. Turning such a file down gives back level, not shape. Mastering tools react to those peaks and to the finest detail below them, so both have to be there. Everything else on the list guards against accidents: a file at another rate, a room correction printed into it, a tail that stops short.",
  "steps": [
   "Save the project under a new version name. From here on nothing in the mix changes.",
-  "Go through the output channel. Off: limiter, loudness clipper, room correction, reference and meter tools that change the sound, dither. Stays: a light compressor, EQ or colour that you mixed through from early on.",
+  "Go through the output channel. Off: limiter, loudness clipper, room correction, reference and meter tools that change the sound, dither (a trace of noise that hides rounding errors). Stays: a light compressor, EQ or colour that you mixed through from early on.",
   "Play the loudest part and read the peak meter. Between -6 and -3 dBFS is an easy target, anything under 0 is fine. Read it with the limiter off, or the meter shows only the limiter.",
   "Too hot? Turn down behind the output chain, or at its last output knob. If you pull the groups down in front of a bus compressor, it works less and the mix changes. With an empty output, all group faders linked do as well.",
   "Listen to it once like that, at a higher monitor level. It is quieter than you are used to and must still hold together.",
   "Set the range: 2 seconds before the first sound, and the end 1 to 2 seconds after the last echo has died. Don't draw a fade that you are not sure of. Describe it in the note.",
-  "Export stereo WAV or AIFF, the rate of the project, 32-bit float without dither, or 24-bit. No normalising, no conversion. See exporting-the-mix.",
+  "Export stereo WAV or AIFF, the rate of the project, 32-bit float without dither, or 24-bit. Float is a number format that also keeps levels over 0 dBFS, where a 24-bit file clips. No normalising, no conversion. See exporting-the-mix.",
   "If you listened through a limiter while mixing, export a second file with it. Put reference in its name. It shows the engineer what you and the client have in your ears.",
   "Export the small variants while the project is open: voice or lead 0.5 dB up, 0.5 dB down, and a version without voice.",
   "Load the file into an empty session and hear all of it, start and end included. Then send it with a note of ten lines at most."
@@ -153,9 +153,9 @@
   {
    "name": "Word length",
    "sweet": "32-bit float, or 24-bit",
-   "range": "24-bit to 64-bit float",
+   "range": "24-bit to 32-bit float",
    "below": "16-bit: noise and rounding come up with the loudness",
-   "above": "larger files, no gain",
+   "above": "64-bit: larger files, no gain",
    "moves": "some places take no float: then 24-bit",
    "basis": "several"
   },
@@ -225,6 +225,7 @@
  ],
  "right": [
   "The meter of the file reads under 0 dBFS, and the highest peaks have different heights. A row of equal ones means something still cuts.",
+  "In the loudest section true peak minus short-term loudness is 10 dB or more. That leaves the master room to work. Below 8 dB something has flattened the peaks already.",
   "The file and the project cancel when one is turned over in polarity, apart from random modulation.",
   "The file has the length and the rate of the project.",
   "The last echo ends in silence before the file does.",
@@ -274,7 +275,7 @@
   },
   {
    "name": "Write through a chain, then start clean",
-   "change": "In loud electronic music many write with clipper and limiter on so that it sounds finished, peaks near -1 dB. At the end it all goes off, the plain mix is printed, and the master is built anew with more care. Some of the old EQ often proves needless."
+   "change": "In loud electronic music many write with clipper and limiter on so that it sounds finished, peaks near -1 dB. At the end it all goes off, the plain mix is printed, and the master is built anew with more care, best on another day. The chain was a preview, never the master. Some of the old EQ often proves needless."
   },
   {
    "name": "No chain, only a preview",
@@ -305,11 +306,6 @@
   {
    "name": "Apple Digital Masters, Apple, April 2021 (native rate, no upsampling)",
    "url": "https://apple.com/itunes/docs/apple-digital-masters.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Ian Shepherd: Loudness & Dynamics, Sound On Sound (level of mixes sent in)",
-   "url": "https://www.soundonsound.com/techniques/ian-shepherd-loudness-dynamics",
    "read": "31 Dec 2026"
   }
  ],

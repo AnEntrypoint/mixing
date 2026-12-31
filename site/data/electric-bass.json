@@ -4,18 +4,18 @@
  "section": "parts",
  "summary": "A played bass guitar is uneven by nature. Steady its level, line up the pickup signal with the amplifier, decide whether bass or kick owns the lowest octave, and give the line enough middle to be followed.",
  "choose": "For bass guitar in rock, metal, pop, funk, soul, country, reggae and folk, and with small changes for the double bass. Programmed basses need less of this: synth-bass. If single notes are only too loud or too soft, clip gain and level rides come before any compressor.",
- "why": "The string's fundamentals run from 41 Hz (low E) to about 260 Hz, with finger, pick and wood sound up to 3 kHz. Each note has another strength because of string, fret, hand and room, so its level wanders by 6 to 10 dB. A signal straight from the pickup (DI) is even and wide in frequency, an amplifier's speaker has a hump near 150 Hz and a deep dip around 500 Hz. That dip is what makes a bass sound finished, because voice, guitars and snare live there.",
+ "why": "The string's fundamentals run from 41 Hz (low E) to about 310 Hz (20th fret of the highest string), with finger, pick and wood sound up to 3 kHz. Each note has another strength because of string, fret, hand and room, so its level wanders by 6 to 10 dB. A signal straight from the pickup (DI) is even and wide in frequency, an amplifier's speaker has a hump near 150 Hz and a deep dip around 500 Hz. That dip is what makes a bass sound finished, because voice, guitars and snare live there.",
  "steps": [
   "Clean the track. Cut noise between phrases, tighten the notes that miss the kick, check the tuning of long notes (timing-and-tuning). Hum: see noise-and-hum, since a notch at 50, 60 or 100 Hz weakens the notes that sit there.",
   "If you have DI and amplifier, line them up. A microphone 15 to 30 cm from the speaker is 0.4 to 0.9 ms late. Flip the polarity of one, delay the DI until the sum is thinnest, flip back. Now it is fullest.",
   "Even out by hand first: lower the few notes that jump out by 2 to 5 dB, raise the swallowed ones. Listen to the line at low volume and follow it without the drums.",
   "High-pass at 25 to 35 Hz, 12 or 18 dB an octave. For a five-string (low B, 31 Hz) no higher than 25 Hz.",
-  "Compress: 2:1 to 4:1, attack 10 to 20 ms, release about 100 ms, threshold for 4 to 5 dB of gain reduction on loud notes. Listen for the start of the note: it should still thump. If it goes dull, lengthen the attack.",
+  "Compress (compressor-controls): 2:1 to 4:1, attack 10 to 20 ms, release about 100 ms, threshold for 4 to 5 dB of gain reduction on loud notes. Listen for the start of the note: it should still thump. If it goes dull, lengthen the attack.",
   "Shape a DI like a speaker: a wide cut around 500 Hz, a gentle shelf down from 3 kHz, a wide lift at 100 to 120 Hz. With an amplifier track you need much less: 1 to 3 dB out at 200 to 400 Hz if it clouds the guitars.",
-  "Decide who owns the bottom, with the kick playing. Either the kick is short and clicky and the bass fills 40 to 100 Hz, or the kick has the weight at 50 to 80 Hz and the bass is thinned below 60 to 80 Hz. Don't boost both in one place.",
-  "Make the line readable: +2 to 4 dB, wide, somewhere from 700 Hz to 1.5 kHz. In a wall of guitars use a driven copy of the bass, filtered to 100 Hz to 2 kHz and 8 to 14 dB under it.",
-  "Set the level with drums and voice. Raise the bass until the song stands on it, then lower it until you miss it, and stop just above. Then ride it: 1 to 3 dB up in runs and in loud choruses where the mix bus compressor holds it down.",
-  "If the kick still sinks, duck the bass by 2 to 3 dB on each kick. Play on a small speaker and in mono at the end: the line must stay."
+  "Decide who owns the bottom, with the kick playing. Either the kick is short and clicky and the bass fills 40 to 100 Hz, or the kick has the weight at 50 to 80 Hz and the bass is thinned below 60 to 80 Hz, by a low shelf of about -3 dB or a high-pass at 50 to 60 Hz. Don't boost both in one place.",
+  "Make the line readable: +2 to 4 dB, wide, somewhere from 700 Hz to 1.5 kHz. In a wall of guitars use a driven copy of the bass, filtered to 100 Hz to 2 kHz (in heavy, dense music 250 Hz to 3 kHz) and 8 to 14 dB under it.",
+  "Set the level with drums and voice. Begin with bass peaks 2 to 5 dB under the kick's peaks. Raise the bass until the song stands on it, then lower it until you miss it, and stop just above. Then ride it: 1 to 3 dB up in runs and in loud choruses where the mix bus compressor holds it down.",
+  "If the kick still sinks, duck the bass by 2 to 3 dB on each kick (a compressor on the bass that listens to the kick, attack 2 ms, release 80 ms). Play on a small speaker and in mono at the end: the line must stay."
  ],
  "charts": [
   {
@@ -289,7 +289,7 @@
    "range": "150 to 600 Hz",
    "below": "effects reach the lows",
    "above": "the clean part is too thin to carry",
-   "moves": "the gap avoids a bump where they meet",
+   "moves": "the gap leaves a dip of 3 to 4 dB near 350 Hz in the clean sum. The drive on the upper track fills it, otherwise move both to one corner, about 350 Hz",
    "basis": "once"
   },
   {
@@ -307,7 +307,7 @@
    "range": "0 to 1 ms, by ear",
    "below": "cannot be lower",
    "above": "thin, hollow middle, at 2 ms plainly a comb",
-   "moves": "more with a reamp loop or a slow plug-in",
+   "moves": "more if the direct signal was sent through an amplifier later (reamped) or a plug-in delays it",
    "basis": "several"
   },
   {
@@ -331,7 +331,7 @@
   {
    "hear": "some low notes boom, others are missing",
    "cause": "resonance of the instrument or the room, or a compressor that reacts to the middle",
-   "fix": "lower these notes by hand, or compress only the lowest band: about 8:1, 5 ms, 80 ms, 8 to 12 dB, then bring its level back"
+   "fix": "lower these notes by hand, or compress only the lowest band (up to about 120 Hz): about 8:1, attack 5 ms, release 80 ms, 8 to 12 dB of gain reduction, then bring its level back"
   },
   {
    "hear": "hollow bass when DI and amplifier play together",

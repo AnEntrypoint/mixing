@@ -12,7 +12,7 @@
   "Find what still cannot be heard. Mute the other parts one after another. The one whose mute brings the hidden part back is the one to change: cut 2 to 4 dB of it in the range they share, usually at 200 to 500 Hz or 2 to 4 kHz. See making-room-with-eq.",
   "Find what jumps out and sinks again, so that no fader position suits it. First correct single words, notes or hits by hand (level-rides), then even out the rest with a compressor at 3 to 6 dB of gain reduction (how far its meter says it turns down). See compressor-controls.",
   "Set the depth. Choose what is close, what is in the middle and what is far. Far means quieter, duller, softer in attack and with more reverb. Two or three shared reverbs are enough for most pieces. See front-to-back.",
-  "Make it move. Lift the lead by 0.5 to 2 dB where it gets lost, bring a fill forward, open a chorus by 0.5 to 1.5 dB and close it again. Listen through each section change: attention should be handed over, not dropped. See level-automation.",
+  "Make it move. Store level moves over time in the program (automation): lift the lead by 0.5 to 2 dB where it gets lost, bring a fill forward by 1 to 3 dB, open a chorus by 0.5 to 1.5 dB and close it again. Listen through each section change: attention should be handed over, not dropped. See level-automation.",
   "Check it under other conditions: very quietly, in mono (both sides added into one), on a small speaker, and next to a finished record at the same loudness. Note at most three faults per pass, fix them, go round again.",
   "Stop when a full pass brings no fault that you would point out to a stranger. Export a version, sleep, and listen once more before calling it done. See final-checks."
  ],
@@ -77,7 +77,7 @@
    "kind": "levels",
    "name": "A first balance for a song with a singer",
    "basis": "estimate",
-   "text": "Each part measured alone over a full chorus with a loudness meter, against the voice. A place to start before you listen, not a goal. In a dance piece kick and bass take the top places and the lead sits 2 to 5 below them.",
+   "text": "Each part measured alone over a full chorus with a loudness meter, against the voice. LU is the step of such a meter, 1 LU = 1 dB. Added up, the voice lies about 4 LU under the whole mix, the deep end of the usual -4 to -1 LU. For pop, country or folk lower the band until it is 3 to 1 LU (vocal-level). A place to start before you listen, not a goal. In a dance piece kick and bass take the top places and the lead sits 2 to 5 LU below the kick (static-mix).",
    "unit": "LU against the lead voice, short-term loudness of each part alone",
    "rows": [
     {
@@ -87,12 +87,12 @@
     },
     {
      "name": "All drums together",
-     "db": -1,
+     "db": -2,
      "note": "snare and kick carry it"
     },
     {
      "name": "Bass",
-     "db": -4,
+     "db": -6,
      "note": "low notes read low on this meter"
     },
     {
@@ -111,14 +111,14 @@
      "note": "rank 3"
     },
     {
+     "name": "Reverbs and delays together",
+     "db": -11,
+     "note": "heard in gaps"
+    },
+    {
      "name": "Pad",
      "db": -14,
      "note": "missed when muted, not noticed when on"
-    },
-    {
-     "name": "Reverbs and delays together",
-     "db": -16,
-     "note": "heard in gaps"
     }
    ]
   },
@@ -308,7 +308,7 @@
   "Someone who does not know the piece can hum or name the leading part of each section after one listen.",
   "Mute any single part: either you miss it, or it should stay out.",
   "Turned down until it is barely audible, you still hear the lead, the snare or main beat, and the shape of the bass line.",
-  "In mono the lead loses no words and the balance stays the same within about 1 dB.",
+  "In mono the lead loses no words. The whole mix reads 0.1 to 1 LU lower on the loudness meter, and only wide supporting parts lose more, up to 3 dB.",
   "Next to a finished record at equal loudness it differs in character, but not in a way you would call a fault.",
   "Bypass all processing of one part at matched level. If you prefer it that way, leave it off."
  ],
@@ -326,7 +326,7 @@
   {
    "hear": "it got louder all day and is now stuck at the top",
    "cause": "each fix was a lift",
-   "fix": "group all faders and take 6 dB off, then fix by lowering what covers"
+   "fix": "link all faders and take 6 dB off, then fix by lowering what covers"
   },
   {
    "hear": "the lead is loud and still not in front",

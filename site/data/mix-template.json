@@ -12,7 +12,7 @@
   "Add the shared effects on returns: a short room, a long reverb, a tempo echo, all 100 % wet, with a low cut at 200 to 300 Hz behind each. Keep all sends at off. Name returns by length, such as \"room 0.6 s\".",
   "Wire the ducking trigger (the signal that tells a compressor when to turn down) once: a silent copy of the kick, high-passed, taken before the fader. Name it \"trigger kick\". Point the ducker on the bass group to it and leave it bypassed.",
   "Load tools bypassed. One EQ on each track, a compressor on drums, bass and voice groups, nothing on the output. Take the plain ones that came with your program first: they are clean, light, and open on every computer.",
-  "Build a listening channel after the output: loudness meter, analyser, correlation meter (it shows how alike left and right are), mono switch, a dim of 20 dB, room correction. It is heard and never exported. Lead a reference track straight into it. If you change between speakers and headphones make two of them, each with its own curve and output, both fed by the master at 0 dB. Then the wrong curve can't happen.",
+  "Build a listening channel after the output: loudness meter, analyser, correlation meter (it shows how alike left and right are), mono switch, a dim of 20 dB (a button that turns the speakers down for a moment), room correction. It is heard and never exported. Lead a reference track straight into it. If you change between speakers and headphones make two of them, each with its own curve and output, both fed by the master at 0 dB. Then the wrong curve can't happen.",
   "Store screen layouts, valid for all projects, under one key each: arranging, mixer with groups only, mixer with tracks, and one that shows kick, bass and their ducker together with an analyser.",
   "Test it with an old song. Import, assign, play. Solo each group, export all groups at once, and check that together they give the mix, see exporting-the-mix. Fix what was missing in the template, not in the song.",
   "After each mix ask what you did by hand for the third time and add only that. Once a year open the template and delete what you always switch off. Keep the date in its name."
@@ -117,14 +117,14 @@
      "note": "the anchor"
     },
     {
-     "name": "Bass",
-     "db": -13,
-     "note": "measured with the kick muted"
-    },
-    {
      "name": "Kick and bass together",
      "db": -12,
      "note": "hardly higher than the kick alone"
+    },
+    {
+     "name": "Bass",
+     "db": -13,
+     "note": "measured with the kick muted"
     },
     {
      "name": "Percussion group",
@@ -277,8 +277,8 @@
   },
   {
    "name": "Review of the template",
-   "sweet": "after each mix, one change",
-   "range": "once a month to once a year",
+   "sweet": "one small change after each mix",
+   "range": "once a year to once a week",
    "below": "it ages",
    "above": "you build templates instead of mixing",
    "moves": "",

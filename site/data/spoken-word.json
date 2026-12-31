@@ -7,10 +7,10 @@
  "why": "A listener to speech has no melody and no beat to hold on to, only the words, and gives up when following becomes work. The vowels carry the power and lie below 2 kHz, the consonants carry the meaning and are weak, at 1.5 to 4 kHz. Everything on this page either protects these consonants or keeps the level so steady that nobody touches the volume. Speech has pauses, so everything that lifts the voice also shows the room in the gaps.",
  "steps": [
   "Record close, 10 to 20 cm, off the axis, in a room with soft things. Then record 10 seconds of silence in the same place: you need it to fill cuts.",
-  "Edit: take out false starts, long pauses and mouth clicks. Shorten pauses, don't remove them all. Fill each hole with the recorded room sound and fade 5 to 20 ms at each cut.",
+  "Edit: take out false starts, long pauses and mouth clicks. Shorten pauses, don't remove them all: half a second between sentences is a natural breath. Fill each hole with the recorded room sound and fade 5 to 20 ms at each cut.",
   "Take noise down before any compression, since each dB of make-up gain raises it too: teach the tool a few hundred ms of pure noise and take off 6 to 10 dB. Listen for watery chirps and stop before them.",
-  "Low cut 80 Hz, 12 to 18 dB an octave, 100 Hz for high voices. Then -2 to -3 dB at 200 to 400 Hz if the room or the closeness booms, +1 to +3 dB at 2 to 4 kHz if words are dull.",
-  "Expander or gate only if the gaps disturb. Threshold between the noise and the softest end of a word, about -40 dBFS for a normal take. Opening 1 to 5 ms, hold 50 to 100 ms, closing 100 to 300 ms. Lower the gaps by 10 to 20 dB, never to silence: a hole draws more attention than a soft room.",
+  "Low cut 80 Hz, 12 to 18 dB an octave, 100 Hz for high voices. Then a cut of 2 to 3 dB at 200 to 400 Hz if the room or the closeness booms, +1 to +3 dB at 2 to 4 kHz if words are dull.",
+  "Expander or gate (both turn down what lies under a threshold, the gate harder) only if the gaps disturb. Threshold between the noise and the softest end of a word, about -40 dBFS for a normal take. Opening 1 to 5 ms, hold 50 to 100 ms, closing 100 to 300 ms. Lower the gaps by 10 to 20 dB, never to silence: a hole draws more attention than a soft room.",
   "Bring the speakers to one level by clip gain, person by person and passage by passage, within about 2 LU (1 LU is a step of 1 dB on a loudness meter).",
   "Compress: 2:1 to 4:1, attack 3 to 5 ms, release about 100 ms, soft knee, 3 to 6 dB on loud words. The needle should rest in pauses. De-ess behind it, 2 to 5 dB.",
   "Set music and sounds under it. Speech at least 10 LU over the music and 15 LU over ambience. If the bed should rise in long gaps, let the voice duck it: 2:1, attack 15 to 20 ms, release 600 to 1000 ms.",
@@ -22,7 +22,7 @@
    "kind": "table",
    "name": "Where it goes and how loud",
    "basis": "published",
-   "text": "What each place states. LUFS is measured with a gate, so pauses hardly count. RMS for audiobooks counts pauses and reads lower.",
+   "text": "What each place states. LUFS and LKFS are the same measure. It is taken with a gate, so pauses hardly count. RMS for audiobooks counts pauses and reads lower.",
    "head": [
     "Place",
     "Loudness",
@@ -294,7 +294,7 @@
   },
   {
    "name": "Compressor",
-   "sweet": "2:1 to 4:1, 3 to 5 ms, 100 ms, 3 to 6 dB",
+   "sweet": "2:1 to 4:1, attack 3 to 5 ms, release 100 ms, 3 to 6 dB",
    "range": "1.5:1 to 6:1, up to 10 dB",
    "below": "words come and go",
    "above": "breath and room in front, tiring",
@@ -326,7 +326,7 @@
    "below": "hiss after compression",
    "above": "chirps, underwater",
    "moves": "two light passes beat one deep one",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Difference between speakers",
@@ -363,7 +363,7 @@
   {
    "hear": "starts of words are cut",
    "cause": "attack too slow or threshold too high",
-   "fix": "1 ms, look-ahead of 5 ms, threshold 5 dB lower"
+   "fix": "attack 1 ms, look-ahead of 5 ms (the detector hears the word early), threshold 5 dB lower"
   },
   {
    "hear": "warm and rich in the studio, not understood on the phone",
@@ -427,7 +427,7 @@
   },
   {
    "name": "Guided meditation, poetry over ambient",
-   "change": "Slow and close, 2 to 3 dB of compression, breaths left in, bed at -12 to -15 LU, a plate of 2 s at -20 dB for poetry, none for instruction."
+   "change": "Slow and close, 2 to 3 dB of compression, breaths left in, bed at -15 to -12 LU, a plate of 2 s at -20 dB for poetry, none for instruction."
   }
  ],
  "notes": [
@@ -438,10 +438,10 @@
   "For British broadcast at least 4 LU between speech and the rest is asked for, German advice names 7. Both are lower limits, not aims. Within 3 LU of their own choice listeners in the study were content.",
   "In films don't push speech up to the loudness of the whole: then score and effects have no size left. The example of the EBU takes a film with speech at -29 LUFS inside a whole of -17 and brings it to speech at -26 inside -21.",
   "Fast opening of a gate is what lets the starts of words cut through. For singing it may open more slowly (gates-and-expanders).",
-  "Some large video sites ride loud and soft parts closer together by themselves, on by default for normal uploads. Don't rely on quiet parts staying quiet there.",
+  "YouTube rides loud and soft parts closer together by itself, on by default for normal uploads (stable volume). Don't rely on quiet parts staying quiet there.",
   "For podcast files Apple recommends AAC or MP3 at 64 to 128 kbps mono or 128 to 256 kbps stereo, at 44.1 or 48 kHz.",
   "Myth: speech needs bass to sound professional. The deep radio sound is closeness plus level. On a phone nothing under 250 Hz is left of it.",
-  "For a program: measure the speech alone with a gate, set each speaker to the target minus the loudness of the rest, check bed distance over windows of 3 s, and flag any below 10 LU."
+  "For a program: measure each speaker alone with a gate and bring all to the same loudness, then set the whole to the target (a bed 12 LU under the speech adds only 0.3 LU). Check the distance of the bed over windows of 3 s, and flag any below 10 LU."
  ],
  "refs": [
   {
@@ -515,7 +515,7 @@
    "read": "31 Dec 2026"
   },
   {
-   "name": "Stable volume, help page of a video service",
+   "name": "Stable volume, YouTube Help",
    "url": "https://support.google.com/youtube/answer/14106294",
    "read": "31 Dec 2026"
   }

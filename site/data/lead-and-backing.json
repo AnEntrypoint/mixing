@@ -6,7 +6,7 @@
  "choose": "When all is clear and nothing leads, when the lead is loud and still not in front, or when backing voices, second guitars and side synths compete with it. If the lead itself is dull, out of tune or badly played, no balance will bring it forward. If two parts are meant to be equal, such as a duet or two guitars in dialogue, let them take turns instead.",
  "why": "The ear follows what is louder, brighter, closer, drier, sharper in its start, and what changes. It gives up on what is steady, dull, wide and far. So a lead needs only some of these marks, and the backing needs to give them up. That is the cheaper way: lowering five supporting parts by 2 dB lifts the lead without a harsher tone or less headroom. Sharp attacks have a special pull. A row of plucks can take the ear from a long lead that is louder than they are.",
  "steps": [
-  "Name one lead for each section, on paper. It can change every 8 bars, from voice to guitar to synth. Everything else gets rank 2 (carries harmony or groove) or 3 (colour). If two parts share rank 1 at one moment, change the arrangement first.",
+  "Name one lead for each section, on paper. It can change every 8 bars, from voice to guitar to synth. A section with one main element and little beside it still sounds full: a second musical part may stand far back and push. Everything else gets rank 2 (carries harmony or groove) or 3 (colour). If two parts share rank 1 at one moment, change the arrangement first.",
   "Set the lead with all others playing. Raise it until every word or note is followed at low volume, then stop. For a sung song it ends near -4 to -1 LU against the whole mix, which means about as loud as all other parts together (LU is a step of loudness, equal to 1 dB).",
   "Now take the others down instead of raising the lead further. All of rank 2 by 1 to 2 dB, all of rank 3 by 3 dB or more. Listen for the lead stepping forward. When you begin to miss the harmony, go back by 1 dB.",
   "Find the part that hides it. Mute rank 2 parts one by one while the lead plays. The one that frees it gets a wide cut of 2 to 3 dB where the lead has its meaning, usually 1 to 4 kHz, or moves aside by an octave. See making-room-with-eq.",
@@ -14,7 +14,7 @@
   "Thin the backing below. High-pass stacked backing voices at 150 to 200 Hz, higher than the lead, and side synths at 200 to 400 Hz. Many chest tones add up to mud that no single voice shows.",
   "Give places. Lead in the middle, narrow and dry, with short early sound only. Backing left and right in pairs, wider and with more room. Leave the middle empty except for kick, bass, snare and lead.",
   "Look at the attacks. If plucks or stabs pull the ear away, lower their attack or shift their rhythm, or sharpen the start of the lead by 2 to 4 dB for that section only. Mute that extra attack when the track becomes empty.",
-  "If the backing should be big in gaps and small under words, let the lead duck it: a compressor on the backing group that listens to the lead, 2 to 3 dB of gain reduction. See ducking.",
+  "If the backing should be big in gaps and small under words, let the lead duck it: a compressor on the backing group that listens to the lead, about 3 dB of gain reduction, back in 200 to 400 ms. See ducking.",
   "Check at a whisper, in mono, and with the lead muted. Without it the rest must sound complete but as if waiting for something. Then follow the song and pass the lead on: in its rests, raise the answering part by 1 to 3 dB. See level-rides."
  ],
  "charts": [
@@ -132,9 +132,9 @@
     {
      "name": "Double of the lead",
      "pan": 0,
-     "width": 45,
+     "width": 30,
      "depth": 15,
-     "note": "8 to 12 dB under the lead"
+     "note": "two takes, 30 % left and right, 3 to 10 dB under the lead"
     },
     {
      "name": "Harmony left",
@@ -388,7 +388,7 @@
   },
   {
    "name": "By leaving out",
-   "change": "Thin the chords under the lead to two notes, or move them an octave. The best way when it is still possible."
+   "change": "Thin the chords under the lead to two notes, or move them an octave. An effect or fill that returns too often can come half as often, or only at the end of a phrase. The best way when it is still possible."
   },
   {
    "name": "Two spaces for backing voices",
@@ -413,26 +413,6 @@
   {
    "name": "Lead-vocal level in recordings of popular music 1946 to 2020, Gerdes and Siedenburg, JASA Express Letters, April 2023",
    "url": "https://www.geidai.ac.jp/~marui/course_enshu_2024/gerdes_siedenburg_202304.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Vocal production, Sound On Sound, February 2012",
-   "url": "https://www.soundonsound.com/techniques/vocal-production",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "How to create depth of field in your mixes, Sound On Sound, April 2025",
-   "url": "https://www.soundonsound.com/techniques/how-create-depth-field-your-mixes",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Crafting perfect pop backing vocals, Sound On Sound, January 2013",
-   "url": "https://www.soundonsound.com/techniques/crafting-perfect-pop-backing-vocals?page=2",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Using EQ, Sound On Sound, August 2001",
-   "url": "https://www.soundonsound.com/techniques/using-eq",
    "read": "31 Dec 2026"
   }
  ],

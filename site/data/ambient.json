@@ -7,11 +7,11 @@
  "why": "Drums hide a lot. They mask hiss, clicks, rumble and long tails, and they tell the ear where to look. Without them everything is audible, and the ear turns to colour, distance and slow change. Long sounds also add up: five held notes and their tails overlap for many seconds, and the overlap is largest in the lows, where notes are long and nothing clears the air. So the mixer's main work here is not punch but tidiness below, quiet above, and movement by hand.",
  "steps": [
   "Clean first, since nothing will hide it. Listen to each recording alone at 6 to 10 dB more than usual: room noise, clicks at edits, mains hum, clipped notes. Take out what isn't meant (noise-and-hum) and give each start and end a fade of 20 ms to several seconds. Print long beds without reverb. The room can be added later in any amount, but never taken off again.",
-  "Choose the anchor, mostly the widest pad. Bring it to about -20 LUFS short-term (loudness over 3 seconds) and leave it there. Set all others against it, in the fullest minute of the piece, not at the start.",
+  "Choose the anchor, mostly the widest pad. Bring it to about -20 LUFS short-term (loudness over 3 seconds; a step of it is called LU and equals 1 dB) and leave it there. Set all others against it, in the fullest minute of the piece, not at the start.",
   "Give the lowest octave to one sound. Solo everything below 120 Hz: you should hear one note at a time. All other drones and pads get a low cut at 80 to 150 Hz, 12 dB an octave. Leave this until the end of each chain, behind the effects, because layered sine notes and tails build their lows there.",
   "Set the room. One long hall of 5 to 10 s on a send (a tap that feeds a copy to a shared effect), 100 % wet, low cut 300 to 400 Hz, high cut near 6 kHz. Raise it until the pad has no edge any more. If the lows turn muddy, raise that low cut or lower the send before you touch the pad itself.",
   "Add one far echo, 600 to 1200 Hz only, a second or more between repeats, feeding the hall. It should stay behind everything. Listen for a trace of the last note, not for a repeat.",
-  "Place the front. One voice, piano or ping with less room than the rest: dry sound 6 to 10 dB over its reverb, where the pad has 0 to 4 dB. That one near thing makes the rest look far (front-to-back).",
+  "Place the front. One voice, piano or ping with less room than the rest: dry sound 6 to 10 dB over its reverb, where the pad has 0 to 4 dB. In other styles the front stands 15 to 20 dB over its reverb. Here that would sound pasted on. That one near thing makes the rest look far (front-to-back).",
   "Move what is there instead of adding a layer. Pan each voice slowly and apart from the others, by 20 to 40 %, one cycle in 20 to 60 s. Open and close a filter over a minute. Keep the lowest sound still and in the middle.",
   "Ride by hand, long: fades of 20 to 60 s, moves of 3 to 10 dB. Keep the quiet parts quiet. The slow growth from the first minute to the fullest one is the form of the piece, and it is the first thing a compressor destroys.",
   "Only if soft layers sink: a compressor at 1.5:1, soft knee (it begins gradually), attack 30 ms or slower, 1 to 3 dB of gain reduction, or a parallel copy (parallel-compression). Watch the sub: a swelling drone must not pull the pad down.",
@@ -93,7 +93,7 @@
      "pan": 0,
      "width": 5,
      "depth": 40,
-     "note": "mono below 100 to 120 Hz, never moves"
+     "note": "mono below 100 to 150 Hz, never moves"
     },
     {
      "name": "Second voice",
@@ -180,7 +180,7 @@
     },
     {
      "name": "EQ",
-     "set": "low cut 80 to 120 Hz if a drone plays below; -2 dB at 250 to 350 Hz, Q 0.8",
+     "set": "low cut 80 to 120 Hz if a drone plays below; -2 dB at 250 to 350 Hz, Q 0.8 (Q says how narrow the bell is: 0.8 is wide)",
      "why": "many layers meet here"
     },
     {
@@ -190,7 +190,7 @@
     },
     {
      "name": "Tape colour",
-     "set": "light, output matched, wobble up to 5 cents if wanted",
+     "set": "light, output matched, wobble up to 5 cents (hundredths of a semitone) if wanted",
      "why": "takes the plastic off clean synths"
     },
     {
@@ -200,7 +200,7 @@
     },
     {
      "name": "Send: hall",
-     "set": "5 to 10 s, pre-delay 0 to 30 ms, 100 % wet",
+     "set": "5 to 10 s, pre-delay (gap before it begins) 0 to 30 ms, 100 % wet",
      "why": "size"
     },
     {
@@ -432,7 +432,7 @@
   },
   {
    "name": "Lows equal on both sides up to",
-   "sweet": "100 to 120 Hz",
+   "sweet": "100 to 150 Hz",
    "range": "60 to 200 Hz",
    "below": "lows wander, weak in mono",
    "above": "warmth of the pad turns narrow",
@@ -458,7 +458,7 @@
   },
   {
    "name": "Loudness of the finished master",
-   "sweet": "about -16 LUFS integrated, ceiling -2 dB",
+   "sweet": "about -16 LUFS integrated (average of the whole piece), highest peak -2 dB",
    "range": "-24 to -12 LUFS",
    "below": "noise of the player and the room gets louder than the music",
    "above": "tails and noise come forward, the rise is flat",

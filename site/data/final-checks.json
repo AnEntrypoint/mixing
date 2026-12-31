@@ -9,8 +9,8 @@
   "Export the mix as a file and leave it for a night.",
   "Play the file where the project isn't open: an empty session, a phone, a walk. Cover the arrangement if it is on the screen. Play it once from start to end on speakers and once on headphones, without stopping. Write down only what is wrong, with the time.",
   "Second list, in the project: play through with the groove, eyes off the screen. When a sound pokes out, look at which frequency it happens, set a marker there with the number as its name, and go on. The same number in two places is mostly the same sound twice, so one cure clears both.",
-  "Crush test. Put a limiter on the output, with its level matched to the input, and push it 6 to 10 dB too far. Whatever makes the rest duck is too loud in its peaks. In dance music kick and bass should move it most, not the snare or a sharp lead. In a song it is usually kick and snare together, never one word of the voice.",
-  "Low-end test. Put a low-pass of 120 Hz, 24 dB an octave, on the output for a minute. You should hear kick and bass and nothing else. Mute the other groups one by one. If the rumble gets less, that group needs a low cut (high-pass-filters).",
+  "Crush test. Put a limiter on the output, with its level matched to the input, and push it 6 to 10 dB too far. This is harder than the quick looks while you mix (3 to 6 dB, see mixing-into-a-chain and loudness-while-mixing), because here you want things to break. Whatever makes the rest duck is too loud in its peaks. In dance music kick and bass should move it most, not the snare or a sharp lead. In a song it is usually kick and snare together, never one word of the voice.",
+  "Low-end test. Put a low-pass (a filter that lets only the lows through) of 120 Hz, 24 dB an octave, on the output for a minute. You should hear kick and bass and nothing else. Mute the other groups one by one. If the rumble gets less, that group needs a low cut (high-pass-filters).",
   "Hunt for your own leftovers. Open every EQ and look for large boosts and low lifts that you made while writing. Taking an old boost out is better than adding a new cut elsewhere. Look also for muted tracks, solo buttons and devices that are switched off.",
   "Mono, small and soft. Fold to mono: nothing that carries the song may vanish. Play it through a phone, then very quietly: voice or lead, snare and bass line must still be there. See small-speaker-check.",
   "Compare the averaged curve of the fullest part with two or three finished tracks of the style. Where yours lies more than 3 dB off over a third of an octave, find the channel that causes it. Then look whether the picture pulls to one side.",
@@ -52,7 +52,7 @@
     [
      "Mono",
      "both sides summed",
-     "whole mix 0.1 to 1 LU quieter, no part gone"
+     "whole mix 0.1 to 1 LU quieter on the loudness meter (1 LU = 1 dB), no part gone"
     ],
     [
      "Phone",

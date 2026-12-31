@@ -8,7 +8,7 @@
  "steps": [
   "Render or stream a minute with the fullest part and a minute with the emptiest, and play them on a phone lying on the table. Or use a filter on the listening path, behind the master, as follows.",
   "Switch to mono (both sides added, 6 dB less for safety).",
-  "Set a high-pass at 200 Hz with 6 dB an octave. That is a laptop. Then 400 Hz, a tablet. Then 800 Hz, a phone. For a box in the kitchen take a band from 400 Hz to 6 kHz with 12 dB an octave on both sides.",
+  "Set a high-pass (a filter that takes out the lows) at 200 Hz with 6 dB an octave. That is a laptop. Then 400 Hz, a tablet. Then 800 Hz, a phone. For a box in the kitchen take a band from 400 Hz to 6 kHz with 12 dB an octave on both sides.",
   "Turn down until it is as loud as someone talking in the room.",
   "Listen for one thing at a time: Where is the beat? Can you sing the bass line? Is every word clear? Is the hook louder than what accompanies it? Has anything vanished compared with stereo?",
   "Write down what is missing. Take the filter off.",
@@ -223,7 +223,7 @@
    "below": "kinder than many phones",
    "above": "only treble left, all mixes fail",
    "moves": "one measured phone fell quickly below 600 Hz",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Band for a small box",
@@ -262,12 +262,12 @@
    "basis": "estimate"
   },
   {
-   "name": "Loss of a part in mono",
-   "sweet": "0 to 1.5 dB",
-   "range": "0 to 3 dB",
-   "below": "none",
+   "name": "Lead, bass, kick, snare: lost in mono",
+   "sweet": "0 to 0.5 dB",
+   "range": "0 to 1.5 dB",
+   "below": "cannot be lower",
    "above": "melody or harmony is gone in the kitchen",
-   "moves": "pads and rooms may lose more",
+   "moves": "a wide supporting part may lose up to 3 dB, the whole mix 0.1 to 1 LU",
    "basis": "estimate"
   },
   {
@@ -290,7 +290,7 @@
   {
    "hear": "no bass at all",
    "cause": "pure sub with no overtones",
-   "fix": "saturate it lightly, or add a band-limited distorted copy, see harmonics-for-small-speakers"
+   "fix": "saturate it lightly, or add a band-limited distorted copy, see harmonics-for-small-speakers. A sine bass under 40 Hz (a low C is 33 Hz) is not saved by more level: add a quiet layer higher up that moves with it, for instance band-passed noise ring-modulated (multiplied) by the bass, then mild saturation, just until you can follow the line"
   },
   {
    "hear": "the lead has vanished",
@@ -328,6 +328,10 @@
    "change": "A closed box with one driver, in mono, beside the main pair. Its bass is weak but stops quickly, so it tells the truth about timing and about the middle. Wins for daily use because it is one button away."
   },
   {
+   "name": "Imitated speakers",
+   "change": "Some correction programs carry curves that copy other players, such as a home stereo. Good for a second opinion without leaving the chair. They copy the tone only, not the distortion, the limiter or the room, so a real small speaker keeps the last word."
+  },
+  {
    "name": "Distortion as a magnifier",
    "change": "If your speakers don't show the sub, put a strong distortion on the kick-and-bass group for a moment. Late notes, gaps and dips become plain. Take it off before you judge levels: it squeezes loud and soft together, so a sub that is too loud hides."
   },
@@ -348,7 +352,7 @@
   "A much-copied small sealed speaker from the seventies was measured with about 15 dB of variation between 85 Hz and 20 kHz, but with the shortest bass decay of those compared. Lesson for buying: quick and closed counts more than flat.",
   "A ported box plays lower, but rings near its tuning, so it shows bass timing less clearly than a sealed one.",
   "Most people don't sit in the middle. Moving 34 cm to the side makes the nearer speaker 1 ms early, which pulls the middle fully over to it. Only parts panned hard keep their place for everybody.",
-  "People meet new music on a phone. The hook has to work there even if the track is made for a big floor.",
+  "People meet new music on a phone, and a phone lying on the table mostly adds both sides together. The hook has to work there even if the track is made for a big floor. Some clubs do the same sum and make an artificial stereo from it, so nothing the song needs may sit hard on one side.",
   "5 and 6 inch speakers don't show the lowest octave at its true level. For the tail of a kick look at an oscilloscope as well (meters-and-analysers).",
   "In trap and similar styles a doubled low bass is common: the copy is distorted until it has content around 100 Hz and more, cut above about 6.5 kHz so that it doesn't hiss, and blended under the clean one. See parallel-distortion.",
   "It is a myth that a mix must sound good on a phone in every way. It must be complete there. Weight belongs to larger speakers."

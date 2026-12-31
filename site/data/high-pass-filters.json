@@ -11,10 +11,10 @@
   "On each of these parts insert a high-pass with 12 dB per octave and no peak at the corner (Q 0.7). Begin just under the lowest note the part plays: a guitar in standard tuning at 80 Hz, a part from A3 at 180.",
   "Let the full mix play and raise the corner slowly. When the part gets smaller or loses its texture, stop and go back by about a fifth (from 250 to 200 Hz). Do this without solo: the ear misses what was removed. Then jump between solo and full a few times.",
   "If lows still leak through, make it steeper (24 dB per octave) before you raise the corner. If the edge can be heard as an effect, make it gentler.",
-  "Group and bus: put the filters on the single channels, since each needs another corner. One cut over a whole percussion group is the emergency way when the computer is short of power.",
-  "Put the filter first in the channel, before compressor, drive, delay and reverb, so that these do not work on rubbish. After drive, resonant filters or long reverb look again: they make new lows and need a second, low cut at the end.",
+  "Group and bus: different sounds need different corners, so put the filters on the single channels. Sounds that belong together share one cut on their group: five variations of one lead, or the pads of one drum rack that all leave the lows to kick and bass. Then there is one point to change when the bass changes. One cut over a whole mixed percussion group is a makeshift.",
+  "Put the filter first in the channel, before compressor, drive, delay and reverb, so that these do not work on rubbish. One exception: a bass that is a pure sine has its only tone down there, so drive it first and filter behind the drive. After drive, resonant filters or long reverb look again: they make new lows and need a second, low cut at the end.",
   "Kick and bass last. If the analyser shows something under them, cut at 20 to 30 Hz with 12 dB per octave. Compare the tail and the wave before and after. If the hit gets softer or the tail shorter, take the filter out.",
-  "Go to the sparsest part of the piece. A corner that was right in the full section can sound thin there. Automate it down, or use the lower value for the whole piece."
+  "Go to the sparsest part of the piece. A corner that was right in the full section can sound thin there. Automate it down, or use the lower value for the whole piece. The other way round, a low layer that is welcome in the intro must lose its lows when kick and bass enter."
  ],
  "charts": [
   {
@@ -97,7 +97,7 @@
       90,
       200
      ],
-     "note": "metal 110 to 170, dance 250 when the body comes from elsewhere"
+     "note": "recorded 80 to 100, metal 110 to 170. Club snare on a kick about 250, or 120 to 180 when it carries the weight"
     },
     {
      "name": "Pads, atmospheres",
@@ -125,9 +125,9 @@
      "to": 600,
      "core": [
       200,
-      300
+      400
      ],
-     "note": "see reverb-eq-and-ducking"
+     "note": "start at 200, full mixes 250 to 400, dense pop up to 600"
     },
     {
      "name": "Overheads, cymbals",
@@ -451,7 +451,7 @@
    "range": "80 to 500 Hz",
    "below": "kick and bass lose their punch",
    "above": "hiss",
-   "moves": "lower in sparse music, where the pad is the bass",
+   "moves": "lower in sparse music, where the pad is the bass. For a wide pad in a full mix up to 300 to 400 in the middle channel and 150 to 200 in the sides",
    "basis": "estimate"
   },
   {
@@ -461,7 +461,7 @@
    "below": "echoes cloud the bass",
    "above": "echoes detach from the sound",
    "moves": "check again after the effect",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Slope",
@@ -487,7 +487,7 @@
    "range": "0.5 to 1.2",
    "below": "starts too early, soft",
    "above": "a hump right above the cut",
-   "moves": "a slight peak can keep the lowest rhythm of an acid line audible",
+   "moves": "a slight peak can keep the lowest rhythm of an acid line audible, or give a reverb tail some presence",
    "basis": "several"
   }
  ],
@@ -518,6 +518,11 @@
    "hear": "a soft swell before each bass note",
    "cause": "linear-phase filter ringing ahead, it overlaps the last note",
    "fix": "minimum phase. If it must be linear, print the sound and cut the swell off"
+  },
+  {
+   "hear": "the low end sways, although the bass alone is steady",
+   "cause": "wide atmospheres, voice samples or a part with delay and reverb hold lows that differ between left and right",
+   "fix": "look at the width or the side signal under 150 Hz while you mute part by part. High-pass each of those parts, not the bass"
   },
   {
    "hear": "the lead got more nasal after the cut",
@@ -568,6 +573,10 @@
   {
    "name": "Bass sound as an effect",
    "change": "Cut a growling bass until only its crunchy top remains, add a large reverb: a background layer that never meets the real bass."
+  },
+  {
+   "name": "A different floor for each group",
+   "change": "Split dense percussion into three or four groups, give each its own side and a slightly different corner, for example 200, 280, 350 and 450 Hz. They differ in place and in lowest frequency at once, so quick rhythms stay readable. Set the corners again when the groove plays."
   }
  ],
  "notes": [
@@ -577,11 +586,12 @@
   "A cut does not always win headroom. On full mixes a gentle low cut between 20 and 40 Hz changed our measured peaks by -0.7 to +0.2 dB: sometimes higher, because the wave changes shape. If the mix is clean below, the mix bus needs none.",
   "Low notes and low cuts by style: in trap the kick gives up its bottom so that the long bass owns 30 to 60 Hz. In drill the kick keeps it and the bass gives way. Cut one, never both. In a dark techno the kick may be cut under 50 Hz and the rumble comes from its own reverb.",
   "In trance and psytrance a common rule is: only kick and sub below 150 Hz. Folk, jazz and solo piano need no such rule.",
-  "Layered one-shots all bring a little low end. A cut near 250 Hz on each, then trim the levels of the few that stick out.",
+  "Layered one-shots and chopped drum loops all bring a little low end. A cut near 250 Hz on each, then trim the levels of the few that stick out.",
   "A crackle or noise layer also gets a low cut, or its rumble eats headroom unheard.",
   "An overhead cut at 400 Hz and more also removes most of the phase trouble with the close microphones, at the price of the kit's body.",
   "If the end of every note is muddy, let the filter of the patch close from below (high-pass) and not from above, so that notes die away in the highs.",
-  "To find a corner for a guitar: low-pass it until you can hardly recognize it. Everything below that point is not needed. Set the high-pass there."
+  "To find a corner for a guitar: low-pass it until you can hardly recognize it. Everything below that point is not needed. Set the high-pass there.",
+  "Low growls through a low-pass sound like a mid part and still hold strong lows. Every printed variation needs its own cut."
  ],
  "related": [
   "eq-shapes",

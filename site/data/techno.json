@@ -9,7 +9,7 @@
   "Note the times at 135: sixteenth 111 ms, eighth 222, dotted eighth 333, beat 444, bar 1778. Groups: kick with its rumble, bass layers, main drums (clap, open hat, ride), percussion, lines and stabs, textures, returns (channels that hold only reverb or echo).",
   "Kick first. Weight at 45 to 60 Hz, 120 to 250 ms long, darker than in other dance styles: a gentle low-pass or shelf from about 5 kHz. Channel peak -12 dBFS. If a sample won't sit after two or three moves, replace it. Try its pitch on the root and on the fifth of the key and keep the one with more weight.",
   "Choose what fills the gap, and give only that one the range under 80 Hz. A held sub: drone and weight. A rolling line at 65 to 350 Hz: drive. Rumble: size and darkness. The second one, if you want it, loses its lows and stays at least 6 dB lower.",
-  "Held sub: a sine on one note, start phase fixed, attack 30 to 80 ms so that each note seems to fade in behind the kick. It bounces before any ducking. Then duck the bass group by a drawn shape in the rhythm of the kick, 10 dB to silence, back after one to two sixteenths. Peak 1 to 3 dB under the kick.",
+  "Held sub: a sine on one note, start phase fixed, attack 30 to 80 ms so that each note seems to fade in behind the kick. It bounces before any ducking. Then duck the bass group (turn it down at each kick) by a drawn volume shape one beat long, 10 dB to silence, back after one to two sixteenths. Peak 1 to 3 dB under the kick.",
   "Rumble: build it on a lane of its own as in the chain below, never as a reverb on the kick's own channel. Switch the off-beat hat on and move the delay in ms until whoosh and hat land together. Mute the dry kick for a moment: no second, soft kick may be heard in the lane.",
   "Middle bass layer: lows out of it and highs out of the sub right after you copy the track, before you write patterns. Swing, filter and pluck happen in this layer, the sub stays still. Route both to one group with one duck, so their balance holds. This relation is the backbone of the track.",
   "Drums: clap low cut 150 to 250 Hz, off-beat open hat, closed hat or ride. Shorten the tail of every sample, above all of the rumble, until none runs over the clap. Toms and low percussion: steep low cut at 150 to 175 Hz when kick and bass live under 150. The figure follows the reach of the bass.",
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance in the full part",
    "basis": "estimate",
-   "text": "Peak of each part alone after its own processing. Open hat 7 to 9 dB under kick and clap agrees with one published worked beat, the rest are starting points of ours. Choose sub or rumble as the leader, not both.",
+   "text": "Peak of each part alone after its own processing. Open hat 7 to 9 dB under kick and clap agrees with one worked beat, the rest are ours. Choose sub or rumble as the leader, not both. dBFS counts down from full scale, LU are the dB of a loudness meter, a slow meter shows the average (RMS) and not the peak.",
    "unit": "dB peak, kick = 0",
    "rows": [
     {
@@ -149,15 +149,13 @@
      "name": "Open hat",
      "pan": 10,
      "width": 10,
-     "depth": 30,
-     "note": ""
+     "depth": 30
     },
     {
      "name": "Ride",
      "pan": 25,
      "width": 20,
-     "depth": 42,
-     "note": ""
+     "depth": 42
     },
     {
      "name": "Toms",
@@ -170,8 +168,7 @@
      "name": "Acid line",
      "pan": 30,
      "width": 20,
-     "depth": 35,
-     "note": ""
+     "depth": 35
     },
     {
      "name": "Constant room",
@@ -212,7 +209,7 @@
     },
     {
      "name": "Delay",
-     "set": "two sixteenths (222 ms), feedback 0, 100 %, then 5 to 30 ms shorter by ear",
+     "set": "two sixteenths (222 ms), one repeat (feedback 0), 100 % wet, then 5 to 30 ms shorter by ear",
      "why": "moves the whoosh to the off-beat"
     },
     {
@@ -231,13 +228,13 @@
      "why": "steady on a club system"
     },
     {
-     "name": "Compressor keyed by the dry kick",
+     "name": "Compressor steered by the dry kick",
      "set": "4:1 or more, 10 to 20 dB, release about 75 ms",
      "why": "the hit stays free even if the time is not exact"
     },
     {
      "name": "Kick group",
-     "set": "1 to 2 dB of compression, then a transient shaper: attack up for punch, sustain for the amount of room",
+     "set": "1 to 2 dB of compression, then a transient shaper (it changes front and tail of a hit): attack up for punch, sustain for the amount of room",
      "why": "one knob for body and room of the finished kick"
     }
    ]
@@ -378,10 +375,6 @@
        -7
       ],
       [
-       160,
-       -15
-      ],
-      [
        210,
        -30
       ],
@@ -406,10 +399,6 @@
       [
        95,
        -40
-      ],
-      [
-       120,
-       -18
       ],
       [
        160,
@@ -482,7 +471,7 @@
    "moves": "the bass gets the other place: a kick at 45 to 50 leaves 80 Hz to the line"
   },
   {
-   "name": "Held sub under the kick",
+   "name": "Duck of the held sub at each kick",
    "sweet": "10 dB to silence, back after 111 to 222 ms",
    "range": "6 dB to silence, 80 to 300 ms",
    "below": "kick and drone blur",
@@ -561,7 +550,7 @@
    "basis": "several"
   },
   {
-   "name": "Peak over loudness of the mix, before any limiter, full part",
+   "name": "Peak (dBFS) minus loudness (LUFS, 3 s) of the mix, no limiter, full part",
    "sweet": "9 to 12 dB",
    "range": "8 to 14 dB",
    "below": "already flat, more loudness turns it to noise",
@@ -639,7 +628,7 @@
   },
   {
    "name": "Hard, 140 to 155",
-   "change": "Several quieter kick layers that add up to one: for example faders at -7, -9 and -12 dB, clap at -5, open hat at -14. Drive on the kick group. A bus compressor at 4:1 with 0.3 ms attack, blended at about a third under the dry mix, then a limiter. Almost no reverb."
+   "change": "Several quieter kick layers that add up to one: for example faders at -7, -9 and -12 dB, clap at -5, open hat at -14. Drive on the kick group. A bus compressor at 4:1 with 0.3 ms attack, mixed in at about a third (34 % in one worked beat), then a limiter. Almost no reverb."
   },
   {
    "name": "Dub techno",
@@ -655,25 +644,15 @@
   }
  ],
  "notes": [
-  "A sound too big for a crowded style can be right here. A fat bass that never fits into psytrance may carry a techno track by itself (sounds-that-fit).",
-  "Harmony hardly moves, so listeners notice tone. Ride filters, drive and sends over 16 to 32 bars by 2 to 4 dB or half an octave (level-automation).",
-  "Two compressors that take 1 to 2 dB each harm less than one pushed hard. The same goes for width: pan and short echoes before phase tricks, which go hollow in mono.",
-  "The rumble rack is a tool for any kick: copy it, swap the kick, then set delay and duck again. If you compress the sum strongly the whoosh rises and the kick moves back.",
-  "In a study over 65 % of techno excerpts gave listeners one clear tempo. Count echo and pump times from the written beat.",
+  "A sound too big for a crowded style can be right here: a fat bass that never fits into psytrance may carry a techno track (sounds-that-fit).",
+  "Harmony hardly moves, so listeners notice tone. Move filters, drive and sends over 16 to 32 bars, by 2 to 4 dB or half an octave (level-automation).",
+  "Two compressors that take 1 to 2 dB each harm less than one pushed hard. For width take pan and short echoes before phase tricks, which go hollow in mono.",
+  "The rumble rack is a tool for any kick: copy it, swap the kick, then set delay and duck again. Strong compression of the sum lifts the whoosh and moves the kick back.",
+  "In a listening study over 65 % of techno excerpts gave one clear tempo: count echo and pump times from the written beat.",
   "The kick may as well start at -10 dBFS as at -12. It must be set first and stay the loudest peak. Drums out of tune with the bass are tuned or replaced, not repaired.",
   "Left for mastering: the ceiling, the last 3 to 5 dB of loudness and small moves of tone. Hand over with the clippers on drums in place and without a limiter on the sum (preparing-for-mastering)."
  ],
  "refs": [
-  {
-   "name": "Tempo and genre, Learning Music, Ableton",
-   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "How to mix electronic music, Waves",
-   "url": "https://www.waves.com/how-to-mix-electronic-music",
-   "read": "31 Dec 2026"
-  },
   {
    "name": "A Crowdsourced Experiment for Tempo Estimation of Electronic Dance Music, Schreiber and Mueller, ISMIR 2018",
    "url": "https://ismir2018.ismir.net/doc/pdfs/220_Paper.pdf",

@@ -9,8 +9,8 @@
   "Keep the main faders free. Put a gain tool at the end of each chain, or on the group, and automate that. The fader then stays a balance control. For cuts and fades of single sounds draw them on the audio clip.",
   "Write the large moves first, section by section: which part leads, what steps back, where it opens. Moves of 0.5 to 2 dB for balance, 3 to 10 dB for parts that enter or leave. Listen through whole transitions, not only to the bar where the move is.",
   "Give long sounds a slow drift: level by 1 to 2 dB, filter by a third to one octave, pan by 10 to 20 %, over 4 to 16 bars. Two or three such drifts at a time are enough. They should be felt, not followed.",
-  "For a filter sweep, move the filter and then listen to the level. A high-pass takes energy out, a resonance puts it in at one spot. Correct with a gain curve on the same control, giving back about half of what was lost. A cutoff line drawn straight does not sound even: bend it until it does.",
-  "For builds let effects start one after the other: echo and reverb early, low cut later, compression or drive in the last quarter. Each has its own curve. One macro knob (one control that moves several) can lead them all.",
+  "For a filter sweep, move the filter and then listen to the level. A high-pass takes energy out, a resonance puts it in at one spot, so the correction can go up or down. Correct with a gain curve on the same control: give back about half of what a low cut took, and take away what a resonance added. A cutoff line drawn straight does not sound even: bend it until it does.",
+  "For builds let effects start one after the other: echo and reverb early, low cut later, compression or drive in the last quarter. A compressor behind the effects that comes in last holds the dry note down, so the echo and reverb step forward. Each has its own curve. When the control is back at zero every effect must be fully off. One macro knob (one control that moves several) can lead them all.",
   "For rolls that speed up, draw the level down as the hits get denser. The same peak at double speed is about 3 dB more energy. Take away 2 dB at each doubling and the roll still grows.",
   "Set transitions by ear at their end. Everything that rose must be gone on the first beat: reset in the last 10 to 50 ms before it, or cut the clip at the bar line. Listen for clicks and for tails that hang over.",
   "Move the space with the part: more reverb in the break, back to about 10 to 20 % when it returns to the front. Fade a fully wet copy in only near the end of a passage.",
@@ -395,7 +395,7 @@
    "below": "dry, pasted on",
    "above": "far away",
    "moves": "in a break 40 to 80 %",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Return before the first beat",
@@ -479,6 +479,11 @@
    "fix": "compressor after it, 2:1 to 3:1, blended at 50 to 70 %"
   },
   {
+   "hear": "an echo grows on its own some bars after the move",
+   "cause": "the feedback was raised and never brought back",
+   "fix": "draw the return point together with the rise, and listen on for 8 bars past the change. Lower the feedback before any dense part"
+  },
+  {
    "hear": "first word or hit after a break is cut",
    "cause": "the reset comes too late",
    "fix": "reset 20 ms earlier, check against the wave"
@@ -517,6 +522,18 @@
   {
    "name": "Blend between two worlds",
    "change": "Automate the mix of one processed layer against the dry one, for example from tuned and ringing to raw and percussive. One curve carries the whole change."
+  },
+  {
+   "name": "Compressor against a slow opening",
+   "change": "A filtered lead that opens over many bars ends much louder than it began. Loop the bars in the middle and read their level, for example -18 dB. Set the threshold about 4 dB under that, ratio 2:1 to 4:1, so that the loudest bars end near the middle level. A threshold at the middle level with a very high ratio also works but sounds like a hard limiter. Then listen through the whole rise in the full mix."
+  },
+  {
+   "name": "Two channels in place of one curve",
+   "change": "When a sound needs two states, for example dry and near in one section, dark and far in the next, put it on two channels with their own chains. It costs a channel and saves automation that is forgotten or wrong after a later change."
+  },
+  {
+   "name": "Echoes as notes or as copies",
+   "change": "For a transition write the repeats yourself: as notes with falling velocity at the echo times, or as copies of the last hit, each with the filter a little further closed or open and its own place left or right. Every repeat then has its own level. It takes longer, so keep it for exposed spots."
   }
  ],
  "notes": [
@@ -539,11 +556,6 @@
   {
    "name": "Spectral characteristics of popular commercial recordings 1950 to 2010, Pestana and others, AES 135th Convention, 2013",
    "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Mix rescue, Sound On Sound, May 2012",
-   "url": "https://www.soundonsound.com/techniques/mix-rescue-mountaineering-club",
    "read": "31 Dec 2026"
   }
  ],

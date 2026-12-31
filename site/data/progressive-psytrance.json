@@ -7,14 +7,14 @@
  "why": "The gap between two kicks is 435 ms long at 138, and the ear hears everything in it: the tail of the kick, the start of the bass, the end of the bass, and the room. Fast styles hide small faults in density, this one shows them. On the other hand it gives you what they lack, space for a kick with a real tail, for a bass that swells, and for reverbs with a second of length. So mixing here means shaping lengths and distances, not fighting for room.",
  "steps": [
   "Note the times at 138: sixteenth 109 ms, eighth 217, dotted eighth 326, beat 435, bar 1739. Group kick with bass, then drums, leads, voices and winds, atmospheres, returns (channels that hold only reverb or echo).",
-  "Kick first, since the bass has to fit its tail. This kind has a strong click, a dip where the body would be, and a long tail at 45 to 55 Hz that ends after 200 to 260 ms. Peak -12 dBFS. Shorten the tail by its volume shape until the first moment of the bass is free.",
+  "Kick first, since the bass has to fit its tail. This kind has a strong click, a dip where the body would be, and a long tail at 45 to 55 Hz that ends after 200 to 260 ms. Peak -12 dBFS. Shorten the tail by its volume shape until it is about 25 dB down when the bass enters at 217 ms. An overlap that soft can be ignored.",
   "Bass: one long note that starts on the off-beat (217 ms after the kick) and is silent 10 to 30 ms before the next kick. Set its end by ear: let it run into the kick, hear the boom, then shorten until the kick is clean. Peak 1 to 2 dB under the kick. A long note is louder than its peak says, so compare on a slow meter too: the kick should stand 0 to 2 dB higher at 50 to 60 Hz.",
-  "If the line has a note on the first sixteenth after the kick, that note lies on the tail. Take it down by 4 dB up to silence, or take out only its root. A drawn shape of one beat does it: silent for one and a half sixteenths (163 ms), then up. Mix the shape in at less than 100 % if the line loses its first word.",
+  "If the line has a note on the first sixteenth after the kick, that note lies on the tail. Take it down by 4 dB or more, to silence if needed, or take out only its lowest sine. A drawn shape of one beat does it: silent for one and a half sixteenths (163 ms), then up. Mix the shape in at less than 100 % if the line loses its first word.",
   "Give the bass its punch in this order: first in the patch (a second, very short and small envelope on the filter), then with a transient shaper in bands (it lifts the front of a sound), last with a drawn volume shape. After each step bring the level back to what it was. A lifted low band reads about 3 dB more: take those 3 dB off, or you only like it because it is louder.",
   "Drums thin and few: clap or snare low-cut at 200 to 250 Hz, one hat, one shaker or hand drum. Peak of percussion 12 dB under the kick. In open music each hit is judged alone, so remove rings and long tails one by one.",
   "Leads: no more than two, never both busy. Low cut 200 to 250 Hz, first lead 5 dB under the kick, the answering sound 3 dB lower and on another side. A flute or a voice rests while the lead speaks. If both must sound, duck the lead by 3 dB from the voice.",
   "Build three rows. Front: kick, bass, clap, the lead of the moment, dry sound 15 to 20 dB over its own reverb. Middle: second sound, percussion, plucks, 8 to 12 dB. Back: atmosphere, pads, winds between phrases, 0 to 4 dB, darker by a low-pass at 7 kHz.",
-  "Echo on the lead: a dotted eighth (326 ms) with low feedback for lines that run, a quarter (435 ms) for calm lines, whose repeats then keep to the beat. Return the echo with a low cut at 300 Hz. Duck returns and pads from the kick by 4 to 6 dB, back within half a beat.",
+  "Echo on the lead: a dotted eighth (326 ms) with low feedback (the share of the echo that is fed back for the next repeat) for lines that run, a quarter (435 ms) for calm lines, whose repeats then keep to the beat. Return the echo with a low cut at 300 Hz. Duck returns and pads (turn them down for a moment at each kick) by 4 to 6 dB, back within half a beat.",
   "Move slowly. Draw filters and sends over 16 bars, 2 to 4 dB of level or an octave of cutoff. Then mute the leads: kick, bass, percussion and atmosphere must carry a minute alone."
  ],
  "charts": [
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance in the main part",
    "basis": "estimate",
-   "text": "Peak of each part alone, the kick as measure. Fewer parts than in faster styles and more distance between front and back. All numbers are starting points of ours.",
+   "text": "Peak of each part alone, the kick as measure. Fewer parts than in faster styles and more distance between front and back. All numbers are starting points of ours. dBFS counts down from full scale, LU are the dB of a loudness meter, a slow meter shows the average (RMS) and not the peak.",
    "unit": "dB peak, kick = 0",
    "rows": [
     {
@@ -149,8 +149,7 @@
      "name": "Shaker",
      "pan": 25,
      "width": 10,
-     "depth": 45,
-     "note": ""
+     "depth": 45
     },
     {
      "name": "Hand drum",
@@ -212,7 +211,7 @@
     },
     {
      "name": "EQ",
-     "set": "-2 to -3 dB wide near 200 Hz if it is thick, high shelf down after any brightening step",
+     "set": "-3 to -2 dB wide near 200 Hz if it is thick, high shelf down after any brightening step",
      "why": "room for warm parts above"
     },
     {
@@ -484,7 +483,7 @@
    "range": "eighth to dotted quarter (652 ms)",
    "below": "crowds the bass",
    "above": "blurs the phrase",
-   "moves": "low feedback for running lines",
+   "moves": "low feedback for running lines. The dotted eighth is taught, the rest is ours",
    "basis": "several"
   },
   {
@@ -506,10 +505,10 @@
   },
   {
    "name": "All returns against the whole mix",
-   "sweet": "12 to 14 LU under it",
-   "range": "9 to 18 LU under it",
-   "below": "nearer: too wet, the front is gone",
-   "above": "further: a row of dry samples",
+   "sweet": "-14 to -12 LU",
+   "range": "-18 to -9 LU",
+   "below": "a row of dry samples",
+   "above": "too wet, the front is gone",
    "moves": "breaks may come nearer",
    "basis": "estimate"
   },
@@ -523,7 +522,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Peak over loudness of the mix, before any limiter, full part",
+   "name": "Peak (dBFS) minus loudness (LUFS, 3 s) of the mix, no limiter, full part",
    "sweet": "11 to 13 dB",
    "range": "9 to 15 dB",
    "below": "air is gone before mastering starts",
@@ -600,7 +599,7 @@
   },
   {
    "name": "A wide saw lead",
-   "change": "Two saws, one spread, a high-pass with drive and 35 to 40 % resonance that travels over two bars, hard clipping mixed to half, a compressor to tie the layers, low cut with a soft corner, dotted eighth ping-pong with little feedback, a small plate with almost no pre-delay and cuts at both ends."
+   "change": "Two saws, one spread, a high-pass with drive and 35 to 40 % resonance that travels over two bars, hard clipping mixed to half, a compressor to tie the layers, low cut with a soft corner, dotted eighth echo to left and right in turn with little feedback, a small plate with almost no pre-delay and cuts at both ends."
   },
   {
    "name": "Rhythmic saw above a full track",
@@ -612,17 +611,17 @@
   },
   {
    "name": "Moving pads in place of leads",
-   "change": "Pads up to -10 dB, gated in rhythm or swept, low cut 250 Hz in the middle. Then keep plucks out of 500 Hz to 2 kHz."
+   "change": "Pads up to -10 dB, gated in rhythm or swept, low cut 300 Hz in the middle. Then keep plucks out of 500 Hz to 2 kHz."
   }
  ],
  "notes": [
   "Why the kick needs more ducking here than in full-on: its tail lasts beyond the first sixteenth. Newer, tight kicks have less body and allow less.",
   "A duck also evens the line: the first note has the sharpest pluck and stands out, while the later ones should carry the weight. Lower the first note only.",
-  "The bright, overdriven pluck that this style likes on its bass comes from multiband compression in the sound itself. It lifts the top, so go back to the EQ and lower the high shelf by a dB or two more.",
+  "The bright, overdriven pluck that this style likes on its bass comes from multiband compression (each range by itself) in the sound itself. It lifts the top, so go back to the EQ and lower the high shelf by a dB or two more.",
   "Traditional instruments and voices bring rooms of their own. Take a little of that room off (gate or low cut at 200 Hz) and give them the hall of the track.",
   "Two reverbs are enough: the short one for drums, the long dark one for all else. Let the long one swell in breaks by 3 to 6 dB and take it back 1 bar before the beat returns.",
   "A slower tempo has fewer hits per second, so each may carry more: kick and bass can be fuller than at 145 without mud.",
-  "Left for mastering: 1 to 3 dB of limiting, small tone moves, overall level. Don't ask it to repair the length of a bass note or a wet mix. Hand over without a limiter on the sum (preparing-for-mastering)."
+  "Left for mastering: the last 3 to 5 dB off the peaks by clipper and limiter together, small tone moves, overall level. Don't ask it to repair the length of a bass note or a wet mix. Hand over without a limiter on the sum (preparing-for-mastering)."
  ],
  "related": [
   "kick-and-bass",

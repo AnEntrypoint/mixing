@@ -7,13 +7,13 @@
  "why": "The style lives from two extremes that hardly meet: a sub that is felt, and words that are close. Between them there is little, and that is what makes both big. The bass here is mostly an 808, a long tuned bass drum that plays the bass line. A single low note can last a whole beat, so it can't take turns with a kick as in fast dance music. One of the two must give up the bottom. In numbers the voice stands higher over the rest than in pop or rock, and the low end is stronger than in any other chart style, while the picture is the narrowest.",
  "steps": [
   "Decide who owns 30 to 60 Hz before you touch an EQ. Trap: the 808. Drill: the kick, and the sliding 808 gives way. Older sample-based beats: kick and bass in turn. Cut only the other one. If you cut both, there is a hole and the beat vanishes in a club.",
-  "Set kick and 808 before everything else, for they are what overloads the mix. Kick peak -12 dBFS. In trap the 808 peaks about as high, -1 to +1 dB, and on a slow meter at 50 to 60 Hz it stands 2 to 4 dB over the kick. In drill it peaks 2 to 4 dB under. The pair should peak no more than 1 to 2 dB over the kick alone. If it is more, check polarity and start times.",
-  "Kick in trap: take its bottom, a low shelf of -8 to -12 dB below 45 Hz, and give the chest back with +2 to +3 dB at 90 to 130 Hz. Click at 2 to 4 kHz. If it still sinks into a held note, duck the 808 by 3 to 9 dB for 50 to 80 ms. If you hear the bass gulp, use less.",
+  "Set kick and 808 before everything else, for they are what overloads the mix. Kick peak -12 dBFS. In trap the 808 peaks about as high, -1 to +1 dB, and on a slow meter at 50 to 60 Hz it stands 2 to 4 dB over the kick. In drill it peaks 2 to 4 dB under. The pair should peak no more than 1 to 2 dB over the kick alone. If it is more, flip the polarity of one (turn the wave upside down), or move its start by some milliseconds.",
+  "Kick in trap: take out its bottom with a low shelf (it lowers all below a corner) of -8 to -12 dB below 45 Hz, and give the chest back with +2 to +3 dB at 90 to 130 Hz. Click at 2 to 4 kHz. If it still sinks into a held note, duck the 808 (let each kick turn it down) by 3 to 9 dB for 50 to 80 ms. If you hear the bass gulp, use less.",
   "808: one note at a time, mono, in tune (sing it an octave up to check). No low cut above 25 Hz. Then make it audible on phones: a driven copy with content from 100 Hz up, 8 to 14 dB under the clean one, low-pass near 6.5 kHz so that it doesn't hiss.",
-  "Snare or clap: body at 180 to 250 Hz, crack at 2 to 5 kHz, peak 1 to 4 dB under the kick, 3 to 5 dB off the tips. Room of 0.3 to 0.5 s or none. Hats dry and in front, low cut 500 Hz to 1 kHz, 9 to 14 dB under the kick, rolls with a rise or fall of 4 to 8 dB.",
-  "Voice in, at once, before the melody gets comfortable. Raise it until each word is followed at a whisper: about -3 LU against the whole mix, bass included. Dry: reverb 20 to 30 dB under. Doubles and ad-libs as on rap-vocals.",
+  "Snare or clap: body at 180 to 250 Hz, crack at 2 to 5 kHz, peak 1 to 4 dB under the kick, 3 to 5 dB clipped off the tips. Room of 0.3 to 0.5 s or none. Hats dry and in front, low cut 500 Hz to 1 kHz, 9 to 14 dB under the kick, rolls with a rise or fall of 4 to 8 dB.",
+  "Voice in, at once, before the melody gets comfortable. Raise it until each word is followed at a whisper: about -3 LU against the whole mix, bass included (LU: 1 dB on a loudness meter, which reads LUFS). Dry: reverb 20 to 30 dB under. Doubles and ad-libs as on rap-vocals.",
   "Melody or sample behind it: low cut 150 to 250 Hz, dip of 2 to 4 dB at 1 to 3 kHz, high cut 8 to 10 kHz if it hisses with the hats, 3 to 4 dB lower under the verse than in the intro. Listen for the voice: it should need no EQ of its own to stand out.",
-  "Route the voice past the group of drums and 808. A bus compressor must not turn words down on each long bass note. On the drum and bass group 1.5:1, 1 to 2 dB, slow attack, or nothing. For density use soft clipping: 1 to 2 dB off the peaks of the whole beat.",
+  "Route the voice past the group of drums and 808. A bus compressor must not turn words down on each long bass note. On the drum and bass group use a compressor at 1.5:1, attack 30 ms, release 100 to 200 ms, 1 to 2 dB of gain reduction, or nothing. For density use soft clipping (it rounds the tips of the peaks): 1 to 2 dB off the peaks of the whole beat.",
   "Movement by muting: 808 out for half a bar in front of a hook, all but the voice out on a punch line, an echo throw on the last word. Rides of 1 to 2 dB do the rest: hook +0.5 to +1 dB on drums and doubles.",
   "Check on a phone (words, snare, the note of the 808), on one small mono speaker, then in a car or on large speakers for the length of the 808. A listening copy at about -9 LUFS through a limiter for the artist, then take the limiter off for mastering."
  ],
@@ -46,14 +46,14 @@
      "note": "as far in front as the voice allows"
     },
     {
+     "name": "Ad-libs",
+     "db": -8,
+     "note": "4 to 8 under the word they answer"
+    },
+    {
      "name": "Kick",
      "db": -9,
      "note": "the highest peak of the mix all the same"
-    },
-    {
-     "name": "Ad-libs",
-     "db": -9,
-     "note": "in gaps, 4 to 8 under a word they answer"
     },
     {
      "name": "Main melody or sample",
@@ -261,7 +261,7 @@
     },
     {
      "name": "EQ",
-     "set": "-2 dB at 180 to 250 Hz, Q 0.8; no low cut above 25 Hz",
+     "set": "-2 dB at 180 to 250 Hz, Q 0.8 (a wide bell); no low cut above 25 Hz",
      "why": "voice and snare have their body there"
     },
     {
@@ -503,12 +503,12 @@
   {
    "hear": "voice ducks with the bass",
    "cause": "shared bus compressor",
-   "fix": "voice past it, or detector low cut at 100 to 150 Hz"
+   "fix": "take the voice out of that compressor. A low cut at 100 to 150 Hz in the detector (the path that only steers it) helps against the 808, but little against a loud kick click"
   },
   {
    "hear": "esses and hats make one long hiss",
    "cause": "both full at 6 to 9 kHz",
-   "fix": "hats -2 dB there, de-esser on the voice, darker clap"
+   "fix": "hats -2 dB there, de-esser (it turns down sharp s sounds) on the voice, darker clap"
   },
   {
    "hear": "muddy as soon as the sample plays",
@@ -533,7 +533,7 @@
   },
   {
    "name": "Drill",
-   "change": "Kick keeps its lows, the 808 slides above and around it with a shelf of -4 dB below 55 Hz, or ducks deeply at each kick. Dry, hard voice, hats and percussion wider. -8 LUFS and louder."
+   "change": "Kick keeps its lows, the 808 slides above and around it with a shelf of -4 dB below 55 Hz, or ducks deeply at each kick. The voice is dry and hard, hats and percussion stand wider. Masters are -8 LUFS and louder."
   },
   {
    "name": "Slow R&B, bass in front",

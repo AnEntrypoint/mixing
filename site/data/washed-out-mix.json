@@ -4,15 +4,15 @@
  "section": "faults",
  "summary": "Everything swims. Attacks are soft, words run into each other and the front of the mix has moved back. Too much reverb or echo, too long, in the wrong range, or on the wrong parts.",
  "choose": "Come here when muting the returns makes the mix clearer. If it does not, the blur has another cause: muddy-mix or crowded-mix. For ambient, dub and dream pop a wash is the style: keep one dry thing in front and use the numbers here as the outer edge.",
- "why": "The ear judges distance by how loud the direct sound is against the room, and place by the first instant of a note. A tail that is still sounding when the next note comes covers exactly that instant. So the same amount of reverb is fine in a slow gap and a wash in a fast line. In a study of finished mixes each one whose reverb stood 9 LU or less under the whole was called too wet, and mixes judged too wet were liked less than mixes judged too dry.",
+ "why": "The ear judges distance by how loud the direct sound is against the room, and place by the first instant of a note. A tail that is still sounding when the next note comes covers exactly that instant. So the same amount of reverb is fine in a slow gap and a wash in a fast line. In a study of finished mixes each one whose reverb stood 9 LU or less (loudness units, 1 LU is 1 dB) under the whole was called too wet, and mixes judged too wet were liked less than mixes judged too dry.",
  "steps": [
-  "Mute all reverb and delay returns for two bars of the fullest part. Clearer: the space is the fault, go on. Only smaller: the amount is right, look elsewhere.",
+  "Mute all reverb and delay returns (the channels the effects come back on) for two bars of the fullest part. Clearer: the space is the fault. Bring back the echoes alone, then the reverbs alone, to learn which of the two blurs, and go on with that one. Only smaller: the amount is right, look elsewhere.",
   "Unmute, solo all returns together and read their loudness, then that of the whole mix. The aim is about 14 LU under it. If it is less than 9, lower all returns by the difference and listen again. That alone may be the cure.",
   "Still wet with the returns muted? Then the reverb sits inside: presets of synths, samples with a printed tail, mix knobs on channel effects, a room in the recording, a compressor behind a reverb that lifts the tail. Switch them off one by one. Presets are the usual find.",
-  "Mute the sends of one part after another. Front parts (lead, kick, snare, bass) need the least: dry sound 15 to 20 dB over its own reverb. Middle parts 8 to 12, the back row 0 to 4. A mix in which all have the same amount has no front.",
-  "Fit the length to the gaps. Between two snares at 120 BPM lies 1 s, at 140 BPM 0.86 s. The tail should have fallen by about 20 dB when the same part plays again: decay time at most three times the gap, for a snare 0.5 to 0.9 s. Shorten until you hear a moment of rest before the next hit.",
+  "Mute the sends (what each part feeds into the shared effects) of one part after another. Front parts (lead, kick, snare, bass) need the least: dry sound 15 to 20 dB over its own reverb. Middle parts 8 to 12, the back row 0 to 4. A mix in which all have the same amount has no front.",
+  "Fit the length to the gaps. Between two snares at 120 BPM lies 1 s, at 140 BPM 0.86 s. The tail should have fallen by about 20 dB when the same part plays again: decay time at most three times the gap, for a snare 0.5 to 0.9 s. Too long or only too loud? Halve the decay and leave the send alone: if the gaps open, it was the length, if the blur stays, it is the level. Shorten until you hear a moment of rest before the next hit.",
   "Filter the returns: low cut 200 Hz, in full mixes 250 to 400, high cut 5 to 8 kHz. If consonants still spit, -3 dB near 2 kHz.",
-  "Bring the starts out in front. Pre-delay (time before the reverb begins) of 20 to 60 ms on a lead, 40 to 100 on a voice. Or duck the return by 3 to 6 dB while the dry part sounds, release 150 to 300 ms, so that the room speaks in the gaps.",
+  "Bring the starts out in front. Pre-delay (time before the reverb begins) of 20 to 60 ms on a lead, 40 to 100 on a voice. Or duck the return (turn it down automatically) by 3 to 6 dB while the dry part sounds, release 150 to 300 ms, so that the room speaks in the gaps.",
   "If the lead still needs size, swap its reverb for an echo in tempo, ducked by 4 to 10 dB. It leaves the starts clean.",
   "Go through the song. Sends 2 to 4 dB down where parts enter, up where they leave. The last word or hit of a phrase may have the long tail."
  ],
@@ -21,7 +21,7 @@
    "kind": "table",
    "name": "Find the cause",
    "basis": "estimate",
-   "text": "The second row is measured by you in a minute and gives the answer in numbers.",
+   "text": "The third row is measured by you in a minute and gives the answer in numbers.",
    "head": [
     "Test",
     "If this happens",
@@ -60,8 +60,8 @@
      "dry 15 to 20 dB over its reverb"
     ],
     [
-     "Stop the music",
-     "tail longer than the gap to the next hit",
+     "Decay halved, sends as they were",
+     "the gaps between hits open",
      "decay too long",
      "at most three gaps long"
     ],
@@ -284,7 +284,7 @@
   {
    "hear": "the lead is a printed file full of reverb",
    "cause": "the start of the notes is smeared",
-   "fix": "a second layer on the same rhythm: noise only, decay 20 to 60 ms, high-passed at 3 kHz, just loud enough to mark the starts. Or a transient shaper with sustain at -3 to -6 dB"
+   "fix": "a second layer on the same rhythm: noise only, decay 20 to 60 ms, high-passed at 3 kHz, just loud enough to mark the starts. Or a transient shaper with sustain at -6 to -3 dB"
   },
   {
    "hear": "clear verse, drowned chorus",

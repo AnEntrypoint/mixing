@@ -7,7 +7,7 @@
  "why": "Distortion squashes the level flat and adds a dense comb of harmonics, so a driven guitar is loud all the time and as wide in frequency as a whole band. One such track sounds complete. Four of them add four times the low mids and four times the fizz. In a mix the bass guitar supplies the weight under the chords and the ear credits it to the guitars, so guitars can be cut far thinner than seems right in solo. Speakers of guitar amplifiers fall steeply above 4 to 5 kHz: what sits higher is mostly fizz and noise.",
  "steps": [
   "List the guitar parts and give each a job and a side: rhythm left, rhythm right, melody, texture. If two play the same register at the same time with the same tone, change one: another octave, a cleaner sound, another pickup, or notes in the gaps.",
-  "Clean up. Cut hum and hiss before the first note and between phrases with fades of 5 to 20 ms, since drive has raised the noise by the same amount as the gain (noise-and-hum). Check tuning: two takes 10 cents apart sound sour, not wide.",
+  "Clean up. Cut hum and hiss before the first note and between phrases with fades of 5 to 20 ms, since drive has raised the noise by the same amount as the gain (noise-and-hum). Check tuning: two takes more than 10 cents apart sound sour, not wide.",
   "If one cabinet was recorded with two microphones, or an amplifier together with the pickup signal (DI), line them up. Zoom in, shift the later one until both first waves meet, then flip the polarity of one and keep the fuller setting. A path 10 cm longer already makes a hole at 1.7 kHz.",
   "Pan before you EQ. Two real takes go 90 to 100 % left and right. A second pair sits at 60 to 80 %, 3 to 6 dB lower. A single guitar goes to one side, with a partner of similar weight on the other. The middle belongs to voice, snare, kick and bass.",
   "Send all rhythm guitars to one group. With drums and bass playing, bring the group up from silence until the chords carry the song, then back 1 dB. In rock the pair ends about 2 to 5 LU under the lead voice (LU is a step of loudness, equal to 1 dB).",
@@ -100,7 +100,7 @@
    "kind": "bands",
    "name": "Where a guitar speaks",
    "basis": "several",
-   "text": "Places to search, not settings. Taught in magazines, borders rounded.",
+   "text": "Places to search, not settings. The borders are rounded.",
    "rows": [
     {
      "name": "Boom",
@@ -299,7 +299,7 @@
    "range": "10 to 120 ms",
    "below": "under 35 ms it fuses, and in mono it combs (holes at even distances)",
    "above": "a separate echo",
-   "moves": "longer for slow songs. Copy 6 to 10 dB lower (our guess)",
+   "moves": "longer for slow songs. Copy 6 to 10 dB lower (our guess). A few ms up to 35 ms is also taught for sampled mono guitars: wide in stereo, but it combs in mono. 12 to 20 ms of that kind suits soft held sounds, not picked ones (haas-and-micro-delay)",
    "basis": "once"
   },
   {
@@ -333,8 +333,8 @@
    "name": "Rhythm pair under the lead voice",
    "sweet": "2 to 5 LU in rock",
    "range": "0 to 10 LU",
-   "below": "choruses have no force",
-   "above": "words are lost",
+   "below": "words are lost",
+   "above": "choruses have no force",
    "moves": "metal: equal or 1 above. Pop: 5 to 8 under",
    "basis": "estimate"
   },
@@ -349,8 +349,8 @@
   },
   {
    "name": "Room or spring behind a rhythm part",
-   "sweet": "12 to 18 dB under the dry sound",
-   "range": "8 dB under to none",
+   "sweet": "-18 to -12 dB against the dry sound",
+   "range": "none to -8 dB",
    "below": "pasted on when the rest has room",
    "above": "chords smear, front is lost",
    "moves": "clean, slow and surf parts take more",
@@ -378,7 +378,7 @@
   {
    "hear": "big in solo, small in the mix",
    "cause": "too much drive: harmonics without attack",
-   "fix": "record or reamp with less gain, or blend in the clean pickup signal 10 to 15 dB under"
+   "fix": "record with less gain, or reamp (play the pickup signal through an amplifier again) with less gain, or blend in the clean pickup signal 10 to 15 dB under"
   },
   {
    "hear": "palm mutes boom, open chords do not",

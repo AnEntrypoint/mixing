@@ -8,12 +8,12 @@
  "steps": [
   "Look at the wave of the part, zoomed in until one hit fills the screen, on a display that shows this one channel. Find two levels: the highest tip and the peak of the body behind it. If they are less than 2 dB apart, there is nothing to clip.",
   "Put the clipper after EQ and compression of that part. A filter behind a clipper turns the wave again and brings part of the peaks back. Switch oversampling to 8 times for a hard clip (the tool then works at a higher rate, so that fewer false tones arise).",
-  "Choose hard clipping (nothing happens until the edge) to begin with. Lower the threshold to the peak of the body or up to 1 dB above it. A soft clipper bends earlier, by the width of its knee: set it higher by that width. Example: body at -10 dBFS, knee 3 dB, threshold -7 dBFS.",
+  "Choose hard clipping (nothing happens until the edge) to begin with. Lower the threshold to the peak of the body or up to 1 dB above it. A soft clipper begins to bend below its threshold (the knee): set it higher by that stretch. Example: body at -10 dBFS, the bend begins 3 dB early, threshold -7 dBFS. If the clipper has a fixed edge at 0 dBFS, put gain in front of it and take the same gain away behind it: +6 dB in and -6 dB out is the same as a threshold of -6 dBFS.",
   "Go on 2 dB too far and listen to what breaks: on drums the front turns into a dull slap, on low notes you hear buzz. Then go back until you no longer hear it, and 1 dB more.",
   "Match the loudness and switch on and off. The part should sound the same with a peak that is 2 to 5 dB lower. If the clipper raises the level by itself, take that off first.",
   "Now use the room: raise the part by what you won, or leave it and enjoy a calmer mix bus. A kick that lost 4.5 dB of click may go up by 4.5 dB and peaks as before.",
   "Check the shape again. The body must still have its curve, only the click may be flat. Listen to the lowest note, the loudest hit and the bare section.",
-  "If the hit now lacks a start, dip the volume a little between click and body, or lay a short dry click over it and clip once more at the same ceiling."
+  "If the hit now lacks a start, dip the volume a little between click and body, or lay a short dry click over it, low in level, and clip once more at the same ceiling. On a kick take a click with no low body, or move it by fractions of a ms if the lows get hollow."
  ],
  "charts": [
   {
@@ -310,8 +310,8 @@
   },
   {
    "name": "The same with a soft clip",
-   "sweet": "body peak plus the knee, 2.5 to 3 dB",
-   "range": "plus 1 to plus 6 dB",
+   "sweet": "body peak plus 2.5 to 3 dB, the stretch in which the bend begins early",
+   "range": "body peak plus 1 to 6 dB",
    "below": "the body is bent too",
    "above": "only the highest hits are caught",
    "moves": "every tool has another knee: test it with a slow rise in level",
@@ -365,7 +365,7 @@
   {
    "name": "Ceiling for a percussion group",
    "sweet": "where its usual hits peak, for example -6 dBFS",
-   "range": "2 dB above to 6 dB below that",
+   "range": "6 dB below to 2 dB above that",
    "below": "the whole groove gets rough",
    "above": "only rare hits are touched",
    "moves": "then by ear",
@@ -436,13 +436,17 @@
   {
    "hear": "harsh, but you like the dirt",
    "cause": "all of the sound goes through",
-   "fix": "mix the dry sound back in instead of clipping less"
+   "fix": "mix 30 to 60 % of the dry sound back in instead of clipping less"
   }
  ],
  "variants": [
   {
    "name": "Clip, then rebuild the hit",
    "change": "A transient shaper with an extreme attack, a clipper that cuts this attack, an expander that makes everything over a threshold louder again, and a last clipper as a guard. You get the dirt of clipping and keep the hit. Small changes at the shaper then change the snare a lot."
+  },
+  {
+   "name": "A drum group crushed on purpose",
+   "change": "Gain in front, clipper at 0 dBFS, the same gain taken away behind it, all moved by one control: +6 dB is a start, +30 dB is full destruction. Past about 10 dB the equal amount behind makes it quieter than before, so correct the output by ear or by LUFS until the level stays even. In the last part of the way raise attack and lower sustain with a transient shaper in front of the clipper, then mix the dry group in for body."
   },
   {
    "name": "Soften first, clip second",
@@ -475,7 +479,7 @@
  ],
  "notes": [
   "Clipper, saturator, very fast limiter and very fast compressor are one family. They flatten the tip and differ in how early they begin and how long they hold.",
-  "Where to clip first: at the part that makes the peak. In one published example a drum loop lost 3 dB of peak with unchanged loudness, while clipping a whole mix in bands brought 0.4 dB.",
+  "Where to clip first: at the part that makes the peak. In one example a drum loop lost 3 dB of peak with unchanged loudness, while clipping a whole mix in bands brought 0.4 dB.",
   "On our test music hard clipping reached about -12 LUFS with 4 dB cut, a limiter alone needed 6 dB for it. But the true peak stood 0.6 to 2.9 dB over the ceiling that was set, because the filter of the oversampling rounds the corners upward. A clipper on an output is no safe ceiling.",
   "A cut of 1 dB on a pure tone already puts the 3rd overtone at -29 dB, clear to hear. That is why a bare sub gets none. See the growth curve in saturation.",
   "A sharp true peak meter can still read up to 0.7 dB low at 4 times oversampling with very high tones. With dense hats leave half a dB more.",
@@ -484,21 +488,6 @@
   "Rock and metal take the same trick on snare and toms, 2 to 4 dB. Jazz, folk and orchestra do without."
  ],
  "refs": [
-  {
-   "name": "What's the best way to clip my drums?, question and answer, July 2015",
-   "url": "https://www.soundonsound.com/sound-advice/q-whats-best-way-clip-my-drums",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Advanced Compression Techniques Part 1, December 2000 (length of an overload)",
-   "url": "https://www.soundonsound.com/techniques/advanced-compression-techniques-part-1",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Clipping in mixing explained, October 2024",
-   "url": "https://www.izotope.com/en/learn/clipping-in-mixing",
-   "read": "31 Dec 2026"
-  },
   {
    "name": "Recommendation ITU-R BS.1770-6, true peak measurement",
    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",

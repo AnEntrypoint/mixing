@@ -14,15 +14,15 @@
   "Now set the pair against the melody. Kick and bass together stand 2 to 4 dB lower than you would set them in modern psytrance. Test: turn down until you barely hear anything. The melody must go last.",
   "Melodies: a high-pass with resonance as the lead's own filter makes room below and gives the nasal, singing tone. In the channel a low cut at 200 to 250 Hz. A second filter behind the synth does the long sweeps. A rising high-pass takes level away, so put a limiter or compressor behind it that keeps the line at its place (3 to 6 dB).",
   "Two lines at once: one keeps 400 Hz to 1.5 kHz, the other 1.5 to 5 kHz. Set them 30 to 50 % left and right, or one in the middle and one in its echoes. Dip each by 2 to 3 dB where the other has its core.",
-  "Echo is the space of the style: ping-pong at a dotted eighth (317 ms) with a high mix and low feedback, so one or two loud repeats and then nothing. It is dense and rhythmic and clears at once. Low cut 300 Hz in it. Reverb only a little, a plate of 1.5 s. Big halls belong to pads and breaks.",
-  "Joins: under a roll take the bass out, or cut it anew at each kick. First hit on the main kick channel with all its lows, the following sixteenths on a second kick channel with the lows cut and a rising velocity. The roll stays 1 to 3 dB under the kick. So the first beat of the new bar is the strongest."
+  "Echo is the space of the style: ping-pong (left and right in turn) at a dotted eighth (317 ms) with a high mix and low feedback (the share fed back for the next repeat), so one or two loud repeats and then nothing. It is dense and rhythmic and clears at once. Low cut 300 Hz in it. Reverb only a little, a plate of 1.5 s. Big halls belong to pads and breaks.",
+  "Joins: under a roll take the bass out, or cut it anew at each kick. First hit on the main kick channel with all its lows, the following sixteenths on a second kick channel with the lows cut and each hit played a little harder. The roll stays 1 to 3 dB under the kick. So the first beat of the new bar is the strongest."
  ],
  "charts": [
   {
    "kind": "levels",
    "name": "Balance at the fullest stage",
    "basis": "estimate",
-   "text": "Peak of each part alone, the kick as measure. That kick and bass stand back and melodies lead is taught, the numbers are ours. In modern full-on the lead would stand at -4.",
+   "text": "Peak of each part alone, the kick as measure. That kick and bass stand back and melodies lead is taught, the numbers are ours. In modern full-on the lead would stand at -4. dBFS counts down from full scale, LU are the dB of a loudness meter, a slow meter shows the average (RMS) and not the peak.",
    "unit": "dB peak, kick = 0",
    "rows": [
     {
@@ -149,15 +149,13 @@
      "name": "Open hat",
      "pan": 15,
      "width": 10,
-     "depth": 35,
-     "note": ""
+     "depth": 35
     },
     {
      "name": "Percussion",
      "pan": -30,
      "width": 30,
-     "depth": 48,
-     "note": ""
+     "depth": 48
     },
     {
      "name": "Echoes",
@@ -217,7 +215,7 @@
     },
     {
      "name": "EQ",
-     "set": "low cut 220 Hz, -2 to -3 dB at 3 kHz, Q 1",
+     "set": "low cut 220 Hz, a wide dip of 2 to 3 dB at 3 kHz (Q 1)",
      "why": "bass stays free, sixteenths don't hurt"
     },
     {
@@ -522,8 +520,8 @@
    "range": "20 to 50 %, 0 to 35 %",
    "below": "line stands bare",
    "above": "cloud that hides the notes",
-   "moves": "normal insert values for other styles are 15 to 30 % and 20 to 40 % (synth-leads)",
-   "basis": "once"
+   "moves": "a high mix with low feedback is taught, the figures are ours. For other styles 15 to 30 % and 20 to 40 % (synth-leads)",
+   "basis": "estimate"
   },
   {
    "name": "Echo time",
@@ -562,15 +560,15 @@
   },
   {
    "name": "Returns against the whole mix",
-   "sweet": "10 to 13 LU under it",
-   "range": "9 to 16 LU under it",
-   "below": "nearer: the notes drown",
-   "above": "further: dry, bare voices",
-   "moves": "echo counts in it, reverb alone 14 or more",
+   "sweet": "-13 to -10 LU",
+   "range": "-16 to -9 LU",
+   "below": "dry, bare voices",
+   "above": "the notes drown",
+   "moves": "echo counts in it, reverb alone -14 or lower",
    "basis": "estimate"
   },
   {
-   "name": "Peak over loudness of the mix, before any limiter, full part",
+   "name": "Peak (dBFS) minus loudness (LUFS, 3 s) of the mix, no limiter, full part",
    "sweet": "12 to 14 dB",
    "range": "9 to 16 dB",
    "below": "melodies already squared off",
@@ -666,7 +664,7 @@
   "Fade every cut in the bass over 2 to 5 ms, or each join clicks.",
   "An acid line needs its own guard against whistling: a moving band at 1 to 5 kHz (acid-and-resonant-lines).",
   "The step gate at the end of a chain must not chop the echo: gate first, echo after it.",
-  "Left for mastering: 1 to 2 dB of limiting, perhaps a little warmth at 100 to 200 Hz. The place of the low end against the melody can't be moved there without moving the melody's body as well."
+  "Left for mastering: the last 3 to 5 dB off the peaks by clipper and limiter together, perhaps a little warmth at 100 to 200 Hz. The place of the low end against the melody can't be moved there without moving the melody's body as well."
  ],
  "related": [
   "lead-and-backing",

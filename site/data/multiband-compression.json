@@ -11,7 +11,7 @@
   "Set the split points beside the body of the part, not through it. Solo the band and move its edges until it holds the fault and little else. On a bass alone keep the lowest split above about 450 Hz, on a whole group with kick and bass set it at 100 to 150 Hz. On a single sound use the normal mode, on a full mix the linear phase or the \"no splitting\" mode if the tool has one.",
   "While the band is soloed set the times. Longer in the lows, shorter in the highs: attack 20 to 30 ms and release 150 to 250 ms below 120 Hz, attack 1 to 5 ms and release 30 to 60 ms above 5 kHz. Listen for buzz on low notes: that means release or attack is too short.",
   "Un-solo. From here on judge only in the full sound. Lower the threshold until the band moves on the bad moments and rests on the good ones. Ratio 2:1 for evening out, up to 4:1 for a fault. 1 to 3 dB on groups, 4 to 6 dB on a single hard range of a voice.",
-  "Give each band back what it lost, by its own make-up, not by one gain for all. With one common gain the band that was hardly reduced, mostly the lows, suddenly leaps out.",
+  "Give each band back what it lost, by its own make-up (the gain behind the compressor), not by one gain for all. With one common gain the band that was hardly reduced, mostly the lows, suddenly leaps out.",
   "Match the total level and compare with bypass, then listen to the tone, not to the dynamics: is it brighter or thinner than before? If so, trim the band gains by 0.5 to 1 dB, or go back to the EQ and correct there.",
   "If the feel is right but the top or the bottom is taken too much, tilt all bands a little (threshold or amount up at one end, down at the other). Do not start again band by band: round after round of compress and add gain ends loud and muddy.",
   "Check kick and bass together again, also in mono, and move the later one if needed (kick-and-bass-phase)."
@@ -573,19 +573,20 @@
   },
   {
    "name": "Split by hand",
-   "change": "Two or three copies, each with a low-pass or high-pass of 24 dB per octave at the same frequency. Lows under 300 Hz clean and steady, highs over 400 Hz driven and wide. See electric-bass and bass-bands."
+   "change": "Two or three copies, each with a low-pass or high-pass of 24 dB per octave at exactly the same frequency, or the sum is not flat. Lows under 300 Hz clean and steady, highs over 400 Hz driven and wide; the gap leaves a dip of about 3.5 dB near 350 Hz, which a bass can spare. Each range can have its own job: compression in the lows, chorus in the middle, distortion on top, or a shimmer on the middle alone. One split is enough, don't nest one inside another. See electric-bass and bass-bands."
   }
  ],
  "notes": [
-  "Measured on our own two test mixes and a quiet piece: a single split at 120 Hz with nothing set raised the true peak by 0.3 to 1.35 dB at the same loudness. Compressing the lows at 2:1 then gave no headroom. Use it for evenness, not to win level.",
+  "Measured on our own two test mixes and a quiet piece: a single split at 120 Hz with nothing set raised the true peak by 0.3 to 1.35 dB at the same loudness. Compressing the lows at 2:1 then gave no headroom. Use it for evenness, not to win level. Whatever follows (compressor, clipper, saturation) reacts to the new shape of the wave.",
   "Several idle units in a row spread the sound in time: highs first, lows behind. One is hardly heard, five are. A low end that should get tighter gets looser through the tool meant to repair it.",
-  "Many people who love a bass enhancer at its default setting love only this phase turn. An all-pass filter chain does the same with less load and with control (phase-and-polarity).",
+  "Two splits close together do not add up flat when each band is cut out by itself. With 24 dB per octave at 75 and 180 Hz a hole of 4.4 dB is left near 116 Hz. At 120 and 500 Hz it is under 1 dB, at 120 and 2,500 Hz nothing. Keep splits at least two octaves apart. If they must be closer, make the second split only in the upper part of the first (at 75 and 180 Hz the hole is then 2.3 dB) and check the sum with everything idle.",
+  "Many people who love a bass enhancer at its default setting love only this phase turn. A chain of all-pass filters (they turn phase and leave the level) does the same with less load and with control (phase-and-polarity).",
   "A widely used three-band unit splits at about 88 Hz and 2.5 kHz. A tone at 75 Hz leaves it turned by about 160 degrees with the amount at zero.",
   "The turn can be undone by two all-pass filters at the same frequencies played in reverse phase, at the price of about 0.7 s of delay. Worth it only as a print, and only if the split must stay at the same place.",
   "Tools with hundreds of bands (spectral compression) press each tone by itself. Listen to the removed part first, set the character between clean and dirty, lower the amount until you stop noticing it, then fine-tune threshold and ratio. Too much makes everything equally grey. See matching-and-automatic-eq.",
   "A detector may hear something else than its band: only the lows of the mix, only the middle, only the sides. So kick and bass can move all bands. See detector-filters.",
   "Oversampling on top of linear phase adds two kinds of ringing. A clean, slow multiband needs none (aliasing-and-oversampling).",
-  "On the finished stereo file the same tool follows other rules, with less than 2 dB per band. The mastering guide covers this."
+  "On the finished stereo file many advise against any band split. If it must be, stay under 2 dB per band. A limiter that splits only its detector is the exception. The mastering guide covers this."
  ],
  "refs": [
   {

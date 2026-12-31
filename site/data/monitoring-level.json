@@ -6,11 +6,11 @@
  "choose": "Do this before any other listening decision, on speakers and on headphones, for every kind of music. A calibrated level with noise and a meter is worth ten minutes once per room. Without a meter, a marked knob position that lets you talk over the music in a slightly raised voice does most of the job. It doesn't cure a bad room (room-modes) and doesn't replace a reference (reference-tracks).",
  "why": "The ear is not flat, and its curve changes with level. Turned down by 20 dB, the lows lose more loudness than the middle: 50 Hz would need about 8 dB of boost to keep its place, 100 Hz about 6. So a mix balanced loud turns thin when played quietly, and one balanced very quietly gets too much bass. Loud also sounds better than quiet, whatever you did, so a moving knob makes each comparison worthless. With the knob fixed, the ear itself becomes the level meter.",
  "steps": [
-  "Bring the kick and the bass to the same meter level in every project before you touch the monitor knob, for example kick peaks at -10 dBFS on the mix bus. Then the knob means the same thing in each song, and later parts don't creep upwards (gain-staging).",
+  "Bring the kick and the bass to the same meter level in every project before you touch the monitor knob, for example kick peaks at -12 dBFS (peak meter) on the mix bus, the channel where everything meets. Then the knob means the same thing in each song, and later parts don't creep upwards (gain-staging).",
   "Load pink noise (noise with equal energy in each octave) limited to 500 Hz to 2 kHz, at -20 dBFS RMS (average level). Send it to the left speaker alone.",
-  "Hold a sound level meter where your head goes, at ear height, arm stretched, body out of the way. Set it to C-weighting and slow. A phone with a measuring app will do, but may be 3 to 5 dB off.",
+  "Hold a sound level meter where your head goes, at ear height, arm stretched, body out of the way. Set it to C-weighting (a filter that leaves the bass nearly whole, where A-weighting takes most of it out) and to slow. A phone with a measuring app will do, but may be 3 to 5 dB off.",
   "Turn the monitor knob until it reads 76 dB in a room under 42 cubic metres (a normal bedroom), 78 dB up to 140. If that feels loud, take 74. Do the same for the right speaker with its own trim, not with the main knob: the two must agree within 0.5 dB.",
-  "Mark this knob position with tape or note the number. It is your reference. Turn any already loud finished track down in its channel, not with the knob, by 8 to 15 dB until it sits as loud as your mix.",
+  "Mark this knob position with tape or note the number. It is your reference. Turn a finished track down in its channel, not with the knob, by 6 to 12 dB until it is as loud as your mix.",
   "Work at the mark or up to 6 dB under it. You should be able to talk to someone beside you without shouting. Decide low end, voice level and compression only here.",
   "Go down about 20 dB every half hour for a minute. Voice, snare and melody must still be followed, the bass line still guessed. What vanishes is too low, what sticks out is too loud.",
   "Go up to about 85 dB for one or two minutes at the end of a stage. Listen for harsh highs at 2 to 5 kHz and for a low end that swells. Change nothing up there except what hurts. Go back to the mark.",
@@ -70,7 +70,7 @@
    "kind": "table",
    "name": "Reference level by room size",
    "basis": "published",
-   "text": "One speaker at a time, pink noise from 500 Hz to 2 kHz at -20 dBFS RMS, C-weighted, slow. The first column of figures is a broadcast standard, the second a table for project studios, 2 dB lower in each row.",
+   "text": "One speaker at a time, pink noise from 500 Hz to 2 kHz at -20 dBFS RMS, C-weighted, slow. The first column of figures is a broadcast standard. The second is taught once, for project studios, and lies 2 dB lower in each row.",
    "head": [
     "Room",
     "Standard",
@@ -157,7 +157,7 @@
    "below": "bass gets mixed too heavy, noise of the room covers detail",
    "above": "ears tire, mixes come out thin and flat",
    "moves": "quieter when neighbours or a bare room demand it",
-   "basis": "published"
+   "basis": "several"
   },
   {
    "name": "Noise level per speaker, 42 to 142 m3",
@@ -166,7 +166,7 @@
    "below": "as above",
    "above": "as above",
    "moves": "speakers farther away, softer surfaces",
-   "basis": "published"
+   "basis": "several"
   },
   {
    "name": "Mix at the seat, everyday work",
@@ -215,11 +215,11 @@
   },
   {
    "name": "Finished loud track against your mix",
-   "sweet": "8 to 15 dB down in its channel",
+   "sweet": "6 to 12 dB down in its channel",
    "range": "5 to 16 dB down",
    "below": "it wins by loudness alone",
    "above": "it seems weak and you stop trusting it",
-   "moves": "the louder its master the more, see level-matched-comparison",
+   "moves": "about 11 for club masters, only 4 for a gentle acoustic one, see level-matched-comparison",
    "basis": "estimate"
   },
   {
@@ -304,7 +304,7 @@
   },
   {
    "name": "European broadcast",
-   "change": "73 dBC per speaker with the same noise at -23 LUFS, for rooms of 125 to 250 m3."
+   "change": "73 dBC per speaker with the same noise at -23 LUFS (loudness meter), for rooms of 125 to 250 m3."
   }
  ],
  "notes": [
@@ -312,6 +312,7 @@
   "Two speakers with different noise give 3 dB more than one, with the same noise up to 6 dB, in practice 4 to 6.",
   "78 dBA per speaker with noise 18 dB under full scale is a setting for formal listening tests, made to find small faults. It is no level to work at all day.",
   "A subwoofer that only extends stereo speakers must be as loud as they are in its range. The 10 dB of extra level that people quote belong to the separate effects channel of surround systems (sub-level).",
+  "Before you press a random button on an effect or stack several resonators, put a limiter last on the listening path, ceiling about -3 dBFS peak. Such settings can jump to a dangerous level at once.",
   "Myth: 85 dB is the right level for mixing because the ear is flattest there. The figure comes from cinemas of more than 500 cubic metres. In a bedroom it is felt as far louder, because the speakers are near and the reflections come at once.",
   "Very detailed speakers show every fault but tire you in two hours. Softer sounding ones let you work longer and hide more. For daily work take the middle and check on the other kind.",
   "If you must work quietly at night, do edits, timing and routing then. Leave the bass level for the day, or compare it with a reference at the same low level: both lose the same amount.",
@@ -321,11 +322,6 @@
   {
    "name": "ATSC A/85, July 2026, table 10.2",
    "url": "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Establishing project studio reference monitoring levels",
-   "url": "https://www.soundonsound.com/techniques/establishing-project-studio-reference-monitoring-levels?page=3",
    "read": "31 Dec 2026"
   },
   {

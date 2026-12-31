@@ -6,13 +6,13 @@
  "choose": "Come here when the mix is clean and bores you. If it is only quiet, quiet-mix. If only the sides are missing, narrow-mix. If the song itself does not change from part to part, no mix will hide it: the arrangement guide covers sections and tension.",
  "why": "The ear reports differences. A hit is loud against the moment before it, a voice is near against a pad that is far, a chorus is big against a small verse. Compression, limiting, the same reverb on every part and a loop that never changes each remove differences. Then every single sound can be good and the sum is a surface.",
  "steps": [
-  "Bypass everything on the mix bus at matched loudness, then the compressors on the groups. If life comes back, that is the cause: half the reduction, attack 10 to 30 ms, release so that the needle is back before the next hit. On the bus 1 to 2 dB, 3 at the loudest hits. Past 4 dB kick and snare sink.",
-  "Play only the drums, then the full mix. If the drums are alive alone and dead in the mix, others cover their fronts: step 3. If they are dead alone, look at their wave. A flat row of blocks: less clipping and compression, or other samples. True peak minus short-term loudness of the full part under 8 dB says the same.",
+  "Bypass everything on the mix bus (the channel everything runs through) at matched loudness, then the compressors on the groups. If life comes back, that is the cause: half the reduction, attack 10 to 30 ms, release so that the needle is back before the next hit. On the bus 1 to 2 dB, 3 at the loudest hits. Past 4 dB kick and snare sink.",
+  "Play only the drums, then the full mix. If the drums are alive alone and dead in the mix, others cover their fronts: step 3. If they are dead alone, look at their wave. A flat row of blocks: less clipping and compression, or other samples. A meter says the same: true peak minus short-term loudness (LUFS, average over 3 seconds) of the full part is under 8 dB.",
   "Count what clicks. If every part has a sharp front, none stands out. Leave the front to two or three parts, for instance kick, snare and lead, and take 3 to 6 dB of attack off the others (transient-shaping).",
   "Close your eyes and point at the nearest and the farthest sound. If you cannot, there is no depth. Take the reverb off everything. Lead, kick, snare and bass stay dry. Give the back row 6 dB less level, a low-pass at 6 to 8 kHz and long reverb nearly as loud as the dry sound.",
   "Press mono. If almost nothing changes, all stands in the middle: narrow-mix. If everything is wide, take half of it back to the middle.",
-  "Loop one bar in the middle of a section for a minute. Does anything move inside it? If not: a slow filter or pan drift on one long part over 1 to 4 bars, velocity differences of 2 to 4 dB on hats, level rides of 0.5 to 2 dB on the lead.",
-  "Read the short-term loudness of verse, chorus, break and drop and write it down. Less than 2 LU between the quietest and the loudest section is flat. Lower the small sections instead of raising the big ones: 3 to 6 LU for a song, 6 to 12 for a break in dance music.",
+  "Loop one bar in the middle of a section for a minute. Does anything move inside it? If not: a slow filter or pan drift on one long part over 1 to 4 bars, velocity differences of 2 to 4 dB on hats, level rides (small drawn fader moves) of 0.5 to 2 dB on the lead.",
+  "Read the short-term loudness of verse, chorus, break and drop and write it down. Less than 2 LU (loudness units, 1 LU is 1 dB) between the quietest and the loudest section is flat. Lower the small sections instead of raising the big ones: 3 to 6 LU for a song, 6 to 12 for a break in dance music.",
   "Take nearly everything away for one beat to one bar before the main part. Let one tail or atmosphere stand. The next hit seems louder though no fader moved.",
   "Match the loudness with your first version and compare after a break. Alive is not the same as louder."
  ],
@@ -48,6 +48,12 @@
      "soften the fronts of others, duck side parts 2 to 4 dB"
     ],
     [
+     "Drums alone, all bypassed",
+     "dead alone too",
+     "flat samples, or clipped on their channels",
+     "other samples, or less clipping there"
+    ],
+    [
      "Point at the nearest and farthest sound",
      "you cannot",
      "one common distance",
@@ -81,7 +87,7 @@
      "Low monitor level",
      "it is flat only when quiet",
      "normal hearing",
-     "judge punch at 70 to 76 dB"
+     "judge punch at 70 to 76 dB SPL (C-weighted) at your seat"
     ]
    ]
   },
@@ -89,9 +95,9 @@
    "kind": "time",
    "name": "Loudness over a dance track, flat and shaped",
    "basis": "estimate",
-   "text": "Short-term loudness against bars. The loudest part is the same in both. In the shaped one the break is 9 LU lower and there is one nearly empty bar at 64, so the return is an event.",
+   "text": "Loudness of each bar against the bar number. The loudest part is the same in both. In the shaped one the break is 9 LU lower and there is one nearly empty bar at 64, so the return is an event. A meter that averages over 3 seconds smears that short gap.",
    "x": "bar",
-   "y": "LUFS short-term",
+   "y": "LUFS, bar by bar",
    "low": -32,
    "high": -8,
    "lines": [

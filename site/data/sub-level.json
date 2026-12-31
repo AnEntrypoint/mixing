@@ -3,16 +3,16 @@
  "title": "How much sub",
  "section": "lowend",
  "summary": "The lowest octave and a half, about 30 to 80 Hz, is felt more than heard, eats most of the headroom, and is wrong in more home mixes than anything else. Here is how to set its amount without trusting your room.",
- "choose": "For any mix with energy below 80 Hz: kick, bass, 808, organ, deep synths, drones, sound effects. Spend the least time on it in folk, jazz and spoken word, where a low cut on the few rumbling parts is all it takes. If the problem is one booming note or range see boomy-mix, if the bass vanishes on small speakers see harmonics-for-small-speakers. If kick and bass fight, do kick-and-bass first.",
- "why": "The ear is weak down here: at a normal level a 40 Hz tone needs about 25 dB more sound pressure than a 1 kHz tone to seem equally loud. So you turn it up, and the peaks fill with something that hardly counts as loudness. A loudness meter discounts it too (first chart). Rooms make it worse: in a small untreated one single low notes swing by up to 20 dB from place to place. And duration counts: a low note that lasts longer sounds louder and leaves no gap for the next one. That is why a clean low end is made with length first, level second and EQ last.",
+ "choose": "For any mix with energy below 80 Hz: kick, bass, 808 (a drum-machine kick held so long that it plays the bass line), organ, deep synths, drones, sound effects. Spend the least time on it in folk, jazz and spoken word, where a low cut on the few rumbling parts is all it takes. If the problem is one booming note or range see boomy-mix, if the bass vanishes on small speakers see harmonics-for-small-speakers. If kick and bass fight, do kick-and-bass first.",
+ "why": "The ear is weak down here: at a loud working level (80 dB SPL, sound pressure in the room) a 40 Hz tone needs about 25 dB more than a 1 kHz tone to seem equally loud, at a quiet 60 dB about 34 dB more. So you turn it up, and the peaks fill with something that hardly counts as loudness. A loudness meter discounts it too (first chart). Rooms make it worse: in a small untreated one single low notes swing by up to 20 dB from place to place. And duration counts: a low note that lasts longer sounds louder and leaves no gap for the next one. That is why a clean low end is made with length first, level second and EQ last.",
  "steps": [
   "Learn what you can hear. Play sine tones at 30, 40, 50, 60, 80 and 100 Hz at the same level. Where a tone booms or vanishes, your speakers or room lie, and there you need headphones, an analyser and references. Speakers with 5 or 6 inch cones fade under about 50 Hz.",
-  "Find who is down there. Low-pass the mix bus at 100 Hz for a moment and mute part by part. Don't guess: solo each one, since the surplus is often in the bass when you blame the kick.",
+  "Find who is down there. Low-pass the mix bus (the channel that carries the whole mix) at 100 to 120 Hz for a while: that is what people hear through the wall of a club, and the groove has to work there already. Each bass note needs a clear start and must not melt into the kick. Mute and solo part by part, don't guess: the surplus is often in the bass when you blame the kick. Take the filter off again before you render.",
   "Leave one owner, or two that take turns (kick-and-bass). Give everything else a low cut. In a chord only the root note gets the sub. Growls, impacts and effect tones often carry a hidden sine at the root: cut it.",
   "Set the length before the level. Shorten the decay or sustain of the lowest layer until each note stops before the next one or the kick. Punch stays, rumble goes. Only then judge how loud it is.",
   "Set the level at a moderate listening volume, 73 to 80 dB SPL. Turn the bass down until you miss it, then up until it just carries, and stop there. In a kick-led style each kick should push slightly harder than the bass around 50 to 60 Hz.",
   "Compare with two or three finished tracks of the same style at equal loudness, with the 100 Hz low-pass on for both. Correct in steps of 1 dB, first with the fader of the part, then with EQ if only one stretch is wrong.",
-  "Look at an analyser with slow averaging: the lowest hump should be as tall against the 100 to 300 Hz range as in the reference, within 2 to 3 dB. Below the lowest note the curve must fall away.",
+  "Look at an analyser with slow averaging: the lowest hump should be as tall against the 100 to 300 Hz range as in the reference, within 2 to 3 dB. Below the lowest note the curve must fall away. A quick rule for bass-led dance music: the highest peak of the bass's fundamental is a ceiling, and no other sound may stand above it on the same analyser setting.",
   "Play it on something small. If the bass line is gone, add overtones, not sub. Then hear it in the car or on headphones: if the kick swallows the rest there, take 1 to 2 dB off.",
   "Stop at good enough. A target that asks for 0.1 to 0.3 dB is noise. Come back after the bus compressor is set, since it changes the balance of the lows."
  ],
@@ -172,15 +172,15 @@
      "C2, 65 Hz",
      "-0.2 dB",
      "-0.1 dB",
-     "-6.8 dB",
+     "-7 dB",
      "-0.8 dB"
     ],
     [
      "E2, 82 Hz",
      "-0.1 dB",
      "0 dB",
-     "-14 dB",
-     "-3.5 dB"
+     "-14.2 dB",
+     "-3.6 dB"
     ]
    ]
   }
@@ -192,7 +192,7 @@
    "range": "30 to 73 Hz",
    "below": "many systems play little of it, no pitch",
    "above": "a bass, no longer a sub",
-   "moves": "the key decides, see tuning-the-low-end",
+   "moves": "F to G (44 to 49 Hz) carries best, under D sharp (39 Hz) the note fades on many systems, see tuning-the-low-end",
    "basis": "several"
   },
   {
@@ -244,7 +244,7 @@
    "name": "Compressor release on a sub",
    "sweet": "100 ms or more",
    "range": "50 ms to 1 s",
-   "below": "distortion: 2.5 % at 50 ms, 8 % at 10 ms for a 50 Hz tone",
+   "below": "distortion: 2.5 % at 50 ms, 8 % at 10 ms for a 50 Hz tone at 4:1, 12 dB over the threshold",
    "above": "level never recovers",
    "moves": "or a hold of at least half a wave, 10 ms at 50 Hz",
    "basis": "worked"
@@ -294,7 +294,7 @@
   {
    "hear": "rumble that no cut removes",
    "cause": "sub part of the notes too long",
-   "fix": "shorter decay on kick and bass. A steeper filter only turns the note down"
+   "fix": "shorter decay on kick and bass. A steeper filter, or a low cut on the mix bus, only turns the note down and turns the phase where kick and bass meet"
   },
   {
    "hear": "some notes boom, others vanish",
@@ -334,11 +334,15 @@
   },
   {
    "name": "Own path for the sub",
-   "change": "The sine goes straight to the output, past filter, drive, chorus and reverb. The upper layers may do what they like. See bass-bands."
+   "change": "The sine goes straight to the output, past filter, drive, chorus and reverb. The upper layers may do what they like. This matters most with swept filters of the analogue kind, which thin the lows as they move and leave the sub unsteady. See bass-bands."
   },
   {
    "name": "A little drive on the sub",
    "change": "1 to 3 dB off the peaks adds overtones at 3 times the note, so that it speaks beside the kit. For anything stronger use a copy with its lows cut."
+  },
+  {
+   "name": "Sub left out of one note",
+   "change": "In a rolling bass (three notes after each kick) let the first note play without its sub while its punch still sounds. The rhythm stays and the clash with the kick's tail is gone. Look at the scope first: if tail and note already thin each other out, a further duck makes a hole, so mend the phase instead (kick-and-bass-phase)."
   },
   {
    "name": "Work an octave higher",
@@ -362,7 +366,7 @@
   "A general target curve or automatic tool often misses that club music needs more here. Use references of the style.",
   "Boost with care below 50 Hz: 3 dB more there is 3 dB less for everything else.",
   "Turning down the group of kick and bass is the first answer when the low end is too much. EQ changes its colour, a fader does not.",
-  "For a final correction of a decibel at 40 Hz a linear-phase EQ keeps the join of kick and bass. Check the note starts for a soft swell. Better still, do it at the source.",
+  "For a final correction of a decibel at 40 Hz a linear-phase EQ (one that does not shift the lows in time) keeps the join of kick and bass. Check the note starts for a soft swell. Better still, do it at the source.",
   "Live systems already carry more low end than your studio, by 4 to 6 dB in rock and more in dance music. Don't mix that in.",
   "In film and games the bass belongs in the main channels, the effects channel gets a copy at most, since many systems drop it.",
   "Low tones do have a direction, down to about 60 Hz in tests without a room. Mono sub is a matter of clubs, headroom and vinyl, see low-end-in-mono.",

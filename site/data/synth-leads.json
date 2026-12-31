@@ -13,8 +13,8 @@
   "Give it a front if it starts softly. A click or noise burst with the lead's rhythm, lasting 10 to 30 ms, low-cut at 1 to 2 kHz: raise it until the notes can be counted, then take back 2 dB. Put it with the lead into one group with a light compressor, so that both become one sound.",
   "Echo before reverb. A send with a ping-pong echo at a dotted eighth, own low cut at 300 to 500 Hz, two or three audible repeats. Raise it until you hear repeats, then lower it until you only notice width.",
   "Reverb: a plate or short room, 0.8 to 1.5 s, low cut 300 Hz in front, dry sound 15 to 20 dB over it for a lead in the front row. Use more only where the lead should stand far away, and automate it back when it takes over.",
-  "Width: middle first. Keep the main layer near mono and let echoes, reverb and a second layer supply the sides. If the lead is too wide in one range, cut that range in the side signal by 2 to 4 dB rather than narrowing everything.",
-  "Check low cut and harsh zone again behind all effects: drive, resonance and echoes bring back what you cut. Then listen once in mono and on a phone speaker. The melody has to survive there."
+  "Width: middle first. Keep the main layer near mono and let echoes, reverb and a second layer supply the sides. If kick, bass, snare and percussion already crowd the middle and the lead makes it muddy at a correct level, spread it: a width tool at a quarter to half of its scale. Stop before the melody goes missing in one speaker. If the lead is too wide in one range, cut that range in the side signal by 2 to 4 dB rather than narrowing everything.",
+  "Check low cut and harsh zone again behind all effects: drive, resonance and echoes bring back what you cut. If kick and bass still seem smaller while the lead plays, duck it by 2 to 4 dB on each kick (attack 1 to 5 ms, release about 80 ms) and give the same duck to the other leads and effects. Then listen once in mono and on a phone speaker. The melody has to survive there."
  ],
  "charts": [
   {
@@ -269,6 +269,15 @@
    "basis": "estimate"
   },
   {
+   "name": "Duck under the kick",
+   "sweet": "2 to 4 dB",
+   "range": "0 to 10 dB",
+   "below": "the front of the kick is covered in full sections",
+   "above": "the lead pumps, which can be wanted in house and trance",
+   "moves": "set by ear for a few bars, then used on every new part",
+   "basis": "estimate"
+  },
+  {
    "name": "Wide dip for the edge",
    "sweet": "1 to 3 dB at 3 kHz, Q about 1",
    "range": "0.5 to 5 dB",
@@ -362,7 +371,7 @@
  "right": [
   "Hum along at very low volume: every note can be followed, and kick and bass have not become smaller.",
   "Mute the lead: bass and drums do not suddenly gain power. If they do, its low cut is too low.",
-  "The short-term loudness of the lead alone moves by less than 4 to 6 LU during a sweep that should stay in front.",
+  "The short-term loudness of the lead alone moves by less than 4 to 6 LU (steps of loudness, 1 LU is 1 dB) during a sweep that should stay in front.",
   "In mono the melody loses at most 2 to 3 dB and none of its notes.",
   "Bypass echo and reverb: the lead stays at the same distance and only gets narrower."
  ],
@@ -389,8 +398,8 @@
   },
   {
    "hear": "dirty wash behind the lead",
-   "cause": "distortion sits after the reverb",
-   "fix": "move it in front, or lower it"
+   "cause": "distortion sits after the reverb, often because the synth's own reverb is on",
+   "fix": "switch the synth's reverb off: distortion first, then the filter, the reverb last"
   },
   {
    "hear": "the bass gets smaller although the lead is high-passed",
@@ -416,7 +425,11 @@
  "variants": [
   {
    "name": "Four layers, four bands",
-   "change": "Same notes on four sounds: punch at 200 to 500 Hz, mids, upper mids, sparkle. Find what makes each worth having, keep it, thin the rest. The moves are small; without them the layers clash."
+   "change": "Same notes on four sounds: punch at 200 to 500 Hz, mids, upper mids, sparkle. Find what makes each worth having, keep it, thin the rest. The moves are small; without them the layers clash. Copies of one pattern with other sounds are no layers in this sense: if you have many, delete all but one or two, or give them rhythms that answer each other."
+  },
+  {
+   "name": "Two shifted copies as an echo",
+   "change": "Copy the track twice. Shift one copy by a quarter note and pan it left, the other by a dotted eighth and pan it right, both 8 to 14 dB under the lead. Each side can now be filtered, faded or muted by itself where the melody is full. A delay plug-in is quicker, this is more exact."
   },
   {
    "name": "Pair at both sides",
@@ -457,6 +470,10 @@
   {
    "name": "Valve type compressor",
    "change": "Slow, adds harmonics and body: right for a thin lead that needs weight as well as control."
+  },
+  {
+   "name": "Octave shimmer",
+   "change": "For open trance and ambient leads: beside the dry lead two short reverbs, fully wet, one shifted up by 12 and one by 24 semitones, each with its own low cut (about 500 Hz) and level, since the shifter adds lows. All into a quiet ping-pong echo and a last small reverb. Keep the dry level on its own fader."
   }
  ],
  "notes": [
@@ -468,13 +485,14 @@
   "With doubled guitars hard at both sides, leave them and narrow the lead. Change one of two rivals, not both.",
   "One-shot synth hits often hide a lot of low end. Look before you widen them.",
   "Panning: hold the lead in the middle and throw a few accents left and right. The contrast is what one hears, not constant motion.",
-  "A lead that starts in a low register at the drop takes energy from it. Start higher or raise the low cut there.",
+  "A lead that starts in a low register at the drop takes energy from it. There the lows belong to kick and bass alone. Start higher, or raise the low cut there.",
   "A sound that starts with a too sharp zap: exchange its first moment for a softer one. An EQ would dull the whole note.",
   "Lines from frequency modulation throw energy all over the spectrum from step to step. A thorough EQ pass is normal for them.",
   "A stray-peak limiter belongs in front of the echo, or each loud note is repeated loud.",
   "A slow chorus in front of the drive works as a gentle tone control: change its delay and depth before you reach for an EQ.",
   "If the ends of distorted notes are muddy, replace the low-pass in the chain with a high-pass: notes then die away in the highs.",
-  "Random start phase suits a loose, analogue sounding lead. For a hard, equal pluck fix the phase (the sound design guide covers it)."
+  "Random start phase suits a loose, analogue sounding lead. For a hard, equal pluck fix the phase (the sound design guide covers it).",
+  "Filters with some drive in them (ladder types) and full resonance suit leads. On a bass the same colour blurs."
  ],
  "related": [
   "acid-and-resonant-lines",

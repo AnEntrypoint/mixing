@@ -11,7 +11,7 @@
   "Align the first strong hit with your kick by looking at the waves, within 1 ms, then check the snare in the middle of the bar. If the loop drags on purpose, align only the first hit and keep the rest.",
   "Low cut with your kick and bass playing. Top loop: start at 250 Hz. Under your own kick: 100 to 150 Hz. Main break without another kick: 30 to 40 Hz only. If the loop's kick and yours add up to less than one alone, flip the loop's polarity and keep the fuller one.",
   "Take out one or two faults, not more: a ring (3 to 6 dB, narrow) or a mid range that covers voice or lead (2 to 3 dB, wide, 500 Hz to 2 kHz).",
-  "Control the loudest hit. Compressor 2:1 to 4:1, attack 10 to 30 ms, release until it swings with the groove (60 to 150 ms). If one deep hit makes everything duck, raise the detector high-pass to 150 to 200 Hz. The sub stays in the sound but no longer steers.",
+  "Control the loudest hit. Compressor 2:1 to 4:1, attack 10 to 30 ms, release until it swings with the groove (60 to 150 ms). If one deep hit makes everything duck, raise the detector high-pass (a filter in the path that only steers the compressor) to 150 to 200 Hz. The sub stays in the sound but no longer steers. To find the place, listen to the difference signal, what the compressor takes away: while you hear the punch of the kick in it, go higher, and stop just under the body of the snare.",
   "Set the accents. A volume shape synced to the beat (or a ducker keyed by your kick) lowers the loop where your own hits play and leaves it up where it should speak, often on the off-beat. 3 to 6 dB is enough.",
   "Balance: loop down, raise it until the beat gets livelier, stop before it sounds like a second drummer. Usual place: 10 to 12 dB under the kick as a top loop, 4 to 8 dB as body under your drums.",
   "Place it. Top loops may be wide above 3 kHz. Press mono: if hits fade, the loop's own width is the cause, so narrow it."
@@ -143,7 +143,7 @@
    "kind": "time",
    "name": "Accents by a volume shape",
    "basis": "estimate",
-   "text": "Two loops share one bar of 125 beats a minute (one beat is 480 ms). Each is down where the kick falls and stands open on another sixteenth, so both can be heard.",
+   "text": "Two loops share two beats at 125 beats a minute (one beat is 480 ms). Each is down where the kick falls and stands open on another sixteenth, so both can be heard.",
    "x": "ms",
    "y": "gain, dB",
    "lines": [
@@ -363,12 +363,12 @@
   },
   {
    "name": "Detector high-pass with a deep hit in the loop",
-   "sweet": "150 to 200 Hz",
+   "sweet": "150 to 200 Hz, just under the body of the snare",
    "range": "100 to 400 Hz",
    "below": "everything ducks at that hit",
    "above": "only hats steer the compressor",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "about 200 Hz for a snare with its body at 300 Hz",
+   "basis": "several"
   },
   {
    "name": "Reduction on a loop, plain",
@@ -500,6 +500,10 @@
   {
    "name": "Hidden groove",
    "change": "Multiband upward and downward compressor, one band at a time: the upward part lifts room and ghost hits, each loud hit pushes them down, and the release makes them swell in tempo. Go to extremes to find it, then take back threshold and ratio (upward-compression)."
+  },
+  {
+   "name": "Give the hit back",
+   "change": "On a chopped break: take the signal that a compressor removes, which is mostly the fronts, and add it to the loop as it was, 6 to 12 dB under it, for more hit. Added to the compressed loop it would only undo the compression. A second compressor with its detector cut at 200 Hz then holds only snare and highs."
   },
   {
    "name": "Your samples over the break",

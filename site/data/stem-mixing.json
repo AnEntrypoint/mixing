@@ -9,9 +9,9 @@
   "Finish everything that concerns single sounds first: edits, tuning, ducking, clicks. Save the project under a new name.",
   "Choose the groups. For electronic music: kick, bass, snares and claps, open hats, other percussion, main leads, other synths, effects. For a band: drums, bass, guitars, keys, lead voice, backing voices, extras. Snare and open hat get their own file because they mostly need EQ that would be wrong for the rest of the percussion. If a part does not exist, there is one stem fewer.",
   "Put each reverb and echo return inside the group it serves, so that the room is printed with its sound. A room shared by all groups becomes a stem of its own. See routing-and-groups.",
-  "Take off what works across groups: everything on the mix bus, and a compressor or limiter shared by kick and bass. Save its settings first. EQ stays. Ducking of synths and bass by the kick stays too, and it has to be printed.",
+  "Take off what works across groups: everything on the mix bus (the output channel that all groups run into), and a compressor or limiter shared by kick and bass. Save its settings first. EQ stays. Ducking (the kick pulls synths and bass down for a moment) stays too, and it has to be printed.",
   "Export all stems in one pass: same start, same end, the rate of the project, 32-bit float, no normalising. Let the end run until the last echo is silent. Don't export by soloing one group at a time unless you have checked that the kick still triggers the ducking when it is muted.",
-  "Open an empty session, load all stems at the same start, faders at 0. Load the plain mix (without bus processing) beside them with its polarity turned over. The sum should fall to near silence, 60 dB or more under the mix. If it doesn't, the table below names the cause. Settle this before you touch anything.",
+  "Open an empty session, load all stems at the same start, faders at 0. Load the plain mix beside them, exported with the same devices switched off, and turn its polarity over (plus becomes minus). The sum should fall to near silence, 60 dB or more under the mix. If it doesn't, the table below names the cause. Settle this before you touch anything.",
   "Copy the whole group of stems. Mute one copy, name it before, and leave it alone. Work on the other. The starting point stays one click away.",
   "Put kick and bass into one group and load the saved compressor. If you turn the stems down, turn its threshold down by the same number of dB, or it no longer works. The same holds for the mix bus.",
   "Now mix: group levels first, 0.5 to 1.5 dB a move. Then one wide EQ move per stem where it is needed, then 1 to 2 dB of compression where a group is uneven. Listen to the whole all the time. With eight channels there is no reason to solo.",
@@ -167,16 +167,16 @@
   {
    "name": "Number of parts for a live set",
    "sweet": "4 to 8",
-   "range": "3 to 8",
-   "below": "nothing to play with",
+   "range": "2 to 8",
+   "below": "you can only turn everything up or down",
    "above": "more faders than hands",
    "moves": "controllers come in banks of eight",
    "basis": "several"
   },
   {
    "name": "Rest after the null test",
-   "sweet": "60 dB or more under the mix",
-   "range": "40 dB under it at the worst",
+   "sweet": "-60 dB or lower against the mix",
+   "range": "up to -40 dB",
    "below": "cannot be too low",
    "above": "something is missing, late or still compressed",
    "moves": "synths with random modulation never cancel, leave them out of the test",
@@ -193,10 +193,10 @@
   },
   {
    "name": "First level of the stems in the new session",
-   "sweet": "all 10 dB down together",
-   "range": "0 to 12 dB down",
-   "below": "every lift runs into the red",
-   "above": "thresholds have to follow far",
+   "sweet": "-10 dB on all together",
+   "range": "-12 to 0 dB",
+   "below": "thresholds have to follow far",
+   "above": "every lift runs into the red",
    "moves": "not needed in a float program, handy before tools modelled on hardware",
    "basis": "once"
   },
@@ -221,10 +221,10 @@
   {
    "name": "Compression on a stem",
    "sweet": "1 to 2 dB",
-   "range": "0 to 3 dB",
+   "range": "0 to 4 dB",
    "below": "no harm",
    "above": "each group flat, the sum lifeless",
-   "moves": "drums 2 to 4 dB",
+   "moves": "drums 2 to 4 dB, the rest 1 to 2",
    "basis": "estimate"
   },
   {
@@ -266,8 +266,8 @@
    "fix": "switch the output chain off and print again"
   },
   {
-   "hear": "the sum is wider or 3 dB off",
-   "cause": "a mono file was read with another pan law",
+   "hear": "one stem is 3 to 6 dB too loud or too soft",
+   "cause": "a mono file was read with another pan law (how much a program lowers a sound that stands in the middle)",
    "fix": "print all stems in stereo"
   },
   {
@@ -291,6 +291,10 @@
    "change": "Three files. When only the low end is still open. In music that lives from its low end this one split repays the work most."
   },
   {
+   "name": "Stems for the stage",
+   "change": "Print the groups straight from the finished mix. Mastering each one is much work and gains little. A limiter on each takes 1 to 3 dB off the highest peaks, and all songs are levelled so that hardly any fader has to move on stage. The set has a little less punch than finished masters and far more movement. See live-electronic-set."
+  },
+  {
    "name": "Stems for film",
    "change": "Each family has its own reverb, so that one can be dipped under a line without breaking the piece. Large scores run to 60 or 70 stems. The dubbing mixer sets the list, ask first."
   },
@@ -312,18 +316,6 @@
   "A clipper or colour inside a group belongs to the sound and is printed. Only what stands across groups comes off.",
   "In a live set raw stems with faders at 0 are quieter than a mastered track. When the two are mixed, the mastered track needs the lower fader. Settle that before the show, see live-electronic-set.",
   "A queue of exports with group, range and name set beforehand writes everything in one run. Give each job its own name, or one file overwrites the other (exporting-the-mix)."
- ],
- "refs": [
-  {
-   "name": "Inside Track: LF System, Sound On Sound (a hit mixed from stems)",
-   "url": "https://www.soundonsound.com/techniques/inside-track-lf-system-afraid-feel",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Inside Track: sci-fi movie Divergent, Sound On Sound, June 2014 (stems for a film dub)",
-   "url": "https://www.soundonsound.com/techniques/inside-track-sci-fi-movie-divergent",
-   "read": "31 Dec 2026"
-  }
  ],
  "related": [
   "routing-and-groups",

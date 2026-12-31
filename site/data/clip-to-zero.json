@@ -8,7 +8,7 @@
  "steps": [
   "Finish the balance first with all clippers off, at a quiet level. Clipping does not repair a balance, it freezes it.",
   "Sort the channels by importance, not only by instrument: kick and bass together; main snare and main hat; other percussion; main leads or voice; side synths; effects. Main drums and percussion feed one drum group, main leads and side synths one music group. See routing-and-groups.",
-  "Tie all single channels, not the groups, to one control fader. It moves everything in front of the clippers, so it changes how hard they work and not the balance. The output fader behind the clippers only changes volume. Keep these two apart.",
+  "Tie all single channels, not the groups, to one control fader (a VCA fader, or any fader that moves all linked channels together). It moves everything in front of the clippers, so it changes how hard they work and not the balance. The output fader behind the clippers only changes volume. Keep these two apart.",
   "Put a hard clipper on each subgroup and each main group, 8 times oversampling if the computer allows it, 4 if not. Choose one ceiling idea: 0 dBFS, or -6 dBFS if tools behind it are modelled on hardware. In 32-bit float both are the same mix.",
   "Set them from the ground up. For each group lower the ceiling, or raise the gain into it, until you hear it, then go back 1 dB. Kick and bass get the least, 0 to 2 dB. Main snare and hat about 5 dB. Side percussion and side synths may take more.",
   "Put one more clipper on the output at the ceiling. It should cut 0 to 2 dB on rare moments. Most of the time use it as a meter: it shows where groups still pile up.",
@@ -360,11 +360,11 @@
  "variants": [
   {
    "name": "Gain into one fixed ceiling",
-   "change": "The strict school: every channel and group has its clipper at 0 dBFS, and loudness is set only by the gain into it. Clear to run, heavy on the computer, and it tempts you to push everything."
+   "change": "The strict school: every channel and group has its clipper at 0 dBFS, and loudness is set only by the gain into it: if the meter says that 2 LU are missing, add about 2 dB there. No setting gets round the price, since every dB past the ceiling is distortion, so stop when you begin to hear it. Clear to run, heavy on the computer, and it tempts you to push everything."
   },
   {
    "name": "Clip a little, press the sum",
-   "change": "With many layers leave most channels alone, take a little off kick, snare and bass, and let the rest of the loudness come at the end. Less work, less control. Good up to about -10 LUFS (our estimate)."
+   "change": "With many layers leave most channels alone, take a little (1 to 3 dB) off kick, snare and bass, and let the rest of the loudness come at the end. It fits dense, layered music, while clipping each channel suits few and loud parts. Less work, less control. Good up to about -10 LUFS (our estimate)."
   },
   {
    "name": "Clip on channels only",
@@ -380,6 +380,7 @@
   "Two groups that hit together may add up to 6 dB more than each alone. That is what the clippers on the main groups and on the output are for.",
   "Sounds that poke out break at once while you mix, so you mend them long before the end. That is the best side effect of the method.",
   "Limits show EQ faults too. When all is near the ceiling, a lead group with too many mids eats the room of the rest. Mending that makes the mix louder and cleaner.",
+  "Never raise the level on the bus to feel good while you still write. It is a common fault of beginners: compression and distortion on the bus make it loud, and all of it has to come off again before one can judge sounds and arrangement. Then begin from the balance.",
   "Loudness is no goal by itself. Services turn a -8 LUFS file down to about -14, where it plays as loud as an open one, only flatter. Clubs and DJs are the reason to do it. See mixes-for-club-and-stream and loudness-while-mixing.",
   "The mastering guide covers clipping and limiting of the finished stereo file."
  ],

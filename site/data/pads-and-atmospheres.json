@@ -3,7 +3,7 @@
  "title": "Pads and atmospheres",
  "section": "parts",
  "summary": "Long sounds fill every gap of a mix. How to keep their size while kick, bass, voice and lead stay clear: low cut in middle and sides, movement with the drums, a place at the back and the edges.",
- "choose": "For held chords, drones, textures, field recordings and long effects under other parts. In ambient or a bare intro the pad is the main part: then keep its lows, let it be the anchor and skip the ducking: see ambient. If the mix is crowded, try muting the pad first. Often a shorter or rarer pad is better than a processed one.",
+ "choose": "For held chords, drones, textures, field recordings and long effects under other parts. In ambient or a bare intro the pad is the main part: then keep its lows, let it be the anchor and skip the ducking (ambient). If the mix is crowded, try muting the pad first. Often a shorter or rarer pad is better than a processed one.",
  "why": "A sustained sound has small peaks and a high average level, so it covers others even when its meter reads low. Reverb and detuned voices add more length, more lows and unequal left and right signals. Low notes that differ between the sides wander, blur the bass and vanish in mono. On the other hand the ear soon stops noticing what doesn't change: a pad can be very low and still be missed when it goes.",
  "steps": [
   "Mute test. Play the full section, mute each pad and atmosphere in turn. If kick and bass suddenly gain power, that layer has too much under 300 Hz. If nothing changes, delete it or raise it.",
@@ -11,10 +11,10 @@
   "Low cut with the bass playing: 12 dB an octave at 150 to 250 Hz. Undo earlier boosts first. Then look at the side signal: nothing under 120 to 150 Hz may differ between left and right.",
   "Clear the middle: with an EQ that treats middle and sides apart, cut the middle higher, at 300 to 400 Hz, and the sides at 150 to 200 Hz. The background gets wider and the centre is free for kick, bass and voice.",
   "Find its rival. If a lead or voice needs 1 to 4 kHz, take 2 to 4 dB from the pad there, wide (Q 0.7 to 1). If it bites, a narrow cut at the ringing tone. In the back row roll off the top from 6 to 8 kHz.",
-  "Let it breathe with the drums: a ducker keyed by kick and snare together, 2 to 6 dB, attack 1 to 5 ms, release 100 to 250 ms, both sides linked. Copy it to other long parts and change only the depth: most on washes, least on strings.",
+  "Let it breathe with the drums: a ducker (a compressor on the pad that listens to other tracks) triggered by kick and snare together, 2 to 6 dB, attack 1 to 5 ms, release 100 to 250 ms, both sides linked. Copy it to other long parts and change only the depth: most on washes, least on strings.",
   "Space: reverb behind the ducker, or ducked itself. Low cut on the return at 300 to 400 Hz lets several long tails overlap without mud. If it gets muddy, raise that cut or lower the send before you touch the pad.",
   "Width: check what it has before adding any. Most pads are wide already. Two pads: one very wide with little middle, the other a little narrower with more middle. Then both can be heard without EQ.",
-  "Automate: lower or darker when the voice enters or at the drop, opened again in the break. Check mono at the end: the pad may lose 3 to 4 dB there, not disappear."
+  "Automate: lower or darker when the voice enters or at the drop, opened again in the break. A low layer that is welcome in the intro has to go when the bass enters: move its low cut from open to 200 Hz or more at that bar, or use a thinner copy from there on. Check mono at the end: the pad may lose up to 3 dB there, not disappear."
  ],
  "charts": [
   {
@@ -309,7 +309,7 @@
   {
    "name": "Low cut in the middle, cut at the sides",
    "sweet": "300 to 400 Hz, 150 to 200 Hz",
-   "range": "equal, to 800 and 300 Hz",
+   "range": "150 to 800 Hz, 80 to 300 Hz",
    "below": "centre is crowded",
    "above": "hole in the middle, pad vanishes in mono",
    "moves": "",
@@ -322,7 +322,7 @@
    "below": "bass wanders, thin in mono",
    "above": "body of the pad turns narrow",
    "moves": "reese basses and orchestral recordings are exceptions",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Level under the kick, peaks",
@@ -389,9 +389,9 @@
   },
   {
    "name": "Chorus as hidden width",
-   "sweet": "below 0.5 Hz, little depth, delay 10 to 30 ms, wet part low-cut at 150 to 300 Hz",
-   "range": "up to 0.8 Hz",
-   "below": "none",
+   "sweet": "0.3 to 0.5 Hz, little depth, delay 10 to 30 ms, wet part low-cut at 150 to 300 Hz",
+   "range": "0.1 to 0.8 Hz",
+   "below": "so slow that it only drifts out of tune now and then",
    "above": "seasick pitch",
    "moves": "see modulation-for-width",
    "basis": "once"
@@ -454,11 +454,19 @@
  "variants": [
   {
    "name": "Build by bands",
-   "change": "A low body, an airy top, and only then what is missing between them. All play the same notes and share one set of effects. One bright layer is enough: give the other a low-pass, following the notes about half way."
+   "change": "A big atmosphere stays clear if each layer owns a range: a wide detuned one below (low-pass near 400 Hz), one in the middle (band-pass 400 Hz to 2 kHz), single soft tones panned about and fading in and out above it, a grainy texture on top. The edges are ours, set them by ear one layer at a time. All play the same notes and share one reverb. One bright layer is enough: give the others a low-pass that follows the notes about half way."
   },
   {
    "name": "Two pads at opposite ends",
    "change": "One in the low mids at the sides, the other one or two octaves up as a faint shimmer. Alone the high one seems too drastic. In the mix it creates depth."
+  },
+  {
+   "name": "Low-mid pad kept in its band",
+   "change": "A layer that is wide and warm by nature (150 to 600 Hz) is pushed further that way: cut its highs and its lows, take some dry sound out of its reverb. It fills only that range, wide and far back. Bring it in where the range is empty, since all the time it muddies the low end."
+  },
+  {
+   "name": "Drawn duck, fired by the drums",
+   "change": "Kick and snare start a volume curve that you have drawn, on a gain on the pad. Snappier and more exact than a compressor, and it follows broken beats, which a curve locked to the tempo cannot. Only the drums may restart it, not the pad's own notes (drawn-volume-shapes)."
   },
   {
    "name": "Left and right filter",
@@ -466,7 +474,7 @@
   },
   {
    "name": "Reverb as the pad",
-   "change": "Take the dry sound away and play only the 100 % wet tail of a chord, voice or lead. Good for breaks and very cheap in level."
+   "change": "Take the dry sound away and play only the 100 % wet tail of a chord, voice, pluck or lead. Turn the reverb's output down first, fully wet it is often loud and hard. Give it a slow start, by an attack of 100 ms or more or a fade over one beat, so that the hit itself is not heard. Or record the tail, cut the notes off and keep only the end. It is in key by itself. Low cut at 200 to 300 Hz before it lies under kick and bass. Freezing the reverb on one note holds it as long as you like."
   },
   {
    "name": "Texture for a dry pad",

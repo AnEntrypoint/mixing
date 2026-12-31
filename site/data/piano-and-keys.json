@@ -13,8 +13,8 @@
   "Clear the box. A wide cut of 1 to 3 dB between 200 and 400 Hz, Q about 1. If the box is only there in mono, cut in the middle channel alone, about 1 dB near 255 Hz, and give 1 dB back near 1.6 kHz.",
   "If it should be found more easily, lift 1 to 3 dB wide at 1.5 to 3 kHz for the hammer or a shelf of 1 to 2 dB from 8 kHz for air. If a voice sings, leave 2 to 4 kHz alone or cut it only while there is singing.",
   "Compress by tempo, 2:1, 2 to 4 dB on loud chords. Rhythmic part: attack 17 to 20 ms, release 75 to 150 ms. Ballad: attack 30 to 60 ms, release 200 to 350 ms. Listen to the tail: if it swells after the blow, make the release longer or reduce less.",
-  "Room by tempo. Start with 1 s of decay. In a ballad 1.5 s or longer with about 120 ms of pre-delay (the pause before the reverb). From about 100 BPM up shorten both, or runs blur.",
-  "Ride it. Chords 1 to 2 dB down while the voice sings, up between the lines. Look for the loudest single chords and lower those by hand."
+  "Room by tempo. Start with 1 s of decay. In a ballad 1.5 s or longer with about 120 ms of pre-delay (the pause before the reverb). From about 100 BPM up shorten both (0.6 to 1 s, 10 to 40 ms), or runs blur. Raise the send until you notice the room, then back a little: about 12 dB under the dry piano in a band, 8 dB when it plays alone.",
+  "Set the level, then ride it. Behind a lead voice the chords stand 5 to 9 LU lower than the voice (LU is a step of loudness, equal to 1 dB). Chords 1 to 2 dB down while the voice sings, up between the lines. Look for the loudest single chords and lower those by hand."
  ],
  "charts": [
   {
@@ -338,7 +338,7 @@
     },
     {
      "name": "Dynamic cut",
-     "set": "2 to 4 kHz, 2 dB, keyed by the voice",
+     "set": "2 to 4 kHz, 2 dB, triggered by the voice",
      "why": "words first"
     },
     {
@@ -375,7 +375,7 @@
    "below": "loud chords still jump out",
    "above": "blow and tail equally loud",
    "moves": "jazz: beside the dry sound at 1.7:1 and a few dB",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Attack and release, rhythmic part",
@@ -453,8 +453,8 @@
    "name": "Chords under a lead voice",
    "sweet": "5 to 9 LU under it",
    "range": "3 to 14 LU",
-   "below": "song loses its harmony",
-   "above": "words fight with the right hand",
+   "below": "words fight with the right hand",
+   "above": "song loses its harmony",
    "moves": "closer when the piano is the only partner",
    "basis": "estimate"
   }

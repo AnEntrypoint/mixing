@@ -3,7 +3,7 @@
  "title": "Snare and clap",
  "section": "parts",
  "summary": "The backbeat: body near 200 Hz, one or two ringing tones, a crack at 3 to 5 kHz and noise on top. Work depends on one question: does it stand alone, or does it land on a kick?",
- "choose": "For recorded snares, samples, drum-machine snares, claps and rims. If the snare is weak only in the full mix, mute others first: often it is fine and merely covered (masking). If it is too big for the groove, take a smaller sound. A hat or a rim can carry the backbeat too.",
+ "choose": "For recorded snares, samples, drum-machine snares, claps and rims. If the snare is weak only in the full mix, mute others first: often it is fine and merely covered (masking). If it is too big for the groove, take a smaller sound. If a snare on 2 and 4 is too plain or takes too much attention, a hat, a rim or a tambourine can keep the clock instead and leaves the middle to voice and leads.",
  "why": "A snare is a short tone (the shell, 150 to 250 Hz) with a burst of noise (the wires, 3 to 12 kHz). The tone gives weight, the noise gives the punch and the place in time. Between them lie the partials of head and rim, a few narrow lines that ring longer than the rest. In dance music it mostly lands together with a kick: two fronts add up, a loud limiter dips deeper on every second beat, and the kick's tone wobbles there. In a band it stands alone and may keep its whole front.",
  "steps": [
   "Find its role. Loop the fullest part and mute one other part at a time. If the snare suddenly stands, that part covers it, so make room there and leave the snare alone.",
@@ -12,9 +12,9 @@
   "Clear the lump. Often a dull hump sits just under or beside the body. Cut next to it, 3 to 5 dB with moderate width, not the body itself, or the life goes.",
   "Look for the ring, one or two narrow tones between 300 Hz and 2.5 kHz. Boost a narrow bell, sweep, find it, cut 3 to 6 dB. The ear often names the wrong octave, so if the tone is still there with the cut on, look an octave above and below.",
   "Shape it to the track while everything plays: +2 to 4 dB wide at 3 to 5 kHz for crack or a shelf from 6 to 8 kHz for air, and a small dip just above the body, about 400 to 800 Hz, where synths and guitars come through.",
-  "Hold the level. Recorded: compressor 4:1 to 6:1, attack 5 to 10 ms, release 100 to 200 ms, 3 to 5 dB. Samples need no compressor, a clipper takes up to 5 dB off the tips.",
-  "If it lands on a kick: fade in its first 1 to 3 ms, or take 3 to 6 dB of attack off with a transient shaper, and let the kick supply the front. Go as far as the snare keeps its punch. Hits between the kicks keep their full front, so use two versions on two tracks.",
-  "Give it a space: plate or room, 0.5 to 0.9 s, pre-delay 7 to 15 ms, low cut 200 Hz. The tail should be gone before the next backbeat. Raise it until you notice it, then 3 dB back.",
+  "Hold the level. Recorded: compressor 4:1 to 6:1, attack 5 to 10 ms, release 100 to 200 ms, 3 to 5 dB of gain reduction. Samples need no compressor, a clipper (it cuts off what stands above a ceiling) takes up to 5 dB off the tips.",
+  "If it lands on a kick: fade in its first 1 to 3 ms, or take 3 to 6 dB of attack off with a transient shaper (it turns the first moment of a hit up or down), and let the kick supply the front. Go as far as the snare keeps its punch. Hits between the kicks keep their full front, so use two versions on two tracks.",
+  "Give it a space: plate (a dense, bright reverb) or room, 0.5 to 0.9 s, pre-delay (the gap before the reverb starts) 7 to 15 ms, low cut 200 Hz. The tail should be gone before the next backbeat. Raise it until you notice it, then 3 dB back.",
   "Main snare in the middle, ghost notes and fills 10 to 20 % aside and softer. At the end put a limiter on the output for a minute and overdrive it: its meter should dip no deeper on the backbeat than on other beats. Take it off again."
  ],
  "charts": [
@@ -328,7 +328,7 @@
    "range": "-10 to +4 dB",
    "below": "no backbeat",
    "above": "small kick, tiring",
-   "moves": "higher when it is the main event",
+   "moves": "higher when it is the main event: -1 to +1 dB in drum and bass, 0 to +2 dB in dubstep, where it stands alone",
    "basis": "estimate"
   }
  ],
@@ -383,7 +383,7 @@
   {
    "hear": "the snare has shrunk and the kick only clicks",
    "cause": "a limiter takes the kick's body and leaves its click",
-   "fix": "less limiting there before you touch the snare"
+   "fix": "less limiting there and a new comparison before you touch kick or snare"
   }
  ],
  "variants": [
@@ -431,7 +431,7 @@
  "notes": [
   "Order for a sample: faults first, then lows that disturb kick and bass, taste last with the track running.",
   "Good samples are short, plain and dry. Space can be added, a baked-in room or crunch cannot be removed.",
-  "In a busy mix with a kick on each beat a plain drum-machine snare or a burst of noise is often better than a big modern one. Its slightly slow start leaves the first moment to the kick.",
+  "In a busy mix with a kick on each beat a plain drum-machine snare or a burst of noise is often better than a big modern one. What a modern snare adds is its front, and on a shared beat the ear follows the kick's front anyway. The slightly slow start of an old drum-machine type leaves that moment free.",
   "A snare that leads in backwards: cut it just before its own hit, fade it, turn it down. Else two clicks sit side by side.",
   "EQ in front of a distortion picks what gets louder: take some low middle out, lift the middle, and it slaps harder.",
   "With one drive over several layers, the louder layer distorts more. Turn the body down going in and it stays clean.",

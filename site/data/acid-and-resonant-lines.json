@@ -277,7 +277,7 @@
    "below": "each downward sweep kicks the bass",
    "above": "only chirps remain",
    "moves": "squelch as ornament 600 Hz and up; line over a pure sub 120 to 150 Hz",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Bump at the corner",
@@ -411,7 +411,7 @@
   {
    "hear": "hiss under a recorded hardware line",
    "cause": "drive lifts the noise of the preamp",
-   "fix": "distort before recording, or gate before the drive"
+   "fix": "distort before the preamp (a pedal), or make the line in software. If the recording is all you have, clean the gaps before the drive"
   },
   {
    "hear": "the line loses its lows only in some bars",
@@ -420,6 +420,14 @@
   }
  ],
  "variants": [
+  {
+   "name": "Crushed whistle",
+   "change": "A bit crusher and a distortion right behind a filter at full resonance flatten the peaks and fill in overtones: the tone turns short and percussive. Then echo and reverb. The crusher's rate can be swept like a second filter. It adds harsh, untuned partials on top, so low-pass at 8 to 10 kHz and match the level. Wins for random, plucked patterns."
+  },
+  {
+   "name": "Dirty echoes, clear line",
+   "change": "Put the echo on a send, 100 % wet, and drive or filter only behind it. The dry line keeps its clear tone and the repeats get dirty. An echo inserted on the line would send the dry sound through the drive too."
+  },
   {
    "name": "An octave up",
    "change": "Resonant lines bear a high fundamental well. Transpose up by 12, low-cut at 400 Hz or more: only the bite is left, and the middle is free. Try it before any EQ."
@@ -450,6 +458,7 @@
   "Plan the space early: a bass whose top is rolled off leaves the zone in which acid lines and growls will come.",
   "The same level seems louder at 1 to 5 kHz than elsewhere. A meter that shows an even level can still belong to a line that stabs.",
   "Light low cut from the start of the session, fine level later: a resonant line with full lows gives a wrong picture of the bass.",
+  "An automatic resonance suppressor cannot tell the wanted whistle from a fault and eats the whole sound. Leave it off here, or limit it to the narrow range that hurts.",
   "A de-esser is quick (one band), a dynamic EQ gives more control over attack, release and width.",
   "Drive also raises quiet steps. After it, shorten the envelope or lower accents if the pattern becomes even and dull.",
   "Accents of the pattern are its groove. If a compressor makes all steps equal, the line is dead: use 3 dB, not 10.",

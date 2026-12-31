@@ -221,7 +221,7 @@
  "settings": [
   {
    "name": "Average level into tools modelled on hardware",
-   "sweet": "about -18 dBFS, which is 0 on a VU meter set that way",
+   "sweet": "about -18 dBFS, which is 0 on a VU meter (a slow needle that shows average level) set that way",
    "range": "-24 to -12 dBFS",
    "below": "no colour, compressors don't react",
    "above": "thick, dull, thresholds at the end of the knob",
@@ -251,7 +251,7 @@
    "sweet": "about -6 dBFS",
    "range": "-20 to -1 dBFS",
    "below": "no harm in 24 bit or float",
-   "above": "overs between samples, no room for the next move",
+   "above": "peaks between the samples pass 0, no room for the next move",
    "moves": "",
    "basis": "several"
   },
@@ -275,7 +275,7 @@
   },
   {
    "name": "Two equal layers into one effect",
-   "sweet": "each 3 to 6 dB lower than alone",
+   "sweet": "-6 to -3 dB on each layer, against its level alone",
    "range": "-8 to 0 dB",
    "below": "the effect does less than before",
    "above": "distorts more than you set",
@@ -335,7 +335,7 @@
    "fix": "look at the wave, tame the click, then set the level, see electronic-kick"
   },
   {
-   "hear": "a limiter still works although the meter shows -12 dB",
+   "hear": "a limiter with its ceiling at -12 dBFS works although the channel meter never passes -12",
    "cause": "very short peaks between two readings of the meter",
    "fix": "trust a display that draws the peaks over time"
   },
@@ -366,7 +366,7 @@
   },
   {
    "name": "Normalise the clips",
-   "change": "Synths are loud, their prints soft, bought samples very loud. Bringing all clips to one peak near the top before the fader makes faders comparable. It is order, not quality: in floating point a gain before the fader sounds the same as one after it. Then every fader starts at -12 to -15 dB."
+   "change": "Synths are loud, their prints soft, bought samples very loud. Bringing all clips to one peak near the top before the fader makes faders comparable. It is order, not quality: in floating point a gain before the fader sounds the same as one after it. Then every fader starts at -15 to -12 dB."
   },
   {
    "name": "Mix from finished groups",

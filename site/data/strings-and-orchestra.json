@@ -7,8 +7,8 @@
  "why": "Many players on one note are never exactly together or exactly in tune. That blur is what the ear calls a section. The bow gives notes a soft start and a steady level, so strings show small peaks but a lot of loudness, and they hide other parts easily. Loud playing is not only louder, it is brighter: from very soft to very loud the range from 2 to 8 kHz grows twice as much as the middle. And most of what we call the sound of an orchestra reaches the seat by way of the hall.",
  "steps": [
   "Find out what you have. A recording: start from the main microphones. A sample library: look whether it was recorded in a hall or dry, and which microphone positions it offers. Hall libraries need places kept as they are, dry ones need places made.",
-  "Set the balance of the sections with faders at the loudest bars, then at the softest. For samples correct the playing first: velocity layer and expression curve decide the tone, the fader only the level.",
-  "Choose the distance. Start with the main microphones alone. Add the higher or wider array, then close microphones, each from silence until you notice it, then a little back. A taught split is half main, 30 % high array, 10 % close, 10 % far.",
+  "Set the balance of the sections with faders at the loudest bars, then at the softest. For samples correct the playing first: velocity layer and expression curve decide the tone, the fader only the level. In a pop song held strings mostly end 8 to 12 LU under the lead voice (LU is a step of loudness, equal to 1 dB).",
+  "Choose the distance. Start with the main microphones alone (the group above the conductor that hears everybody). Add the higher or wider array, then the close microphones of single sections, each from silence until you notice it, then a little back. A taught split is half main, 30 % high array, 10 % close, 10 % far.",
   "Put close microphones in time. Sound needs 2.9 ms for each metre: a close track 6 m in front of the main array is 17 ms early. Delay it by that much, or by up to 5 ms more, and it adds focus without pulling the player forward.",
   "Place the sections if they are not placed already. First violins half left, seconds a little less, violas near the middle, cellos under half right, basses half right. Nothing fully to a side. In a pop track put the basses in the middle.",
   "Clean the lows per section, just under the lowest note played: violins 150 to 180 Hz, violas 100 Hz, cellos 50 Hz, basses 30 Hz. Leave the slope at 12 dB an octave.",
@@ -283,7 +283,7 @@
     },
     {
      "name": "Dynamic cut",
-     "set": "2 to 4 kHz, 2 to 3 dB, keyed by the voice",
+     "set": "2 to 4 kHz, 2 to 3 dB, triggered by the voice",
      "why": "words"
     },
     {
@@ -373,9 +373,9 @@
    "basis": "published"
   },
   {
-   "name": "Close microphones under the main ones",
-   "sweet": "about 7 dB under, by share of the sound",
-   "range": "4 to 15 dB under",
+   "name": "Close microphones against the main ones",
+   "sweet": "about -7 dB, by share of the sound",
+   "range": "-15 to -4 dB",
    "below": "no focus in busy passages",
    "above": "players jump forward, orchestra shrinks",
    "moves": "more in film and pop, least in classical",

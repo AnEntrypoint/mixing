@@ -8,9 +8,9 @@
  "steps": [
   "Note the times at 140: sixteenth 107 ms, eighth triplet 143, eighth 214, dotted eighth 321, beat 429, bar 1714. Groups: kick and snare, tops, sub, bass voices, leads and chords, voices, effects, returns (channels that hold only reverb or echo).",
   "Sub: a sine of its own with its root at 30 to 60 Hz, mono, no reverb, low-pass at 80 to 90 Hz. Peak about 2 dB under the kick. On a slow meter under 80 Hz it stands 2 to 4 dB over the kick. Best notes lie between 37 and 52 Hz (D1 to G sharp 1).",
-  "Kick: choose one that lies above the sub, weight 80 to 110 Hz, 60 to 120 ms long, hard front. An 808 type of kick over a sine sub is a poor pair: both are the same sound. Peak -12 dBFS. If it has much under 50 Hz, a soft low cut there.",
+  "Kick: choose one that lies above the sub, weight 80 to 110 Hz, 60 to 120 ms long, hard front. An 808 type of kick (a tuned, ringing drum machine kick) over a sine sub is a poor pair: both are the same sound. Peak -12 dBFS. If it has much under 50 Hz, a soft low cut there.",
   "Snare: the largest sound of the bar, equal to the kick or 1 to 2 dB over it. Punch near 200 Hz, a clap or noise for the top, low cut 120 to 180 Hz. Clip about 5 dB off its tips. It stands alone on 3, so it may have a room of 1 to 1.5 s, more than any other club snare.",
-  "Duck the sub from the kick by 6 to 12 dB, back after 60 to 90 ms. Trigger it with a very short sound on the same step, for example a muted closed hat, not with the kick itself: a long kick would hold the sub down for its whole tail. With the short key the release alone sets the length. Duck it on the snare too, by 2 to 3 dB.",
+  "Duck the sub (turn it down for a moment) from the kick by 6 to 12 dB, back after 60 to 90 ms. Trigger it with a very short sound on the same step, for example a muted closed hat, not with the kick itself: a long kick would hold the sub down for its whole tail. With the short trigger the release alone sets the length, about 30 ms. Duck it on the snare too, by 2 to 3 dB.",
   "Bass voices: record each one as audio, then low cut every one at 100 to 200 Hz, first in its chain. The sub below stays the same whoever speaks. Cut the pieces so that only one voice sounds at a time, with edges of 3 to 5 ms.",
   "Bring all voices to one loudness: loop each, read short-term loudness (3 s), aim for within 1 LU, then correct by ear, since harsh ones seem louder. This does more for the drop than any plug-in. Start with the voice group at the peak of the sub or 1 dB lower.",
   "Tame them. Resonances that jump out with the filter get a narrow dynamic dip of 3 to 6 dB (dynamic-eq). The whole group gets -2 dB at 200 Hz while the snare sounds, and is ducked 3 to 4 dB by kick and snare.",
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance in the drop",
    "basis": "estimate",
-   "text": "Peak of each part alone after its own processing. The first four rows are what the style stands on. In deep kinds take the bass voices down by 6 to 10 dB and let the sub lead.",
+   "text": "Peak of each part alone after its own processing. The first four rows are what the style stands on. In deep kinds take the bass voices down by 6 to 10 dB and let the sub lead. dBFS counts down from full scale, LU are the dB of a loudness meter, a slow meter shows the average (RMS) and not the peak.",
    "unit": "dB peak, kick = 0",
    "rows": [
     {
@@ -114,8 +114,7 @@
      "name": "Kick",
      "pan": 0,
      "width": 0,
-     "depth": 5,
-     "note": ""
+     "depth": 5
     },
     {
      "name": "Snare",
@@ -135,15 +134,13 @@
      "name": "Answering voice",
      "pan": 30,
      "width": 40,
-     "depth": 28,
-     "note": ""
+     "depth": 28
     },
     {
      "name": "Lead",
      "pan": 0,
      "width": 45,
-     "depth": 30,
-     "note": ""
+     "depth": 30
     },
     {
      "name": "Speech",
@@ -156,15 +153,13 @@
      "name": "Hats",
      "pan": 20,
      "width": 20,
-     "depth": 38,
-     "note": ""
+     "depth": 38
     },
     {
      "name": "Clicks left",
      "pan": -60,
      "width": 10,
-     "depth": 45,
-     "note": ""
+     "depth": 45
     },
     {
      "name": "Clicks right",
@@ -185,7 +180,7 @@
      "pan": 0,
      "width": 100,
      "depth": 90,
-     "note": "low cut 200 Hz"
+     "note": "low cut 300 Hz"
     }
    ]
   },
@@ -496,7 +491,7 @@
    "below": "moves air, no note",
    "above": "a bass, not a sub",
    "basis": "estimate",
-   "moves": "large systems bear the low end, phones neither"
+   "moves": "large systems carry the low end of this, phones none of it"
   },
   {
    "name": "Weight of the kick",
@@ -538,12 +533,12 @@
    "below": "second sub, changes with each voice",
    "above": "hole between sub and voice",
    "basis": "once",
-   "moves": "about 200 Hz for a voice used as a lead"
+   "moves": "200 Hz is taught for a voice used as a lead, the lower part is ours"
   },
   {
    "name": "Loudness difference between bass voices",
    "sweet": "within 1 LU",
-   "range": "up to 3 LU on purpose",
+   "range": "0 to 3 LU, more than 1 only on purpose",
    "below": "cannot be less",
    "above": "jumps in the drop",
    "basis": "estimate"
@@ -576,7 +571,7 @@
    "moves": "deep and melodic kinds -13 to -11"
   },
   {
-   "name": "Peak over loudness of the mix, before any limiter, drop",
+   "name": "Peak (dBFS) minus loudness (LUFS, 3 s) of the mix, no limiter, drop",
    "sweet": "9 to 12 dB",
    "range": "7 to 14 dB",
    "below": "flat, voices all alike",
@@ -661,7 +656,7 @@
    "change": "Swing, thicker and drier drums, kick 60 to 90 Hz. A plain heavy bass hit with the kick once in two bars, melodic voices between. Bass changes sound every half beat, so print it to one or two tracks and mix those."
   },
   {
-   "name": "Wide bent reese as a colour",
+   "name": "Wide bent reese (detuned saw bass) as a colour",
    "change": "Not the low end: cut everything under 200 Hz, take part of its middle down, let the groove of the real bass open its gain and a high-pass. Automate its level down when percussion takes over."
   },
   {
@@ -683,16 +678,6 @@
   "Left for mastering: loudness, ceiling, small moves of tone. What it cannot do: take a resonance out of one voice, or lift the sub under one note (what-mastering-can-fix)."
  ],
  "refs": [
-  {
-   "name": "Tempo and genre, Learning Music, Ableton",
-   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Tempo in music, Native Instruments",
-   "url": "https://blog.native-instruments.com/tempo-in-music/",
-   "read": "31 Dec 2026"
-  },
   {
    "name": "A Crowdsourced Experiment for Tempo Estimation of Electronic Dance Music, Schreiber and Mueller, ISMIR 2018",
    "url": "https://ismir2018.ismir.net/doc/pdfs/220_Paper.pdf",

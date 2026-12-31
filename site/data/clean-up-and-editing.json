@@ -9,7 +9,7 @@
   "Solo each track once from start to end on headphones, not to judge its sound but to list faults: clicks, bumps, chair noise, count-ins, cut tails. Mark each place. Then work through the marks with the mix playing whenever you can, so that you don't repair what nobody will hear.",
   "Choose the takes. Listen to 4 to 8 full passes, take the best whole pass of each section as the base and patch only its weak places. Joining many single words breaks the phrasing. Hide joins in silences, stops, breaths and noisy consonants.",
   "Cut what is not music: before the first note, after the last tail has truly ended, long rests. On toms cut or fade between the hits by hand and let each hit ring out. A tail cut short is more obvious than a little spill.",
-  "Place cuts just before the attack, on a zero crossing (where the wave passes the middle line), and give every edge a fade: under 1 ms in, 2 to 5 ms out. One sample of fade still clicks, about 10 samples (0.2 ms) don't, and nobody hears them. If one copy of a sample clicks, repair all copies. Zoom in until you see single waves. In a rest use longer fades of 20 to 100 ms so that the room noise doesn't switch off.",
+  "Place cuts just before the attack, on a zero crossing (where the wave passes the middle line), and give every edge a fade: under 1 ms in, 2 to 5 ms out. A fade of one sample still clicks. About 10 samples (0.2 ms) are enough for most percussion hits and can't be heard as a fade; bass and other low sounds need the full 5 ms or more. If one copy of a sample clicks, repair all copies. Zoom in until you see single waves. In a rest use longer fades of 20 to 100 ms so that the room noise doesn't switch off.",
   "Join two pieces with a crossfade, the length by what sounds there: about 2 ms in the gap before a hard consonant, 30 to 100 ms inside a breath, one or two waves in a held note, with the waves lined up first. Choose the curve by the chart below. Listen to the join three times with eyes closed.",
   "Even out single notes with clip gain (the level of the piece of audio itself, before the effects). Lower a stray hit or loud word by 2 to 6 dB, lower breaths by 3 to 7 dB but keep them. The channel fader stays free for the mix.",
   "Treat bumps where they are. A high-pass near 100 Hz only on the piece with the popped \"p\" removes the thump and leaves the body of all other words. A filter strong enough for the worst pop would thin the whole performance.",
@@ -365,14 +365,14 @@
    "name": "Clip gain on a single note or word",
    "sweet": "-6 to +3 dB",
    "range": "-12 to +6 dB",
-   "below": "no fault: leave it",
+   "below": "the word or note drops out of its phrase",
    "above": "noise around it rises with it, tone doesn't match",
    "moves": "",
    "basis": "estimate"
   },
   {
    "name": "Low cut under the lowest note",
-   "sweet": "just below the lowest partial",
+   "sweet": "just below the lowest partial (the lowest tone in the sound)",
    "range": "half its frequency to that frequency itself",
    "below": "handling noise and room rumble stay",
    "above": "body goes",
@@ -393,7 +393,7 @@
   "With eyes closed and the mix playing you can't point at an edit.",
   "In solo at high level there is no click at any cut, and rests fade into quiet instead of switching off.",
   "With 10 dB of gain reduction on the track for a test, no breath, click or hole sticks out.",
-  "Muting a cleaned percussion track makes no change below 80 Hz on the meter.",
+  "Muting a cleaned hi-hat, shaker or ride track makes no change below 80 Hz on the analyser.",
   "The channel faders are still where they were: all repairs live in the clips."
  ],
  "faults": [

@@ -6,13 +6,13 @@
  "choose": "Come here when the trouble lies below about 150 Hz. If it is a veil higher up, take muddy-mix. If the bass is right and only the kick is hidden, lost-kick. If it booms in your room and nowhere else, treat the room.",
  "why": "What the ear calls boom is mostly time. A low tone that sounds twice as long seems louder and fills the gaps that made the rhythm. An equalizer lowers the note but leaves it just as long, and the only thing it can take from a 50 Hz tone is the tone itself. The second reason is the room: standing waves lift some notes by 10 dB and more at one seat, so the same bass line booms on one note and vanishes on the next.",
  "steps": [
-  "Play two finished tracks of the same kind at the same loudness in the same seat. If they boom too, the room or the speakers do it. A hard wall right behind a speaker lifts its lows by up to 6 dB. Lean 50 cm forward and back: a boom that comes and goes with your head is the room. Go to room-modes, and judge on headphones today.",
-  "Put a low-pass at 100 to 120 Hz on the mix bus for ten seconds. Do you hear a rhythm with gaps, or a drone? Drone: too long, go to step 3. Clear rhythm but too heavy: too loud, step 5. Fine except on one note: step 6. Then take the filter off.",
+  "Play two finished tracks of the same kind at the same loudness in the same seat. If they boom too, the room or the speakers do it. A hard wall right behind a speaker lifts its lows by up to 6 dB. Lean 50 cm forward and back, then walk one or two metres: a boom that comes and goes with your place is the room. The walk is needed for deep notes, since loud and silent spots lie a quarter wave apart, 1.7 m at 50 Hz. Go to room-modes, and judge on headphones today.",
+  "Put a low-pass at 100 to 120 Hz on the mix bus (the channel everything runs through) for ten seconds. Do you hear a rhythm with gaps, or a drone? Listen on headphones too, since a room can ring on by itself. Drone: too long, go to step 3. Clear rhythm but too heavy: too loud, step 5. Fine except on one note: step 6. Then take the filter off.",
   "Mute the kick, then the bass, then everything else, with the low-pass on. What makes the gaps appear when it is gone is the long one. Shorten its volume shape: the kick to one to two sixteenths, the lowest layer of the bass to half to three quarters of each note. Leave middle and top of the bass at full length. Listen for the moment at which boom turns into punch.",
-  "If neither is long and the drone stays, look for others down there: toms that ring, a tail of reverb, a pad, a rumble under a recording. Mute the returns first. Low cut on everything else at 100 to 150 Hz, on returns at 200 Hz or more. Toms: shorten each one before you equalize it.",
+  "If neither is long and the drone stays, look for others down there: toms that ring, a tail of reverb, a pad, a rumble under a recording. Mute the returns (the channels the reverbs come back on) first. Low cut on everything else at 100 to 150 Hz, on returns at 200 Hz or more. Toms: shorten each one before you equalize it.",
   "Too loud: turn the bass down until you miss it, then up until it just carries. Do the same with the kick. Correct in steps of 1 dB with the fader. Compare again with the reference, low-pass on for both.",
   "One note booms: loop the line and move all of it up by two semitones for a moment. If the boom moves to another note of the line and stays at the same pitch, it is the room or a fixed resonance in the sound. If it travels with the same note, that note is played or written louder. Check both on a meter: the bass alone, note by note. Within 2 dB is even.",
-  "A fixed resonance that shows on the meter too: bell at that frequency, Q 4 to 6, -3 to -5 dB, only on the part that has it. If it rings only now and then, a dynamic band. If the meter shows even notes and you still hear a boom, leave the mix alone: it is your seat.",
+  "A fixed resonance that shows on the meter too: bell at that frequency, Q 4 to 6 (Q is the narrowness, 1 is wide), -5 to -3 dB, only on the part that has it. If it rings only now and then, a dynamic band, which acts only when the note is too loud. If the meter shows even notes and you still hear a boom, leave the mix alone: it is your seat.",
   "Kick and bass together peak 2 dB or more over the kick alone: the tail of the kick and the first bass note add up. Shorten first, then flip or shift (kick-and-bass-phase). A wrong join also sounds as if the kick lost weight and then hung on.",
   "Listen in a car or on closed headphones, then at whisper level. The bass should get smaller, not vanish. If it vanishes, you went too far or it has no overtones."
  ],
@@ -21,7 +21,7 @@
    "kind": "table",
    "name": "Find the cause",
    "basis": "estimate",
-   "text": "The three-way split in the third to fifth rows decides everything after it.",
+   "text": "The three-way split in the third to fifth rows decides everything after it. The meter is a slow one on the bass alone, note by note.",
    "head": [
     "Test",
     "If this happens",
@@ -36,7 +36,7 @@
      "move seat or speaker, use its bass switch"
     ],
     [
-     "Lean forward and back by 50 cm",
+     "Lean by 50 cm, then walk 1 to 2 m",
      "boom comes and goes",
      "a standing wave",
      "judge that note on headphones and meter"
@@ -55,15 +55,27 @@
     ],
     [
      "Low-pass: one note sticks out",
-     "always the same pitch",
-     "resonance or room",
-     "meter first, then bell -3 to -5 dB, Q 4 to 6"
+     "the others are fine",
+     "room, resonance or playing",
+     "next three rows"
     ],
     [
      "Line moved up two semitones",
-     "the same note of the line still sticks out",
-     "note level or velocity",
+     "the boom moves with the note",
+     "that note is played or written louder",
      "level that note"
+    ],
+    [
+     "The same",
+     "the boom keeps its pitch, and the meter shows it too",
+     "a fixed resonance in the sound",
+     "bell -5 to -3 dB, Q 4 to 6"
+    ],
+    [
+     "The same",
+     "the boom keeps its pitch, but the meter reads even",
+     "the room at your seat",
+     "leave the mix alone, judge it on headphones"
     ],
     [
      "Returns muted",
@@ -234,8 +246,8 @@
   },
   {
    "name": "Kick tail when the first bass note starts",
-   "sweet": "20 dB or more under its peak",
-   "range": "12 dB under to silence",
+   "sweet": "-20 dB or lower against its peak",
+   "range": "silence to -12 dB",
    "below": "no fault",
    "above": "they add up or cancel by chance",
    "moves": "",

@@ -11,7 +11,7 @@
   "Test it once per project with a null test. Copy a track, invert the polarity of the copy, put the suspected tool on it with every setting neutral, play both at equal level. Silence: it is in time. A thin, tinny rest: it is late. Turn the sample offset of the track until the rest is quietest.",
   "Zoom in on layered drums. Put the first upward stroke of each layer at the same sample, then shift one by single samples while you listen in mono. Keep the place with the fullest low and middle range. If all places are thin, flip the polarity of one and try again.",
   "For a pickup and a microphone on one instrument, or two microphones: flip the polarity of one, shift it until the sum is weakest, flip it back. That is the strongest sum.",
-  "Look at kick and bass together on an oscilloscope (it draws the wave) after every print or resample. The falling tail of the kick should run into the first cycle of the bass like one wave. Shift the bass by samples until it does, mostly less than 1 ms. A delay can only move it later, so to make the bass earlier use a negative track delay or delay the kick (kick-and-bass-phase). Track delays of programs move in steps too coarse for this: take a sample delay with a range of about 300 samples (20 are too few, 2000 are heard as late). Or delay the kick until the join is right and move the group of both earlier by as much.",
+  "Look at kick and bass together on an oscilloscope (it draws the wave) after every print (rendering a track to audio). The falling tail of the kick should run into the first cycle of the bass like one wave. Shift the bass by samples until it does: less than 1 ms if a print has slipped, up to about 4 ms to meet a long tail. A delay can only move it later, so to make the bass earlier use a negative track delay or delay the kick (kick-and-bass-phase). Track delays of programs move in steps too coarse for this: take a sample delay with a range of about 300 samples (20 are too few, 2000 are heard as late). Or delay the kick until the join is right and move the group of both earlier by as much.",
   "Listen for a small click or \"th\" at each kick under a ducked pad (ducking lowers one sound whenever another plays). It means the duck comes late. Give the ducker 2 to 5 ms of look-ahead, or send it a trigger that starts that much earlier.",
   "Measure hardware instead of guessing. Send a click out and back in, count the samples between the two, and move the recording earlier by that number. For a synthesizer playing along live, delay the group of all software parts until its hits meet the synthesizer's, never the hardware. Check on a scope with the kick, then with a line of sixteenths, then without the kick.",
   "Bypass the whole chain and switch it back while the groove plays. If the feel changes and not only the tone, something is still late."
@@ -45,7 +45,7 @@
    "kind": "time",
    "name": "A copy half a millisecond late",
    "basis": "worked",
-   "text": "The sum of a sound and its copy, against the sound alone. Equal copies leave holes at 1 and 3 kHz. With the copy 10 dB down, the holes are only 3.3 dB deep. That is why a quiet copy may be late and a loud one may not.",
+   "text": "The sum of a sound and its copy, against the sound alone. Equal copies leave holes at 1 and 3 kHz (complete, drawn to -24 dB). With the copy 10 dB down, the holes are only 3.3 dB deep. That is why a quiet copy may be late and a loud one may not.",
    "x": "Hz",
    "y": "dB",
    "low": -24,
@@ -53,7 +53,7 @@
    "lines": [
     {
      "name": "Copy at equal level",
-     "points": [[0, 6.0], [100, 5.9], [200, 5.6], [300, 5.0], [400, 4.2], [500, 3.0], [600, 1.4], [700, -0.8], [800, -4.2], [900, -10.1], [1000, -318.2], [1100, -10.1], [1200, -4.2], [1300, -0.8], [1400, 1.4], [1500, 3.0], [1600, 4.2], [1700, 5.0], [1800, 5.6], [1900, 5.9], [2000, 6.0], [2100, 5.9], [2200, 5.6], [2300, 5.0], [2400, 4.2], [2500, 3.0], [2600, 1.4], [2700, -0.8], [2800, -4.2], [2900, -10.1], [3000, -308.7], [3100, -10.1], [3200, -4.2], [3300, -0.8], [3400, 1.4], [3500, 3.0], [3600, 4.2], [3700, 5.0], [3800, 5.6], [3900, 5.9], [4000, 6.0]]
+     "points": [[0, 6.0], [100, 5.9], [200, 5.6], [300, 5.0], [400, 4.2], [500, 3.0], [600, 1.4], [700, -0.8], [800, -4.2], [900, -10.1], [1000, -24], [1100, -10.1], [1200, -4.2], [1300, -0.8], [1400, 1.4], [1500, 3.0], [1600, 4.2], [1700, 5.0], [1800, 5.6], [1900, 5.9], [2000, 6.0], [2100, 5.9], [2200, 5.6], [2300, 5.0], [2400, 4.2], [2500, 3.0], [2600, 1.4], [2700, -0.8], [2800, -4.2], [2900, -10.1], [3000, -24], [3100, -10.1], [3200, -4.2], [3300, -0.8], [3400, 1.4], [3500, 3.0], [3600, 4.2], [3700, 5.0], [3800, 5.6], [3900, 5.9], [4000, 6.0]]
     },
     {
      "name": "Copy 10 dB down",
@@ -164,11 +164,11 @@
   },
   {
    "name": "Shift of bass against kick",
-   "sweet": "as small as joins the waves, under 1 ms",
-   "range": "0 to 4 ms either way",
+   "sweet": "the smallest that joins the waves: under 1 ms after a print, 0 to 4 ms to meet a kick's tail",
+   "range": "0 to 7 ms",
    "below": "a dent or bump in the lows where they meet",
    "above": "the bass is heard early or late, the groove limps",
-   "moves": "a full wave at 50 Hz is 20 ms, so a polarity flip saves half the way",
+   "moves": "lower notes need more. A full wave at 50 Hz is 20 ms, so a polarity flip saves half the way",
    "basis": "several"
   },
   {
@@ -196,7 +196,7 @@
    "below": "the snare hits twice, soft and wide",
    "above": "the kit shrinks and gets dry",
    "moves": "jazz: polarity only",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Look-ahead of a limiter",
@@ -209,7 +209,7 @@
   }
  ],
  "right": [
-  "The null test falls silent, or at least 40 dB under the track, with the tool neutral.",
+  "The null test falls silent, or at least 60 dB under the track, with the tool neutral. Through hardware 40 dB is already good.",
   "In mono the layered drum is fuller with both layers than with either one alone at the same loudness.",
   "With the kick and the bass on, no bass note right after a kick is weaker than the same note elsewhere. The meter below 100 Hz moves evenly.",
   "Hardware and software hits lie within 20 samples of each other in a recording of both.",
@@ -243,7 +243,7 @@
   },
   {
    "hear": "the low end gets loose the more tools stand on it",
-   "cause": "band splits, steep filters and all-pass effects each delay the lows a little more",
+   "cause": "band splits, steep filters and all-pass effects (they turn phase and leave the level alone) each delay the lows a little more",
    "fix": "remove idle multiband tools, one split instead of five (multiband-compression)"
   },
   {

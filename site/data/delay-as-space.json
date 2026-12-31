@@ -360,7 +360,7 @@
    "sweet": "60 to 100 % out to both sides, dry in the middle",
    "range": "mono to full width",
    "below": "echo sits on top of the dry sound",
-   "above": "at full width in earphones restless",
+   "above": "restless on earphones",
    "moves": "keep a slap mono",
    "basis": "estimate"
   },
@@ -404,7 +404,7 @@
   {
    "hear": "everything sounds the same",
    "cause": "the same dotted eighth on every track",
-   "fix": "keep it for one or two parts. Write repeats as quieter notes, use a short room, or leave the part dry"
+   "fix": "decide which one or two parts may carry the echo. The others get a short room, written repeats (see the variants) or stay dry"
   },
   {
    "hear": "single loud notes ring on out of proportion",
@@ -455,6 +455,10 @@
    "change": "For a background part: mix over 50 %, feedback until the repeats just reach the next phrase, gaps written into the melody for that, and 2 to 3 dB less at 2 to 3 kHz so that it stays behind."
   },
   {
+   "name": "Repeats written by hand",
+   "change": "As notes: write the echoes into the melody at dotted eighths, each about 20 to 30 % softer in velocity. As audio: chop the last hit, copy it every quarter or dotted quarter, close the filter a little further and drop the level 3 to 6 dB on each copy, and pan them by turns. Each repeat has its own level, tone and place, and a rise can open the filter from hit to hit. It takes longer, so use it at transitions and exposed places. If you add notes to a running ping-pong, pan them to the side on which that repeat falls."
+  },
+  {
    "name": "Mono echo instead of drum reverb",
    "change": "Garage and dub techno: dry drums, one eighth or dotted eighth echo at about 40 % feedback. In one worked beat hats were sent at -25 dB, chords at -15, a bell at -10. Leave the long full-range reverb out."
   },
@@ -473,20 +477,24 @@
   {
    "name": "Print dry and wet",
    "change": "One file dry, one file wet for a large delay lead. Later the echo can still get its own cut, level and fade (throws-and-tails)."
+  },
+  {
+   "name": "Two echoes in a row",
+   "change": "The second delay repeats the first. Give each its own left and right pattern and the repeats spread without a widener. Keep one clean and treat the other with a filter or bit crusher. A small slow movement on the filter in the loop (resonance slightly up) makes each repeat different. For random, atmospheric sounds, not for lines that must be followed."
   }
  ],
  "notes": [
   "A narrow sound can take more echo, a full-range sound less. If you thin a part with a band-pass, raise its delay a little, and the reverse.",
-  "Fewer notes, more delay. When a part drops notes at random or thins out, longer times and more feedback glue the holes. With a dense line the same setting is mush.",
+  "Fewer notes, more delay. If a line with long echoes feels too busy, thin out the notes before you turn down the delay: change chords half as often, or a quarter as often, and let the echo fill the time between. When a part drops notes at random, longer times and more feedback glue the holes. With a dense line the same setting is mush.",
   "A filter before the delay lets the bright echoes ring on while the dry part closes. A filter after it closes both.",
-  "If the feedback is raised by automation, let the return fall by a few dB at the same time, or the tail takes over.",
+  "If the feedback is raised by automation, let the return fall by a few dB at the same time, or the tail takes over. Draw the way back down too, and listen on past the section: a feedback that never returns runs away later. Before you try high feedback put a limiter on that channel (ceiling about -6 dBFS), and check that no path goes round it.",
   "A slow swell of the return, for example over two bars, keeps a dense line from being wet all the time.",
   "Loops repeat already: use taps with feedback near zero. Single hits can take feedback.",
-  "Slicing or chopping effects before the delay leave small clicks at each cut: low-pass the feed a little or fade the cuts, or the clicks repeat.",
+  "Slicing or chopping effects before the delay leave small clicks at each cut: low-pass the feed a little or fade the cuts, or the clicks repeat. When you record a long sound to cut pieces from, record it without the delay and put the delay behind the cut pieces, or each cut chops the echoes and wrong ones stick to the next piece.",
   "Resonant acid lines like echo better than reverb: reverb smears the peaks into a wash, a synced echo adds rhythm and leaves the line dry (acid-and-resonant-lines).",
   "In much dense pop and rock, eighth and quarter delays do the work that listeners take for reverb.",
   "For a dry-sounding driven lead put the compressor after delay and reverb, with an attack slow enough (10 to 30 ms) to let each note start through: the starts step in front of the quiet tails. That is the opposite aim to even repeats, so choose one.",
-  "With two leads give each its own space, for instance echo and reverb on the melodic one and plain short reverb on the other.",
+  "With two leads give each its own space, for instance echo and reverb on the melodic one and plain short reverb on the other. In styles that live from leads, ping-pong on most of them beside a little reverb and a filter is common. It works because only one or two play at a time.",
   "A dynamic EQ on the return can duck only the range of the voice, for example 10 dB at 1 kHz and 2 dB at 2 kHz, and leave the rest of the tail unbroken."
  ],
  "related": [

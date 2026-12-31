@@ -11,7 +11,7 @@
   "Put the tool last on the mix bus. Play the fullest section for 10 to 30 seconds and let it learn. Compare full part with full part, never an intro with a drop.",
   "Smooth the curve to about a third of an octave, or turn the detail down, and read it. Note the two or three widest wishes, for example \"less at 300 to 800 Hz, more above 8 kHz\". Ignore narrow teeth.",
   "Switch the tool off. Find the channels that cause each wish and repair them there: fader first, then a wide EQ of 1 to 3 dB. A bright vocal effect at 1.5 to 2 kHz, for example, is one channel, not a fault of the mix.",
-  "Do the same with groups. Set the low and the high limit of the tool to the range in which the group lives, such as 250 Hz to 16 kHz for percussion. Otherwise it asks for lows that belong to kick and bass.",
+  "Do the same with groups. Set the low and the high limit of the tool to the range in which the group lives, such as 250 Hz to 16 kHz for percussion. Otherwise it asks for lows that belong to kick and bass. Solo one sound after another, give its wish to the equalizer of that channel, and see whether the wish disappears.",
   "Let it learn again. If the repairs were right, it now wants much less. That smaller wish is the measure of success.",
   "If you do want to leave it on: 20 to 40 % strength, nothing below 100 Hz, little above 6 to 8 kHz, no band over 2 dB.",
   "Bypass it at equal loudness. Most of these tools make things louder and win for that reason only."
@@ -303,7 +303,7 @@
   },
   {
    "name": "Look only",
-   "change": "Use the learned curves of a matching equalizer as pictures and never press apply. The surest way, and enough for most."
+   "change": "Use the learned curves of a matching equalizer as pictures and never press apply. The surest way, and enough for most. Many hold several pictures at once: take each from the same kind of section, and save three or four tracks of one style as a preset. If they nearly agree, as they do in strict club styles (strong bass fundamental, dip in the low middle), the picture is a good guide."
   },
   {
    "name": "One light tool on each group",

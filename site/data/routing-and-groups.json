@@ -12,7 +12,7 @@
   "Build one level more where two groups belong together: kick group and bass group into one low-end group, main drums and percussion into one drum group. Two levels, seldom three. With kick, bass and drums under one roof a filter for a transition takes hold of the whole rhythm with one knob.",
   "Add shared spaces: one short room, one long reverb, one echo on returns (channels that carry only the effect, 100 % wet). Feed them by sends from the tracks, taken after the fader, so that the room follows the level. A room used by one family only returns into that family's group: fader and processing then act on dry and room together, and the exported group holds its own reverb.",
   "Set up the ducking trigger (the signal that tells a compressor when to pull down). Take it from the group that holds the kick and before the fader. Then you may change the sample or its level and the ducking stays.",
-  "Process in the right place: faults on the track, shared tone and glue on the group, almost nothing on the output. Put the same filter in one place only, since cuts in a row add up. Many percussion hits get one low cut and one light compressor on their sum, not eight.",
+  "Process in the right place: faults on the track, shared tone and glue (light compression that ties the members together) on the group, almost nothing on the output. Put the same filter in one place only, since cuts in a row add up. Many percussion hits get one low cut and one light compressor on their sum, not eight.",
   "Put listening tools (room or headphone correction, analyser, safety limiter) on a separate listening channel after the main output. On the main output itself they would be printed into the file.",
   "Name groups as the files you will deliver, such as \"mix drums\", \"mix bass\". At the end one export writes all of them, and together they must give the mix, see exporting-the-mix."
  ],
@@ -51,7 +51,7 @@
      "Main drums",
      "snare, main hat, crash",
      "Drums",
-     "1 to 2 dB of compression"
+     "2 to 4 dB of compression at the loudest hits"
     ],
     [
      "Percussion",
@@ -156,7 +156,7 @@
     },
     {
      "name": "Main drums",
-     "set": "compressor 2:1, 1 to 2 dB",
+     "set": "compressor 2:1, 2 to 4 dB at the loudest hits",
      "why": "main hits become one kit"
     },
     {
@@ -235,12 +235,12 @@
   },
   {
    "name": "Gain reduction on a group",
-   "sweet": "1 to 2 dB",
-   "range": "0 to 4 dB",
+   "sweet": "1 to 3 dB, drums 2 to 4 dB at the loudest hits",
+   "range": "0.5 to 6 dB",
    "below": "no glue, which may be fine",
    "above": "loud members pull the others down",
    "moves": "see group-compression",
-   "basis": "estimate"
+   "basis": "several"
   },
   {
    "name": "Light ducking of side groups by the kick",
@@ -248,7 +248,7 @@
    "range": "0 to 6 dB",
    "below": "kick needs more level instead",
    "above": "audible pumping",
-   "moves": "more in club music, not on the main drums",
+   "moves": "2 to 4 dB on side percussion in club music, not on the main drums",
    "basis": "estimate"
   },
   {
@@ -271,12 +271,12 @@
   },
   {
    "name": "Blend of a parallel path",
-   "sweet": "-12 to -6 dB under the dry",
-   "range": "-20 to 0 dB",
+   "sweet": "drums -15 to -12 dB, voice -20 to -15 dB under the dry, in loud moments",
+   "range": "-30 to -6 dB",
    "below": "no difference",
-   "above": "hollow if late, the copy takes over",
-   "moves": "",
-   "basis": "estimate"
+   "above": "hollow if late, and the flat copy becomes the sound",
+   "moves": "see parallel-compression",
+   "basis": "several"
   }
  ],
  "right": [

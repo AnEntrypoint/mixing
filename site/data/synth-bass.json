@@ -2,27 +2,27 @@
  "slug": "synth-bass",
  "title": "Synthesized bass",
  "section": "parts",
- "summary": "A bass from an oscillator can be made the same on every note, so most of its mix is settled before the first equalizer: start phase, length, layers. The channel then needs little more than a level, a small EQ fit to the kick and a duck.",
- "choose": "For any programmed bass: house, techno, trance, synthwave, pop, bass music, and as a layer under a band. While you still own the patch, repair there. If you only have a print or a sample, use the same steps with volume shapes and EQ. A played bass guitar behaves differently (electric-bass). The long tuned drum-machine bass of trap is covered in sub-level and hip-hop-and-trap. How to build the sound itself belongs to the sound design guide.",
- "why": "A bass note is a fundamental (the lowest sine, the pitch you name) and its partials at 2, 3, 4 times that frequency. The fundamental carries the weight and meets the kick, partials 2 to 4 carry the note on small speakers, everything above gives attack and colour. In a synthesizer all of this is yours to set, so evening things out afterwards with a compressor repairs what need not be broken. If every note starts at the same point of its wave and is silent before the next one, kick and bass meet in the same way on every beat, and you have to fit them only once.",
+ "summary": "A bass from an oscillator can be made the same on every note, so most of its mix is settled before the first equalizer: start phase, length, layers. The channel then needs little more than a level, a small EQ and a duck.",
+ "choose": "For any programmed bass: house, techno, trance, synthwave, pop, bass music, and as a layer under a band. While you still own the patch, repair there. With only a print or a sample, take the same steps with volume shapes and EQ. A played bass guitar behaves differently (electric-bass). The long tuned bass of trap: sub-level and hip-hop-and-trap. Building the sound belongs to the sound design guide.",
+ "why": "A bass note is a fundamental (the lowest sine, the pitch you name) and its partials at 2, 3, 4 times that frequency. The fundamental carries the weight and meets the kick, partials 2 to 4 carry the note on small speakers, everything above gives attack and colour. In a synthesizer all of this is yours to set. If every note starts at the same point of its wave and is silent before the next one, kick and bass meet in the same way on every beat, and you have to fit them only once.",
  "steps": [
-  "Put the line in the key of the track and loop it with the kick. Roots between about 37 and 73 Hz (D1 to D2 in most programs) carry best. Lower, small speakers and many clubs lose it. Higher, it stops being the floor. A patch can be weak on low notes and strong a few notes up, so judge it on the notes it will play.",
+  "Put the line in the key of the track and loop it with the kick. Roots between about 37 and 73 Hz carry best (D1 to D2 where middle C is called C4, D0 to D1 where it is called C3). Lower, small speakers and many clubs lose it. Higher, it stops being the floor and begins to sound like a lead: then stay on the root and go down an octave instead of up. Judge a patch on the notes it will play, and set filter and level again after a transposition of more than about three semitones.",
   "Make every note the same. Random start phase to 0 %, analogue drift off, one voice, filter resonance 0, volume attack 0 to 1 ms. Then listen to eight equal notes in a row and look at them on an oscilloscope (it draws the wave). They must look alike. If the second and third are softer, the note before is not yet at zero: shorten the notes first, the release after that.",
-  "Turn the start phase by ear while the pattern plays alone. A start at the jump of a sawtooth gives a click and a pluck, half a cycle later more body. If the attack swallows the click, start a hair before the jump. Leave it there and don't turn it later to repair the fit with the kick.",
+  "Turn the start phase by ear while the pattern plays alone. A start at the jump of a sawtooth gives a click and a pluck, half a cycle later more body. That click makes a fast line readable on small speakers: if a bass has no attack, look here first. If the attack swallows the click, start a hair before the jump. Don't turn it later to repair the fit with the kick: change the kick's or bass's timing or the wave instead.",
   "Set the level. Kick at about -12 dBFS peak, bass peaks 1 to 2 dB lower.",
-  "Listen for rumble behind the notes. If it is there, shorten the lowest part first: less sustain or decay on the sub, the upper layers stay long. With separate layers this takes one knob. The low end gets tighter at once and the punch stays.",
-  "Even out the notes. One repeated note needs nothing. In a moving line set the levels with velocity or per note, by the meter and by ear. If you cannot reach the notes, compress lightly, 2 to 3 dB at 2:1 to 3:1, attack 10 to 20 ms, release 100 ms or more.",
-  "EQ with the kick and the other parts playing. Try a dip of 2 to 4 dB on the 3rd partial, then on the 4th (three and four times the root), and keep the better one. Take 1 to 3 dB out near 200 Hz if a saturator has thickened it. Pull a high shelf down until leads and hats have room, or lift it by 1 dB if the line cannot be followed. Under 200 Hz leave the EQ alone if you can.",
-  "If the line gets lost on a small speaker or in the full mix, add upper partials or a quiet click at each note start, not more bass (harmonics-for-small-speakers). Raise it until you can follow the line, then go back a little.",
-  "Width only on the part above about 150 Hz, best on a layer of its own. The fundamental stays in the middle. Fold to mono and check that neither the level nor the weight drops.",
-  "Duck last (kick-and-bass-ducking). After any change to length or dynamics set the curve again, since evened notes can now cover the kick. Then play kick and bass softly: you should hear one engine, not two sounds that take turns."
+  "Listen for rumble behind the notes. If it is there, shorten the lowest part first: less sustain or decay on the sub, upper layers stay long.",
+  "Even out the notes. One repeated note needs nothing. In a moving line set the levels with velocity or per note, by the meter and by ear. If you cannot reach the notes, compress lightly: 2 to 3 dB of gain reduction at 2:1 to 3:1, attack 10 to 20 ms, release 100 ms or more.",
+  "EQ with the kick and the other parts playing. Try a dip of 2 to 4 dB on the 3rd partial, then on the 4th (three and four times the root), and keep the better one. Take 1 to 3 dB out near 200 Hz if a saturator has thickened it. Pull a high shelf down until leads and hats have room, or lift it by 1 dB if the line cannot be followed. Under 200 Hz leave the EQ alone if you can. If the bass seems to need 6 dB or more anywhere under 500 Hz, go back to the patch: a move that big makes it another bass.",
+  "If the line gets lost on a small speaker or in the full mix, add upper partials or a quiet click at each note start, not more bass (harmonics-for-small-speakers). Raise it until you can follow the line, then a little back.",
+  "Width only on the part above about 150 Hz, best on a layer of its own. The fundamental stays in the middle. If an effect has put width into the lows, low-cut the side signal (left minus right) at 150 Hz. Fold to mono and check that neither the level nor the weight drops.",
+  "Duck last, that is, turn the bass down for a moment at each kick. A line of fast short notes goes to silence for about one sixteenth from the kick's start (107 ms at 140 BPM), with edges of 5 to 10 ms. Held notes and slower music need 3 to 6 dB for as long as the kick's body sounds. More in kick-and-bass-ducking. After any change to length or dynamics set the curve again, since evened notes can now cover the kick. Played softly, kick and bass should sound like one engine."
  ],
  "charts": [
   {
    "kind": "chain",
    "name": "A layered bass, from oscillator to group",
    "basis": "estimate",
-   "text": "One sound in three layers by partials. The order is taught in this form, the amounts are ours. A bass from one oscillator takes the same path without the split.",
+   "text": "One sound in three layers by partials. The order is taught in this form, the amounts are ours.",
    "blocks": [
     {
      "name": "Sub layer",
@@ -31,7 +31,7 @@
     },
     {
      "name": "Low mid layer",
-     "set": "partials 2 and 3, light drive, output turned down again",
+     "set": "partials 2 and 3 (another taught split takes 2 to 6), light drive, output turned down again",
      "why": "note and warmth on small speakers"
     },
     {
@@ -70,7 +70,7 @@
    "kind": "bands",
    "name": "What each layer holds",
    "basis": "several",
-   "text": "For a root near 50 Hz. The ranges come from two taught ways of splitting, by partials and by steep filters. Shift all edges with the key of the track.",
+   "text": "For a root near 50 Hz. Taught are two ways of splitting, by partials and by steep filters. Shift all edges with the key of the track.",
    "rows": [
     {
      "name": "Sub",
@@ -128,7 +128,7 @@
    "kind": "eq",
    "name": "Two typical fits in the mix",
    "basis": "estimate",
-   "text": "For a root of 55 Hz. The first makes a rich sawtooth bass stand back, the second makes a soft one readable. Places are taught, depths are ours.",
+   "text": "For a root of 55 Hz. The first makes a rich sawtooth bass stand back, the second makes a soft one readable. Depths are ours.",
    "curves": [
     {
      "name": "Rich bass, takes too much room",
@@ -180,7 +180,7 @@
    "kind": "time",
    "name": "Sub shorter than the tops",
    "basis": "estimate",
-   "text": "Level inside one sixteenth at 140 beats a minute (107 ms). Both layers reach silence before the next note, the sub well before it.",
+   "text": "Level inside one sixteenth at 140 BPM (107 ms). Both layers end before the next note, the sub well before it.",
    "low": -40,
    "high": 0,
    "lines": [
@@ -274,7 +274,7 @@
    "below": "cannot be lower",
    "above": "the lowest notes shrink, each by another amount",
    "moves": "20 to 30 Hz only if the analyser shows something down there: detune, drive or filters can make it",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Dip on one partial",
@@ -323,7 +323,7 @@
   },
   {
    "name": "Detuned second oscillator",
-   "sweet": "6 to 12 dB under the main one, two voices, a trace of detune",
+   "sweet": "-12 to -6 dB against the main one, two voices, a trace of detune",
    "range": "-20 to -3 dB",
    "below": "not heard",
    "above": "low notes waver from hit to hit, muddy",
@@ -331,12 +331,12 @@
    "basis": "estimate"
   },
   {
-   "name": "Phase turns to tighten a sawtooth",
+   "name": "All-pass stages to tighten a sawtooth (they turn phase and leave the level alone)",
    "sweet": "4 to 6, centred at 400 to 800 Hz",
    "range": "0 to 10",
    "below": "plain saw",
    "above": "wobble, ringing behind the note",
-   "moves": "a habit of psytrance and bass music",
+   "moves": "a habit of psytrance and bass music. More than this delays the lows audibly: a pluck becomes a laser zap",
    "basis": "several"
   },
   {
@@ -371,7 +371,7 @@
   {
    "hear": "rumble, the low end never clears",
    "cause": "sub notes too long, not too deep",
-   "fix": "shorten decay and sustain of the sub. A low cut only makes the note smaller"
+   "fix": "shorten decay and sustain of the sub."
   },
   {
    "hear": "one or two notes boom",
@@ -407,63 +407,65 @@
  "variants": [
   {
    "name": "First note without its sub",
-   "change": "In a rolling line only the first note after the kick meets the kick's tail. Play that note with a copy of the wave that has no fundamental and a slightly lower 2nd partial, chosen by velocity. The kick supplies the low tone, the body of the note stays, nothing can cancel, and a light duck is enough. Wins with long kicks. With a very short kick the first note may keep its sub. The simple form is a softer first note by velocity."
+   "change": "In a rolling line only the first note after the kick meets the kick's tail. Play that note with a copy of the wave that has no fundamental and a slightly lower 2nd partial, chosen by velocity. The kick supplies the low tone, nothing can cancel, and a light duck is enough. Wins with long kicks. With a very short kick the first note may keep its sub. The simple form: the first note softer by velocity."
   },
   {
    "name": "Print, then play the print",
-   "change": "Heavy effects change each note a little. Stop the filter movement, hold one long note through all effects, record it, load it as a single cycle or a sample, then filter and envelopes on again behind it. The tone is baked in, each hit is equal, and dirt and dips follow the notes. For samples take two or three octaves note by note and cut each start at the zero crossing. Do no fine EQ before printing, because that depends on the kick."
+   "change": "Heavy effects change each note a little. Stop the filter movement, hold one long note through all effects, record it, load it as a single cycle or a sample, then filter and envelopes on again behind it. The tone is baked in, each hit is equal, and dirt and dips follow the notes. For samples take two or three octaves note by note and cut each start at the zero crossing. Fine EQ comes after printing."
   },
   {
    "name": "Layers by steep filters",
-   "change": "For house where the bass is the lead: sine under 50 to 60 Hz, low mids 140 to 230 Hz, high mids from 800 to 900 Hz, click on top, each between its own steep filters. Low mids and top spread fully, sub single. Attack of the middle about 13 ms, release of the sub about 160 ms, the click brings the front. Then only the layer levels are left to mix. In the track the sub is usually too loud."
+   "change": "For house where the bass is the lead: sine under 50 to 60 Hz, low mids 140 to 230 Hz, high mids from 800 to 900 Hz, click on top, each between its own steep filters. Low mids and top spread fully, sub single. Attack of the middle about 13 ms, release of the sub about 160 ms, the click brings the front. Then only the layer levels are left to mix. Most often the sub is too loud."
   },
   {
    "name": "Middle bass over a sub",
-   "change": "Common in dance, trance and synthwave: a sub plays the roots, one to four brighter basses play an octave above it, cut under 100 to 150 Hz. Different layers may be ducked by different amounts, so that the block does not breathe as one."
+   "change": "A sub plays the roots, one to four brighter basses play an octave above it, cut under 100 to 150 Hz. Different layers may be ducked by different amounts, so that the block does not breathe as one."
   },
   {
    "name": "Detuned growl",
    "change": "Saws with their fundamental removed, partly spread (fully spread voices no longer beat), slow random phase movement, then drive, then a clean sine underneath. The movement stays in the upper part, the floor stands still."
   },
   {
-   "name": "Band split for width",
-   "change": "No layers: split at about 550 Hz, widen only the upper band and turn it down a little, because wide sounds louder."
+   "name": "Split without filters",
+   "change": "Every filter split turns the phase near its corner. If the synth lets you edit partials, copy the oscillator instead: one copy keeps only the fundamental, one partials 2 to 6, one all the rest. Together they give the old saw, and each has its own envelope, drive and lane. The short form is a saw without its fundamental plus one clean sine, matched to the missing partial on an analyser. Move both by the same time when you align with the kick. Wins when the top is detuned, driven or swept: the pitch stays firm below it. A finished sample needs a filter split: for width alone one at about 550 Hz, the upper band widened and turned down a little, because wide sounds louder."
   },
   {
    "name": "More punch without level",
-   "change": "First a second filter envelope with a much shorter decay and a small amount. Then a transient shaper in bands: more attack in the low band moves the punch down, more in the top gives pluck. Bring each band back to its old level, about 3 dB in one case. Lowest split above 450 Hz or built from layers (transient-shaping)."
+   "change": "A second filter envelope with a much shorter decay and a small amount. Then a transient shaper in bands: a little more attack or a shorter sustain in the middle, more attack in the top for pluck. The lowest band is best left alone, because attack there moves the punch down and eats headroom. Bring each band back to its old level. Lowest split above 450 Hz or built from layers (transient-shaping)."
   },
   {
    "name": "Envelope for a sample",
-   "change": "A volume curve of one sixteenth that restarts with each note works as an envelope on audio. Draw it too strong, then mix it back to an accent. The same on a low-pass replaces a missing filter envelope (drawn-volume-shapes)."
+   "change": "A volume curve one sixteenth long, restarted by each note, is an envelope for audio, on a low-pass a filter envelope (drawn-volume-shapes)."
   },
   {
    "name": "Repair of a weak bass under a band",
-   "change": "Taught once: bass moved 8 ms earlier against a slow kick, old bass cut at 90 Hz over a steady triangle sub, wide lift of 8 dB at 2.4 kHz. Timing did more than level."
+   "change": "Bass moved 8 ms earlier against a slow kick, old bass cut at 90 Hz over a steady triangle sub, wide lift of 8 dB at 2.4 kHz. Timing did more than level."
   },
   {
    "name": "Clip the high octave",
-   "change": "In lines that jump by octaves put a hard clipper just above the peaks of the low notes. The low ones pass, the high ones are cut to the same height and get an edge."
+   "change": "In lines that jump by octaves put a hard clipper just above the peaks of the low notes: only the high ones are cut, and get an edge."
   },
   {
    "name": "Steer the compressor",
-   "change": "An EQ just in front of the compressor decides which band triggers it. Listen to what is removed: it should be loose, floppy rest, not the good part."
+   "change": "An EQ just in front of the compressor decides which band triggers it. What it removes should be loose rest, not the good part."
   }
  ],
  "notes": [
-  "Low cut or not: some always cut at 20 to 30 Hz, steep and with minimum phase, against rumble the meter doesn't show. Others never do, because it bends the wave of a short note and the synth makes nothing down there. Both hold: look first, cut only what is really there. Linear phase swells before each note and blurs a fast line (linear-phase-eq).",
-  "With a 50 Hz root a cut that removes audible sub removes the root itself, and the note stays just as long.",
+  "A bass that sounds superb alone can be too big for the track. The fuller the arrangement, the smaller and plainer it has to be. If you must carve it hard, choose another sound.",
+  "Drive on a whole bass blurs the bottom. Drive the bands apart and leave the sub nearly clean. Plain filters suit a bass, distorting ones only its top layer, mixed in partly.",
+  "A second bass with long or sliding notes needs a duck of its own, since it runs across the kick where a plucked line leaves gaps.",
+  "Some always low-cut at 20 to 30 Hz, steep and with minimum phase, against rumble. Others never do, because it bends the wave of a short note. Look first, cut only what is really there. Linear phase swells before each note and blurs a fast line (linear-phase-eq).",
   "Partials for 55 Hz: 110, 165, 220, 275 Hz. The 3rd is a fifth, the 5th a major third. In a minor key a loud 5th partial (often near 250 to 280 Hz) rubs: a dip there can clear a whole mix.",
-  "Raising the 2nd partial nearly to the level of the first sounds fuller and reads on small speakers. For more weight raise the fundamental in the wave, or tilt the balance around partials 1 and 2, before you build and align a separate sub.",
+  "Raising the 2nd partial nearly to the level of the first sounds fuller and reads on small speakers. For more weight raise the fundamental in the wave before you build and align a separate sub.",
   "Find the partial that lies near the kick's knock and raise it slightly. Kick and bass then sound like one body.",
-  "Band splits, idle multiband tools and dispersers turn the phase and spread the partials in time. A saw then sounds tighter and peaks lower at the same loudness, so it can be louder in the mix. Run live it rings behind the note. Bake it into the wave, and match levels before you compare.",
+  "Band splits, idle multiband tools and dispersers turn the phase and spread the partials in time. A saw then sounds tighter and peaks lower at the same loudness, so it can be louder in the mix. Bake it into the wave, and match levels before you compare.",
   "A wave that leans to one side of the zero line hits the limiter early. A phase turn centres it.",
-  "A sawtooth that rises and one that falls are equal on held notes. On very short notes some hear more punch in the rising one. Compare in the pattern, it costs nothing.",
-  "Square waves fill the middle where the kick has its body. Mix in some saw until the kick is free. They suit calm, deep styles and often need no EQ.",
+  "A sawtooth that rises and one that falls are equal on held notes. On very short notes one may punch more, and both are named as the winner: compare in the pattern.",
+  "Square waves fill the middle where the kick has its body. Mix in some saw until the kick is free.",
   "Low-pass slope sets tone: 24 dB an octave dark, 12 open, 18 between. A filter that follows the key never closes below the note.",
-  "Delays, chorus and reverb belong on a layer without lows, if at all. A dry centred bass with wide parts around it seems wider than everything at full width. A thin middle layer may take a tiny, short room.",
-  "To find faults, put an extreme multiband compressor on for a moment: it lifts tails, clicks and crackle that come out later anyway.",
-  "After every new effect look at the EQ again. Bright multiband compression needs a little more off the top."
+  "Delays, chorus and reverb belong on a layer without lows, if at all. A dry centred bass with wide parts around it seems wider than everything at full width.",
+  "To find faults, put an extreme multiband compressor on for a moment: it lifts tails, clicks and crackle.",
+  "No sine in the synth? Oscillators off, filter resonance up until the filter whistles, tuned by the cutoff. Level down first, it can pierce."
  ],
  "related": [
   "kick-and-bass",

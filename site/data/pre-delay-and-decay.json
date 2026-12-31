@@ -436,12 +436,12 @@
   },
   {
    "name": "Decay, snare and toms",
-   "sweet": "up to 1.2 s, 1.5 s as the longest",
+   "sweet": "snare 0.5 to 0.9 s, toms up to 1.2 s",
    "range": "0.3 to 2 s",
    "below": "a tick",
    "above": "covers the beat",
-   "moves": "0.5 to 0.9 s in fast heavy music",
-   "basis": "once"
+   "moves": "a slow, open song takes 1.2 to 1.5 s on the snare too",
+   "basis": "several"
   },
   {
    "name": "Piano",
@@ -549,11 +549,6 @@
   {
    "name": "The importance of the direct to reverberant ratio, Proceedings of the Institute of Acoustics 30(6), 2008",
    "url": "https://www.ioa.org.uk/system/files/proceedings/d_griesinger_the_importance_of_the_direct_to_reverberant_ratio_in_the_perception_of_distance_localisa.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Auditory masking, encyclopedia article",
-   "url": "https://en.wikipedia.org/wiki/Auditory_masking",
    "read": "31 Dec 2026"
   }
  ],

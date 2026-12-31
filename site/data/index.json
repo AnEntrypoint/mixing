@@ -234,7 +234,7 @@
    "section": "basics",
    "page": "basics/aliasing-and-oversampling.html",
    "data": "data/aliasing-and-oversampling.json",
-   "summary": "Distortion makes overtones. Those above half the sample rate cannot be stored and come back as false tones that don't belong to the note. Oversampling lets a tool work at a multiple of the rate, so that they can be filtered off first.",
+   "summary": "Distortion makes harmonics (overtones, whole multiples of the note). Those above half the sample rate cannot be stored and come back as false tones that don't belong to the note. Oversampling lets a tool work at a multiple of the rate, so that they can be filtered off first.",
    "charts": [
     "time",
     "levels",
@@ -2802,7 +2802,7 @@
    "section": "parts",
    "page": "parts/acoustic-kick.html",
    "data": "data/acoustic-kick.json",
-   "summary": "A kick from a real drum has weight, a boxy middle and a beater click, spread over one to three microphones and full of spill. Line the microphones up, clear the box, hold the level, and make its length fit the tempo.",
+   "summary": "A kick from a real drum has weight, a boxy middle and a beater click, spread over one to three microphones and full of spill (the other drums heard in the same microphone). Line the microphones up, clear the box, hold the level, and make its length fit the tempo.",
    "charts": [
     "eq",
     "chain",
@@ -2909,7 +2909,7 @@
    "section": "parts",
    "page": "parts/overheads-and-rooms.html",
    "data": "data/overheads-and-rooms.json",
-   "summary": "Two microphones above the kit and one or more in the room hold the drums as one instrument, with cymbals, width and air. Decide whether they are the picture of the kit or only cymbals and size, then fit the close tracks to them in polarity and time.",
+   "summary": "Two microphones above the kit and one or more in the room hold the drums as one instrument, with cymbals, width and air. Decide whether they are the picture of the kit or only cymbals and size, then fit the close tracks (one microphone right at each drum) to them in polarity and time.",
    "charts": [
     "table",
     "eq",
@@ -3008,7 +3008,7 @@
    "section": "parts",
    "page": "parts/synth-bass.html",
    "data": "data/synth-bass.json",
-   "summary": "A bass from an oscillator can be made the same on every note, so most of its mix is settled before the first equalizer: start phase, length, layers. The channel then needs little more than a level, a small EQ fit to the kick and a duck.",
+   "summary": "A bass from an oscillator can be made the same on every note, so most of its mix is settled before the first equalizer: start phase, length, layers. The channel then needs little more than a level, a small EQ and a duck.",
    "charts": [
     "chain",
     "bands",
@@ -3896,13 +3896,11 @@
    ],
    "terms": [
     "psytrance",
-    "psy trance",
     "full on",
     "rolling bass",
     "KBBB",
     "145 BPM",
     "morning full-on",
-    "psychedelic trance mix",
     "triplet bass"
    ]
   },

@@ -10,10 +10,10 @@
   "Keep the output free of loudness tools while you balance. If a chain belongs to your style, match its level to the bypass, see mixing-into-a-chain.",
   "Read short-term loudness (3 seconds) in the fullest section. An unlimited mix that peaks at -6 to -3 dBFS mostly shows -18 to -16 LUFS there, open music less, dense dance music more. Note it. It is a fact, not a mark.",
   "Take true peak minus loudness of that section. 10 to 14 dB is a normal mix. Over 16 dB: look for single hits that stand out. Under 8 dB: something is already flattening it.",
-  "Once an hour, for a minute, run the test: limiter on the output, matched level, 4 to 6 dB of drive. Listen to what gives way first and mend that in its channel. Switch the limiter off again.",
+  "Once an hour, for a minute, run the test: limiter on the output, matched level, 4 to 6 dB of drive. Listen to what gives way first and mend that in its channel. Switch the limiter off again. The crush test of final-checks goes further, 6 to 10 dB, and comes only at the end.",
   "Raise the loudness inside the mix: shorten or clip the tips of drums (clipping), take out lows that no one hears, end the kick tail before the bass, make room for the lead instead of raising it. Fill regions that are empty, for a thin mix gives loudness away.",
   "Compare with finished records only at equal loudness: turn the record down until both read the same, usually 6 to 12 dB.",
-  "For a client make a listening copy: limiter on, about 3 dB of reduction at the loudest hits, ceiling -1 dBTP. In loud styles -9 to -7 LUFS is expected. Then take the limiter off again.",
+  "For a client make a listening copy: limiter on, about 3 dB of reduction at the loudest hits, ceiling -1 dBTP. In loud styles -9 to -7 LUFS is expected. With 3 dB of reduction only a mix with a ratio of about 10 dB gets there. If yours reads -11, send it so, or tame peaks in the channels, but don't push the limiter to 8 dB. Then take the limiter off again.",
   "For a delivery with a fixed number, measure the whole programme and move the level of the finished file. Do this last."
  ],
  "charts": [
@@ -70,7 +70,7 @@
    "kind": "time",
    "name": "How loud a mix can get",
    "basis": "worked",
-   "text": "Loudness at a ceiling of -1 dBTP against the peak to loudness ratio of the mix. Lower line: only turned up. Upper line: with a limiter pushed 4 dB past the ceiling, which gave about 3 LU on two test mixes. A mix with 15 dB of ratio is no -8 LUFS mix, whatever stands on its output.",
+   "text": "Loudness at a ceiling of -1 dBTP against the peak to loudness ratio of the mix. Lower line: only turned up. Upper line: with a limiter pushed 4 dB past the ceiling, which gave about 3 LU on two test mixes. A mix with 15 dB of ratio starts at -16 LUFS. To bring it to -8 a limiter would have to take far more than 10 dB, so tame the peaks in the mix first.",
    "x": "peak to loudness ratio of the mix, dB",
    "y": "LUFS",
    "low": -22,
@@ -165,19 +165,19 @@
      "web player and many outside devices: no levelling"
     ],
     [
-     "Open upload site for music",
+     "SoundCloud (help page below)",
      "levels tracks, advises about -14 LUFS",
      "not stated",
      "advises -1 dBTP, -2 when louder than -14"
     ],
     [
-     "Largest video site",
+     "YouTube",
      "about -14, measured by others",
      "left as they are",
      "the player shows the difference under stats for nerds"
     ],
     [
-     "Its music app",
+     "YouTube Music",
      "about -7, measured by others in 2023",
      "left as they are",
      "only very loud tracks come down"
@@ -190,15 +190,21 @@
     ],
     [
      "TIDAL",
-     "-14, article of 2016, not confirmed since",
+     "-14, reported in 2016, the service names no figure",
      "left as they are",
-     ""
+     "one gain for a whole album"
     ],
     [
      "Amazon Music",
-     "levels tracks, no figure given",
+     "about -14, measured by others",
      "not stated",
-     "can be switched off in the app"
+     "the service names no figure, can be switched off in the app"
+    ],
+    [
+     "Deezer",
+     "about -15, measured by others",
+     "not stated",
+     ""
     ],
     [
      "DJ player, download, disc",
@@ -273,10 +279,10 @@
   {
    "name": "Loudness of a listening copy",
    "sweet": "about -9 to -7 LUFS in loud styles",
-   "range": "-14 to -6 LUFS",
+   "range": "-14 to -6 LUFS in loud styles",
    "below": "seems weak beside records",
    "above": "kick and snare sink, the mix is judged wrongly",
-   "moves": "jazz, folk and orchestra -16 to -12",
+   "moves": "jazz and folk -16 to -12, orchestra -20 to -16",
    "basis": "several"
   },
   {
@@ -357,6 +363,11 @@
    "fix": "take all of it off and begin from the groups"
   },
   {
+   "hear": "your project sounds much softer than a record or a live stream",
+   "cause": "nothing is wrong. Those get 6 dB or more of gain and limiting at their very end, behind the mix",
+   "fix": "turn the other one down for the comparison. Or put gain and a limiter on a listening path behind the output, which is never exported (level-matched-comparison)"
+  },
+  {
    "hear": "peak meter full, loudness low",
    "cause": "one hit or a low rumble uses up the room",
    "fix": "clip or shorten the hit, low cut on what needs no lows (quiet-mix)"
@@ -393,6 +404,10 @@
    "change": "Put all single channels, not the groups, under one linked fader. Up drives the group clippers harder: more LUFS, same balance. The fader behind them only changes volume. Tune in steps of 0.5 dB, stop before you hear it. See clip-to-zero."
   },
   {
+   "name": "Loudness from the mix bus down",
+   "change": "For dense music with many layers. Clip only the main parts, kick, snare and bass, by 1 to 2 dB in their channels, and let the clipper and limiter on the output do the rest at the end. Clipping every channel suits music with few and loud parts better, because in a dense mix it takes the life out of each layer."
+  },
+  {
    "name": "Aim by references",
    "change": "Plot loudness against peak to loudness ratio for five finished tracks of your music, and set yours in the middle of them. For music that is played by DJs this beats any service number."
   },
@@ -412,7 +427,7 @@
   "Loudness by kind of music, finished: acoustic jazz near -14, classical -20 to -18 or lower on average, melodic techno about -7, drum and bass at times up to -3. A metal song at -6.5 was judged worse by its engineer than the version at -16 once both played equally loud.",
   "Loud and lively is possible: half of the top songs had 3.7 to 6.8 LU of loudness range, and range and loudness were hardly linked.",
   "Albums played in order get one gain for the whole record on some services, so a soft song stays soft. A ballad 6 LU under the single is right.",
-  "On ordinary videos the largest video site can also ride soft and loud passages together (stable volume), but says that it doesn't do so for official music videos. A break in a long set video may come out louder than you made it.",
+  "On ordinary videos YouTube can also ride soft and loud passages together (stable volume), but says that it doesn't do so for official music videos. A break in a long set video may come out louder than you made it.",
   "Film for the home: speech should lie no more than 5 LU under the whole. In cinema mixes it may be 15. Send film and TV to the client's sheet, never to a music number.",
   "Surround music is delivered at -18 LUFS or lower and reads about -16 on headphones. Don't push it to match a loud stereo master (immersive-and-binaural)."
  ],
@@ -448,28 +463,8 @@
    "read": "31 Dec 2026"
   },
   {
-   "name": "YouTube stats for nerds, Production Advice",
-   "url": "https://productionadvice.co.uk/stats-for-nerds/",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "YouTube Music loudness, Production Advice, October 2023",
-   "url": "https://productionadvice.co.uk/youtube-music/",
-   "read": "31 Dec 2026"
-  },
-  {
    "name": "Stable volume, YouTube Help",
    "url": "https://support.google.com/youtube/answer/14106294",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Apple switches to LUFS, MeterPlugs, March 2022",
-   "url": "https://www.meterplugs.com/blog/2022/03/23/apple-switch-to-lufs.html",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "TIDAL adds loudness normalization, MeterPlugs, October 2016",
-   "url": "https://meterplugs.com/blog/2016/10/07/tidal-adds-loudness-normalization.html",
    "read": "31 Dec 2026"
   },
   {
@@ -493,17 +488,17 @@
    "read": "31 Dec 2026"
   },
   {
-   "name": "Analysis of ten charting dance songs, iZotope",
+   "name": "Loudness of ten charting dance songs, survey, iZotope",
    "url": "https://www.izotope.com/en/learn/dance-electronic-analysis",
    "read": "31 Dec 2026"
   },
   {
-   "name": "Analysis of charting rock songs, iZotope",
+   "name": "Loudness of nine charting rock songs, survey, iZotope",
    "url": "https://www.izotope.com/community/blog/rock-alternative-analysis",
    "read": "31 Dec 2026"
   },
   {
-   "name": "Mastering trends in 2024, iZotope",
+   "name": "Mastering trends in 2024, survey of 54 songs, iZotope, July 2024",
    "url": "https://www.izotope.com/en/learn/mastering-trends",
    "read": "31 Dec 2026"
   },

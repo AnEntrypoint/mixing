@@ -11,11 +11,11 @@
   "Kick. Low cut 60 to 80 Hz, weight at 75 to 110 Hz without a lift under 75, a wide cut at 250 to 450 Hz, click at 4 or 8 kHz. Compress with an attack slower than 20 ms and a fairly fast release. If fast feet leave weak hits, lay samples under the drum or replace it (acoustic-kick). Listen: each hit of a run can be counted.",
   "Snare. Low cut 110 to 170 Hz, body near 200, crack at 3 to 5 kHz, 3 to 6 dB of compression, a sample beside it that follows the player in about five steps. Overheads are cymbal microphones here: low cut 300 to 550 Hz, rooms 80 to 250 Hz. Overheads may move 2 to 3 ms earlier for a harder front.",
   "Bass in lanes: clean lows about 95 to 285 Hz, amplifier 300 to 900 Hz, driven edge 950 Hz to 4.5 kHz. Hold the low lane very steady, 8:1, attack 5 ms, release 80 ms, 8 to 12 dB. Alone it sounds like three broken parts. Together with the kick it must read as one instrument.",
-  "Guitars: two takes hard left and right, or four with the inner pair at 60 to 80 % and 3 to 6 dB lower. Low cut 65 to 105 Hz by tuning, top closed from 8 to 12 kHz. Bring them up until they carry everything, then switch the bass off and on: without it they should turn thin.",
-  "Hold the thump of palm mutes (strings damped with the hand). It sits near 130 Hz and only on those notes, so use a moving cut there: Q about 2, attack near zero, release 60 to 100 ms, 3 to 6 dB.",
-  "Voice: low cut 120 to 160 Hz, compress in two stages up to 10 dB in all, find its spot between 2.5 and 4 kHz. Lift it there by 2 to 3 dB and take the same out of the guitar group. Two moderate moves clear as much as one large one with less damage. It ends 4 to 6 LU under the whole mix.",
-  "Space is short and dark: snare plate 0.5 to 0.85 s with 7 to 15 ms of pre-delay, low cut 200 Hz, and perhaps a room of 1.4 s very low. Voice: eighth or quarter echo, ducked while it sings. Rhythm guitars and bass dry.",
-  "Output: compressor 2:1, attack 10 to 30 ms, 2 to 3 dB. Bypass it at matched level. If kick, snare and bass sink and guitars and tails come up, use it only as a check. Then turn the monitor down: kick click, snare and the words should be the last to go."
+  "Guitars: two takes hard left and right, or four with the inner pair at 60 to 80 % and 3 to 6 dB lower. Low cut 65 to 105 Hz by tuning, no lift between 65 and 80 Hz, top closed from 8 to 12 kHz. Bring them up until they carry everything, then switch the bass off and on: without it they should turn thin.",
+  "Hold the thump of palm mutes (strings damped with the hand). It sits near 130 Hz and only on those notes, so use a moving cut there, one that works only while that band is loud: Q (narrowness) about 2, attack near zero, release 60 to 100 ms, 3 to 6 dB.",
+  "Voice: low cut 120 to 160 Hz, compress in two stages up to 10 dB in all, find its spot between 2.5 and 4 kHz. Lift it there by 2 to 3 dB and take the same out of the guitar group. Two moderate moves clear as much as one large one with less damage. It ends 4 to 6 LU under the whole mix (LU: 1 dB on a loudness meter, which reads LUFS).",
+  "Space is short and dark: snare plate 0.5 to 0.85 s with 7 to 11 ms of pre-delay (the gap before it begins), low cut 200 Hz, and perhaps a room of 1.4 s with 15 ms, very low. Voice: eighth or quarter echo, ducked while it sings. Rhythm guitars and bass dry.",
+  "Output: compressor 2:1, attack 10 to 30 ms, automatic release, about 2 dB of gain reduction and 3 to 4 on the peaks. Bypass it at matched level. If kick, snare and bass sink and guitars and tails come up, use it only as a check. Then turn the monitor down: kick click, snare and the words should be the last to go."
  ],
  "charts": [
   {
@@ -329,8 +329,8 @@
   {
    "kind": "table",
    "name": "Low cuts to begin with",
-   "basis": "several",
-   "text": "Two engineers' starting points, together with what changes them. They are far higher than in rock or jazz, where the overheads carry the kit.",
+   "basis": "once",
+   "text": "One engineer's starting points. A second one agrees on the overheads, but keeps the clean bass above 96 Hz and lets the guitars begin at 85. The last two columns are ours. These cuts are far higher than in rock or jazz, where the overheads carry the kit.",
    "head": [
     "Part",
     "Low cut",
@@ -405,22 +405,22 @@
    "range": "-3 to +4 LU",
    "below": "rock with a loud singer",
    "above": "words and snare go under",
-   "moves": "progressive and power metal lower",
+   "moves": "progressive and power metal lower. In the study below guitars and voice work out about 3 dB apart: go there when the wall must rule",
    "basis": "estimate"
   },
   {
    "name": "Low cut of the kick",
    "sweet": "60 to 80 Hz",
-   "range": "40 to 90 Hz",
+   "range": "30 to 90 Hz",
    "below": "fast runs melt together",
    "above": "typewriter",
-   "moves": "tempo",
-   "basis": "several"
+   "moves": "tempo: higher the faster the feet. 30 to 40 Hz in doom",
+   "basis": "once"
   },
   {
    "name": "Kick compressor",
    "sweet": "attack 20 to 30 ms, release 50 to 80 ms, 6 to 10 dB",
-   "range": "10 to 40 ms, 30 to 120 ms",
+   "range": "10 to 40 ms, 30 to 120 ms, 4 to 12 dB",
    "below": "click shaved off",
    "above": "hits uneven",
    "moves": "release shorter than the gap between two hits",
@@ -442,7 +442,7 @@
    "below": "single low notes jump or vanish",
    "above": "no fault while it stays under the wall",
    "moves": "the amplifier lanes take less",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Dip in the guitars and lift of the voice, same spot",
@@ -459,7 +459,7 @@
    "range": "2 to 9 dB, 90 to 200 Hz",
    "below": "thump eats the kick",
    "above": "chugs lose their weight",
-   "moves": "",
+   "moves": "lower with low tunings",
    "basis": "once"
   },
   {
@@ -473,7 +473,7 @@
   },
   {
    "name": "Bus compressor",
-   "sweet": "2:1, 10 ms, 3 to 4 dB on peaks, or none",
+   "sweet": "2:1, 10 ms, 3 to 4 dB on peaks (about 2 on average), or none",
    "range": "0 to 4 dB",
    "below": "no fault",
    "above": "kick, snare and bass go down, guitars and tails up",
@@ -536,7 +536,7 @@
   {
    "hear": "low chugs weak though loud on the meter",
    "cause": "bass amplifier some ms behind the DI",
-   "fix": "line them up by the first wave, then test polarity (phase-and-polarity)"
+   "fix": "line them up by the first wave, then flip the polarity of one (turn the wave upside down) and keep the fuller setting"
   },
   {
    "hear": "ears tired after one song",

@@ -7,10 +7,10 @@
  "why": "A peak meter reads the highest instant, the ear averages over a third of a second and more and hardly counts the lows. So a click of 2 ms or a 45 Hz tone can fill the meter without adding loudness. Everything that lowers such peaks, or moves energy to where the ear is keen, lets the whole mix go up. What makes parts cover each other makes them add up in peaks as well, so a clear mix is always a louder one.",
  "steps": [
   "Compare fairly. Is the other track mastered? Then turn it down by 6 to 12 dB until both read the same short-term loudness and listen again. If yours holds up, nothing is wrong: turn the speakers up, not the mix. Streams of others are loud too because gain and limiting sit behind their mix.",
-  "Read two numbers in the fullest section with the output empty: true peak and short-term loudness (3 seconds). Peak minus loudness of 10 to 14 dB is normal. Over 16: tips, step 3. In the normal range and still weak at equal loudness: balance, step 6.",
+  "Read two numbers in the fullest section with the output empty: true peak (dBTP, the highest point of the wave, also between the samples) and short-term loudness (LUFS, average over 3 seconds). If the true peak is far below 0, for instance at -12, the mix is only turned down, and a gain on the listening path ends the search. Peak minus loudness of 10 to 14 dB is normal. Over 16: tips, step 3. In the normal range and still weak at equal loudness: balance, step 6.",
   "Mute one group after another and watch the peak. The group whose mute lowers it by more than 2 dB makes the peaks, mostly kick or snare. Zoom into one hit: if the click stands more than 4 dB over the body, clip it down to the body, then raise the part by what you won. 4 to 5 dB for one kick are not rare.",
-  "Play kick alone, then kick with bass. If the pair peaks 2 dB or more higher, the tail of the kick meets the first note. Shorten, line up or duck. This can give the whole mix 2 to 4 dB.",
-  "High-pass the whole mix at 40 Hz for a test. If the peak falls by 2 dB or more and you miss nothing on good headphones, you carry sub that costs room. Take it out at its source: shorter sub notes, 1 to 3 dB less below 60 Hz, low cuts on parts that need none. Take the test filter off.",
+  "Play kick alone, then kick with bass. If the pair peaks 2 dB or more higher, the tail of the kick meets the first note. Shorten, line up or duck (let the kick turn the bass down for a moment). This can give the whole mix 2 to 4 dB.",
+  "High-pass the whole mix at 40 Hz, 24 dB an octave, for a test. If the peak falls by 2 dB or more and you miss nothing on good headphones, you carry sub that costs room. Take it out at its source: shorter sub notes, 1 to 3 dB less below 60 Hz, low cuts on parts that need none. Take the test filter off.",
   "Look for the empty region. Compare the spectrum with a reference at equal loudness. A mix without 300 Hz to 3 kHz is quiet whatever the meter says, since the ear lives there. Raise what plays there, or give the bass overtones.",
   "Crush test: limiter on the output, 6 to 10 dB too much, monitor down by as much. Which sound chokes the rest? Snare on kick, two leads, a dense pad. Mend it in the channel, take the limiter off.",
   "Put a clipper on each group for the tips only: 0 to 2 dB on kick and bass, about 5 on main snare and hat, more on side percussion. Then the sum rises by 2 to 4 dB with nothing on the bus (clip-to-zero).",
@@ -21,7 +21,7 @@
    "kind": "table",
    "name": "Find the cause",
    "basis": "estimate",
-   "text": "The first two rows end the search in most cases.",
+   "text": "The first three rows end the search in most cases.",
    "head": [
     "Test",
     "If this happens",
@@ -34,6 +34,12 @@
      "yours holds up",
      "nothing, it was mastering",
      "turn up the speakers"
+    ],
+    [
+     "True peak of the loudest part",
+     "-10 dBTP or lower",
+     "only turned down",
+     "raise the listening path, nothing else"
     ],
     [
      "Peak minus short-term loudness",
@@ -251,7 +257,7 @@
    "range": "-14 to -6 LUFS",
    "below": "seems weak beside records",
    "above": "kick and snare sink",
-   "moves": "jazz, folk, orchestra -16 to -12",
+   "moves": "jazz and folk -16 to -12, orchestra -20 to -16",
    "basis": "several"
   },
   {

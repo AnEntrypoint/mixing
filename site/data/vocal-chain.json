@@ -6,15 +6,15 @@
  "choose": "For the lead voice of a song, sung or rapped, once level and song are clear. Build it stage by stage and stop when the voice sits: many voices need four stages, not ten. For the details of one stage go to its own page: vocal-clean-up, vocal-eq, vocal-compression, de-essing, vocal-space. Harmonies and doubles get a shorter, harder chain (backing-vocals, vocal-doubles). If the take is weak, out of tune or full of room, record again. No chain repairs a performance.",
  "why": "A sung line moves by 15 to 25 dB, a dense mix leaves room for 5 to 8. No single tool closes that gap without being heard. Several small steps do. The order counts because level-dependent tools react to everything in front of them: a thump makes a compressor duck, a compressor brings up breaths and esses, a drive stage turns esses into spit, a reverb repeats all of it. So faults go first, level next, tone and colour after it, space last and beside the voice.",
  "steps": [
-  "Record or choose the level. Peaks between -18 and -10 dBFS at 24 bits, no compressor needed. On a mix channel bring the average to about -18 dBFS, so that tools modelled on hardware get the level they expect.",
+  "Record or choose the level. Peaks between -18 and -10 dBFS at 24 bits, no compressor needed. On a mix channel bring the average (RMS) to about -18 dBFS, so that tools modelled on hardware get the level they expect.",
   "Clean and comp (join the best takes): noise, pops, clicks, breaths, gaps. Print the clean version. Everything left in comes up later. See vocal-clean-up.",
   "Tune first of all tools. Set the key, speed about 20 ms (up to 50) and light for a natural voice, close to 0 for the hard, robotic effect. A corrector finds the note best on the raw, uncompressed take. Better still: correct only wrong notes by hand (timing-and-tuning).",
-  "Level the audio itself. Bring phrases within 6 dB of each other and turn shouted words down by 2 to 6 dB. Listen on a small speaker at low volume: no line should drop away.",
+  "Level the audio itself, before any plug-in (clip gain). Bring phrases within 6 dB of each other and turn shouted words down by 2 to 6 dB. Listen on a small speaker at low volume: no line should drop away.",
   "First EQ, cuts only: low cut 80 to 110 Hz, 2 to 4 dB out where it is boxy between 200 and 500 Hz. The compressor's meter should stop jumping on p and b.",
-  "Two compressors, 2 to 4 dB each. A fast one for single words (4:1, attack 1 to 5 ms, release 50 to 100 ms), a slow one for the line (2:1 to 3:1, attack 10 to 30 ms, long or automatic release). With a calm singer one is enough.",
-  "De-esser behind them, 3 to 6 dB on the sharpest esses. If a drive stage or an air shelf follows, check again behind it.",
-  "Second EQ, lifts: +1 to +3 dB wide at 3 to 5 kHz, a shelf of +1 to +3 dB from 10 to 12 kHz. Stop when the words step out of the band. Still thin? Add saturation until you hear it on loud words, then go back until you miss it only in bypass, output matched.",
-  "Space on sends, not in the chain: a short room or plate, an echo in tempo, each with low cut and de-esser on its own channel. Raise until you notice, then back by 5 dB.",
+  "Two compressors, each with 2 to 4 dB of gain reduction on loud words. A fast one for single words (ratio 4:1, attack 1 to 5 ms, release 50 to 100 ms), a slow one for the line (2:1 to 3:1, attack 10 to 30 ms, long or automatic release). Lower each threshold until its meter shows that much, and stop there. Soft words should hardly move it. With a calm singer one is enough.",
+  "De-esser behind them (a compressor that acts only on the band of s and t sounds, near 7 kHz), 3 to 6 dB on the sharpest esses. If it starts to lisp, take 2 dB less. If a drive stage or an air shelf follows, check again behind it.",
+  "Second EQ, lifts: +1 to +3 dB wide at 3 to 5 kHz, and a shelf (it lifts everything from its corner up) of +1 to +3 dB from 10 to 12 kHz. Stop when the words step out of the band. Still thin? Add saturation until you hear it on loud words, then go back until you miss it only in bypass, output matched.",
+  "Space on sends (a copy of the voice into a channel of its own that holds only the effect), not in the chain: a short room or plate, an echo in tempo, each with low cut and de-esser on its own channel. Raise until you notice, then back by about 5 dB. All of them together end 15 to 20 dB under the dry voice.",
   "Rides last, behind everything: 0.5 to 2 dB for words and phrase ends. Then switch every stage off and on at matched level, and delete each one that you don't miss."
  ],
  "charts": [
@@ -26,7 +26,7 @@
    "blocks": [
     {
      "name": "Clean-up",
-     "set": "breaths -3 to -7 dB, pops filtered, gaps quiet",
+     "set": "breaths -7 to -3 dB, pops filtered, gaps quiet",
      "why": "what stays in will be amplified"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
      "name": "Sends",
-     "set": "room or plate, echo; low cut 200 to 250 Hz, de-esser 8 to 12 dB",
+     "set": "room or plate, echo; low cut 200 to 250 Hz, de-esser 10 to 20 dB",
      "why": "space beside the voice"
     },
     {
@@ -115,7 +115,7 @@
     },
     {
      "name": "Rides",
-     "db": 4.5,
+     "db": 3,
      "note": "what is left is wanted"
     }
    ]
@@ -215,8 +215,8 @@
     ],
     [
      "Lifts in front of the compressor",
-     "at 4:1 only about a quarter of the lift remains on loud words",
-     "when it should glue the brightness in"
+     "the compressor reacts to bright words and esses and turns the whole voice down on them; the tone of the lift stays",
+     "with a dull take whose level is already even"
     ],
     [
      "Drive in front of the compressor",
@@ -269,7 +269,7 @@
      "Rap",
      "5 to 10 dB, quick release",
      "low cut to 130 Hz, drive, firm de-esser",
-     "nearly dry, short room, throws"
+     "nearly dry, short room, single echoes on last words"
     ],
     [
      "Rock",
@@ -316,7 +316,7 @@
    "sweet": "within 6 dB",
    "range": "3 to 10 dB",
    "below": "no fault, only work",
-   "above": "compressor grabs in one line and sleeps in the next",
+   "above": "the compressor grabs in one line and sleeps in the next",
    "moves": "",
    "basis": "estimate"
   },
@@ -349,16 +349,16 @@
   },
   {
    "name": "Low band held against changing distance",
-   "sweet": "below 300 Hz, attack 10 ms, release 40 ms",
+   "sweet": "below 300 Hz, attack 10 ms, release 40 ms, 2 to 4 dB",
    "range": "1 to 6 dB",
    "below": "close words boom",
-   "above": "much faster times distort",
+   "above": "chest missing on near words; much shorter times distort",
    "moves": "only for singers who move",
    "basis": "once"
   },
   {
    "name": "High band held against a turning head",
-   "sweet": "above 5 kHz, attack and release 1 ms",
+   "sweet": "above 5 kHz, attack and release 1 ms, 1 to 3 dB",
    "range": "1 to 4 dB",
    "below": "words change between dull and bright",
    "above": "lisp",
@@ -387,8 +387,8 @@
    "name": "All returns of the voice under the dry voice",
    "sweet": "15 to 20 dB in front of a dense mix",
    "range": "6 to 30 dB",
-   "below": "pasted on",
-   "above": "behind the band",
+   "below": "the voice stands behind the band",
+   "above": "dry, pasted on",
    "moves": "ballads 10 to 14 dB",
    "basis": "estimate"
   },
@@ -485,8 +485,8 @@
  "notes": [
   "Save the chain without its thresholds. Order, times and shapes carry over to the next singer, thresholds and EQ centres don't.",
   "Give all lead tracks (verse, chorus, ad-libs) their own light repairs and send them to one lead group with the shared compressor, lifts and sends.",
-  "A singer near the microphone gains lows, by 6 dB and more at a few centimetres. That is why the same words change from thin to boomy.",
-  "Myth: a special microphone or preamp makes the finished sound. Distance, room and performance come first, then level and EQ. The colour of the hardware is a last tenth.",
+  "A singer close to a directional microphone gains lows, by 6 dB and more at a few centimetres (proximity effect). That is why the same words change from thin to boomy.",
+  "Myth: a special microphone or preamp makes the finished sound. Performance, distance and room come first, then level and EQ, and the colour of the hardware last.",
   "Myth: more stages sound more professional. Commercial voices have been through many hands, but each stage moves by 1 to 3 dB.",
   "If two tools fight, such as a presence lift and a dynamic cut at the same place, remove both and listen.",
   "Order for a program: render each stage at matched loudness (within 0.5 LU), log its reduction in dB, and drop stages whose effect stays under 0.5 dB on every band.",

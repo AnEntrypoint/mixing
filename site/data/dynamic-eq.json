@@ -11,7 +11,7 @@
   "Make the band dynamic at that place. Static gain 0, range -4 dB (the most it may cut), Q 2 to 3.",
   "Lower the threshold (the level at which it starts) until the band moves on the bad notes only. On the good ones the curve must stay flat. If both move it, the fault is not louder than the rest there: narrow the band or use another tool.",
   "Overdo it on purpose: range -12 dB. Hear what else gets pulled down, perhaps the hats or the consonants. If the band can be set to the middle or the sides only, choose the one in which the fault lies. Then go back to -4 to -2 dB.",
-  "Set the time. Attack 5 to 20 ms, release 80 to 200 ms. For short clicks and pick noise attack under 1 ms, release 30 to 60. If you hear the tone breathe, make the release longer. If the end of the note still rings, make it shorter in attack, not deeper.",
+  "Set the time. Attack 5 to 20 ms, release 80 to 200 ms. For short clicks and pick noise attack under 1 ms, release 30 to 60. If you hear the tone breathe, make the release longer. If the start of the bad note still stings, shorten the attack. If its end still rings, lengthen the release. Do this before you cut deeper.",
   "To make room, feed the band from another part (sidechain: a second signal steers it). On the pad put a band at 2 to 4 kHz, Q 1, range -4 to -2 dB, steered by the voice. On a synth group put a low shelf at 150 Hz steered by the kick or the bass.",
   "Put echo and reverb of the part behind the dynamic band, so that they do not repeat the harsh moment.",
   "Listen to what is taken away alone (often called delta). It should hold only the fault. Then bypass at equal loudness. Stop when one or two bands do the job."
@@ -573,7 +573,7 @@
    "range": "6 to 24 dB an octave",
    "below": "the lows still collide",
    "above": "the jump is heard as a sweep",
-   "moves": "top of the jump about 150 Hz, at most 300, our guess",
+   "moves": "let it jump to 150 to 300 Hz, on a pad up to 400. These corners are our guess",
    "basis": "once"
   },
   {
@@ -632,7 +632,7 @@
  "variants": [
   {
    "name": "Self-made",
-   "change": "An ordinary EQ band whose gain follows the level of the same range through an envelope follower (a tool that turns level into a control). You choose attack and release freely and fit them to the movement of the sound. Two narrow bands a little apart catch a tone that wanders."
+   "change": "An ordinary EQ band whose gain follows the level of the same range through an envelope follower (a tool that turns level into a control). You choose attack and release freely and fit them to the movement of the sound. Two narrow bands a little apart catch a tone that wanders. This also guards a sound with random movement, where nobody can ride the peaks by hand. Times fitted to the speed of a filter sweep beat a tool that hides its timing."
   },
   {
    "name": "Other way round",
@@ -640,7 +640,7 @@
   },
   {
    "name": "Steered by others",
-   "change": "The bass ducks a low shelf of the synths, the kick another band, the voice the presence of guitars. The group itself never dips. Best way to make room in dense music, see ducking and making-room-with-eq. You can also lift the sides of a pad while the lead rests."
+   "change": "The bass ducks a low shelf of the synths, the kick another band, the voice the presence of guitars. The group itself never dips. Leave the fixed low cuts off its single layers then, since the shared band does that work. A high shelf steered by its own level can add a slight pump on top. Best way to make room in dense music, see ducking and making-room-with-eq. You can also lift the sides of a pad while the lead rests."
   },
   {
    "name": "Moving low cut",
@@ -648,7 +648,7 @@
   },
   {
    "name": "Resonance suppressor on a group",
-   "change": "On a group of several synths one of which sometimes gets thick at 200 to 500 Hz, limited to that range. A fixed cut would thin all of them."
+   "change": "On a group of several synths one of which sometimes gets thick at 200 to 500 Hz, limited to that range. A fixed cut would thin all of them. The same tool held to the boxy area around 500 Hz, or 250 Hz to 1 kHz, can guard a whole group. If it works hard all the time, find the part that piles up there."
   },
   {
    "name": "As a divider of layers",

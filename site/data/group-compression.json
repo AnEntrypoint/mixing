@@ -6,12 +6,12 @@
  "choose": "When a group is balanced and still sounds like separate files: drum samples from different places, a stack of synths, a choir of doubles, kick and bass. Leave it out when the single sounds are uneven (treat those first), when the track already has little movement left, or when you cannot hear a gain at matched level. A loud hat or one wild tom is a matter for its own channel. For more body without touching the hits use parallel-compression, for the whole mix see mix-bus-chain.",
  "why": "Sounds that rise and fall together are heard as belonging together. A shared compressor gives them exactly that: when the kick pushes the gain down by 2 dB, hats, shakers and room dip with it and come back together. It also gives different hits a similar front and brings tails up a little. The same mechanism is the danger. The loudest member decides about all the others, and every stage takes some of the difference between loud and quiet that later stages, and the mastering, also want.",
  "steps": [
-  "Balance the group first and take care of single faults on their own channels. A compressor on a bad balance turns the wrong thing down. Keep the peaks of the group near -10 to -6 dBFS so that levels are comparable.",
-  "Put the compressor on the group, automatic make-up off, stereo link on, soft knee (6 dB) and ratio 2:1. Then exaggerate to find the times: threshold very low, ratio 10:1, until 10 dB or more are gone.",
+  "Balance the group first and take care of single faults on their own channels. A compressor on a bad balance reacts to the loudest member alone and turns the wrong thing down. Keep the peaks of the group near -10 to -6 dBFS so that levels are comparable.",
+  "Put the compressor on the group, automatic make-up off, stereo link on, soft knee (6 dB) and ratio 2:1. Then exaggerate to find the times: threshold very low, ratio 10:1, until 10 dB or more are gone. Raise the output by hand (make-up) by about as much, so that you can hear what happens. Automatic make-up would make each lower threshold louder and so seem better.",
   "Set attack first. Begin at 30 ms and go shorter until the hits sit together but still have a front, mostly 10 to 30 ms.",
   "Set release so that the group breathes with the pattern and is back before the next main hit, mostly 80 to 200 ms, or automatic. On dense percussion, where the needle never gets to zero, go by the groove and not by the needle.",
   "Halve the make-up before you go on, so that nothing gets too loud. Then bring ratio down to 1.5:1 to 2:1 (4:1 for drums that should be firm) and raise the threshold until 1 to 3 dB are taken on the loudest hits.",
-  "If the kick drags the rest down, high-pass the detector at 80 to 150 Hz, or at about 200 Hz on a drum group (detector-filters).",
+  "If the kick drags the rest down, high-pass the detector (the copy of the signal that the compressor listens to) at 80 to 150 Hz, or at about 200 Hz on a drum group (detector-filters).",
   "Match the level within 0.5 dB and switch on and off while the whole mix plays. With: the hits stand closer together. Without: looser. If you cannot tell, take it off.",
   "Listen for the two signs of too much: the snare gets flat, and the hats no longer ring out. Then go halfway back.",
   "Set the group's fader again. If the group feeds a mix bus compressor as well, check the sum of both: 4 dB or more on the same hit is usually heard."
@@ -501,7 +501,7 @@
    "below": "flutter, cymbals jump up",
    "above": "turned down all the time, weak second hits",
    "moves": "shorter at high tempo",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Pump as an effect",
@@ -574,7 +574,7 @@
   {
    "hear": "group ducks on each kick",
    "cause": "lows drive the detector",
-   "fix": "detector high-pass, or give the kick its own path"
+   "fix": "detector high-pass. If the kick is also the loudest part above 100 Hz this changes little: then give the kick its own path or take less reduction"
   },
   {
    "hear": "snare is flat",
@@ -622,7 +622,11 @@
   },
   {
    "name": "Colour as the reason",
-   "change": "Drive the group into a valve, transformer or transistor type for its tone, with 0 to 1 dB of reduction. Copy it with extreme settings to hear what it adds, then go back (compressor-types)."
+   "change": "Drive the group into a valve, transformer or transistor type for its tone, with 0 to 1 dB of reduction. Copy it with extreme settings to hear what it adds, then go back. So ask first what the job is: colour, control or glue. For glue take a bus type (compressor-types)."
+  },
+  {
+   "name": "Only the lows steer",
+   "change": "The reverse of the usual low cut: the detector gets a band-pass on the range of kick and bass fundamentals, about 40 to 120 Hz. Everything else dips by a hair whenever the low end is strong, which gives the lows room and roundness without a visible sidechain. Keep it at 0.5 to 1 dB, attack 10 to 30 ms, release about 100 ms: more, and the whole group pumps."
   },
   {
    "name": "Kick as an outside key",

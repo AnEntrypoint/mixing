@@ -7,12 +7,12 @@
  "why": "A peak at the seat is direct sound and reflection adding up. Turning that frequency down at the speaker lowers the sum, so it works. A hole is direct sound and reflection cancelling. Turn it up and the reflection comes up by the same amount: the hole stays, the amplifier works harder. An EQ also leaves the ratio of direct sound to reflections as it was, so the blur of a bare room remains. Without correction you learn to mix around the faults, and those habits end up in every track.",
  "steps": [
   "Place first: speakers and head in an equal triangle, tweeters at ear height, same distance to both side walls. Treat the first reflection points and at least two corners with deep absorbers.",
-  "Take a measuring microphone with its own calibration file. An unknown microphone can bend the result by several dB. Point it as its manual says, at ear height. Turn off fans, close the door.",
+  "Take a measuring microphone with its own calibration file. Most need 48 V phantom power, a switch on the interface. An unknown microphone can bend the result by several dB. Point it as its manual says, at ear height. Turn off fans, close the door.",
   "Measure left and right separately with a slow sweep from 20 Hz to 20 kHz, at normal working loudness. Save the curves. Look at them with 1/6 octave smoothing, and at a decay plot for the lows if your program has one.",
   "Measure more than one place. One reading shows one point, and the lows change within a hand's width. Take 9 to 30 points (about 30 is what one correction program asks for) in a space the size of your head movements, about 60 cm wide, and use the average.",
   "Read it. Peaks that stand in most points: correct. Narrow deep dips: leave. Left and right that part by more than 2 dB below 300 Hz: look for the cause in placement and treatment first, then correct each side by itself.",
   "Set a target: flat from about 150 Hz to 2 kHz, 2 to 4 dB up below 80 Hz, and 1 to 3 dB down by 15 kHz. A target ruler-flat at the seat sounds thin and sharp in most rooms.",
-  "Correct mainly below 300 Hz. Cut peaks with a bell of the same width and height, up to about 10 dB. Boost only wide shallow sags, 3 dB or less. Above 300 Hz use only broad, gentle moves of 1 to 3 dB.",
+  "Correct mainly below 300 Hz. Cut peaks with a bell (a filter that lowers one range around its centre) of the same width and height, up to about 10 dB. Boost only wide shallow sags, 3 dB or less. Above 300 Hz use only broad, gentle moves of 1 to 3 dB.",
   "Put the correction on the listening path: a channel behind the master that goes straight to the outputs. Then no render can contain it, and the meters on the master read the truth. Order there: meters, a feed for streams if you have one, correction, safety limiter last. An automatic warning at export is no substitute.",
   "Match the loudness of corrected and plain sound before you compare. The program turns everything down by its largest boost, 6.5 dB in one case, so the corrected sound is softer and seems worse at first.",
   "Measure again with the correction on. Then listen for some days to finished tracks before you make decisions on a mix. Your ear is still used to the old balance."
@@ -177,7 +177,7 @@
     },
     {
      "name": "Safety limiter",
-     "set": "-3 dBFS, for accidents",
+     "set": "-3 dBFS peak, for accidents",
      "why": "guards tweeters and ears"
     },
     {
@@ -393,7 +393,7 @@
   "Treatment is not sound insulation. If you record little, you need no quiet from the outside world, only a room that behaves inside.",
   "Use a measuring program that shows how long each band rings. The before-and-after picture of a correction program shows only level, and it is partly a calculation.",
   "A linear phase mode can make bass and stereo detail clearer. Compare it at equal loudness in your room, then keep one mode. It costs delay.",
-  "Correct streams and recordings of your screen separately: they should get the plain signal, not the corrected one.",
+  "Streams and screen recordings must get the plain signal. Take their feed before the correction, or from a second output without it.",
   "The correction changes the level on its path, so any meter behind it reads wrong. Put meters before it.",
   "A 2 dB difference between left and right harms more than a 2 dB bump in both, because it moves the whole picture. That is why the standard for listening rooms is stricter there.",
   "Measure again after you move furniture, speakers or the seat.",

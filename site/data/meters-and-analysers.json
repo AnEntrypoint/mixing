@@ -8,11 +8,11 @@
  "steps": [
   "Choose one set and keep it in every project: peak and true peak, loudness, spectrum, correlation by band, oscilloscope. Put it on the listening path or last on the master, and if you can on a screen of its own. Order there: analyser and meters first, then the correction, a limiter for safety last.",
   "Check the loudness meter once. A 997 Hz sine at -18 dBFS peak in both channels must read about -18 LUFS. The same sine in one channel only reads 3 lower.",
-  "Set the spectrum: tilt 4.5 dB per octave, block size 8192 or 16384 points, slow average, range about 60 to 80 dB. Now a balanced mix looks roughly level. Never change the tilt, or old pictures no longer compare.",
+  "Set the spectrum: tilt 4.5 dB per octave, block size (how many samples go into one picture) 8192 or 16384 points, slow average, range about 60 to 80 dB. Now a balanced mix looks roughly level. Never change the tilt, or old pictures no longer compare.",
   "Play a finished track of the style and store its averaged curve (reference-tracks). That is your scale. A curve without a comparison says little.",
   "Look at the lows: height of the kick's lowest peak against the bass's. In club music the lowest bass tone is the highest point of the curve. If something else stands above it, it covers the rest. Read it on the group of kick and bass, not on each channel: the pile or the hole is only in the sum.",
-  "Compare groups. Send drums, bass, synths and voice to four curves in four colours in one display. Where two stand high in the same third of an octave, listen for masking there.",
-  "Watch correlation in three bands. Lows near +1, middle and highs mostly between 0 and +1. A display of width over frequency shows the same at a glance: the lows a straight line in the middle wherever kick and bass play, more spread toward the top (low-end-in-mono). Look again while you equalize middle and sides: a range that lost much middle falls under 0 alone. Find the channel that takes the needle under 0 for long.",
+  "Compare groups. Send drums, bass, synths and voice to four curves in four colours in one display. Where two stand high in the same third of an octave, listen for masking there. It also shows whether leads that lie over kick and bass need more ducking.",
+  "Watch correlation in three bands. It says how alike left and right are: +1 is mono, 0 is unrelated, under 0 they cancel in mono. Lows near +1, middle and highs mostly between 0 and +1. A display of width over frequency shows the same at a glance: the lows a straight line in the middle wherever kick and bass play, more spread toward the top (low-end-in-mono). Look again while you equalize middle and sides: a range that lost much middle falls under 0 alone. Find the channel that takes the needle under 0 for long.",
   "Read short-term loudness in each section, note it, compare the sections (levels-across-sections). Read the peak meter on each group: whose peak makes the sum's peak?",
   "Put kick and bass on two oscilloscope lines over each other, one beat wide. Look for a clean start of the kick, a bass that ends before it, and a sum that isn't taller than the kick (kick-and-bass-phase). For the first look mute the upper layers of the bass. Don't low-pass it instead: the filter turns its phase and spoils the picture. A dent where the kick's tail meets the first note, in place of an even wave, means they disturb each other.",
   "When a display shows something odd, close your eyes and listen to that range. Decide, act, look again."
@@ -280,8 +280,8 @@
    "name": "0 VU set to",
    "sweet": "-18 dBFS",
    "range": "-20 to -14 dBFS",
-   "below": "needle rests at the bottom",
-   "above": "needle pinned",
+   "below": "needle pinned: normal parts already read far over 0",
+   "above": "needle rests at the bottom",
    "moves": "drums far under 0, steady parts near 0",
    "basis": "several"
   },

@@ -2,12 +2,12 @@
  "slug": "aliasing-and-oversampling",
  "title": "Aliasing and oversampling",
  "section": "basics",
- "summary": "Distortion makes overtones. Those above half the sample rate cannot be stored and come back as false tones that don't belong to the note. Oversampling lets a tool work at a multiple of the rate, so that they can be filtered off first.",
+ "summary": "Distortion makes harmonics (overtones, whole multiples of the note). Those above half the sample rate cannot be stored and come back as false tones that don't belong to the note. Oversampling lets a tool work at a multiple of the rate, so that they can be filtered off first.",
  "choose": "Switch oversampling on where a tool bends the wave: clippers, saturators, distortion, fast limiters and very fast compressors, above all on bright sounds. Leave it off for equalizers, reverbs, delays and slow compressors, which make next to no new overtones. If the sound is meant to be gritty and cheap, folded tones are part of it and nothing needs repair.",
  "why": "Any level-bending curve adds multiples of what goes in. At 48 kHz only frequencies up to 24 kHz exist. A multiple at 25 kHz is mirrored to 23, one at 35 to 13, one at 45 to 3. Real overtones move with the note, the mirrored ones move against it, so the ear hears them as dirt or as a whistle. At 4 times the rate there is room up to 96 kHz: most of the overtones land there and a filter removes them before the return to 48. What is still higher folds, but overtones get weaker the higher they are.",
  "steps": [
   "List the tools in the project that bend the wave: clipper, saturator, tape or tube model, distortion, bit and rate reducers, limiter, compressors with attack under about 1 ms. Everything else can wait.",
-  "Find out what each one does. Put it on an empty channel, feed a sine that glides from 1 to 15 kHz at -6 dBFS and drive the tool as in the mix. Watch an analyser: lines that fall while the tone rises are aliasing.",
+  "Find out what each one does. Put it on an empty channel, feed a sine that glides from 1 to 15 kHz at -6 dBFS and drive the tool as in the mix. Watch an analyser: lines that fall while the tone rises, or bounce up again from the bottom, are aliasing.",
   "Set the oversampling to 2 times and look again, then 4, then 8. Stop where the falling lines lie 60 dB or more under the tone. Hard clipping needs 8, a soft curve is clean at 2 to 4.",
   "Listen in the mix, not to the test tone. Solo a bright lead, hats or a sung \"s\" through the tool and switch between off and 4 times at the same level. Aliasing sounds like fine sand, a dull haze over the highs, or a second pitch moving the wrong way. If you hear no difference, leave it at 2.",
   "Spend the computing where it pays: high on the few tools on the mix bus and on bright groups, low or off on kick, sub and bass, whose strong overtones end below 20 kHz.",
@@ -20,7 +20,7 @@
    "kind": "time",
    "name": "Where overtones go at 48 kHz",
    "basis": "worked",
-   "text": "A tone glides from 1 to 15 kHz and is distorted. Its 3rd overtone rises with it up to 24 kHz, reached at a tone of 8 kHz, then runs back down. The 5th turns already at 4.8 kHz and reaches zero at 9.6. Every falling stretch is a false tone.",
+   "text": "A tone glides from 1 to 15 kHz and is distorted. Its 3rd harmonic rises with it up to 24 kHz, reached at a tone of 8 kHz, then runs back down. The 5th turns already at 4.8 kHz and reaches zero at 9.6, then bounces up again. Everything after the first turn is a false tone, falling or rising. The 3rd harmonic is the one at three times the tone.",
    "x": "tone, kHz",
    "y": "overtone lands at, kHz",
    "low": 0,
@@ -28,28 +28,15 @@
    "lines": [
     {
      "name": "The tone itself",
-     "points": [
-      [1, 1],
-      [15, 15]
-     ]
+     "points": [[1, 1], [15, 15]]
     },
     {
-     "name": "3rd overtone",
-     "points": [
-      [1, 3.0],
-      [8.0, 24.0],
-      [15, 3.0]
-     ]
+     "name": "3rd harmonic",
+     "points": [[1, 3.0], [8.0, 24.0], [15, 3.0]]
     },
     {
-     "name": "5th overtone",
-     "points": [
-      [1, 5.0],
-      [4.8, 24.0],
-      [9.6, 0.0],
-      [14.4, 24.0],
-      [15, 21.0]
-     ]
+     "name": "5th harmonic",
+     "points": [[1, 5.0], [4.8, 24.0], [9.6, 0.0], [14.4, 24.0], [15, 21.0]]
     }
    ]
   },
@@ -91,9 +78,9 @@
    "kind": "table",
    "name": "The same clipped 5 kHz tone at three rates",
    "basis": "worked",
-   "text": "A clipped wave has odd overtones. At 96 kHz those shown stay where they belong, which is why a high project rate also helps tools without oversampling.",
+   "text": "A wave clipped evenly on both sides has odd harmonics. At 96 kHz those shown stay where they belong, which is why a high project rate also helps tools without oversampling.",
    "head": [
-    "Overtone",
+    "Harmonic",
     "True place",
     "At 44.1 kHz",
     "At 48 kHz",
@@ -254,7 +241,7 @@
    "range": "a quarter of the rate to off",
    "below": "muffled",
    "above": "harsh tearing, wanted at times",
-   "moves": "move both controls together",
+   "moves": "move both controls together: 5 kHz for a rate of 10 kHz",
    "basis": "once"
   },
   {
@@ -277,7 +264,7 @@
   }
  ],
  "right": [
-  "The gliding test tone shows only lines that rise with it, down to 60 dB under the tone.",
+  "The gliding test tone shows only lines that rise with it and leave at the top, down to 60 dB under the tone.",
   "In solo a glide up on the bright lead has no second pitch running down.",
   "Switching oversampling off on a bright group makes it a little sandier at equal level. If it makes no difference, you may keep it off.",
   "The project plays without dropouts at your working setting, and the export at the high setting has the same balance as the working one."
@@ -302,6 +289,11 @@
    "hear": "hollow top when the driven copy joins the dry one",
    "cause": "the filters of the oversampling delay the copy or turn its phase",
    "fix": "use the tool's own mix knob, or send the dry sound through the same tool with no drive"
+  },
+  {
+   "hear": "a filter that is swept very fast gets mushy or moves in steps",
+   "cause": "the movement is calculated too coarsely. Above about 20 Hz it is a tone of its own and adds partials (single tones in the sound), which fold too",
+   "fix": "switch on oversampling in the filter or synthesizer, 2 to 4 times. Leave it off if you want the dirt"
   },
   {
    "hear": "peaks above the clipper's ceiling",
@@ -334,7 +326,7 @@
   },
   {
    "name": "Aliasing as a colour",
-   "change": "A rate reducer at 8 to 16 kHz for old samplers, video game sounds and torn leads. Close a low-pass together with the rate for the softer version, move the rate alone for the harsh one (lo-fi)."
+   "change": "A rate reducer (often sold as a bit crusher) holds each value longer. At a rate of 10 kHz everything above 5 kHz folds back. Take 8 to 16 kHz for old samplers, video game sounds and torn leads. Close a low-pass together with the rate for the softer version, move the rate alone for the harsh one (lo-fi)."
   }
  ],
  "notes": [

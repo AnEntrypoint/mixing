@@ -11,8 +11,8 @@
   "Kick: weight 80 to 100 Hz, 60 to 120 ms long, hard click at 2 to 5 kHz. Take out what it has under 50 to 60 Hz with a soft low cut. Peak -12 dBFS. It must be over before the snare, so that the sub stands alone again in between.",
   "Snare: as loud as the kick, give or take 1 dB, since it is the main event. Body near 200 Hz, crack at 2 to 5 kHz. Layers must punch at one pitch: retune a layer, don't bend it with EQ. Low cut 120 to 150 Hz, tips clipped by about 5 dB.",
   "Break or tops: low cut 100 to 150 Hz for a break under your own kick and snare, 250 Hz or more for hats and shakers. 7 to 10 dB under the kick. Line up its kick and snare with yours to under 1 ms, or cut those hits out of it. Ghost notes should be heard as motion, about 12 dB under.",
-  "Drum group: one bus compressor at 2:1 with the slowest attack it has (30 ms or more), release 80 to 120 ms, 2 to 3 dB at the snare. High-pass its detector (the path that only steers it) at about 190 Hz, or each kick makes the break pump. Then a clipper, 1 to 3 dB.",
-  "Duck the sub from the kick: 6 to 12 dB, back after 60 to 90 ms. If the kick lasts longer than that, key it with a short click in place of the kick. Duck the middle bass less: 2 to 4 dB on kick and snare, so that the snare keeps its body at 200 Hz.",
+  "Drum group: one bus compressor at 2:1 with the slowest attack it has (30 ms or more), release 80 to 120 ms, 2 to 3 dB at the snare. High-pass its detector (the path that only steers it) at about 190 Hz, or each kick makes the break pump. Then a clipper (it cuts off the tips of the wave), 1 to 3 dB.",
+  "Duck the sub (turn it down for a moment) from the kick: 6 to 12 dB, back after 60 to 90 ms. If the kick lasts longer than that, let a short click steer the duck in place of the kick. Duck the middle bass less: 2 to 4 dB on kick and snare, so that the snare keeps its body at 200 Hz.",
   "Middle bass: low cut 120 to 150 Hz so that it never carries sub, then movement and drive as in the chain below. It is the lead of the drop, 3 to 5 dB under the kick. When it holds a long note, dip it by 2 to 3 dB at 200 Hz and at 3 kHz for the snare.",
   "Space is small: snare room 0.4 to 0.8 s, hats up to 0.6 s, pads and voice 1.5 to 3 s with a duck of 4 to 6 dB from kick and snare. Low cut 300 Hz on all returns. Echo on voice and stabs at 345 or 517 ms sits calm behind the drums, at 172 it adds to the rush.",
   "Check the drop in this order: drums alone, drums with sub, then middle bass, then the rest. The snare must be as loud to the ear in the fourth step as in the first. Raise it all into the group clippers and stop when the snare turns to noise. Then mono, small speaker, low volume."
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance in the drop",
    "basis": "estimate",
-   "text": "Peak of each part alone after its own processing. In liquid kinds voice, piano and pad rise by 2 to 4 dB and the middle bass falls by as much. The order of the first four rows follows what is taught, the numbers are ours.",
+   "text": "Peak of each part alone after its own processing. In liquid kinds voice, piano and pad rise by 2 to 4 dB and the middle bass falls by as much. The order of the first four rows follows what is taught, the numbers are ours. dBFS counts down from full scale, LU are the dB of a loudness meter, a slow meter shows the average (RMS) and not the peak.",
    "unit": "dB peak, kick = 0",
    "rows": [
     {
@@ -135,29 +135,25 @@
      "name": "Break",
      "pan": 0,
      "width": 45,
-     "depth": 35,
-     "note": ""
+     "depth": 35
     },
     {
      "name": "Ride",
      "pan": 22,
      "width": 15,
-     "depth": 38,
-     "note": ""
+     "depth": 38
     },
     {
      "name": "Hats",
      "pan": -18,
      "width": 15,
-     "depth": 35,
-     "note": ""
+     "depth": 35
     },
     {
      "name": "Ghost snares",
      "pan": -12,
      "width": 10,
-     "depth": 40,
-     "note": ""
+     "depth": 40
     },
     {
      "name": "Percussion",
@@ -177,8 +173,7 @@
      "name": "Voice",
      "pan": 0,
      "width": 20,
-     "depth": 28,
-     "note": ""
+     "depth": 28
     },
     {
      "name": "Echoes",
@@ -192,7 +187,7 @@
      "pan": 0,
      "width": 100,
      "depth": 85,
-     "note": "low cut 250 Hz"
+     "note": "low cut 300 Hz"
     }
    ]
   },
@@ -229,7 +224,7 @@
     },
     {
      "name": "EQ",
-     "set": "-2 to -3 dB at 200 Hz and 3 kHz, high cut 8 to 10 kHz",
+     "set": "-3 to -2 dB at 200 Hz and 3 kHz, high cut 8 to 10 kHz",
      "why": "snare body, snare crack, hats"
     },
     {
@@ -317,7 +312,7 @@
     },
     {
      "name": "Pad, keys",
-     "from": 250,
+     "from": 300,
      "to": 8000,
      "core": [
       400,
@@ -650,8 +645,8 @@
   },
   {
    "name": "Compressor on the whole kit",
-   "sweet": "slowest attack, 2 to 3 dB",
-   "range": "1 to 5 dB",
+   "sweet": "slowest attack (30 ms or more), 2 to 3 dB",
+   "range": "attack from 10 ms, 1 to 5 dB",
    "below": "loose hits",
    "above": "snare goes flat, break swells",
    "basis": "once"
@@ -692,7 +687,7 @@
    "moves": "liquid and jungle -14 to -11"
   },
   {
-   "name": "Peak over loudness of the mix, before any limiter, drop",
+   "name": "Peak (dBFS) minus loudness (LUFS, 3 s) of the mix, no limiter, drop",
    "sweet": "9 to 12 dB",
    "range": "7 to 14 dB",
    "below": "flat, the snare is a burst of noise",
@@ -774,7 +769,7 @@
   },
   {
    "name": "Jungle",
-   "change": "The break is the lead: -2 to -4 dB against the kick, uncut down to 80 to 100 Hz, crushed copy 12 dB under. Sub long and round, few other parts, echo on the snare in fills (loops-and-breaks)."
+   "change": "The break is the lead: -4 to -2 dB against the kick, uncut down to 80 to 100 Hz, crushed copy 12 dB under. Sub long and round, few other parts, echo on the snare in fills (loops-and-breaks)."
   },
   {
    "name": "Half-time",
@@ -791,23 +786,13 @@
  ],
  "notes": [
   "In tapping tests fewer than 38 % of drum and bass excerpts gave one clear tempo: people feel it at 174 and at 87. So choose per part. What belongs to the drums is timed from 174, what belongs to the bass from 87.",
-  "The length of a room is limited by the snare. After 690 ms the next one comes, and a tail that has only fallen by 20 dB by then is heard as wash.",
+  "The length of a room is limited by the snare. After 690 ms the next one comes: a tail of 0.8 s has fallen by 52 dB by then, one of 2 s only by 21, and that is heard as wash.",
   "A bass that needs more bite doesn't always need level. Turning the phase of its harmonics gives it a front like a small kick while the pitch stays. When you hear ringing before you hear bass it is too much.",
   "With very fast hats, 86 ms apart, use release times of 30 to 60 ms, or the level never recovers.",
   "Advice and habit differ here by several dB. One engineer holds -10 LUFS short-term to be enough for any dance style and asks for mixes at -18 to -16 in the loudest parts. As an aim for the mix neither counts.",
   "Left for mastering: loudness, ceiling and small moves of tone. A snare that is lost in the bass, uneven bass pieces and lows at the sides belong here (preparing-for-mastering)."
  ],
  "refs": [
-  {
-   "name": "Tempo and genre, Learning Music, Ableton",
-   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Tempo in music, Native Instruments",
-   "url": "https://blog.native-instruments.com/tempo-in-music/",
-   "read": "31 Dec 2026"
-  },
   {
    "name": "A Crowdsourced Experiment for Tempo Estimation of Electronic Dance Music, Schreiber and Mueller, ISMIR 2018",
    "url": "https://ismir2018.ismir.net/doc/pdfs/220_Paper.pdf",

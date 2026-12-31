@@ -8,9 +8,9 @@
  "steps": [
   "Name the one that wins and the one that gives way. Turn the loser up until it is a little too loud: ducking makes room, it does not balance.",
   "Put a compressor on the part that gives way. Switch its detector to the outside input and feed it from the group that holds the winner, taken before that group's fader. Then swapping a kick sample or moving a fader never breaks it. If nothing moves, the send is probably taken after a fader that is down.",
-  "Peak detector, left and right linked, make-up off, ratio 4:1, hard knee. For a voice over a music bed use 2:1 and an average (RMS) detector.",
-  "Go too far on purpose: 12 dB or more of reduction. Now you hear whether it starts in time and comes back cleanly. A small click or lisp at the start means it comes late: use look-ahead of 2 to 5 ms or move the trigger earlier.",
-  "Set the release while it is too deep. For music in tempo, let it be back by the next eighth or sixteenth (table below). For a bed under speech 600 to 1000 ms, so that it does not jump up in each breath. Hold (time before the return begins) sets how long the gap is.",
+  "Peak detector, left and right linked, make-up off, ratio 4:1, hard knee (it starts to work at once at the threshold), attack 0.5 to 5 ms. For a voice over a music bed use 2:1, 15 to 20 ms and an average (RMS) detector.",
+  "Go too far on purpose: lower the threshold until the meter shows 12 dB or more of reduction. Now you hear whether it starts in time and comes back cleanly. A small click or lisp at the start means it comes late: use look-ahead of 2 to 5 ms or move the trigger earlier.",
+  "Set the release while it is too deep. For music in tempo, let it be back by the next eighth or sixteenth (table below). For a bed under speech 600 to 1000 ms, so that it does not jump up in each breath, under a sung lead 200 to 400 ms. Hold (time before the return begins) sets how long the gap is.",
   "Take the depth back with the threshold or the range: 1 to 3 dB for support that nobody should notice, 3 to 6 dB for a light bounce, 6 to 12 dB for a clear groove, more for a pump as an effect.",
   "Switch the ducker off and on at the same average level. The winner should get clearer, not louder. If the groove limps, change the release, not the depth.",
   "Copy the same ducker to the other sustained parts and change only the depth: much on reverb and pads, less on strings and keys, none on the snare and the main drums.",
@@ -546,7 +546,7 @@
    "range": "300 ms to 2 s",
    "below": "music jumps up in each breath",
    "above": "long hole after the last word",
-   "moves": "faster for a sung lead in a dense song",
+   "moves": "200 to 400 ms under a sung lead in a dense song",
    "basis": "several"
   },
   {
@@ -660,7 +660,7 @@
   },
   {
    "name": "Drawn curve fired by the drums",
-   "change": "A level follower on kick and snare starts a curve you have drawn. Timing from the drums, shape from you: works on broken beats. In a modular system a decay envelope turned upside down on the level does the same."
+   "change": "A level follower on kick and snare starts a curve you have drawn. Timing from the drums, shape from you: works on broken beats, and no trigger notes have to be written. Let only the drums start the curve, never the notes of the pad. In a modular system a decay envelope turned upside down on the level does the same."
   },
   {
    "name": "Short dummy key",
@@ -687,7 +687,8 @@
   "Knobs differ: on some duckers \"attack\" means how early the dip begins, not how slowly. Turn it to both ends and look.",
   "A high-pass on the key makes the detector follow the click and not the boom. It may move the click by a fraction of a ms, a transient shaper does not (detector-filters).",
   "Two levels work well together in dance music: a hard, exact shape on the bass, and a very soft kick-keyed dip on all background groups. The louder the final master, the more the soft one is heard as punch of the kick.",
-  "Order: ducker last on the channel, so that delay and reverb tails dip as well. Or duck the return once more (reverb-eq-and-ducking).",
+  "Order: ducker last on the channel, so that delay and reverb tails dip as well. Or duck the return once more (reverb-eq-and-ducking). A rumble made from the kick's own reverb is ducked by the dry kick: check that the meter moves with each kick and not with the rumble itself.",
+  "A plucked line can leave the kick free by its notes. A held one, such as a sliding second bass, runs across it and nearly always needs its own ducking. Save the finished ducker with its key and shape, so that every new part goes under the kick in seconds.",
   "Every moment of reduction is music taken away. If a mix has eight duckers, too many parts want the same place: see crowded-mix.",
   "The kept distance to speech comes from a listening test with television clips. Twelve finished documentaries measured 10 to 15 LU for music under commentary and 14 to 17 LU under dialogue. Anything within 3 LU of a listener's own choice was accepted.",
   "A follower with a slow attack on the wet amount of an effect keeps the hits dry and lets the effect bloom between them: ducking in one more form.",
@@ -707,11 +708,6 @@
   {
    "name": "Wwise HDR: Overview and Best Practices for Game Mixing, Audiokinetic",
    "url": "https://www.audiokinetic.com/en/blog/wwise-hdr-overview-and-best-practices-for-game-mixing",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Auditory masking, Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Auditory_masking",
    "read": "31 Dec 2026"
   }
  ],

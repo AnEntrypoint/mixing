@@ -8,13 +8,13 @@
  "steps": [
   "Set the level with the track playing. A running arpeggio starts about 9 dB under the kick on the peak meter; stabs on the off-beat 6 to 8 dB under it. Lower it until you hear the pattern only when you listen for it, then go up 1 to 2 dB.",
   "Low cut at 250 Hz, 12 dB an octave, in front of echo and reverb. High, bright patterns can go to 400 Hz or more. Chord stabs in house and dub keep warmth from 100 to 150 Hz. Look at the analyser: many plucks have a thump at 100 to 200 Hz that you don't notice alone.",
-  "Even out the notes. Loop the softest place that still sounds good, set the compressor so that it does not touch it, then widen the loop and stop as soon as you hear distortion. 3:1, attack 10 to 20 ms, release 30 to 60 ms for fast patterns. With random or resonant patches add a limiter for the one note that jumps out, and put it in front of the echo.",
+  "Even out the notes. Compressor at 3:1, attack 10 to 20 ms, release 30 to 60 ms for fast patterns. Loop the softest notes and raise the threshold until the gain reduction meter rests there. On the loud notes it should then show 2 to 4 dB. If the sound turns gritty, lengthen the release. With random or resonant patches add a limiter for the one note that jumps out, and put it in front of the echo.",
   "Shape front and body. Pluck is buried: more attack (transient-shaping) or a compressor with a slow attack of 20 to 50 ms, 4 to 8 dB, short release. The front passes, the body right behind it is carved out, the tail returns. Overdo it to see the shape, then take back half.",
   "Move it off the grid by a hair. Kick, hat and stab that start on the same sample hide each other. Let the stab start 3 to 10 ms late with a fade-in of 1 to 3 ms. It pokes out without a level rise. If you hear it as late, it is too much.",
-  "Add the echo: ping-pong, dotted eighth on both sides, so that the repeats fall between running eighths. In running sixteenths they land on the note three steps later and act as a second voice (delay-times). Own low cut 300 to 500 Hz, mix 15 to 30 %, feedback 20 to 40 %. Raise until you hear it as echo, then lower.",
+  "Add the echo: ping-pong, dotted eighth on both sides, so that the repeats fall between running eighths. In running sixteenths they land on the note three steps later and act as a second voice (delay-times). Own low cut 300 to 500 Hz, mix 15 to 30 %, feedback 20 to 40 %. Raise until you hear it as echo, then lower. If the pattern is too busy with its echo, take away every second note or chord change before you turn the echo down: the repeats fill the gaps.",
   "Room last and small. Low-cut the send at 250 to 400 Hz, then a short bright room or plate (0.5 to 1.2 s) or, in a thin arrangement, a hall. Turn it up until the notes run together, then down by 6 dB.",
   "Place it: dry sound at one side 30 to 60 %, or in the middle with echoes left and right. Give it a partner of the same weight opposite.",
-  "Listen in the fullest and in the thinnest section. When parts join, take the wet level down by 2 to 4 dB; when they leave, bring it back."
+  "Listen in the fullest and in the thinnest section. When parts join, take the wet level down by 2 to 4 dB; when they leave, bring it back. If the kick loses its front under a full pattern, duck the pattern by 1 to 3 dB on each kick (ducking)."
  ],
  "charts": [
   {
@@ -354,8 +354,8 @@
   },
   {
    "name": "Reverb on short notes",
-   "sweet": "0.5 to 1.2 s, 12 to 18 dB under the dry",
-   "range": "0.2 to 4 s, 0 to 25 dB under",
+   "sweet": "0.5 to 1.2 s, -18 to -12 dB against the dry",
+   "range": "0.2 to 4 s, -25 to 0 dB",
    "below": "glued to the speaker",
    "above": "notes melt into a chord",
    "moves": "long halls only when little else plays",

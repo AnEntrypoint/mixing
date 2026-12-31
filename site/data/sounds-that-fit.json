@@ -10,7 +10,7 @@
   "Mark every octave in which more than two parts play at once. Four or five good sounds around the same low C is the most common cause of mud.",
   "Move one part an octave up and one an octave down, and spread the pads. Listen with everything on. The right octave is the one where the part is heard without raising it. Two octaves up may be detached, one up may sit just above the pad.",
   "Fill from the bottom up: kick and bass, one sound for the middle, pads, lead, and leave the very top to hats and shakers. Take a new sound only when it fills a hole in frequency, in the stereo picture or in time.",
-  "Vary the tone too. If two parts must share an octave, make one round and one bright, one short and one long, one clean and one lightly driven. A soft-stringed guitar over an arpeggio on the same guitar gets lost, a lightly driven electric one is heard. Another character separates too: one plainly digital sound among acoustic drums and flutes makes both clearer.",
+  "Vary the tone too. If two parts must share an octave, make one round and one bright, one short and one long, one clean and one lightly driven. A nylon-string guitar over an arpeggio on the same guitar gets lost, a lightly driven electric one is heard. Another character separates too: one plainly digital sound among acoustic drums and flutes makes both clearer.",
   "Vary the time. Build each pattern into the gaps of the others. Three plain tones that answer each other sound like one lively phrase and need no EQ.",
   "Choose raw samples: short, dry, without baked-in room, compression or distortion. Room can be added, not removed. With a preset take its effects off first, fit filter and envelope to the song, then add only the space it needs. Test basses and leads in the key and octave of the song and over the kick, never on one middle C.",
   "Mute test: take each part away for 8 bars. If you don't miss it, leave it out. If the arrangement is still too thin, change the movement of what is there before adding a layer. A look at the analyser helps: if kick, bass, snare and two sounds already fill it, a further layer only smears.",
@@ -19,7 +19,7 @@
  "charts": [
   {
    "kind": "bands",
-   "name": "Crowded: five parts around one note",
+   "name": "Crowded: kick and five parts around one note",
    "basis": "estimate",
    "text": "All written near C2 and C3 (65 and 131 Hz). The bright bars, where each has its weight, lie on top of each other.",
    "rows": [
@@ -401,7 +401,7 @@
   "Fifty copies of one pattern with other patches are not layers. Keep one, or give each its own rhythm that answers the others.",
   "Key of a found loop: hold a plain saw over it and go through all twelve notes. Wrong ones rub, one sits at once, a fairly good one is mostly the fifth. Put a new part on that root first.",
   "Kick samples: start from a plain one without noise and top layers. It takes any shape, a finished one keeps its own.",
-  "A saw through filters and drive carries a melody evenly over its range. Metallic FM sounds are good at certain pitches only, so a melody on them jumps in tone and level.",
+  "A saw through filters and drive carries a melody evenly over its range. Metallic FM sounds (made by frequency modulation) are good at certain pitches only, so a melody on them jumps in tone and level.",
   "Good hat samples: snappy and clean, like white noise. Poor ones ring or rattle. A good snare is short and almost plain. Hiss can be cut later, ringing hardly.",
   "Do the complex work inside the patch and leave polish outside: one good EQ, one compressor, some saturation, echo, reverb. A sound that is already dense needs no further movement.",
   "When a device solves one thing it changes others. Before you add it, ask which tone should be louder or softer, and change that in the source.",

@@ -13,7 +13,7 @@
   "Low-cut the parts that have no job there (high-pass-filters). Also the returns: reverb and delay from 200 to 300 Hz.",
   "On each remaining helper set a bell at 300 Hz, Q 1, -3 dB, with the full mix running. Move the centre between 180 and 600 Hz and stay where bass and voice step forward. Boxy sounds usually end near 400 to 500 Hz, muddy ones near 250.",
   "On a drum or a voice do not cut on the thick spot itself but right beside it. The punch or the chest stays, the crowd around it goes. If a dull puff lies just below the body of a snare, take that out with Q 2, then low-cut under it.",
-  "Look behind saturation and compression: both raise this range. Put a wide -1 to -3 dB at 200 to 300 Hz behind the drive, then match its level.",
+  "Look behind saturation, compression, multiband tools and phase-smearing effects: all of them can fill this range. Put a wide -1 to -3 dB at 200 to 300 Hz behind the drive, then match its level.",
   "Listen to the sum. If still too full, take 1 to 2 dB off a whole group at 250 to 400 Hz, Q 0.8. Leave 1 kHz alone, or lift it by 1 dB, so that the middle does not get hollow.",
   "Test on a small speaker and quietly. The mix must be clearer than before and still have a body. If voice or guitars have shrunk, give one of them its range back."
  ],
@@ -243,16 +243,16 @@
    "range": "180 to 600 Hz",
    "below": "chest and warmth go",
    "above": "the voice turns nasal or loses its vowels",
-   "moves": "moves with singer and note. Some engineers cut near 500 Hz by habit",
+   "moves": "moves with singer and note. The second place to look is near 500 Hz",
    "basis": "several"
   },
   {
    "name": "Dip of a finished dance mix just above the bass",
-   "sweet": "200 to 300 Hz, shallow",
-   "range": "0 to 4 dB under the straight line",
+   "sweet": "1 to 3 dB under the straight line at 200 to 300 Hz, shallow",
+   "range": "0 to 4 dB",
    "below": "fundamentals of kick and bass are covered",
    "above": "hollow",
-   "moves": "trance and most club music. Warm styles have none. It comes from sorted parts, not from an equalizer on the sum",
+   "moves": "trance and most club music. Warm styles have none. The place is taught, the depth is ours. It comes from sorted parts, not from an equalizer on the sum",
    "basis": "several"
   },
   {
@@ -270,15 +270,15 @@
    "range": "0 to 6 dB",
    "below": "fine, if the bass is clear",
    "above": "another bass. Change the patch or the pickup",
-   "moves": "6 dB at 240 Hz was judged too much by one engineer",
+   "moves": "6 dB at 240 Hz is already too much for most basses",
    "basis": "estimate"
   },
   {
    "name": "Behind a saturator on bass",
    "sweet": "-3 to -1 dB near 200 Hz",
    "range": "-6 to 0 dB",
-   "below": "low middle piles up",
-   "above": "the drive is no longer worth it",
+   "below": "hollow bass, the drive is no longer worth it",
+   "above": "low middle piles up",
    "moves": "more with more drive",
    "basis": "estimate"
   },
@@ -347,7 +347,7 @@
   },
   {
    "name": "Moving cut",
-   "change": "A band that acts only when the range gets too full. Wins on voices, acoustic guitar, groups of changing parts."
+   "change": "A band that acts only when the range gets too full. Wins on voices, acoustic guitar, groups of changing parts. On a group or the mix a resonance suppressor (it finds narrow peaks by itself and lowers them) can be held to one area, 250 Hz to 1 kHz or only around 500 Hz, for 1 to 2 dB on average, with all else untouched. If it works hard all the time, find the parts that pile up there and cut them."
   },
   {
    "name": "Middle channel only",
@@ -367,7 +367,7 @@
   "Myth: \"cut 300 Hz on everything\". Then nothing has a body and the mix disappears on small speakers. A rule for some parts, not for all.",
   "Myth: a dip seen in finished tracks belongs on the mix bus. It is what sorted parts add up to.",
   "When a loud mix is pushed into a clipper or limiter, an overfull middle shows at once. Fixing it wins clean loudness, because it no longer uses up the headroom.",
-  "A dark low pad in the dip above the bass is a fine exception when it is meant, best where kick and bass pause.",
+  "A dark low pad in the dip above the bass is a fine exception when it is meant, best where kick and bass pause. Then make it a layer for this range only: cut its highs and its lows, let it be wide and mostly wet so that it stands behind, and do not let it play all the time.",
   "A wide lift of the low middle builds up unnoticed over hours. A reference at the start of each session shows it."
  ],
  "refs": [

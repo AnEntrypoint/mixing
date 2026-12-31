@@ -10,10 +10,10 @@
   "Play the fullest section and switch every 5 to 10 seconds. The size may shrink. The order may not change: what was loudest stays loudest, the lead stays in front, the bass stays as heavy.",
   "Go through all sections, intro and breaks too, once in stereo and once in mono. Write down each part that gets hollow, thin or vanishes.",
   "Take these parts one at a time, solo, stereo against mono. Down by 0 to 3 dB with the same tone: leave it. More than 3 dB, or another tone: it has copies working against each other.",
-  "Find the cause. Switch off its wideners, choruses, short delays and unison spread one by one while mono is on. The one whose removal brings the part back is the cause. If none is, flip the polarity of one side: if the part comes back, the recording or a cable is inverted.",
+  "Find the cause. Switch off its wideners, choruses, short delays and unison spread (detuned copies of a note placed left and right) one by one while mono is on. The one whose removal brings the part back is the cause. If none is, flip the polarity of one side (turn its wave upside down): if the part comes back, the recording or a cable is inverted.",
   "Repair in this order: less of the effect, a higher lower limit for it, another way to make the width (stereo-width has the table), a dry copy in the middle 6 to 10 dB under the wide sound, or the better one of the two sides on both.",
-  "Check the lows apart: low-pass the whole mix at 120 Hz and switch. Nothing at all may change (low-end-in-mono).",
-  "Read a correlation meter by band and by group, not only for the mix: a strong kick in the middle hides a pad that is out of phase.",
+  "Check the lows apart: low-pass the whole mix at 120 Hz and switch. Nothing at all may change where kick and bass play. Some width down there in an intro or break without them does no harm. If one section fails, look for a forgotten effect or pad with lows in stereo: low cut it or make its lows mono (low-end-in-mono).",
+  "Read a correlation meter (+1 both sides equal, 0 unrelated, -1 opposite) by band and by group, not only for the mix: a strong kick in the middle hides a pad that is out of phase.",
   "Listen for 3 minutes on one small speaker at low volume. If you can name the hook, the words, the beat and the bass line, stop."
  ],
  "charts": [
@@ -234,7 +234,7 @@
      "safe"
     ],
     [
-     "Odd partials left, even partials right",
+     "Odd partials (single tones of a sound) left, even ones right",
      "-3 dB",
      "the original wave",
      "safe"
@@ -373,7 +373,7 @@
    "basis": "worked"
   },
   {
-   "name": "Whole mix: loudness lost in mono",
+   "name": "Whole mix: loudness lost in mono, in loudness units (LU, 1 LU = 1 dB)",
    "sweet": "0.1 to 1 LU",
    "range": "0 to 2 LU",
    "below": "nearly mono already",
@@ -410,10 +410,10 @@
   },
   {
    "name": "Late copy in the same part",
-   "sweet": "10 dB or more under",
-   "range": "6 to 20 dB under",
-   "below": "holes of more than 6 dB",
-   "above": "no effect",
+   "sweet": "-15 to -10 dB against the first",
+   "range": "-20 to -6 dB",
+   "below": "no effect left",
+   "above": "holes of more than 6 dB",
    "moves": "",
    "basis": "worked"
   },
@@ -428,8 +428,8 @@
   },
   {
    "name": "Second reverb in the middle for mono",
-   "sweet": "6 to 10 dB under the wide one",
-   "range": "3 to 15 dB under",
+   "sweet": "-10 to -6 dB against the wide one",
+   "range": "-15 to -3 dB",
    "below": "no room left in mono",
    "above": "front of the mix gets wet",
    "moves": "",
@@ -481,11 +481,11 @@
   {
    "hear": "the space disappears",
    "cause": "all of the reverb is wide or side only",
-   "fix": "a little of a second reverb in the middle, pre-delay a few ms shorter"
+   "fix": "a little of a second reverb in the middle, with a slightly shorter pre-delay (the gap before the reverb starts) and a longer top"
   },
   {
    "hear": "the echoes get busy",
-   "cause": "a ping-pong becomes one delay at half the spacing",
+   "cause": "a ping-pong (echoes that change sides) becomes one delay at half the spacing",
    "fix": "longer time or less feedback"
   },
   {
@@ -515,6 +515,10 @@
   {
    "name": "Width from the source",
    "change": "Different partials, filters, wave positions or start phases for the two voices, at the same pitch. No late copy, so nothing to cancel. See stereo-width."
+  },
+  {
+   "name": "Motion at the edges only",
+   "change": "Split a part into middle and side, and put auto-pan, chorus or echo on the side alone. In mono only the motion goes, the part stays whole. See middle-and-sides."
   },
   {
    "name": "Mono in the club",

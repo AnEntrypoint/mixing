@@ -7,12 +7,12 @@
  "why": "Nearly every instrument has its body between 150 and 500 Hz, so what is pleasant warmth in one part adds up over ten parts. A loud low sound also hides what lies above it much more than what lies below, and this grows faster than the level: each extra dB of the low sound can lift the threshold above it by up to 2 dB. So a hump there covers the edges of all other parts, and taking a little away uncovers more than any lift of the top. The hump grows slowly while you work, and the ear takes it for normal.",
  "steps": [
   "Reference and headphones, one minute. Play a finished track of the same kind at the same loudness, switch every few seconds, first on speakers, then on headphones. Muddy only on speakers and for both tracks: it is the room, go to room-modes. Yours is thicker on both: go on. Rest your ears for five minutes first if you have worked for hours.",
-  "Mute every reverb and delay return, and the reverbs inside instruments, for two bars. If the veil lifts at once, the space is the cause. Low cut on the returns from 200 up to 300 or 400 Hz, decay a third shorter, sends 3 dB down. Then washed-out-mix. If hardly anything changes, unmute and go on.",
-  "Turn the bass down by 2 dB, then by 4. If voice and guitars get clearer in their low middle although you did not touch them, the bass covers them from below. Keep 1 to 2 dB of the cut, or shorten its notes, or dip it by 2 to 3 dB at 150 to 250 Hz.",
+  "Mute every reverb and delay return (the channels the effects come back on), and the reverbs inside instruments, for two bars. If hardly anything changes, unmute and go on. If the veil lifts at once, the space is the cause. Now find out which part of it: unmute, and put a low cut at 400 Hz on all returns. Clear again: it was their lows, settle between 200 and 400 Hz. Still grey: they are too loud or too long, so turn the sends (what each part feeds into them) down by 3 dB, make the decay a third shorter, and go on in washed-out-mix.",
+  "Turn the bass down by 2 dB, then by 4. If voice and guitars get clearer in their low middle although you did not touch them, the bass covers them from below. If they stay as they were, put the bass back, it is not the cause. Otherwise keep 1 to 2 dB of the cut, or shorten its notes, or dip it by 2 to 3 dB at 150 to 250 Hz.",
   "Put a temporary band-pass on the mix bus (the channel everything runs through), 150 to 500 Hz, 12 dB an octave. Listen at normal volume. One or two parts you can name: fine. A lump: mute one part after another. If one mute empties the lump, that part has the hump: bell at 300 Hz, Q 1 (Q is the narrowness, 1 is wide), -3 dB, move the centre between 180 and 600 Hz while the full mix plays. If each mute helps a little, it is the sum: next step. Take the band-pass off.",
   "Write down the lowest and the main note of each part that plays in the fullest bars. If three or more lie in the same octave, no equalizer will part them well. Move one up an octave, one down, or thin out its chord, and listen again. This is the most common cause and the cheapest cure.",
-  "Decide who may be warm: one or two parts in each section. Take the lows from all others: synths and leads from 200 to 300 Hz, guitars from 80 to 120 Hz (up to 250 in dense electronic music), pads from 150 to 250 Hz, each 12 to 24 dB an octave. Then -2 to -4 dB at 250 to 450 Hz on the helpers that are left. Set it with everything playing. A part that sounds poor alone and right in the mix is finished.",
-  "Switch off all saturators, amplifier models and compressors for a moment. If it clears up, they raised the low middle. Switch them on again and put a wide -1 to -3 dB at 200 to 300 Hz behind the drive. On a distorted bass or guitar also try less drive.",
+  "Decide who may be warm: one or two parts in each section. Take the lows from all others: synths and leads from 200 to 300 Hz, guitars from 80 to 120 Hz (up to 250 in dense electronic music), pads from 150 to 250 Hz, each 12 to 24 dB an octave. Then -4 to -2 dB at 250 to 450 Hz on the helpers that are left. Set it with everything playing. A part that sounds poor alone and right in the mix is finished.",
+  "Bypass all saturators and amplifier models for a moment, then all compressors, each time at matched loudness. The kind whose bypass clears the mix has raised the low middle. Switch it on again and put a wide -3 to -1 dB at 200 to 300 Hz behind the drive. On a distorted bass or guitar also try less drive.",
   "Play kick and bass alone. If the bass seems to lie on top of the kick, look at the summed wave: an irregular dent where the first bass note begins means that both work against each other. That is timing, not tone: kick-and-bass-phase.",
   "Bypass all your cuts together at matched loudness. Something like a curtain should come down. If nothing changes, undo them. Then listen on a small speaker: the mix must still have a body. If not, give one part its range back."
  ],
@@ -30,22 +30,28 @@
    ],
    "rows": [
     [
-     "Same track on headphones, and a reference",
-     "the mud is gone, or both tracks have it",
+     "Reference and yours on speakers, then on headphones",
+     "both muddy on speakers, neither on headphones",
      "the room",
      "measure and move, touch nothing in the mix (room-modes)"
     ],
     [
-     "All reverb and delay returns muted",
-     "the veil lifts at once",
+     "All returns muted, then back with a low cut at 400 Hz",
+     "clear both times",
      "lows and low middle in the tails",
-     "low cut 200 to 400 Hz on returns, sends -3 dB"
+     "keep the low cut, 200 to 400 Hz"
+    ],
+    [
+     "The same",
+     "clear only while they are muted",
+     "too much or too long a space",
+     "sends -3 dB, decay a third shorter (washed-out-mix)"
     ],
     [
      "Bass 2 to 4 dB lower",
      "voice and guitars get clear",
      "bass covers upward",
-     "-1 to -2 dB, or shorter notes"
+     "-2 to -1 dB, or shorter notes"
     ],
     [
      "Band-pass 150 to 500 Hz, mute part by part",
@@ -66,10 +72,10 @@
      "octave up or down, thinner chords"
     ],
     [
-     "Drive and compression bypassed",
+     "Drive bypassed, then compression, loudness matched",
      "it clears up",
      "harmonics and make-up raised the low middle",
-     "wide -1 to -3 dB at 200 to 300 Hz behind them"
+     "wide -3 to -1 dB at 200 to 300 Hz behind them"
     ],
     [
      "Kick and bass alone, wave on a scope",
@@ -78,8 +84,8 @@
      "shorten, flip or shift (kick-and-bass-phase)"
     ],
     [
-     "Only the chorus or drop is played",
-     "mud there, clear elsewhere",
+     "Verse and chorus looped in turn",
+     "mud only in the chorus",
      "two or three layers that enter there",
      "thin those layers, leave the rest alone"
     ]
@@ -89,7 +95,7 @@
    "kind": "eq",
    "name": "The mix against a reference, before and after",
    "basis": "estimate",
-   "text": "Zero is a finished track of the same kind at equal loudness. The muddy mix stands 4 dB over it around 270 Hz and seems dull at the top though nothing is missing there. After low cuts and small dips on the helping parts the hump is under 1 dB. No filter on the sum did this.",
+   "text": "Zero is a finished track of the same kind at equal loudness. The muddy mix stands 4 dB over it around 270 Hz and reads 1.5 dB low at the top, only because the hump took part of the matched loudness. Nothing is missing there. After low cuts and small dips on the helping parts the hump is under 1 dB. No filter on the sum did this.",
    "curves": [
     {
      "name": "Muddy",
@@ -281,7 +287,7 @@
   {
    "hear": "muddy only when the voice sings low or a palm-muted guitar chugs",
    "cause": "a moving hump",
-   "fix": "a dynamic cut on that part, 3 to 6 dB with fast attack. For palm mutes the thump often lies near 130 Hz"
+   "fix": "a dynamic cut on that part (a band that acts only when it gets loud), 3 to 6 dB, attack under 5 ms, release 80 to 150 ms. For palm mutes the thump often lies near 130 Hz"
   },
   {
    "hear": "brighter, still not clear",
@@ -319,7 +325,7 @@
   },
   {
    "name": "Only the stereo file is left",
-   "change": "Bell at 250 to 350 Hz, Q 0.7, -1 to -2 dB, and stop there. It thins the voice as well. Better ask for the parts."
+   "change": "Bell at 250 to 350 Hz, Q 0.7, -2 to -1 dB, and stop there. It thins the voice as well. Better ask for the parts."
   }
  ],
  "notes": [

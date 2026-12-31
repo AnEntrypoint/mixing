@@ -10,12 +10,12 @@
   "Clean and line up. Mute everything between phrases. Cut the final s, t and k on all but one voice, take breaths out of most. Line starts up with the lead to within 10 to 30 ms, no closer: singing is never exact.",
   "Tune with a light hand. Speed of an automatic corrector in the slow half of its range, a different speed for each take, and takes of the same singer set 3 to 5 cents apart. Held chords must be purer than fast words.",
   "Low cut each group at 150 to 200 Hz, higher than on the lead, 12 dB an octave. Then play it with the lead: raise the corner until the lead gets clearer, stop when the chord turns thin.",
-  "Tone: a shelf of -2 to -4 dB from 10 kHz, a wide dip of 2 dB at 3 kHz. De-ess hard, 8 to 12 dB, or low-pass at 8 to 10 kHz. In solo this sounds dull. That is right.",
-  "Compress the bus so that no single voice sticks out: 2:1 to 3:1, attack 5 to 15 ms, release 100 to 250 ms, 2 to 5 dB. Single takes before that at up to 8:1 if they are wild.",
+  "Tone: a shelf (it lowers everything above its corner) of 2 to 4 dB less from 10 kHz, a wide dip of 2 dB at 3 kHz. De-ess hard, 8 to 12 dB, or low-pass at 8 to 10 kHz. In solo this sounds dull. That is right.",
+  "Compress the bus so that no single voice sticks out: 2:1 to 3:1, attack 5 to 15 ms, release 100 to 250 ms, threshold down until the loudest chord loses 2 to 5 dB. Single takes before that at up to 8:1 if they are wild.",
   "Pan in pairs. Two takes of the same part opposite each other, 50 to 100 % out, high parts further out than low ones. A single harmony voice: 20 to 40 % to one side, answered by something on the other.",
-  "Room: more than the lead and with less pre-delay (0 to 20 ms), wide, dry over wet about 8 to 12 dB. They step back and the lead stays.",
+  "Room: more than the lead and with less pre-delay (0 to 20 ms), wide, the return 8 to 12 dB under the dry voices. They step back and the lead stays.",
   "Level: bring the whole bus up from silence under the lead until the chord is felt, and stop. Together they mostly end 6 to 10 LU under the lead. Then mute the lead for a moment: the backing should sound like an accompaniment.",
-  "If they should be large in the gaps and small under words, let the lead duck them by about 3 dB, attack 10 to 20 ms, release 200 to 300 ms."
+  "If they should be large in the gaps and small under words, let the lead duck them (a compressor on their bus that listens to the lead) by about 3 dB, attack 10 to 20 ms, release 200 to 300 ms."
  ],
  "charts": [
   {
@@ -272,8 +272,8 @@
   },
   {
    "name": "Shelf above 10 kHz",
-   "sweet": "-2 to -4 dB",
-   "range": "-8 to 0 dB",
+   "sweet": "2 to 4 dB less",
+   "range": "0 to 8 dB less",
    "below": "breath and esses pull it forward",
    "above": "a blanket over it",
    "moves": "",
@@ -316,7 +316,7 @@
    "basis": "once"
   },
   {
-   "name": "Reverb send against your usual level",
+   "name": "Two rooms: send against your usual send level",
    "sweet": "near ambience -3 dB, far one -6 dB",
    "range": "-12 to 0 dB",
    "below": "stands beside the lead",
@@ -329,7 +329,7 @@
    "sweet": "50 to 100 % left and right",
    "range": "30 to 100 %",
    "below": "crowds the lead",
-   "above": "falls apart on headphones when only two takes sing",
+   "above": "nothing wrong in itself; on headphones two lone takes fall apart",
    "moves": "",
    "basis": "estimate"
   }
@@ -416,7 +416,7 @@
  "notes": [
   "Good ensembles are not exact. Between the players of string quartets a spread of 24 to 73 ms was measured on older recordings, and 24 to 28 ms in fast playing. In a listening test extra spread was noticed from about 8 ms (standard deviation) on average, with large differences between people. So tidy, but don't line up to zero.",
   "Tune the lead first, then the harmonies against it, not against the grid alone.",
-  "Try brightness and width before the fader. A stack that is 3 dB duller sounds further away at the same level.",
+  "Try brightness and width before the fader. A stack with 3 dB less top sounds further away at the same level.",
   "Low harmonies get in the way of the lead more than high ones. If one part must go, let it be the one just under the lead.",
   "In verses single harmonies on the last word of a line do more than a full stack.",
   "Stacks add up in the headroom and in the reverb: check the returns after they come in.",

@@ -3,14 +3,14 @@
  "title": "Ducking the bass under the kick",
  "section": "lowend",
  "summary": "The bass goes down while the kick sounds and comes back in time. It ends the fight for the same octave, frees peak room and, if you want, becomes part of the groove.",
- "choose": "When kick and bass share the same moment and neither can be shortened or moved: held bass, long kicks, 808 lines, rolling sixteenths, a bass guitar under a dense kit. Try the free cures first: shorter kick, shorter notes, a bass pattern that leaves the hit alone (kick-and-bass). In jazz, folk and orchestra leave it out. For the tool in general, keys, detectors and speech see ducking, for drawing the curve see drawn-volume-shapes.",
+ "choose": "When kick and bass share the same moment and neither can be shortened or moved: held bass, long kicks, 808 lines (long tuned drum-machine kicks as bass), rolling sixteenths, a bass guitar under a dense kit. Try the free cures first: shorter kick, shorter notes, a bass pattern that leaves the hit alone (kick-and-bass). In jazz, folk and orchestra leave it out. For the tool in general, keys, detectors and speech see ducking, for drawing the curve see drawn-volume-shapes.",
  "why": "A kick masks what lies near it in pitch, so for its first 50 to 100 ms the bass is hardly heard anyway but still adds to the peak. Taking it away costs nothing and frees 2 to 5 dB. There is a second reason, also when no note lies on the kick: a bass tail that has not reached zero pushes the start of the kick off its centre line, and the peak comes out higher than on the first bar. What the ear does notice is the return. If the bass is back within its own note, you hear a clean low end. If it is back on the off-beat, you hear a bounce. If it comes back later, you hear a pump.",
  "steps": [
   "Fix the kick first, length and tone. Each new kick needs a new duck.",
   "Choose what goes down: the whole bass if it has one layer, only the part under 120 Hz if it has layers or a clear middle. The second is less audible, since the mids carry the note on. Put all sub layers in one group and duck the group once.",
-  "Choose the tool. The same pattern all the time: a volume shape drawn in tempo, a quarter note long. A kick that pauses or plays broken rhythms: a compressor on the bass that listens to the kick, taken before the kick's fader. Make-up gain off.",
+  "Choose the tool. The same pattern all the time: a volume shape drawn in tempo, a quarter note long. It must follow the song's position, not restart with each bass note, and at its open end the bass must be at its normal level. Nearly square with tight corners keeps a straight groove clean, a long curve makes it round and pumping. A kick that pauses or plays broken rhythms: a compressor on the bass that listens to the kick (its key), taken before the kick's fader. Make-up gain off.",
   "Start too deep, to silence. For a drawn shape: silent from just before the kick to the start of the next note, edges of 5 to 10 ms on sub. For a compressor: 4:1 or more, attack as fast as it goes without a click, threshold low, release a sixth of the beat (78 ms at 128 BPM).",
-  "Set the time. Watch kick and bass together on an oscilloscope. First clean picture, then make the gap shorter step by step. Stop at the point where the sum begins to bend or its peak passes the kick's. Go back one step.",
+  "Set the time. Watch kick and bass together on an oscilloscope. First clean picture, then make the gap shorter step by step. Stop at the point where the sum begins to bend or its peak passes the kick's. Go back one step. Then judge by ear, not by the picture alone: too much ducking thins the bass, too little thins the kick.",
   "Set the depth by style with the table below: 2 to 3 dB for a played bass, up to 6 dB if nobody should notice, more for a pump. If the ducker is right in time but too much, turn down its mix instead of redrawing.",
   "Listen to the first note after the kick. In a rolling line of three notes it should be softer than the others but there. If it is gone, the roll turns into a gallop. Let it in earlier, or take only its sub away.",
   "Level again. Notes that fall between the kicks are not ducked and now stick out: turn them down by 1 to 3 dB, or lower their velocity.",
@@ -239,7 +239,7 @@
      "clean, line gallops, two notes left of three"
     ],
     [
-     "Take only its lowest partial away",
+     "Take only its lowest partial (the sub tone) away",
      "that of the kick",
      "clean and rolling, nobody misses the sub"
     ]
@@ -306,7 +306,7 @@
   {
    "name": "Depth on a sub that rolls in sixteenths",
    "sweet": "to silence",
-   "range": "-12 dB to silence",
+   "range": "12 dB down to silence",
    "below": "kick and first note add up",
    "above": "cannot be more",
    "moves": "",
@@ -341,7 +341,7 @@
   },
   {
    "name": "Attack of the compressor",
-   "sweet": "0.5 to 3 ms",
+   "sweet": "as fast as it goes without a click, 0.5 to 3 ms",
    "range": "0.1 to 10 ms",
    "below": "crackle at the start of the dip",
    "above": "the peak of both is through before it acts",
@@ -387,7 +387,7 @@
  ],
  "right": [
   "The pair peaks no more than 1 dB over the kick, on each beat.",
-  "Ducker off: the low end gets thicker and less clear at the same level. Ducker on: you hear the kick better and don't notice the bass move (hidden kind).",
+  "Ducker (the tool that turns the bass down) off: the low end gets thicker and less clear at the same level. Ducker on: you hear the kick better and don't notice the bass move (hidden kind).",
   "You can hum the bassline with every note in it.",
   "On the scope the wave is at zero when each kick starts.",
   "The return lands with the rhythm: you can clap on it (pumping kind).",
@@ -452,7 +452,7 @@
   },
   {
    "name": "By velocity",
-   "change": "Velocity of each note sets the level of the sub layer. The note after the kick is played softly and so has no sub. The pattern then does the ducking, without any processor. Check which way your velocity runs."
+   "change": "Velocity of each note sets the level of the sub layer. The note after the kick is played softly and so has no sub. The pattern then does the ducking, without any processor. With a wave table: one wave without the lowest partial, one with it, and velocity fades from the first to the second (a plain crossfade, since a spectral morph changes the shape). Check which way your velocity runs."
   },
   {
    "name": "One knob",
@@ -486,10 +486,13 @@
  "notes": [
   "When a deep duck that meets your level target breaks the groove, the tool is wrong. Change what the note contains or how long the kick is.",
   "If you bring in a new cure, such as a first note without sub, ease the old one. Otherwise you have both faults.",
+  "Order with a time shift: a shape locked to the song no longer meets the notes if you move the whole track with its track delay. Shift the bass before the shaper, or delay the kick until the join is right and then move the group of both earlier by the same amount. Look at the duck again after every shift (kick-and-bass-phase).",
   "For a bass that leads the track don't go to silence. A floor of 6 to 12 dB and a rounded return sound more natural.",
   "The duck also evens the pattern: the first note after a kick often has the sharpest pluck and sticks out, while the later notes should carry the weight.",
   "Don't shape the audible kick to make the ducker work better. Use a silent copy as the key.",
   "A lightly compressed mix bus adds its own 1 to 2 dB of ducking on every kick. Set this duck with the bus chain on.",
+  "Kick and bass need a channel each for this. One shared channel or one printed loop can't be ducked against itself.",
+  "Save the finished shape or compressor as a preset. Leads, effects and pads that lie over the kick get the same key at 2 to 4 dB in seconds (ducking).",
   "In dance music the reverb of a kick (rumble) counts as bass: duck it from the dry kick too, or it covers the next hit (techno).",
   "Also let the second instrument make room: a lower octave of pads or a warm drum can duck to the bass under about 300 Hz and fill its gaps.",
   "Keep a view with kick, bass and the shape side by side. A change at one is then followed by a look at the other."

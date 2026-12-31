@@ -634,7 +634,7 @@
   },
   {
    "name": "Take it out where it is made",
-   "change": "If you have the synth, take the partial out of the wave instead of filtering it. No ringing, no phase, and two notes stay twins. With a print you can only filter."
+   "change": "If you have the synth, take the partial out of the wave instead of filtering it. No ringing, no phase, and two notes stay twins. With a print you can only filter. For a layered bass pull down the lowest harmonics of the middle layer and let a second oscillator make the sub with its own level. An equalizer that follows the notes does something similar, but needs the notes sent to it and may add delay."
   },
   {
    "name": "Render and trim",
@@ -647,6 +647,10 @@
   {
    "name": "Undo a turn",
    "change": "After a multiband with splits at 88 Hz and 2.6 kHz an equalizer with free phase can hold two all-pass filters at the same points, turned in reverse. The wave gets its shape back, also with the compressor at work. It cost 743 ms in one case, so render it."
+  },
+  {
+   "name": "For listening only",
+   "change": "A linear phase band splitter behind the mix, in the monitor path only, with every band idle: solo one range and compare it with the same range of a finished track. Kick, bass and lead that sound balanced in full range can be wrong in one band. It must not be in the export."
   }
  ],
  "notes": [
@@ -657,7 +661,7 @@
   "Bells above 200 Hz do little harm in any mode. The trouble is steep and deep.",
   "Wide low cuts on every bass are not needed when the low end is synthetic: you chose what is in it. A recorded bass or a sample may have rumble that a display does not show well (high-pass-filters).",
   "Moving an equalizer while it plays sounds different in each mode. Some raw modes give a sweeping, flanging tone, good for growling basses, wrong for clean work.",
-  "On a whole mix or master, ordinary band splits turn many sounds at once, so linear phase splits are a sensible choice there. Check kick and snare fronts for the price.",
+  "An ordinary band split turns phase even when no band does anything, one turn for each split, so three idle three-band tools in a row turn it six times and soften every front. Bypass the whole tool when it has no work, use as few bands as you need, and do not stack them on kick or bass. On a whole mix, linear phase splits are a sensible choice instead. Their ringing is least noticed when only one range is turned down at a time. Check kick and snare fronts for the price.",
   "Impulse response filters and several formant tools work in linear phase too. The same tests apply."
  ],
  "refs": [
@@ -669,11 +673,6 @@
   {
    "name": "When to use a linear phase EQ, maker of equalizers",
    "url": "https://www.fabfilter.com/learn/equalization/linear-phase-eq/",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Minimum phase and linear phase EQ on transient signals, article of 7 February 2018",
-   "url": "https://www.audiomasterclass.com/blog/the-difference-between-minimum-phase-and-linear-phase-eq-on-transient-signals-such-as-snare-drum",
    "read": "31 Dec 2026"
   }
  ],

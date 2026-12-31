@@ -3,14 +3,14 @@
  "title": "Lining up kick and bass",
  "section": "lowend",
  "summary": "Where the tail of the kick meets a bass note, their slow waves add or cancel. Moving one of them by a few milliseconds, or turning its phase, decides whether the low end is firm or full of holes.",
- "choose": "When kick and bass sound at the same time for at least one wave (20 ms at 50 Hz) and their pitches are close: long kicks, sustained sub, 808 bass under a kick, a sub sample layered with a drum. Not when they alternate cleanly: if the kick has fallen by 25 to 30 dB before the bass begins, phase changes nothing. Then shorten or duck instead (kick-and-bass-ducking) and spare yourself this page. For two microphones on one drum and for the basics see phase-and-polarity.",
+ "choose": "When kick and bass sound at the same time for at least one wave (20 ms at 50 Hz) and their pitches are close: long kicks, sustained sub, 808 bass (a long tuned drum-machine kick) under a kick, a sub sample layered with a drum. Not when they alternate cleanly: if the kick has fallen by 25 to 30 dB before the bass begins, phase changes nothing. Then shorten or duck instead (kick-and-bass-ducking) and spare yourself this page. For two microphones on one drum and for the basics see phase-and-polarity.",
  "why": "A tone of 50 Hz takes 20 ms for one wave. If the bass starts 10 ms earlier or later against the kick's tail, help becomes harm. Only the lowest partial (the fundamental) of the bass meets the kick this way, so only that has to be lined up. The pitch of a kick falls, so its phase runs through all positions and comes to rest only in the tail. If kick and bass start in exactly the same way each time, their sum is the same on every beat, and one correction holds for the whole song. If either starts at random, no correction can hold.",
  "steps": [
   "Finish the sound first. Saturation, EQ, band splits, phase effects and new kick samples all move the wave. Lining up comes after them, and has to be checked again if you change one of them.",
-  "Make both repeat. In the bass: random start phase 0 %, one voice, phase restarted on each note, volume down to zero before the next note. An analogue or free-running source must be sampled first: take one good hit and use that each time.",
-  "Put an oscilloscope on the group of kick and bass, or lay one on each track in two colours. Window: a quarter note, in time with the song. Switch the ducking off for now. If the bass has upper layers, mute them and look at the sub alone. Don't use a low-pass to see the lows, since it turns the wave you want to measure.",
+  "Make both repeat. In the bass: random start phase 0 %, one voice, phase restarted on each note, volume down to zero before the next note. An analogue or free-running source must be sampled first: take one good hit and use that each time. A hardware synth driven by a computer clock starts a little early or late on every note: record it and move the notes to the grid, or use a steady master clock.",
+  "Put an oscilloscope on the group of kick and bass, or one on each track, laid over each other in two colours, with the sum beside them. Window: a quarter note, in time with the song. Switch the ducking off for now. If the bass has upper layers, mute them and look at the sub alone. Don't use a low-pass to see the lows, since it turns the wave you want to measure.",
   "Look at the join. Good: the last waves of the kick run on into the first wave of the bass as one line. Bad: a dent, a spike or two downward swings in a row. To see small remains, put 24 dB of gain before the scope and take 24 dB off behind it.",
-  "First try the free cures. Flip the polarity of the bass and keep the smoother join. Then shorten the bass notes until each reaches zero before the next note or kick, then the kick's tail. Often that is all.",
+  "First try the free cures. Flip the polarity of the bass (turn its wave upside down) and keep the smoother join. Then shorten the bass notes until each reaches zero before the next note or kick, then the kick's tail. Often that is all.",
   "Move the bass in small steps with a sample delay. The track delay of many programs is too coarse. For long notes in slow styles, slide each note by eye until both waves run together. Half a wave is the most you ever need (10 ms at 50 Hz), a quarter wave with the polarity switch. Mostly it has to go earlier: then delay the kick and everything else instead, or use a tool that reports its delay to the program.",
   "Stop where the sum looks even, not where it is highest. With a loud tail, exactly in step means a peak above the kick. About a quarter turn away the peak stays and nothing is lost (first chart).",
   "Unmute the upper layers and move them by the same amount if they belong to one sound. Switch the ducking on again: it can be milder now. If the volume shape is locked to the beat, put it behind the delay.",
@@ -514,7 +514,7 @@
     },
     {
      "name": "Lining up",
-     "set": "delay 0 to 5 ms or phase turn up to 90 degrees, polarity switch",
+     "set": "delay 0 to 4 ms or phase turn up to 90 degrees, polarity switch",
      "why": "one value for the whole song"
     },
     {
@@ -569,11 +569,11 @@
   },
   {
    "name": "Shift of the bass by delay",
-   "sweet": "0 to 3.5 ms",
+   "sweet": "0 to 4 ms, mostly earlier",
    "range": "up to 7 ms",
    "below": "no change under 0.5 ms (9 degrees at 50 Hz)",
    "above": "groove changes, the attack drags or rushes",
-   "moves": "lower notes need more",
+   "moves": "lower notes need more. Fits on rolling basses ended between 3.4 and 3.7 ms",
    "basis": "several"
   },
   {
@@ -636,6 +636,11 @@
    "fix": "phase fixed, one voice, or play a sample of the bass"
   },
   {
+   "hear": "the kick loses weight and then hangs on, a boomy sustain",
+   "cause": "tail and first bass note work against each other",
+   "fix": "line up the join and compare on and off at full range: with the right fit the kick is plainly tighter. If you can't hear it, trust the scope, since many headphones and rooms hide it"
+  },
+  {
    "hear": "muddy, the bass seems to lie on top of the kick",
    "cause": "dent at the join",
    "fix": "polarity, then delay, then a little rotation"
@@ -691,7 +696,7 @@
   },
   {
    "name": "Turn the sub oscillator only",
-   "change": "If the lowest partial has its own oscillator, turn that one until it continues the kick. The layers above keep their best attack. The ear does not mind that they stand differently."
+   "change": "If the lowest partial has its own oscillator and its own volume envelope, turn that one until it continues the kick, and shape the low punch there without a multiband tool. The layers above keep their best attack. The ear does not mind that they stand differently."
   },
   {
    "name": "Make it needless",
@@ -708,6 +713,9 @@
  ],
  "notes": [
   "Is a shift under 25 ms inaudible? As a separate echo, yes. As groove and tone, no: 3 to 5 ms already change the weight and the feel of a straight bassline. Take the smallest shift that fits.",
+  "Look before you treat. If the tail and the first note happen to stand opposed, they already thin each other, and an extra duck on the sub leaves a hole. Turn the note, or leave the duck off.",
+  "Myth: a bass whose partials are scattered by a phase disperser can't clash with the kick. The spectrum and the level of the fundamental stay the same, so it adds or cancels as before. Alignment concerns two sounds together, not the partials of one.",
+  "An ordinary EQ turns phase round its corner, which is why many use a linear-phase EQ on kick and bass and nowhere else. It keeps the fit, but steep low cuts then put a soft swell in front of the hit. With gentle bells of 1 to 3 dB either kind works. Check the join after every EQ move (linear-phase-eq).",
   "Fractions of a sample make no difference to a sub. At 50 Hz one sample is under half a degree.",
   "A resampled bass often starts a fraction of a millisecond off the grid. Check it before any EQ.",
   "Two basses on two channels get the same shift, or they fall apart.",

@@ -401,7 +401,7 @@
    "range": "40 to 130 ms",
    "below": "fuses with the direct sound and combs in mono",
    "above": "a plain echo",
-   "moves": "picked sounds separate earlier than strummed ones",
+   "moves": "picked sounds separate earlier than strummed ones. Soft pads and strings are widened with 12 to 20 ms instead, see haas-and-micro-delay",
    "basis": "once"
   },
   {
@@ -425,7 +425,7 @@
   {
    "hear": "the groove stumbles as soon as the delay is on",
    "cause": "time not in tempo, or the track has swing and the delay has none",
-   "fix": "check the tempo first, then set the time in ms to the swung step (see the notes below)"
+   "fix": "check the tempo first, then use an eighth or a quarter, which keep the swing (see the notes below)"
   },
   {
    "hear": "it is suddenly twice as fast as the note value says",
@@ -482,7 +482,15 @@
   },
   {
    "name": "Several taps written by hand",
-   "change": "Feedback at zero, taps at 3, 5, 7 and 10 sixteenths, each with its own level, side and filter. Syncopated, closer to an added rhythm than to an echo. A second delay of one beat after it loops the group."
+   "change": "Several delays side by side, each fully wet with feedback at zero, so each gives exactly one copy. Taps at 3, 6, 9 and 12 sixteenths are a plain repeat. Numbers that do not divide each other, such as 3, 5, 7 and 10, give a rhythm. Dry in the middle, taps left, right, left, centre, each with its own level and filter. A second delay of one beat behind the group loops it. One bongo hit or a chopped word becomes a part of its own."
+  },
+  {
+   "name": "Ghost notes",
+   "change": "On percussion a ping-pong delay with 10 to 20 % feedback and narrow filters (400 Hz to 4 kHz). Turn it up until you clearly hear what it plays, then back until only soft extra hits between the written ones are left. It adds movement and width without a reverb that fills the gaps. Louder than that the pattern blurs."
+  },
+  {
+   "name": "One repeat as a shift",
+   "change": "Fully wet with feedback at zero a delay only moves a sound in time. Behind a fully wet reverb on a kick, two sixteenths put the room exactly between two kicks. Switch the off-beat hat on and correct the last few ms by ear against it: a room needs time to swell, so a value exactly on the grid can feel late."
   },
   {
    "name": "Echo by cutting",
@@ -499,13 +507,13 @@
  ],
  "notes": [
   "A common belief says that a dotted eighth falls between running sixteenths. It does not: three sixteenths later there is another sixteenth. It falls between running eighths. On sixteenths it adds a second pitch to each note, which is why it sounds like harmony there.",
-  "A note value tells nothing about swing. At 125 beats a minute an eighth is 240 ms. With swing at 62 % the second sixteenth comes 149 ms after the first instead of 120. A dotted eighth from the downbeat should then be 389 ms, not 360.",
+  "A note value tells nothing about swing. At 125 beats a minute an eighth is 240 ms. With swing at 62 % the second sixteenth comes 149 ms after the first instead of 120. A dotted eighth from the downbeat should then be 389 ms, not 360. And only from the straight steps: a note that is itself swung would need 331 ms. So on a swung groove echoes of an even number of sixteenths (eighth, quarter) keep the swing, odd ones (sixteenth, dotted eighth) break it.",
   "In a listening test with six songs, delays locked to the tempo were clearly liked better than free ones. The eighth won for five songs (167 to 357 ms), the quarter for the slowest at 67 beats a minute. Free times are for slaps, doubling and rooms, which are too short to have a beat.",
   "Where an echo starts depends on the sound. In studies one click became two at about 5 ms, piano tones at 7 to 26 ms, speech at up to about 40 ms. So the same 25 ms thickens a voice and splits a hi-hat. More in haas-and-micro-delay.",
   "Tape echo time = distance between the heads divided by the tape speed. Two inches give 267 ms at 7.5 inches a second, 133 ms at 15, 67 ms at 30. That is where the classic slap times come from.",
   "Time against decay: an eighth at 145 beats a minute with 50 % feedback has died after about 1 s, with 80 % after 3.3 s.",
-  "Moving the delay time while sound is in it does one of two things. Re-pitching delays bend the repeats up and down like tape, good for psychedelic movement and dub. Fading delays cross to the new time without a bend, good when the change should pass unnoticed.",
-  "Below about 20 ms with feedback the time is a pitch: 1000 divided by the frequency in Hz. 9.1 ms rings at 110 Hz. That belongs to the sound design guide, but it explains why very short delays sound metallic.",
+  "Moving the delay time while sound is in it does one of two things. Re-pitching delays bend the repeats up and down like tape, good for psychedelic movement and dub. Fading delays cross to the new time without a bend, good when the change should pass unnoticed. With free, moving times take the feedback down first, below about 50 %, since it can run into a loud ring.",
+  "Below about 20 ms with feedback the time is a pitch: 1000 divided by the frequency in Hz. 9.1 ms rings at 110 Hz. On dry digital hits a little of it gives body and tone. Try it hit by hit, print the good ones, and keep the ring shorter than the gap.",
   "Several layers sharing one delay sound like one instrument. To spread them, give each its own time, for example 2, 3 and 6 sixteenths, only one or two of them as ping-pong.",
   "A few loud repeats (return high, feedback low) sound dense and clear up quickly. Many faint ones (return low, feedback high) make a cloud. Same loudness, very different room for the next part.",
   "Half-time and double-time styles: people feel drum and bass and dubstep at either speed. An echo counted from the slow pulse calms, one counted from the fast pulse adds rush."

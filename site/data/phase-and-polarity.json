@@ -183,10 +183,10 @@
   },
   {
    "name": "Level of a late copy that may stay",
-   "sweet": "10 to 15 dB under",
-   "range": "6 to 20 dB under",
-   "below": "colour and hollowness: +3.5 and -6 dB at 6 dB under",
-   "above": "nothing to hear any more",
+   "sweet": "-15 to -10 dB against the first",
+   "range": "-20 to -6 dB",
+   "below": "nothing to hear any more",
+   "above": "colour and hollowness: +3.5 and -6 dB of ripple at -6 dB",
    "moves": "can be higher when the tone differs a lot",
    "basis": "worked"
   },
@@ -323,7 +323,7 @@
  ],
  "notes": [
   "Polarity is not phase and neither is reversing. Polarity turns the whole wave upside down at once. A 180 degree turn at one frequency is only the same as that for a steady tone. Playing backwards mirrors time.",
-  "Splitting a sound yourself: use pairs of 24 dB per octave whose bands sit at -6 dB at the crossing (Linkwitz-Riley type), they add up flat. The Butterworth type sits at -3 dB there and gives a bump of 3 dB with 24 dB slopes. At 12 dB per octave one band has to be inverted.",
+  "Splitting a sound into bands yourself: use pairs of 24 dB per octave whose bands sit at -6 dB at the crossing (Linkwitz-Riley type), they add up flat. The Butterworth type sits at -3 dB there and gives a bump of 3 dB with 24 dB slopes. At 12 dB per octave one band has to be inverted.",
   "Turning phase on purpose is a sound design tool, like distortion. It spreads the harmonics so that they do not peak together: the same loudness with a lower peak, and a tighter, crisper bass. Most of what a band enhancer at default settings adds to a bass is this. A kick then clashes with one harmonic instead of many, but if that one is the fundamental, nothing is won. Aligning is a separate job afterwards.",
   "One idle split is hardly heard, five in a row are: highs come first, lows later. In the extreme it turns into a downward sweep.",
   "To avoid a split, build the bass from separate oscillators for fundamental, harmonics 2 to 3 and the rest. Each part has its own fader and nothing is turned. In a synth with drawable partials: copy one the fundamental, copy two the next five, copy three the rest. Lead the sub round the synth's filter as well, or the filter's movement turns it.",

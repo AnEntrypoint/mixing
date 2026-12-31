@@ -10,7 +10,7 @@
   "Feed it the dry part and solo the return. You should hear a short, slightly boxy double, not a room. Set size or length to 20 to 40 ms for a guitar, keys or a voice, 50 to 80 ms for drums.",
   "Set the first echo to 5 to 20 ms after the sound with the pre-delay. Earlier colours the tone, later sounds like a big, empty room.",
   "Cut the return under 150 to 200 Hz and take the top down from 8 to 10 kHz. Lower still for voices, since bright, tight reflections sharpen the esses.",
-  "Bring the return up from silence with the mix playing, until the part no longer seems pasted on. That is mostly 10 to 16 dB under the dry sound. At 6 dB under it the part has stepped back.",
+  "Bring the return up from silence with the mix playing, until the part no longer seems pasted on. That is mostly 10 to 16 dB under the dry sound. At 6 dB under it the part has stepped back. Read both on the same meter, short-term loudness in LUFS.",
   "Pull the dry sound down by as much as the part got louder, then switch the return on and off. The part should gain a place and body, not level.",
   "Fold to mono. If the tone turns hollow or nasal, change the first echo by a few ms or lower the return by 3 dB.",
   "Add a tail only now, if at all, and only as much as the gaps can hold (pre-delay-and-decay)."
@@ -421,11 +421,11 @@
   },
   {
    "name": "Early reflections under the dry sound, to place it",
-   "sweet": "10 to 16 dB",
-   "range": "6 to 24 dB",
+   "sweet": "-16 to -10 dB against the dry sound",
+   "range": "-24 to -6 dB",
    "below": "still pasted on",
    "above": "boxy, the part has moved back",
-   "moves": "6 to 10 dB when you want it back",
+   "moves": "-10 to -6 dB when you want it back",
    "basis": "estimate"
   },
   {
@@ -526,7 +526,7 @@
  "variants": [
   {
    "name": "Without a reverb unit",
-   "change": "A delay with several taps at uneven times, for instance 11, 17, 23, 31 and 41 ms, falling by 2 to 3 dB each, spread left and right, no feedback, 12 dB under the dry sound. Uneven spacing avoids one ringing tone."
+   "change": "A delay with several taps at uneven times, for instance 11, 17, 23, 31 and 41 ms, falling by 2 to 3 dB each, spread left and right, no feedback, 12 dB under the dry sound. Uneven spacing avoids one ringing tone. Let each tap move slightly (0.2 to 0.4 Hz, shallow) and the pattern gets denser, like diffusion."
   },
   {
    "name": "Micro taps",

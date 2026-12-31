@@ -10,8 +10,8 @@
   "Find who makes the peaks. Watch the peak meter and mute one group at a time. The group whose mute lowers the peak by more than 2 dB is the one to work on. It is mostly kick and snare, sometimes a single bass note.",
   "Look at the kick alone, zoomed in so that one hit fills the screen. Click and body should reach about the same height, at most 4 dB apart. If the click stands 10 dB higher, lower or shorten the click: the body is what carries.",
   "Measure kick, bass, and both together. If the pair peaks 2 dB or more above the kick alone, the first bass note adds to the tail of the kick. Shorten the tail, move the note, turn or duck it (kick-and-bass). Faders do not solve it.",
-  "Take the useless tips off single parts, not off the sum: a clipper on kick or snare, 2 to 4 dB off the highest hits, then raise the part by what you won. Listen at matched loudness: if you hear crackle or the front goes soft, take 1 dB less.",
-  "Look at the shape of long sounds. If a bass or voice reaches 3 dB further up than down, a limiter works on one side only. A gentle phase turn or removing an offset (a wave that does not sit around zero) evens it out.",
+  "Take the useless tips off single parts, not off the sum: a clipper that takes 1 to 3 dB off the kick and up to about 5 dB off snare and hats in club music (2 to 3 dB with real drums), then raise the part by what you won. Listen at matched loudness: if you hear crackle or the front goes soft, take 1 dB less.",
+  "Look at the shape of long sounds, the bass first: loop the note and watch it on an oscilloscope (it draws the wave over time). If it reaches 3 dB further up than down, a limiter catches that side first while the other still has room. Remove an offset (a wave that does not sit around zero) with a DC filter, or turn the phase gently with an all-pass filter (it shifts phase and leaves the tone level alone) until both sides are within 1 dB. Compare at equal loudness.",
   "Put a limiter that only shows overs on the output while you work, with its gain at zero. If it works more than 2 to 3 dB, or jumps at irregular moments, go back to step 2. A mix with tamed tips moves it steadily and can be driven further, even when it was the louder one to begin with.",
   "Check the average against the peaks again. Without a limiter a dense mix ends near 10 to 13 dB of crest factor, an open one near 13 to 16."
  ],
@@ -69,16 +69,12 @@
    "lines": [
     {
      "name": "Healthy: body as high as click",
-     "points": [
-      [0, -40], [0.5, -2], [3, -6], [8, -4], [15, -2], [60, -4], [100, -8], [150, -16], [200, -28], [250, -40]
-     ],
+     "points": [[0, -40], [0.5, -2], [3, -6], [8, -4], [15, -2], [60, -4], [100, -8], [150, -16], [200, -28], [250, -40]],
      "text": "body at -2 dBFS"
     },
     {
      "name": "Faulty: click on top",
-     "points": [
-      [0, -40], [0.5, -2], [3, -8], [8, -14], [15, -12], [60, -14], [100, -18], [150, -26], [200, -38], [250, -40]
-     ],
+     "points": [[0, -40], [0.5, -2], [3, -8], [8, -14], [15, -12], [60, -14], [100, -18], [150, -26], [200, -38], [250, -40]],
      "text": "body at -12 dBFS"
     }
    ]
@@ -107,7 +103,7 @@
    "kind": "table",
    "name": "Which meter for which question",
    "basis": "published",
-   "text": "No single figure describes a mix. Read at least one from the peak side and one from the average side.",
+   "text": "LU is the step of a loudness meter and equals 1 dB. No single figure describes a mix. Read at least one from the peak side and one from the average side.",
    "head": [
     "Reading",
     "Window",
@@ -172,7 +168,7 @@
   },
   {
    "name": "Kick and bass together against the kick alone",
-   "sweet": "no higher",
+   "sweet": "no higher, at most 1 dB",
    "range": "equal to 2 dB higher",
    "below": "not possible when both are heard, unless one ducks",
    "above": "a whole mix can lose 4 dB of headroom to one bass note",
@@ -190,11 +186,11 @@
   },
   {
    "name": "Tips off a single drum",
-   "sweet": "2 to 4 dB",
-   "range": "1 to 6 dB",
+   "sweet": "kick 1 to 3 dB, club snare and hats about 5 dB",
+   "range": "0 to 8 dB",
    "below": "nothing won",
    "above": "crackle, dull front, small sound",
-   "moves": "more on noisy snares, less on clean low kicks",
+   "moves": "5 dB on a kick only when a click stands 10 dB over its body. Real drums and open music 2 to 3 dB",
    "basis": "estimate"
   },
   {
@@ -341,16 +337,6 @@
   {
    "name": "Overload in signal conversion, 2003",
    "url": "https://cdn.mediavalet.com/aunsw/musictribe/2_NUqQYNUUWwJY6ZM2wn8w/RQNWR1o9v0S7uLbTbCNagg/Original/nielsen_lund_2003_overload.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Dynamic range and the loudness war, study of released records",
-   "url": "https://www.soundonsound.com/sound-advice/dynamic-range-loudness-war",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "VU meters: virtually useless or very useful?",
-   "url": "https://www.soundonsound.com/sound-advice/vu-meters-virtually-useless-or-very-useful",
    "read": "31 Dec 2026"
   }
  ],

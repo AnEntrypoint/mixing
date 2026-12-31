@@ -9,11 +9,11 @@
   "Prepare as a separate job: tidy, route, repair, level. See session-preparation. When you begin to mix, writing is over. New ideas go on a list, or you will do half of both.",
   "Listen to the rough mix and two references once, without touching anything. Write three lines: what the song is about, what must be in front, what is wrong. That list decides what you work on.",
   "Loop the fullest section. Balance with faders and panning only, anchor first (kick and bass, or the voice), then the next most important part. Give it 20 to 40 minutes. See static-mix. Most of the mix is made here. Inside a layered sound do the same first: level the layers against each other until it is nearly right, only then treat them.",
-  "Set the low end: timing, phase and level of kick and bass, ducking if the style wants it. Every later choice rests on it.",
-  "Correct with EQ: low cuts, ringing tones, too much low mid. Take the part that disturbs most first. For each sound go fault, room, taste: remove what is bad, remove what covers others, then shape. Leave wrong levels for a later pass, the cut often solves them. After each large cut listen round again, since it uncovers the next problem.",
+  "Set the low end: timing, phase and level of kick and bass, ducking (the bass turned down while the kick sounds) if the style wants it. Stop when both together peak hardly higher than the kick alone and every bass note is heard, see kick-and-bass. Every later choice rests on it.",
+  "Correct with EQ: low cuts just under the lowest note of each part, ringing tones, too much low mid. Cuts of 2 to 4 dB are normal, more than 6 dB says that the sound itself is wrong. Take the part that disturbs most first. For each sound go fault, room, taste: remove what is bad, remove what covers others, then shape. Leave wrong levels for a later pass, the cut often solves them. After each large cut listen round again, since it uncovers the next problem.",
   "Rest for 10 minutes. Then compare with the references at matched level and go back to the EQ once if needed.",
-  "Dynamics only where a part jumps, sinks or lacks shape. Then colour, if a sound still lacks body or edge. Match the level each time. A compressor changes how loud a part seems, so set its fader again afterwards.",
-  "Space and width: reverbs, echoes, panning refined, widening. Check mono after every widening move.",
+  "Dynamics (compressors, gates) only where a part jumps, sinks or lacks shape. Start at 3 to 6 dB of gain reduction on a single part and 1 to 3 dB on a group. Then colour, if a sound still lacks body or edge. Match the level each time. A compressor changes how loud a part seems, so set its fader again afterwards.",
+  "Space and width: reverbs, echoes, panning refined, widening. All reverb returns together end about 14 LU (1 LU is 1 dB on a loudness meter) under the whole mix, and nothing below about 120 Hz is widened. See reverb-sends and low-end-in-mono. Check mono after every widening move.",
   "Now the song: walk through all sections, from the fullest back to the thin ones. Thin sections need not match the full curve, a track can't start at full energy. Automate levels, sends and mutes. See level-automation and levels-across-sections.",
   "Last levels with only the groups in view, moves of 0.5 to 1 dB. Check quietly, in mono, on small speakers, on headphones. Sleep. The next day write down at most five points, do them, and export. See final-checks."
  ],
@@ -22,7 +22,7 @@
    "kind": "chain",
    "name": "One mix, stage by stage",
    "basis": "estimate",
-   "text": "The order with times for a song of about 50 tracks. The stages are taught, the times are ours. Don't reopen a finished stage, apart from EQ after the first comparison.",
+   "text": "The order with times for a song of about 50 tracks, about six hours in all, so better two days than one. The stages are taught, the times are ours. Don't reopen a finished stage, apart from EQ after the first comparison.",
    "blocks": [
     {
      "name": "1 Prepare",

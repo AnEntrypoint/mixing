@@ -8,14 +8,14 @@
  "steps": [
   "Write the ranks on one page. For example: 1 speech that carries the story and warnings for the player, 2 threats and hits, 3 the player's own actions, 4 music, 5 other characters and movement, 6 ambience. When two sounds meet, this list decides, not taste.",
   "Build the buses (channels that others feed): speech, effects (split in weapons, movement, world), ambience, music, interface, cutscenes, and returns for the rooms. All go into one master with a meter and a limiter. Players get a slider for each main bus, so none may contain what belongs to another.",
-  "Prepare the files. Same loudness inside one kind: all footsteps within 2 dB, all lines of speech within 1 to 2 LU (LU is a step of loudness, equal to 1 dB). Mono for all that has a place in the world, stereo for music and wide beds. No reverb and no echo printed in, because the engine puts the sound into different rooms. Drive, chorus, crushing may be printed.",
+  "Prepare the files. Same loudness inside one kind: all footsteps within 2 dB, all lines of speech within 1 to 2 LU (LU: 1 dB on a loudness meter, which reads LUFS). Mono for all that has a place in the world, stereo for music and wide beds. No reverb and no echo printed in, because the engine puts the sound into different rooms. Drive, chorus, crushing may be printed.",
   "Set the anchor: speech at about -24 LUFS on the output, at a monitor level of 76 to 79 dB SPL, not at cinema level. Then set music alone at -10 LU against it, ambience at -16, own footsteps at -12. Finished music comes in 15 dB or more too loud: turn the bus down first.",
   "Give the sounds a place: loudness falls with distance (about 6 dB for each doubling in the open, 3 to 4 in rooms), the top dulls, walls muffle. Radar, machines and magic objects belong into the world, music and interface stay with the player. Walk around each one and listen whether you find it with closed eyes.",
-  "Make room in time. Speech ducks music by 4 to 8 dB and ambience by 3 to 6 dB, attack 50 to 150 ms, release 600 to 1000 ms. Big hits duck ambience, movement and music for the length of the hit. Do the same with a sliding window if your engine has one (chart).",
+  "Make room in time. Speech ducks music (turns it down while it sounds) until it lies about 12 LU under the words: 2 to 4 dB in calm play, 6 to 9 dB in a fight. Ambience goes down by 3 to 6 dB. Attack 50 to 150 ms, release 600 to 1000 ms. Big hits duck ambience, movement and music for the length of the hit. If your engine has a sliding window (the loudest sound pushes all others down, see the chart), use that for effects.",
   "Sort by band and by attack, so that ducking has less to do. Warnings, hits and shots have much at 1 to 3 kHz and a sharp start. Music leaves a dip there and has soft attacks, ambience lives around it.",
   "Limit how many. At most 2 to 4 of one kind at a time, 30 to 60 in all, the farthest and softest go first. Ten equal shots are 10 dB louder than one and no clearer.",
   "Write the states: exploration, fight, dialogue, low health, pause, cutscene. Each is a set of bus levels and filters with fades of 0.3 to 2 s. Play through all changes, back and forth, also in the middle of a line.",
-  "Measure what leaves the machine, for 30 minutes or more with a fair share of quiet and busy play. Aim at -24 LUFS on consoles. Correct with the master if all is off, with a bus if only one kind is. The limiter at -1 dBTP should hardly move.",
+  "Measure what leaves the machine, for 30 minutes or more with a fair share of quiet and busy play. Aim at -24 LUFS on consoles. Correct with the master if all is off, with a bus if only one kind is. The limiter at -1 dBTP (true peak, the highest point between samples) should hardly move.",
   "Test on a television, a phone, headphones and in mono, with each slider at zero once, and with someone who has never played it. Ask what they missed."
  ],
  "charts": [
@@ -338,7 +338,7 @@
      "Somebody speaks",
      "0",
      "-3",
-     "-2 to -8",
+     "-2 to -9",
      "-4",
      "0.1 s in, 0.8 s out"
     ],
@@ -408,7 +408,7 @@
   },
   {
    "name": "Speech over music",
-   "sweet": "10 to 12 LU",
+   "sweet": "10 to 15 LU",
    "range": "4 to 20 LU",
    "below": "words are lost, text gets switched on",
    "above": "no mood",
@@ -417,8 +417,8 @@
   },
   {
    "name": "Speech over ambience",
-   "sweet": "15 to 16 LU",
-   "range": "10 to 20 LU",
+   "sweet": "15 to 20 LU",
+   "range": "10 to 25 LU",
    "below": "world talks along",
    "above": "empty studio",
    "moves": "",
@@ -444,11 +444,11 @@
   },
   {
    "name": "Ducking of music by speech",
-   "sweet": "4 to 8 dB, 100 ms, 600 to 1000 ms",
-   "range": "2 to 12 dB",
+   "sweet": "2 to 4 dB in calm play, 6 to 9 dB in a fight, 100 ms, 600 to 1000 ms",
+   "range": "1 to 12 dB",
    "below": "words compete",
    "above": "music gasps between sentences",
-   "moves": "less when the music has a dip at 1 to 4 kHz",
+   "moves": "as deep as it takes to lie 12 LU under the words. Less when the music has a dip at 1 to 4 kHz",
    "basis": "estimate"
   },
   {
@@ -471,12 +471,12 @@
   },
   {
    "name": "Rooms, decay",
-   "sweet": "speech booth 0.25 s, living room 0.4 s, hall for a band 0.9 s, large hall 2 s",
+   "sweet": "speech booth 0.25 s, furnished scene 0.4 s, room for a band 0.9 s, large hall 2 s",
    "range": "0.2 to 6 s",
    "below": "outdoors or booth",
    "above": "cave, words smear",
-   "moves": "lower for speech than for effects in the same place",
-   "basis": "estimate"
+   "moves": "these are design times of broadcast studios. Lower for speech than for effects in the same place",
+   "basis": "published"
   }
  ],
  "right": [

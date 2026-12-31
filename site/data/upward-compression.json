@@ -4,11 +4,11 @@
  "section": "dynamics",
  "summary": "Turns quiet moments up and leaves loud ones alone. Tails, ghost notes, room and breath come forward, while the hits keep their peaks.",
  "choose": "When the loud moments are right and the quiet ones get lost: tails of a kick or bass, soft fingering, word ends, the room of a drum loop, layers that should read as one. Not for a part that is too loud in places, since it lowers nothing. Not on noisy recordings before cleaning: it lifts hiss first (clean-up-and-editing). On a voice in a sparse song a ride is more natural (level-rides).",
- "why": "An ordinary compressor works above its threshold and turns down. This one works below it and turns up. At 2:1 a sound 20 dB under the threshold is raised by 10 dB. The peaks are not touched, so the average rises while the peak stays, and that is heard as denser and closer. The price is that the quietest things are raised most: noise, hum, spill. So a limit for the lift belongs to every setting. An ordinary compressor with make-up gain ends with a like picture, but it touches the hits on the way.",
+ "why": "An ordinary compressor works above its threshold and turns down. This one works below it and turns up. At 2:1 a sound 20 dB under the threshold is raised by 10 dB. The peaks are not touched, so the average rises while the peak stays, and that is heard as denser and closer. The price is that the quietest things are raised most: noise, hum, spill from other instruments. So a limit for the lift belongs to every setting. An ordinary compressor with make-up gain ends with a like picture, but it touches the hits on the way.",
  "steps": [
   "Clean first: cut silence, hum and clicks. Listen to the quietest second at high volume, because that is what comes up.",
   "Use an upward compressor, or a multiband one with a control called \"below\", \"upward\" or \"lift\". Set ratio to 2:1 and the maximum lift to 6 dB. If you have none, take a parallel copy (parallel-compression).",
-  "Set the threshold between the two worlds: under the hits, over the tails. On the meter hits may peak at -8 dB and tails lie at -30 dB: begin with -24 dB.",
+  "Set the threshold between the two worlds: under the hits, over the tails. On the peak meter hits may stand at -8 dBFS and tails at -30 dBFS: begin with -24 dBFS.",
   "Set attack short, 1 to 5 ms. Mind that it means something else here: how fast the lift is taken away when a hit comes. Too long, and the hit is still lifted and jumps out.",
   "Set release, how fast the lift comes back, while the lift is much too strong. 50 to 100 ms makes the room breathe with the beat, 200 to 500 ms lifts calmly. Choose the one that moves in time.",
   "Now reduce the lift until you notice the tails only when you switch it off. Mostly 2 to 6 dB are left.",
@@ -389,7 +389,7 @@
   {
    "hear": "each hit begins with a spike",
    "cause": "the lift is not gone yet when the hit arrives",
-   "fix": "attack 1 ms, or look-ahead of 1 to 3 ms"
+   "fix": "attack 1 ms, or look-ahead (the detector hears the hit early) of 1 to 3 ms"
   },
   {
    "hear": "washed out, the groove has no gaps",
@@ -403,7 +403,7 @@
   },
   {
    "hear": "hollow tone when mixed with the dry sound",
-   "cause": "the crossovers turn the phase of the wet part",
+   "cause": "the crossovers (the split points between bands) turn the phase of the wet part",
    "fix": "a tool that corrects for it, linear phase, or one band (phase-and-polarity)"
   },
   {
@@ -424,7 +424,7 @@
   },
   {
    "name": "Hidden groove",
-   "change": "On hand drums or a break: lift strongly, so that room and ghost hits come up, and let each loud hit push them down. Set release until the background breathes in tempo, look for the band where it sounds best, then take back threshold and ratio but leave some of the pumped room. A downward stage evens the peaks. At its first setting it is always far too strong."
+   "change": "On hand drums, a percussion group or a break. Start from neutral, since the first setting of such tools is always far too strong. Solo one band and raise its lift until room and ghost hits come up and each loud hit pushes them down. Set release until this background breathes in tempo. Move to the band where it sounds best, then take back threshold and ratio but leave some of the pumped room, because that is the groove. Only then let a downward stage take 1 to 3 dB off the peaks. Ask of each other band whether it needs anything at all. It also ties several percussion channels into one group."
   },
   {
    "name": "Glue for layers",

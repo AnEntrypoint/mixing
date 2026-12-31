@@ -7,14 +7,14 @@
  "why": "A club splits the sound: everything under about 90 Hz comes from separate cabinets whose level the house decides, often in mono, and the DJ can take away all below 200 Hz with one knob. A phone plays little under 500 Hz and sums left and right. Streaming levels loud and soft tracks, a DJ set doesn't. So the same three things save you in both worlds: lows that are clean and in the middle, a bass line and a beat that also speak above 200 Hz, and nothing important that lives only in the sides.",
  "steps": [
   "Name the main place and the second one. Set a reference for each: a finished track that you know from a dance floor, and one that you know from a phone.",
-  "Lows for the club: put everything below 120 Hz in the middle, and check with the meter that left and right agree there (correlation +0.9 or more). Shift or shorten kick and bass until they don't cancel. A lift with EQ doesn't mend a cancellation (kick-and-bass-phase).",
+  "Lows for the club: put everything below 120 Hz in the middle, and check with the meter that left and right agree there (correlation +0.9 or more, where +1 means the same on both sides). Shift or shorten kick and bass until they don't cancel. A lift with EQ doesn't mend a cancellation (kick-and-bass-phase).",
   "Don't add sub for the club. The house already does. Judge the lows against the reference, not against the feeling that a club needs more.",
-  "Give the kick a second leg: weight at 50 to 60 Hz comes from the subs, but the part at 100 to 120 Hz and the click come from the main speakers. A kick that lives only below 80 Hz is as loud as the house sets its subs.",
+  "Give the kick a second leg: weight at 45 to 60 Hz comes from the subs, but the part at 100 to 120 Hz and the click come from the main speakers. A kick that lives only below 80 Hz is as loud as the house sets its subs.",
   "Take the lows away as a DJ would: high-pass the mix at 200 Hz. Beat, hook and groove must still be understood. Then harmonics for the bass line are in place too (harmonics-for-small-speakers).",
   "Fold to mono and play it from a phone. Leads with heavy width are the first to go. Bring them back with a dry middle layer. Nothing that the song needs stands hard on one side, for in a wide room half of the people hear only one stack.",
   "Look for sharpness at 2 to 4 kHz and at 6 to 9 kHz at a brisk level for two minutes. What is slightly sharp at your desk hurts at 100 dB.",
   "Check at whisper level and in noise: voice or lead, snare and bass line must stay. Long soft passages vanish in a train. If the piece lives from them, keep them and accept it.",
-  "For DJs: a start and an end of 16 to 32 bars with a plain beat, no voice, no full bass line. It can be a separate extended version, and the stream gets the short one.",
+  "For DJs: a start and an end of 16 to 32 bars with a plain beat, no voice, no full bass line. At the end let a simple rhythm or arpeggio run on without bass, so that the DJ can loop it. It can be a separate extended version, and the stream gets the short one.",
   "Hear it on a large system before doors open, or ask someone who plays. Compare with the other tracks there, never with your desk. What is odd in every track is the room, what is odd only in yours is your mix."
  ],
  "charts": [
@@ -142,7 +142,7 @@
      "-20",
      "-16, no more room",
      "-19",
-     "-11, limited by several dB"
+     "-11, limited by 5 dB"
     ]
    ]
   },
@@ -164,7 +164,7 @@
     ],
     [
      "Kick",
-     "weight at 50 to 60 Hz and a part at 100 to 120 Hz",
+     "weight at 45 to 60 Hz and a part at 100 to 120 Hz",
      "click or tone at 1 to 4 kHz"
     ],
     [
@@ -266,12 +266,12 @@
   },
   {
    "name": "Loudness of a club master, techno",
-   "sweet": "-8 to -6 LUFS",
+   "sweet": "-9 to -7 LUFS over the full parts",
    "range": "-12 to -5 LUFS",
    "below": "the DJ has to add gain",
    "above": "dull on the big system, which limits again",
-   "moves": "each style has its own zone",
-   "basis": "once"
+   "moves": "some makers name -8 to -6 for techno, read short-term in the drop. Each style has its own zone, drum and bass and dubstep are louder, house and trance about the same",
+   "basis": "estimate"
   },
   {
    "name": "Own-set version",
@@ -359,12 +359,17 @@
    "change": "A film version keeps heavy sub and the full distance between soft and loud. For an album, heard at home and on earbuds, both are reduced in a mix of their own."
   },
   {
+   "name": "Your own set from groups",
+   "change": "Print the groups of the mix, each through a limiter that takes 1 to 3 dB, and play those instead of finished masters. A little less punch, more movement over the evening, and room for live parts. See live-electronic-set."
+  },
+  {
    "name": "Club version from groups",
    "change": "Lower the reverb of bass and drums by 2 dB, tighten the lows, leave the rest. An hour of work when the first test on a large system was too wet."
   }
  ],
  "notes": [
   "Many clubs sum the signal to mono or feed the subs in mono, others don't. Prepare for mono and enjoy stereo.",
+  "Open air: no walls send anything back, so the system plays dry and very clear. Indoors the room adds its own tail. For both, keep the tails of kick, bass and low effects short, and give the mix enough space of its own in the mids that it doesn't stand bare outdoors.",
   "A large lift of the DJ's low knob, up to 6 dB, uses up all the headroom. It is no substitute for lows that fit.",
   "Subs 6 m apart leave deep gaps across the floor, at 3.7 m the gaps lie at 70 and 100 Hz while 40 Hz stays even, side by side they cover evenly. That is why the same bass is judged so differently from place to place.",
   "The best teacher is the floor: watch which sounds and changes people react to, and take that home.",
@@ -405,27 +410,12 @@
    "read": "31 Dec 2026"
   },
   {
-   "name": "Flat or tilted? Approaches to system tuning, ProSoundWeb",
-   "url": "https://www.prosoundweb.com/flat-or-tilted-a-variety-of-approaches-to-the-system-tuning-process/",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Bass in its place, Sound On Sound (spacing of subs)",
-   "url": "https://www.soundonsound.com/techniques/bass-place",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "What is the best audio format for DJs?, Beatportal",
-   "url": "https://www.beatportal.com/articles/798615-what-is-the-best-audio-format-for-djs",
-   "read": "31 Dec 2026"
-  },
-  {
    "name": "Beatport requirements, LabelGrid Help",
    "url": "https://help.labelgrid.com/en/distribution/beatport-requirements/",
    "read": "31 Dec 2026"
   },
   {
-   "name": "Analysis of ten charting dance songs, iZotope",
+   "name": "Loudness of ten charting dance songs, survey, iZotope",
    "url": "https://www.izotope.com/en/learn/dance-electronic-analysis",
    "read": "31 Dec 2026"
   }

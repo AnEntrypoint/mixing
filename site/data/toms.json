@@ -7,7 +7,7 @@
  "why": "A tom is a tuned drum with a strong fundamental: about 60 to 100 Hz for a floor tom, 90 to 200 Hz for the smaller ones. The head keeps vibrating whenever kick or bass sound, so an open tom microphone adds a low hum and cymbal spill for the whole song, while it is needed for a few bars. Bright attack and cymbals can also hide the lows of a tom: it seems thin although the lows are there.",
  "steps": [
   "Clean the gaps. Cut each tom track to its hits. Start 5 to 10 ms before the hit with a short fade-in, keep the natural ring for 0.5 to 1.5 s, fade out over 200 to 500 ms. By hand this takes ten minutes for a song and sounds best.",
-  "If there are too many hits, gate: detector high-passed above the kick (120 to 200 Hz) and low-passed under the cymbals (2 kHz), attack 0.1 to 1 ms, hold 100 to 200 ms, release 200 to 400 ms, range 15 to 20 dB. Listen to soft fills: every hit must open it.",
+  "If there are too many hits, gate (it shuts the track between hits): its detector, the path that opens it, high-passed above the kick (120 to 200 Hz) and low-passed under the cymbals (2 kHz), attack 0.1 to 1 ms, hold 100 to 200 ms, release 200 to 400 ms, range 15 to 20 dB. Listen to soft fills: every hit must open it.",
   "Check polarity against the overheads: play a fill, flip each tom, keep the fuller side. Then listen to the snare, because a tom microphone can thin it.",
   "High-pass: floor tom 40 to 60 Hz, rack toms 60 to 100 Hz, 12 dB an octave.",
   "Take out the box: 3 to 6 dB, Q about 1, between 300 and 600 Hz. That alone makes most toms sound finished. Then a narrow cut if one tone rings on.",
@@ -420,7 +420,7 @@
  "variants": [
   {
    "name": "Sampled kits",
-   "change": "Shorten the volume envelope in the sampler before any EQ. Acoustic toms come with far more ring than a dense mix can hold."
+   "change": "If they boom, shorten the volume envelope of each tom in the sampler to 0.3 to 0.6 s first, then listen again before any EQ. Acoustic toms come with far more ring than a dense mix can hold, above all in fast fills where one hit follows the other."
   },
   {
    "name": "Samples under real toms",

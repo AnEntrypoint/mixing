@@ -10,10 +10,10 @@
   "Work backwards into the thinner ones. Play each thin section right after the full one and ask what should be missing. Don't EQ it to the same curve: a piece can't start at full energy, and an automatic EQ that fills up an intro spoils the plan.",
   "Measure each section with a loudness meter in short-term mode (a window of 3 s, in LUFS, the unit of loudness). Write the numbers down in a row. Song: verse 3 to 6 LU under the last chorus. Dance: break 6 to 12 LU under the drop. If all numbers lie within 2 LU, there is no shape.",
   "Make the difference by taking parts away first, then by lows, then by width and brightness, and by group faders last, 0.5 to 1.5 dB. Listen to the change itself, starting 8 bars before it.",
-  "Clear the last bars before the big moment. Cut lows and low mids below about 200 Hz from the build, take the bass out, narrow the picture. Leave the last beat or bar almost empty, perhaps one atmosphere cut exactly at the bar line.",
+  "Clear the last bars before the big moment. Cut lows and low mids below about 200 Hz from the build, take the bass out, narrow the picture. Leave the last beat, or up to a bar, almost empty: no kick, no bass, perhaps one atmosphere cut exactly at the bar line.",
   "Check the order of energy: main groove first, build or roll a bit below it, main groove again. If a roll with extra kicks over a running bass is stronger than the groove, thin the roll kicks below 100 Hz or take the bass out there.",
   "Give thin sections their own low end if they need one. Parts borrowed from the full section had their lows cut for kick and bass and sound thin alone. Add a quiet low pad or drone in intro and break, and remove it when kick and bass enter.",
-  "Guard the arrival. What enters with the drop, such as a wide atmosphere or a low starting lead, should come darker or higher, so that it does not take attention or lows from kick and bass in the first bars.",
+  "Guard the arrival. What enters with the drop, such as a wide atmosphere or a low starting lead, should come darker or higher, so that it does not take attention or lows from kick and bass in the first bars. With a lead that starts low, change its notes first and only then reach for a high-pass. The cleanest arrival is kick and bass alone, with the lead a few bars later.",
   "Keep the lead at the same place through the song. In a fuller chorus the voice needs 0.5 to 1.5 dB more, or it seems to shrink.",
   "Play only the seams: 4 bars before and 4 after each change, one after the other, at low volume. Then test with a limiter doing 3 dB on the output: the contrast must still be there. Take it off again."
  ],
@@ -215,8 +215,8 @@
   {
    "kind": "table",
    "name": "Loudness range: what the number says",
-   "basis": "published",
-   "text": "Loudness range (LRA) compares quiet and loud stretches of a whole file: it takes loudness over 3 s, drops silence and very quiet parts, and measures from the 10th to the 95th percentile. It says how far sections differ, not how punchy the drums are.",
+   "basis": "several",
+   "text": "Loudness range (LRA) compares quiet and loud stretches of a whole file: it takes loudness over 3 s, drops silence and very quiet parts, and measures from the 10th to the 95th percentile. It says how far sections differ, not how punchy the drums are. The values from the test material and the way of measuring are the standard's. The other rows come from surveys and advice in articles.",
    "head": [
     "LRA",
     "Typical for",
@@ -240,7 +240,7 @@
     ],
     [
      "3 to 15 LU",
-     "most pop, by a magazine's advice",
+     "most pop, by common advice",
      "normal"
     ],
     [
@@ -315,12 +315,12 @@
   },
   {
    "name": "Empty moment before the drop",
-   "sweet": "1 beat to 1 bar",
+   "sweet": "1 beat to 1 bar without kick and bass",
    "range": "1/8 note to 2 bars",
    "below": "not noticed",
    "above": "the flow breaks",
    "moves": "longer once in a piece, shorter elsewhere",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Bass out before its return",
@@ -356,7 +356,7 @@
    "below": "flat",
    "above": "quiet parts lost outside",
    "moves": "classical and film above, club below",
-   "basis": "published"
+   "basis": "once"
   },
   {
    "name": "Loudest passage above the average of the whole song",
@@ -365,7 +365,7 @@
    "below": "no climax",
    "above": "average far down, whole song is turned up by services",
    "moves": "",
-   "basis": "published"
+   "basis": "once"
   },
   {
    "name": "Limiter for the contrast test",
@@ -412,6 +412,11 @@
    "fix": "cut the tail at the bar line, high-pass it, start the lead higher"
   },
   {
+   "hear": "the part after a sweep sounds dull",
+   "cause": "the bright noise sweep before it is too loud, so the ear takes it as the new normal",
+   "fix": "turn the sweep down until the next part no longer seems darker. Do not add more sweeps or more top"
+  },
+  {
    "hear": "a roll sounds stronger than the groove after it",
    "cause": "full kicks over a running bass",
    "fix": "cut the lows of the roll kicks but leave the first hit whole, or stop the bass"
@@ -456,12 +461,24 @@
   {
    "name": "Two versions",
    "change": "For film or cinema full range and deep lows, for home and earbuds a separate mix with both reduced. See mixes-for-club-and-stream."
+  },
+  {
+   "name": "Empty out, then all at once",
+   "change": "Instead of a build that only gains layers, strip the parts away until just the reverb is left, or a low impact, one atmosphere and one hit of the lead. Then let everything enter together. The jump in density does the work without extra level."
+  },
+  {
+   "name": "Players one by one",
+   "change": "Let the voices of one family enter in turn, for example four string parts over 16 bars, so that the section grows by itself. Before the change go the other way: the bass down to one off-beat note, then percussion and stabs out one after the other."
   }
  ],
  "notes": [
-  "Common belief: loud masters have no dynamics between sections. A study of released records found that the crest factor, the distance from average to peak, fell by about 3 dB from the early 1980s on, but no clear fall of loudness range after 1991. Limiting flattened hits, not song form.",
+  "Common belief: loud masters have no dynamics between sections. A survey of released records found that the crest factor, the distance from average to peak, fell by about 3 dB from the early 1980s on, but no clear fall of loudness range after 1991. Limiting flattened hits, not song form.",
   "The same shows in the world's top ten songs of early 2024: average -8.3 LUFS for the whole song, loudest passage about -6, range from section to section not strongly linked to loudness.",
   "Use the right window: momentary (0.4 s) for a hit or word, short-term (3 s) to compare sections, integrated for the whole file only.",
+  "Lay a finished reference in the timeline so that its main drop or last chorus starts where yours does, match its loudness, and work backwards from there. You see which parts are missing at which moment.",
+  "A crash on every change makes the listener count bars. Keep it for about four places in a long track. Elsewhere a snare or kick with a long reverb marks the change more darkly and a little more softly. Use one of the two, not both on the same beat. A drop with no crash can hit harder.",
+  "An echo can carry an empty moment: a short phrase or the last hit, repeated at a dotted quarter over the bar line, keeps some tone going without a new part. A few echoed hits of a coming lead also announce it.",
+  "If the main section feels small, it may come too soon. A break and a build before it do more than any level.",
   "An extra attack layer that helps a lead in the busy part is mute in the empty one.",
   "Extra kicks and older styles: some goa tracks let roll and bass run together. It is a choice, but on small speakers you can't hear what it does in the lows.",
   "In a break, open one pattern slowly from narrow to full width while its partner drops out. The same notes become deeper.",
@@ -478,21 +495,6 @@
   {
    "name": "EBU Tech 3342, loudness range",
    "url": "https://tech.ebu.ch/docs/tech/tech3342.pdf",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Mastering trends in 2024, iZotope, July 2024",
-   "url": "https://www.izotope.com/en/learn/mastering-trends",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "The end of the loudness war?, Sound On Sound",
-   "url": "https://www.soundonsound.com/techniques/end-loudness-war",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Dynamic range and the loudness war, Sound On Sound",
-   "url": "https://www.soundonsound.com/sound-advice/dynamic-range-loudness-war",
    "read": "31 Dec 2026"
   }
  ],

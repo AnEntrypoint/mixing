@@ -6,12 +6,12 @@
  "choose": "Set these two with care on everything with hits: drums, plucks, picked strings, bass, words. On an even pad they matter little. On a dense, finished group that already moves well, choose calm times once and then leave them alone, since small changes there disturb the feel of the whole track. If you only want more or less click, transient-shaping gets there faster and needs no threshold.",
  "why": "The gain falls along a curve, not in a step. While it is still falling, the start of the sound passes. So a longer attack leaves more of the hit standing and carves out what follows: the hit grows compared with the body. That is the reverse of a synth envelope, where more attack softens the start. Release then decides how fast the tail comes back up. If it is done before the next hit, each hit is treated alike and the level moves in time. If not, the second hit starts already turned down.",
  "steps": [
-  "Loop 2 to 4 bars with hits. Set ratio 10:1 and lower the threshold until 10 to 15 dB are taken off. Knee hard, automatic make-up off. At this amount small changes of time are plain to hear, at 2 dB they are guesswork.",
+  "Loop 2 to 4 bars with hits. Set ratio 10:1 and lower the threshold until 10 to 15 dB are taken off. Knee hard (no soft start of the reduction), automatic make-up off. At this amount small changes of time are plain to hear, at 2 dB they are guesswork.",
   "Start attack at 50 ms and shorten it slowly: 30, 20, 10, 5, 1 ms. The hit first rings free, then gets rounder, then sinks into the sound. Stop one step before you miss it. Dull means go back up, too clicky means go further down.",
-  "Work out the gap between hits: 60,000 divided by the tempo gives a quarter note in ms, half of that an eighth, a quarter of that a sixteenth. Set release to about a third of the gap that matters: 120 BPM and eighth notes make 250 ms, so about 80 ms.",
+  "Work out the gap between hits: 60,000 divided by the tempo in BPM gives a quarter note in ms. Half of a quarter note is an eighth, a quarter of it is a sixteenth. Set release to about a third of the gap that matters: 120 BPM and eighth notes make 250 ms, so about 80 ms.",
   "Correct by ear. Too long: the first hit is loud, the following ones are small, the level wanders. Too short: a bump or flutter behind the hit, crackle on low notes. Right: the needle dances with the part.",
   "For a pump that belongs to the groove, let the release last longer, until the level comes back just before the next beat. For control that nobody should hear, use the automatic release or a calm 150 to 300 ms.",
-  "On anything with a strong low end listen to one long bass note alone. If it buzzes, lengthen release to 100 ms or more, or add hold (the gain waits before it returns) of 10 to 20 ms.",
+  "On anything with sub (the range under about 60 Hz) or a strong low end listen to one long bass note alone. If it buzzes, lengthen release to 100 ms or more, or add hold (the gain waits before it returns) of 10 to 25 ms.",
   "Now take the amount back with threshold and ratio, times untouched, to the 2 to 6 dB you need. Match the level and compare with bypass. Do not stop while it is still overdone: the ear gets used to it within minutes."
  ],
  "charts": [
@@ -602,7 +602,7 @@
    "range": "5 to 80 ms",
    "below": "the click goes down with the rest",
    "above": "a short hit is hardly reduced at all, only its tail",
-   "moves": "30 ms spares a whole snare crack, 10 ms the click of a kick",
+   "moves": "30 ms spares a whole snare crack, 10 ms the click of a kick; for short synth hits 5 to 10 ms is already enough",
    "basis": "estimate"
   },
   {
@@ -620,7 +620,7 @@
    "range": "1 to 30 ms",
    "below": "the click is shaved off",
    "above": "hits stay as uneven as they were",
-   "moves": "longer when a second stage catches the peaks",
+   "moves": "longer when a second stage catches the peaks, 20 to 30 ms for metal",
    "basis": "several"
   },
   {
@@ -703,7 +703,7 @@
   {
    "hear": "all click and no body",
    "cause": "attack long, reduction deep: the body is carved away",
-   "fix": "attack 5 ms, or half the reduction; to lower a peak take a clipper"
+   "fix": "attack 5 ms, or half the reduction; to lower a peak take a clipper, which cuts the tips off (clipping)"
   },
   {
    "hear": "fast percussion sounds unsteady",
@@ -711,7 +711,7 @@
    "fix": "shorten it below the gap, 40 to 80 ms at club tempo"
   },
   {
-   "hear": "hiss, spill or cymbals leap up after each hit",
+   "hear": "hiss, spill (other instruments in the same microphone) or cymbals leap up after each hit",
    "cause": "release too short for this much reduction",
    "fix": "release 150 to 300 ms, or 3 dB less reduction"
   },
@@ -734,7 +734,11 @@
  "variants": [
   {
    "name": "Scoop on a pluck or a big drum",
-   "change": "Input driven hard, attack at its longest, 10 dB or more. The front escapes, the body right behind it is cut out, the tail returns. A dip shows on the meter. Overdo it to learn it, then back off until only the shape remains."
+   "change": "Input driven hard, attack at its longest, 10 dB or more. The front escapes, the body right behind it is cut out, the tail returns. A dip shows on the meter. Overdo it to learn it, then back off until only the shape remains. Too much of it makes starts clicky."
+  },
+  {
+   "name": "Let the first hump of a kick through",
+   "change": "Watch the kick on a scope (a display of the wave). Even out the hits with 3 to 6 dB of reduction, then lengthen the attack until the first hump grows against the tail. Too short flattens the hump, too long holds only the end of the tail. A transient shaper does the same with one knob: use one or the other, not both."
   },
   {
    "name": "Two layers, two attacks",
@@ -763,7 +767,7 @@
   "On the same mix a release of 30 to 150 ms moved everything else by about 1.5 dB between loud and quiet moments, 300 ms by 1.2 and 800 ms by 0.8 dB, while the average reduction rose from 0.4 to 1.5 dB. Long release is calmer, and it costs level all the time.",
   "The number on the panel is not comparable: 5 ms on one unit may act like 25 ms on another.",
   "Some fast units run backwards: a higher number is faster.",
-  "Very short times on a high ratio make high harmonics that fold back as rough tones. There 2 or 4 times oversampling helps. A slow group compressor needs none (aliasing-and-oversampling).",
+  "Very short times on a high ratio make high harmonics that fold back as rough tones. There 2 or 4 times oversampling (working at a higher sample rate inside) helps. A slow group compressor needs none (aliasing-and-oversampling).",
   "Piano: 17 to 20 ms and 75 to 150 ms for firm rhythm, 30 to 60 ms and 200 to 350 ms for a ballad. A table for more parts stands in compressor-controls.",
   "Brass kept level in a pop section: an old table goes to 6:1 to 15:1, 1 to 5 ms, 300 ms. That is a lot. Ride the level first, since a trumpet covers over 30 dB."
  ],

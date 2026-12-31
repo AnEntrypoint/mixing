@@ -2,15 +2,15 @@
  "slug": "overheads-and-rooms",
  "title": "Overheads and rooms",
  "section": "parts",
- "summary": "Two microphones above the kit and one or more in the room hold the drums as one instrument, with cymbals, width and air. Decide whether they are the picture of the kit or only cymbals and size, then fit the close tracks to them in polarity and time.",
+ "summary": "Two microphones above the kit and one or more in the room hold the drums as one instrument, with cymbals, width and air. Decide whether they are the picture of the kit or only cymbals and size, then fit the close tracks (one microphone right at each drum) to them in polarity and time.",
  "choose": "For recorded kits. Overheads as the main picture: jazz, folk, soul, open rock. Overheads as cymbal microphones: metal, dense pop. Room tracks: when drums should sound like a place. Mute rooms for tight, dry drums or when you want to process each drum far from its natural sound. For programmed drums a short room reverb does this job (reverb-types).",
  "why": "Every drum reaches every microphone, each at another time: sound needs 2.9 ms for a metre. An overhead 1.8 m above the snare hears it 5 to 6 ms after the close microphone. The sum of both has a rise at some frequencies and holes at others, and polarity decides which. Compression matters too: overheads and rooms hold little of the front and much of the ring, so lowering the peaks lifts cymbals and walls.",
  "steps": [
   "Mute all close tracks. Bring up the overheads in stereo and check that the snare sits near the middle. If it leans, compare the wave of its hit left and right. Shift the late side until both start together, or accept it if the rest of the picture suffers.",
   "Set their width: 70 to 100 % for rock and pop, about 50 % for a small jazz group. This picture is now the law for all close tracks (panning).",
   "Decide: picture or cymbals. Picture: high-pass at 30 to 50 Hz only, keep the lows. Cymbals: high-pass at 120 to 400 Hz, which also removes most of the low conflict with the close tracks, at the price of shell and glue.",
-  "Add close tracks one at a time, kick, snare, toms. Flip the polarity of each once and keep the side with more body. Then pull each fader down: if the drum grows, that track was cancelling.",
-  "Decide on time. Leave it natural, or move the overheads 2 to 3 ms earlier for one hard front. Compare at equal level. Moved: tighter, drier, smaller. Natural: longer, larger, softer. If the kit shrinks, put some of the delay back.",
+  "Add close tracks one at a time, kick, snare, toms. Flip the polarity of each once (turn the wave upside down) and keep the side with more body. Then pull each fader down: if the drum grows, that track was cancelling.",
+  "Decide on time. Leave it natural, or move the overheads earlier for one hard front: 2 to 3 ms is a value from metal, and up to the whole measured delay is possible. Compare at equal level. Moved: tighter, drier, smaller. Natural: longer, larger, softer. If the kit shrinks, put some of the delay back.",
   "EQ gently: 1 to 3 dB out at 300 to 500 Hz if the room is boxy, a narrow cut on a singing cymbal, +1 to 2 dB at 10 to 12 kHz at most.",
   "Compress little or not at all: 2:1 to 3:1, attack 20 to 30 ms, release 200 to 300 ms, 1 to 3 dB. Stop as soon as cymbals swell after a snare.",
   "Bring in the room from silence with the cymbals playing. High-pass it at 80 to 250 Hz. Raise it until the kit gets bigger, then go back 2 dB. Then ride it: more in the chorus, less in the verse, 2 to 6 dB.",
@@ -293,7 +293,7 @@
    "below": "soft, long hits",
    "above": "small dry kit",
    "moves": "full alignment only if the kit does not shrink",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Rooms moved",
@@ -397,6 +397,10 @@
   {
    "name": "Duck the overheads by the snare",
    "change": "2 to 3 dB for 50 to 100 ms, when a sampled snare fights the one in the overheads."
+  },
+  {
+   "name": "Sampled kit with room channels",
+   "change": "Mute its rooms first: the drums get tighter and take later processing better. Bring them back at 10 to 20 dB under the kit only when it should sound like real drums in a room. If you plan more treatment, send each drum out on its own channel."
   },
   {
    "name": "Room as the ballad reverb",

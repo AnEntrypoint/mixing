@@ -7,12 +7,12 @@
  "why": "Two low tones that are close but not equal swell and shrink against each other, as often per second as their distance in Hz. At 49 Hz a semitone is 3 Hz: after 170 ms the two have gone from full support to full cancelling. Equal pitch keeps the relation still, so one correction of phase holds for the whole overlap. The other half of the matter is weight: systems and ears have a good region at about 40 to 60 Hz. A root there feels deep and is heard. A root at 33 Hz disappears on most systems, one at 75 Hz is a normal bass.",
  "steps": [
   "Find the root of the track and its frequency in the table below. Octave names differ between programs, so trust the Hz on the analyser, not the name.",
-  "Place the bass. Its lowest strong peak should lie between about 40 and 55 Hz for a sub, 55 to 100 Hz for a line above a deep kick. If the root falls outside (C, C sharp, D), choose: the octave above, another key, or leave the root to the kick and let the bass play the fifth.",
+  "Place the bass. Its lowest strong peak should lie between about 39 and 52 Hz for a sub (D sharp 1 to G sharp 1, best F to G), 55 to 100 Hz for a line above a deep kick. A1 at 55 Hz still works and carries better on small systems. If the root falls outside (C, C sharp, D, or A sharp and up), choose: another octave, another key, or leave the root to the kick and let the bass play the fifth.",
   "Find the pitch of the kick. Only the tail has one: the start is a fall through many pitches. Loop the last third of the kick, or transpose the kick up by two octaves for a moment and compare it with a key of a piano. On a scope measure the length of one wave in the tail: 1000 divided by the ms gives Hz.",
   "Decide on root or fifth. Tune the tail to the root of the bass, or to the fifth above or fourth below it, whichever has more weight on your sample. Listen to both with the bass playing, not alone.",
   "Tune the body, not the click. With a synthesized kick set the end pitch and keep the pitch flat from about a quarter of its length. With a sample split click and body and transpose only the body. A whole kick can take 2 to 3 semitones before its front sounds wrong. After that take another sample.",
   "Fine-tune with kick and bass looped, in steps of 5 to 10 cents (hundredths of a semitone), and stop where the overlap is steadiest and fullest. The scope over both shows it: the wave after the kick looks the same from beat to beat.",
-  "Check the other notes of the bass. Where the line leaves the root while the kick rings, shorten the kick or duck the sub. Don't retune the kick for each chord unless it is long.",
+  "Check the other notes of the bass. Where the line leaves the root while the kick rings, shorten the kick or duck the sub (pull it down for a moment). With a high root, notes above it soon sound like a lead and lose their low end: stay on the root for most of the line and go down for variation, for instance with a slide of an octave. Don't retune the kick for each chord unless it is long.",
   "Then line up the phase (kick-and-bass-phase), since a new pitch moves the wave.",
   "Redo EQ points that sit on partials. A dip at 147 Hz made for G1 belongs at 165 Hz for A1."
  ],
@@ -404,11 +404,11 @@
  "settings": [
   {
    "name": "Root of a sub bass",
-   "sweet": "41 to 55 Hz, E1 to A1",
+   "sweet": "39 to 52 Hz, D sharp 1 to G sharp 1",
    "range": "33 to 73 Hz, C1 to D2",
    "below": "weight without pitch, many systems play little",
    "above": "low punch gone, it becomes a middle bass",
-   "moves": "club music lower, small speakers higher",
+   "moves": "best F to G, 44 to 49 Hz. A1 at 55 Hz for small speakers",
    "basis": "several"
   },
   {
@@ -523,7 +523,7 @@
   },
   {
    "hear": "no sub in this key",
-   "cause": "root at C, D or above B",
+   "cause": "root at C to D, or at A sharp and higher",
    "fix": "octave change, a kick with weight at 45 to 55 Hz, or move the song by 2 to 4 semitones"
   },
   {
@@ -572,8 +572,9 @@
   "Myth: every kick must be in key. Tuning helps in proportion to the overlap and the length of the tail. For a kick of 80 ms half a semitone turns the wave by only about 40 degrees.",
   "Tuning alone is not the cure. Two tones on the same pitch can still oppose each other: then nothing but time, phase or ducking helps.",
   "A fall in pitch counts as much as its end. The point where the sweep passes the pitch of the bass is where they meet, if the bass starts early.",
+  "A bass sound is shaped at one note. After you transpose it by several semitones, set its filter cutoff, envelope and level again.",
   "Impacts, booms and long low drums before a drop want the root too, since they last long enough to be a note.",
-  "Rooms have notes of their own: walls 4 m apart lift 43 Hz near the walls and empty it in the middle. If the best key in your studio is always F, suspect the room.",
+  "Rooms have notes of their own: walls 4 m apart lift 43 Hz near the walls and empty it in the middle. If the best key in your studio is always F, suspect the room. For a note that your room swallows, judge on headphones.",
   "If the drummer's snare or toms ring against the bass, treat them the same way: tune, dampen, or dip the ringing note by 3 to 6 dB.",
   "Orchestral and jazz recordings are tuned together by the players. A pitch tool on the lows there does more harm than good."
  ],

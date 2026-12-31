@@ -9,7 +9,7 @@
   "Finish the clean sound. Then make a return channel and send to it before the fader, so that you can mute the clean group and hear the dirt alone. Return it into the same group, so that one fader and one EQ still hold everything.",
   "Choose what feeds it. Per drum: main snare full, ghost snare a little less, closed hat a hint, open hat and crash nothing. The send is the amount of dirt for each part.",
   "Filter in front of the drive: high-pass at 100 to 200 Hz for drums and basses, 150 to 300 for voices. Lows that go in come out as mud. Exception: a pure sine bass, where you filter behind.",
-  "Drive it hard, 6 to 12 dB over the end of the curve. Alone it should sound ugly. Now 3 dB more or less is another tone, so try three amounts at the same output level.",
+  "Drive it hard, 6 to 12 dB over the end of the curve (the input level where the drive stops getting louder and only gets flatter). Alone it should sound ugly. Now 3 dB more or less is another tone, so try three amounts at the same output level.",
   "Filter behind it: low-pass at 5 to 8 kHz for drums, 2 to 6.5 kHz for basses, and a dip where it bites, often 2 to 5 kHz.",
   "Level it: a compressor behind the drive, 4:1, attack 5 to 10 ms, release 80 to 150 ms, 4 to 8 dB of reduction. Set attack and release until the copy moves with the groove.",
   "If dirty tails smear the rhythm, shape the return with a gate or a drawn volume pulse in eighths or sixteenths.",
@@ -292,7 +292,7 @@
      "Picked or synth bass",
      "100 or 250 Hz to 2 or 5 kHz",
      "amplifier, fuzz",
-     "-14 to -6 dB"
+     "-14 to -8 dB, metal up to -6"
     ],
     [
      "Sine bass",
@@ -460,6 +460,11 @@
    "hear": "noise becomes hectic",
    "cause": "noise layers go through the drive",
    "fix": "send them round it, dry"
+  },
+  {
+   "hear": "hiss under everything, even when nothing is sent",
+   "cause": "some modelled or outboard delays and amplifiers make noise all the time, and a return is always open: the drive lifts it",
+   "fix": "mute or gate the return behind the effect, or print the dirty part and cut the gaps (noise-and-hum)"
   }
  ],
  "variants": [
@@ -469,7 +474,7 @@
   },
   {
    "name": "Other dirt for each band",
-   "change": "A multiband distortion on a group: tube on rough low mids, plain drive above, an amplifier model on top. It also repairs layers with a hole: drive only the band that is missing. If you own only one-band tools, put two in a row, one for lows, one for highs."
+   "change": "A multiband distortion on a group: tube on rough low mids, plain drive above, an amplifier model on top. It also repairs layers with a hole: drive only the band that is missing. If you own only one-band tools, put two in a row, one for lows, one for highs. On a rolling bass this is the usual way: the sub band stays nearly clean, everything above about 170 Hz gets its own drive. Let the lows also go round any bit reduction or reverb at the end of the rack (bass-bands)."
   },
   {
    "name": "Split with crossovers",
@@ -477,7 +482,7 @@
   },
   {
    "name": "Dirty space",
-   "change": "Drive only the echo or the reverb, 100 % wet on a lane of its own, then filter. The source stays clear and its room rusts."
+   "change": "Drive only the echo or the reverb, 100 % wet on a lane of its own, then filter. The source stays clear and its room rusts. A delay used as an insert at half wet would send the dry line through the dirt too. Good on chopped voices and resonant lines (delay-as-space)."
   },
   {
    "name": "Harsh clip with body",
@@ -485,7 +490,7 @@
   },
   {
    "name": "Without the first partial",
-   "change": "Take the lowest partial out of detuned saws, let a clean sine play the pitch, distort the rest. The low end stops beating."
+   "change": "Take the lowest partial out of detuned saws, let a clean sine or a soft square play the low pitch past the effects, distort the rest. The low end stops beating."
   },
   {
    "name": "Replace what broke",
@@ -497,6 +502,7 @@
   }
  ],
  "notes": [
+  "The two filters choose where the texture lies. Cut the lows of the dirt and only the top gets grain. Cut its highs and only the low part gets thicker. This works by frequency and not by note: a bright sound has partials everywhere, so every note is touched, while on a pure tone the dirt fades in as the pitch climbs.",
   "The return can hold reverb and dirt on two channels side by side, both into the drum group, each with its own EQ. Then set both for each drum.",
   "The same path gives a mix knob to any tool that has none. A filter beside the dry hit adds its coloured band and the punch stays.",
   "With fast fills and glitches leave kick, bass and main snare out of the dirt. The backbone stays, the edges burn.",
@@ -506,11 +512,6 @@
   "The dry side must be the untouched one. If both go through different EQs with phase turns, the sum has holes (phase-and-polarity)."
  ],
  "refs": [
-  {
-   "name": "Mixing DI Bass Guitar, August 2022",
-   "url": "https://www.soundonsound.com/techniques/mixing-di-bass-guitar",
-   "read": "31 Dec 2026"
-  },
   {
    "name": "Linkwitz-Riley Crossovers: A Primer, RaneNote 160",
    "url": "https://www.ranecommercial.com/legacy/note160.html",

@@ -4,17 +4,17 @@
  "section": "dynamics",
  "summary": "Turning down the sharp s, sh, z and t sounds of a voice for just the moment they last. A de-esser is a compressor that listens to the ess range only.",
  "choose": "When single consonants spit while the vowels are fine. If the whole voice is sharp, that is a tone problem: use a wide EQ dip or a moving band at 2 to 5 kHz (harshness, vocal-eq). If only five words in a song spit, turn those five esses down by hand. Before anything else ask what made them sharp: a boosted top, a bright microphone, fast compression, or a bright reverb. The same tool also takes pick noise off an acoustic guitar and spit off a hi-hat.",
- "why": "An ess is noise, not a note: a burst of 50 to 200 ms with nearly all of its energy above 4 kHz, where the ear is very sensitive. Its peak on the meter is often lower than that of the vowels, so a normal compressor does not catch it. It does the reverse: it turns the vowels down, make-up lifts everything, and the esses end louder against the words. Air boosts and saturation add more. So the detector must hear only the esses, and it must act and let go within one of them.",
+ "why": "An ess is noise, not a note: a burst of 50 to 200 ms. An s has nearly all of its energy above 4 kHz, sh begins near 2 kHz, and a little level there already sounds sharp. Its peak on the meter is often lower than that of the vowels, so a normal compressor does not catch it. It does the reverse: it turns the vowels down, make-up lifts everything, and the esses end louder against the words. Air boosts and saturation add more. So the detector must hear only the esses, and it must act and let go within one of them.",
  "steps": [
   "Listen to the voice in the mix at a normal level and mark the words that spit. Is it all esses, or a few? For a few, cut the clip at each ess and lower it by 3 to 6 dB with 5 ms fades. Done, and nothing else is touched.",
   "Else put the de-esser behind the compressor and the bright EQ, since those make the esses. If the compressor itself jumps at each ess, put a light one in front of it as well.",
-  "Find the range. Use the listen or solo function of the detector and sweep: the ess is loudest between 5 and 10 kHz for most voices, around 4 to 7 kHz for deep ones, 6 to 10 kHz for high ones. Take the spot where the esses leap out most against the vowels. Set the band about one octave wide.",
+  "Find the range. Use the listen or solo function of the detector and sweep: the ess is loudest between 5 and 10 kHz for most voices, around 4 to 7 kHz for deep ones, 6 to 10 kHz for high ones. Take the spot where the esses leap out most against the vowels. Set the band about one octave wide (Q 1.4). Check it on the reduction meter: it must work only while the ess sounds. If it moves all the time, the band is wrong or too wide, or the threshold too low.",
   "Choose what is turned down. Only the band (split) keeps the vowels full: normal choice for sung leads. The whole voice (wide) sounds more natural when the reduction is small and the esses stand alone, as in speech.",
   "Times: attack 0.5 to 2 ms, release 30 to 80 ms. The reduction must be gone when the vowel begins.",
-  "Lower the threshold until the loudest esses lose 3 to 6 dB and the vowels nothing. Watch the meter: it should jump on s, sh and t, and stand still on a held vowel.",
+  "With a ratio of 4:1 lower the threshold until the loudest esses lose 3 to 6 dB and the vowels nothing. Watch the meter: it should jump on s, sh and t, and stand still on a held vowel.",
   "Go on until the singer begins to lisp, then go back 2 dB. That is the limit of this stage. If more is needed, use two stages with 3 dB each, or treat the worst words by hand.",
   "Turn the voice up and listen on headphones or a small bright speaker, then again in the full mix. An ess that is right alone can be missing in the mix, and the words with it.",
-  "De-ess the copies harder than the lead: doubles, backing voices, the parallel compressed copy, and what is sent to reverb and delay."
+  "De-ess the copies harder than the lead, by 6 to 12 dB: doubles, backing voices, the parallel compressed copy (a squashed second copy mixed under the voice). What is sent to reverb and delay can lose 10 to 20 dB."
  ],
  "charts": [
   {
@@ -374,7 +374,7 @@
    "below": "vowels and consonants like t set it off, the voice dulls",
    "above": "esses pass, only air is taken",
    "moves": "lower for deep voices and for sh",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Boost of the detector, if you build it from a compressor",
@@ -441,10 +441,10 @@
   },
   {
    "name": "Esses turned down by hand",
-   "sweet": "-3 to -6 dB",
+   "sweet": "-6 to -3 dB",
    "range": "-10 to -1 dB",
-   "below": "not heard",
-   "above": "lisp",
+   "below": "lisp",
+   "above": "not heard",
    "moves": "fades of 5 ms at both ends",
    "basis": "estimate"
   }
@@ -520,7 +520,7 @@
   },
   {
    "name": "A sweeping filter that bites",
-   "change": "A fixed cut fails when the sharp spot moves on. A quick one-band de-esser at the spot where it hurts acts only as the sweep passes."
+   "change": "A fixed cut fails when the sharp spot moves on: it dulls the sound while the filter is elsewhere. A one-band de-esser at the spot where it hurts is the quick repair: move its band until the reduction meter works only at that moment of the sweep, and take the automatic threshold as a first try. A bell whose gain follows the level, with attack and release of its own, does better, since the times can be fitted to the sweep: begin with 5 ms and 100 ms, slower for a slow sweep. Compare on and off over the whole sweep."
   },
   {
    "name": "Vocoder and robot voices",

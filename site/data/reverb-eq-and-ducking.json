@@ -299,9 +299,9 @@
   {
    "name": "Dip in the return",
    "sweet": "-3 dB near 2 kHz, Q about 1",
-   "range": "0 to -6 dB at 1.5 to 3 kHz",
-   "below": "consonants spit",
-   "above": "hollow room",
+   "range": "-6 to 0 dB at 1.5 to 3 kHz",
+   "below": "hollow room",
+   "above": "consonants spit",
    "moves": "",
    "basis": "several"
   },
@@ -421,11 +421,19 @@
  "variants": [
   {
    "name": "Held down by its own input",
-   "change": "A follower (a control that reads the level) on the wet amount: the louder the dry sound, the less room. Hits stay dry, the space opens between them. Set how deep it goes and how fast it comes back, so that the tail fills the pauses. Wins on loops and arps, where no kick or voice leads."
+   "change": "A follower (a control that reads the level) on the wet amount: the louder the dry sound, the less room. Hits stay dry, the space opens between them. Set how deep it goes and how fast it comes back, so that the tail fills the pauses. Wins on loops and arps, where no kick or voice leads. It also lets a large room take little space: leave size and decay big, so the impression of size stays, and make the tail short by this control instead of shrinking the room."
   },
   {
    "name": "Duck one range",
    "change": "A dynamic EQ on the return, fed by the voice, dips only where the words are: about 10 dB at 1 kHz and 2 dB at 2 kHz in one example. The rest of the tail runs on, so nobody hears a pump. See dynamic-eq."
+  },
+  {
+   "name": "Colour on the tail",
+   "change": "With the reverb at 100 % wet in a lane of its own. A high-pass at 200 to 300 Hz with a small bump at the corner (Q about 1.2, 1 to 2 dB): the lows are gone and the room keeps presence. Drive in front of the reverb feeds it more overtones, so the tail gets denser and still dies smoothly. Drive behind it crushes the tail itself, rougher and longer. A widener behind it puts a wide room around a narrow lead, which stays firm in mono. Take one of these at a time, two in a row mostly fight each other."
+  },
+  {
+   "name": "Room that opens after the hit",
+   "change": "An envelope started by the kick or stab holds the gain of the wet lane at silence for the first 30 to 80 ms and then opens it. Check that it closes fully, one gain stage may leave a rest, two in a row do not. Any rest of the dry hit that slips through comes back as a second hit if a delay follows. This is how a kick gets a warehouse behind it without losing its punch, see techno."
   },
   {
    "name": "Dip the middle only",
@@ -441,7 +449,7 @@
   },
   {
    "name": "Deep hall hit",
-   "change": "Take the highs off before the reverb so that it does not hiss, then cut the band that piled up behind it until only the thump is left. Small, medium and large reverb side by side give body, space and tail."
+   "change": "For an impact put a low-pass in front of the reverb and close it (start at 2 kHz, down to about 300 Hz) until the click is gone and only a dark boom fills the room. Then cut the band that piled up behind the reverb until only the thump is left. Small, medium and large reverb side by side give body, space and tail. Leave the click in if the hit must cut through."
   },
   {
    "name": "Sweep in front of the room",
@@ -454,6 +462,7 @@
  ],
  "notes": [
   "In front or behind? On a send with a plain reverb both orders give exactly the same result, down to silence in a null test, against a common belief that only a cut in front keeps the lows from exciting the room. It matters when something that reacts to level stands between them (de-esser, compressor, drive), when the reverb itself distorts, when the filter moves while the tail rings, and on an insert. In doubt: repairs in front, tone behind.",
+  "Tame harshness before the echoes and the room. Otherwise each repeat and the whole tail carry the harsh tone on. The same holds for drive on a dry sound: drive, then filter, then reverb last. A reverb in front of heavy drive is lifted and crushed into a mess, unless that is the effect you want.",
   "Studies of finished expert mixes found returns cut near 200 Hz and 5 kHz, darker than most presets.",
   "The famous curve with 600 Hz and 10 kHz lets you send much more before the mix clouds. The price is warmth. For a single voice with guitar it is too thin.",
   "A shorter decay in the lows does part of the work of a low cut and keeps some body, see reverb-controls.",
@@ -465,11 +474,6 @@
   "Print dry and wet to two files if the mix goes to another place. The wet one can then still get its own low cut, level and fade."
  ],
  "refs": [
-  {
-   "name": "Filter placement around a reverb, null test, article of 16 November 2023",
-   "url": "https://www.production-expert.com/production-expert-1/abbey-road-reverb-trick-the-filter-placement-myth",
-   "read": "31 Dec 2026"
-  },
   {
    "name": "Intelligent audio production strategies informed by best practices, AES 53rd Conference, 2014",
    "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",

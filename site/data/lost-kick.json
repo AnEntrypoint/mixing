@@ -8,8 +8,8 @@
  "steps": [
   "Solo the kick at the level it has in the mix. If it is weak alone, look at one hit on a scope: height of the click, height of the body. Within 0 to 4 dB: fine. 6 to 10 dB apart: clip the click down to the body, or lower the click layer, then raise the kick by what you won. Strong alone: go on.",
   "Bypass the limiter, clipper and compressor on the output, at matched loudness. If the kick comes back, they took it. Less drive, then find what sets them off (step 6). Try this before you change the sample: a limiter shaves the body and leaves the click, so a kick can seem too clicky for that reason alone.",
-  "Mute the bass. If the kick grows, they overlap. Shorten the bass before each kick, or duck it by 3 to 6 dB, in a rolling line to silence for one sixteenth. Check that the first kick of a phrase is not stronger than the later ones: if it is, the tail of the last note lies under the hit.",
-  "Unmute, flip the polarity of the bass. If the kick gets fuller, keep the flip. If both are poor, the join is wrong: shift the bass by 0 to 3.5 ms, or move early bass notes (kick-and-bass-phase). A lift at 60 Hz does nothing while the lows cancel.",
+  "Mute the bass. If the kick grows, the bass takes it. A meter tells how: low-pass the pair at 120 Hz, read the peak of the kick alone, then of both. 2 dB or more higher with the bass: they overlap in time. Shorten the bass before each kick, or duck it (turn it down for a moment) by 3 to 6 dB, in a rolling line to silence for one sixteenth. Lower with the bass: they cancel, next step. About the same: the bass is simply too loud there, so take it down by 1 to 2 dB. Check that the first kick of a phrase is not stronger than the later ones: if it is, the tail of the last note lies under the hit.",
+  "Unmute, flip the polarity of the bass (turn its wave upside down). If the kick gets fuller, keep the flip. If both are poor, the join is wrong: shift the bass by 0 to 4 ms, or move early bass notes (kick-and-bass-phase). A lift at 60 Hz does nothing while the lows cancel.",
   "Low-pass the mix at 120 Hz and mute one part after another. Anything but kick and bass that sounds there (pad, tom loop, guitar, reverb, rumble) goes: low cut at 100 to 150 Hz.",
   "Look at beats 2 and 4. Mute the snare: does the kick get stronger there? Then both fronts add up and the output stage dips. Fade the first 1 to 3 ms of the main snare in, or take 3 to 6 dB of its attack, or clip it by about 5 dB. Keep the attack of snares that stand alone. Try the same with claps, loud hats and stabs on the beat.",
   "Now, with everything playing, judge the top. In a mix with many bright parts the kick needs a knock at 2.5 to 4 kHz: +1 to +3 dB there, or a very short hat or noise tick exactly on it, 10 to 18 dB under. It may sound too clicky with the bass alone. That is right.",
@@ -42,16 +42,22 @@
      "less drive, find what sets them off"
     ],
     [
-     "Mute the bass",
-     "the kick grows",
+     "Below 120 Hz: peak of the kick alone, then with the bass",
+     "2 dB or more higher with the bass",
      "overlap in time",
      "shorten or duck the bass"
     ],
     [
-     "Flip the polarity of the bass",
-     "the kick grows",
+     "The same",
+     "lower with the bass",
      "they cancel",
-     "keep it, or shift 0 to 3.5 ms"
+     "flip the polarity, or shift the bass 0 to 4 ms"
+    ],
+    [
+     "The same",
+     "alike, yet muting the bass frees the kick",
+     "bass too loud in the range of the kick",
+     "bass 1 to 2 dB down"
     ],
     [
      "Low-pass 120 Hz, mute the others",
@@ -408,10 +414,10 @@
   },
   {
    "name": "Tick layered on the kick, peak",
-   "sweet": "10 to 18 dB under",
-   "range": "6 to 24 dB under",
-   "below": "two sounds",
-   "above": "not heard",
+   "sweet": "-18 to -10 dB against the kick",
+   "range": "-24 to -6 dB",
+   "below": "not heard",
+   "above": "two sounds",
    "moves": "decay under 20 ms, no lows in it",
    "basis": "estimate"
   },
@@ -440,8 +446,8 @@
   },
   {
    "hear": "the kick seems slow or late",
-   "cause": "its weight comes after the click, or the bass is early",
-   "fix": "a sample with a quicker fall, bass parts a few ms earlier with it. In one repair 8 ms did more than any level"
+   "cause": "its weight comes late, well after the click",
+   "fix": "a sample with a quicker fall, then move the bass in steps of 1 ms until both land together. In one repair 8 ms earlier on the bass did more than any level"
   },
   {
    "hear": "compression made it clickier",

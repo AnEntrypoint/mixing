@@ -11,8 +11,8 @@
   "Draw the send as a block, off, on, off. Open it 10 to 20 ms before the word and close it right after, before the next sound. The full level (0 dB) is the normal value here, since it is only one moment.",
   "Listen to the return alone: only that word may be there. A trace of the word before means the block opens too early.",
   "Set the return with the track playing. The first repeat should be 6 to 10 dB under the dry word, clear enough to be followed. Check that the last audible repeat ends before the next phrase, or is at least 20 dB under it.",
-  "Ride the tail if it should build: feedback up towards 90 % while the gap lasts, then down to 30 % one or two beats before the next section. Keep a hand or a second line of automation ready that pulls it to zero.",
-  "Print long tails to audio. Then cut the end, fade it, filter it, reverse it, and take out everything under 300 to 500 Hz.",
+  "Ride the tail if it should build: feedback up towards 90 % while the gap lasts, then down to 30 % one or two beats before the next section. Draw the way down in the same moment as the way up and listen on past the section: a feedback that never comes back runs away later. Keep a hand ready that pulls it to zero.",
+  "Print long tails to audio, with a range that reaches well past the last note, or the tail is cut off. Then cut the end, fade it, filter it, reverse it, and take out everything under 300 to 500 Hz.",
   "Make room for the drums that return: duck the printed tail on each kick by 6 to 12 dB, or cut it at each kick and give every piece a short fade-in of 10 to 30 ms."
  ],
  "charts": [
@@ -510,6 +510,10 @@
    "change": "Delay mix, feedback and reverb rise over the whole way, a low cut behind them starts only near the end, a compressor over all comes in last and holds the dry note down so that the space steps forward. At zero everything is off. For live sets and quick transitions."
   },
   {
+   "name": "Echo that carries a gap",
+   "change": "In a break that has only rhythm play one short phrase and let it echo over the bar line at a dotted quarter. The echo keeps the key alive and is a counter rhythm of its own. Two or three hits of a coming lead, thrown into the same echo some bars before its entry, introduce it. The same echo fills the hole before a big drop without a new part."
+  },
+  {
    "name": "Played by hand",
    "change": "Give each part a button that opens its send only while pressed. One hit goes into the echo, the rest stays dry. Record the moves, keep the good ones. See psydub-and-dub."
   },
@@ -523,16 +527,29 @@
   },
   {
    "name": "Tails as material",
-   "change": "Ring out one word or pad chord into a huge reverb, print, reverse, cut and fade. Reversed tails become swells into the next section (gated-and-reverse-reverb, risers-and-impacts)."
+   "change": "Ring out one word, phrase or pad chord into a huge reverb and print it. Cut the notes off and keep the tail alone: an atmosphere that is in key with the song by itself. Fade its first beat in so that it sweeps in, and cut its lows before it lies under kick and bass. Reversed it becomes a swell into the next section (gated-and-reverse-reverb, risers-and-impacts)."
   },
   {
    "name": "Echo by editing",
    "change": "Copy the last syllable or slice to where the repeats should be, each 4 to 6 dB quieter and darker. Exact, and it stops when you say so."
+  },
+  {
+   "name": "Tail that opens while it dies",
+   "change": "The level of the hit starts an envelope with a long release (1 to 3 s) that moves a filter on the echo lane upward, for example a low-pass from 1 to 6 kHz. Works on single hits and chopped words. On running lines the envelope starts again with every note, so print the tail there and lay it over as audio."
+  },
+  {
+   "name": "Wobbling tail",
+   "change": "All in a fully wet lane: a delay of three sixteenths, a light resonator tuned to the key or a few Hz of frequency shift to smear it, a band-pass moved slowly by an LFO, a second delay at another value (two eighth triplets), reverb last. One mix control for the lane. Leave the first delay time still, that keeps the rhythm readable."
+  },
+  {
+   "name": "Frozen reverb as a pad",
+   "change": "Many reverbs have a freeze switch that holds the tail for ever. Cut the lows of a pluck, bring the reverb in slowly, and switch freeze on just after the start of a note, so that one clean chord hangs. Then move a band-pass over it, stepped in sixteenths, faster towards the end, and release it when kick and bass return."
   }
  ],
  "notes": [
   "Repeats and percent: at 30 % three repeats fall by 30 dB, at 50 % five, at 70 % ten, at 80 % sixteen, at 90 % thirty-three. Times the note value this gives the length of the tail.",
   "Let the old section ring softly into the new one, and on the way back the new one into the old. Neither stands alone and the change feels smooth. Clean both tails first.",
+  "A break may also empty instead of build: take parts away until only the reverb is left, then let the full melody enter at once. The jump in density makes the entry big without extra level, see levels-across-sections.",
   "A classic dub echo: about 0.7 s, in a triplet feel against the beat, four or five repeats, the return with a send into itself. Bass and drums stay high and dry, everything else comes and goes.",
   "Sweep the high cut of the loop while the tail rings: only long tails show it. If you also move the delay time, bring it back to the synced value before the next phrase.",
   "With sparse leads the feedback may go well up and the saturation down. There is nothing to cover.",

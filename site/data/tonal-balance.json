@@ -232,10 +232,10 @@
   {
    "name": "Slope of a full mix, 100 Hz to 4 kHz",
    "sweet": "-5 dB per octave",
-   "range": "-6 to -3 dB per octave",
+   "range": "-8 to -3 dB per octave",
    "below": "dark, closed",
    "above": "thin, tiring",
-   "moves": "jazz, folk and dub darker, electronic music brighter",
+   "moves": "jazz, folk and dub darker (to about -8), electronic music brighter (about -4.5)",
    "basis": "published"
   },
   {
@@ -376,7 +376,7 @@
   },
   {
    "name": "A corridor of finished tracks",
-   "change": "Hold the highest value at each frequency for the kick and bass part and for the fullest part of several tracks. Laid over each other they form a corridor. Bring yours into it, kick against kick, hats against hats. Fast and strong for club music. See reference-tracks."
+   "change": "Set the averaging time of the analyser to infinite with peak hold, so that it keeps the highest value at each frequency. Take one picture of the part with kick and bass alone and one of the fullest part, from three or more finished tracks. Laid over each other they form a corridor. One track alone shows no range. Bring yours into it, kick against kick, hats against hats, also single sounds from bare places of the track. Fast and strong for club music: most of the tonal work is then done at the start. See reference-tracks."
   },
   {
    "name": "By stages",
@@ -395,6 +395,9 @@
   "What a display shows depends on its tilt. Pink noise falls by 3 dB per octave without tilt, lies flat at 3 and rises by 1.5 at 4.5. A hit record falls by 5, by 2 or by 0.5. Compare only pictures with one tilt.",
   "Flat on an untilted analyser is white noise: painfully bright. Flat like pink noise is still too bright for most music, by about 2 dB per octave.",
   "Myth: professionals mix to a smile curve. Two shallow dips are a habit of dance music. Rock, folk, jazz and film music keep their low middle, and any mix without the range from 500 Hz to 2 kHz vanishes on a phone.",
+  "If the top is missing, first ask whether any part lives there. A ride, a shaker or a top loop fills it better than a lift of highs that are not in the sounds. You often notice the lack only after listening to other music.",
+  "A quick look for club music: take the loudest peak of the bass fundamental on the analyser as a ceiling that no other sound crosses, apart from the kick. It depends on the tilt of the display, so keep one setting, for example 4.5 dB per octave.",
+  "Copy the curve of a finished track, never its chain of devices. What a setting does depends on what comes in. For an album lay the mixes of the same record over each other as well, so that all come out alike.",
   "A cut in one range equals a lift of all others. Decide by what is easier and safer: cutting costs headroom nothing.",
   "In a study of 1501 mixes of ten songs, mostly rock, mixers differed first in loudness, then in brightness (18 % of all variation), then in bass (8 %). The balance point of the energy lay near 3.5 kHz by the measure used there, hardly ever under 2 kHz. Brightness is where you have the most freedom and the most risk.",
   "In the study of hits the low end was the only range in which styles differed beyond doubt. The strongest low peak of hip-hop stood 5 dB over electronic music and 8 dB over pop and rock.",

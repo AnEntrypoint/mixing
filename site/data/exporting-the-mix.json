@@ -9,13 +9,13 @@
   "Listen to the last 10 seconds before the range ends and to the first bar. Set the range from 2 seconds before the first sound to 1 or 2 seconds after the last echo is silent. Eight bars of tail are enough for most reverbs.",
   "Clear the output: room correction, analysers that change the level, reference tracks, test filters, loudness limiter. If you have a separate listening path behind the output, they already sit there and can't be printed.",
   "Look for solo and mute buttons that were left on, and for tracks that are switched off. Many wrong files come from here.",
-  "Choose the format: WAV or AIFF, stereo in one file, sample rate of the project, 32-bit float. Take 24-bit when the receiver can't read float. Normalise off, dither off for float.",
+  "Choose the format: WAV or AIFF, stereo in one file, sample rate of the project, 32-bit float. Take 24-bit when the receiver can't read float. Normalise (raising the file to full scale) off. Dither (a trace of noise that hides rounding errors) off for float.",
   "Read the peak once more. Between -6 and -3 dBFS is comfortable. For a 24-bit file it must be under 0.",
   "Name the file so that it explains itself: title_mix07_142bpm_48k_32f. No spaces at the ends, no word final.",
   "Mute your speakers, or lower the listening path, and export. Faster than real time is right for work inside the computer. With outside gear or tools that need it, take real time.",
   "Load the file into an empty session. Hear all of it once. Compare length, rate and peak. If you want proof, turn over its polarity against the project: only random modulation may remain.",
   "Make the other files from the same state, in one run: reference with limiter, version without voice, voice alone, stems. Set up a queue with a name for each job.",
-  "Listening copies in a coded format (MP3 320 or AAC 256 kbit/s) come from the lossless file, with peaks at -1 dBTP or lower. Never make a new file out of a coded one."
+  "Listening copies in a coded format (MP3 320 or AAC 256 kbit/s) come from the lossless file, with true peaks (the wave between the samples counts too) at -1 dBTP, or -2 dBTP when the copy is louder than -14 LUFS. Never make a new file out of a coded one."
  ],
  "charts": [
   {
@@ -102,7 +102,7 @@
     },
     {
      "name": "Guard limiter",
-     "set": "ceiling -6 dBFS or lower, last in the path",
+     "set": "ceiling -3 dBFS, just over the peaks of the mix, last in the path",
      "why": "a fast render can send loud garbage to the speakers"
     }
    ]
@@ -179,12 +179,12 @@
      "no upsampling, no 16-bit padded to 24, 1 dB of peak room"
     ],
     [
-     "Largest video site",
+     "YouTube",
      "FLAC or PCM, 48 kHz, 24-bit",
      "if coded: AAC or Opus, 320 kbit/s or more"
     ],
     [
-     "Open upload site for music",
+     "SoundCloud (help page below)",
      "lossless, advises 16-bit, 48 kHz",
      "0.5 to 1 dB of peak room, streams AAC up to 256"
     ],
@@ -225,7 +225,7 @@
    "name": "Sample rate",
    "sweet": "that of the project",
    "range": "44.1 to 96 kHz",
-   "below": "dull above half the rate",
+   "below": "everything over half the rate is missing: air and the finest top end",
    "above": "larger, nothing new in it",
    "moves": "48 kHz suits video, 44.1 kHz suits disc and DJ files",
    "basis": "published"
@@ -369,7 +369,7 @@
   "A correction tool on the output can also shift the level: one lowered it by 6.5 dB, and every meter behind it read wrong. Some warn you at the export. Don't rely on it.",
   "A plain peak meter doesn't see what lies between the samples. For a file that goes straight to listeners set the ceiling by true peak, see limiting.",
   "For a track that DJs play, leave an ending they can use: a simple rhythm or arpeggio without the bass, not bare silence. See mixes-for-club-and-stream.",
-  "A service only plays its best stream from a good file. A source under 256 kbit/s never gets the top one at one upload site, under 160 only the lowest."
+  "A service only plays its best stream from a good file. On SoundCloud a source under 256 kbit/s never gets the best stream, and one under 160 gets only the lowest."
  ],
  "refs": [
   {

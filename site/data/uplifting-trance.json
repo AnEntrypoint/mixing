@@ -8,12 +8,12 @@
  "steps": [
   "Note the times at 138: sixteenth 109 ms, eighth 217, dotted eighth 326, beat 435, bar 1739. Groups: kick, sub, middle basses, drums, lead stack, plucks and arps, pads and strings, voice, effects, returns (channels with only reverb or echo). Loop the anthem, the fullest part, and mix that first.",
   "Kick: weight 45 to 60 Hz, 150 to 220 ms, clear click at 2 to 5 kHz, peak -12 dBFS. It is over before the main bass note, so it needn't follow the chords in pitch.",
-  "Sub: a sine or a soft saw under a low-pass, one voice, in the middle, playing only the root. Choose the octave of each root so that all lie between 41 and 73 Hz (E1 to D2). Go through the chords one by one and level the notes by velocity until each is equally firm at 1 to 3 dB under the kick.",
+  "Sub: a sine or a soft saw under a low-pass, one voice, in the middle, playing only the root. Choose the octave of each root so that all lie between 41 and 78 Hz (E1 to D sharp 2, the one octave that holds every root). Go through the chords one by one and level the notes by velocity (how hard each is played) until each is equally firm at 1 to 3 dB under the kick.",
   "Middle basses: two to four layers that play above the sub, all low-cut at 150 Hz with 24 dB an octave. Give them jobs: one plucked in the off-beats, one rolling in sixteenths, one acid line on top. Low-pass the rolling one at 1 to 2 kHz so that it doesn't cover the kick's click. Together 4 dB under the kick.",
-  "Duck by layers, with two or three different settings. Sub to silence for one sixteenth (109 ms). Middle basses 8 to 10 dB, release 90 ms. Leads, pads and returns 4 to 6 dB, release 70 to 80 ms. If all get the same dip the whole mix breathes as one block.",
+  "Duck by layers (turn them down for a moment at each kick), with two or three different settings. Sub to silence for one sixteenth (109 ms). Middle basses 8 to 10 dB, release 90 ms. Leads, pads and returns 4 to 6 dB, release 70 to 80 ms. If all get the same dip the whole mix breathes as one block.",
   "Lead stack: a dry centre voice that carries the notes, a wide detuned layer 4 to 6 dB under it, an octave on top 8 to 10 dB under it. Low cut 250 Hz on the centre, 400 Hz on the wide one, 1 kHz on the octave. Group: dip 2 to 3 dB at 300 to 400 Hz and 1 to 3 dB at 3 kHz, compressor 2:1 with 1 to 2 dB. The group peaks 3 to 5 dB under the kick.",
   "Fit pads and strings around the lead. Low cut 300 Hz or more in the middle, 150 to 200 Hz at the sides, dip where the melody has its core (600 Hz to 2 kHz), wide. Mute them: the chord should get smaller, the melody clearer by only a little.",
-  "Drums: clap low-cut at 200 Hz with a short room, open hat on the off-beat, closed hat and a ride for the second anthem. Crash on the first beat, 8 dB under the kick, high-passed at 500 Hz.",
+  "Drums: clap low-cut at 200 to 250 Hz with a short room, open hat on the off-beat, closed hat and a ride for the second anthem. Crash on the first beat, 8 dB under the kick, high-passed at 500 Hz.",
   "Space: echo at a dotted eighth or a quarter on the lead, reverb 1.5 to 2 s in the anthem, 3 to 5 s in the break, both from the same return by automation or from two returns. Low cut 300 to 400 Hz, high cut 7 to 8 kHz. All returns 12 to 15 LU under the mix in the anthem, nearer in the break.",
   "Now the break. Lift pad, piano or voice by 3 to 6 dB there, but keep the whole 6 to 12 LU under the anthem at its quiet start and 1 to 3 LU under it at the end of the climb. Hold back sub, crash and full width. Take reverb tails down in the last beat. Then play from the climb into the anthem: the first bar must be the largest moment of the piece."
  ],
@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "Balance in the anthem",
    "basis": "estimate",
-   "text": "Peak of each group alone, the kick as measure. Saw stacks have flat peaks, so they are louder than they read here: if the kick seems small, lower the lead group before anything else. The numbers are ours.",
+   "text": "Peak of each group alone, the kick as measure. Saw stacks have flat peaks, so they are louder than they read here: if the kick seems small, lower the lead group before anything else. The numbers are ours. dBFS counts down from full scale, LU are the dB of a loudness meter, a slow meter shows the average (RMS) and not the peak.",
    "unit": "dB peak, kick = 0",
    "rows": [
     {
@@ -142,8 +142,7 @@
      "name": "Voice",
      "pan": 0,
      "width": 10,
-     "depth": 12,
-     "note": ""
+     "depth": 12
     },
     {
      "name": "Clap",
@@ -156,8 +155,7 @@
      "name": "Open hat",
      "pan": 10,
      "width": 15,
-     "depth": 30,
-     "note": ""
+     "depth": 30
     },
     {
      "name": "Pluck",
@@ -170,8 +168,7 @@
      "name": "Arp",
      "pan": 45,
      "width": 25,
-     "depth": 45,
-     "note": ""
+     "depth": 45
     },
     {
      "name": "Strings, pads",
@@ -202,7 +199,7 @@
     },
     {
      "name": "EQ",
-     "set": "-2.5 dB at 350 Hz, Q 1; -2 dB at 3 kHz, Q 0.9",
+     "set": "two wide dips: -2.5 dB at 350 Hz, Q 1; -2 dB at 3 kHz, Q 0.9",
      "why": "no cloud over the basses, no pain"
     },
     {
@@ -222,7 +219,7 @@
     },
     {
      "name": "Echo send",
-     "set": "dotted eighth 326 ms, ping-pong, 25 % feedback, low cut 400 Hz",
+     "set": "dotted eighth 326 ms, left and right in turn, 25 % feedback (2 or 3 repeats), low cut 400 Hz",
      "why": "motion between long notes"
     },
     {
@@ -487,7 +484,7 @@
   },
   {
    "name": "Roots of the sub",
-   "sweet": "41 to 73 Hz",
+   "sweet": "41 to 78 Hz",
    "range": "37 to 82 Hz",
    "below": "some chords lose their floor",
    "above": "some chords are a thin bass, not a sub",
@@ -538,11 +535,11 @@
   },
   {
    "name": "Returns against the mix in the anthem",
-   "sweet": "12 to 15 LU under it",
-   "range": "9 to 18 LU under it",
-   "below": "nearer: melody moves to the back row",
-   "above": "further: the wide layers stand bare",
-   "moves": "the break may come to 9",
+   "sweet": "-15 to -12 LU",
+   "range": "-18 to -9 LU",
+   "below": "the wide layers stand bare",
+   "above": "melody moves to the back row",
+   "moves": "the break may come to -9",
    "basis": "estimate"
   },
   {
@@ -554,7 +551,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Peak over loudness of the mix, before any limiter, anthem",
+   "name": "Peak (dBFS) minus loudness (LUFS, 3 s) of the mix, no limiter, anthem",
    "sweet": "10 to 12 dB",
    "range": "8 to 14 dB",
    "below": "stack already flat",
@@ -587,7 +584,7 @@
   {
    "hear": "some chords boom, some are weak",
    "cause": "roots lie in different octaves, or the room",
-   "fix": "move roots into 41 to 73 Hz, level by velocity, check on headphones"
+   "fix": "move roots into 41 to 78 Hz, level by velocity, check on headphones"
   },
   {
    "hear": "the anthem is loud and small",
@@ -607,7 +604,7 @@
   {
    "hear": "whole mix breathes",
    "cause": "one duck for all, or a bus compressor that hears the kick",
-   "fix": "different depths, detector of the bus compressor cut at 100 Hz"
+   "fix": "different depths, bus compressor at 1 dB or out. A low cut at 100 Hz in its detector (the path that steers it) helps only if the kick isn't the loudest above 100 Hz too"
   },
   {
    "hear": "melody blurs when chords change",
@@ -643,23 +640,18 @@
   }
  ],
  "notes": [
-  "Teaching pages of two makers give 120 to 140 and 125 to 150 beats a minute for trance. In a listening study over 65 % of trance and techno excerpts gave one clear tempo, so count echo and pump times from the written beat, not from half of it.",
+  "One teaching page gives 120 to 140 beats a minute for trance, another 125 to 150. In a listening study over 65 % of trance and techno excerpts gave one clear tempo, so count echo and pump times from the written beat, not from half of it.",
   "Partials move with the chords. A narrow dip that is right for A is wrong for F: use wide dips, or an EQ that follows the notes.",
   "A saw stack of 7 voices is 8 dB louder on a loudness meter than one voice, not 17: unlike voices add by power. So few loud voices beat many quiet ones for clearness.",
   "Bright leads under a slowly opening filter keep their force when the filter sits behind the drive. Watch the level: it rises by 6 to 12 dB. Let a compressor hold the last third.",
   "The second anthem should get one more part, not more level: ride, counter line, octave. The meter then rises by 0.5 to 1 LU by itself.",
   "White noise under the lead gives air at -20 dB. Duck it like the lead or it covers the click.",
-  "Left for mastering: 1 to 3 dB of limiting, a wide lift of 0.5 to 1 dB at the top, the ceiling. The ratio of break to anthem has to be right in the mix, since a limiter shrinks it by 1 to 3 LU."
+  "Left for mastering: the last 3 to 5 dB off the peaks by clipper and limiter together, a wide lift of 0.5 to 1 dB at the top, the ceiling. The ratio of break to anthem has to be right in the mix, since a limiter shrinks it by 1 to 3 LU."
  ],
  "refs": [
   {
    "name": "Tempo and genre, Learning Music, Ableton",
    "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Trance music, Native Instruments",
-   "url": "https://www.native-instruments.com/blogs/blog/trance-music",
    "read": "31 Dec 2026"
   },
   {

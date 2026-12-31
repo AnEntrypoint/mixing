@@ -8,7 +8,7 @@
  "steps": [
   "Finish the balance first with the fader at one place. Loop the song at low volume and mark every spot where the part vanishes or jumps out. Mark, don't fix. Under ten marks: do them by hand. Everywhere: go on with the next step.",
   "First pass on the audio itself, with clip gain (the level of a piece of audio, before all effects). Split or draw at the gaps between words. Bring loud words down and soft words up by about half of what they are off, until the phrases lie within about 6 dB of one another. Look at the wave for the coarse work, close your eyes for the rest.",
-  "In the same pass lower loud breaths by 4 to 8 dB, hard s sounds by 3 to 6 dB and single pops by 6 dB or a short low cut. Don't erase breaths, a voice without them seems cut out.",
+  "In the same pass lower loud breaths by 3 to 7 dB, hard s sounds by 3 to 6 dB and single pops by 6 dB or a short low cut. Don't erase breaths, a voice without them seems cut out.",
   "Now set the compressor. It should show 2 to 5 dB on most words, no longer 10 on a few. Listen for the tone staying the same from soft to loud.",
   "Second pass after the compressor, on the fader or, better, on a gain tool at the end of the chain. Play the whole mix at low level, a finger on the fader, and follow the words. Moves of 0.5 to 2 dB. Look away from the screen. Record it, repeat a passage in update mode, where the fader writes only while you touch it.",
   "Listen for the ends of phrases. Singers let the last word drop: lift it by 1 to 3 dB. Lift first words of a verse and the small notes that carry the groove. Let the high loud notes go down by 1 to 2 dB.",
@@ -123,8 +123,8 @@
     ],
     [
      "Middle",
-     "-20 in, -21.3 out (0.7 dB down)",
-     "-20 in, -21.3 out (0.7 dB down)"
+     "-20 in, -21.3 out (1.3 dB down)",
+     "-20 in, -21.3 out (1.3 dB down)"
     ],
     [
      "Soft",
@@ -211,12 +211,12 @@
   },
   {
    "name": "Breaths",
-   "sweet": "4 to 8 dB down",
-   "range": "0 to 15 dB down",
+   "sweet": "3 to 7 dB down",
+   "range": "0 to 12 dB down",
    "below": "gasps, worse after compression",
    "above": "gaps, unnatural",
-   "moves": "rap and close pop voices keep more",
-   "basis": "estimate"
+   "moves": "more reduction before heavy compression; rap and close pop voices keep more",
+   "basis": "once"
   },
   {
    "name": "Ramp between words",
@@ -326,6 +326,10 @@
    "change": "When screams and whispers need different tone too, not only level. Each track gets its own chain."
   },
   {
+   "name": "Against the bulge of a filter sweep",
+   "change": "A straight line on a filter's cutoff makes the level swell suddenly at one point, because the control packs 20 Hz to 20 kHz into a short travel. Print the sweep, look at the wave and draw a gain curve against the bulge, even if it goes down and up again in the middle of the rise. It looks wrong and comes in smoothly."
+  },
+  {
    "name": "Around zero on stage",
    "change": "Set the balance with the gains so that all faders stand at 0 dB. Then a pair of dB upward stays free for a moment that must step out, and you always find the way back. If something fails, move slowly: a slow fade is taken as meant."
   }
@@ -334,7 +338,7 @@
   "Order of worth when time is short: lead voice, then bass, then solos and answers, then snare fills. The rest rarely pays.",
   "Clip gain changes what goes into gates, compressors and drive. After heavy clip gain check their thresholds once more.",
   "Judge rides at low level and in the mix. In solo every part seems too uneven, and at high level all words seem clear.",
-  "Take meter and monitor correction or a safety limiter off while you ride: a limiter on the listening path flattens exactly what you try to hear.",
+  "Take a limiter or any driven tool off the listening path while you ride: it flattens exactly what you try to hear.",
   "Speech and film dialogue may be ridden with hardly any compression at all. It keeps a natural voice under changing music. See spoken-word.",
   "For a program: measure each word or note over 0.4 s, take the difference from the median of its section, correct by two thirds of it, limit moves to 4 dB, put ramps into gaps. Leave the fine pass to a person."
  ],

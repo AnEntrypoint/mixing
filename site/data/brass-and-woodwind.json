@@ -15,14 +15,14 @@
   "Compress for the job. One saxophone or solo trumpet: 3:1 to 5:1, attack 10 to 20 ms, release 100 to 200 ms, 6 dB at the most. A pop section that must stand still: firmer, on the group.",
   "Pan a section as one block. Three or four players inside 20 to 50 % on one side against keys or guitar, or a pair of takes at 60 to 80 % left and right. A soloist stands in the middle or a little aside.",
   "Give it one room. Raise the reverb until you hear it clearly, then take it back by 5 to 10 dB. Woodwind often needs only early reflections with about 10 ms of pre-delay.",
-  "Ride it in the mix: stabs up, held chords 2 to 4 dB down as soon as the voice enters."
+  "Ride it in the mix: stabs up, held chords 2 to 4 dB down as soon as the voice enters. Held notes then stand 8 to 12 LU under the voice and stabs 2 to 5 LU (LU is a step of loudness, equal to 1 dB)."
  ],
  "charts": [
   {
    "kind": "bands",
    "name": "Lowest and highest notes",
    "basis": "published",
-   "text": "Fundamentals only, rounded. Overtones reach 8 to 12 kHz when played hard.",
+   "text": "Fundamentals only, rounded. The two saxophones are not in the published list: their numbers follow from the written ranges. Overtones reach 8 to 12 kHz when played hard.",
    "rows": [
     {
      "name": "Horn",

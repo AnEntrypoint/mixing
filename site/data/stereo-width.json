@@ -6,9 +6,9 @@
  "choose": "When a part is broad by nature (pad, choir, strings, chords, room, effect) but sits narrow, or when the middle is so full that the lead has no air. Not for kick, sub, bass foundation or the lead voice itself. If the whole mix feels narrow, first make some parts narrower and give pairs their places (panning, narrow-mix): width is contrast. The limits on the finished stereo file belong to the mastering guide.",
  "why": "The ear hears width when left and right carry the same kind of sound but differ in detail: other pitch, time, phase, tone or notes. Two equal copies panned apart are still one sound in the middle. Everything that is equal on both sides is called middle, everything that differs is side. In one speaker only the middle is left. So every method has a price: what is wide by difference gets quieter, or hollow, when the sides are added up. The low end feels that most, because its waves are long and a small shift moves the whole tone sideways.",
  "steps": [
-  "Rank the parts. Middle: kick, sub, bass, snare, lead. A little wide: main synths, guitars as a pair, keys. Widest: pads, choirs, atmospheres, effects, returns. Only two or three parts may be really wide at once.",
+  "Rank the parts. Middle: kick, sub, bass, snare, lead. A little wide: main synths, guitars as a pair, keys. Widest: pads, choirs, atmospheres, effects, returns (the channels that carry only reverb or echo). Only two or three parts may be really wide at once.",
   "Get the part right in mono first. Fold it to one channel, set level and EQ, then open it again. When both sides move, faults are hard to judge.",
-  "Choose the method by what you have. Two takes: pan them apart. A synth: spread voices, partials or filters inside it. A finished mono file: side-only reverb or echo, mirrored EQ, a widener. A stereo file that is wide in the wrong place: EQ on the side signal.",
+  "Choose the method by what you have. Two takes: pan them apart. A synth: spread voices, partials (the single tones a sound is made of) or filters inside it. A finished mono file: side-only reverb or echo, mirrored EQ, a widener. A stereo file that is wide in the wrong place: EQ on the side signal.",
   "Set the lower limit. Everything below 120 to 150 Hz stays equal on both sides, for basses and stabs too. Use the tool's own limit, or split the part into a low and a high layer. Play different notes: the low tone must not walk from side to side.",
   "Raise the amount from zero while the whole mix plays, until the part opens, then take a quarter back. Lower its fader by 0.5 to 1 dB, since wide sounds louder and would win for that alone.",
   "Press mono. The part may get quieter by 1 to 3 dB, it may not get hollow, thin or vanish. If it does, less amount, a higher limit or another method.",
@@ -74,7 +74,7 @@
     [
      "Two real takes",
      "one hard left, one hard right",
-     "full, slightly quieter",
+     "full, up to 3 dB quieter against the middle",
      "guitars, backing voices, percussion"
     ],
     [
@@ -103,12 +103,12 @@
     ],
     [
      "Pitch pair",
-     "one copy 5 to 15 cents up, one down, about 10 ms late",
+     "one copy 5 to 15 cents (hundredths of a semitone) up, one down, about 10 ms late",
      "small holes that keep moving",
      "voices, synths, solos"
     ],
     [
-     "Widener from all-pass filters",
+     "Widener from all-pass filters (they turn phase, not level)",
      "each frequency leans to one side",
      "depends: compare with bypass",
      "pads, effects, tops of percussion"
@@ -121,7 +121,7 @@
     ],
     [
      "One side inverted",
-     "polarity switch",
+     "polarity switch (turns the wave upside down)",
      "gone",
      "never"
     ]
@@ -197,7 +197,7 @@
    "kind": "time",
    "name": "Loudness lost in mono when the sides go up",
    "basis": "measured",
-   "text": "Our own two test pieces. Dance: drums, bass and lead mostly in the middle. Quiet: wide pads and bells. Raising the sides of a wide piece by 6 dB costs nearly 3 LU for everyone who hears mono. Correlation fell from 0.93 to 0.74 and from 0.74 to 0.25.",
+   "text": "Our own two test pieces. Dance: drums, bass and lead mostly in the middle. Quiet: wide pads and bells. Raising the sides of a wide piece by 6 dB costs nearly 3 LU (loudness units, steps of 1 dB on a loudness meter) for everyone who hears mono. Correlation fell from 0.93 to 0.74 and from 0.74 to 0.25.",
    "x": "sides raised by, dB",
    "y": "LU lost in mono",
    "low": 0,
@@ -257,12 +257,12 @@
    "blocks": [
     {
      "name": "Sub layer",
-     "set": "sine, one voice, middle, up to 120 Hz",
+     "set": "sine on the root note, one voice, middle",
      "why": "stands still on every note"
     },
     {
      "name": "Body layer",
-     "set": "harmonics 2 and 3, low cut 120 Hz, middle, saturation if wanted",
+     "set": "harmonics 2 and 3 only (80 to 200 Hz for low notes), middle, saturation if wanted",
      "why": "readable in mono"
     },
     {
@@ -272,7 +272,7 @@
     },
     {
      "name": "Group",
-     "set": "one filter and one ducker for all three",
+     "set": "one filter and one ducker (turns it down at each kick) for all three",
      "why": "moves as one instrument"
     },
     {
@@ -308,7 +308,7 @@
    "range": "-6 to +4 dB",
    "below": "flat, close to mono",
    "above": "hollow middle, sound outside the speakers",
-   "moves": "at +3 dB a hard left sound leaks inverted to the right at -15 dB, at +6 dB at -9.5 dB",
+   "moves": "at +3 dB a hard left sound also comes out of the right speaker, inverted and 15 dB under the left one, at +6 dB only 9.5 dB under it",
    "basis": "estimate"
   },
   {
@@ -400,7 +400,7 @@
    "fix": "EQ on the side signal: a dip of 2 to 6 dB only there. Then a small overall reduction"
   },
   {
-   "hear": "fat unison chords blur the mix",
+   "hear": "fat unison chords (several detuned copies of every note) blur the mix",
    "cause": "many detuned voices in several parts",
    "fix": "single voice for fast and cutting parts, unison only where little else plays"
   },
@@ -423,7 +423,7 @@
  "variants": [
   {
    "name": "Inside a synth",
-   "change": "Fan out the stacked voices over filter, wave position or phase instead of pitch. The tuning stays firm and the low end clean. Or one filter for each side with a small offset between their cutoffs, moving in related but not equal cycles."
+   "change": "Fan out the stacked voices over filter, wave position or phase instead of pitch. The tuning stays firm and the low end clean. Or one filter for each side with a small offset between their cutoffs, moving in related but not equal cycles. A ring modulator or wave whose start phase differs a little between left and right does the same for a narrow lead, and a smaller offset repairs one that is too wide."
   },
   {
    "name": "Side reverb behind the hits",
@@ -432,6 +432,10 @@
   {
    "name": "Middle and sides shaped in opposite ways",
    "change": "Middle: more attack, less sustain. Sides: softer attack, more sustain. The two layers of one sound come apart (middle-and-sides)."
+  },
+  {
+   "name": "Wide tail, narrow source",
+   "change": "A widener or some distortion on the reverb return alone gives size round a lead that stays in the middle. One such effect, not two in a row. Or two delays in series, each with its own left and right pattern: the repeats spread by themselves."
   },
   {
    "name": "Two pads, two widths",
@@ -446,8 +450,16 @@
    "change": "A tool with several bands widens the top and leaves the rest. On a group rather than on the mix."
   },
   {
+   "name": "A little on every part",
+   "change": "A tool with several bands on nearly every lead and effect, each moved only slightly (90 to 120 % of the original width). For a mix that is right in tone and dynamics but sits flat in the middle. It shapes parts, it doesn't turn mono into wide."
+  },
+  {
+   "name": "Wide low-mid bed",
+   "change": "A detuned pad or saw line with low cut near 200 Hz, high cut near 2 kHz and less dry sound in its reverb becomes wide, far back and fills only that range. Play it only where the range is empty, or it turns to mud."
+  },
+  {
    "name": "More side out of the middle",
-   "change": "Beside the untouched sound add a quiet, widened copy of its middle. Subtle, for sounds that are wide already but weak outside."
+   "change": "Three faders: middle, side, and a widened copy of the middle alone. Bring the third up from nothing, about 12 to 6 dB under the middle, until the part opens, then check in mono that the middle has not become weaker. The sides that exist are not stretched further. For sounds that should be wider without seeming too wide."
   },
   {
    "name": "Tiny pitch and time tools",

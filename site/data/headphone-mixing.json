@@ -148,7 +148,7 @@
     },
     {
      "name": "Safety limiter",
-     "set": "-6 dBFS, should never work",
+     "set": "-3 dBFS peak, should never work",
      "why": "guards the ears against accidents"
     },
     {

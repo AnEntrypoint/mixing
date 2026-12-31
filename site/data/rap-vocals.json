@@ -6,16 +6,16 @@
  "choose": "For rap, trap, drill and grime, for spoken hooks, and for any voice whose rhythm counts more than its pitch. A melodic, tuned lead over a trap beat is half sung: take the times of vocal-compression and the space of vocal-space, and the low cut and doubles from here. If you have the beat only as one stereo file, read voice-over-a-finished-beat as well.",
  "why": "Rap packs up to ten syllables into a second, and the listener wants all of them over a beat whose sub and hats fill both ends of the range. So the voice lives in the middle: little chest, clear consonants, hardly any tail. A short release lets the compressor recover between syllables, which makes the voice even and also gives it drive. Reverb would fill the gaps in which the rhythm of the words lies.",
  "steps": [
-  "Edit first. Cut the gaps between lines, keep breaths that belong to the flow and lower them by 3 to 6 dB, take out the rest. Level lines and single words on the clip to within 4 to 6 dB. Check words that lie behind the beat by accident, but leave a laid-back flow as it is.",
+  "Edit first. Cut the gaps between lines, keep breaths that belong to the flow and lower them by 3 to 7 dB, take out the rest. Level lines and single words on the clip to within 4 to 6 dB. Check words that lie behind the beat by accident, but leave a laid-back flow as it is.",
   "Low cut: start at 100 Hz, 18 dB an octave, and raise it with the beat running until the voice gets small, then go back a little. Over a beat with a long low bass it may end at 130 Hz and higher. Listen for the sub: it should get firmer when the voice comes in, not softer.",
-  "Clear the middle: -2 to -4 dB near 500 Hz against the box, wide. Body lies at 300 to 600 Hz too, so stop when it turns nasal or thin.",
+  "Clear the middle: a wide cut (Q about 1) of 2 to 4 dB near 500 Hz against a boxy tone. Body lies at 300 to 600 Hz too, so stop when it turns nasal or thin.",
   "Compress in two steps. First 4:1, attack 1 to 5 ms, 2 to 4 dB on peaks. Then 2:1, attack 10 ms, 3 to 5 dB on nearly each word. Release about a 32nd note of the tempo, 60 to 110 ms (table below). Listen: the voice should lean on the beat, each syllable at the same distance.",
   "De-ess firmly, and in two or three light stages rather than one hard one: 2 to 4 dB in front of the bright EQ, 2 to 4 dB behind it, by hand on the worst words.",
   "Presence. If the voice is buried, +1 to +3 dB at 1 to 1.5 kHz brings it forward on small speakers. +1 to +3 dB at 3 to 5 kHz gives edge. Air from 10 kHz, +1 to +3 dB. Check each against the hats: if both hiss, lower the hats.",
-  "A little drive: tube or tape, 1 to 3 dB off the peaks. It thickens a dry voice better than reverb does.",
+  "A little drive (saturation of the tube or tape kind), 1 to 3 dB off the peaks. Go back when esses crackle. It thickens a dry voice better than reverb does.",
   "Level. Raise the lead until each word can be followed at a whisper. It ends near -3 to -1.5 LU against the whole mix, 808 or bass included (LU is a step of 1 dB on a loudness meter).",
-  "Place doubles on the last words of lines and on punch lines, 6 to 10 dB under, compressed harder. Ad-libs go to the sides at 40 to 80 %, band-passed from 300 Hz to 3 kHz, with more echo than the lead.",
-  "Space last. Verse: next to none. Short ambience or a room at a few percent, felt and not heard. An eighth or sixteenth echo, cut below 400 Hz and above 4 kHz, ducked by the lead, so that it fills only the gaps. More in the hook."
+  "Place doubles on the last words of lines and on punch lines, 6 to 10 dB under, compressed harder. Ad-libs (short shouts and answers between the lines) go to the sides at 40 to 80 %, band-passed from 300 Hz to 3 kHz, with more echo than the lead.",
+  "Space last. Verse: next to none. Short ambience or a room at 1 to 5 percent, felt and not heard. An eighth or sixteenth echo, cut below 400 Hz and above 4 kHz, ducked by the lead (turned down 6 to 10 dB while the voice sounds), so that it fills only the gaps. More in the hook."
  ],
  "charts": [
   {
@@ -26,7 +26,7 @@
    "blocks": [
     {
      "name": "Clip gain",
-     "set": "lines within 4 to 6 dB, breaths -3 to -6 dB",
+     "set": "lines within 4 to 6 dB, breaths -7 to -3 dB",
      "why": "even before any tool works"
     },
     {
@@ -283,8 +283,8 @@
   },
   {
    "name": "Dip against the box",
-   "sweet": "-2 to -4 dB near 500 Hz",
-   "range": "0 to -6 dB, 300 to 700 Hz",
+   "sweet": "2 to 4 dB near 500 Hz",
+   "range": "0 to 6 dB, 300 to 700 Hz",
    "below": "as from a wardrobe",
    "above": "hollow, only bite left",
    "moves": "",
@@ -337,11 +337,11 @@
   },
   {
    "name": "Reverb on the verse",
-   "sweet": "about 1 % wet, or 20 to 30 dB under the lead",
-   "range": "none to 15 dB under",
+   "sweet": "1 to 5 % wet on an insert, or a return 20 to 30 dB under the lead",
+   "range": "none, to a return 15 dB under the lead",
    "below": "fine: dry is a style",
    "above": "the flow blurs, the voice steps back",
-   "moves": "hook 5 to 10 dB more",
+   "moves": "hook 5 to 10 dB more. 1 % wet is 40 dB under the dry voice, 5 % is 26",
    "basis": "once"
   },
   {
@@ -365,7 +365,7 @@
   {
    "hear": "words sink when the bass note hits",
    "cause": "the bass has strong overtones at 200 to 800 Hz, or the bus compressor pulls the voice down",
-   "fix": "moving dip of 2 to 3 dB in the bass at 200 to 500 Hz while the voice sounds, voice routed past the drum and bass bus"
+   "fix": "moving dip of 2 to 3 dB in the bass at 200 to 500 Hz while the voice sounds. If a compressor on the whole mix does it, send the voice past the one that drums and bass go through"
   },
   {
    "hear": "sharp and tiring on headphones",
@@ -389,7 +389,7 @@
   },
   {
    "hear": "the end of each line is lost",
-   "cause": "the singer runs out of air",
+   "cause": "the rapper runs out of air",
    "fix": "lift the last word by 2 to 3 dB, double it"
   },
   {
@@ -413,7 +413,7 @@
   },
   {
    "name": "Telephone break",
-   "change": "The lead through the ad-lib filter for two or four bars before the drop, then full range again. The return feels twice as large."
+   "change": "The lead through the ad-lib filter for two or four bars before the drop, then full range again. The return feels much larger."
   },
   {
    "name": "Hook wider than the verse",

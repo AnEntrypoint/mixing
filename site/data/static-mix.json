@@ -22,7 +22,7 @@
    "kind": "levels",
    "name": "A first balance for a dance track",
    "basis": "estimate",
-   "text": "Each part measured alone over the full section with a loudness meter, against the kick. Bass and kick read lower on such a meter than their peaks suggest, since it counts lows less. A first balance for a song with a singer stands on what-a-mix-does.",
+   "text": "Each part measured alone over the full section with a loudness meter, against the kick. The unit is the LU, 1 LU is 1 dB on that meter. All together come out about 4.5 LU over the kick. Bass and kick read lower on such a meter than their peaks suggest, since it counts lows less. A first balance for a song with a singer stands on what-a-mix-does.",
    "unit": "LU against the kick, short-term loudness of each part alone",
    "rows": [
     {
@@ -56,6 +56,11 @@
      "note": "one side"
     },
     {
+     "name": "Reverbs and echoes together",
+     "db": -10,
+     "note": "about 14 LU under the whole mix, heard in gaps"
+    },
+    {
      "name": "Percussion, loops",
      "db": -11,
      "note": "pairs left and right"
@@ -64,11 +69,6 @@
      "name": "Pad",
      "db": -14,
      "note": "wide"
-    },
-    {
-     "name": "Reverbs and echoes together",
-     "db": -15,
-     "note": "heard in gaps"
     },
     {
      "name": "Effects, atmosphere",
@@ -186,7 +186,7 @@
     [
      "Film, speech",
      "speech",
-     "music 12 to 20 LU under it",
+     "music 10 to 15 LU under it",
      "every word at low volume"
     ]
    ]
@@ -321,10 +321,10 @@
   {
    "name": "One step back in depth",
    "sweet": "-6 dB dry, reverb unchanged",
-   "range": "-4 to -6 dB for twice the distance",
-   "below": "still in the same row",
-   "above": "two or three steps back at once",
-   "moves": "4 dB holds in a reverberant hall, 6 dB in the open",
+   "range": "-9 to -4 dB",
+   "below": "two steps back at once, the part is only quiet",
+   "above": "still in the same row",
+   "moves": "twice the distance costs 4 dB in a reverberant hall, 6 dB in the open",
    "basis": "published"
   },
   {
@@ -369,7 +369,7 @@
   "Mute any part: you miss it. Unmute it: it does not jump at you.",
   "At a whisper you hear the lead, the backbeat and the bass line.",
   "A finished record at the same loudness has other tone and polish, but voice, drums and bass stand in like order.",
-  "In mono no part disappears and none moves by more than about 1 to 2 dB.",
+  "In mono no part disappears and none moves by more than about 1 to 2 dB, a wide pad by up to 3 dB.",
   "Next day the first correction is under 2 dB."
  ],
  "faults": [
@@ -452,10 +452,14 @@
  "notes": [
   "A study of eight trained engineers mixing eight songs found the lead voice at -2.7 LU against the whole mix on average, with a spread of 1.6, clearly louder than any other track. It also found less low energy on every instrument after mixing, most of all on the snare, and wider panning the higher the sound, up to about 400 Hz.",
   "Start numbers fail when a sound's peak and its body are far apart. That is why kick peaks 10 dB over the bass are taught as well as 1 to 2 dB: the first belongs to a kick with a hard click. Look at the wave before you trust either.",
+  "Solo is for finding a fault, not for setting a level. A plain part sounds dull alone, because the beat it plays against is missing, and may be just right in the track.",
+  "A bass or lead made of layers has a balance of its own. Set it by the gains of the layers while the whole track plays. A mix that pleased in solo mostly needs more of the middle and top layers and less sub.",
   "A ghost layer, for example a second stab that only fills a gap, is right when the groove works without it and is poorer without it.",
-  "Several quieter kick layers add up to one loud kick. One published techno beat uses -7, -9 and -12 dB, the clap at -5 and the open hat at -14.",
+  "Several quieter kick layers add up to one loud kick. One worked techno beat has them at -7, -9 and -12 dB on the faders, the clap at -5 and the open hat at -14. Such fader numbers hold only for the samples used.",
+  "A quick look for dance music: with the analyser's slope setting always the same, take the peak of the bass fundamental as a ceiling line. A sound that rises above it at any moment is likely to cover the rest.",
+  "Play the whole track in a loop during a pause and listen without editing. An effect hit that has been too loud for days, or a loop that runs on by mistake, shows itself. Write it down at once, the ear gets used to it.",
   "A manual for dance music sets the leading low part to -10 dBFS and builds the rest around it, which leaves the sum several dB free. The figure is a convenience. What counts is that it is set first and stays the loudest peak.",
-  "After EQ and after any resampling check kick and bass once more: the cuts took level away, or the new file has another level.",
+  "Set levels again after EQ, compression and resampling: cuts take level away, a compressor changes how loud a part seems, a new file has another level. So don't polish a fader to 0.5 dB before that. Check kick and bass first.",
   "If a bass exists in several versions, select all and move them together, or their balance is lost.",
   "Before you add a new part to a full section, ask which running part can go or step back by 3 dB.",
   "When a drum doesn't speak, first lower the loudest lead by 2 dB. It is most often only that.",
@@ -476,11 +480,6 @@
   {
    "name": "How to mix electronic music, Waves",
    "url": "https://www.waves.com/how-to-mix-electronic-music",
-   "read": "31 Dec 2026"
-  },
-  {
-   "name": "Beat dissected: hard techno, Attack Magazine",
-   "url": "https://www.attackmagazine.com/technique/beat-dissected/dana-montana-inspired-techno/",
    "read": "31 Dec 2026"
   }
  ],
