@@ -1,0 +1,681 @@
+{
+ "slug": "group-compression",
+ "title": "Group compression",
+ "section": "dynamics",
+ "summary": "One compressor over several channels that belong together. Each hit moves all of them by the same amount, so they feel like one instrument. Often called glue.",
+ "choose": "When a group is balanced and still sounds like separate files: drum samples from different places, a stack of synths, a choir of doubles, kick and bass. Leave it out when the single sounds are uneven (treat those first), when the track already has little movement left, or when you cannot hear a gain at matched level. A loud hat or one wild tom is a matter for its own channel. For more body without touching the hits use parallel-compression, for the whole mix see mix-bus-chain.",
+ "why": "Sounds that rise and fall together are heard as belonging together. A shared compressor gives them exactly that: when the kick pushes the gain down by 2 dB, hats, shakers and room dip with it and come back together. It also gives different hits a similar front and brings tails up a little. The same mechanism is the danger. The loudest member decides about all the others, and every stage takes some of the difference between loud and quiet that later stages, and the mastering, also want.",
+ "steps": [
+  "Balance the group first and take care of single faults on their own channels. A compressor on a bad balance turns the wrong thing down. Keep the peaks of the group near -10 to -6 dBFS so that levels are comparable.",
+  "Put the compressor on the group, automatic make-up off, stereo link on, soft knee (6 dB) and ratio 2:1. Then exaggerate to find the times: threshold very low, ratio 10:1, until 10 dB or more are gone.",
+  "Set attack first. Begin at 30 ms and go shorter until the hits sit together but still have a front, mostly 10 to 30 ms.",
+  "Set release so that the group breathes with the pattern and is back before the next main hit, mostly 80 to 200 ms, or automatic. On dense percussion, where the needle never gets to zero, go by the groove and not by the needle.",
+  "Halve the make-up before you go on, so that nothing gets too loud. Then bring ratio down to 1.5:1 to 2:1 (4:1 for drums that should be firm) and raise the threshold until 1 to 3 dB are taken on the loudest hits.",
+  "If the kick drags the rest down, high-pass the detector at 80 to 150 Hz, or at about 200 Hz on a drum group (detector-filters).",
+  "Match the level within 0.5 dB and switch on and off while the whole mix plays. With: the hits stand closer together. Without: looser. If you cannot tell, take it off.",
+  "Listen for the two signs of too much: the snare gets flat, and the hats no longer ring out. Then go halfway back.",
+  "Set the group's fader again. If the group feeds a mix bus compressor as well, check the sum of both: 4 dB or more on the same hit is usually heard."
+ ],
+ "charts": [
+  {
+   "kind": "level",
+   "name": "Three uses, three curves",
+   "basis": "estimate",
+   "text": "Without make-up, 0 dB is the loudest hit of the group. Glue takes 3 dB from it and nothing from the quiet half. The detail lift starts far lower with a tiny ratio, so all of it is gently squeezed. The pump takes 7.5 dB. Ratios and amounts are taught, the thresholds follow from them.",
+   "from": -42,
+   "lines": [
+    {
+     "name": "Glue",
+     "kind": "down",
+     "threshold": -6,
+     "ratio": 2,
+     "knee": 6
+    },
+    {
+     "name": "Detail lift",
+     "kind": "down",
+     "threshold": -22,
+     "ratio": 1.2,
+     "knee": 6
+    },
+    {
+     "name": "Pump",
+     "kind": "down",
+     "threshold": -10,
+     "ratio": 4,
+     "knee": 3
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Gain over one bar of drums",
+   "basis": "worked",
+   "text": "A model group at 120 BPM: kick at 0 ms, snare at 500 ms and 2 dB lower, hats between them at -10 dB. Glue dips with each main hit and is back before the next. With a long release the group is turned down all the time and the snare gets less of its own. The pump is heard as movement.",
+   "lines": [
+    {
+     "name": "Glue: 2:1, 20 ms, 100 ms",
+     "points": [
+      [
+       0,
+       -0.0
+      ],
+      [
+       5,
+       -1.1
+      ],
+      [
+       10,
+       -1.8
+      ],
+      [
+       20,
+       -2.5
+      ],
+      [
+       40,
+       -2.6
+      ],
+      [
+       70,
+       -2.1
+      ],
+      [
+       100,
+       -1.5
+      ],
+      [
+       150,
+       -0.9
+      ],
+      [
+       200,
+       -0.6
+      ],
+      [
+       250,
+       -0.3
+      ],
+      [
+       350,
+       -0.1
+      ],
+      [
+       499,
+       -0.0
+      ],
+      [
+       505,
+       -0.9
+      ],
+      [
+       510,
+       -1.3
+      ],
+      [
+       520,
+       -1.7
+      ],
+      [
+       540,
+       -1.5
+      ],
+      [
+       570,
+       -1.1
+      ],
+      [
+       600,
+       -0.8
+      ],
+      [
+       650,
+       -0.5
+      ],
+      [
+       750,
+       -0.2
+      ],
+      [
+       770,
+       -0.2
+      ],
+      [
+       850,
+       -0.1
+      ],
+      [
+       999,
+       -0.0
+      ]
+     ],
+     "text": "2.7 dB on the kick, 1.7 on the snare"
+    },
+    {
+     "name": "Release 600 ms",
+     "points": [
+      [
+       0,
+       -1.0
+      ],
+      [
+       5,
+       -1.9
+      ],
+      [
+       10,
+       -2.4
+      ],
+      [
+       20,
+       -2.9
+      ],
+      [
+       40,
+       -2.9
+      ],
+      [
+       70,
+       -2.8
+      ],
+      [
+       100,
+       -2.7
+      ],
+      [
+       150,
+       -2.5
+      ],
+      [
+       200,
+       -2.3
+      ],
+      [
+       250,
+       -2.1
+      ],
+      [
+       350,
+       -1.8
+      ],
+      [
+       499,
+       -1.4
+      ],
+      [
+       505,
+       -1.9
+      ],
+      [
+       510,
+       -2.2
+      ],
+      [
+       520,
+       -2.2
+      ],
+      [
+       540,
+       -2.2
+      ],
+      [
+       570,
+       -2.1
+      ],
+      [
+       600,
+       -2.0
+      ],
+      [
+       650,
+       -1.8
+      ],
+      [
+       750,
+       -1.5
+      ],
+      [
+       770,
+       -1.5
+      ],
+      [
+       850,
+       -1.3
+      ],
+      [
+       999,
+       -1.0
+      ]
+     ],
+     "text": "never at rest"
+    },
+    {
+     "name": "Pump: 4:1, 5 ms, 200 ms",
+     "points": [
+      [
+       0,
+       -0.9
+      ],
+      [
+       5,
+       -6.7
+      ],
+      [
+       10,
+       -8.5
+      ],
+      [
+       20,
+       -8.7
+      ],
+      [
+       40,
+       -8.5
+      ],
+      [
+       70,
+       -7.8
+      ],
+      [
+       100,
+       -6.8
+      ],
+      [
+       150,
+       -5.3
+      ],
+      [
+       200,
+       -4.1
+      ],
+      [
+       250,
+       -3.2
+      ],
+      [
+       350,
+       -2.0
+      ],
+      [
+       499,
+       -0.9
+      ],
+      [
+       505,
+       -5.8
+      ],
+      [
+       510,
+       -6.9
+      ],
+      [
+       520,
+       -6.9
+      ],
+      [
+       540,
+       -6.6
+      ],
+      [
+       570,
+       -5.7
+      ],
+      [
+       600,
+       -4.9
+      ],
+      [
+       650,
+       -3.8
+      ],
+      [
+       750,
+       -2.3
+      ],
+      [
+       770,
+       -2.3
+      ],
+      [
+       850,
+       -1.5
+      ],
+      [
+       999,
+       -0.7
+      ]
+     ],
+     "text": "nearly 9 dB, back just before the next hit"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where to start, by group",
+   "basis": "estimate",
+   "text": "The recorded drum row is taught, the others are our starting points. Reduction is on the loudest moments.",
+   "head": [
+    "Group",
+    "Ratio",
+    "Attack",
+    "Release",
+    "Reduction",
+    "Listen for"
+   ],
+   "rows": [
+    [
+     "Recorded drums",
+     "2:1, firm 4:1",
+     "10 to 30 ms",
+     "80 to 150 ms",
+     "2 to 4 dB",
+     "snare still cracks, cymbals do not swell"
+    ],
+    [
+     "Programmed drums",
+     "2:1",
+     "10 to 30 ms",
+     "60 to 120 ms",
+     "1 to 3 dB",
+     "samples sound like one kit"
+    ],
+    [
+     "Percussion",
+     "2:1 to 3:1",
+     "5 to 15 ms",
+     "40 to 80 ms",
+     "1 to 3 dB",
+     "fronts close together, no wobble"
+    ],
+    [
+     "Kick and bass",
+     "2:1",
+     "20 to 40 ms",
+     "80 to 150 ms",
+     "1 to 2 dB",
+     "fronts of both feel tied, no buzz"
+    ],
+    [
+     "Synths and keys",
+     "1.5:1 to 2:1",
+     "10 to 30 ms",
+     "100 to 250 ms",
+     "1 to 3 dB",
+     "similar start of the notes"
+    ],
+    [
+     "Guitars, driven",
+     "1.5:1 to 2:1",
+     "20 to 30 ms",
+     "100 to 200 ms",
+     "0 to 2 dB",
+     "they are compressed already"
+    ],
+    [
+     "Backing voices",
+     "2:1 to 3:1",
+     "5 to 15 ms",
+     "100 to 250 ms",
+     "2 to 5 dB",
+     "one body, words still soft"
+    ],
+    [
+     "Strings, brass, choir",
+     "1.5:1",
+     "30 to 70 ms",
+     "300 ms or more",
+     "0 to 2 dB",
+     "only the climaxes move it"
+    ],
+    [
+     "Jazz and folk groups",
+     "1.1:1 to 1.5:1",
+     "20 to 40 ms",
+     "150 ms or auto",
+     "0 to 2 dB",
+     "cymbals and room stay where they are"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A drum or percussion group from in to out",
+   "basis": "estimate",
+   "text": "Order with settings. The compressor sees a cleaned group, the clipper takes what the slow attack let through.",
+   "blocks": [
+    {
+     "name": "EQ",
+     "set": "only what the whole group shares, 1 to 2 dB, cuts first",
+     "why": "the compressor should not react to a ring or a rumble"
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1, 20 ms, 100 ms, detector cut at 150 to 200 Hz, 2 dB",
+     "why": "glue"
+    },
+    {
+     "name": "Clipper",
+     "set": "1 to 2 dB on the tips",
+     "why": "takes the fronts the compressor left standing"
+    },
+    {
+     "name": "Trim",
+     "set": "to the loudness of bypass",
+     "why": "a fair comparison, and the bus behind it sees the same level"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Reduction, for glue",
+   "sweet": "1 to 3 dB, drums 2 to 4 dB",
+   "range": "0.5 to 6 dB",
+   "below": "nothing to hear",
+   "above": "snare and kick sink, everything else comes up",
+   "moves": "less when a mix bus compressor follows, 0 when the track has little range left",
+   "basis": "several"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1",
+   "range": "1.1:1 to 4:1",
+   "below": "only a level trim",
+   "above": "flat, the group gets small",
+   "moves": "4:1 for firm drums",
+   "basis": "several"
+  },
+  {
+   "name": "Attack",
+   "sweet": "10 to 30 ms",
+   "range": "3 to 60 ms",
+   "below": "fronts gone, group goes back",
+   "above": "nothing glued",
+   "moves": "shorter for ragged percussion",
+   "basis": "several"
+  },
+  {
+   "name": "Release",
+   "sweet": "80 to 200 ms, or automatic",
+   "range": "40 to 600 ms",
+   "below": "flutter, cymbals jump up",
+   "above": "turned down all the time, weak second hits",
+   "moves": "shorter at high tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Pump as an effect",
+   "sweet": "4:1 or more, 6 to 8 dB",
+   "range": "5 to 12 dB",
+   "below": "sounds like a mistake",
+   "above": "group vanishes on each kick",
+   "moves": "release so that it is back on the beat",
+   "basis": "once"
+  },
+  {
+   "name": "Detail lift",
+   "sweet": "1.2:1 with a very low threshold, 3 to 4 dB",
+   "range": "1.1:1 to 1.5:1, 2 to 6 dB",
+   "below": "no lift",
+   "above": "room and noise forward",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Detector high-pass",
+   "sweet": "80 to 150 Hz, drum group about 200 Hz",
+   "range": "none to 300 Hz",
+   "below": "kick drives everything",
+   "above": "only snare and hats count, kick runs free",
+   "moves": "none if the kick's pull is the wanted groove",
+   "basis": "several"
+  },
+  {
+   "name": "Stereo link",
+   "sweet": "100 %",
+   "range": "50 to 100 %",
+   "below": "the centre leans to the quieter side at each hit",
+   "above": "one loud side pulls down the other",
+   "moves": "50 to 90 % on wide groups without a strong centre",
+   "basis": "published"
+  },
+  {
+   "name": "Knee",
+   "sweet": "6 dB",
+   "range": "0 to 12 dB",
+   "below": "steps are heard at 3 dB and more",
+   "above": "works everywhere a little",
+   "moves": "hard only while you search for the times",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sum of all stages on one hit (channel, group, mix bus)",
+   "sweet": "under 6 dB",
+   "range": "0 to 10 dB",
+   "below": "nothing wrong",
+   "above": "flat, tired, no chorus lift",
+   "moves": "count them once per mix",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At matched level the group sounds closer together, not louder and not duller. The difference is small. If it is large, it is too much.",
+  "The needle moves on kick and snare and rests between them, or it swings in a way you could tap.",
+  "The snare still stands in front of its room, the hats ring out.",
+  "The step from verse to chorus is still there: the chorus is louder by about as much as without.",
+  "Muting the kick changes how loud the hats seem by less than 1 dB. More means the kick steers them."
+ ],
+ "faults": [
+  {
+   "hear": "hats and room swell between the hits",
+   "cause": "release short, reduction deep",
+   "fix": "half the reduction, release 150 ms, or hats out of this group"
+  },
+  {
+   "hear": "group ducks on each kick",
+   "cause": "lows drive the detector",
+   "fix": "detector high-pass, or give the kick its own path"
+  },
+  {
+   "hear": "snare is flat",
+   "cause": "attack too short or ratio too high",
+   "fix": "20 to 30 ms, 2:1"
+  },
+  {
+   "hear": "one open hat or tom pulls all down",
+   "cause": "a single part is too loud",
+   "fix": "fix that part, not the group"
+  },
+  {
+   "hear": "the picture sways left and right",
+   "cause": "channels unlinked with much reduction",
+   "fix": "link 100 %, or 80 % and 2 dB less"
+  },
+  {
+   "hear": "muddy after compressing",
+   "cause": "make-up lifted the low mids and tails",
+   "fix": "1 to 2 dB wide cut at 200 to 400 Hz in front, less make-up"
+  },
+  {
+   "hear": "exported stems do not add up to the mix",
+   "cause": "each stem met the group compressor alone",
+   "fix": "export groups as wholes, or see the note on stems below"
+  },
+  {
+   "hear": "chorus smaller than the verse",
+   "cause": "more parts push the same threshold",
+   "fix": "automate the threshold up, or less ratio"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kick and bass as one",
+   "change": "A bus-type compressor over both, attack 20 to 40 ms, 1 to 2 dB. The low fronts tie together and a plastic bass loses some of that. Set the times by exaggeration until the movement grooves with the pattern, then take it back."
+  },
+  {
+   "name": "Layers of one sound",
+   "change": "Dry print, wet print and a noise click of a lead go into one group with a coloured compressor. The click becomes part of the lead's own start instead of a tick beside it, and the peaks stay in check when a layer drops out (synth-leads)."
+  },
+  {
+   "name": "Middle and sides apart",
+   "change": "Gentle and soft knee in the middle, more ratio on the sides: the width comes forward. With only the kick in the detector and the sides as the target, the width pumps while the centre stands still (middle-and-sides)."
+  },
+  {
+   "name": "Colour as the reason",
+   "change": "Drive the group into a valve, transformer or transistor type for its tone, with 0 to 1 dB of reduction. Copy it with extreme settings to hear what it adds, then go back (compressor-types)."
+  },
+  {
+   "name": "Kick as an outside key",
+   "change": "Side groups give way to the kick by 1 to 3 dB. That is ducking, not glue, and is set by its own rules: see ducking."
+  },
+  {
+   "name": "Parallel path",
+   "change": "Leave the group untouched and add a flat copy beneath it. More body, all fronts intact (parallel-compression)."
+  },
+  {
+   "name": "At the source",
+   "change": "Shape or edit each sample so that fronts and tails match. More work and stronger than any group compressor, since each hit is treated alone."
+  }
+ ],
+ "notes": [
+  "What gives the group its form is attack and release. Dose with threshold and ratio last. Who doses first never hears what the times do, because at 2 dB they are nearly silent.",
+  "On a gentle setting the choice of time is small: in our own measurement on a test mix at 2:1 and 2 dB, attack of 10, 30 and 60 ms differed by less than 0.2 dB in how far the kick's front stood out. On a dense, driving track small changes of these times can still disturb the groove. If it works, leave them.",
+  "Peaks above the level of kick and bass on a finished group are often a snare and a hat that fall on one kick. A threshold just over the level of the bass folds back only these.",
+  "Smooth types that read their own output (feedback) suit groups, voices and the bus. Types that read the input are tighter and suit drums. For a neutral start take the clean stock compressor.",
+  "A group compressor does not win headroom. It changed peak against loudness by only 0.1 to 0.4 dB in our measurement. Use clipping for that.",
+  "Level comes first: the same threshold means something else after you add a part or raise the group by 2 dB. Check it again when the arrangement is complete.",
+  "Stems: when kick and bass must go out separately, take the shared dynamics off, keep the EQ, export both, and put the saved compressor back over a group of the two stems (stem-mixing, exporting-the-mix).",
+  "Metal and rock take 2:1, 10 ms and 3 to 4 dB even on the whole mix. In jazz 1.1:1 with a very low threshold, or 2:1 that touches only the loudest passages, is as far as it goes: more brings cymbals and spill up and flattens solos.",
+  "The bus over everything has its own page: mix-bus-chain. If you work into it from the start, see mixing-into-a-chain."
+ ],
+ "refs": [
+  {
+   "name": "API 2500 Bus Compressor Manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/4419505673620-API-2500-Bus-Compressor-Manual",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "mix-bus-chain",
+  "compressor-controls",
+  "attack-and-release",
+  "parallel-compression",
+  "drum-group",
+  "routing-and-groups",
+  "detector-filters",
+  "ducking"
+ ],
+ "terms": [
+  "glue compression",
+  "bus compression",
+  "glue",
+  "drum bus",
+  "subgroup",
+  "bus compressor",
+  "VCA compressor",
+  "stereo link",
+  "pump",
+  "cohesion",
+  "group bus"
+ ]
+}

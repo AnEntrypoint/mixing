@@ -1,0 +1,742 @@
+{
+ "slug": "kick-and-bass-phase",
+ "title": "Lining up kick and bass",
+ "section": "lowend",
+ "summary": "Where the tail of the kick meets a bass note, their slow waves add or cancel. Moving one of them by a few milliseconds, or turning its phase, decides whether the low end is firm or full of holes.",
+ "choose": "When kick and bass sound at the same time for at least one wave (20 ms at 50 Hz) and their pitches are close: long kicks, sustained sub, 808 bass under a kick, a sub sample layered with a drum. Not when they alternate cleanly: if the kick has fallen by 25 to 30 dB before the bass begins, phase changes nothing. Then shorten or duck instead (kick-and-bass-ducking) and spare yourself this page. For two microphones on one drum and for the basics see phase-and-polarity.",
+ "why": "A tone of 50 Hz takes 20 ms for one wave. If the bass starts 10 ms earlier or later against the kick's tail, help becomes harm. Only the lowest partial (the fundamental) of the bass meets the kick this way, so only that has to be lined up. The pitch of a kick falls, so its phase runs through all positions and comes to rest only in the tail. If kick and bass start in exactly the same way each time, their sum is the same on every beat, and one correction holds for the whole song. If either starts at random, no correction can hold.",
+ "steps": [
+  "Finish the sound first. Saturation, EQ, band splits, phase effects and new kick samples all move the wave. Lining up comes after them, and has to be checked again if you change one of them.",
+  "Make both repeat. In the bass: random start phase 0 %, one voice, phase restarted on each note, volume down to zero before the next note. An analogue or free-running source must be sampled first: take one good hit and use that each time.",
+  "Put an oscilloscope on the group of kick and bass, or lay one on each track in two colours. Window: a quarter note, in time with the song. Switch the ducking off for now. If the bass has upper layers, mute them and look at the sub alone. Don't use a low-pass to see the lows, since it turns the wave you want to measure.",
+  "Look at the join. Good: the last waves of the kick run on into the first wave of the bass as one line. Bad: a dent, a spike or two downward swings in a row. To see small remains, put 24 dB of gain before the scope and take 24 dB off behind it.",
+  "First try the free cures. Flip the polarity of the bass and keep the smoother join. Then shorten the bass notes until each reaches zero before the next note or kick, then the kick's tail. Often that is all.",
+  "Move the bass in small steps with a sample delay. The track delay of many programs is too coarse. For long notes in slow styles, slide each note by eye until both waves run together. Half a wave is the most you ever need (10 ms at 50 Hz), a quarter wave with the polarity switch. Mostly it has to go earlier: then delay the kick and everything else instead, or use a tool that reports its delay to the program.",
+  "Stop where the sum looks even, not where it is highest. With a loud tail, exactly in step means a peak above the kick. About a quarter turn away the peak stays and nothing is lost (first chart).",
+  "Unmute the upper layers and move them by the same amount if they belong to one sound. Switch the ducking on again: it can be milder now. If the volume shape is locked to the beat, put it behind the delay.",
+  "Test every note of the bass and every section against the kick. If the notes change, a fit made on the root is wrong for the others. Then keep the note that meets the kick on the root, or clear the overlap by ducking the sub.",
+  "Listen on a system that plays 40 Hz, in mono, with the correction on and off at the same level. On small speakers the difference is slight, on a club system it is large."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "What the first bass note gets from the tail",
+   "basis": "worked",
+   "text": "Calculated: both at 49 Hz, bass 1 dB below the kick, first note a sixteenth after the kick at 140 BPM. The tail has fallen by 6 dB there. At 0 the two are in step: the pair peaks 2.7 dB over the kick. At 180 they are opposed: no peak, but the first two waves of the note are 5.3 dB weaker than the bass alone. Near 90 degrees the peak stays that of the kick and nothing is lost. With the tail 12 dB down the lows change by only +1.6 to -1.9 dB.",
+   "x": "degrees between tail and note",
+   "y": "dB",
+   "lines": [
+    {
+     "name": "Peak of the pair over the kick",
+     "points": [
+      [
+       -180,
+       0.0
+      ],
+      [
+       -150,
+       0.0
+      ],
+      [
+       -120,
+       0.0
+      ],
+      [
+       -90,
+       0.0
+      ],
+      [
+       -60,
+       1.6
+      ],
+      [
+       -30,
+       2.4
+      ],
+      [
+       0,
+       2.7
+      ],
+      [
+       30,
+       2.2
+      ],
+      [
+       60,
+       1.4
+      ],
+      [
+       90,
+       0.0
+      ],
+      [
+       120,
+       0.0
+      ],
+      [
+       150,
+       0.0
+      ],
+      [
+       180,
+       0.0
+      ]
+     ],
+     "text": "tail 6 dB down"
+    },
+    {
+     "name": "Lows of the first note against the bass alone",
+     "points": [
+      [
+       -180,
+       -5.3
+      ],
+      [
+       -150,
+       -3.8
+      ],
+      [
+       -120,
+       -1.0
+      ],
+      [
+       -90,
+       1.0
+      ],
+      [
+       -60,
+       2.3
+      ],
+      [
+       -30,
+       3.0
+      ],
+      [
+       0,
+       3.4
+      ],
+      [
+       30,
+       3.2
+      ],
+      [
+       60,
+       2.3
+      ],
+      [
+       90,
+       0.8
+      ],
+      [
+       120,
+       -1.2
+      ],
+      [
+       150,
+       -3.6
+      ],
+      [
+       180,
+       -5.3
+      ]
+     ],
+     "text": "tail 6 dB down"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "The join on the scope",
+   "basis": "worked",
+   "text": "The same two sounds, sum of kick and bass, the note starts at 107 ms. In step the wave grows past the height of the kick. Opposed it collapses for two waves and comes back late. You hear a hole or a blurred first note.",
+   "x": "ms after the kick",
+   "y": "% of the kick's peak",
+   "lines": [
+    {
+     "name": "In step",
+     "points": [
+      [
+       94.0,
+       28
+      ],
+      [
+       96.0,
+       -5
+      ],
+      [
+       98.0,
+       -36
+      ],
+      [
+       100.0,
+       -52
+      ],
+      [
+       102.0,
+       -49
+      ],
+      [
+       104.0,
+       -28
+      ],
+      [
+       106.0,
+       2
+      ],
+      [
+       108.0,
+       42
+      ],
+      [
+       110.0,
+       107
+      ],
+      [
+       112.0,
+       130
+      ],
+      [
+       114.0,
+       81
+      ],
+      [
+       116.0,
+       4
+      ],
+      [
+       118.0,
+       -74
+      ],
+      [
+       120.0,
+       -124
+      ],
+      [
+       122.0,
+       -128
+      ],
+      [
+       124.0,
+       -85
+      ],
+      [
+       126.0,
+       -12
+      ],
+      [
+       128.0,
+       65
+      ],
+      [
+       130.0,
+       117
+      ],
+      [
+       132.0,
+       126
+      ],
+      [
+       134.0,
+       88
+      ],
+      [
+       136.0,
+       19
+      ],
+      [
+       138.0,
+       -56
+      ],
+      [
+       140.0,
+       -110
+      ],
+      [
+       142.0,
+       -123
+      ],
+      [
+       144.0,
+       -91
+      ],
+      [
+       146.0,
+       -26
+      ],
+      [
+       148.0,
+       48
+      ],
+      [
+       150.0,
+       103
+      ],
+      [
+       152.0,
+       120
+      ],
+      [
+       154.0,
+       94
+      ],
+      [
+       156.0,
+       33
+      ],
+      [
+       158.0,
+       -39
+      ],
+      [
+       160.0,
+       -96
+      ],
+      [
+       162.0,
+       -118
+      ]
+     ],
+     "text": "grows"
+    },
+    {
+     "name": "Opposed",
+     "points": [
+      [
+       94.0,
+       28
+      ],
+      [
+       96.0,
+       -5
+      ],
+      [
+       98.0,
+       -36
+      ],
+      [
+       100.0,
+       -52
+      ],
+      [
+       102.0,
+       -49
+      ],
+      [
+       104.0,
+       -28
+      ],
+      [
+       106.0,
+       2
+      ],
+      [
+       108.0,
+       19
+      ],
+      [
+       110.0,
+       -14
+      ],
+      [
+       112.0,
+       -39
+      ],
+      [
+       114.0,
+       -25
+      ],
+      [
+       116.0,
+       -1
+      ],
+      [
+       118.0,
+       25
+      ],
+      [
+       120.0,
+       42
+      ],
+      [
+       122.0,
+       45
+      ],
+      [
+       124.0,
+       30
+      ],
+      [
+       126.0,
+       4
+      ],
+      [
+       128.0,
+       -24
+      ],
+      [
+       130.0,
+       -45
+      ],
+      [
+       132.0,
+       -49
+      ],
+      [
+       134.0,
+       -36
+      ],
+      [
+       136.0,
+       -8
+      ],
+      [
+       138.0,
+       23
+      ],
+      [
+       140.0,
+       47
+      ],
+      [
+       142.0,
+       54
+      ],
+      [
+       144.0,
+       41
+      ],
+      [
+       146.0,
+       12
+      ],
+      [
+       148.0,
+       -22
+      ],
+      [
+       150.0,
+       -48
+      ],
+      [
+       152.0,
+       -57
+      ],
+      [
+       154.0,
+       -45
+      ],
+      [
+       156.0,
+       -16
+      ],
+      [
+       158.0,
+       20
+      ],
+      [
+       160.0,
+       49
+      ],
+      [
+       162.0,
+       61
+      ]
+     ],
+     "text": "collapses"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How far is how much",
+   "basis": "worked",
+   "text": "A quarter wave (90 degrees) in ms and in samples. Past 120 degrees two equal tones are weaker than one. One sample is 0.4 degrees at 50 Hz, so steps smaller than that change nothing.",
+   "head": [
+    "Note",
+    "Quarter wave",
+    "Samples at 48 kHz",
+    "Half wave, the most you need"
+   ],
+   "rows": [
+    [
+     "E1, 41 Hz",
+     "6.1 ms",
+     "291",
+     "12.1 ms"
+    ],
+    [
+     "F1, 43.7 Hz",
+     "5.7 ms",
+     "275",
+     "11.5 ms"
+    ],
+    [
+     "G1, 49 Hz",
+     "5.1 ms",
+     "245",
+     "10.2 ms"
+    ],
+    [
+     "A1, 55 Hz",
+     "4.5 ms",
+     "218",
+     "9.1 ms"
+    ],
+    [
+     "C2, 65.4 Hz",
+     "3.8 ms",
+     "183",
+     "7.6 ms"
+    ],
+    [
+     "E2, 82.4 Hz",
+     "3.0 ms",
+     "146",
+     "6.1 ms"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Where the lining up sits",
+   "basis": "estimate",
+   "text": "On the bass. The order follows from the rule that everything which turns the wave comes before.",
+   "blocks": [
+    {
+     "name": "Bass source",
+     "set": "random phase 0 %, start point chosen by ear for the best attack",
+     "why": "every note the same"
+    },
+    {
+     "name": "Tone",
+     "set": "EQ, drive, band tools",
+     "why": "all of them move the wave"
+    },
+    {
+     "name": "Lining up",
+     "set": "delay 0 to 5 ms or phase turn up to 90 degrees, polarity switch",
+     "why": "one value for the whole song"
+    },
+    {
+     "name": "Volume shape",
+     "set": "locked to the beat, last",
+     "why": "its silence stays on the beat"
+    },
+    {
+     "name": "Scope on the group",
+     "set": "window of a quarter note",
+     "why": "shows the sum"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Random start phase of the bass",
+   "sweet": "0 %",
+   "range": "0 %",
+   "below": "cannot be lower",
+   "above": "each note sums differently: one bar full, one thin",
+   "moves": "the same for every layer that carries lows. Fine on pads and leads",
+   "basis": "several"
+  },
+  {
+   "name": "Start point in the wave",
+   "sweet": "where the attack is best, by ear",
+   "range": "anywhere, but fixed",
+   "below": "at a zero crossing: soft start",
+   "above": "far from zero: click at each note",
+   "moves": "fit to the kick elsewhere, since turning it changes the attack of every note",
+   "basis": "several"
+  },
+  {
+   "name": "Kick tail when the first note starts",
+   "sweet": "20 dB or more under its peak",
+   "range": "12 dB under to silence",
+   "below": "nothing left to line up",
+   "above": "phase decides over 3 dB more or 5 dB less",
+   "moves": "a long, boomy kick needs lining up or ducking",
+   "basis": "worked"
+  },
+  {
+   "name": "Angle between tail and note",
+   "sweet": "0 to 60 degrees with a quiet tail, 75 to 90 with a loud one",
+   "range": "0 to 90 degrees",
+   "below": "cannot be lower than in step",
+   "above": "past 120 degrees the first note is thinner than without the kick",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Shift of the bass by delay",
+   "sweet": "0 to 3.5 ms",
+   "range": "up to 7 ms",
+   "below": "no change under 0.5 ms (9 degrees at 50 Hz)",
+   "above": "groove changes, the attack drags or rushes",
+   "moves": "lower notes need more",
+   "basis": "several"
+  },
+  {
+   "name": "Phase turn by a rotation tool",
+   "sweet": "up to 90 degrees each way, plus the polarity switch",
+   "range": "the same",
+   "below": "no change",
+   "above": "alone it can sound drastic",
+   "moves": "keeps the timing and most of the attack",
+   "basis": "once"
+  },
+  {
+   "name": "Fade-in on held bass notes",
+   "sweet": "5 to 20 ms",
+   "range": "0 to 80 ms",
+   "below": "the notes clash at the start",
+   "above": "late and soft",
+   "moves": "covers what can't be lined up, since a kick is seldom on the pitch of the bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silence before the next kick",
+   "sweet": "5 to 15 ms",
+   "range": "0 to 40 ms",
+   "below": "the kick starts off the zero line and peaks higher",
+   "above": "gaps in the line",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut, if any",
+   "sweet": "same corner and slope on both, 12 dB per octave",
+   "range": "none to 18 dB per octave",
+   "below": "no fault",
+   "above": "a 30 Hz cut turns 50 Hz by 53 degrees at 12 dB, 185 at 48 dB per octave",
+   "moves": "leave it off synthesized lows",
+   "basis": "worked"
+  },
+  {
+   "name": "Layers of a recorded kick, sample against microphone",
+   "sweet": "under 0.3 ms apart",
+   "range": "0 to 1 ms",
+   "below": "no fault",
+   "above": "click doubled, then hollow",
+   "moves": "match the first swing direction as well",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The scope shows the same picture on each beat of the bar.",
+  "The first kick after a rest and the tenth kick have the same peak.",
+  "Pair no more than 1 dB over the kick alone.",
+  "Flip the polarity of the bass: it gets clearly thinner at the join. If it gets fuller, keep the flip. If both positions sound alike, there is no overlap worth treating, or you stand at the quarter turn. Both are fine.",
+  "Bass sounds like one long pull after the kick, not like a hiccup, on speakers that play the lows."
+ ],
+ "faults": [
+  {
+   "hear": "every bar has another weight",
+   "cause": "random phase, free oscillators, detuned voices in the lows",
+   "fix": "phase fixed, one voice, or play a sample of the bass"
+  },
+  {
+   "hear": "muddy, the bass seems to lie on top of the kick",
+   "cause": "dent at the join",
+   "fix": "polarity, then delay, then a little rotation"
+  },
+  {
+   "hear": "EQ lift at 60 Hz brings nothing",
+   "cause": "the lows cancel there",
+   "fix": "line up or shorten. You can't lift what is cancelled"
+  },
+  {
+   "hear": "aligned, but the peak is still 3 dB up",
+   "cause": "two loud low tones in step",
+   "fix": "shorten, or take the lowest partial out of the first note. Phase tightens, it does not remove a peak"
+  },
+  {
+   "hear": "good in the verse, hollow in the next part",
+   "cause": "the bass plays another note, or the kick changed",
+   "fix": "check each note. Duck the sub fully if the line moves much"
+  },
+  {
+   "hear": "bass lost its attack after the fix",
+   "cause": "start phase turned in the synth",
+   "fix": "set it back, use a delay or bend the kick instead"
+  },
+  {
+   "hear": "fit is gone the next day",
+   "cause": "an EQ, a multiband or an update moved the wave",
+   "fix": "print kick and bass to audio when they fit"
+  },
+  {
+   "hear": "low end of a stereo bass gets a hollow, moving tone",
+   "cause": "left and right were shifted by different amounts",
+   "fix": "same values on both sides, or mono below 120 Hz"
+  },
+  {
+   "hear": "kick sounds late and slow",
+   "cause": "its weight arrives after the click, or the bass is early",
+   "fix": "shorter kick or steeper pitch fall. In one repair the bass parts went 8 ms earlier"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bend the kick, leave the bass",
+   "change": "Move the last bend of the kick's pitch curve by a hair until the tail hits the note well. Nobody hears the change in pitch, while a turned bass is heard on each note. Best with synthesized kicks. Look at the curve on a linear scale. Go up or down, whichever needs less."
+  },
+  {
+   "name": "Delay the bass",
+   "change": "Works with any sample or recording. The attack stays as it is, the note moves on the grid. Mechanical styles show it first: listen to the groove, not only to the lows."
+  },
+  {
+   "name": "Rotate the bass",
+   "change": "A tool that turns phase and leaves the timing. A small delay plus a small turn often beats either alone. Tools that smear phase for tone (dispersers) are not made for this: use them before, line up after."
+  },
+  {
+   "name": "Turn the sub oscillator only",
+   "change": "If the lowest partial has its own oscillator, turn that one until it continues the kick. The layers above keep their best attack. The ear does not mind that they stand differently."
+  },
+  {
+   "name": "Make it needless",
+   "change": "Mute the lowest partial of the bass while the kick rings, and there is nothing to line up, whatever the note. Stronger and more tolerant than any alignment: see kick-and-bass-ducking and bass-bands."
+  },
+  {
+   "name": "Two bass tracks with two duties",
+   "change": "The note under or right after the kick stays on the root on one track, lined up once. A copy plays everything between the kicks and may move freely. The groove can change without hurting the join."
+  },
+  {
+   "name": "Recorded kit and bass guitar",
+   "change": "A player never repeats a wave, so don't chase single waves. Check polarity of bass direct, amplifier and kick microphone against each other, tighten the notes that are more than 20 ms off, and keep the 40 to 80 Hz range for one of the two."
+  }
+ ],
+ "notes": [
+  "Is a shift under 25 ms inaudible? As a separate echo, yes. As groove and tone, no: 3 to 5 ms already change the weight and the feel of a straight bassline. Take the smallest shift that fits.",
+  "Fractions of a sample make no difference to a sub. At 50 Hz one sample is under half a degree.",
+  "A resampled bass often starts a fraction of a millisecond off the grid. Check it before any EQ.",
+  "Two basses on two channels get the same shift, or they fall apart.",
+  "A band split at 100 Hz that does nothing still delays 50 Hz by about 5 ms. Never put it on only one of the two after lining up.",
+  "In fills cut the bass at each extra kick and start the same bass slice again behind it. The relation you like is then repeated.",
+  "A tight bass of a dance track is mostly this: identical notes, a kick that ends in time and a clean join. No compressor needed."
+ ],
+ "refs": [],
+ "related": [
+  "kick-and-bass",
+  "kick-and-bass-ducking",
+  "phase-and-polarity",
+  "latency-and-alignment",
+  "tuning-the-low-end",
+  "bass-bands",
+  "meters-and-analysers",
+  "lost-kick"
+ ],
+ "terms": [
+  "phase alignment",
+  "polarity",
+  "start phase",
+  "sub phase",
+  "sample delay",
+  "phase rotation",
+  "oscilloscope",
+  "low-end cancellation",
+  "time alignment",
+  "808 phase",
+  "hollow bass"
+ ]
+}

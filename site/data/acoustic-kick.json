@@ -1,0 +1,438 @@
+{
+ "slug": "acoustic-kick",
+ "title": "Recorded kick drum",
+ "section": "parts",
+ "summary": "A kick from a real drum has weight, a boxy middle and a beater click, spread over one to three microphones and full of spill. Line the microphones up, clear the box, hold the level, and make its length fit the tempo.",
+ "choose": "For drums played by a person: rock, metal, pop, funk, soul, folk, country, jazz. Drum-machine and synthesized kicks have no spill, no box and a tuned tail: electronic-kick. If the drum itself is wrong for the song (too long, too dull, badly hit), a layered sample does more than any EQ.",
+ "why": "The shell rings at about 50 to 100 Hz, the head and the air inside give 150 to 400 Hz, the beater 2 to 5 kHz. A microphone inside the drum hears mostly beater and box, one outside the front head mostly weight, and the overheads hear the drum 3 to 6 ms later. Each player hits with a varying force, so the level moves by 3 to 8 dB. The ear takes the kick for one sound only when these parts arrive together and at a steady level.",
+ "steps": [
+  "Listen to the overheads with the kick microphones muted. That is the drum's place in the kit. Then add the outside or front microphone, then the inside one, each time flipping its polarity once: keep the side with more weight. If neither is good, move the later one by samples until the lows add (phase-and-polarity).",
+  "Give the microphones two jobs. Inside: click. Outside: tail and weight. Don't treat them the same way, or the second one is wasted.",
+  "Clean the gaps if spill disturbs. A gate with its detector low-passed at 2 to 3 kHz, range 10 to 15 dB, hold 40 to 100 ms, release as long as the drum rings. A copy of the track moved 10 ms earlier as key opens the gate before the hit. In jazz and folk leave it out.",
+  "High-pass at 30 to 40 Hz, 12 to 24 dB an octave, up to 50 if there is rumble. In fast metal 60 to 80 Hz.",
+  "Take the box out: a bell of 3 to 6 dB, Q 1 to 1.5, somewhere from 250 to 450 Hz. Sweep it with the bass and guitars playing. Stop when the cardboard is gone but the drum still sounds like wood and air.",
+  "Now decide on weight and click. Weight: +2 to 3 dB at 60 to 100 Hz, wide. Click: +3 to 6 dB at 3 to 5 kHz. Turn the monitor down: if the kick can be followed there, there is enough click.",
+  "Compress: 4:1, attack 5 to 10 ms, release 50 to 100 ms, 6 to 10 dB of gain reduction on the loudest hits, less in soft music. Listen to two hits close together: the second must be as strong as the first. If it is weaker, shorten the release.",
+  "If power is missing, lay a sample under the drum. Choose it for what is missing, filter the rest away, line up the first stroke by eye, then by ear in steps under 1 ms. The knock must get stronger when you switch it on.",
+  "Bring in the bass and set the level of both (electric-bass). Kick peaks mostly 2 to 5 dB over the bass. Then check the kick again inside the whole kit, where the overheads add their own share."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Three kicks",
+   "basis": "estimate",
+   "text": "Places are taught in several articles, amounts are ours. The metal kick gives up the lowest octave so that sixteenth notes stay apart.",
+   "curves": [
+    {
+     "name": "Rock and pop",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 35,
+       "slope": 18
+      },
+      {
+       "shape": "bell",
+       "hz": 75,
+       "db": 3,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 330,
+       "db": -5,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 4000,
+       "db": 4,
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Fast metal",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 65,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 90,
+       "db": 2,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 380,
+       "db": -7,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 6000,
+       "db": 6,
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Jazz and folk",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -2,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": 1.5,
+       "q": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Two microphones, two jobs",
+   "basis": "estimate",
+   "text": "The split of work and the compressor manner are taught, exact figures are ours.",
+   "blocks": [
+    {
+     "name": "Outside microphone",
+     "set": "polarity checked, high-pass 30 Hz, low-pass 2 to 5 kHz",
+     "why": "weight and tail"
+    },
+    {
+     "name": "Its compressor",
+     "set": "4:1, attack 1 to 3 ms, release 120 ms, 6 dB or more",
+     "why": "brings up the tail, so no low boost is needed"
+    },
+    {
+     "name": "Inside microphone",
+     "set": "high-pass 60 Hz, -5 dB at 350 Hz, +4 dB at 4 kHz",
+     "why": "click without box"
+    },
+    {
+     "name": "Its compressor",
+     "set": "4:1, attack 15 to 20 ms, release 50 ms, 4 to 6 dB",
+     "why": "the beater stands out more"
+    },
+    {
+     "name": "Kick group",
+     "set": "inside and outside at the level where both are missed when muted",
+     "why": "one drum"
+    },
+    {
+     "name": "Tape-like drive or clipper",
+     "set": "1 to 3 dB off the tips",
+     "why": "steadier peaks for the drum group"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "A kick made of three parts",
+   "basis": "estimate",
+   "text": "Rock starting point. Set the louder one first, then the others from silence.",
+   "unit": "dB peak on the kick group, main microphone = 0",
+   "rows": [
+    {
+     "name": "Outside or main microphone",
+     "db": 0,
+     "note": "carries the weight"
+    },
+    {
+     "name": "Inside microphone",
+     "db": -3,
+     "note": "until the beater reads softly on small speakers"
+    },
+    {
+     "name": "Sample layer",
+     "db": -8,
+     "note": "filtered to what is missing. In metal equal or louder"
+    },
+    {
+     "name": "Parallel crushed copy",
+     "db": -13,
+     "note": "with the snare, see parallel-compression"
+    },
+    {
+     "name": "Short room",
+     "db": -18,
+     "note": "only in open songs, lows cut"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Kick by music",
+   "basis": "estimate",
+   "text": "A place to begin before you listen.",
+   "head": [
+    "Music",
+    "Length",
+    "Weight",
+    "Click",
+    "Reduction"
+   ],
+   "rows": [
+    [
+     "Jazz",
+     "rings, open drum",
+     "around 60 to 100 Hz, natural",
+     "hardly any",
+     "0 to 3 dB"
+    ],
+    [
+     "Folk, country",
+     "short, soft",
+     "70 to 100 Hz",
+     "2 to 3 kHz, gentle",
+     "2 to 5 dB"
+    ],
+    [
+     "Funk, soul",
+     "short, dry",
+     "80 to 110 Hz",
+     "2.5 to 4 kHz",
+     "4 to 6 dB"
+    ],
+    [
+     "Rock",
+     "medium",
+     "60 to 90 Hz",
+     "3 to 5 kHz",
+     "6 to 10 dB"
+    ],
+    [
+     "Pop",
+     "medium, often layered",
+     "50 to 80 Hz from a sample",
+     "3 to 6 kHz",
+     "4 to 8 dB"
+    ],
+    [
+     "Fast metal",
+     "very short",
+     "75 to 110 Hz, nothing below 60",
+     "4 to 8 kHz, strong",
+     "6 to 10 dB, or mostly samples"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "High-pass",
+   "sweet": "30 to 40 Hz, metal 60 to 80 Hz",
+   "range": "none to 80 Hz",
+   "below": "rumble from pedal and floor",
+   "above": "the drum loses its size",
+   "moves": "higher with fast double kicks",
+   "basis": "several"
+  },
+  {
+   "name": "Weight",
+   "sweet": "+2 to +3 dB at 60 to 100 Hz",
+   "range": "0 to +6 dB",
+   "below": "all click, no push",
+   "above": "blurs the bass, felt as boom elsewhere",
+   "moves": "under 80 Hz you feel more than you hear, so it is easily overdone",
+   "basis": "estimate"
+  },
+  {
+   "name": "Box cut",
+   "sweet": "-3 to -6 dB, Q 1 to 1.5, at 250 to 450 Hz",
+   "range": "-1 to -10 dB, 150 to 500 Hz",
+   "below": "cardboard",
+   "above": "hollow, no drum between boom and tick",
+   "moves": "a wide, deep cut in metal, a small one in jazz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Click",
+   "sweet": "+3 to +6 dB at 3 to 5 kHz",
+   "range": "0 to +10 dB, 2 to 8 kHz",
+   "below": "gone on small speakers",
+   "above": "typewriter, meets the voice's consonants",
+   "moves": "4 or 8 kHz in metal, none in jazz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor ratio",
+   "sweet": "4:1 to 5:1",
+   "range": "2:1 to 8:1",
+   "below": "uneven",
+   "above": "lifeless, each hit the same",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Attack",
+   "sweet": "5 to 10 ms",
+   "range": "2 to 30 ms",
+   "below": "the click is shaved off",
+   "above": "the compressor misses the hit",
+   "moves": "15 to 20 ms on a microphone that supplies click",
+   "basis": "several"
+  },
+  {
+   "name": "Release",
+   "sweet": "50 to 100 ms",
+   "range": "30 to 200 ms",
+   "below": "lows crackle, spill jumps up",
+   "above": "the next hit is weaker",
+   "moves": "no longer than the gap to the next hit: sixteenths at 120 beats a minute are 125 ms apart",
+   "basis": "several"
+  },
+  {
+   "name": "Reduction on the loudest hits",
+   "sweet": "6 to 10 dB",
+   "range": "0 to 12 dB",
+   "below": "level wanders",
+   "above": "spill and room swell after each hit",
+   "moves": "0 to 3 dB in jazz",
+   "basis": "several"
+  },
+  {
+   "name": "Gate range",
+   "sweet": "10 to 15 dB",
+   "range": "6 dB to full",
+   "below": "bass and snare spill colour the mix",
+   "above": "unnatural holes in open passages",
+   "moves": "full only when samples or other drums hide it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detector low-pass of the gate",
+   "sweet": "2 to 3 kHz",
+   "range": "200 Hz to 4 kHz",
+   "below": "slow to open",
+   "above": "hats and snare open it",
+   "moves": "lower when the snare is loud in the microphone",
+   "basis": "once"
+  },
+  {
+   "name": "Shift of a sample against the drum",
+   "sweet": "0, then by ear under 1 ms",
+   "range": "0 to 3 ms",
+   "below": "cannot be lower",
+   "above": "thin knock, or a double hit",
+   "moves": "several ms already thin the sum",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "Muting any one kick track changes the character of the drum, but never makes the low end bigger.",
+  "On loud hits the peak of the kick group varies by less than about 3 dB, in jazz by whatever the player played.",
+  "In a fast fill each hit can be counted.",
+  "At low volume you hear the beater, at high volume you feel the weight, and the bass note is clear between the hits.",
+  "The kick stays at one place in the picture, in the middle, when the overheads are switched off and on."
+ ],
+ "faults": [
+  {
+   "hear": "the kick gets thinner when a microphone is added",
+   "cause": "polarity or time between them",
+   "fix": "flip it, or shift the later one until the lows add"
+  },
+  {
+   "hear": "cardboard box",
+   "cause": "150 to 450 Hz left as recorded",
+   "fix": "wide cut, or more of the outside microphone and less of the inside"
+  },
+  {
+   "hear": "ticking without a body",
+   "cause": "too much beater, high-pass too high",
+   "fix": "lower the lift by 3 dB, use a sample with weight around 60 to 80 Hz"
+  },
+  {
+   "hear": "cymbals and snare swell with each kick",
+   "cause": "strong compression brings the spill up",
+   "fix": "gate in front, less reduction, or a sample for the loud parts"
+  },
+  {
+   "hear": "the kick blurs with double strokes",
+   "cause": "tail longer than the gap",
+   "fix": "gate or a drawn shape to shorten it, higher low cut, weight from 80 Hz up"
+  },
+  {
+   "hear": "some hits are lost",
+   "cause": "the player hit softly, or the bass was there first",
+   "fix": "raise these hits by hand, then duck the bass lightly"
+  },
+  {
+   "hear": "machine gun",
+   "cause": "one sample on every hit at one level",
+   "fix": "several samples, level from the player, blend with the real drum"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One microphone only",
+   "change": "Two copies of the track: one low-passed at 200 Hz with slow release, one high-passed at 1 kHz with slow attack. The same two jobs from one recording. Check that the sum is not hollow at the crossing."
+  },
+  {
+   "name": "Sub generated from the drum",
+   "change": "A gate keyed by the kick opens a quiet sine at 45 to 60 Hz for 60 to 120 ms, 10 to 15 dB under the drum. Tuned to the song it replaces a missing low octave."
+  },
+  {
+   "name": "Speaker as a microphone",
+   "change": "A big cone in front of the drum gives only the deepest region. Then cut the main microphone at 60 to 120 Hz and let the cone hold the bottom alone."
+  },
+  {
+   "name": "Full replacement",
+   "change": "Usual in fast metal, where weak hits get lost at sixteenths around 240 beats a minute. Give the sampler the player's strength in about five steps and more than one sample for each. In other styles blend, with the real drum above."
+  },
+  {
+   "name": "Fast FET compressor",
+   "change": "Its slowest attack is still under 1 ms, so it always touches the front. Good for a hard, short knock. For an untouched click take a VCA or digital one (compressor-types)."
+  },
+  {
+   "name": "Crushed with the snare",
+   "change": "A parallel copy of kick and snare without cymbals, 12 to 15 dB under, for body."
+  }
+ ],
+ "notes": [
+  "Tuning, head and beater decide more than EQ. A felt beater has no click at 4 kHz to raise, only spill.",
+  "In-phase layers of equal level rise by 6 dB. Match the level before you judge whether the sample helps.",
+  "Don't judge the fit of a sample only by its lows near 200 Hz. With heavily processed samples the knock in the middle tells more.",
+  "Boost below 60 Hz only with the bass playing and speakers or headphones that show it. Otherwise lift 70 to 90 Hz.",
+  "An old rule uses 1 to 5 ms attack and 200 ms release. It suits slow songs with a round kick and no click.",
+  "In small live rooms the drum is already loud from the stage: often only the click and a little weight go into the speakers (live-sound-basics).",
+  "A door or pillow against the front head at the recording saves the box cut."
+ ],
+ "related": [
+  "electronic-kick",
+  "electric-bass",
+  "kick-and-bass",
+  "overheads-and-rooms",
+  "drum-group",
+  "gates-and-expanders",
+  "phase-and-polarity",
+  "parallel-compression"
+ ],
+ "terms": [
+  "bass drum",
+  "kick in",
+  "kick out",
+  "beater",
+  "sub kick",
+  "kick mic",
+  "drum replacement",
+  "trigger",
+  "double kick",
+  "sample layer"
+ ]
+}

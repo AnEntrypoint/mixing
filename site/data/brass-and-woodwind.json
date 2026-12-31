@@ -1,0 +1,534 @@
+{
+ "slug": "brass-and-woodwind",
+ "title": "Brass, saxophone and woodwind",
+ "section": "parts",
+ "summary": "Winds change their tone with force: soft is dark, loud is bright and hard. Level them by hand first, then use bands that move with the playing, and give a section one place and one room.",
+ "choose": "For trumpets, trombones, horns, tubas, saxophones, flutes, clarinets, oboes and bassoons, alone, as a pop or funk section, or in a big band. Seats and halls of a full orchestra stand on strings-and-orchestra. If a sampled section sounds like a toy, change the samples or the phrasing first: no processing puts breath and different starts into it. A saxophone line that runs against a voice needs another place in the song, not an EQ.",
+ "why": "A wind instrument is a pipe driven by lips or reed. Blown harder, the wave in it gets steeper and the upper partials grow far more than the lower ones. A loud trumpet has strong partials beyond 8 kHz, a loud trombone beyond 10 kHz, the same instruments played softly almost none. So one fixed EQ fits one loudness only. The level itself runs over a wide range: a trumpet measured at 4 m goes from about 60 dB to more than 96. And saxophones carry most of their energy between 300 Hz and 2.5 kHz, exactly where a voice lives.",
+ "steps": [
+  "Listen to the hardest and the softest passage. If the loud one hurts, find out whether it was so in the room or comes from the microphone: many have a lift of several dB between 2 and 6 kHz. Take that lift out first, wide, 2 to 4 dB.",
+  "Level by hand. Lower single stabs and high notes by 2 to 6 dB on the audio, raise phrase ends. The aim is a spread of about 6 dB between phrases before any compressor (level-rides).",
+  "Tidy a section. Line up the ends of notes, which tell more than the starts. Leave 10 to 25 ms between the starts of the players. Cut key noise and water gurgles in the rests, keep breaths before entries.",
+  "High-pass just under the lowest note played, 12 dB an octave: trumpet 150 Hz, trombone 75 Hz, tenor sax 100 Hz, alto 130 Hz, flute 220 Hz, clarinet 130 Hz. In a dense mix go up until the body thins, then back.",
+  "Clear the box: 2 to 3 dB out near 300 Hz on saxophones, 200 to 400 Hz on a brass section only if it is thick. This is also where their warmth lives.",
+  "Put a moving band on the hard range: 2 to 5 kHz for trumpets and high saxophones, Q about 1, 3:1, up to 4 dB, working only on loud notes. Listen that soft notes stay untouched.",
+  "Compress for the job. One saxophone or solo trumpet: 3:1 to 5:1, attack 10 to 20 ms, release 100 to 200 ms, 6 dB at the most. A pop section that must stand still: firmer, on the group.",
+  "Pan a section as one block. Three or four players inside 20 to 50 % on one side against keys or guitar, or a pair of takes at 60 to 80 % left and right. A soloist stands in the middle or a little aside.",
+  "Give it one room. Raise the reverb until you hear it clearly, then take it back by 5 to 10 dB. Woodwind often needs only early reflections with about 10 ms of pre-delay.",
+  "Ride it in the mix: stabs up, held chords 2 to 4 dB down as soon as the voice enters."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Lowest and highest notes",
+   "basis": "published",
+   "text": "Fundamentals only, rounded. Overtones reach 8 to 12 kHz when played hard.",
+   "rows": [
+    {
+     "name": "Horn",
+     "from": 62,
+     "to": 699,
+     "note": "low cut 50 to 60 Hz"
+    },
+    {
+     "name": "Bassoon",
+     "from": 58,
+     "to": 932,
+     "note": "low cut 50 Hz"
+    },
+    {
+     "name": "Trombone, tenor",
+     "from": 82,
+     "to": 466,
+     "note": "low cut 70 to 80 Hz"
+    },
+    {
+     "name": "Baritone saxophone",
+     "from": 65,
+     "to": 440,
+     "note": "low cut 55 to 65 Hz"
+    },
+    {
+     "name": "Tenor saxophone",
+     "from": 104,
+     "to": 659,
+     "note": "low cut 90 to 100 Hz"
+    },
+    {
+     "name": "Clarinet",
+     "from": 147,
+     "to": 1865,
+     "note": "low cut 120 to 140 Hz"
+    },
+    {
+     "name": "Trumpet",
+     "from": 165,
+     "to": 932,
+     "note": "low cut 140 to 160 Hz"
+    },
+    {
+     "name": "Oboe",
+     "from": 233,
+     "to": 1397,
+     "note": "low cut 200 Hz"
+    },
+    {
+     "name": "Flute",
+     "from": 262,
+     "to": 2093,
+     "note": "low cut 200 to 240 Hz, breath above 3 kHz"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Saxophone, brass section, flute",
+   "basis": "estimate",
+   "text": "The saxophone's low cut, box cut and heat are taught. Heat may go up to +4 dB when it plays alone. The brass curve is for a pop section behind a voice.",
+   "curves": [
+    {
+     "name": "Tenor saxophone, solo",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 100,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -3,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 1200,
+       "db": -1,
+       "q": 1.5
+      },
+      {
+       "shape": "bell",
+       "hz": 2000,
+       "db": 2,
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Brass section behind a voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 140,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -2,
+       "q": 0.9
+      },
+      {
+       "shape": "bell",
+       "hz": 2800,
+       "db": -2,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 1
+      }
+     ]
+    },
+    {
+     "name": "Flute in a mix",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 220,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 900,
+       "db": -1.5,
+       "q": 1
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 7000,
+       "db": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "Three amounts of hold",
+   "basis": "estimate",
+   "text": "Threshold and ratio for a solo part, a pop section and the old firm setting. With 12 dB over the threshold the output rises by 4, 2 and 1.2 dB.",
+   "lines": [
+    {
+     "name": "Solo saxophone, 3:1",
+     "kind": "down",
+     "threshold": -18,
+     "ratio": 3,
+     "knee": 6
+    },
+    {
+     "name": "Pop section, 6:1",
+     "kind": "down",
+     "threshold": -18,
+     "ratio": 6,
+     "knee": 4
+    },
+    {
+     "name": "Old table, 10:1",
+     "kind": "down",
+     "threshold": -18,
+     "ratio": 10,
+     "knee": 0
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A horn section in a pop or funk song",
+   "basis": "estimate",
+   "text": "Tracks light, group firm. The players become one instrument.",
+   "blocks": [
+    {
+     "name": "Each track",
+     "set": "levels by hand, ends in line, own low cut",
+     "why": "one unit before any tool works"
+    },
+    {
+     "name": "Group EQ",
+     "set": "-2 dB at 300 Hz, Q 0.9",
+     "why": "room for guitars and voice"
+    },
+    {
+     "name": "Moving band",
+     "set": "2 to 5 kHz, 3:1, attack 5 ms, release 80 ms, up to 4 dB",
+     "why": "loud stabs stay bright, not painful"
+    },
+    {
+     "name": "Compressor",
+     "set": "4:1, attack 10 ms, release 120 ms, 3 to 6 dB",
+     "why": "stabs and held notes near one level"
+    },
+    {
+     "name": "Colour",
+     "set": "gentle saturation, output matched",
+     "why": "dense at low volume"
+    },
+    {
+     "name": "Room send",
+     "set": "0.6 to 1 s, pre-delay 15 ms, 10 dB under",
+     "why": "one place"
+    },
+    {
+     "name": "Fader",
+     "set": "stabs up 1 to 2 dB, held notes down 2 to 4 dB under the voice",
+     "why": "answers, not a wall"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Section, soloist and voice",
+   "basis": "estimate",
+   "text": "The section as one block on the left with keys or guitar against it. A big band spreads wider.",
+   "items": [
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 5,
+     "depth": 6,
+     "note": "middle"
+    },
+    {
+     "name": "Kick, snare, bass",
+     "pan": 0,
+     "width": 12,
+     "depth": 16,
+     "note": "middle"
+    },
+    {
+     "name": "Solo saxophone",
+     "pan": 18,
+     "width": 8,
+     "depth": 26,
+     "note": "only when the voice rests"
+    },
+    {
+     "name": "Trumpet",
+     "pan": -55,
+     "width": 8,
+     "depth": 40,
+     "note": "brightest, outermost"
+    },
+    {
+     "name": "Tenor saxophone",
+     "pan": -40,
+     "width": 8,
+     "depth": 50,
+     "note": "body"
+    },
+    {
+     "name": "Trombone",
+     "pan": -25,
+     "width": 8,
+     "depth": 60,
+     "note": "low, nearest to the middle"
+    },
+    {
+     "name": "Keys or guitar",
+     "pan": 50,
+     "width": 20,
+     "depth": 46,
+     "note": "same weight on the other side"
+    },
+    {
+     "name": "Room of the section",
+     "pan": -10,
+     "width": 70,
+     "depth": 82,
+     "note": "low cut 250 Hz"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut, tenor saxophone",
+   "sweet": "100 Hz",
+   "range": "70 to 180 Hz",
+   "below": "stand and key thumps",
+   "above": "body of low notes goes",
+   "moves": "lowest note is 104 Hz. Baritone 55 to 65 Hz",
+   "basis": "once"
+  },
+  {
+   "name": "Cut on the saxophone box",
+   "sweet": "3 dB at 300 Hz",
+   "range": "0 to 5 dB",
+   "below": "boxed in",
+   "above": "thin and reedy",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Heat of a saxophone",
+   "sweet": "0 to +4 dB at 2 kHz",
+   "range": "-3 to +4 dB",
+   "below": "far away",
+   "above": "quacks, hurts",
+   "moves": "quack sits at 900 Hz to 1.5 kHz: cut there first",
+   "basis": "once"
+  },
+  {
+   "name": "Moving band on hard notes",
+   "sweet": "2 to 4 dB at 2 to 5 kHz",
+   "range": "1 to 8 dB",
+   "below": "high notes hurt",
+   "above": "loud notes lose their force",
+   "moves": "rasp at 6 to 8 kHz, shrill at 8 to 12 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio, solo",
+   "sweet": "3:1 to 5:1",
+   "range": "2:1 to 6:1",
+   "below": "level still wanders",
+   "above": "every note alike",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Reduction, solo",
+   "sweet": "3 to 6 dB, not more",
+   "range": "0 to 6 dB",
+   "below": "fine if it was levelled by hand",
+   "above": "breath and room come up",
+   "moves": "jazz 0 to 3",
+   "basis": "once"
+  },
+  {
+   "name": "Attack and release, solo",
+   "sweet": "10 to 20 ms, 100 to 200 ms",
+   "range": "5 to 50 ms, 80 to 500 ms",
+   "below": "tonguing goes soft",
+   "above": "starts jump out, next note too low",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "A pop section held flat",
+   "sweet": "4:1 to 6:1, attack 5 to 10 ms, release 100 to 300 ms, 3 to 6 dB",
+   "range": "up to 15:1, 1 ms, 15 dB",
+   "below": "stabs over the voice, held notes under the band",
+   "above": "an organ with lips",
+   "moves": "old tables: 6:1 to 15:1, 1 to 5 ms, 0.3 s, 8 to 15 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb, back from \"clearly heard\"",
+   "sweet": "5 to 10 dB",
+   "range": "3 to 15 dB",
+   "below": "washed, far away",
+   "above": "players in a cupboard",
+   "moves": "less back in ballads",
+   "basis": "once"
+  },
+  {
+   "name": "Early reflections on woodwind",
+   "sweet": "about 10 ms of pre-delay",
+   "range": "5 to 20 ms",
+   "below": "sticks to the sound",
+   "above": "separate slap",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Section under the voice",
+   "sweet": "held notes 8 to 12 LU, stabs 2 to 5 LU",
+   "range": "0 to 15 LU",
+   "below": "brass pushes the voice away",
+   "above": "a song without its answer",
+   "moves": "stabs fall between the words",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The loudest high note makes nobody turn the volume down, and the softest phrase is still followed.",
+  "Stabs feel like part of the drums: they end together and leave a clean hole.",
+  "Bypass the moving band: soft passages sound the same, loud ones get harder.",
+  "Voice and saxophone never state something at the same moment.",
+  "In mono the section keeps its brightness, and no player vanishes."
+ ],
+ "faults": [
+  {
+   "hear": "hard, painful high notes",
+   "cause": "loud playing is bright, bright microphone on top",
+   "fix": "wide cut for the microphone, then a moving band, not a deeper fixed cut"
+  },
+  {
+   "hear": "dull in the soft verse after the fix",
+   "cause": "the cut is fixed",
+   "fix": "make it move, or automate it"
+  },
+  {
+   "hear": "honks like a car horn",
+   "cause": "too much 1 to 3.5 kHz",
+   "fix": "2 to 3 dB out, Q 1.5, near 1.5 kHz"
+  },
+  {
+   "hear": "nasal, duck-like saxophone",
+   "cause": "900 Hz to 1.5 kHz",
+   "fix": "2 dB out there, a little back at 700 Hz for body"
+  },
+  {
+   "hear": "section sounds like one keyboard",
+   "cause": "samples with equal starts, or all notes drawn to the grid",
+   "fix": "shift players by 5 to 25 ms, different velocities, one real player on top"
+  },
+  {
+   "hear": "ragged stabs",
+   "cause": "ends of notes differ",
+   "fix": "cut all ends to the shortest good one, fade 10 to 30 ms"
+  },
+  {
+   "hear": "saxophone and voice cover each other",
+   "cause": "same range, same time",
+   "fix": "let one answer the other, or duck the saxophone 3 to 4 dB"
+  },
+  {
+   "hear": "breath and keys too loud",
+   "cause": "compression raised the gaps",
+   "fix": "3 dB less reduction, or lower the rests by hand by 6 to 10 dB"
+  },
+  {
+   "hear": "flute disappears",
+   "cause": "weak overtones, masked by cymbals and synths",
+   "fix": "an octave higher, double it, or lift 5 to 8 kHz and thin the cymbals there"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Old firm way",
+   "change": "6:1 to 15:1, attack 1 to 5 ms, release 0.3 s, 8 to 15 dB. A section as flat as an organ, for retro pop and disco. As an effect fine, for solos never."
+  },
+  {
+   "name": "Doubled section",
+   "change": "Record it twice, players swap parts, pan 60 to 80 % left and right. Six players from three. Wins in big choruses."
+  },
+  {
+   "name": "Two reverbs for depth",
+   "change": "For horns: the near ambience at the reference send, a middle one 6 dB lower. The instrument steps back without getting washed."
+  },
+  {
+   "name": "Ribbon-like tone",
+   "change": "If the recording is thin and hard: low-pass gently from 9 to 10 kHz (6 dB an octave), +1.5 dB at 200 to 300 Hz, a touch of tape colour."
+  },
+  {
+   "name": "Synth brass",
+   "change": "Treat it like a lead: low cut 150 to 250 Hz, the filter opening gives the start, a short room gives the place (synth-leads)."
+  },
+  {
+   "name": "Big band",
+   "change": "Stereo pair as the picture, spots 6 to 12 dB under. Saxophones in front, trombones behind, trumpets at the back. Hardly any compression."
+  },
+  {
+   "name": "Dub and lo-fi horns",
+   "change": "Band-pass 300 Hz to 4 kHz, drive, spring, long echo. One phrase in eight bars is enough."
+  }
+ ],
+ "notes": [
+  "A microphone in front of the bell hears a hard beam, one at the side the softer sound of the room. If two tracks exist, blend the second in before you EQ the first.",
+  "Warmth of brass lies at 200 to 400 Hz, honk at 1 to 3.5 kHz, rasp at 6 to 8 kHz, shrill at 8 to 12 kHz. The highest partials of a saxophone reach about 12 kHz.",
+  "Tenor body sits near 700 Hz. A cut there makes it small faster than a cut at 300 Hz.",
+  "The horn (French horn) points backwards: its sound is all room. It needs reverb more than a trumpet, and less top.",
+  "Muted trumpet has a nasal peak at 1.5 to 3 kHz and little body. Low cut at 250 Hz, no lift, and it will cut through at low level.",
+  "Breath noise of a flute is its attack. A de-esser at 5 to 8 kHz with 2 to 3 dB is enough if it hisses.",
+  "Tuba and baritone saxophone can be the bass of a track. Then they get the bass treatment: middle, steady, low cut under 30 to 50 Hz, the kick above or below them (electric-bass).",
+  "Woodwind in a pop song: thin, one line at a time, short room. Two woodwinds a third apart are clearer than a full choir."
+ ],
+ "refs": [
+  {
+   "name": "Playing Ranges of Instruments, Georgia State University, undated",
+   "url": "https://hyperphysics.gsu.edu/hbase/Music/orchins.html",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "strings-and-orchestra",
+  "dynamic-eq",
+  "harshness",
+  "level-rides",
+  "reverb-sends",
+  "making-room-with-eq",
+  "jazz",
+  "orchestral-and-score"
+ ],
+ "terms": [
+  "horn section",
+  "horns",
+  "trumpet",
+  "trombone",
+  "saxophone",
+  "sax",
+  "flute",
+  "clarinet",
+  "oboe",
+  "bassoon",
+  "tuba",
+  "French horn",
+  "brass stabs",
+  "big band",
+  "synth brass",
+  "wind instruments"
+ ]
+}

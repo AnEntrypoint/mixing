@@ -1,0 +1,561 @@
+{
+ "slug": "lo-fi",
+ "title": "Lo-fi",
+ "section": "styles",
+ "summary": "A complete mix plan at 80 beats a minute for soft, worn beats: chords or a sample in front, dull drums that lean on them, a round bass, a narrow top, and dirt that is placed part by part.",
+ "choose": "For slow instrumental beats at 60 to 90 beats a minute with a warm, aged sound, made for listening beside something else. If a rapped voice leads, take hip-hop-and-trap and borrow the dull top from here. If only one part should sound old (a break, a voice in an intro), use its tools on that channel alone. A recording that is poor by accident is another case: clean it first, see vocal-clean-up and noise-and-hum, and add age afterwards by choice.",
+ "why": "Old samplers, tapes and records took away the top, rounded the peaks, added overtones in the middle and moved a little in pitch. The ear reads such a sound as near, soft and past. What makes it pleasant is that it was not done evenly: a hat from one record, a chord from another, each with its own loss. One low-pass over the whole mix takes the same from all and leaves only dullness. So the wear goes on single parts, the lows stay clean, and one or two things keep a bit of light.",
+ "steps": [
+  "Note the times at 80: beat 750 ms, eighth 375, sixteenth 188. Groups: drums, bass, music (chords, sample, keys), noise. Two returns: a small dark room and an echo.",
+  "Anchor: the chords or the sample, at about -20 LUFS short-term. If it is a loop from a record it may hold its own bass and drums: low cut at 120 to 200 Hz when your bass plays, and see loops-and-breaks.",
+  "Wear on the music: gentle low-pass, 6 or 12 dB an octave, from 4 to 6 kHz; wide dip of 2 dB at 300 Hz if it is woolly; tape with wobble of 3 to 5 cents. Listen for chords that seem to breathe. If you hear them out of tune, halve the wobble.",
+  "Drums: choose dull samples before you filter bright ones. Take the click off the kick (low-pass near 3 kHz), low cut the snare at 120 Hz, the hats at 500 Hz to 1 kHz. Then a gentle low-pass on kick and snare that begins near 3.1 kHz. Gentle matters: a steep filter there sounds like a telephone, a soft one like worn tape.",
+  "Dirt in small shares: drive or a bit and rate reducer on a mix knob of 20 to 40 %, not at full strength, and only between about 100 Hz and 10 kHz, so that lows don't get woolly and the top doesn't get harsh. Then print the result into new samples, so that each drum has its own wear.",
+  "Bass: simple and round, low-pass at 500 to 1000 Hz, one note at a time, 1 to 3 dB under the kick at the peaks. No dirt on the sub itself. Add a little drive above 150 Hz if it disappears on a laptop.",
+  "Let the kick push the music: 2 to 4 dB on chords and noise, back after an eighth (375 ms). In this style a visible sway is allowed, up to 6 dB, because it is slow and belongs to the picture.",
+  "Set the kick 3 LU under the chords, snare 4, and stop there. If you want them louder, it is becoming a hip-hop beat. The hat goes up until you notice it, then down 3 dB.",
+  "Noise on its own channel: crackle with a low cut at 100 to 200 Hz (at the least 20 Hz, since rumble eats headroom), 20 to 30 LU under the music. Take a recording longer than 16 bars, or the ear finds the repeat. Duck it 1 to 2 dB with the chords, so that it seems to be on the same record.",
+  "One soft hand over all: 2:1, attack 20 ms, release 200 ms, 2 to 3 dB of gain reduction, a trace of tape. Then play it low, for ten minutes, while you do something else. What made you look up is too loud or too bright."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance with all parts in",
+   "basis": "estimate",
+   "text": "Each part alone on a loudness meter, against the chords. Drums stand lower than in any other beat music. The whole mix lies between 4 and 5 dB over the chords.",
+   "unit": "LU against the chords, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Chords or sample",
+     "db": 0,
+     "note": "the anchor, middle and low mids"
+    },
+    {
+     "name": "Kick",
+     "db": -3,
+     "note": "soft, no click"
+    },
+    {
+     "name": "Snare or rim",
+     "db": -4,
+     "note": "dull, a little late"
+    },
+    {
+     "name": "Bass",
+     "db": -4,
+     "note": "round, reads low on the meter"
+    },
+    {
+     "name": "Keys or guitar line",
+     "db": -4,
+     "note": "only in its phrases"
+    },
+    {
+     "name": "Scrap of a voice",
+     "db": -7,
+     "note": "a word or two, filtered"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -13,
+     "note": "dark, short"
+    },
+    {
+     "name": "Hats, shaker",
+     "db": -14,
+     "note": "more felt than heard"
+    },
+    {
+     "name": "Everyday noise: rain, street, cup",
+     "db": -18,
+     "note": "intro and gaps, -10 when alone"
+    },
+    {
+     "name": "Crackle, hiss",
+     "db": -24,
+     "note": "-18 in the intro"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above. Narrow on purpose: old loops were often mono. A few small things at the sides are enough to make a room.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 22,
+     "note": "soft, mono"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 26,
+     "note": "mono"
+    },
+    {
+     "name": "Snare",
+     "pan": 0,
+     "width": 10,
+     "depth": 30,
+     "note": "small dark room"
+    },
+    {
+     "name": "Chords or sample",
+     "pan": 0,
+     "width": 45,
+     "depth": 18,
+     "note": "the nearest part, warm"
+    },
+    {
+     "name": "Keys line",
+     "pan": -25,
+     "width": 10,
+     "depth": 24,
+     "note": "played, uneven"
+    },
+    {
+     "name": "Guitar or bell answer",
+     "pan": 30,
+     "width": 10,
+     "depth": 36,
+     "note": "against the keys"
+    },
+    {
+     "name": "Hat, shaker",
+     "pan": 20,
+     "width": 5,
+     "depth": 45,
+     "note": "dull"
+    },
+    {
+     "name": "Scrap of a voice",
+     "pan": -12,
+     "width": 10,
+     "depth": 50,
+     "note": "telephone band"
+    },
+    {
+     "name": "Echo",
+     "pan": 0,
+     "width": 60,
+     "depth": 66,
+     "note": "dark repeats"
+    },
+    {
+     "name": "Room noise, rain",
+     "pan": 0,
+     "width": 80,
+     "depth": 80,
+     "note": "the window"
+    },
+    {
+     "name": "Crackle",
+     "pan": 0,
+     "width": 30,
+     "depth": 10,
+     "note": "on the surface, in front of all"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Worn drums",
+   "basis": "estimate",
+   "text": "Chain on the drum group or, better, on each sound with small differences and then printed. The low-pass from about 3.1 kHz, the band for the dirt and the mix knob are taught, the rest is ours.",
+   "blocks": [
+    {
+     "name": "Clean-up",
+     "set": "kick low cut 30 Hz, snare 120 Hz, hats 500 Hz or more",
+     "why": "lows from hats, treble from kick"
+    },
+    {
+     "name": "Rate reducer",
+     "set": "20 to 26 kHz rate, 10 to 12 bits, mix 20 to 40 %",
+     "why": "grain of an old sampler, nothing above half the rate"
+    },
+    {
+     "name": "Drive",
+     "set": "100 Hz to 10 kHz only, 2 to 4 dB off the peaks, output matched",
+     "why": "overtones in the middle"
+    },
+    {
+     "name": "Low-pass",
+     "set": "from 3.1 kHz, 6 dB an octave",
+     "why": "soft top, still a snare"
+    },
+    {
+     "name": "Tape",
+     "set": "light, wobble under 2 cents on drums",
+     "why": "rounds the tips"
+    },
+    {
+     "name": "Compressor",
+     "set": "4:1, attack 15 ms, release 120 ms, 3 to 6 dB",
+     "why": "pulls the kit together, room comes up"
+    },
+    {
+     "name": "Return",
+     "set": "dark room 0.4 to 0.7 s, high cut 3 kHz",
+     "why": "one place"
+    },
+    {
+     "name": "Fader",
+     "set": "kick 3 LU under the chords",
+     "why": "drums carry, they don't lead"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Soft loss and hard loss",
+   "basis": "worked",
+   "text": "Three low-passes at the same corner. The first takes 12 dB at 12 kHz and still lets a hat through. The steep one removes everything above the corner: a telephone. The last is the sampler type of cut, open to about 13 kHz and then nothing.",
+   "curves": [
+    {
+     "name": "Worn tape, 6 dB an octave",
+     "bands": [
+      {
+       "shape": "low-pass",
+       "hz": 3100,
+       "slope": 6
+      }
+     ]
+    },
+    {
+     "name": "Too much: 48 dB an octave",
+     "bands": [
+      {
+       "shape": "low-pass",
+       "hz": 3100,
+       "slope": 48
+      }
+     ]
+    },
+    {
+     "name": "Old sampler",
+     "bands": [
+      {
+       "shape": "low-pass",
+       "hz": 12500,
+       "slope": 48
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "The music has the widest share, unlike in club styles. Above 8 kHz there is little, and one or two sounds have it to themselves.",
+   "rows": [
+    {
+     "name": "Bass",
+     "from": 41,
+     "to": 500,
+     "core": [
+      50,
+      120
+     ],
+     "note": "clean sub, a little tone above 150 Hz"
+    },
+    {
+     "name": "Kick",
+     "from": 55,
+     "to": 3000,
+     "core": [
+      60,
+      90
+     ],
+     "note": "thud, no click"
+    },
+    {
+     "name": "Chords or sample",
+     "from": 150,
+     "to": 5000,
+     "core": [
+      250,
+      1500
+     ],
+     "note": "the warm block"
+    },
+    {
+     "name": "Snare",
+     "from": 120,
+     "to": 6000,
+     "core": [
+      180,
+      400
+     ],
+     "note": "and knock at 1 to 2 kHz"
+    },
+    {
+     "name": "Keys, guitar",
+     "from": 300,
+     "to": 5000,
+     "core": [
+      500,
+      2500
+     ],
+     "note": "fingers and hammers left in"
+    },
+    {
+     "name": "Scrap of a voice",
+     "from": 300,
+     "to": 3000,
+     "core": [
+      600,
+      2000
+     ],
+     "note": "as from a radio"
+    },
+    {
+     "name": "Hats, shaker",
+     "from": 800,
+     "to": 9000,
+     "core": [
+      3000,
+      7000
+     ],
+     "note": "soft"
+    },
+    {
+     "name": "Crackle, hiss, rain",
+     "from": 150,
+     "to": 13000,
+     "core": [
+      1000,
+      8000
+     ],
+     "note": "the only thing at the very top"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "60 to 90 beats a minute",
+   "range": "55 to 100",
+   "below": "stands still",
+   "above": "turns into a dance or rap beat",
+   "moves": "most often near 75 to 85",
+   "basis": "published"
+  },
+  {
+   "name": "Low-pass on kick and snare",
+   "sweet": "begins near 3.1 kHz, 6 to 12 dB an octave",
+   "range": "2 to 8 kHz",
+   "below": "a drum behind a door",
+   "above": "clean modern samples",
+   "moves": "each drum a little different",
+   "basis": "once"
+  },
+  {
+   "name": "Low-pass on chords and samples",
+   "sweet": "4 to 6 kHz, 6 to 12 dB an octave",
+   "range": "2.5 to 12 kHz",
+   "below": "under a blanket",
+   "above": "new and hard beside the drums",
+   "moves": "open it by an octave in one section, then close again",
+   "basis": "estimate"
+  },
+  {
+   "name": "Band for added dirt",
+   "sweet": "100 Hz to 10 kHz",
+   "range": "80 Hz to 12 kHz",
+   "below": "woolly lows",
+   "above": "narrow, telephone; or past the top end: harsh fizz",
+   "basis": "once"
+  },
+  {
+   "name": "Dirt on the mix knob",
+   "sweet": "20 to 40 %",
+   "range": "10 to 70 %",
+   "below": "just a dull beat",
+   "above": "a broken beat",
+   "moves": "blending instead of full strength is taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crackle under the music",
+   "sweet": "20 to 30 LU",
+   "range": "15 to 45 LU",
+   "below": "frying pan",
+   "above": "too clean for the picture",
+   "moves": "no published figure exists. Intro 6 dB more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the crackle channel",
+   "sweet": "100 to 200 Hz",
+   "range": "20 to 400 Hz",
+   "below": "rumble eats headroom",
+   "above": "only ticks left",
+   "moves": "20 Hz is the taught minimum",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wobble on chords",
+   "sweet": "3 to 5 cents, 0.3 to 1.5 Hz",
+   "range": "1 to 15 cents",
+   "below": "stiff",
+   "above": "out of tune with the bass",
+   "moves": "never on the bass, 10 cents only for a short broken moment",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick pushing the music down",
+   "sweet": "2 to 4 dB, back in an eighth",
+   "range": "0 to 8 dB",
+   "below": "loop and drums side by side",
+   "above": "gasping",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick under the chords",
+   "sweet": "2 to 4 LU",
+   "range": "0 to 7 LU",
+   "below": "a rap beat waiting for a voice",
+   "above": "bed without a pulse",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb",
+   "sweet": "0.4 to 0.8 s, high cut 3 to 4 kHz",
+   "range": "0.2 to 2 s",
+   "below": "bare but fine",
+   "above": "bright or long: dream pop",
+   "moves": "darkening the reverb is taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master",
+   "sweet": "-14 to -11 LUFS integrated",
+   "range": "-18 to -9 LUFS",
+   "below": "lost between other tracks",
+   "above": "limiter lifts the crackle, soft drums turn hard",
+   "moves": "no published figure was found",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can leave it on for an hour. Nothing in it asks for your attention.",
+  "Mute the drums: the chords still make sense. Mute the chords: a small, sleepy beat is left.",
+  "The analyser falls steadily from 3 kHz, but there is still something at 8 kHz.",
+  "With the crackle muted the piece seems too clean, with it on you forget it after 10 seconds.",
+  "On a laptop bass and kick can still be told apart.",
+  "Your clean version at the same loudness is clearer and less inviting. If the clean one wins, the wear is too strong."
+ ],
+ "faults": [
+  {
+   "hear": "only dull, not old",
+   "cause": "one low-pass over the whole mix",
+   "fix": "take it off, filter part by part, let the keys or one hat keep some top"
+  },
+  {
+   "hear": "sounds like a telephone",
+   "cause": "steep filter near 3 kHz",
+   "fix": "6 or 12 dB an octave, or raise the corner to 5 kHz"
+  },
+  {
+   "hear": "mud in the middle of the beat",
+   "cause": "sample, bass and kick all full at 100 to 300 Hz",
+   "fix": "low cut the sample at 150 Hz, -3 dB at 250 to 300 Hz, bass low-passed"
+  },
+  {
+   "hear": "chords sour against the bass",
+   "cause": "wobble too deep, or a sample between two keys",
+   "fix": "wobble under 5 cents, tune the sample first (timing-and-tuning)"
+  },
+  {
+   "hear": "noise jumps up between hits",
+   "cause": "bus compressor or limiter lifts it",
+   "fix": "noise channel past the compressor, slower release"
+  },
+  {
+   "hear": "peaks full, loudness low",
+   "cause": "rumble in crackle or in a record sample",
+   "fix": "low cut 30 to 100 Hz on each of them"
+  },
+  {
+   "hear": "snare snaps like in a club",
+   "cause": "fresh sample, short attack",
+   "fix": "round it with 3 to 5 dB of clipping, low-pass, 3 dB less"
+  },
+  {
+   "hear": "beat feels stiff although it is soft",
+   "cause": "each hit has the same level and the same dirt",
+   "fix": "vary by 2 to 4 dB, print two versions of the snare, one 10 to 20 ms late"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Jazz sample beats",
+   "change": "The sample leads with its room. Drums 2 dB louder, no reverb of your own, bass played long. Low cut on the sample only 80 Hz when its own bass is good and you add none."
+  },
+  {
+   "name": "Rainy, sleepy",
+   "change": "Kick and snare 3 dB lower, everyday noise 12 LU under the chords, room 1.5 s, low-pass on chords near 3 kHz, master -16 to -14 LUFS."
+  },
+  {
+   "name": "Dusty boom bap",
+   "change": "Drums lead: kick equal to the sample, snare 1 LU under it, clipped by 3 to 5 dB, 88 to 95 beats a minute. The road to hip-hop-and-trap."
+  },
+  {
+   "name": "Cassette bedroom songs",
+   "change": "A soft voice close to the microphone, 1 to 3 LU over the chords, double at 30 %, whole mix over tape with 2 to 4 dB less at 10 kHz. Here a filter on the sum is right, since all was recorded on one machine."
+  },
+  {
+   "name": "Machine era",
+   "change": "No tape, but a rate of 26 kHz or lower and 12 bits on drums and sample: grain with false overtones (aliasing). Drier and harder. Leave the bass out of it."
+  },
+  {
+   "name": "Wear on parallel lanes",
+   "change": "Keep the clean part and blend a ruined copy (band 300 Hz to 3 kHz, strong drive) 10 to 15 dB under it. You can ride the age: more in the intro, less when the beat enters."
+  }
+ ],
+ "notes": [
+  "The sampler that shaped the taste ran at 26.04 kHz. Nothing above 13 kHz could exist in it, and what was above came back folded into the band as rough tones. That is why its top is not simply missing, but gritty.",
+  "Order of losses: first choose the right sample, then level, then filter, then dirt. Four effects on the wrong snare give a noisy wrong snare.",
+  "Mid-heavy and sombre is the aim, so check the range from 250 to 500 Hz twice: that is where warm turns to muddy.",
+  "Let small noises of playing stand: pedal, fingers, breath. They do the same job as crackle and belong to the notes.",
+  "Loop end: a tape stop, a filter closing over one bar or a beat of silence costs nothing and refreshes the ear.",
+  "Myth: bad gear makes this sound. It is made with care in a good room, because mud and warmth lie one step apart.",
+  "Left for mastering: very little. 1 to 2 dB of limiting, no brightening. Tell whoever does it that the dull top and the noise are meant.",
+  "For a program: roll the drum bus off at 6 to 12 dB an octave from 3 kHz, jitter hits by 0 to 20 ms late and 2 to 4 dB in level, keep crackle 20 to 30 LU under the short-term loudness of the music."
+ ],
+ "refs": [
+  {
+   "name": "Lo-fi hip hop, Native Instruments",
+   "url": "https://blog.native-instruments.com/lo-fi-hip-hop/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "tape-and-console-colour",
+  "loops-and-breaks",
+  "saturation",
+  "aliasing-and-oversampling",
+  "high-pass-filters",
+  "piano-and-keys",
+  "hip-hop-and-trap",
+  "noise-and-hum"
+ ],
+ "terms": [
+  "lofi",
+  "lo fi",
+  "chillhop",
+  "study beats",
+  "low fidelity",
+  "vinyl crackle",
+  "jazzhop",
+  "bedroom pop",
+  "dusty drums"
+ ]
+}

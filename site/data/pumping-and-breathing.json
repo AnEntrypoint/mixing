@@ -1,0 +1,512 @@
+{
+ "slug": "pumping-and-breathing",
+ "title": "Pumping and breathing",
+ "section": "faults",
+ "summary": "The level of the whole mix, or of the noise behind a voice, moves with something that should not move it. Find the compressor that does it, what drives it, and whether the fault is its amount, its release or its trigger.",
+ "choose": "Come here for movement you did not order. A pump in time with the beat is a style in house and techno: then make it on purpose with ducking and keep the bus calm. If the mix does not move but is lifeless, flat-mix.",
+ "why": "A compressor turns down everything that passes through it, not only the sound that was too loud. If a kick drives it, the pads sink with each kick and swell back after it: pumping. If a voice drives it, the noise, room and breath behind it rise in each pause: breathing. How far it swings depends on the reduction, how one hears it on the release. Between 200 ms and 1 s the return is slow enough to be followed and quick enough to be noticed.",
+ "steps": [
+  "Bypass from the end backwards at matched loudness: output limiter, bus compressor, group compressors, then single channels. The first one whose bypass calms the mix is the place. If none does, look at duckers and at samples or loops that were pumped before you got them.",
+  "Watch its meter and mute the kick, then the bass, then the snare. What makes the needle rest is the driver. A fall at odd moments points to a resonance, a sub hit in a loop, or one hot click.",
+  "Mend the driver first. A kick with a click 6 dB over its body: clip it on its own channel. A loop with one deep hit: low cut or clip that hit. A ringing tone: a narrow dip before the compressor. Then the same threshold catches what it was meant for.",
+  "If the lows drive it, keep them out of the detector: high-pass in the detector at about 100 Hz on a mix, about 200 on a drum group. The sound keeps its bass. Then lower the threshold by 1 to 3 dB until the reduction is as before. If the kick is also the loudest thing above 100 Hz, this does not help: less reduction does.",
+  "Set the amount. On a mix 1 to 2 dB, 3 at the loudest hits, on a group 1 to 3, drums 2 to 4. If you need more, do it on the channels.",
+  "Set the release while you overdo it by 6 to 10 dB, since then it is easy to hear. Work out the gap: 60,000 divided by the tempo is a quarter in ms. It has to be back before the next hit that drives it: about a third of that gap, or automatic. On fast percussion 40 to 80 ms. Then take the threshold back.",
+  "It breathes on a voice or a recording: lower the reduction to 3 to 6 dB, and clean the noise before the compressor (a gate that closes by 10 dB, or fades in the rests). Lengthen the release to 150 to 300 ms so that the pause does not jump up.",
+  "It is a ducker: the music leaps up between words or beats. Speech over a bed 600 to 1000 ms and 200 ms of hold. Music in tempo a sixth of the beat. Depth 1 to 3 dB if nobody should notice.",
+  "Listen to what stands still by nature: a held pad, a reverb tail, the room of a cymbal. If they hold their level while the drums play, you are done."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "Place, driver, amount, time: in this order.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Bypass from the output backwards",
+     "one bypass calms it",
+     "that stage",
+     "work only there"
+    ],
+    [
+     "Mute the kick, watch the needle",
+     "it rests",
+     "kick or sub drives it",
+     "detector high-pass 100 Hz, or less reduction"
+    ],
+    [
+     "Mute the snare",
+     "deeper dips on 2 and 4 are gone",
+     "snare and kick together",
+     "fade the snare in, clip it (lost-kick)"
+    ],
+    [
+     "Needle falls at odd moments",
+     "always with one hit or tone",
+     "resonance, sub hit, hot click",
+     "treat it before the compressor"
+    ],
+    [
+     "Needle against the beat",
+     "never back at zero",
+     "release too long",
+     "a third of the gap between hits"
+    ],
+    [
+     "Swell right after each hit",
+     "fast return, deep reduction",
+     "release too short for the amount",
+     "150 to 300 ms, or half the reduction"
+    ],
+    [
+     "Pauses of a voice",
+     "noise and breath come up",
+     "reduction and make-up",
+     "clean first, 3 to 6 dB"
+    ],
+    [
+     "Ducker bypassed",
+     "calm",
+     "return too fast or too deep",
+     "sixth of a beat, or 600 ms and more for speech"
+    ],
+    [
+     "Multiband or adaptive tool bypassed",
+     "calm",
+     "its bands move one by one",
+     "slower times in the high bands, less depth"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What the pad does while the kick drives the bus",
+   "basis": "worked",
+   "text": "Gain of everything behind a kick at 120 BPM, calculated with a hit of 70 ms and an attack of 8 ms. With 6 dB and a release of 250 ms the pad swells through the whole beat and is never back. With 1.5 dB and 100 ms the same mix stays calm.",
+   "lines": [
+    {
+     "name": "6 dB, release 250 ms",
+     "points": [
+      [
+       0,
+       -1.1
+      ],
+      [
+       4,
+       -3.0
+      ],
+      [
+       10,
+       -4.6
+      ],
+      [
+       25,
+       -5.8
+      ],
+      [
+       70,
+       -6.0
+      ],
+      [
+       100,
+       -5.3
+      ],
+      [
+       140,
+       -4.5
+      ],
+      [
+       190,
+       -3.7
+      ],
+      [
+       250,
+       -2.9
+      ],
+      [
+       320,
+       -2.2
+      ],
+      [
+       400,
+       -1.6
+      ],
+      [
+       499,
+       -1.1
+      ],
+      [
+       500,
+       -1.1
+      ],
+      [
+       504,
+       -3.0
+      ],
+      [
+       510,
+       -4.6
+      ],
+      [
+       525,
+       -5.8
+      ],
+      [
+       570,
+       -6.0
+      ],
+      [
+       600,
+       -5.3
+      ],
+      [
+       640,
+       -4.5
+      ],
+      [
+       690,
+       -3.7
+      ],
+      [
+       750,
+       -2.9
+      ],
+      [
+       820,
+       -2.2
+      ],
+      [
+       900,
+       -1.6
+      ],
+      [
+       999,
+       -1.1
+      ]
+     ],
+     "text": "swing of 5 dB"
+    },
+    {
+     "name": "1.5 dB, release 100 ms",
+     "points": [
+      [
+       0,
+       -0.0
+      ],
+      [
+       4,
+       -0.6
+      ],
+      [
+       10,
+       -1.1
+      ],
+      [
+       25,
+       -1.4
+      ],
+      [
+       70,
+       -1.5
+      ],
+      [
+       100,
+       -1.1
+      ],
+      [
+       140,
+       -0.7
+      ],
+      [
+       190,
+       -0.5
+      ],
+      [
+       250,
+       -0.2
+      ],
+      [
+       320,
+       -0.1
+      ],
+      [
+       400,
+       -0.1
+      ],
+      [
+       499,
+       -0.0
+      ],
+      [
+       500,
+       -0.0
+      ],
+      [
+       504,
+       -0.6
+      ],
+      [
+       510,
+       -1.1
+      ],
+      [
+       525,
+       -1.4
+      ],
+      [
+       570,
+       -1.5
+      ],
+      [
+       600,
+       -1.1
+      ],
+      [
+       640,
+       -0.7
+      ],
+      [
+       690,
+       -0.5
+      ],
+      [
+       750,
+       -0.2
+      ],
+      [
+       820,
+       -0.1
+      ],
+      [
+       900,
+       -0.1
+      ],
+      [
+       999,
+       -0.0
+      ]
+     ],
+     "text": "1.5 dB, back in time"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Why a voice breathes",
+   "basis": "worked",
+   "text": "Noise in the pauses, voice at -18 dBFS on average. Make-up gain lifts the pause by as much as the loud words were lowered. A gate of 10 dB in front brings it back.",
+   "unit": "dBFS, average level in the pauses",
+   "rows": [
+    {
+     "name": "12 dB of reduction, made up",
+     "db": -48,
+     "note": "you hear the room breathe"
+    },
+    {
+     "name": "6 dB of reduction, made up",
+     "db": -54,
+     "note": ""
+    },
+    {
+     "name": "12 dB, noise lowered by 10 dB first",
+     "db": -58,
+     "note": ""
+    },
+    {
+     "name": "Raw recording",
+     "db": -60,
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Reduction on a whole mix",
+   "sweet": "1 to 2 dB, 3 at the loudest hits",
+   "range": "0 to 4 dB",
+   "below": "no fault",
+   "above": "it pumps: here the fault begins",
+   "moves": "music without drums less",
+   "basis": "several"
+  },
+  {
+   "name": "Reduction on a group",
+   "sweet": "1 to 3 dB, drums 2 to 4",
+   "range": "0 to 6 dB",
+   "below": "no fault",
+   "above": "it moves audibly",
+   "moves": "6 to 8 dB as an effect",
+   "basis": "several"
+  },
+  {
+   "name": "Release against the gap between the driving hits",
+   "sweet": "a third of the gap",
+   "range": "a tenth to the whole gap",
+   "below": "flutter, swell after the hit",
+   "above": "never recovers, hits come out uneven",
+   "moves": "the whole gap for a pump you want",
+   "basis": "worked"
+  },
+  {
+   "name": "Release on fast percussion",
+   "sweet": "40 to 80 ms",
+   "range": "20 to 120 ms",
+   "below": "grit",
+   "above": "unsteady level",
+   "moves": "judge it overdone",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass in the detector, mix",
+   "sweet": "about 100 Hz",
+   "range": "40 to 150 Hz",
+   "below": "each kick still pumps the rest",
+   "above": "lows get loud against the rest",
+   "moves": "drum group about 200 Hz",
+   "basis": "once"
+  },
+  {
+   "name": "Threshold after that filter",
+   "sweet": "1 to 3 dB lower",
+   "range": "0 to 6 dB lower",
+   "below": "less reduction than before",
+   "above": "more than before",
+   "moves": "",
+   "basis": "measured"
+  },
+  {
+   "name": "Reduction on a voice with noise behind it",
+   "sweet": "3 to 6 dB",
+   "range": "1 to 10 dB",
+   "below": "uneven words",
+   "above": "noise rises in each pause",
+   "moves": "10 dB and more only on clean recordings",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release of a bed under speech",
+   "sweet": "600 to 1000 ms",
+   "range": "300 ms to 2 s",
+   "below": "the music leaps up in each breath",
+   "above": "a hole after the last word",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Ducking release in tempo",
+   "sweet": "a sixth of the beat, 70 to 85 ms at 120 to 145 BPM",
+   "range": "20 to 420 ms",
+   "below": "ticks, flutter",
+   "above": "the part is never back",
+   "moves": "20 to 75 ms hidden, 220 to 420 ms for an open pump",
+   "basis": "worked"
+  }
+ ],
+ "right": [
+  "A held pad or tail keeps its level through the bar, unless you ordered the pump.",
+  "The needle draws the same picture on each beat and is near zero before the next.",
+  "With the kick muted the rest of the mix sounds as it did with the kick.",
+  "In the pauses of a voice the noise does not come up audibly on headphones.",
+  "Bypass at equal loudness: looser, not steadier."
+ ],
+ "faults": [
+  {
+   "hear": "the bass sinks with each kick though nothing ducks it",
+   "cause": "the output limiter catches the click of the kick",
+   "fix": "clip the click on the kick channel"
+  },
+  {
+   "hear": "cymbals swell between the hits",
+   "cause": "drum group: short release with deep reduction",
+   "fix": "150 to 300 ms, 2 to 4 dB, detector cut 200 Hz"
+  },
+  {
+   "hear": "the loop pumps on one hit of the bar",
+   "cause": "a deep sub note in it drives the compressor",
+   "fix": "detector high-pass. With an outside key connected the inner filter does not act on the loop: switch the key off"
+  },
+  {
+   "hear": "no filter in the compressor",
+   "cause": "the lows still rule",
+   "fix": "shelf of -12 dB below 120 Hz in front and the exact opposite behind"
+  },
+  {
+   "hear": "the picture leans at each hit",
+   "cause": "left and right are not linked",
+   "fix": "link 100 %"
+  },
+  {
+   "hear": "fluttering top on a fast track",
+   "cause": "an adaptive EQ or multiband with quick bands",
+   "fix": "slower attack and release in the upper bands, or less depth"
+  },
+  {
+   "hear": "pumping only after mastering",
+   "cause": "the mix has single hits that rule it",
+   "fix": "crush test with a limiter, mend those hits (clip-to-zero)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pump on purpose, clean",
+   "change": "Leave the bus calm. Duck pads, bass and returns from a silent kick by 6 to 12 dB with a release that lands on the off-beat. You choose what moves (ducking)."
+  },
+  {
+   "name": "Pump from the bus",
+   "change": "A hard driven kick into a 4:1 bus compressor without any key moves the whole record. It works only if the kick is clearly the loudest thing in the lows. To let the kick alone steer, low-pass the detector at 120 to 150 Hz."
+  },
+  {
+   "name": "Pump at the sides",
+   "change": "Key only the sides from the kick, 3 to 6 dB. The width breathes, kick and bass stand still."
+  },
+  {
+   "name": "Extreme",
+   "change": "Compress a pad or tail by 15 dB and more, then duck its make-up gain with a drawn curve. Tails leap up in the gaps, far more than with ducking alone."
+  },
+  {
+   "name": "Two gentle stages",
+   "change": "2 dB twice with different times move less than 4 dB once (serial-compression)."
+  }
+ ],
+ "notes": [
+  "Limiters: a short attack with a long release is clean and pumps when pushed. A long attack with a short release is louder and distorts sooner. Set style, look-ahead, release, attack in that order on the densest eight bars.",
+  "Measured on our own dance mix, where the kick was the loudest sound also above 100 Hz, a detector cut did not lower the swing of the rest at 2 dB of reduction. It helps when sub alone drives the compressor.",
+  "A one-sided test: put noise or a held organ chord through the bus with the drums for a moment. Every movement of the compressor becomes plain.",
+  "A peak repaired on the bus changes all other parts too. Repaired on its own channel it changes only itself."
+ ],
+ "refs": [
+  {
+   "name": "Advanced settings, limiter manual",
+   "url": "https://www.fabfilter.com/help/pro-l/using/advancedsettings",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "attack-and-release",
+  "detector-filters",
+  "mix-bus-chain",
+  "ducking",
+  "limiting",
+  "hearing-compression",
+  "gates-and-expanders",
+  "group-compression"
+ ],
+ "terms": [
+  "pumping",
+  "breathing",
+  "sucking",
+  "level swings",
+  "mix ducks with the kick",
+  "swelling noise",
+  "unstable level",
+  "compression artefacts"
+ ]
+}

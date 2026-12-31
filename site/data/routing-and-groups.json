@@ -1,0 +1,408 @@
+{
+ "slug": "routing-and-groups",
+ "title": "Routing and groups",
+ "section": "prepare",
+ "summary": "Which channel feeds which: groups that move whole families with one fader, sends for shared rooms, and triggers for ducking that survive every change.",
+ "choose": "In every mix of more than about ten tracks, before the first fader. A group earns its place when several channels need the same treatment, the same room or the same fader. Don't build one for a single sound, or for effect sounds that each get something different: a folder is enough there. In a small acoustic recording two or three groups do.",
+ "why": "The ear judges families, not tracks: the drums against the voice, the band against the bass. A group makes that one decision one move. It also means that the tracks inside share a compressor or a reverb, which ties them together. And fewer faders at the end mean that you listen to the song and not to track 73.",
+ "steps": [
+  "List the families on paper: kick and bass, drums, percussion, music, leads, voices, effects. Five to eight groups are enough. Group by role in the song, not only by instrument: the main snare and the main hat apart from loops and fills, because the main parts must stay in front when the rest is held down. All lanes of one instrument, its variations, cuts and reversed copies, go into one group first: one low cut and one EQ for all.",
+  "Make a bus (a channel that others feed) for each, fader at 0 dB, no effects. Send every channel to exactly one group, all groups to the main output. Colour group and tracks alike.",
+  "Test: mute all groups. Silence means the routing is complete. Then solo one group after the other and listen for strangers.",
+  "Build one level more where two groups belong together: kick group and bass group into one low-end group, main drums and percussion into one drum group. Two levels, seldom three. With kick, bass and drums under one roof a filter for a transition takes hold of the whole rhythm with one knob.",
+  "Add shared spaces: one short room, one long reverb, one echo on returns (channels that carry only the effect, 100 % wet). Feed them by sends from the tracks, taken after the fader, so that the room follows the level. A room used by one family only returns into that family's group: fader and processing then act on dry and room together, and the exported group holds its own reverb.",
+  "Set up the ducking trigger (the signal that tells a compressor when to pull down). Take it from the group that holds the kick and before the fader. Then you may change the sample or its level and the ducking stays.",
+  "Process in the right place: faults on the track, shared tone and glue on the group, almost nothing on the output. Put the same filter in one place only, since cuts in a row add up. Many percussion hits get one low cut and one light compressor on their sum, not eight.",
+  "Put listening tools (room or headphone correction, analyser, safety limiter) on a separate listening channel after the main output. On the main output itself they would be printed into the file.",
+  "Name groups as the files you will deliver, such as \"mix drums\", \"mix bass\". At the end one export writes all of them, and together they must give the mix, see exporting-the-mix."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "A group layout for dense music",
+   "basis": "estimate",
+   "text": "Works from pop to club music. A small band needs only the lines in the first level: drums, bass, instruments, voice.",
+   "head": [
+    "Group",
+    "Holds",
+    "Feeds",
+    "Typical work on it"
+   ],
+   "rows": [
+    [
+     "Kick",
+     "all layers of the kick",
+     "Low end",
+     "none, or a peak trim of 1 to 2 dB"
+    ],
+    [
+     "Bass",
+     "sub, main, upper copy",
+     "Low end",
+     "ducking by the kick"
+    ],
+    [
+     "Low end",
+     "kick and bass",
+     "Output",
+     "read level and spectrum of the pair here"
+    ],
+    [
+     "Main drums",
+     "snare, main hat, crash",
+     "Drums",
+     "1 to 2 dB of compression"
+    ],
+    [
+     "Percussion",
+     "loops, fills, shakers",
+     "Drums",
+     "low cut, 2 to 4 dB of ducking, harder peak trim"
+    ],
+    [
+     "Drums",
+     "both of the above",
+     "Output",
+     "shared short room"
+    ],
+    [
+     "Music",
+     "keys, guitars, pads, arps",
+     "Output",
+     "wide dip where the lead sits, light ducking"
+    ],
+    [
+     "Leads and voices",
+     "lead, doubles, backing",
+     "Output",
+     "shared echo and reverb"
+    ],
+    [
+     "Effects",
+     "rises, hits, atmospheres",
+     "Output",
+     "low cut, each sound treated alone"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "The same low cut on track, group and output",
+   "basis": "worked",
+   "text": "One gentle cut at 30 Hz, two in a row and three in a row. The point where 3 dB are lost climbs from 30 to 37 and 42 Hz. At 30 Hz the loss is 3, 6 and 9 dB. Cut once, where it is needed.",
+   "curves": [
+    {
+     "name": "Once",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Twice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      },
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Three times",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      },
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      },
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The way of one snare",
+   "basis": "estimate",
+   "text": "From the track to the speakers. Each stage has one kind of job.",
+   "blocks": [
+    {
+     "name": "Track",
+     "set": "repair EQ, compression, seating EQ, fader",
+     "why": "everything that concerns this sound alone"
+    },
+    {
+     "name": "Send, after the fader",
+     "set": "-18 to -10 dB to the drum room",
+     "why": "the room follows when the snare moves"
+    },
+    {
+     "name": "Main drums",
+     "set": "compressor 2:1, 1 to 2 dB",
+     "why": "main hits become one kit"
+    },
+    {
+     "name": "Drums",
+     "set": "room returns here, fader near 0 dB",
+     "why": "dry and room move together"
+    },
+    {
+     "name": "Output",
+     "set": "0 to 2 dB of compression, or nothing",
+     "why": "holds the whole"
+    },
+    {
+     "name": "Listening channel",
+     "set": "correction, analyser, 0 dB",
+     "why": "heard, never printed"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Before or after the fader",
+   "basis": "worked",
+   "text": "Where a send is taken decides what happens when you move the fader of the source.",
+   "head": [
+    "Send",
+    "Fader down",
+    "Take it for"
+   ],
+   "rows": [
+    [
+     "After the fader",
+     "the room goes too",
+     "reverbs and echoes in the balance"
+    ],
+    [
+     "Before the fader",
+     "the room stays",
+     "ducking triggers, headphone mixes, hearing only the processed sound"
+    ],
+    [
+     "Before the effects",
+     "raw sound, clicks and noise too",
+     "a second, separate chain"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Number of groups at the output",
+   "sweet": "5 to 8",
+   "range": "2 to 12",
+   "below": "you ride single tracks at the end",
+   "above": "as unclear as no groups",
+   "moves": "dense productions need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Levels of grouping",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "families can't be split",
+   "above": "nobody knows where the sound is changed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Group fader at the start",
+   "sweet": "0 dB, no effects",
+   "range": "-10 to +3 dB",
+   "below": "parts moved in lose level",
+   "above": "the output runs over",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain reduction on a group",
+   "sweet": "1 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "no glue, which may be fine",
+   "above": "loud members pull the others down",
+   "moves": "see group-compression",
+   "basis": "estimate"
+  },
+  {
+   "name": "Light ducking of side groups by the kick",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "kick needs more level instead",
+   "above": "audible pumping",
+   "moves": "more in club music, not on the main drums",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cuts at the same frequency along the path",
+   "sweet": "1",
+   "range": "1 to 2",
+   "below": "rumble stays",
+   "above": "lows thin out: 3 dB lost at 42 instead of 30 Hz with three",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Shared reverbs and echoes",
+   "sweet": "2 to 4",
+   "range": "1 to 6",
+   "below": "everything in one room, no depth",
+   "above": "a blur of rooms",
+   "moves": "one more for a special moment",
+   "basis": "estimate"
+  },
+  {
+   "name": "Blend of a parallel path",
+   "sweet": "-12 to -6 dB under the dry",
+   "range": "-20 to 0 dB",
+   "below": "no difference",
+   "above": "hollow if late, the copy takes over",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "All groups muted: silence. All groups unmuted, no processing: the same as without groups.",
+  "Each family can be turned down by 3 dB with one hand and its reverb goes with it.",
+  "Swap the kick sample: the ducking still works.",
+  "The exported groups, all at 0 dB in an empty project, sound like the mix, apart from what the output chain did.",
+  "You find any sound in two clicks."
+ ],
+ "faults": [
+  {
+   "hear": "a part got quieter after moving it",
+   "cause": "the group's fader or compressor",
+   "fix": "read the group first, set the part's level again"
+  },
+  {
+   "hear": "the snare loses weight whenever the percussion is held down",
+   "cause": "main and side percussion share one group",
+   "fix": "split them, duck and trim only the side group"
+  },
+  {
+   "hear": "solo of a group is dry",
+   "cause": "its reverb returns to the main output",
+   "fix": "return it into the group"
+  },
+  {
+   "hear": "ducking stopped after a level change",
+   "cause": "trigger taken after the fader",
+   "fix": "before the fader, from the kick's group"
+  },
+  {
+   "hear": "the low end is thinner than any single track suggests",
+   "cause": "low cuts in a row, or a filter rack that is \"fully open\" but not off",
+   "fix": "one cut only; transition effects on a lane with its own dry way, at zero in the main parts"
+  },
+  {
+   "hear": "drum machine is louder than before after splitting its outputs",
+   "cause": "the sum still runs beside the single outputs",
+   "fix": "delete the doubled channel"
+  },
+  {
+   "hear": "hollow sound with a parallel path",
+   "cause": "one path is late",
+   "fix": "delay compensation, or the effect's own mix knob, see latency-and-alignment"
+  },
+  {
+   "hear": "the file sounds thin or bright, the speakers didn't",
+   "cause": "room correction was printed",
+   "fix": "move it to the listening channel"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One fader for all tracks",
+   "change": "Tie all single channels, not the groups, to one control fader. It raises everything before the group clippers and compressors, so the balance stays and only the drive changes. Useful for loud electronic music, see clip-to-zero."
+  },
+  {
+   "name": "Families with their own rooms",
+   "change": "Leads, side synths and effects each with a reverb and an echo that return into the family. Solo, EQ and export then hold the room as well. The price is more returns. Use a global return for the one space that all share."
+  },
+  {
+   "name": "One room for strangers",
+   "change": "Instruments sampled in many places become one band when all go to the same reverb. Set distance by the send: little for percussion, medium for drones, most for plucked strings."
+  },
+  {
+   "name": "Lanes in series, side by side, or by band",
+   "change": "Put effects into a container with lanes from the start, then a filter or a blend can be added later without rebuilding. In series each effect works on the last result: good for one growing character. Side by side each gets the clean input: clearer textures. Split by band: lows stay dry, mids and highs get the colour; keep every lane fully wet there, since a dry signal beside it spoils the split. Set the split where the sound really has energy, a band without signal does nothing. Finish with one compressor and filter over the sum, so that the parts belong together again. They can be nested. An effect without a mix knob becomes parallel in the same way: one lane dry, one with the effect."
+  },
+  {
+   "name": "Middle and sides as two lanes",
+   "change": "Copy the signal to two lanes, one keeps only the middle, the other only the sides. Together they give the original, test that by switching. After that each lane can have any effect, see middle-and-sides."
+  },
+  {
+   "name": "Silent trigger",
+   "change": "If a compressor has no filter for its detector, put a copy of the kick with a high-pass on a channel that never reaches the output and duck from that. Name it clearly."
+  },
+  {
+   "name": "Sub-mix inside the drum sampler",
+   "change": "Level, tone and place of single hits are set in the sampler's own mixer and only the sum comes into the project. Small main mixer, and as a saved rack only the samples change next time. Wins for percussion. Keep kick and snare on channels of their own."
+  },
+  {
+   "name": "Two channels for one sample",
+   "change": "If a sound needs two treatments or levels in different places, put it on two channels instead of automating from one state to the other. Automation gets forgotten, a second channel doesn't."
+  }
+ ],
+ "notes": [
+  "Keep all copies, chops and variants of one sound in one group: one EQ for all, and no scrolling. It also makes an editable copy beside its print easy to find.",
+  "Layers that need different treatment each get their own chain straight to the group. If one chain feeds the next, solo and bypass mislead you.",
+  "A dry and a gated or chopped version of one voice belong on one bus with the same EQ, echo and reverb. They then read as one performer.",
+  "Bass in two layers: put level, effects and the ducking curve on their group. Both dip alike and keep their balance.",
+  "Kick and bass can share one channel only if they never sound together and need no ducking. Else each needs its own.",
+  "Print the dry track and leave ducking, reverb and shared shaping on the group. Then audio can be cut and its tail stays whole, and all versions share one room.",
+  "Fills and fast rolls on a track of their own may have less low end and a little more room than the main hits.",
+  "A group with many sources is hard to EQ into one region. Give the clear single sounds their place first, then trim the mixed group into what is left.",
+  "To judge what group EQs do, bypass all together, then one by one, at the same level. The sum is far clearer than any one of them.",
+  "For detail work show only the sound tracks, without returns and groups. At the end hide everything but the groups and judge how they stand to each other. Open a group only when something in it bothers you.",
+  "A guest section with rough, messy drums needs a drum group of its own, or it takes on the polish of the main one.",
+  "If one track plays two roles, record or copy it twice and mute the other role's notes in each. Two tracks, two EQs, two rooms.",
+  "For patching outboard gear a passive patch bay is only sockets and wire. An expensive one lasts longer and doesn't sound better.",
+  "Games keep separate buses for music, speech, effects and ambience, because players set each level themselves. See game-audio.",
+  "Some instruments with several effect lanes run lane one into two and two into three by default. Send each to the output before you judge or solo one."
+ ],
+ "related": [
+  "group-compression",
+  "reverb-sends",
+  "ducking",
+  "stem-mixing",
+  "clip-to-zero",
+  "mix-template",
+  "exporting-the-mix",
+  "session-preparation"
+ ],
+ "terms": [
+  "bus",
+  "group",
+  "submix",
+  "aux",
+  "send and return",
+  "pre-fader",
+  "post-fader",
+  "VCA",
+  "sidechain routing",
+  "stem",
+  "folder track",
+  "parallel",
+  "master bus",
+  "listening channel"
+ ]
+}

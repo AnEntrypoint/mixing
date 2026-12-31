@@ -1,0 +1,430 @@
+{
+ "slug": "mix-bus-chain",
+ "title": "The mix bus chain",
+ "section": "bus",
+ "summary": "What may stand on the stereo output while you mix: usually nothing or very little, one light compressor, one wide EQ, a trace of colour. What each can do, how much, in which order, and what has to be mended in the channels instead.",
+ "choose": "When the balance is done and the mix is good but its parts still seem to stand side by side. In rock, pop, soul and club music a light bus compressor is common, in jazz, folk and orchestra it is mostly left out. Never to repair: a cut in the mids on the output also cuts kick, bass and voice. If you master the track yourself, decide which of the two stages does what and do nothing twice. If you are new to mixing, leave the output empty.",
+ "why": "All parts pass one processor together, so each reacts to the others: a kick pulls the guitars down by half a dB and they breathe with it. The ear hears things that move together as one thing. That is glue, and separate channels can't make it. For the same reason every fault is shared: what is wrong for one part is done to all.",
+ "steps": [
+  "Finish the balance first, at least for the fullest section. Take off whatever stands on the output and check peaks: -10 to -6 dBFS leaves room.",
+  "Find out what is missing with an EQ on the output: a wide lift or dip of 1 to 3 dB. Heard it? Then take it off and do it in the channels that cause it: more sub on kick and bass, less mid on the synths. A lift on the sum also raises percussion that you never meant.",
+  "Only what then is still missing in everything stays on the bus. Wide shapes, 0.5 to 2 dB, no narrow notches: notes move and the notch misses them.",
+  "Put in a compressor. Ratio 2:1, attack 30 ms, release automatic or 150 ms, soft knee, both sides linked. High-pass its detector (the part that measures the level, not the sound) at about 100 Hz, so that the kick alone doesn't pump the mix.",
+  "Play the fullest section and lower the threshold until the meter moves 1 to 2 dB with the music, 3 at most. On a wave display the line stands just above the rounded hump of bass and body, so that only the tips are touched.",
+  "Shorten the attack step by step to 10 ms. Stop when the kick or snare gets smaller, and go back one step. Then set the release so that the needle is nearly home before the next beat.",
+  "Colour, if you want it: a soft saturator or tape model with peaks losing under 1 dB. If it lifts the lows, take 1 dB of lows out in front of it.",
+  "After each device match the level to the bypass within 0.2 dB. Then bypass the whole chain at matched level. The difference should be small. If the mix falls apart without it, the fault lies in the mix.",
+  "Walk through all sections. Listen most to the first hit after each break: it comes with the compressor at rest and may jump out.",
+  "Before the export: limiter off. A compressor that you mixed into may stay, one that you added on the last day must beat its bypass once more tomorrow. See exporting-the-mix."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "A light chain in order",
+   "basis": "estimate",
+   "text": "Tone, glue, colour, meters. Each block may be left out. The order tone before dynamics is taught, as is going back to the first after hearing the second. Limiter and clipper are only for the test and for listening copies.",
+   "blocks": [
+    {
+     "name": "Trim",
+     "set": "peaks at -10 to -6 dBFS, average near -18",
+     "why": "compressor and models work where they were built to"
+    },
+    {
+     "name": "Wide EQ",
+     "set": "for example -1 dB at 250 Hz, Q 0.7, +1 dB shelf from 10 kHz",
+     "why": "only what all parts need"
+    },
+    {
+     "name": "Bus compressor",
+     "set": "2:1, attack 10 to 30 ms, release automatic, detector cut at 100 Hz, 1 to 2 dB",
+     "why": "glue"
+    },
+    {
+     "name": "Colour",
+     "set": "soft curve, peaks lose under 1 dB, 4 times oversampling",
+     "why": "density, slightly softer top"
+    },
+    {
+     "name": "Trim back",
+     "set": "equal loudness with the bypass",
+     "why": "fair comparison"
+    },
+    {
+     "name": "Limiter, off",
+     "set": "for a test or a listening copy only",
+     "why": "see mixing-into-a-chain"
+    },
+    {
+     "name": "Meters",
+     "set": "true peak, short-term loudness, spectrum",
+     "why": "seen, never heard"
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "How gentle it is",
+   "basis": "worked",
+   "text": "Threshold -16 dB with an 8 dB knee. A peak at -10 dB loses 3 dB at 2:1 and 2 dB at 1.5:1. A quiet passage passes untouched.",
+   "from": -36,
+   "lines": [
+    {
+     "name": "2:1, the usual",
+     "kind": "down",
+     "threshold": -16,
+     "ratio": 2,
+     "knee": 8
+    },
+    {
+     "name": "1.5:1, for open music",
+     "kind": "down",
+     "threshold": -16,
+     "ratio": 1.5,
+     "knee": 8
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What the attack does to the kick",
+   "basis": "measured",
+   "text": "Our dance test mix through 2:1 with 2 dB of reduction at most and 150 ms of release. How much the front of the kick grows against its body. Up to 10 ms each step counts, past 30 ms nothing more happens. The distance between peak and loudness changed by only 0.1 to 0.4 dB: a bus compressor shapes, it wins no loudness.",
+   "x": "attack, ms",
+   "y": "front against body, dB",
+   "low": 0,
+   "high": 1,
+   "lines": [
+    {
+     "name": "Front of the kick",
+     "points": [
+      [
+       0.3,
+       0
+      ],
+      [
+       1,
+       0.25
+      ],
+      [
+       3,
+       0.45
+      ],
+      [
+       10,
+       0.7
+      ],
+      [
+       30,
+       0.85
+      ],
+      [
+       60,
+       0.8
+      ]
+     ],
+     "text": "0 to +0.85 dB"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How much, by style",
+   "basis": "once",
+   "text": "The first four lines are what engineers report from real mixes. Those for club music, pop and orchestra are ours.",
+   "head": [
+    "Style",
+    "Ratio",
+    "Reduction",
+    "Remarks"
+   ],
+   "rows": [
+    [
+     "Rock",
+     "2:1",
+     "up to 3 dB",
+     "slowest attack, automatic release, on from the start"
+    ],
+    [
+     "Metal",
+     "2:1, 10 ms attack",
+     "3 to 4 dB on peaks",
+     "one engineer takes it off for export: it pushes kick and snare down"
+    ],
+    [
+     "Jazz",
+     "1.1:1 to 2:1",
+     "0 to 3 dB",
+     "more brings up cymbals and spill"
+    ],
+    [
+     "Trap, rap",
+     "none on the output, 1.5:1 on the beat",
+     "slight",
+     "a long low drum would pull all down"
+    ],
+    [
+     "Club music",
+     "1.5:1 to 2:1",
+     "1 to 2 dB",
+     "detector cut at 100 Hz, or pump on purpose"
+    ],
+    [
+     "Pop with a voice in front",
+     "2:1",
+     "1 to 2 dB",
+     "voice partly outside it"
+    ],
+    [
+     "Orchestra, choir",
+     "none",
+     "0 dB",
+     "rides instead"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Gain reduction of the bus compressor",
+   "sweet": "1 to 2 dB, 3 at the loudest hits",
+   "range": "0 to 4 dB",
+   "below": "no fault",
+   "above": "kick and snare sink, guitars and tails rise",
+   "moves": "old advice goes to 8 dB as an effect",
+   "basis": "several"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1",
+   "range": "1.1:1 to 4:1",
+   "below": "nothing to hear",
+   "above": "flat, unless it is to pump",
+   "moves": "3:1 to 5:1 only with a high threshold",
+   "basis": "several"
+  },
+  {
+   "name": "Attack",
+   "sweet": "10 to 30 ms",
+   "range": "3 to 100 ms",
+   "below": "small drums",
+   "above": "only level changes are caught",
+   "moves": "longer keeps more hit",
+   "basis": "several"
+  },
+  {
+   "name": "Release",
+   "sweet": "automatic, or 100 to 300 ms",
+   "range": "50 ms to 1.2 s",
+   "below": "flutter, growl",
+   "above": "hangs: nothing recovers",
+   "moves": "automatic for mixed material, by hand if it should breathe in time",
+   "basis": "several"
+  },
+  {
+   "name": "High-pass in the detector",
+   "sweet": "about 100 Hz",
+   "range": "60 to 200 Hz, or none",
+   "below": "kick pumps all",
+   "above": "bass runs free, cymbals steer",
+   "moves": "none when the pump is wanted",
+   "basis": "once"
+  },
+  {
+   "name": "Look-ahead",
+   "sweet": "0, or about 2 ms for a snappier kick",
+   "range": "0 to 5 ms",
+   "below": "no fault",
+   "above": "the dip is heard before the hit",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Stereo link",
+   "sweet": "100 %",
+   "range": "50 to 100 %",
+   "below": "the middle leans at each side hit",
+   "above": "one loud side ducks all",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "EQ move on the sum",
+   "sweet": "0.5 to 2 dB, wide (Q under 1)",
+   "range": "0 to 3 dB",
+   "below": "no need",
+   "above": "it is a channel fault",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance tamer in the low mids",
+   "sweet": "1 to 2 dB, only 250 Hz to 1 kHz",
+   "range": "0 to 3 dB",
+   "below": "no need",
+   "above": "lifeless, thin",
+   "moves": "better on the group that causes it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Colour",
+   "sweet": "peaks lose under 1 dB",
+   "range": "0 to 2 dB",
+   "below": "no need",
+   "above": "lows cloud, chords growl",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level match of the whole chain",
+   "sweet": "within 0.2 dB",
+   "range": "within 0.5 dB",
+   "below": "cannot be lower",
+   "above": "you chose loudness",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Bypassed at equal loudness the mix still works. With the chain it is a little rounder and holds together.",
+  "The needle moves with the beat, rests now and then, and never stays at -4 dB.",
+  "The kick keeps its front, and cymbals don't swell behind the snare.",
+  "The first hit after a break is not louder than the ones after it.",
+  "Voice and bass stand at the same level as before the chain."
+ ],
+ "faults": [
+  {
+   "hear": "the mix ducks with each kick",
+   "cause": "lows steer the detector",
+   "fix": "high-pass it at 100 Hz, or lower the kick"
+  },
+  {
+   "hear": "flat, drums far away",
+   "cause": "too much reduction or attack too short",
+   "fix": "1 dB less, attack 30 ms"
+  },
+  {
+   "hear": "cymbals and room swell",
+   "cause": "fast release and deep reduction",
+   "fix": "release longer, reduction 1 to 2 dB"
+  },
+  {
+   "hear": "a hot kick click turns the bass down",
+   "cause": "one part steers the bus",
+   "fix": "clip or shorten the click on its channel (clipping)"
+  },
+  {
+   "hear": "first kick after the break leaps",
+   "cause": "compressor at rest, or a mode that boosts attacks",
+   "fix": "lower that hit, no attack boost on a full mix"
+  },
+  {
+   "hear": "kick and bass lost weight after a multiband was put in",
+   "cause": "its crossovers turn the phase of the sum",
+   "fix": "a dynamic EQ, or one band only (linear-phase-eq)"
+  },
+  {
+   "hear": "each device helped, all together it is worse",
+   "cause": "many small lifts, never matched",
+   "fix": "trim after each, bypass all, put back one at a time"
+  },
+  {
+   "hear": "repairs on the output never end",
+   "cause": "the fault lies in one group",
+   "fix": "mute the groups one by one, mend it there"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Empty bus",
+   "change": "No device, limiter for tests only. Clearest for learning and for a mastering engineer. One producer who runs a chain of five devices calls it next to nothing beside a plain limiter."
+  },
+  {
+   "name": "Pump by the kick",
+   "change": "For house and dance pop: no detector filter, 4:1, attack 1 to 10 ms, release to the beat, 3 to 6 dB, kick clearly the loudest thing in the lows. The whole mix breathes, no sidechain needed. See ducking for the controlled way."
+  },
+  {
+   "name": "Beside the dry mix",
+   "change": "Hard bus compression, 4:1 with 0.3 ms of attack, blended at about a third. Density with the hits left alone. Used in hard techno. See parallel-compression."
+  },
+  {
+   "name": "Low end steers the rest",
+   "change": "A compressor whose detector hears only the lowest octave around the kick. The rest dips by half a dB under each low note, and the bottom seems rounder. Very slight, or it pumps."
+  },
+  {
+   "name": "In bands",
+   "change": "Lows with an attack that lets hits through, all bands above only for evenness. If every band is punchy, the punch of the low end no longer shows. Splitting costs headroom: 0.3 to 1.4 dB of peak on our test mixes with nothing else done. See multiband-compression."
+  },
+  {
+   "name": "Middle and sides apart",
+   "change": "Middle nearly free, soft knee, since kick, bass and voice live there. Sides 1 to 2 dB firmer. Wider and denser. Check mono afterwards (middle-and-sides)."
+  },
+  {
+   "name": "Slow tube type",
+   "change": "Reacts so slowly that hits stay whole even when it works hard, and adds body. Good for small corrections of level over a phrase. Optical types catch some peaks and miss others: better on single parts."
+  },
+  {
+   "name": "Two gentle stages",
+   "change": "1 dB each instead of 2 in one, the first slower. See serial-compression."
+  },
+  {
+   "name": "Very many narrow bands",
+   "change": "Tools that compress each narrow band toward an even curve. Turn the amount down until it is no longer obvious, then set threshold and ratio. Too much makes every mix the same."
+  }
+ ],
+ "notes": [
+  "Test on the output, repair in the channels: this one habit saves more mixes than any chain.",
+  "Average (RMS) detection suits the bus better than peak detection, since it follows the music and not single hits.",
+  "Leave attack and release alone once a dense full mix moves well. Small changes there disturb the groove more than a dB of threshold.",
+  "A tilted detector is the other way to calm the lows: the detector hears less bottom and more top, so that each range has the same say. Then cymbals begin to steer. Watch them.",
+  "Some compressors add a small bump in the lows. Then take a little out in front of them instead of adding one more EQ at the end.",
+  "Turning down one range makes the one above it seem clearer: a dB less below 120 Hz brings the low mids of the bass forward.",
+  "Ride the level in front of the compressor by up to 1 dB between sections. Behind it such a ride is only volume.",
+  "The settings of a finished track don't fit another one, its spectrum does as a guide. Compare curves, not knobs (reference-tracks).",
+  "On our test mix with 10 ms of attack the difference between hits and rests was 1.6 dB with 30 to 80 ms of release and 0.8 dB with 800 ms. Short releases breathe, long ones sit still.",
+  "Width tools on the output: only after a meter or mono check says which range is too wide or too narrow, and only that range (stereo-width).",
+  "What happens after the mix is closed, with limiter and loudness, is in the mastering guide."
+ ],
+ "refs": [
+  {
+   "name": "Bus compressor manual (stereo link, tilted detector)",
+   "url": "https://help.uaudio.com/hc/en-us/articles/4419505673620-API-2500-Bus-Compressor-Manual",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Processing mode, multiband manual (phase of the three modes)",
+   "url": "https://www.fabfilter.com/help/pro-mb/using/processingmode",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Crafting Loud Mixes That Sound Great",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "How & When To Use Mix Compression, June 1999",
+   "url": "https://www.soundonsound.com/techniques/how-when-use-mix-compression",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "mixing-into-a-chain",
+  "group-compression",
+  "compressor-types",
+  "detector-filters",
+  "limiting",
+  "what-mastering-can-fix",
+  "preparing-for-mastering",
+  "flat-mix"
+ ],
+ "terms": [
+  "master bus",
+  "2-bus",
+  "stereo output",
+  "glue",
+  "bus compressor",
+  "mix buss",
+  "master chain",
+  "output processing",
+  "sidechain high-pass"
+ ]
+}

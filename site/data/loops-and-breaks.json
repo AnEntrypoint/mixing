@@ -1,0 +1,551 @@
+{
+ "slug": "loops-and-breaks",
+ "title": "Loops and drum breaks",
+ "section": "parts",
+ "summary": "A loop is a finished small mix that you can only move as a whole. Decide what it is for, cut the rest, control its loudest hit and set its accents against your own kick and snare.",
+ "choose": "When a sampled break or a percussion loop plays with your own drums or bass. If only one hit of the loop disturbs, cut the audio and treat that slice. If the loop is meant to be the whole beat, treat it like a drum group (drum-group) and do as little as possible: too much cleaning takes away the raw character that made you choose it.",
+ "why": "Kick, snare, hats, room and hiss of a loop share one file. An EQ or compressor aimed at one of them hits all. Three things still separate them: frequency (lows, mids, top), time (a volume shape or a slice) and the stereo picture (hits in the middle, room at the sides). Working with one of these three is almost always cleaner than more processing over everything.",
+ "steps": [
+  "Give the loop a role: main beat, body under your drums, or movement on top. This decides how much of its low end stays. The table shows it.",
+  "Set the tempo. For small changes let the pitch move with the speed, as a record player does: fronts stay whole. Up to 4 % is hardly noticed, 6 % is one semitone. For larger changes slice the loop at its hits and move the slices, or use a stretch mode made for drums and check that the kick has kept its front.",
+  "Align the first strong hit with your kick by looking at the waves, within 1 ms, then check the snare in the middle of the bar. If the loop drags on purpose, align only the first hit and keep the rest.",
+  "Low cut with your kick and bass playing. Top loop: start at 250 Hz. Under your own kick: 100 to 150 Hz. Main break without another kick: 30 to 40 Hz only. If the loop's kick and yours add up to less than one alone, flip the loop's polarity and keep the fuller one.",
+  "Take out one or two faults, not more: a ring (3 to 6 dB, narrow) or a mid range that covers voice or lead (2 to 3 dB, wide, 500 Hz to 2 kHz).",
+  "Control the loudest hit. Compressor 2:1 to 4:1, attack 10 to 30 ms, release until it swings with the groove (60 to 150 ms). If one deep hit makes everything duck, raise the detector high-pass to 150 to 200 Hz. The sub stays in the sound but no longer steers.",
+  "Set the accents. A volume shape synced to the beat (or a ducker keyed by your kick) lowers the loop where your own hits play and leaves it up where it should speak, often on the off-beat. 3 to 6 dB is enough.",
+  "Balance: loop down, raise it until the beat gets livelier, stop before it sounds like a second drummer. Usual place: 10 to 12 dB under the kick as a top loop, 4 to 8 dB as body under your drums.",
+  "Place it. Top loops may be wide above 3 kHz. Press mono: if hits fade, the loop's own width is the cause, so narrow it."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Role decides the treatment",
+   "basis": "estimate",
+   "text": "Start values. The cut of top loops at 250 Hz is taught; levels are peaks against your own kick.",
+   "head": [
+    "Role",
+    "Low cut",
+    "High cut",
+    "Level",
+    "Compression",
+    "Width"
+   ],
+   "rows": [
+    [
+     "Whole beat",
+     "30 to 40 Hz",
+     "none",
+     "it is the kick",
+     "2:1, 2 to 3 dB",
+     "as it is"
+    ],
+    [
+     "Body under your drums",
+     "100 to 150 Hz",
+     "8 to 12 kHz if your hats play",
+     "-8 to -4 dB",
+     "4:1, 4 to 6 dB, or parallel",
+     "as it is or narrower"
+    ],
+    [
+     "Top loop, movement",
+     "250 to 400 Hz",
+     "none",
+     "-12 to -10 dB",
+     "clip 2 to 6 dB",
+     "wide above 3 kHz"
+    ],
+    [
+     "Hats and shakers only",
+     "500 to 750 Hz",
+     "none",
+     "-14 to -10 dB",
+     "none",
+     "40 to 80 %"
+    ],
+    [
+     "Lo-fi colour in the back",
+     "300 Hz",
+     "4 to 6 kHz",
+     "-20 to -16 dB",
+     "heavy",
+     "wide"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Three roles of the same break",
+   "basis": "estimate",
+   "text": "The same file as main beat, as body under other drums and as a top loop.",
+   "curves": [
+    {
+     "name": "Whole beat",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 35,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 350,
+       "db": -2,
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Body under drums",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 130,
+       "slope": 18
+      },
+      {
+       "shape": "bell",
+       "hz": 1200,
+       "db": 1.5,
+       "q": 0.8
+      },
+      {
+       "shape": "low-pass",
+       "hz": 10000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Top loop",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 18
+      },
+      {
+       "shape": "bell",
+       "hz": 500,
+       "db": -2,
+       "q": 1
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Accents by a volume shape",
+   "basis": "estimate",
+   "text": "Two loops share one bar of 125 beats a minute (one beat is 480 ms). Each is down where the kick falls and stands open on another sixteenth, so both can be heard.",
+   "x": "ms",
+   "y": "gain, dB",
+   "lines": [
+    {
+     "name": "Loop A, open on the off-beat",
+     "points": [
+      [
+       0,
+       -9
+      ],
+      [
+       100,
+       -7
+      ],
+      [
+       200,
+       -1
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       330,
+       -1
+      ],
+      [
+       470,
+       -6
+      ],
+      [
+       480,
+       -9
+      ],
+      [
+       580,
+       -7
+      ],
+      [
+       680,
+       -1
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       810,
+       -1
+      ],
+      [
+       950,
+       -6
+      ],
+      [
+       960,
+       -9
+      ]
+     ],
+     "text": "open at 240 ms"
+    },
+    {
+     "name": "Loop B, open on the last sixteenth",
+     "points": [
+      [
+       0,
+       -9
+      ],
+      [
+       120,
+       -8
+      ],
+      [
+       260,
+       -6
+      ],
+      [
+       340,
+       -1
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       440,
+       -1
+      ],
+      [
+       475,
+       -6
+      ],
+      [
+       480,
+       -9
+      ],
+      [
+       600,
+       -8
+      ],
+      [
+       740,
+       -6
+      ],
+      [
+       820,
+       -1
+      ],
+      [
+       840,
+       0
+      ],
+      [
+       920,
+       -1
+      ],
+      [
+       955,
+       -6
+      ],
+      [
+       960,
+       -9
+      ]
+     ],
+     "text": "open at 360 ms"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Speed changed by pitch",
+   "basis": "worked",
+   "text": "What a loop of 170 beats a minute becomes when the pitch goes with the speed.",
+   "head": [
+    "Change",
+    "Semitones",
+    "170 becomes",
+    "What one hears"
+   ],
+   "rows": [
+    [
+     "-8 %",
+     "-1.44",
+     "156",
+     "clearly deeper and slower tails"
+    ],
+    [
+     "-6 %",
+     "-1.07",
+     "160",
+     "one semitone, body audibly deeper"
+    ],
+    [
+     "-4 %",
+     "-0.71",
+     "163",
+     "drums slightly bigger"
+    ],
+    [
+     "-2 %",
+     "-0.35",
+     "167",
+     "nothing noticed"
+    ],
+    [
+     "+2 %",
+     "+0.34",
+     "173",
+     "nothing noticed"
+    ],
+    [
+     "+4 %",
+     "+0.68",
+     "177",
+     "drums slightly smaller"
+    ],
+    [
+     "+6 %",
+     "+1.01",
+     "180",
+     "one semitone, body audibly smaller"
+    ],
+    [
+     "+8 %",
+     "+1.33",
+     "184",
+     "small, bright kit, a style of its own"
+    ],
+    [
+     "+12 %",
+     "+1.96",
+     "190",
+     "small, bright kit, a style of its own"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut on a top loop",
+   "sweet": "250 Hz",
+   "range": "150 to 750 Hz",
+   "below": "second kick and boom under yours",
+   "above": "thin ticking",
+   "moves": "hats only 500 to 750 Hz",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut on a break under your own kick",
+   "sweet": "100 to 150 Hz",
+   "range": "60 to 250 Hz",
+   "below": "two kicks that never quite agree",
+   "above": "the break loses its weight and its reason",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detector high-pass with a deep hit in the loop",
+   "sweet": "150 to 200 Hz",
+   "range": "100 to 400 Hz",
+   "below": "everything ducks at that hit",
+   "above": "only hats steer the compressor",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction on a loop, plain",
+   "sweet": "2 to 4 dB",
+   "range": "0.5 to 8 dB",
+   "below": "hits fall out unevenly",
+   "above": "room and hiss rise, fronts vanish",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Smash and blend",
+   "sweet": "9 dB or more, then about 50 % mix",
+   "range": "6 to 20 dB, 20 to 70 %",
+   "below": "no density",
+   "above": "flat, hits sink",
+   "moves": "only a compressor with automatic or several release stages bears it cleanly",
+   "basis": "once"
+  },
+  {
+   "name": "Volume shape",
+   "sweet": "3 to 6 dB deep",
+   "range": "1 to 20 dB",
+   "below": "both beats fight",
+   "above": "holes, choppy",
+   "moves": "deeper with two or three loops at once",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clipping an uneven side loop",
+   "sweet": "2 to 6 dB off the tips",
+   "range": "1 to 12 dB",
+   "below": "spikes use up headroom",
+   "above": "everything square and loud",
+   "moves": "more with glitch material, never on the main snare",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed change with pitch",
+   "sweet": "up to 4 %",
+   "range": "up to 12 %",
+   "below": "none",
+   "above": "kit turns to toy or to mud",
+   "moves": "6 % is one semitone",
+   "basis": "worked"
+  },
+  {
+   "name": "Offset between your kick and the loop's",
+   "sweet": "under 1 ms",
+   "range": "0 to 10 ms",
+   "below": "none",
+   "above": "flam (two hits heard as a stumble), hollow lows",
+   "moves": "hats of the loop may be 5 to 20 ms late for a lazy feel",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drum glue in club styles with swing",
+   "sweet": "2 to 3 dB at most",
+   "range": "0 to 4 dB",
+   "below": "samples stay loose",
+   "above": "swing gets lost, since the ghost hits come up",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Echo in place of reverb",
+   "sweet": "mono, an eighth, 40 % feedback, hats sent at -25 dB",
+   "range": "-30 to -10 dB",
+   "below": "dry",
+   "above": "the swing blurs",
+   "moves": "hats of garage styles; chords -15 dB, bell -10 dB",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute the loop: the beat still works but loses its hands and feet. Mute your own drums: the loop alone does not sound like the finished track.",
+  "No hit is heard twice. Zoom in where kick and loop meet: the first movement goes in the same direction.",
+  "Kick and bass keep their level when the loop enters: no more than 1 dB change on the low band of the analyser.",
+  "The gain reduction needle dances with the snare and hats, not only with the deepest hit.",
+  "The swing of the loop and of your own hats agree. If not, one of them has to follow the other (timing-and-tuning)."
+ ],
+ "faults": [
+  {
+   "hear": "your kick gets weaker when the loop plays",
+   "cause": "the loop's kick is out of phase or late",
+   "fix": "low cut at 120 Hz or higher, polarity, alignment"
+  },
+  {
+   "hear": "grainy, watery drums",
+   "cause": "stretched too far or in a mode for tones",
+   "fix": "pitch mode, slices, or a loop nearer to the tempo"
+  },
+  {
+   "hear": "everything ducks at one deep hit",
+   "cause": "that hit steers the compressor",
+   "fix": "detector high-pass; a filter on the audio is not needed"
+  },
+  {
+   "hear": "compressed fades and cut tails pop up at the loop's end",
+   "cause": "the compressor lifts what was quiet",
+   "fix": "let every second pass play on another channel and overlap the tail, or a fade of 5 to 10 ms"
+  },
+  {
+   "hear": "the drive makes the loop muddy",
+   "cause": "rooms at the sides are driven too",
+   "fix": "saturate the middle signal only; take boom out and push the snare in front of the drive (middle-and-sides)"
+  },
+  {
+   "hear": "the loop repeats audibly",
+   "cause": "every bar is the same",
+   "fix": "volume shape with another accent every second or fourth bar, mute a slice, swap two slices"
+  },
+  {
+   "hear": "two loops make a heap",
+   "cause": "same range, same accents",
+   "fix": "split them by low cut, side and accent (see panning)"
+  },
+  {
+   "hear": "bass and loop fight in bursts",
+   "cause": "they share 150 to 500 Hz",
+   "fix": "split the loop in bands and let only that band give way to the bass; no cutting by hand is needed"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slices",
+   "change": "Cut at each hit and give kick, snare and hats of the loop their own channels. Full control of level and room. It can sound choppy, because the shared room is cut off: leave tails or add one short room for all."
+  },
+  {
+   "name": "Hidden groove",
+   "change": "Multiband upward and downward compressor, one band at a time: the upward part lifts room and ghost hits, each loud hit pushes them down, and the release makes them swell in tempo. Go to extremes to find it, then take back threshold and ratio (upward-compression)."
+  },
+  {
+   "name": "Your samples over the break",
+   "change": "Trigger a clean kick and snare from the loop's hits and keep the break for feel. Set the detector on the fastest place of the part, and check that each hit has its mark. If rolls are missed, shorten hold, then use a detector for fronts only."
+  },
+  {
+   "name": "Effects in one band only",
+   "change": "Filters, drive and bit reduction on a middle or upper band keep the low end whole while the loop gets mangled. Time and pitch effects must take the whole signal."
+  },
+  {
+   "name": "Notch in place of an EQ",
+   "change": "A band-stop filter on the sampler removes one zone, for instance the mids where a voice sits."
+  },
+  {
+   "name": "Loops cut into one new loop",
+   "change": "Pieces from many sources: arrange, group, one rough EQ on the group. Leave each piece raw."
+  }
+ ],
+ "notes": [
+  "Drum and bass at 165 to 180: the break is often split in three, lows from a clean kick, body from the break, top from the break or another one. Each part has its own low cut and high cut, with about half an octave of overlap.",
+  "Garage and other swung styles (124 to 132): kick cut under 30 Hz, rims limited to about 170 Hz to 6 kHz, hats cut under 750 Hz, other tops up to 700 Hz, sub ducked 4 to 5 dB by the kick.",
+  "Hip-hop and lo-fi: the break is the record. Leave hiss and room, low-pass at 10 to 14 kHz instead of brightening, and give the bass the room under 100 Hz.",
+  "Vinyl sources carry rumble: a low cut at 30 Hz even when the loop is the whole beat, and lows to mono under 120 Hz (low-end-in-mono).",
+  "Normalizing a loop changes nothing but its level. Do it to compare, then set the fader.",
+  "A loop that was already limited hard bears no more compression. Use volume shapes and slices.",
+  "If the loop has a tuned drum, pitch it to the key, or remove that tone (timing-and-tuning)."
+ ],
+ "related": [
+  "drum-group",
+  "percussion",
+  "detector-filters",
+  "drawn-volume-shapes",
+  "parallel-compression",
+  "timing-and-tuning",
+  "clipping",
+  "drum-and-bass"
+ ],
+ "terms": [
+  "breakbeat",
+  "break",
+  "sample loop",
+  "top loop",
+  "chops",
+  "slices",
+  "time-stretch",
+  "warp",
+  "drum loop"
+ ]
+}

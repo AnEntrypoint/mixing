@@ -1,0 +1,686 @@
+{
+ "slug": "full-on-psytrance",
+ "title": "Full-on psytrance",
+ "section": "styles",
+ "summary": "A complete mix plan at 145 beats a minute: a tight kick and a rolling bass that take strict turns form the front, everything else is thin, short and sorted around them.",
+ "choose": "For fast, bright psytrance at 142 to 148 beats a minute with a kick on each beat and three short bass notes between. With one long bass note between the kicks take progressive-psytrance, with a droning bass and melody in front goa-trance, with moving texture in place of tunes forest-and-dark-psytrance, with chords and an anthem uplifting-trance.",
+ "why": "At 145 a sixteenth lasts 103 ms. Kick and bass cannot overlap without getting blurred, but they needn't, because each can have its own sixteenth. That is why this style can be very loud and still clear: at each instant only one thing fills the low end. The same idea goes for the rest. Hits are short, tails are thin, and most parts speak in turn. What costs punch here is many small overlaps, rarely one loud part.",
+ "steps": [
+  "Set up groups: kick and bass, main drums (snare or clap, open hat), percussion, main leads, side synths, effects, and two or three returns (channels that hold only reverb or echo). Start from a template in which kick, bass and percussion are roughly mixed, since the hard part of this style is to place several leads. Note the times: sixteenth 103 ms, eighth 207, dotted eighth 310, beat 414, bar 1655.",
+  "Kick: weight at 45 to 55 Hz, over after 90 to 140 ms, never past half a beat (207 ms). Its click belongs at 1 to 5 kHz. If it rides above everything at 6 to 8 kHz, take a wide dip of 2 dB there on the kick alone. Channel peak -12 dBFS.",
+  "Bass: start phase fixed, one voice, each note silent before the next begins, the lowest partial (the sine at the pitch of the note) shorter than the rest. Notes with their root between 41 and 58 Hz (E1 to A sharp 1) sit best under this kick. Peak 1 to 2 dB under the kick. See synth-bass.",
+  "Turns: a volume shape one beat long on the bass. Nearly square: silent through the kick's sixteenth, then straight up and flat, edges of 5 to 10 ms so that nothing clicks. Bring the first note back 2 to 6 dB softer than the other two. If the shape is right in time but too strong, turn down its mix, don't redraw it. A long curve swallows the start of each note and makes the roll limp.",
+  "Look at kick and bass on one oscilloscope, one beat long. Every beat must look alike and the pair should peak near -12 dBFS, no higher than the kick alone. A bump where the first note begins means that the kick's tail stands at the top of its wave there: change length or pitch sweep of the kick by a hair, or start the bass a few ms earlier (kick-and-bass-phase).",
+  "Main drums: low cut on the snare about 250 Hz, a fade-in of 1 to 3 ms because it lands on a kick, a clipper that takes about 5 dB off its tips. Open hat on the off-beat, cut below 2 kHz. Then percussion with a low cut at 250 Hz. Kick, bass and all drums together should now peak at about -10 dBFS. If it is more, lower the whole group, then lift the one part that got lost.",
+  "Leads one by one, loudest first. Low cut 250 Hz, moved until the lead loses power and then back a little. Give each a place of its own: one at 500 Hz to 2 kHz in the middle, one bright, one off to the sides. Let them take turns and mute any that is not missed.",
+  "Hunt single hits. Stabs, vowel sounds and full-range drum hits jump out at 500 Hz to 2 kHz, sometimes near 5 kHz. They are too short for an average spectrum: watch the peak display at the moment of the hit, dip there by 3 to 6 dB on that channel, and think of the curve of the whole percussion, not of the single sound.",
+  "Space: ping-pong echo (repeats left and right in turn) at a dotted eighth for leads, one short plate, one longer reverb for single shots. Low cut 300 Hz or more on every return. Then duck returns, pads and background percussion lightly from the kick, 3 to 5 dB. You hear it as a freer kick, not as a pump.",
+  "Check the drop. Kick, bass and open hat alone for 2 to 8 bars, then the lead. If the lead makes the kick shrink, lower or thin the lead. Raise all channels together into the group clippers (clip-to-zero) and stop when a lead loses its clean edge. Then mono, small speaker, low volume."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the main part",
+   "basis": "estimate",
+   "text": "Peak of each part alone after its own processing. The first two rows and the place of percussion are taught, the rest are starting points of ours. Short hits read higher than they sound, so the mute test has the last word.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "-12 dBFS on the channel"
+    },
+    {
+     "name": "Bass, second and third note",
+     "db": -1.5,
+     "note": "the first note 2 to 6 dB lower"
+    },
+    {
+     "name": "Main lead",
+     "db": -4,
+     "note": "one at a time"
+    },
+    {
+     "name": "Snare or clap",
+     "db": -5,
+     "note": "tips clipped, seems louder than it reads"
+    },
+    {
+     "name": "Voice phrase",
+     "db": -7,
+     "note": "leads rest while it speaks"
+    },
+    {
+     "name": "Acid line or squelch",
+     "db": -8,
+     "note": "-5 when it is the main voice"
+    },
+    {
+     "name": "Open hat, off-beat",
+     "db": -8,
+     "note": "carries the lift between kicks"
+    },
+    {
+     "name": "Riser, at its end",
+     "db": -8,
+     "note": "starts about 15 dB lower"
+    },
+    {
+     "name": "Single shots and stabs",
+     "db": -9,
+     "note": "one or two a bar"
+    },
+    {
+     "name": "Running arp",
+     "db": -10,
+     "note": "mids thin"
+    },
+    {
+     "name": "Percussion, together",
+     "db": -11,
+     "note": "clipped 4 to 8 dB"
+    },
+    {
+     "name": "Closed hat, sixteenths",
+     "db": -12,
+     "note": "accents 2 to 4 dB"
+    },
+    {
+     "name": "Pad or drone in the drop",
+     "db": -15,
+     "note": "up 3 to 6 dB in breaks"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -16,
+     "note": "14 to 16 LU under the whole mix"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above, listener in front. Middle for all that carries the beat, echoes and shots at the sides. Kick, bass and snare on the beat stay dry.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 5,
+     "note": "mono, no reverb"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 10,
+     "note": "width only above 150 Hz, on its top layer"
+    },
+    {
+     "name": "Snare on the beat",
+     "pan": 0,
+     "width": 10,
+     "depth": 20,
+     "note": "short room, 0.4 s"
+    },
+    {
+     "name": "Main lead",
+     "pan": 0,
+     "width": 30,
+     "depth": 18,
+     "note": "near mono, echo makes it wide"
+    },
+    {
+     "name": "Off-beat snares",
+     "pan": -18,
+     "width": 5,
+     "depth": 32,
+     "note": "two channels, hits shared left and right"
+    },
+    {
+     "name": "Open hat",
+     "pan": 12,
+     "width": 10,
+     "depth": 30,
+     "note": "dry"
+    },
+    {
+     "name": "Percussion",
+     "pan": 35,
+     "width": 30,
+     "depth": 45,
+     "note": "pairs that answer at -35 and 35"
+    },
+    {
+     "name": "Acid line",
+     "pan": -30,
+     "width": 25,
+     "depth": 38,
+     "note": "widener at half"
+    },
+    {
+     "name": "Arp",
+     "pan": 50,
+     "width": 25,
+     "depth": 45,
+     "note": "against the acid line"
+    },
+    {
+     "name": "Shots",
+     "pan": -65,
+     "width": 20,
+     "depth": 60,
+     "note": "a different place each time"
+    },
+    {
+     "name": "Echoes",
+     "pan": 0,
+     "width": 90,
+     "depth": 65,
+     "note": "ping-pong, middle stays free"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 95,
+     "depth": 85,
+     "note": "low cut 300 Hz, dark top"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The rolling bass",
+   "basis": "estimate",
+   "text": "The group that defines the style. The order is taught in several forms, the amounts are ours. No compressor: in a programmed bass each level is set at its source.",
+   "blocks": [
+    {
+     "name": "Source",
+     "set": "saw with a rising edge, one voice, phase fixed, or a sine for the root plus the partials apart",
+     "why": "every note the same"
+    },
+    {
+     "name": "Tone, printed",
+     "set": "light drive or a phase tool at 400 to 800 Hz, rendered as one long note and played back",
+     "why": "colour without a tail behind each note"
+    },
+    {
+     "name": "Low-pass",
+     "set": "18 dB an octave, resonance 0, main envelope over the whole note, a second very short one for bite",
+     "why": "low sustain gives punch, high sustain body"
+    },
+    {
+     "name": "Volume per note",
+     "set": "attack 0, silent just before the next sixteenth, sub 20 to 30 % shorter",
+     "why": "no rumble when the track gets loud"
+    },
+    {
+     "name": "EQ",
+     "set": "-3 dB at partial 3 or 4, -2 dB shelf from 5 kHz, sometimes +1 dB narrow at the kick's click",
+     "why": "room for kick, leads and hats"
+    },
+    {
+     "name": "Turn with the kick",
+     "set": "one-beat shape, silent for 103 ms, first note -2 to -6 dB",
+     "why": "strict alternation"
+    },
+    {
+     "name": "Fader",
+     "set": "1 to 2 dB under the kick",
+     "why": "pair peaks at -12 dBFS"
+    },
+    {
+     "name": "Pair group",
+     "set": "fader, 0 to 2 dB of clipping at most",
+     "why": "the least processed group of the mix"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "For a bass on G1 (49 Hz). The thin zone above the bass is typical of released trance: each sound put there costs clarity below. A low warm pad is a deliberate exception.",
+   "rows": [
+    {
+     "name": "Kick, weight",
+     "from": 42,
+     "to": 70,
+     "core": [
+      45,
+      55
+     ],
+     "note": "only in its own sixteenth"
+    },
+    {
+     "name": "Bass, root",
+     "from": 41,
+     "to": 58,
+     "core": [
+      46,
+      52
+     ],
+     "note": "E1 to A sharp 1"
+    },
+    {
+     "name": "Bass, partials 2 to 5",
+     "from": 90,
+     "to": 250,
+     "core": [
+      98,
+      200
+     ],
+     "note": "heard on small speakers"
+    },
+    {
+     "name": "Thin zone",
+     "from": 250,
+     "to": 600,
+     "note": "keep a shallow dip, only snare body and tails"
+    },
+    {
+     "name": "Kick, click",
+     "from": 1000,
+     "to": 5000,
+     "core": [
+      2000,
+      4000
+     ],
+     "note": "not a spike at 8 kHz"
+    },
+    {
+     "name": "Main lead",
+     "from": 300,
+     "to": 6000,
+     "core": [
+      500,
+      2000
+     ],
+     "note": "one at a time"
+    },
+    {
+     "name": "Percussion, shots",
+     "from": 400,
+     "to": 8000,
+     "core": [
+      600,
+      2500
+     ],
+     "note": "first suspects when mids grow"
+    },
+    {
+     "name": "Acid, arp",
+     "from": 700,
+     "to": 7000,
+     "core": [
+      1500,
+      4000
+     ],
+     "note": "dip 1 to 3 dB at 3 kHz"
+    },
+    {
+     "name": "Snare noise",
+     "from": 1500,
+     "to": 9000,
+     "core": [
+      2500,
+      6000
+     ],
+     "note": "crack, tail short"
+    },
+    {
+     "name": "Hats",
+     "from": 2000,
+     "to": 16000,
+     "core": [
+      7000,
+      12000
+     ],
+     "note": "a little above the 2 to 6 kHz zone"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What goes down on each kick",
+   "basis": "estimate",
+   "text": "145 BPM, gain over one beat, kick at 0. The bass is silent for a sixteenth and its first note stays 4 dB softer. Returns and pads dip by 5 dB, background percussion by 3 dB, both with a release of a sixth of the beat (69 ms). -30 stands for silence. The forms are taught, the numbers ours.",
+   "low": -30,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Bass",
+     "points": [
+      [
+       0,
+       -30
+      ],
+      [
+       96,
+       -30
+      ],
+      [
+       103,
+       -4
+      ],
+      [
+       200,
+       -4
+      ],
+      [
+       207,
+       0
+      ],
+      [
+       404,
+       0
+      ],
+      [
+       412,
+       -30
+      ],
+      [
+       414,
+       -30
+      ]
+     ],
+     "text": "silent, then two steps"
+    },
+    {
+     "name": "Returns, pads",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       -5
+      ],
+      [
+       40,
+       -5
+      ],
+      [
+       75,
+       -3
+      ],
+      [
+       110,
+       -1.8
+      ],
+      [
+       145,
+       -1.1
+      ],
+      [
+       210,
+       -0.4
+      ],
+      [
+       300,
+       -0.1
+      ],
+      [
+       414,
+       0
+      ]
+     ],
+     "text": "5 dB, not noticed"
+    },
+    {
+     "name": "Background percussion",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       -3
+      ],
+      [
+       30,
+       -3
+      ],
+      [
+       60,
+       -1.9
+      ],
+      [
+       100,
+       -1.1
+      ],
+      [
+       200,
+       -0.3
+      ],
+      [
+       414,
+       0
+      ]
+     ],
+     "text": "3 dB"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Kick and bass together, peak",
+   "sweet": "about -12 dBFS",
+   "range": "-20 to -6 dBFS",
+   "below": "quiet monitors, no fault",
+   "above": "no room for leads",
+   "moves": "check again after EQ or resampling, the level has changed",
+   "basis": "several"
+  },
+  {
+   "name": "Bass peak under the kick",
+   "sweet": "1 to 2 dB",
+   "range": "-1 to 4 dB",
+   "below": "bass leads, each beat pushes less",
+   "above": "thump without a roll",
+   "basis": "several"
+  },
+  {
+   "name": "All drums without the kick, peak against it",
+   "sweet": "-4 to -1 dB",
+   "range": "-8 to +1 dB",
+   "below": "no drive between the kicks",
+   "above": "nervous, kick seems small",
+   "basis": "once"
+  },
+  {
+   "name": "Silence of the bass at each kick",
+   "sweet": "one sixteenth, 103 ms at 145",
+   "range": "50 to 155 ms",
+   "below": "body of the kick is covered",
+   "above": "gallop, one note of three is lost",
+   "moves": "tight kicks less, kicks with a tail more",
+   "basis": "several"
+  },
+  {
+   "name": "First bass note after the kick",
+   "sweet": "2 to 6 dB softer, or whole without its root",
+   "range": "silent to equal",
+   "below": "the roll limps",
+   "above": "sticks out, meets the tail",
+   "basis": "estimate"
+  },
+  {
+   "name": "Main lead under the kick, peaks",
+   "sweet": "3 to 5 dB",
+   "range": "0 to 8 dB",
+   "below": "drums turn small",
+   "above": "melody has to be searched for",
+   "moves": "lower in the first bars of a drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Duck on returns, pads, side percussion",
+   "sweet": "3 to 5 dB, release 70 ms",
+   "range": "1 to 8 dB",
+   "below": "kick sinks in the full part",
+   "above": "audible breathing",
+   "moves": "deeper the louder the master will be",
+   "basis": "estimate"
+  },
+  {
+   "name": "Off the tips of main snare and hat",
+   "sweet": "about 5 dB",
+   "range": "1 to 8 dB",
+   "below": "spikes steer the limiter",
+   "above": "turns to noise",
+   "moves": "side percussion and side synths may lose more, kick and bass 0 to 2 dB",
+   "basis": "once"
+  },
+  {
+   "name": "Echo on leads",
+   "sweet": "dotted eighth, 310 ms, ping-pong, 2 or 3 repeats",
+   "range": "eighth (207 ms) to dotted quarter (621 ms)",
+   "below": "smears the notes",
+   "above": "loses its link to the line",
+   "moves": "dotted quarter only for lines with gaps",
+   "basis": "several"
+  },
+  {
+   "name": "Decay of reverbs",
+   "sweet": "0.4 s drums, 1 to 1.5 s leads, 2 to 4 s single shots and breaks",
+   "range": "0.2 to 6 s",
+   "below": "bare, can be right",
+   "above": "fills the holes that make the groove",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter, full part",
+   "sweet": "10 to 12 dB",
+   "range": "8 to 14 dB",
+   "below": "already flat, mastering can only make it louder",
+   "above": "spikes left in, the limiter will eat the kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, full part",
+   "sweet": "about -8 LUFS short-term",
+   "range": "-10 to -6 LUFS",
+   "below": "quieter than its neighbours in a set",
+   "above": "leads and kick lose their edge",
+   "moves": "music for home listening nearer to -10",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "Mute everything but kick and bass: it already makes you move, and the peak meter shows about the same number as for the kick alone.",
+  "Every beat looks the same on the oscilloscope for bars on end.",
+  "Turn all leads on and off: kick and bass keep their weight, and the pair's level doesn't seem to change.",
+  "On a slow meter at 50 to 60 Hz the kick stands 1 to 2 dB over the bass.",
+  "On a phone you can follow the three bass notes, the snare and the lead.",
+  "After two minutes at club level nothing at 2 to 6 kHz hurts."
+ ],
+ "faults": [
+  {
+   "hear": "the bass gallops instead of rolling",
+   "cause": "the first note is swallowed by the duck",
+   "fix": "open the shape earlier, or let that note play without its root and duck less (kick-and-bass-ducking)"
+  },
+  {
+   "hear": "chunky, muddy low end once the track is loud",
+   "cause": "sub part of the notes too long. It hides on small speakers",
+   "fix": "shorten the decay of the lowest partial alone, by a few ms at a time"
+  },
+  {
+   "hear": "the kick loses force on each snare or percussion hit",
+   "cause": "peaks add up in the same instant",
+   "fix": "clip, duck or lower the percussion group, fade in the snare. Don't raise the kick"
+  },
+  {
+   "hear": "mids grow hard as soon as percussion enters",
+   "cause": "full-range drum hits and a gritty synth both sit at 1.5 to 2 kHz",
+   "fix": "EQ both on their own channels, 2 to 4 dB"
+  },
+  {
+   "hear": "the kick clicks but doesn't push",
+   "cause": "click far above the body, or energy at 8 kHz",
+   "fix": "clip the click to 0 to 3 dB over the body, wide dip of 2 dB at 6 to 8 kHz"
+  },
+  {
+   "hear": "hits come unevenly though all notes are equal",
+   "cause": "random start phase, or a note not at zero when the next begins",
+   "fix": "fix the phase, shorten the release"
+  },
+  {
+   "hear": "leads tear when it gets loud",
+   "cause": "two leads full in the same middle range",
+   "fix": "one gets the mids, the other the top or the sides. Dip 1 to 3 dB at 3 kHz"
+  },
+  {
+   "hear": "the drop seems smaller than the build",
+   "cause": "lead, pad and tails start on beat one with the kick",
+   "fix": "groove alone first, cut all tails in the last sixteenth"
+  }
+ ],
+ "variants": [
+  {
+   "name": "First note without its root",
+   "change": "Two versions of the wave, one without the lowest partial, chosen by velocity: soft for the note after the kick, full for the others. Crossfade between them. No two subs meet, the wave needs no lining up and the duck can stay light. A spectrogram shows two low lines per beat instead of three. Wins with kicks that have a tail."
+  },
+  {
+   "name": "Three lanes",
+   "change": "Root alone; partials 2 and 3 with light drive; the rest through a widener. One common low-pass, one common shape. Turn the phase of the root lane alone until it joins the kick (bass-bands)."
+  },
+  {
+   "name": "Slow slope",
+   "change": "The drawn shape returns in a slope over the first two notes, so weight moves to the later ones. Slight at home, strong on a large system. Suits a thin, short kick."
+  },
+  {
+   "name": "Two-part track",
+   "change": "A progressive first half with long notes, then the roll: use a second bass patch with a shorter sub for the roll. The more notes per beat, the shorter each sub."
+  },
+  {
+   "name": "Off-beat stab",
+   "change": "Multiband compression mixed low, small washy reverb, compressor with slow attack for the front, lows cut, a last touch of reverb. 9 dB under the kick."
+  },
+  {
+   "name": "Two versions of one arp",
+   "change": "The first live with a moving low-pass, the second printed, cut in pieces of three sixteenths with a closing filter. Both into one group with an eighth echo, little reverb and a widener: movement without a new part."
+  },
+  {
+   "name": "Sweeping metallic lead",
+   "change": "High-pass with much resonance, slow chorus, strong drive, a second high-pass for the sweep, compressor at part mix, little reverb, dotted eighth echo. Low cut at the very end, since drive and resonance bring lows back."
+  }
+ ],
+ "notes": [
+  "Order that works: groups; kick and bass in time, phase and level; low cuts and corrections on the rest; a break of 5 to 10 minutes and a look at references; compression only where it is missed; break; width and mid/side EQ; stereo against mono through all sections; levels at the end. Reopen a finished step only if the comparison says so.",
+  "The curve of finished tracks in this style has two shallow dips, about 200 to 800 Hz and 2 to 6 kHz. The first leaves room to kick and bass, the second spares the ear. Keep presence between them, or the mix vanishes on small speakers.",
+  "Key decides how much sub you get. Around G the root lies in the best range. In A or higher the same line an octave up already sounds like a lead.",
+  "Kick and bass never sound together, so don't carve them apart in the top. A small narrow lift of the bass where the kick has its upper peak makes them seem to come from one place. A little less bass middle then lets you raise it.",
+  "On very short notes a rising and a falling saw don't sound the same, although held they do. Compare both in the pattern: it costs no level.",
+  "Empty steps in the percussion: fill them all with one soft hit, less attack, lower, a little filtered. It carries motion and should never be noticed as a sound of its own.",
+  "After a change of key or tempo set tail, phase and duck again.",
+  "A ping-pong echo on nearly every lead, a reverb or a filter on a few: that mixture makes the space, not one large hall.",
+  "Left for mastering: small moves of tone, loudness and the ceiling. At -8 LUFS the last limiter should work 1 to 3 dB, up to 6 dB if it is a good one. Repair kick against bass, hurting leads and long tails here."
+ ],
+ "related": [
+  "kick-and-bass",
+  "kick-and-bass-ducking",
+  "synth-bass",
+  "electronic-kick",
+  "synth-leads",
+  "clip-to-zero",
+  "percussion",
+  "levels-across-sections"
+ ],
+ "terms": [
+  "psytrance",
+  "psy trance",
+  "full on",
+  "rolling bass",
+  "KBBB",
+  "145 BPM",
+  "morning full-on",
+  "psychedelic trance mix",
+  "triplet bass"
+ ]
+}

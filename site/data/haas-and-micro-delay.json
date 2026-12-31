@@ -1,0 +1,528 @@
+{
+ "slug": "haas-and-micro-delay",
+ "title": "Haas and micro delay",
+ "section": "stereo",
+ "summary": "Making a narrow sound wide by letting one side arrive 1 to 35 ms later than the other. Fast, cheap and strong, and the method that suffers most in mono. This page gives the times, the safe ways to do it, and the parts it fits.",
+ "choose": "For parts the song can afford to lose a little: extra backing voices, a mono guitar or synth sample, pads, noise, effect returns, the top layer of a bass. Take it when no second take exists and you don't want the movement of a chorus. Not for the lead, kick, sub, snare or anything that must stay strong on one speaker. A second real take is always better (doubles-and-layers). To place a sound at one side use level, not time (panning).",
+ "why": "Two equal copies left and right are one sound in the middle. If one copy comes later by less than 1 ms, the sound moves towards the earlier speaker. From about 1 ms up to the echo threshold the ear still hears one event, at the place of the first arrival (the precedence effect). The later copy is not heard as a second sound, it adds size and colour. That is the width. The price is in the sum: where both sides are added, a delay cancels some frequencies and doubles others, evenly spaced like the teeth of a comb. No delay time avoids that, only the level or the wiring of the copy does.",
+ "steps": [
+  "Check that the part is really mono: press mono, nothing should change. If it is already stereo, a delay on one side adds a second layer of trouble. Use stereo-width instead.",
+  "Put the part on two channels: one copy hard left, one hard right, or use a delay with separate left and right times, feedback 0, mix 100 %. Start with both sides at 0 ms.",
+  "Keep the lows out. Everything below 200 to 300 Hz stays equal on both sides: split the sound into two bands and delay only the upper one. On a bass split at about 550 Hz. Play several notes: the low end must not lean or wander.",
+  "Raise the time of one side slowly. Under 1 ms the sound slides to the other side. From about 5 ms it opens. Stop at 12 to 20 ms for pads, voices and strings. For plucks, picked guitars, claps and hats stay at 3 to 5 ms, or you hear the hit twice.",
+  "The picture now leans towards the earlier side. Turn that side down by 2 to 5 dB until the weight sits in the middle again. Judge with eyes closed, then swap your headphones round: the lean must swap with them.",
+  "Press mono. Listen for a hollow, boxy or nasal tone. Now choose a safe wiring: a dry middle with the late copy 10 to 15 dB under it, or the late copy in the side signal only (as it is on the left, inverted on the right). The second one gives back exactly the dry sound in mono and does not lean, so undo step 5 for it.",
+  "Fine-tune the time in steps of 1 ms while mono is on and the part plays with the whole mix. Different times put the holes in other places. Take the one where the main notes keep their body.",
+  "Match the loudness with the narrow version, since wide sounds louder, and decide again. If several parts are treated, give each its own time and let some be late on the left, others on the right."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "How far a delay moves the sound",
+   "basis": "published",
+   "text": "Both speakers equally loud, one late. Half a millisecond moves a sound half way to the earlier speaker, 1.5 ms all the way. Beyond that it stays there and only gets broader. On long high notes placing by time fails, placing by level works on everything.",
+   "x": "ms late",
+   "y": "% of the way out",
+   "low": 0,
+   "high": 105,
+   "lines": [
+    {
+     "name": "Place heard",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.23,
+       25
+      ],
+      [
+       0.48,
+       50
+      ],
+      [
+       0.81,
+       75
+      ],
+      [
+       1.5,
+       100
+      ],
+      [
+       3,
+       100
+      ]
+     ],
+     "text": "0 to 100 % towards the earlier side"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "When the copy becomes an echo",
+   "basis": "published",
+   "text": "The echo threshold for two equally loud arrivals, by kind of sound. A quieter copy may come later. After several repeats the ear gets used to it, and limits of 5 to 10 ms rise to 15 to 30 ms or more. The last column is our advice.",
+   "head": [
+    "Sound",
+    "Second arrival is heard from",
+    "Use for width"
+   ],
+   "rows": [
+    [
+     "Clicks, hats, claps",
+     "about 5 ms",
+     "3 to 5 ms"
+    ],
+    [
+     "Short noise, shaker",
+     "4 to 7 ms",
+     "3 to 6 ms"
+    ],
+    [
+     "Piano, plucks, picked guitar",
+     "7 to 8 ms, 15 to 26 ms when the copy is softer",
+     "4 to 8 ms, more if turned down"
+    ],
+    [
+     "Speech and song",
+     "up to about 40 ms",
+     "12 to 25 ms"
+    ],
+    [
+     "Pads, bowed strings, noise beds",
+     "no clear limit, there is no edge to hear",
+     "12 to 35 ms"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Colour in mono, by level of the late copy",
+   "basis": "worked",
+   "text": "Highest and lowest points of the comb when both arrivals are added. At equal level the holes are complete at every delay time. At -10 dB the ripple is +2.4 and -3.3 dB, at -15 dB it is a light colour.",
+   "x": "late copy against the first, dB",
+   "y": "dB",
+   "low": -20,
+   "high": 6,
+   "lines": [
+    {
+     "name": "Peaks",
+     "points": [
+      [
+       -24,
+       0.5
+      ],
+      [
+       -21,
+       0.7
+      ],
+      [
+       -18,
+       1.0
+      ],
+      [
+       -15,
+       1.4
+      ],
+      [
+       -12,
+       1.9
+      ],
+      [
+       -10,
+       2.4
+      ],
+      [
+       -8,
+       2.9
+      ],
+      [
+       -6,
+       3.5
+      ],
+      [
+       -5,
+       3.9
+      ],
+      [
+       -4,
+       4.2
+      ],
+      [
+       -3,
+       4.6
+      ],
+      [
+       -2,
+       5.1
+      ],
+      [
+       -1.5,
+       5.3
+      ],
+      [
+       -1,
+       5.5
+      ]
+     ],
+     "text": "+0.5 to +5.5 dB"
+    },
+    {
+     "name": "Holes",
+     "points": [
+      [
+       -24,
+       -0.6
+      ],
+      [
+       -21,
+       -0.8
+      ],
+      [
+       -18,
+       -1.2
+      ],
+      [
+       -15,
+       -1.7
+      ],
+      [
+       -12,
+       -2.5
+      ],
+      [
+       -10,
+       -3.3
+      ],
+      [
+       -8,
+       -4.4
+      ],
+      [
+       -6,
+       -6.0
+      ],
+      [
+       -5,
+       -7.2
+      ],
+      [
+       -4,
+       -8.7
+      ],
+      [
+       -3,
+       -10.7
+      ],
+      [
+       -2,
+       -13.7
+      ],
+      [
+       -1.5,
+       -16.0
+      ],
+      [
+       -1,
+       -19.3
+      ]
+     ],
+     "text": "-0.6 to -19 dB, silence at equal level"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Four ways to wire the late copy",
+   "basis": "worked",
+   "text": "x is the dry sound, xd the same sound late. What one speaker gets is half of left plus right.",
+   "head": [
+    "Wiring",
+    "Left",
+    "Right",
+    "In mono"
+   ],
+   "rows": [
+    [
+     "Plain",
+     "x",
+     "xd",
+     "full comb, about 3 dB quieter on a busy sound"
+    ],
+    [
+     "Dry lane beside it, both at the same level",
+     "x + x",
+     "x + xd",
+     "copy 9.5 dB under: +2.5 and -3.5 dB of ripple"
+    ],
+    [
+     "Quiet copy on one side",
+     "x",
+     "x + xd at -9 dB",
+     "copy about 15 dB under: +1.4 and -1.7 dB"
+    ],
+    [
+     "Late copy in the sides only",
+     "x + xd at -8 dB",
+     "x - xd at -8 dB",
+     "exactly x, the width is gone and nothing else"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A mono synth made wide and safe",
+   "basis": "estimate",
+   "text": "The wiring that survives one speaker. The principle follows from arithmetic, the amounts are ours.",
+   "blocks": [
+    {
+     "name": "Dry lane",
+     "set": "part as it is, middle",
+     "why": "the whole sound in mono"
+    },
+    {
+     "name": "Width lane: low cut",
+     "set": "250 Hz, 12 dB an octave",
+     "why": "nothing low goes to the sides"
+    },
+    {
+     "name": "Width lane: delay",
+     "set": "15 ms on both sides alike, feedback 0, 100 % wet",
+     "why": "late enough to be broad, too early for an echo"
+    },
+    {
+     "name": "Width lane: tone",
+     "set": "high cut at 8 kHz",
+     "why": "consonants and clicks do not double"
+    },
+    {
+     "name": "Width lane: invert",
+     "set": "polarity of the right side flipped",
+     "why": "the copy cancels when left and right are added"
+    },
+    {
+     "name": "Width lane: fader",
+     "set": "-10 to -6 dB against the dry lane",
+     "why": "broad, the middle stays firm"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Delay of one side, voices, pads, strings",
+   "sweet": "12 to 20 ms",
+   "range": "5 to 35 ms",
+   "below": "leans to the early side, holes sit high and wide apart",
+   "above": "double consonants, an audible slap",
+   "moves": "longer for soft starts, shorter for hard ones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay of one side, hits and plucks",
+   "sweet": "3 to 5 ms",
+   "range": "1 to 10 ms",
+   "below": "the sound moves instead of widening",
+   "above": "flams, every hit twice",
+   "moves": "turn the late copy down 6 dB and you may go to about 15 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lowest frequency that is delayed",
+   "sweet": "200 to 300 Hz",
+   "range": "120 to 1000 Hz",
+   "below": "the lows lean, wander and cancel",
+   "above": "only hiss is wide",
+   "moves": "higher for basses, see the next line",
+   "basis": "estimate"
+  },
+  {
+   "name": "The same on a bass",
+   "sweet": "about 550 Hz",
+   "range": "300 to 1000 Hz",
+   "below": "the line walks between the speakers note by note",
+   "above": "only the click is wide",
+   "moves": "up with the lowest harmonics you want still",
+   "basis": "once"
+  },
+  {
+   "name": "Late copy that may stay in mono",
+   "sweet": "10 to 15 dB under the dry sound",
+   "range": "6 to 20 dB under",
+   "below": "hollow: holes of 6 dB at 6 dB under",
+   "above": "no width left",
+   "moves": "may be louder when its tone differs",
+   "basis": "worked"
+  },
+  {
+   "name": "Copy in the side signal only",
+   "sweet": "6 to 10 dB under the dry lane",
+   "range": "3 to 20 dB under",
+   "below": "not noticed",
+   "above": "sound outside the speakers, soft middle",
+   "moves": "louder on pads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Early side turned down",
+   "sweet": "2 to 5 dB",
+   "range": "0 to 6 dB",
+   "below": "the picture leans to the early side",
+   "above": "leans to the late side, tone changes",
+   "moves": "more at short times",
+   "basis": "estimate"
+  },
+  {
+   "name": "A dry lane beside a plain left and right delay",
+   "sweet": "both lanes -3 dB",
+   "range": "-6 to 0 dB for the delayed lane",
+   "below": "little width",
+   "above": "mono turns hollow again",
+   "moves": "for the top of a bass",
+   "basis": "once"
+  },
+  {
+   "name": "Feedback",
+   "sweet": "0 %",
+   "range": "0 to 20 %",
+   "below": "cannot be lower",
+   "above": "a metallic ring at 1000 divided by the time in ms, e.g. 100 Hz at 10 ms",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "In stereo the part is broad and one event. No flam, no slap on t, k and p.",
+  "In mono it keeps its name and tone, at most 3 dB quieter. In side-only wiring it sounds exactly like the dry lane.",
+  "The left and right meters of the part read within 3 dB of each other and the picture feels level.",
+  "Below 200 Hz a scope of left against right shows a line, on every note.",
+  "The correlation meter (+1 both sides equal, -1 opposite) of the whole mix does not sink below 0 when the part comes in."
+ ],
+ "faults": [
+  {
+   "hear": "hollow, nasal or metallic in mono",
+   "cause": "equal copies added with a delay between them",
+   "fix": "side-only wiring, or the copy 10 dB lower"
+  },
+  {
+   "hear": "everything leans to one side",
+   "cause": "the ear follows the first arrival",
+   "fix": "early side down 2 to 5 dB, or another part late on the other side"
+  },
+  {
+   "hear": "each hit is a small double hit",
+   "cause": "delay past the threshold for clicks",
+   "fix": "3 to 5 ms, copy softer, or a high cut on it"
+  },
+  {
+   "hear": "the bass swims or loses weight",
+   "cause": "the delay reaches the lows",
+   "fix": "split at about 550 Hz, delay only the top"
+  },
+  {
+   "hear": "a phase smear in headphones, tiring",
+   "cause": "several parts with the same trick",
+   "fix": "keep it on one or two, vary the times"
+  },
+  {
+   "hear": "a robot-like ring on held notes",
+   "cause": "feedback or two short taps close together",
+   "fix": "feedback to 0, one tap only"
+  },
+  {
+   "hear": "the width vanished after editing",
+   "cause": "the chopped piece starts at one side before the other",
+   "fix": "print the short delay before you cut, put echoes and reverb on after"
+  },
+  {
+   "hear": "a sampled guitar still sounds unreal",
+   "cause": "both sides are the same performance",
+   "fix": "play or program a second pass with other samples or another position"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Side-only copy",
+   "change": "The mono-safe form, see the chain above. Any delay time works, also 30 ms, since mono never hears it. Wins almost always."
+  },
+  {
+   "name": "Delay with a little pitch",
+   "change": "The late copy 5 to 7 cents (hundredths of a semitone) off: the holes in mono keep moving and are less hollow. For voices see vocal-doubles, for the full pitch pair see modulation-for-width."
+  },
+  {
+   "name": "Short delay on a reverb return",
+   "change": "3 to 10 ms on a mono reverb that is panned opposite the dry sound. Pulls the room off its source without touching the dry part."
+  },
+  {
+   "name": "Different time for each layer",
+   "change": "Layered claps: each layer its own time between 1 and 8 ms and its own side. The stack spreads instead of leaning."
+  },
+  {
+   "name": "Two musical times",
+   "change": "From about 60 ms on you are in echo land: one side at 66 %, the other at 100 % of a dotted eighth gives width by rhythm. See delay-times."
+  },
+  {
+   "name": "Short taps as a room",
+   "change": "Three or four delays of 1 to 12 ms make a small space instead of width. They comb in mono too, so 10 dB or more under. See early-reflections."
+  },
+  {
+   "name": "Moving one side by hand",
+   "change": "No delay tool at all: shift the copy on the right by 600 samples at 48 kHz, which is 12.5 ms. The same result, and you can see it."
+  }
+ ],
+ "notes": [
+  "Myth: with the right time a delay between left and right is mono-safe. The first hole lies at 500 divided by the ms, further ones every 1000 divided by the ms. At 12 ms that is 42 Hz and then every 83 Hz: many narrow holes, less obvious than the few broad ones at 1 ms, but the loss is the same.",
+  "Measured on our own test music: one side of the whole piece late by 12 ms cost 3.3 to 3.8 LU in mono, and the correlation fell below -0.2. Never do it to a mix or a full group.",
+  "Myth: this is double tracking. Two takes differ in pitch, time and tone from note to note, a copy differs by one fixed number. Compare with a recording of real guitars and it shows at once.",
+  "In samples: 20 are too few to change more than tone (0.4 ms), 300 are 6 to 7 ms, 2000 are plainly heard as late (over 40 ms). Read the ms, not the samples, because samples depend on the rate.",
+  "A thin lead made from one wave with much movement gets broad and fat this way. If it carries the tune, keep a dry lane in the middle.",
+  "Tools called mono to stereo often hide such a delay. The test is always the same: widen, press mono, compare with bypass.",
+  "In a room with two speakers both ears hear both sides, so part of the comb is there without mono as well. On headphones the sides never meet. That is why it seems cleaner there."
+ ],
+ "refs": [
+  {
+   "name": "The precedence effect in sound localization, JARO 16, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310855",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Localization uncertainty in time-amplitude stereophonic reproduction, 2020",
+   "url": "https://arxiv.org/pdf/1907.11425",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Calculation of the direction of phantom sources, sengpielaudio",
+   "url": "https://sengpielaudio.com/calculator-localisationcurves.htm",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Level and time panning of phantom images for musical sources (abstract), J. Audio Eng. Soc. 61(12), 2013",
+   "url": "https://pure.hud.ac.uk/en/publications/level-and-time-panning-of-phantom-images-for-musical-sources/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "stereo-width",
+  "mono-compatibility",
+  "doubles-and-layers",
+  "modulation-for-width",
+  "phase-and-polarity",
+  "panning",
+  "delay-times",
+  "early-reflections"
+ ],
+ "terms": [
+  "Haas effect",
+  "precedence effect",
+  "micro delay",
+  "short delay",
+  "stereo delay widening",
+  "comb filter",
+  "fake stereo",
+  "mono to stereo",
+  "echo threshold",
+  "fake double",
+  "widener"
+ ]
+}

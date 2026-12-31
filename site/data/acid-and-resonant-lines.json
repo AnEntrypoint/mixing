@@ -1,0 +1,479 @@
+{
+ "slug": "acid-and-resonant-lines",
+ "title": "Acid and resonant lines",
+ "section": "parts",
+ "summary": "Lines whose filter whistles while it moves: acid basslines, squelches, screaming band-pass leads. The peak travels, so level, harshness and low end change with every step and need tools that can follow.",
+ "choose": "For any part with high filter resonance and a moving cutoff. If the filter stands still, treat the part as a normal lead (synth-leads) or bass (synth-bass). If the line is the only bass of the track, keep its lows and read synth-bass too; the low cuts below are for lines that play above another bass.",
+ "why": "Resonance is a narrow boost at the cutoff, often 10 to 20 dB high. When it passes a harmonic of the note, that harmonic jumps out. At low cutoff it adds almost pure bass, between 1 and 5 kHz it falls where the ear is most sensitive. A saturator or clipper behind the filter holds the peak down and turns its energy into harmonics right around it: the line gets denser instead of whistling. That is why filter first, drive after, sounds so typical.",
+ "steps": [
+  "Find the extremes. Play the whole filter movement and loop two places: the lowest cutoff (how much bass comes) and the one that hurts most. Set everything on these two, not on the average. With random or keyboard-driven resonance wait for the worst note. Turn the monitors down before you try high resonance.",
+  "Clean below. Low cut at 250 Hz, 12 to 24 dB an octave, in front of all effects. Close the filter fully: you should hear almost nothing low. For a line over a pure sub it may go down to 120 to 150 Hz. A slight bump at the corner (Q 1 to 1.2) keeps the lowest rhythm audible without weight.",
+  "Hold the peak. Behind the filter put a soft clipper or saturator and turn it up until the whistle becomes a snarl, or a limiter that only touches the loudest moments: 3 to 6 dB there, nothing for the rest. Match the level.",
+  "Look at 3 kHz. A wide dip of 1 to 3 dB (Q about 1) is all a fixed EQ should do. More takes away the character with the bite.",
+  "If one moment still hurts, use a moving band: centre on the peak between 1 and 5 kHz, Q 2 to 4, 3 to 6 dB, attack 1 to 5 ms, release 50 to 100 ms. Or a de-esser set to that range. Put it in front of echo and reverb and judge it with both off.",
+  "Give it a place among other synths. Look where each has its life: a squelch high, an acid line in the middle. Squelch: low cut far up, 600 Hz to 1.5 kHz. Acid line: lows and extreme highs both trimmed. A little overlap is fine.",
+  "Echo rather than reverb: a synced echo with a dotted eighth, feedback 20 to 40 %, own low cut 400 Hz. It fills the gaps and leaves the line dry and near. Reverb smears the peaks into one another; 5 to 10 % of a short plate is plenty.",
+  "Place it in the stereo picture: a leading line in the middle, ornaments and squelches at the sides, with a small side dip or a widener on about half of its scale above 300 Hz.",
+  "Ride the fader over the length of the song. A line that opens over 32 bars needs to come down as it opens, or it drowns the rest at the top."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Two resonant lines share the range",
+   "basis": "estimate",
+   "text": "The acid line keeps the middle, the squelch the top. Both leave everything under 200 Hz to the bass. The bump of the first at its corner is about 1 dB.",
+   "curves": [
+    {
+     "name": "Acid line",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 220,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 260,
+       "db": 2,
+       "q": 1.6
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -2,
+       "q": 0.9
+      },
+      {
+       "shape": "low-pass",
+       "hz": 9000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Squelch",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 900,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 1600,
+       "db": -2,
+       "q": 1.2
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 7000,
+       "db": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "One filter sweep, level by level",
+   "basis": "estimate",
+   "text": "A sweep from low to high cutoff in one bar of 140 beats a minute. Untreated, the line jumps up at the low end and again between 1 and 5 kHz. A limiter takes the first, a moving band the second. What is left is a movement in tone, not in level.",
+   "x": "ms",
+   "y": "level, dB",
+   "lines": [
+    {
+     "name": "Untreated",
+     "points": [
+      [
+       0,
+       -7
+      ],
+      [
+       200,
+       -9
+      ],
+      [
+       400,
+       -13
+      ],
+      [
+       700,
+       -15
+      ],
+      [
+       900,
+       -12
+      ],
+      [
+       1050,
+       -7
+      ],
+      [
+       1200,
+       -6
+      ],
+      [
+       1350,
+       -8
+      ],
+      [
+       1500,
+       -13
+      ],
+      [
+       1714,
+       -16
+      ]
+     ],
+     "text": "10 dB of swing"
+    },
+    {
+     "name": "Limiter and moving band",
+     "points": [
+      [
+       0,
+       -12
+      ],
+      [
+       200,
+       -12
+      ],
+      [
+       400,
+       -13.5
+      ],
+      [
+       700,
+       -15
+      ],
+      [
+       900,
+       -13.5
+      ],
+      [
+       1050,
+       -12
+      ],
+      [
+       1200,
+       -11.5
+      ],
+      [
+       1350,
+       -12
+      ],
+      [
+       1500,
+       -14
+      ],
+      [
+       1714,
+       -16
+      ]
+     ],
+     "text": "under 5 dB"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Resonant line over a bass",
+   "basis": "estimate",
+   "text": "The order is taught in several places: filter, then what holds the peak, clean-up in front of the echoes. Values are starting points of ours.",
+   "blocks": [
+    {
+     "name": "Filter in the synth",
+     "set": "resonance 60 to 80 %",
+     "why": "the voice of the line"
+    },
+    {
+     "name": "Soft clipper or drive",
+     "set": "until the whistle snarls, output matched",
+     "why": "holds the peak, thickens it"
+    },
+    {
+     "name": "Low cut",
+     "set": "250 Hz, 12 to 24 dB, Q 1",
+     "why": "sweeps throw lows"
+    },
+    {
+     "name": "Moving band",
+     "set": "1 to 5 kHz, 3 to 6 dB at the worst place",
+     "why": "only when it hurts"
+    },
+    {
+     "name": "Limiter",
+     "set": "1 to 3 dB on single notes",
+     "why": "one loud note would echo loudly"
+    },
+    {
+     "name": "Echo",
+     "set": "dotted eighth, feedback 30 %, low cut 400 Hz",
+     "why": "space without smearing"
+    },
+    {
+     "name": "Plate",
+     "set": "short, 5 to 10 %",
+     "why": "a hint of room"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Lead, acid and squelch at once",
+   "basis": "estimate",
+   "text": "Parts in the same range stay apart when they have different places.",
+   "items": [
+    {
+     "name": "Main lead",
+     "pan": 0,
+     "width": 20,
+     "depth": 15,
+     "note": "side signal dipped by 2 to 3 dB in the mids"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 18,
+     "note": "its top rolled off where the acid line lives"
+    },
+    {
+     "name": "Acid line",
+     "pan": 0,
+     "width": 60,
+     "depth": 38,
+     "note": "widener about half of its scale, over 300 Hz"
+    },
+    {
+     "name": "Squelch left",
+     "pan": -55,
+     "width": 20,
+     "depth": 45,
+     "note": "answers the right one"
+    },
+    {
+     "name": "Squelch right",
+     "pan": 55,
+     "width": 20,
+     "depth": 45,
+     "note": "more side in the upper range"
+    },
+    {
+     "name": "Echoes",
+     "pan": 0,
+     "width": 90,
+     "depth": 65,
+     "note": "ping-pong"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut over another bass",
+   "sweet": "250 Hz",
+   "range": "120 to 1000 Hz",
+   "below": "each downward sweep kicks the bass",
+   "above": "only chirps remain",
+   "moves": "squelch as ornament 600 Hz and up; line over a pure sub 120 to 150 Hz",
+   "basis": "several"
+  },
+  {
+   "name": "Bump at the corner",
+   "sweet": "Q 1 to 1.2, 1 to 2.5 dB",
+   "range": "0.7 to 1.5",
+   "below": "lowest rhythm is lost",
+   "above": "a note of its own",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fixed dip",
+   "sweet": "1 to 3 dB at 3 kHz, Q about 1",
+   "range": "0.5 to 4 dB",
+   "below": "rings and hurts on some steps",
+   "above": "bite and character gone",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Moving band",
+   "sweet": "3 to 6 dB, 1 to 5 kHz",
+   "range": "1 to 10 dB",
+   "below": "hurts at one point of the sweep",
+   "above": "the sweep seems to dip and lisp",
+   "moves": "faster release for quick patterns",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter on a sweep",
+   "sweet": "3 to 6 dB at the lowest cutoff, none when open",
+   "range": "1 to 12 dB",
+   "below": "lows jump out",
+   "above": "the line stops breathing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance in the patch",
+   "sweet": "60 to 80 %",
+   "range": "30 to 95 %",
+   "below": "plain filter, no acid",
+   "above": "harsh region at 3 to 6 kHz, then the filter sings by itself",
+   "moves": "scales differ: 100 % is often self-oscillation",
+   "basis": "once"
+  },
+  {
+   "name": "Echo",
+   "sweet": "dotted eighth, 20 to 40 % feedback",
+   "range": "eighth to quarter, up to 60 %",
+   "below": "dry, small",
+   "above": "pattern can't be followed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb mix",
+   "sweet": "5 to 10 %",
+   "range": "0 to 20 %",
+   "below": "dry, often right",
+   "above": "peaks melt together",
+   "moves": "breaks may take more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Widener on the line",
+   "sweet": "about half of its scale",
+   "range": "0 to 100 %",
+   "below": "in the lead's way",
+   "above": "hollow in mono",
+   "moves": "keep the part under 300 Hz in the middle",
+   "basis": "once"
+  },
+  {
+   "name": "Line under the kick, peaks",
+   "sweet": "-10 to -6 dB",
+   "range": "-14 to -3 dB",
+   "below": "only the peaks are heard",
+   "above": "one step drowns the drums",
+   "moves": "as the main voice -6 to -3",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phase tool (stack of all-pass filters) for a liquid front",
+   "sweet": "4 or 5 stages near 780 Hz",
+   "range": "1 to 12 stages",
+   "below": "no change",
+   "above": "laser zap at each note",
+   "moves": "large amounts are an effect",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Over the whole sweep the line keeps one place in the balance: not a single step makes you reach for the volume.",
+  "With the filter closed the low band of the analyser shows kick and bass only.",
+  "At club level (turn up 6 dB for ten seconds) no step stings. At low level the line still snarls.",
+  "The peak meter of the channel moves within about 6 dB from step to step.",
+  "Bypass all processing at matched level: character and movement are the same, only the jumps are gone."
+ ],
+ "faults": [
+  {
+   "hear": "a pure whistle stands above everything",
+   "cause": "clean resonance with nothing behind it",
+   "fix": "saturate or clip behind the filter, or 10 % less resonance"
+  },
+  {
+   "hear": "it hurts, and an EQ cut makes it dull",
+   "cause": "the peak moves, the cut does not",
+   "fix": "moving band or de-esser (dynamic-eq)"
+  },
+  {
+   "hear": "boom at each downward sweep",
+   "cause": "resonance at low cutoff",
+   "fix": "low cut in front of echo and reverb, limiter on that place, or limit how low the filter goes"
+  },
+  {
+   "hear": "the sound gets thin after the low cut at all positions",
+   "cause": "rumble was cut at the output",
+   "fix": "remove the lowest partials in the source, or a low cut inside one oscillator, then a gentler one outside"
+  },
+  {
+   "hear": "now and then one deafening note",
+   "cause": "random or keyboard-driven resonance reaches self-oscillation",
+   "fix": "clipper in the resonance path or limiter behind it, always"
+  },
+  {
+   "hear": "squelch and acid line cancel each other's effect",
+   "cause": "both sound in 500 Hz to 3 kHz",
+   "fix": "step 6; or different places and different steps"
+  },
+  {
+   "hear": "hiss under a recorded hardware line",
+   "cause": "drive lifts the noise of the preamp",
+   "fix": "distort before recording, or gate before the drive"
+  },
+  {
+   "hear": "the line loses its lows only in some bars",
+   "cause": "bass has a bright growl in the same range",
+   "fix": "roll the top off the bass from 2 to 4 kHz (making-room-with-eq)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "An octave up",
+   "change": "Resonant lines bear a high fundamental well. Transpose up by 12, low-cut at 400 Hz or more: only the bite is left, and the middle is free. Try it before any EQ."
+  },
+  {
+   "name": "Resonant high-pass as the voice",
+   "change": "Resonance around 65 % and drive on a high-pass: it sings at the cutoff while the lows stay out by themselves. Sweeping it is the performance."
+  },
+  {
+   "name": "Filter between two drives",
+   "change": "The second drive saturates again, so the top returns and the sound gets more aggressive. Filter behind both: a clean tone control with a calmer top."
+  },
+  {
+   "name": "Low-cut into the clipper",
+   "change": "A gentle high-pass in front of a soft or hard clipper leaves only the clicky upper part to be driven. Good for squelches."
+  },
+  {
+   "name": "Mid bass over a sine",
+   "change": "An acid line between the hits of a sub: low cut at 100 to 150 Hz, since the sine supplies that range (bass-bands)."
+  },
+  {
+   "name": "Let more or less peak through",
+   "change": "Some filters have a limiter in the resonance path. More of it holds and thickens the peak, less lets the whistle through: use it like a mix control."
+  }
+ ],
+ "notes": [
+  "Two orders, two sounds. Filter first, drive after: the whistle becomes a snarl, this page. Drive first, filter after: the dirt stays the same while the filter sweeps over it, cleaner and usual for big leads (synth-leads).",
+  "Plan the space early: a bass whose top is rolled off leaves the zone in which acid lines and growls will come.",
+  "The same level seems louder at 1 to 5 kHz than elsewhere. A meter that shows an even level can still belong to a line that stabs.",
+  "Light low cut from the start of the session, fine level later: a resonant line with full lows gives a wrong picture of the bass.",
+  "A de-esser is quick (one band), a dynamic EQ gives more control over attack, release and width.",
+  "Drive also raises quiet steps. After it, shorten the envelope or lower accents if the pattern becomes even and dull.",
+  "Accents of the pattern are its groove. If a compressor makes all steps equal, the line is dead: use 3 dB, not 10.",
+  "The movement itself (how far, how fast, which steps) belongs to the sound design guide."
+ ],
+ "related": [
+  "synth-leads",
+  "synth-bass",
+  "resonances",
+  "dynamic-eq",
+  "harshness",
+  "saturation",
+  "making-room-with-eq",
+  "delay-times"
+ ],
+ "terms": [
+  "acid",
+  "303",
+  "squelch",
+  "squelchy",
+  "resonance",
+  "filter sweep",
+  "band-pass lead",
+  "self-oscillation",
+  "scream"
+ ]
+}

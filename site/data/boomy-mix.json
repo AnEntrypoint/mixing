@@ -1,0 +1,406 @@
+{
+ "slug": "boomy-mix",
+ "title": "Boomy mix",
+ "section": "faults",
+ "summary": "The low end hums, swells or hangs on after the hit. There are three different faults behind one word: too long, too loud, or one single note that rings. Find out which before you touch an equalizer.",
+ "choose": "Come here when the trouble lies below about 150 Hz. If it is a veil higher up, take muddy-mix. If the bass is right and only the kick is hidden, lost-kick. If it booms in your room and nowhere else, treat the room.",
+ "why": "What the ear calls boom is mostly time. A low tone that sounds twice as long seems louder and fills the gaps that made the rhythm. An equalizer lowers the note but leaves it just as long, and the only thing it can take from a 50 Hz tone is the tone itself. The second reason is the room: standing waves lift some notes by 10 dB and more at one seat, so the same bass line booms on one note and vanishes on the next.",
+ "steps": [
+  "Play two finished tracks of the same kind at the same loudness in the same seat. If they boom too, the room or the speakers do it. A hard wall right behind a speaker lifts its lows by up to 6 dB. Lean 50 cm forward and back: a boom that comes and goes with your head is the room. Go to room-modes, and judge on headphones today.",
+  "Put a low-pass at 100 to 120 Hz on the mix bus for ten seconds. Do you hear a rhythm with gaps, or a drone? Drone: too long, go to step 3. Clear rhythm but too heavy: too loud, step 5. Fine except on one note: step 6. Then take the filter off.",
+  "Mute the kick, then the bass, then everything else, with the low-pass on. What makes the gaps appear when it is gone is the long one. Shorten its volume shape: the kick to one to two sixteenths, the lowest layer of the bass to half to three quarters of each note. Leave middle and top of the bass at full length. Listen for the moment at which boom turns into punch.",
+  "If neither is long and the drone stays, look for others down there: toms that ring, a tail of reverb, a pad, a rumble under a recording. Mute the returns first. Low cut on everything else at 100 to 150 Hz, on returns at 200 Hz or more. Toms: shorten each one before you equalize it.",
+  "Too loud: turn the bass down until you miss it, then up until it just carries. Do the same with the kick. Correct in steps of 1 dB with the fader. Compare again with the reference, low-pass on for both.",
+  "One note booms: loop the line and move all of it up by two semitones for a moment. If the boom moves to another note of the line and stays at the same pitch, it is the room or a fixed resonance in the sound. If it travels with the same note, that note is played or written louder. Check both on a meter: the bass alone, note by note. Within 2 dB is even.",
+  "A fixed resonance that shows on the meter too: bell at that frequency, Q 4 to 6, -3 to -5 dB, only on the part that has it. If it rings only now and then, a dynamic band. If the meter shows even notes and you still hear a boom, leave the mix alone: it is your seat.",
+  "Kick and bass together peak 2 dB or more over the kick alone: the tail of the kick and the first bass note add up. Shorten first, then flip or shift (kick-and-bass-phase). A wrong join also sounds as if the kick lost weight and then hung on.",
+  "Listen in a car or on closed headphones, then at whisper level. The bass should get smaller, not vanish. If it vanishes, you went too far or it has no overtones."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "The three-way split in the third to fifth rows decides everything after it.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Finished tracks at the same seat",
+     "they boom too",
+     "room, or a speaker against a wall",
+     "move seat or speaker, use its bass switch"
+    ],
+    [
+     "Lean forward and back by 50 cm",
+     "boom comes and goes",
+     "a standing wave",
+     "judge that note on headphones and meter"
+    ],
+    [
+     "Low-pass 100 to 120 Hz: a drone",
+     "no gaps between the notes",
+     "too long",
+     "shorten kick and lowest bass layer"
+    ],
+    [
+     "Low-pass: clear rhythm, too heavy",
+     "reference is lighter",
+     "too loud",
+     "fader down in steps of 1 dB"
+    ],
+    [
+     "Low-pass: one note sticks out",
+     "always the same pitch",
+     "resonance or room",
+     "meter first, then bell -3 to -5 dB, Q 4 to 6"
+    ],
+    [
+     "Line moved up two semitones",
+     "the same note of the line still sticks out",
+     "note level or velocity",
+     "level that note"
+    ],
+    [
+     "Returns muted",
+     "the hum stops",
+     "reverb with long lows",
+     "low cut 200 Hz or more, low decay x 0.5 to 0.8"
+    ],
+    [
+     "Kick and bass, peak of the sum",
+     "2 dB or more over the kick",
+     "tail under the first note",
+     "shorten, then align"
+    ],
+    [
+     "Only fills boom",
+     "toms or extra kicks on a running bass",
+     "overlap",
+     "shorten toms, rest the bass there"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A kick that booms and the same kick, shaped",
+   "basis": "estimate",
+   "text": "Level of the body after the hit, one beat at 120 BPM is 500 ms. The long one is only 10 dB down when an off-beat bass note begins at 250 ms, so both sound at once. The shaped one is nearly gone there. The peak is the same.",
+   "lines": [
+    {
+     "name": "Boomy",
+     "points": [
+      [
+       0,
+       -3
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       60,
+       -1
+      ],
+      [
+       120,
+       -3
+      ],
+      [
+       200,
+       -7
+      ],
+      [
+       250,
+       -10
+      ],
+      [
+       350,
+       -17
+      ],
+      [
+       450,
+       -26
+      ],
+      [
+       500,
+       -32
+      ]
+     ],
+     "text": "hangs under the bass note"
+    },
+    {
+     "name": "Shaped",
+     "points": [
+      [
+       0,
+       -3
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       60,
+       -1
+      ],
+      [
+       100,
+       -3
+      ],
+      [
+       140,
+       -8
+      ],
+      [
+       180,
+       -16
+      ],
+      [
+       220,
+       -26
+      ],
+      [
+       250,
+       -34
+      ],
+      [
+       300,
+       -50
+      ]
+     ],
+     "text": "same punch, room behind it"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "When a filter is right",
+   "basis": "estimate",
+   "text": "The narrow dip is for one ringing pitch, here 62 Hz, on the part that rings. The other curve is the emergency for a finished file that cannot be opened any more: a gentle low cut with a small lift just above it, so that you choose which piece of the bottom stays.",
+   "curves": [
+    {
+     "name": "One ringing note",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 62,
+       "db": -4,
+       "q": 5
+      }
+     ]
+    },
+    {
+     "name": "Finished file only",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 55,
+       "db": 1.5,
+       "q": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Length of the lowest bass layer",
+   "sweet": "half to three quarters of the note",
+   "range": "a third to full length",
+   "below": "a knock without weight",
+   "above": "a drone: here the boom begins",
+   "moves": "shorter with more notes in a beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of an electronic kick",
+   "sweet": "one to two sixteenths",
+   "range": "60 ms to half a beat",
+   "below": "a tick",
+   "above": "covers the bass",
+   "moves": "longer in slow and sparse music",
+   "basis": "several"
+  },
+  {
+   "name": "Kick tail when the first bass note starts",
+   "sweet": "20 dB or more under its peak",
+   "range": "12 dB under to silence",
+   "below": "no fault",
+   "above": "they add up or cancel by chance",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Single notes of the bass, slow meter",
+   "sweet": "within 2 dB of each other",
+   "range": "up to 4 dB",
+   "below": "cannot be too even",
+   "above": "one note booms",
+   "moves": "lower notes may read higher and still sound equal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lows under 100 Hz against the reference",
+   "sweet": "within 2 dB",
+   "range": "-3 to +3 dB",
+   "below": "thin",
+   "above": "boomy: over 3 dB it is heard everywhere",
+   "moves": "key and kick decide part of it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Energy under 80 Hz in rock mixes",
+   "sweet": "about 4 % of the total",
+   "range": "2.5 to 7 %",
+   "below": "light",
+   "above": "heavy, the limiter works for the lows alone",
+   "moves": "much more in club and bass music",
+   "basis": "published"
+  },
+  {
+   "name": "Dip on a ringing note",
+   "sweet": "-5 to -3 dB, Q 4 to 6",
+   "range": "-8 to -2 dB, Q 3 to 10",
+   "below": "a hole on that note, others fine",
+   "above": "the note still swells",
+   "moves": "only where a meter shows it too",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass taken off at a speaker with a wall right behind it",
+   "sweet": "up to 6 dB",
+   "range": "0 to 6 dB, more in a corner",
+   "below": "your seat booms, you mix too little bass",
+   "above": "you mix too much bass",
+   "moves": "check with a sweep",
+   "basis": "published"
+  },
+  {
+   "name": "Decay of the lows in a reverb against the middle",
+   "sweet": "x 0.5 to 0.8 in dense or loud music",
+   "range": "x 0.3 to 1.5",
+   "below": "the room has no ground",
+   "above": "at x 2 a hall of 2 s rings 4 s in the lows",
+   "moves": "x 1.1 to 1.5 is the natural hall for slow and sparse music",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the low-pass at 100 Hz the bottom has a rhythm you can clap.",
+  "Kick alone and kick with bass read the same peak within 1 dB.",
+  "Every note of the bass line reads within 2 dB on a slow meter.",
+  "Muting the bass for a bar leaves a hole, not relief.",
+  "In a car, at the same loudness as a finished track, the voice or lead still leads."
+ ],
+ "faults": [
+  {
+   "hear": "less boom, and less punch as well",
+   "cause": "a low cut took the end of the kick, which is its deepest part",
+   "fix": "take the filter out, shorten the volume shape instead"
+  },
+  {
+   "hear": "it still rumbles however high the cut goes",
+   "cause": "the notes are too long",
+   "fix": "shorter decay or sustain on the lowest layer"
+  },
+  {
+   "hear": "good at home, boomy in the car",
+   "cause": "your seat has a hole there and you filled it",
+   "fix": "compare with a finished track on an analyser, measure the seat"
+  },
+  {
+   "hear": "boom in one corner of the bar only",
+   "cause": "a slide or high bass note runs into the kick at 100 to 160 Hz",
+   "fix": "dip the bass there by 2 to 4 dB, or change that note"
+  },
+  {
+   "hear": "boom only in the fills",
+   "cause": "toms or extra kicks over a running bass",
+   "fix": "cut the ring of the toms, rest the bass during the roll"
+  },
+  {
+   "hear": "voice booms on some words",
+   "cause": "the singer came close",
+   "fix": "a moving band below 250 Hz on the voice, see vocal-eq"
+  },
+  {
+   "hear": "low cut on the whole mix made it softer and later",
+   "cause": "a steep filter turns and delays the lows",
+   "fix": "remove it, shorten kick and bass, or 12 dB an octave at 20 to 30 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Duck instead of shorten",
+   "change": "If the long bass is the style, let the kick push its lowest part down by 3 to 6 dB (kick-and-bass-ducking)."
+  },
+  {
+   "name": "Print one good note",
+   "change": "Resample a bass note with its drive and tone baked in and play that: the balance of its overtones then stays the same from note to note. Drive and EQ behind the synth would change with each pitch."
+  },
+  {
+   "name": "Low band compressor",
+   "change": "2:1, attack 20 to 30 ms, release 150 to 250 ms, band below 120 Hz, 2 to 3 dB on the bass or the bass group. Wins when a player is uneven and you cannot edit each note."
+  },
+  {
+   "name": "Real drums",
+   "change": "A ringing kick or tom: damp it at the source, else a gate that closes by 10 to 15 dB with 100 to 200 ms, then a dip on the ring (acoustic-kick, toms)."
+  }
+ ],
+ "notes": [
+  "Both the note and the listener change with length: a shorter sub reads quieter on a loudness meter as well, so you win headroom twice.",
+  "Shorten only the layer that is too long. If the note has too much body and too little depth, it is the other way round: shorten the upper layers and keep the low one.",
+  "Set the rear bass switch of a speaker before any software correction, and check with a slow sweep, not with music.",
+  "The bass decay control of a reverb has a crossover. To act on 100 Hz set it near 400 Hz, two octaves higher.",
+  "Every low cut turns the phase right where kick and bass live. With one you cannot do without, listen again to the pair afterwards."
+ ],
+ "refs": [
+  {
+   "name": "Small two-way monitor, manual, p. 26",
+   "url": "https://www.manualslib.com/manual/953447/Genelec-8010.html?page=26",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "480L digital reverb and effects manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/33194625601044-Lexicon-480L-Digital-Reverb-and-Effects-Manual",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Variation in Multitrack Mixes, Journal of the AES, 2016",
+   "url": "https://salford-repository.worktribe.com/OutputFile/1493955",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "sub-level",
+  "kick-and-bass",
+  "kick-and-bass-phase",
+  "electronic-kick",
+  "room-modes",
+  "muddy-mix",
+  "tuning-the-low-end",
+  "toms"
+ ],
+ "terms": [
+  "boom",
+  "boomy",
+  "too much bass",
+  "rumble",
+  "hum in the lows",
+  "one note bass",
+  "woofy",
+  "tubby",
+  "long kick"
+ ]
+}

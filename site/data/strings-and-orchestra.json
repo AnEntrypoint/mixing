@@ -1,0 +1,560 @@
+{
+ "slug": "strings-and-orchestra",
+ "title": "Strings and orchestra",
+ "section": "parts",
+ "summary": "An orchestra is a finished balance made by composer, players and hall. Mix it from the distance inwards: places first, then microphones, then room, and only small EQ. In a pop song strings are one more layer and may be shaped much harder.",
+ "choose": "For solo strings, quartets, string sections, full orchestras and choir-like string layers, recorded or from sample libraries. The whole piece, film or game score as a style stands on orchestral-and-score. For winds see brass-and-woodwind. If the writing is crowded, no fader sorts it: thin the parts or spread the chords first.",
+ "why": "Many players on one note are never exactly together or exactly in tune. That blur is what the ear calls a section. The bow gives notes a soft start and a steady level, so strings show small peaks but a lot of loudness, and they hide other parts easily. Loud playing is not only louder, it is brighter: from very soft to very loud the range from 2 to 8 kHz grows twice as much as the middle. And most of what we call the sound of an orchestra reaches the seat by way of the hall.",
+ "steps": [
+  "Find out what you have. A recording: start from the main microphones. A sample library: look whether it was recorded in a hall or dry, and which microphone positions it offers. Hall libraries need places kept as they are, dry ones need places made.",
+  "Set the balance of the sections with faders at the loudest bars, then at the softest. For samples correct the playing first: velocity layer and expression curve decide the tone, the fader only the level.",
+  "Choose the distance. Start with the main microphones alone. Add the higher or wider array, then close microphones, each from silence until you notice it, then a little back. A taught split is half main, 30 % high array, 10 % close, 10 % far.",
+  "Put close microphones in time. Sound needs 2.9 ms for each metre: a close track 6 m in front of the main array is 17 ms early. Delay it by that much, or by up to 5 ms more, and it adds focus without pulling the player forward.",
+  "Place the sections if they are not placed already. First violins half left, seconds a little less, violas near the middle, cellos under half right, basses half right. Nothing fully to a side. In a pop track put the basses in the middle.",
+  "Clean the lows per section, just under the lowest note played: violins 150 to 180 Hz, violas 100 Hz, cellos 50 Hz, basses 30 Hz. Leave the slope at 12 dB an octave.",
+  "EQ in small moves, about 1 dB per section, since the sections add up. Thick: down at 200 to 300 Hz. Wooden cloud: down near 500 Hz, where cellos, violas and horns meet. Harsh: down at 2 to 2.5 kHz. Silk: a shelf from 9 kHz.",
+  "If single high notes scream, sweep a narrow bell (Q 5 to 10), find the tone and automate the cut for those notes only.",
+  "Room last. For hall recordings add only a tail without early reflections. For dry sources use one hall for all, 1.7 to 2 s, and different sends for front and back rows.",
+  "Ride the whole group, not single instruments, for the long line. Compress only if the piece has to live inside a pop mix or under speech: 2:1, slow, on the climaxes."
+ ],
+ "charts": [
+  {
+   "kind": "field",
+   "name": "Seats of an orchestra",
+   "basis": "several",
+   "text": "A common start, seen from the conductor's side. Nothing stands at the edge, because distant players are narrow. Places are taught, depth is our reading of the usual seating.",
+   "items": [
+    {
+     "name": "Violins 1",
+     "pan": -50,
+     "width": 14,
+     "depth": 14,
+     "note": "half left"
+    },
+    {
+     "name": "Violas",
+     "pan": 10,
+     "width": 10,
+     "depth": 22,
+     "note": "just right of the middle"
+    },
+    {
+     "name": "Cellos",
+     "pan": 40,
+     "width": 12,
+     "depth": 14,
+     "note": "under half right"
+    },
+    {
+     "name": "Violins 2",
+     "pan": -30,
+     "width": 12,
+     "depth": 30,
+     "note": "a little less left"
+    },
+    {
+     "name": "Basses",
+     "pan": 52,
+     "width": 10,
+     "depth": 34,
+     "note": "half right, middle in pop"
+    },
+    {
+     "name": "Flutes, clarinets",
+     "pan": -14,
+     "width": 8,
+     "depth": 46,
+     "note": "just left"
+    },
+    {
+     "name": "Oboes, bassoons",
+     "pan": 16,
+     "width": 8,
+     "depth": 56,
+     "note": "just right"
+    },
+    {
+     "name": "Horns",
+     "pan": -35,
+     "width": 10,
+     "depth": 68,
+     "note": "a third left"
+    },
+    {
+     "name": "Trumpets",
+     "pan": 33,
+     "width": 8,
+     "depth": 70,
+     "note": "a third right"
+    },
+    {
+     "name": "Trombones",
+     "pan": 50,
+     "width": 8,
+     "depth": 82,
+     "note": "half right"
+    },
+    {
+     "name": "Timpani",
+     "pan": -5,
+     "width": 8,
+     "depth": 92,
+     "note": "middle or left"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Lowest and highest notes",
+   "basis": "published",
+   "text": "Fundamentals only, rounded. A high-pass may go to just under the lowest note that is actually played.",
+   "rows": [
+    {
+     "name": "Violin",
+     "from": 196,
+     "to": 2637,
+     "note": "low cut 150 to 180 Hz"
+    },
+    {
+     "name": "Viola",
+     "from": 131,
+     "to": 1047,
+     "note": "low cut 100 to 115 Hz"
+    },
+    {
+     "name": "Cello",
+     "from": 65,
+     "to": 659,
+     "note": "low cut 50 to 55 Hz"
+    },
+    {
+     "name": "Double bass",
+     "from": 41,
+     "to": 247,
+     "note": "low cut 30 Hz, 25 with a low C string"
+    },
+    {
+     "name": "Harp",
+     "from": 31,
+     "to": 3322,
+     "note": "its body thumps under 80 Hz"
+    },
+    {
+     "name": "Timpani",
+     "from": 87,
+     "to": 349,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Small moves for sections, a big one for pop",
+   "basis": "estimate",
+   "text": "In an orchestra each section gets about 1 dB, as taught. The third curve is for strings behind a voice, drums and guitars, where only air and movement are wanted.",
+   "curves": [
+    {
+     "name": "Violins in an orchestra",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 160,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 2300,
+       "db": -1.2,
+       "q": 1.2
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 1
+      }
+     ]
+    },
+    {
+     "name": "Cellos and violas in an orchestra",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 50,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 500,
+       "db": -1.2,
+       "q": 1
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 0.7
+      }
+     ]
+    },
+    {
+     "name": "String layer in a pop mix",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 220,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 400,
+       "db": -3,
+       "q": 0.8
+      },
+      {
+       "shape": "bell",
+       "hz": 2500,
+       "db": -2,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Three depths from dry samples",
+   "basis": "once",
+   "text": "One taught recipe for three reverb sends. In a real hall the pause before the first reflection gets shorter for distant players, not longer. So if the back row sounds like an echo, set its pre-delay to 0 to 10 ms and keep the other three columns.",
+   "head": [
+    "Row",
+    "Pre-delay",
+    "Share of early reflections",
+    "Reverb cut from",
+    "For"
+   ],
+   "rows": [
+    [
+     "Front",
+     "near 0 ms",
+     "75 %",
+     "10 kHz",
+     "solo strings, first desks"
+    ],
+    [
+     "Middle",
+     "about 25 ms",
+     "50 %",
+     "5 kHz",
+     "string body, woodwind"
+    ],
+    [
+     "Back",
+     "about 50 ms",
+     "25 %",
+     "3 kHz",
+     "brass, percussion"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "String group in a pop song",
+   "basis": "estimate",
+   "text": "Much firmer than anything one would do to an orchestra. The compressor's times are taught.",
+   "blocks": [
+    {
+     "name": "High-pass",
+     "set": "220 Hz, 12 dB an octave",
+     "why": "bass, guitars and keys are already there"
+    },
+    {
+     "name": "EQ",
+     "set": "-3 dB at 400 Hz, -2 dB at 2.5 kHz, shelf +3 dB from 9 kHz",
+     "why": "air and movement instead of body"
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1 to 3:1, soft knee, attack 50 ms, release 300 ms, 2 to 4 dB on the climaxes",
+     "why": "the rest of the song has little range"
+    },
+    {
+     "name": "Dynamic cut",
+     "set": "2 to 4 kHz, 2 to 3 dB, keyed by the voice",
+     "why": "words"
+    },
+    {
+     "name": "Hall send",
+     "set": "1.8 s, low cut 300 Hz, 8 dB under",
+     "why": "stands behind the band"
+    },
+    {
+     "name": "Fader",
+     "set": "miss it when muted, +2 dB in the last chorus",
+     "why": "support, then lift"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "EQ on a section",
+   "sweet": "about 1 dB",
+   "range": "0 to 3 dB, pop layers up to 6 dB",
+   "below": "nothing changes: often fine",
+   "above": "sounds like a synthesizer",
+   "moves": "deeper only for a fault in one microphone",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut, violins",
+   "sweet": "150 to 180 Hz",
+   "range": "none to 300 Hz",
+   "below": "traffic and stage noise",
+   "above": "wood of the G string (196 Hz) goes",
+   "moves": "300 Hz and higher in dense pop",
+   "basis": "several"
+  },
+  {
+   "name": "Compression, ratio",
+   "sweet": "none in classical music, 2:1 to 3:1 elsewhere",
+   "range": "none to 4:1",
+   "below": "climaxes jump out of a pop mix",
+   "above": "bows pump, soft passages come up with noise",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Attack",
+   "sweet": "40 to 70 ms",
+   "range": "20 to 150 ms",
+   "below": "flat, no accents",
+   "above": "misses short climaxes",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Narrow cut on a screaming note",
+   "sweet": "3 to 6 dB, Q 5 to 10, automated",
+   "range": "2 to 10 dB",
+   "below": "note still hurts",
+   "above": "hole in the tone",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb time of the hall",
+   "sweet": "1.7 to 2.0 s",
+   "range": "1.2 to 3.5 s",
+   "below": "studio",
+   "above": "blurs fast passages: that is film size",
+   "moves": "chamber music 1.2 to 1.5 s",
+   "basis": "published"
+  },
+  {
+   "name": "First reflection after the direct sound",
+   "sweet": "under 20 ms",
+   "range": "5 to 35 ms",
+   "below": "no size",
+   "above": "reads as an echo",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Dry over reverb, whole orchestra",
+   "sweet": "+4 to +6 dB",
+   "range": "0 to +12 dB",
+   "below": "drowned",
+   "above": "dead room",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Close microphones under the main ones",
+   "sweet": "about 7 dB under, by share of the sound",
+   "range": "4 to 15 dB under",
+   "below": "no focus in busy passages",
+   "above": "players jump forward, orchestra shrinks",
+   "moves": "more in film and pop, least in classical",
+   "basis": "once"
+  },
+  {
+   "name": "Delay of a close microphone",
+   "sweet": "its distance to the main array, 2.9 ms per metre, plus 0 to 5 ms",
+   "range": "0 to 30 ms",
+   "below": "the close track wins and pulls the player forward",
+   "above": "a second attack",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Outermost place of a section",
+   "sweet": "50 %",
+   "range": "35 to 70 %",
+   "below": "narrow band in the middle",
+   "above": "two groups in different halls",
+   "moves": "wider only in non-classical layers",
+   "basis": "several"
+  },
+  {
+   "name": "Spread of starts inside a stack of string takes",
+   "sweet": "10 to 25 ms",
+   "range": "5 to 70 ms",
+   "below": "one synthetic player",
+   "above": "untidy",
+   "moves": "listeners began to notice added spread at about 8 ms (standard deviation) in a test with quartets",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With closed eyes you can point at violins and cellos, and still hear one hall.",
+  "Muting the close microphones takes away some edge, not the instrument.",
+  "At the climax it gets brighter as well as louder. If it only gets louder, open the top or use the louder sample layer.",
+  "In mono the balance of the sections stays, only the hall gets smaller.",
+  "In a pop mix the voice reads the same on the loudness meter with and without the strings, and the words stay clear."
+ ],
+ "faults": [
+  {
+   "hear": "orchestra samples sound small and near",
+   "cause": "only the close microphones are used",
+   "fix": "build from main and high arrays, close at 10 %"
+  },
+  {
+   "hear": "sounds like a keyboard",
+   "cause": "all notes start equal, no expression, too deep EQ",
+   "fix": "small time and level differences, draw expression over each phrase, EQ back to 1 dB"
+  },
+  {
+   "hear": "wooden cloud in the middle",
+   "cause": "cellos, violas, horns and low woodwind meet near 500 Hz",
+   "fix": "1 dB out of each, or thin the chord"
+  },
+  {
+   "hear": "harsh, wiry violins",
+   "cause": "bright close microphones, 2 to 2.5 kHz",
+   "fix": "less close, 1 to 2 dB out there, or a dull room"
+  },
+  {
+   "hear": "seats blur",
+   "cause": "a library that already holds a hall gets a second full hall",
+   "fix": "only a tail, early reflections off, 12 dB or more under"
+  },
+  {
+   "hear": "soft passages dull and far when turned up",
+   "cause": "quiet playing is darker",
+   "fix": "automate a shelf of +1 to +3 dB from 6 kHz with the level"
+  },
+  {
+   "hear": "strings cover the voice in a song",
+   "cause": "steady sound in 1 to 4 kHz",
+   "fix": "dynamic cut, a higher or lower octave, or notes only between the lines"
+  },
+  {
+   "hear": "bass line unclear",
+   "cause": "double basses wide and wet",
+   "fix": "bring them to the middle, 6 dB less reverb, or double them softly with a synth bass"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Small group",
+   "change": "Quartet, folk ensemble: one stereo pair as the picture, close microphones as help, recital hall of about 1.4 s. In one live folk mix the violin was kept to 150 Hz to 5 kHz and the viol to 40 Hz to 6 kHz, mainly against spill of other instruments, and instruments rose 2 to 3 dB where nobody sang."
+  },
+  {
+   "name": "Real players on top of samples",
+   "change": "One or two recorded violins over a sampled section, 6 to 10 dB under it. The ear takes the live detail for the whole group."
+  },
+  {
+   "name": "Section from different spaces",
+   "change": "Four plucked or bowed sounds, some dry and short, some with echo, some with more room, each on its own channel and all in one group. Raise single notes on one or another. Depth appears inside the section, unlike one effect over all."
+  },
+  {
+   "name": "Reflections without a tail",
+   "change": "For a dry section that needs size but no wash: early reflections only (early-reflections)."
+  },
+  {
+   "name": "Disco and dance strings",
+   "change": "Unison violins an octave apart, low cut 300 Hz, 4:1, shelf +3 to +4 dB from 8 kHz, ducked 2 to 4 dB by the kick, wide."
+  },
+  {
+   "name": "Film low end",
+   "change": "Few orchestral instruments reach under 40 Hz. The sub of film scores comes from synths and designed drums. Give it its own channel, mono, under 60 Hz."
+  }
+ ],
+ "notes": [
+  "What counts, in order: balance, places, microphone distance, reverb last. Many people start with the reverb.",
+  "Great halls with an audience measure 1.9 to 2.0 s in the middle frequencies. A preset of 2.5 to 3.5 s is film size, not a concert hall.",
+  "Good chamber groups are not exact. In older recordings the players were 24 to 73 ms apart, in two quartets at fast tempo 24 and 28 ms. Moving all starts to the grid is neither natural nor needed.",
+  "Pizzicato is a drum: short, peaky, easily masked. Its own channel, +2 to +4 dB, less reverb, attack 20 ms if any compressor.",
+  "Bow noise lies at 7.5 to 10 kHz. On a solo instrument it is life, over 20 tracks it is hiss.",
+  "Wide low strings are part of an orchestral picture. The rule of mono lows comes from clubs. For streaming and concert music keep them as they were placed.",
+  "The loudest passages set the headroom. Leave peaks at -6 dBFS and let the soft parts be soft: the distance between them is the music. For cinema, games and web see orchestral-and-score.",
+  "A single hot spot in a main microphone near 200 Hz is often the room. A dip of 2 dB there clears all sections at once."
+ ],
+ "refs": [
+  {
+   "name": "Playing Ranges of Instruments, Georgia State University, undated",
+   "url": "https://hyperphysics.gsu.edu/hbase/Music/orchins.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Concert hall acoustics: 25 years of experience, Proceedings of the Institute of Acoustics 10(2), 1988",
+   "url": "https://www.ioa.org.uk/system/files/publications/LL%20BERANEK%20CONCERT%20HALL%20ACOUSTICS%2025%20YEARS%20OF%20EXPERIENCE.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Concert hall design: new findings, Proceedings of the Institute of Acoustics 36(3), 2014",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/ll_beranek_concert_hall_design_new_findings.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The importance of the direct to reverberant ratio, Proceedings of the Institute of Acoustics 30(6), 2008",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/d_griesinger_the_importance_of_the_direct_to_reverberant_ratio_in_the_perception_of_distance_localisa.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Auditorium acoustics, Stanford University, 1999",
+   "url": "https://ccrma.stanford.edu/CCRMA/Courses/152/auditorium_acoustics.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Perception of string quartet synchronization, Frontiers in Psychology 5:1115, 2014",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4196478/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Reverberation and placement, help page of a sample library maker, 6 November 2019",
+   "url": "https://orchestraltools.helpscoutdocs.com/article/128-reverbation-and-placement",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "orchestral-and-score",
+  "brass-and-woodwind",
+  "front-to-back",
+  "panning",
+  "early-reflections",
+  "pre-delay-and-decay",
+  "timing-and-tuning",
+  "pads-and-atmospheres"
+ ],
+ "terms": [
+  "violin",
+  "viola",
+  "cello",
+  "double bass",
+  "string section",
+  "quartet",
+  "orchestra",
+  "seating",
+  "spot microphone",
+  "main array",
+  "sample library",
+  "pizzicato",
+  "legato",
+  "ensemble"
+ ]
+}

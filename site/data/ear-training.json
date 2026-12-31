@@ -1,0 +1,381 @@
+{
+ "slug": "ear-training",
+ "title": "Ear training for mixing",
+ "section": "listening",
+ "summary": "Short daily drills that turn a vague feeling into a name: which range, how many dB, too fast or too slow, too near or too far. Ten minutes a day do more than an hour on Sunday.",
+ "choose": "From the first week on, and again when you change to another kind of music. Before a session as a warm-up, not after one, when ears are tired. It doesn't replace a room you can hear in: if you can't tell 50 from 80 Hz on your speakers, train that range on headphones. For the sound of compression alone see hearing-compression.",
+ "why": "The ear notices a difference long before you can say what it is. Naming is memory, and memory comes from many short repeats with an answer straight after. Large changes teach the sound of a thing, small ones teach the amount you use in a mix. Without practice you also hear changes that aren't there, because you expect them.",
+ "steps": [
+  "Fix the setting: same speakers or headphones, same moderate level, ten minutes, always before work. Keep a list of right and wrong answers for each drill.",
+  "Frequencies, big. Loop pink noise or a full mix, let a bell of +10 dB, Q 2, land at random on one of the ten octave bands from 31 Hz to 16 kHz. Name the band, then look. Ask someone to set it, or let a training program do it.",
+  "When you get 8 of 10, go to +6 dB, then to third octaves, then to cuts of -6 dB. Cuts are harder. Later +3 dB, on a voice, on drums, on your own mixes.",
+  "Levels. Two copies of a loop, one louder by 3 dB, then 1 dB, then 0.5 dB. Say which. Then in a mix: change only the snare or the voice by 1 dB.",
+  "Compression, exaggerated. Automatic make-up and soft knee off, ratio at the top, threshold far down, output turned up by hand to the level of the input. Lower the speakers first. Turn attack and release slowly and hear how much of each hit gets through. Bypass at equal level.",
+  "Space. Two versions of the same sound with reverbs that differ in one thing: decay, then pre-delay, then level by 2 dB. Say which is longer, nearer, wetter.",
+  "Copy an EQ. Play a sound through an EQ whose settings are hidden. Set your own until both sound alike. Then open the first one and compare.",
+  "Rebuild a balance. Take a session with finished separate tracks, listen to the mix three times, pull all faders down and set them from memory. Compare level by level. Judge balance and overall level as two things.",
+  "After two weeks look at the list. Give half the time to the drill with the worst score.",
+  "Once a week use it on real music: a finished track, one page of notes. Lowest note, loudest thing, driest thing, widest thing, what changes in the chorus."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "The bell gets smaller",
+   "basis": "estimate",
+   "text": "The same drill in three weeks: big and easy, then the size of a repair, then the size of a mix move.",
+   "curves": [
+    {
+     "name": "Start, +10 dB",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": 10,
+       "q": 2
+      }
+     ]
+    },
+    {
+     "name": "Later, +6 dB",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": 6,
+       "q": 2
+      }
+     ]
+    },
+    {
+     "name": "Goal, +3 dB",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": 3,
+       "q": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Words for the octaves",
+   "basis": "estimate",
+   "text": "Learn one word and one vowel for each band. The vowels are how a boost there makes a full mix sound.",
+   "head": [
+    "Band",
+    "Too much sounds",
+    "Too little sounds",
+    "Like the vowel or sound"
+   ],
+   "rows": [
+    [
+     "31 Hz",
+     "rumble, felt not heard",
+     "nothing missed on small speakers",
+     "distant thunder"
+    ],
+    [
+     "63 Hz",
+     "boom, heavy",
+     "light, no weight",
+     "hum of a transformer, kick body"
+    ],
+    [
+     "125 Hz",
+     "thick, tubby",
+     "thin",
+     "low male chest"
+    ],
+    [
+     "250 Hz",
+     "muddy, warm",
+     "cold",
+     "oo as in moon"
+    ],
+    [
+     "500 Hz",
+     "boxy, cardboard",
+     "hollow",
+     "o as in more"
+    ],
+    [
+     "1 kHz",
+     "nasal, telephone",
+     "far away",
+     "ah as in father"
+    ],
+    [
+     "2 kHz",
+     "hard, tinny",
+     "dull, soft attacks",
+     "e as in bed"
+    ],
+    [
+     "4 kHz",
+     "sharp, painful",
+     "veiled",
+     "ee as in see"
+    ],
+    [
+     "8 kHz",
+     "hissing, s sounds",
+     "dark",
+     "s"
+    ],
+    [
+     "16 kHz",
+     "airy, brittle",
+     "closed, often not missed",
+     "breath, spray"
+    ]
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "Compressor set for listening only",
+   "basis": "estimate",
+   "text": "The learning setting flattens everything above -40 dB. The normal one is a mix setting. Learn the sound of the first, then find traces of it in the second.",
+   "lines": [
+    {
+     "name": "Exaggerated",
+     "kind": "down",
+     "threshold": -40,
+     "ratio": 20,
+     "knee": 0,
+     "makeup": 0
+    },
+    {
+     "name": "Normal",
+     "kind": "down",
+     "threshold": -18,
+     "ratio": 3,
+     "knee": 6,
+     "makeup": 0
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Ten minutes, six weeks",
+   "basis": "estimate",
+   "text": "One plan of many. Stay a week longer where you score below 8 of 10.",
+   "head": [
+    "Week",
+    "Drill",
+    "Goal"
+   ],
+   "rows": [
+    [
+     "1",
+     "octave bands, +10 dB, noise",
+     "8 of 10"
+    ],
+    [
+     "2",
+     "octave bands, +6 dB, music",
+     "8 of 10"
+    ],
+    [
+     "3",
+     "level steps of 3, 1 and 0.5 dB",
+     "9 of 10 at 1 dB"
+    ],
+    [
+     "4",
+     "compression: attack 1 or 30 ms, release 50 or 500 ms",
+     "name it at once"
+    ],
+    [
+     "5",
+     "reverb: decay, pre-delay, level",
+     "8 of 10"
+    ],
+    [
+     "6",
+     "copy an EQ, rebuild a balance",
+     "within 3 dB, within a third of an octave"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Length of a session",
+   "sweet": "10 to 15 minutes",
+   "range": "5 to 30 minutes",
+   "below": "no routine",
+   "above": "guessing from fatigue",
+   "moves": "daily beats long",
+   "basis": "estimate"
+  },
+  {
+   "name": "Boost at the start",
+   "sweet": "+10 dB",
+   "range": "+6 to +12 dB",
+   "below": "beginners only guess",
+   "above": "hurts at 2 to 5 kHz, keep the level low",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Boost as the goal",
+   "sweet": "+3 dB",
+   "range": "+1 to +6 dB",
+   "below": "at the edge of hearing",
+   "above": "too easy, no use in a mix",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width of the bell",
+   "sweet": "Q 1.4 to 2",
+   "range": "Q 0.7 to 5",
+   "below": "neighbouring bands sound alike",
+   "above": "a whistle, too easy",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Score before moving on",
+   "sweet": "8 of 10",
+   "range": "7 to 9 of 10",
+   "below": "gaps remain",
+   "above": "you train what you know",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level step you should hear",
+   "sweet": "1 dB",
+   "range": "0.5 to 3 dB",
+   "below": "needs a very good room",
+   "above": "balance work stays guesswork",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor for learning: threshold",
+   "sweet": "far down, ratio at the top",
+   "range": "10 to 40 dB of gain reduction",
+   "below": "effect hides",
+   "above": "only noise and breath remain",
+   "moves": "never leave it in the mix",
+   "basis": "several"
+  },
+  {
+   "name": "Tempo when studying fast parts",
+   "sweet": "half",
+   "range": "50 to 80 %",
+   "below": "attacks smear",
+   "above": "notes still blur",
+   "moves": "put it back before you set decays",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "In a mix you go to the right third of an octave with the first grab, not after a sweep.",
+  "You can say how many dB a part needs before you move the fader, and are off by 1 dB at most.",
+  "In a finished track you hear where a compressor lets go.",
+  "With a hidden switch you can say no difference when there is none."
+ ],
+ "faults": [
+  {
+   "hear": "scores stay at chance",
+   "cause": "steps too small, no answer straight after",
+   "fix": "go back to +10 dB, five bands only, look after each guess"
+  },
+  {
+   "hear": "good in the drill, lost in the mix",
+   "cause": "only noise was used",
+   "fix": "train on drums, voices, your own tracks"
+  },
+  {
+   "hear": "the low bands are always wrong",
+   "cause": "the room or the speaker doesn't show them",
+   "fix": "headphones for 31 to 125 Hz, or analyser beside it"
+  },
+  {
+   "hear": "the resonance is gone but the bad tone still there",
+   "cause": "the ear named the wrong octave",
+   "fix": "search again an octave above or below the first find"
+  },
+  {
+   "hear": "you hear changes that aren't there",
+   "cause": "expectation",
+   "fix": "blind switching, ten trials (level-matched-comparison)"
+  },
+  {
+   "hear": "the old version of a mix keeps getting in the way",
+   "cause": "you compare with memory, not with a goal",
+   "fix": "play something else in between, or a reference"
+  },
+  {
+   "hear": "you want more and more of an effect",
+   "cause": "ear got used to it",
+   "fix": "bypass, pause, set it anew from zero"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Exaggerate, then back off",
+   "change": "Turn any control too far, until you know its sound. Then go back to where you just miss it when it is off. This works for every effect, also inside a real mix, and is the quickest teacher of all."
+  },
+  {
+   "name": "Full effect, small blend",
+   "change": "Build the effect at 100 % wet, then mix in a little of it. You know what it does before you hide it."
+  },
+  {
+   "name": "Rebuild a track",
+   "change": "Load a finished track and remake it part by part. Trains sounds, structure and balance together. Slow, one or two a year are plenty."
+  },
+  {
+   "name": "Judge other people's mixes",
+   "change": "Give notes on work that isn't yours. You are free of the hours spent, and learn to say things so that somebody can act on them."
+  },
+  {
+   "name": "Eyes and ears in turns",
+   "change": "See a bump on the analyser, then listen only for it. Or hear it first, guess the frequency, then look. The display gives the answer."
+  },
+  {
+   "name": "No picture at all",
+   "change": "Close the window of the processor and turn by ear. Looks decide more than one thinks."
+  },
+  {
+   "name": "Pitch",
+   "change": "Find the key with a plain saw wave: step through the twelve notes over a loop, one of them stops rubbing at once. A second one that fits nearly as well is mostly the fifth. Instruments without fixed notes, or singing against a tuner, train the same."
+  }
+ ],
+ "notes": [
+  "Rules such as always compress the bass are good for beginners for one reason: they make you listen for something. Later try the opposite and ask what the rule was for.",
+  "Nobody notices a hat filtered at 6.3 instead of 8 kHz in a mix. A hundred such choices together are what people call quality. So train small steps, but don't spend an evening on one.",
+  "Compare two compressors with the same extreme setting: character shows at once.",
+  "A tool that suggests a starting curve can help a beginner in a poor room. Read what it did, undo it, do it by ear.",
+  "Low end you can't hear: put distortion on the kick-and-bass group for a minute and learn its timing from the overtones (small-speaker-check).",
+  "Trained listeners judge a raw sound by what it can become after two steps. That grows by itself with the number of mixes finished.",
+  "A second pair of ears finds in minutes what the maker no longer hears. Use it before the end (final-checks).",
+  "It is a myth that you need young ears. Loss at 14 kHz matters little for balance. Knowledge of the range from 60 Hz to 8 kHz matters most. Protect it (breaks-and-ear-health)."
+ ],
+ "related": [
+  "hearing-compression",
+  "eq-by-ear",
+  "frequency-map",
+  "resonances",
+  "level-matched-comparison",
+  "reference-tracks",
+  "reverb-controls",
+  "breaks-and-ear-health"
+ ],
+ "terms": [
+  "critical listening",
+  "frequency recognition",
+  "ear training",
+  "technical ear training",
+  "golden ears",
+  "octave bands",
+  "blind test",
+  "listening drills"
+ ]
+}

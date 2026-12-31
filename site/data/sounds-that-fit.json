@@ -1,0 +1,439 @@
+{
+ "slug": "sounds-that-fit",
+ "title": "Sounds that fit",
+ "section": "prepare",
+ "summary": "Choosing register, tone and density so that parts leave room for each other. A mix of well chosen sounds needs small moves only.",
+ "choose": "While writing, and again just before mixing if the parts are still yours to change. It is the first answer when two parts fight: another octave, another sound or a rest beats any EQ. When the recordings are fixed, use making-room-with-eq and level-automation instead. If a sound is loved for what it is and simply loud, turn it down.",
+ "why": "Two sounds with their main energy in the same band hide each other (masking), and the louder one wins. EQ can only cut away what is there, so it thins both. A change of octave moves the whole sound, its fundamental and its partials, to a free place at no loss. The same holds for time: two sounds that never play at the same moment can't mask each other.",
+ "steps": [
+  "Write down each part with its lowest note, its role and when it plays. Go by the note that is written, not by the picture on the analyser: modern sounds with resonant filters fill wide ranges, but the ear places them by the fundamental (the lowest partial). For samples find the pitch first.",
+  "Mark every octave in which more than two parts play at once. Four or five good sounds around the same low C is the most common cause of mud.",
+  "Move one part an octave up and one an octave down, and spread the pads. Listen with everything on. The right octave is the one where the part is heard without raising it. Two octaves up may be detached, one up may sit just above the pad.",
+  "Fill from the bottom up: kick and bass, one sound for the middle, pads, lead, and leave the very top to hats and shakers. Take a new sound only when it fills a hole in frequency, in the stereo picture or in time.",
+  "Vary the tone too. If two parts must share an octave, make one round and one bright, one short and one long, one clean and one lightly driven. A soft-stringed guitar over an arpeggio on the same guitar gets lost, a lightly driven electric one is heard. Another character separates too: one plainly digital sound among acoustic drums and flutes makes both clearer.",
+  "Vary the time. Build each pattern into the gaps of the others. Three plain tones that answer each other sound like one lively phrase and need no EQ.",
+  "Choose raw samples: short, dry, without baked-in room, compression or distortion. Room can be added, not removed. With a preset take its effects off first, fit filter and envelope to the song, then add only the space it needs. Test basses and leads in the key and octave of the song and over the kick, never on one middle C.",
+  "Mute test: take each part away for 8 bars. If you don't miss it, leave it out. If the arrangement is still too thin, change the movement of what is there before adding a layer. A look at the analyser helps: if kick, bass, snare and two sounds already fill it, a further layer only smears.",
+  "Now set rough faders. If a part needs more than about 6 dB of EQ to fit, go back and change the sound."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Crowded: five parts around one note",
+   "basis": "estimate",
+   "text": "All written near C2 and C3 (65 and 131 Hz). The bright bars, where each has its weight, lie on top of each other.",
+   "rows": [
+    {
+     "name": "Kick",
+     "from": 40,
+     "to": 6000,
+     "core": [
+      45,
+      110
+     ],
+     "note": "needs this place"
+    },
+    {
+     "name": "Bass",
+     "from": 60,
+     "to": 2500,
+     "core": [
+      65,
+      250
+     ],
+     "note": "written on C2"
+    },
+    {
+     "name": "Chords",
+     "from": 65,
+     "to": 6000,
+     "core": [
+      130,
+      500
+     ],
+     "note": "left hand doubles the bass"
+    },
+    {
+     "name": "Pad",
+     "from": 65,
+     "to": 8000,
+     "core": [
+      100,
+      450
+     ],
+     "note": "root in the same octave"
+    },
+    {
+     "name": "Lead",
+     "from": 125,
+     "to": 9000,
+     "core": [
+      130,
+      600
+     ],
+     "note": "an octave too low to be a lead"
+    },
+    {
+     "name": "Percussion loop",
+     "from": 80,
+     "to": 14000,
+     "core": [
+      150,
+      500
+     ],
+     "note": "congas and low toms"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "The same six parts, spread",
+   "basis": "estimate",
+   "text": "Only octaves and choice of sounds were changed, plus a low cut on pad and loop. Now each bright bar has a zone of its own, and EQ is trimming.",
+   "rows": [
+    {
+     "name": "Kick",
+     "from": 40,
+     "to": 6000,
+     "core": [
+      45,
+      100
+     ],
+     "note": "unchanged"
+    },
+    {
+     "name": "Bass",
+     "from": 60,
+     "to": 2500,
+     "core": [
+      65,
+      220
+     ],
+     "note": "alone in its octave"
+    },
+    {
+     "name": "Chords",
+     "from": 190,
+     "to": 6000,
+     "core": [
+      250,
+      700
+     ],
+     "note": "no left hand, from G3 up"
+    },
+    {
+     "name": "Pad",
+     "from": 250,
+     "to": 8000,
+     "core": [
+      700,
+      2000
+     ],
+     "note": "spread wide, thin below"
+    },
+    {
+     "name": "Lead",
+     "from": 520,
+     "to": 9000,
+     "core": [
+      1000,
+      3500
+     ],
+     "note": "up to C5, right above the pad"
+    },
+    {
+     "name": "Percussion loop",
+     "from": 400,
+     "to": 14000,
+     "core": [
+      5000,
+      10000
+     ],
+     "note": "shaker instead of congas"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "The second map: left to right",
+   "basis": "estimate",
+   "text": "Where two parts still share a zone, the stereo picture separates them. Fill it on purpose, as you fill the spectrum.",
+   "items": [
+    {
+     "name": "Kick, bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 10,
+     "note": "one point in the middle"
+    },
+    {
+     "name": "Lead",
+     "pan": 0,
+     "width": 15,
+     "depth": 15,
+     "note": "middle, close"
+    },
+    {
+     "name": "Chords",
+     "pan": -45,
+     "width": 25,
+     "depth": 40,
+     "note": "left, answers the arp"
+    },
+    {
+     "name": "Arp",
+     "pan": 45,
+     "width": 25,
+     "depth": 40,
+     "note": "right, plays in the gaps of the chords"
+    },
+    {
+     "name": "Shaker",
+     "pan": 25,
+     "width": 10,
+     "depth": 30,
+     "note": "against the hat"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 90,
+     "depth": 80,
+     "note": "sides and back"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Three parts that never hit together",
+   "basis": "estimate",
+   "text": "One bar in sixteenths, x is a hit. Each keeps its place in time, so all three may live in the same octave.",
+   "head": [
+    "Part",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "rows": [
+    [
+     "Low blip",
+     "x . . .",
+     ". . x .",
+     ". . . .",
+     "x . . ."
+    ],
+    [
+     "Mid blip",
+     ". . x .",
+     "x . . .",
+     ". . x .",
+     ". . . x"
+    ],
+    [
+     "High blip",
+     ". x . .",
+     ". . . x",
+     "x . . .",
+     ". x . ."
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Parts with their weight in one octave, at once",
+   "sweet": "1 to 2",
+   "range": "0 to 3",
+   "below": "a hole, which may be wanted",
+   "above": "mud, nobody stands out",
+   "moves": "stricter below 250 Hz: one",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts heard at once",
+   "sweet": "4 to 7",
+   "range": "2 to 12",
+   "below": "empty, unless each is large",
+   "above": "the ear stops following, parts turn to texture",
+   "moves": "orchestras and walls of guitars count as one part per section",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sounds in a whole dense track",
+   "sweet": "20 to 30",
+   "range": "5 to 60",
+   "below": "no fault",
+   "above": "needs hours of carving",
+   "moves": "echo and reverb make few seem many",
+   "basis": "once"
+  },
+  {
+   "name": "Octave moves to try",
+   "sweet": "1 up or down",
+   "range": "up to 2",
+   "below": "no change",
+   "above": "detached from the rest, or unnatural tone",
+   "moves": "samples: take another recording past 3 semitones",
+   "basis": "several"
+  },
+  {
+   "name": "Layers in one sound",
+   "sweet": "1 to 3",
+   "range": "1 to 5",
+   "below": "no fault",
+   "above": "soft attack, blurred tone",
+   "moves": "each layer needs a job: attack, body, air",
+   "basis": "estimate"
+  },
+  {
+   "name": "EQ needed to make a part fit",
+   "sweet": "up to 3 dB",
+   "range": "up to 6 dB, low cut apart",
+   "below": "no fault",
+   "above": "the wrong sound was chosen",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Effects on one channel",
+   "sweet": "0 to 3",
+   "range": "0 to 6",
+   "below": "no fault",
+   "above": "each adds noise and blur, the idea wears off",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rests in a lead line",
+   "sweet": "30 to 60 % of the bar",
+   "range": "10 to 80 %",
+   "below": "no groove, no room for answers",
+   "above": "the thread is lost",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With all faders at rough levels and no EQ you can follow each part.",
+  "Each part can be named with its zone: \"the arp is the one on the right above the voice\".",
+  "A muted part is missed at once.",
+  "The spectrum of the full track is a smooth slope without one tall hill between 100 and 500 Hz.",
+  "The track sounds full with fewer parts than you thought."
+ ],
+ "faults": [
+  {
+   "hear": "mud, though each sound is good alone",
+   "cause": "four or five parts around the same low note",
+   "fix": "spread the octaves, one part per octave below 250 Hz"
+  },
+  {
+   "hear": "a new layer adds nothing",
+   "cause": "its range is full already",
+   "fix": "an octave up, or leave it out"
+  },
+  {
+   "hear": "the bass has punch but feels small",
+   "cause": "its punch lies too high, in the mids",
+   "fix": "another patch or octave, then processing"
+  },
+  {
+   "hear": "some notes of a bass or lead vanish",
+   "cause": "the patch works only in part of its range",
+   "fix": "test it over the whole line, change patch or key"
+  },
+  {
+   "hear": "the beat is clumsy",
+   "cause": "a huge snare fills the space after each hit",
+   "fix": "a small short snare, or a hat as backbeat. In a busy track plain noise with a soft start may do: on a kick nobody hears the snare's own attack"
+  },
+  {
+   "hear": "a part of a stack is shrill",
+   "cause": "it plays too high",
+   "fix": "that layer down an octave, another one up, no filter needed"
+  },
+  {
+   "hear": "the mix is too heavy from the first note",
+   "cause": "a very fat synth in a style that needs a lean one",
+   "fix": "choose the source for the density of the style"
+  },
+  {
+   "hear": "the match was fine in solo and is gone in the track",
+   "cause": "it was judged with parts muted",
+   "fix": "judge a fit only with everything on"
+  },
+  {
+   "hear": "a driven lead is dirty and rough",
+   "cause": "its notes overlap, and the drive makes sums and differences of all of them",
+   "fix": "one voice, legato, a very short glide, before any EQ"
+  },
+  {
+   "hear": "a drone or flute rubs against the bass in every bar",
+   "cause": "it has one fixed pitch and it is not in your key",
+   "fix": "another sample or length in the key. EQ can't repair it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Fit by partials",
+   "change": "In a synth that builds sound from single partials give each layer its own set. Cleaner than cutting full sounds apart. For basses the other way is better: full wave, then a filter."
+  },
+  {
+   "name": "Rough by octave",
+   "change": "Want a stab or loop dirtier: play it an octave lower and cut its new low end away. The dense partials stay, the place below is free. Not for parts whose low notes carry the harmony."
+  },
+  {
+   "name": "One attack for many",
+   "change": "The same small click on kick, snare, bass and lead makes them sound recorded in one room. Vary the rest: noise and room on the snare, dry kick."
+  },
+  {
+   "name": "One big instrument",
+   "change": "Bass, pad and texture from the same source material, with the same rhythm and the same ducking, read as a single wide sound. That and a beat can be a whole track."
+  },
+  {
+   "name": "Choose by a reference",
+   "change": "Listen to a track you like and name the type: struck, plucked, blown, bowed, low, high. Search for that. Refuse a fine sound if its flavour is wrong."
+  }
+ ],
+ "notes": [
+  "If every part has its own range from the start, you never have to decide in the mix who wins a band.",
+  "How a sound is in solo doesn't matter, nobody will hear it so. Use solo to find a fault, then go back.",
+  "Fifty copies of one pattern with other patches are not layers. Keep one, or give each its own rhythm that answers the others.",
+  "Key of a found loop: hold a plain saw over it and go through all twelve notes. Wrong ones rub, one sits at once, a fairly good one is mostly the fifth. Put a new part on that root first.",
+  "Kick samples: start from a plain one without noise and top layers. It takes any shape, a finished one keeps its own.",
+  "A saw through filters and drive carries a melody evenly over its range. Metallic FM sounds are good at certain pitches only, so a melody on them jumps in tone and level.",
+  "Good hat samples: snappy and clean, like white noise. Poor ones ring or rattle. A good snare is short and almost plain. Hiss can be cut later, ringing hardly.",
+  "Do the complex work inside the patch and leave polish outside: one good EQ, one compressor, some saturation, echo, reverb. A sound that is already dense needs no further movement.",
+  "When a device solves one thing it changes others. Before you add it, ask which tone should be louder or softer, and change that in the source.",
+  "In slow music each sound has more time and room, so the bass must carry more.",
+  "An imitation of a real instrument only has to be good enough for the mix. With the band around it nobody hears the difference.",
+  "Use a reference curve on the analyser as a loose guide. Take several tracks and don't copy the line, see tonal-balance.",
+  "How sounds are built belongs to the sound design guide, when parts enter and leave to the arrangement guide.",
+  "Keep the layers of big atmospheres and rises beside the finished sound. In the mix you then lower only the one that hurts. Print them in the key of the song.",
+  "Store finished sounds for later at one common peak, -3 dBFS for instance, so that they drop into the next song without a surprise."
+ ],
+ "related": [
+  "masking",
+  "frequency-map",
+  "making-room-with-eq",
+  "crowded-mix",
+  "muddy-mix",
+  "mixing-while-producing",
+  "panning",
+  "doubles-and-layers"
+ ],
+ "terms": [
+  "sound selection",
+  "register",
+  "octave",
+  "arrangement",
+  "layering",
+  "voicing",
+  "sample choice",
+  "hocket",
+  "call and response",
+  "frequency slot",
+  "density",
+  "clashing parts"
+ ]
+}

@@ -1,0 +1,524 @@
+{
+ "slug": "pads-and-atmospheres",
+ "title": "Pads and atmospheres",
+ "section": "parts",
+ "summary": "Long sounds fill every gap of a mix. How to keep their size while kick, bass, voice and lead stay clear: low cut in middle and sides, movement with the drums, a place at the back and the edges.",
+ "choose": "For held chords, drones, textures, field recordings and long effects under other parts. In ambient or a bare intro the pad is the main part: then keep its lows, let it be the anchor and skip the ducking: see ambient. If the mix is crowded, try muting the pad first. Often a shorter or rarer pad is better than a processed one.",
+ "why": "A sustained sound has small peaks and a high average level, so it covers others even when its meter reads low. Reverb and detuned voices add more length, more lows and unequal left and right signals. Low notes that differ between the sides wander, blur the bass and vanish in mono. On the other hand the ear soon stops noticing what doesn't change: a pad can be very low and still be missed when it goes.",
+ "steps": [
+  "Mute test. Play the full section, mute each pad and atmosphere in turn. If kick and bass suddenly gain power, that layer has too much under 300 Hz. If nothing changes, delete it or raise it.",
+  "Set the level low: about 14 dB under the kick on the peak meter, or so low that you miss it when muted but wouldn't point to it when it plays. For pure air layers lower still, 18 to 24 dB under.",
+  "Low cut with the bass playing: 12 dB an octave at 150 to 250 Hz. Undo earlier boosts first. Then look at the side signal: nothing under 120 to 150 Hz may differ between left and right.",
+  "Clear the middle: with an EQ that treats middle and sides apart, cut the middle higher, at 300 to 400 Hz, and the sides at 150 to 200 Hz. The background gets wider and the centre is free for kick, bass and voice.",
+  "Find its rival. If a lead or voice needs 1 to 4 kHz, take 2 to 4 dB from the pad there, wide (Q 0.7 to 1). If it bites, a narrow cut at the ringing tone. In the back row roll off the top from 6 to 8 kHz.",
+  "Let it breathe with the drums: a ducker keyed by kick and snare together, 2 to 6 dB, attack 1 to 5 ms, release 100 to 250 ms, both sides linked. Copy it to other long parts and change only the depth: most on washes, least on strings.",
+  "Space: reverb behind the ducker, or ducked itself. Low cut on the return at 300 to 400 Hz lets several long tails overlap without mud. If it gets muddy, raise that cut or lower the send before you touch the pad.",
+  "Width: check what it has before adding any. Most pads are wide already. Two pads: one very wide with little middle, the other a little narrower with more middle. Then both can be heard without EQ.",
+  "Automate: lower or darker when the voice enters or at the drop, opened again in the break. Check mono at the end: the pad may lose 3 to 4 dB there, not disappear."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Low cut apart for middle and sides",
+   "basis": "estimate",
+   "text": "The middle leaves the lows and low mids to kick, bass and voice. The sides keep some warmth down to 160 Hz, but nothing deeper. The third curve is for a pad far back.",
+   "curves": [
+    {
+     "name": "Middle",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 350,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 2200,
+       "db": -3,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "Sides",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 160,
+       "slope": 18
+      }
+     ]
+    },
+    {
+     "name": "Back row, both",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 220,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 7000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Two ways to let the kick through",
+   "basis": "estimate",
+   "text": "Two beats at 125 (480 ms each). Ducking lowers the whole pad by 5 dB and gives a gentle groove. A high-pass whose corner jumps up on each kick takes only the lows away: the upper part stands still.",
+   "x": "ms",
+   "y": "gain, dB",
+   "lines": [
+    {
+     "name": "Whole pad, ducked",
+     "points": [
+      [
+       0,
+       -5
+      ],
+      [
+       60,
+       -5
+      ],
+      [
+       120,
+       -3.2
+      ],
+      [
+       180,
+       -1.8
+      ],
+      [
+       260,
+       -0.7
+      ],
+      [
+       360,
+       -0.1
+      ],
+      [
+       478,
+       0
+      ],
+      [
+       480,
+       -5
+      ],
+      [
+       540,
+       -5
+      ],
+      [
+       600,
+       -3.2
+      ],
+      [
+       660,
+       -1.8
+      ],
+      [
+       740,
+       -0.7
+      ],
+      [
+       840,
+       -0.1
+      ],
+      [
+       960,
+       0
+      ]
+     ],
+     "text": "5 dB, back after 250 ms"
+    },
+    {
+     "name": "Only the pad under 250 Hz",
+     "points": [
+      [
+       0,
+       -15
+      ],
+      [
+       60,
+       -15
+      ],
+      [
+       100,
+       -9
+      ],
+      [
+       140,
+       -4
+      ],
+      [
+       200,
+       -1
+      ],
+      [
+       260,
+       0
+      ],
+      [
+       478,
+       0
+      ],
+      [
+       480,
+       -15
+      ],
+      [
+       540,
+       -15
+      ],
+      [
+       580,
+       -9
+      ],
+      [
+       620,
+       -4
+      ],
+      [
+       680,
+       -1
+      ],
+      [
+       740,
+       0
+      ],
+      [
+       960,
+       0
+      ]
+     ],
+     "text": "15 dB, lows only"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Two pads, shimmer and air",
+   "basis": "estimate",
+   "text": "Each long part has another width and another height. The front row stays free.",
+   "items": [
+    {
+     "name": "Kick, bass, lead",
+     "pan": 0,
+     "width": 5,
+     "depth": 15,
+     "note": "for reference"
+    },
+    {
+     "name": "Low pad",
+     "pan": 0,
+     "width": 60,
+     "depth": 70,
+     "note": "200 to 800 Hz, some middle left"
+    },
+    {
+     "name": "Wide pad",
+     "pan": 0,
+     "width": 100,
+     "depth": 78,
+     "note": "little middle, 500 Hz to 6 kHz"
+    },
+    {
+     "name": "High shimmer",
+     "pan": 0,
+     "width": 80,
+     "depth": 88,
+     "note": "one or two octaves up, 20 dB under the kick"
+    },
+    {
+     "name": "Texture left",
+     "pan": -80,
+     "width": 15,
+     "depth": 65,
+     "note": "grains, crackle, field recording"
+    },
+    {
+     "name": "Texture right",
+     "pan": 80,
+     "width": 15,
+     "depth": 65,
+     "note": "another piece of the same"
+    },
+    {
+     "name": "Reverb of the pads",
+     "pan": 0,
+     "width": 100,
+     "depth": 96,
+     "note": "low cut 350 Hz"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Pad in a rhythmic track",
+   "basis": "estimate",
+   "text": "Reverb and echo come behind the ducker, or the tail fills the gap that it made.",
+   "blocks": [
+    {
+     "name": "Low cut",
+     "set": "150 to 250 Hz; middle 350 Hz",
+     "why": "before resonant filters, or a sweep throws lows"
+    },
+    {
+     "name": "EQ",
+     "set": "-3 dB at 2 to 3 kHz, Q 0.8",
+     "why": "room for lead and voice"
+    },
+    {
+     "name": "Colour",
+     "set": "tape or gentle saturation, output matched",
+     "why": "quiet passages come nearer"
+    },
+    {
+     "name": "Ducker",
+     "set": "kick and snare, 2 to 6 dB, 150 ms",
+     "why": "breathes with the groove"
+    },
+    {
+     "name": "Echo and reverb",
+     "set": "hall 2 to 4 s, low cut 350 Hz, high cut 6 kHz",
+     "why": "depth"
+    },
+    {
+     "name": "Width",
+     "set": "only if it is still narrow",
+     "why": "many pads need none"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut",
+   "sweet": "150 to 250 Hz",
+   "range": "80 to 500 Hz",
+   "below": "kick and bass lose their punch",
+   "above": "thin, synthetic",
+   "moves": "lower in sparse music; 250 or more under a busy bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut in the middle, cut at the sides",
+   "sweet": "300 to 400 Hz, 150 to 200 Hz",
+   "range": "equal, to 800 and 300 Hz",
+   "below": "centre is crowded",
+   "above": "hole in the middle, pad vanishes in mono",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lows equal on both sides up to",
+   "sweet": "120 to 200 Hz",
+   "range": "90 to 300 Hz",
+   "below": "bass wanders, thin in mono",
+   "above": "body of the pad turns narrow",
+   "moves": "reese basses and orchestral recordings are exceptions",
+   "basis": "several"
+  },
+  {
+   "name": "Level under the kick, peaks",
+   "sweet": "-16 to -12 dB",
+   "range": "-24 to -8 dB",
+   "below": "not missed when muted",
+   "above": "covers everything, mix turns grey",
+   "moves": "breaks may lift it 3 to 6 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ducking by the drums",
+   "sweet": "2 to 6 dB",
+   "range": "0 to 15 dB, more as an effect",
+   "below": "drums push against a wall",
+   "above": "gasps",
+   "moves": "washes most, strings least",
+   "basis": "estimate"
+  },
+  {
+   "name": "Look-ahead of that ducker",
+   "sweet": "about 3 ms",
+   "range": "0 to 10 ms",
+   "below": "kick's click is covered",
+   "above": "pad sinks before the hit",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass moved by the kick",
+   "sweet": "corner rests at 80 to 120 Hz, jumps to 250 to 400 Hz",
+   "range": "to 600 Hz",
+   "below": "lows still meet",
+   "above": "an audible blink",
+   "moves": "only for pads that keep their lows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the pad's reverb",
+   "sweet": "300 to 400 Hz",
+   "range": "150 to 600 Hz",
+   "below": "tails pile up to mud",
+   "above": "hiss without body",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Echo behind a pad, band",
+   "sweet": "600 to 1200 Hz",
+   "range": "300 Hz to 4 kHz",
+   "below": "telephone tone, hardly heard",
+   "above": "echo steps forward",
+   "moves": "ambient: stays behind everything",
+   "basis": "once"
+  },
+  {
+   "name": "Rhythmic gate on a pad, mix",
+   "sweet": "50 to 80 %",
+   "range": "20 to 100 %",
+   "below": "still a wall",
+   "above": "choppy, mood is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chorus as hidden width",
+   "sweet": "below 0.5 Hz, little depth, delay 10 to 30 ms, wet part low-cut at 150 to 300 Hz",
+   "range": "up to 0.8 Hz",
+   "below": "none",
+   "above": "seasick pitch",
+   "moves": "see modulation-for-width",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute the pad: the room gets smaller and colder, but kick, bass and voice do not get clearer.",
+  "The low band of the side signal is empty under 120 Hz.",
+  "Between two kicks the pad comes back smoothly, without a jump, before the next one falls.",
+  "At low volume you hear lead, drums and bass, and only a colour behind them.",
+  "In mono the chord can still be recognized."
+ ],
+ "faults": [
+  {
+   "hear": "kick and bass seem to have no punch, but are fine alone",
+   "cause": "wide pads with lows cover them",
+   "fix": "cut their lows one after another; after each cut listen again, since other sounds step forward"
+  },
+  {
+   "hear": "bass wobbles in level, although it is steady",
+   "cause": "lows in the sides of pads and voices",
+   "fix": "filter these parts one by one; cutting the sides of the whole mix is only a test"
+  },
+  {
+   "hear": "the pad has lost its power after the low cut",
+   "cause": "its body was the lows",
+   "fix": "lower the cut again and duck the lows or the whole pad on each kick"
+  },
+  {
+   "hear": "a held sound disturbs a rhythmic section and no level is right",
+   "cause": "wrong length, not wrong level",
+   "fix": "a gate in rhythm with 50 to 80 % mix, then an echo"
+  },
+  {
+   "hear": "the ducker does nothing in the gaps",
+   "cause": "reverb fills them",
+   "fix": "put reverb behind the ducker or duck the return too"
+  },
+  {
+   "hear": "lows burst out during a filter sweep",
+   "cause": "resonance at the bottom",
+   "fix": "low cut in front of the filter"
+  },
+  {
+   "hear": "the filter opens on the kick instead of closing",
+   "cause": "the amount has the wrong sign",
+   "fix": "watch the cutoff while the kick plays, invert"
+  },
+  {
+   "hear": "mix dull and grey although each part is bright",
+   "cause": "the pad occupies the top all the time",
+   "fix": "shelf -2 to -4 dB from 6 kHz; or one bright layer only, the other low-passed"
+  },
+  {
+   "hear": "after widening it is suddenly too loud",
+   "cause": "wide reads as louder",
+   "fix": "fader down by 1 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Build by bands",
+   "change": "A low body, an airy top, and only then what is missing between them. All play the same notes and share one set of effects. One bright layer is enough: give the other a low-pass, following the notes about half way."
+  },
+  {
+   "name": "Two pads at opposite ends",
+   "change": "One in the low mids at the sides, the other one or two octaves up as a faint shimmer. Alone the high one seems too drastic. In the mix it creates depth."
+  },
+  {
+   "name": "Left and right filter",
+   "change": "One low-pass per side with related but different movement, or one stereo filter with offset corners. A plain mono saw becomes broad and turns. For pads and effects only."
+  },
+  {
+   "name": "Reverb as the pad",
+   "change": "Take the dry sound away and play only the 100 % wet tail of a chord, voice or lead. Good for breaks and very cheap in level."
+  },
+  {
+   "name": "Texture for a dry pad",
+   "change": "A quiet granular layer an octave up in front of the reverb adds air and grain."
+  },
+  {
+   "name": "Tape over all long parts",
+   "change": "Group pads and textures into a tape model: slight hiss, wow and flutter, soft limiting. Input up by 10 dB, output down by the same 10 dB: soft passages gain presence, the character stays."
+  },
+  {
+   "name": "Smear lane",
+   "change": "Two reverbs with a granular pitch shifter between them and a ping-pong echo, fully wet, brought in by one fader. For breaks and long notes."
+  },
+  {
+   "name": "Band-pass or high-pass",
+   "change": "A middle pad that should own one band gets a gentle band-pass (12 dB an octave). A deep one that should only stay off the bottom gets a high-pass."
+  },
+  {
+   "name": "Level by the voice",
+   "change": "In songs: duck 1 to 3 dB from the voice only in 1 to 4 kHz (dynamic-eq). The pad keeps its size."
+  }
+ ],
+ "notes": [
+  "An atmosphere that enters with the drop should come in darker, or it takes the attention from kick and bass.",
+  "Background hits with a big reverb behind a dry front: if you hear one as a part of its own, it is too loud.",
+  "Choose the reverb by the pad: sparse and twinkling pads suit shimmer, spectral or pitch-shifting reverbs, dense ones a plain dark hall.",
+  "Spread stacked voices by octave, pan or filter instead of pitch alone. Keep the lowest octave in the middle.",
+  "Voices of a detuned stack beat against each other. If the level swells unevenly, use fewer voices before you compress.",
+  "Compression on pads: 1.5:1 to 2:1, slow, 1 to 3 dB, or none. They have little range to begin with.",
+  "Field recordings: low cut at 100 to 200 Hz against wind and traffic, and look for single loud events (birds, doors) before you raise the level.",
+  "Rock and pop: organ and string pads go under the guitars, 200 Hz to 3 kHz, and rise only in the chorus by 1 to 2 dB.",
+  "The mono limit of 200 Hz is a club habit. In film and classical music wide low strings are part of the picture (strings-and-orchestra)."
+ ],
+ "related": [
+  "ducking",
+  "low-end-in-mono",
+  "stereo-width",
+  "middle-and-sides",
+  "reverb-eq-and-ducking",
+  "front-to-back",
+  "strings-and-orchestra",
+  "ambient"
+ ],
+ "terms": [
+  "pad",
+  "drone",
+  "atmosphere",
+  "texture",
+  "background",
+  "soundscape",
+  "wash",
+  "string pad",
+  "shimmer"
+ ]
+}

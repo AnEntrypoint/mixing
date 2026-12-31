@@ -1,0 +1,440 @@
+{
+ "slug": "room-correction",
+ "title": "Room and speaker correction",
+ "section": "listening",
+ "summary": "Measure what the speakers do at your seat, then turn down what is too loud there with an EQ on the listening path. It evens out the last few dB in the lows and makes left and right alike. It cannot remove echoes, ringing or deep holes.",
+ "choose": "When speakers and seat are placed, the worst corners are treated, and the measurement still shows peaks below 300 Hz or a difference between left and right. Not as the first step: moving the seat by 20 cm often does more (speaker-placement, room-modes). Not against a boomy decay, flutter or early reflections: those need absorption (room-treatment). If you cannot correct at all, keep many cross-checks instead (translation).",
+ "why": "A peak at the seat is direct sound and reflection adding up. Turning that frequency down at the speaker lowers the sum, so it works. A hole is direct sound and reflection cancelling. Turn it up and the reflection comes up by the same amount: the hole stays, the amplifier works harder. An EQ also leaves the ratio of direct sound to reflections as it was, so the blur of a bare room remains. Without correction you learn to mix around the faults, and those habits end up in every track.",
+ "steps": [
+  "Place first: speakers and head in an equal triangle, tweeters at ear height, same distance to both side walls. Treat the first reflection points and at least two corners with deep absorbers.",
+  "Take a measuring microphone with its own calibration file. An unknown microphone can bend the result by several dB. Point it as its manual says, at ear height. Turn off fans, close the door.",
+  "Measure left and right separately with a slow sweep from 20 Hz to 20 kHz, at normal working loudness. Save the curves. Look at them with 1/6 octave smoothing, and at a decay plot for the lows if your program has one.",
+  "Measure more than one place. One reading shows one point, and the lows change within a hand's width. Take 9 to 30 points (about 30 is what one correction program asks for) in a space the size of your head movements, about 60 cm wide, and use the average.",
+  "Read it. Peaks that stand in most points: correct. Narrow deep dips: leave. Left and right that part by more than 2 dB below 300 Hz: look for the cause in placement and treatment first, then correct each side by itself.",
+  "Set a target: flat from about 150 Hz to 2 kHz, 2 to 4 dB up below 80 Hz, and 1 to 3 dB down by 15 kHz. A target ruler-flat at the seat sounds thin and sharp in most rooms.",
+  "Correct mainly below 300 Hz. Cut peaks with a bell of the same width and height, up to about 10 dB. Boost only wide shallow sags, 3 dB or less. Above 300 Hz use only broad, gentle moves of 1 to 3 dB.",
+  "Put the correction on the listening path: a channel behind the master that goes straight to the outputs. Then no render can contain it, and the meters on the master read the truth. Order there: meters, a feed for streams if you have one, correction, safety limiter last. An automatic warning at export is no substitute.",
+  "Match the loudness of corrected and plain sound before you compare. The program turns everything down by its largest boost, 6.5 dB in one case, so the corrected sound is softer and seems worse at first.",
+  "Measure again with the correction on. Then listen for some days to finished tracks before you make decisions on a mix. Your ear is still used to the old balance."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "What correction can and cannot do",
+   "basis": "estimate",
+   "text": "An invented but ordinary small room. The peak at 42 Hz goes. The wide sag at 200 Hz is filled a little. The hole at 110 Hz stays, on purpose.",
+   "curves": [
+    {
+     "name": "At the seat, plain",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 42,
+       "db": 9,
+       "q": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 110,
+       "db": -11,
+       "q": 6
+      },
+      {
+       "shape": "bell",
+       "hz": 200,
+       "db": -3,
+       "q": 1.2
+      }
+     ]
+    },
+    {
+     "name": "Correction",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 42,
+       "db": -8,
+       "q": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 200,
+       "db": 2.5,
+       "q": 1.2
+      }
+     ]
+    },
+    {
+     "name": "At the seat, corrected",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 42,
+       "db": 9,
+       "q": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 42,
+       "db": -8,
+       "q": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 110,
+       "db": -11,
+       "q": 6
+      },
+      {
+       "shape": "bell",
+       "hz": 200,
+       "db": -3,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 200,
+       "db": 2.5,
+       "q": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "A target at the seat",
+   "basis": "estimate",
+   "text": "Our starting target: more weight below 80 Hz, a slow fall at the top. The wider version suits loud club work, the flatter one quiet work close to the speakers.",
+   "curves": [
+    {
+     "name": "Start here",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 80,
+       "db": 3
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 6000,
+       "db": -2
+      }
+     ]
+    },
+    {
+     "name": "Upper limit in the lows",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 80,
+       "db": 6
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 6000,
+       "db": -3
+      }
+     ]
+    },
+    {
+     "name": "Nearly flat",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 80,
+       "db": 1
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 6000,
+       "db": -1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Where it sits",
+   "basis": "several",
+   "text": "The render is taken from the master, before all of this. The separate path is taught in several places, the limiter's figure is ours.",
+   "blocks": [
+    {
+     "name": "Master",
+     "set": "meters, bus processing, render point",
+     "why": "this is the mix"
+    },
+    {
+     "name": "Listen channel",
+     "set": "0 dB, straight to the hardware output",
+     "why": "same level as the file"
+    },
+    {
+     "name": "Correction",
+     "set": "left and right each with its own curve",
+     "why": "only right in this room, at this seat"
+    },
+    {
+     "name": "Safety limiter",
+     "set": "-3 dBFS, for accidents",
+     "why": "guards tweeters and ears"
+    },
+    {
+     "name": "Speakers",
+     "set": "knob at its mark",
+     "why": "fixed loudness"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Which fault, which tool",
+   "basis": "estimate",
+   "text": "Start in the second column. Correction comes last in every row.",
+   "head": [
+    "Fault at the seat",
+    "First tool",
+    "Can EQ help?"
+   ],
+   "rows": [
+    [
+     "Peak below 300 Hz",
+     "move seat or speakers, deep absorbers",
+     "yes, cut it"
+    ],
+    [
+     "Hole in the lows",
+     "move seat or speakers",
+     "no"
+    ],
+    [
+     "Bass note rings on",
+     "thick absorbers, corners",
+     "a little: it starts lower, but the room keeps its decay"
+    ],
+    [
+     "Left and right differ",
+     "equal distances, equal walls",
+     "yes, 1 to 4 dB"
+    ],
+    [
+     "Smeared attacks, vague middle",
+     "absorbers at first reflections",
+     "no"
+    ],
+    [
+     "Speaker itself bright or dull",
+     "its own trim switches",
+     "yes, a broad shelf"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Highest frequency corrected in detail",
+   "sweet": "250 to 350 Hz",
+   "range": "150 to 500 Hz",
+   "below": "peaks of the room stay",
+   "above": "the sound gets odd and phasey when the head moves",
+   "moves": "higher when only the speaker's own curve is corrected",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cut of a peak",
+   "sweet": "as high as the peak, up to 10 dB",
+   "range": "1 to 15 dB",
+   "below": "still booms",
+   "above": "that note is missing one step beside the seat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Largest boost",
+   "sweet": "0 to 3 dB, wide",
+   "range": "0 to 6 dB",
+   "below": "none, a hole does little harm",
+   "above": "less level, distortion, boom at other seats",
+   "moves": "12 dB at 40 Hz asks 16 times the power",
+   "basis": "estimate"
+  },
+  {
+   "name": "Output drop for safety",
+   "sweet": "equal to the largest boost",
+   "range": "equal to 1 dB more",
+   "below": "clipping in the lows",
+   "above": "only softer",
+   "moves": "a 12.4 dB peak means 12.4 dB down",
+   "basis": "published"
+  },
+  {
+   "name": "Left against right at the seat, by third octaves",
+   "sweet": "within 2 dB",
+   "range": "0 to 3 dB",
+   "below": "no fault",
+   "above": "the middle leans to one side, panning calls are wrong",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Speaker's own response, 40 Hz to 16 kHz",
+   "sweet": "within a 4 dB window",
+   "range": "2 to 8 dB",
+   "below": "no fault",
+   "above": "you mix against the speaker",
+   "moves": "small speakers fall away below 50 to 60 Hz",
+   "basis": "published"
+  },
+  {
+   "name": "Measuring points",
+   "sweet": "9 to 30 around the seat",
+   "range": "3 to 50",
+   "below": "corrects one point and harms the next",
+   "above": "only costs time",
+   "moves": "fewer for a fixed lone seat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift of the target below 80 Hz",
+   "sweet": "2 to 4 dB",
+   "range": "0 to 6 dB",
+   "below": "mixes come out bass-heavy",
+   "above": "mixes come out thin",
+   "moves": "louder work needs less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay of linear phase mode",
+   "sweet": "20 to 50 ms",
+   "range": "0 to 50 ms",
+   "below": "zero-delay mode turns the phase, mostly by less than 30 degrees",
+   "above": "unplayable, and quiet pre-echoes before hits",
+   "moves": "zero-delay mode for recording and playing",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "A slow sine sweep from 30 to 300 Hz stays roughly equally loud at the seat. No single note jumps out.",
+  "A mono voice stands exactly between the speakers, on every vowel.",
+  "The new measurement is within 3 dB of the target below 300 Hz, holes aside, and left and right are within 2 dB.",
+  "Old mixes show at the desk the faults you knew only from the car or the big system.",
+  "A render compared with the playback inside the project cancels to silence when one is inverted: no correction was printed."
+ ],
+ "faults": [
+  {
+   "hear": "every render is thin, boomy or soft somewhere else",
+   "cause": "the correction sat on the master",
+   "fix": "move it behind the master, render again. Check old exports"
+  },
+  {
+   "hear": "the corrected sound seems weak and dull",
+   "cause": "it is softer by the safety drop, and you are used to the old boom",
+   "fix": "match the loudness, listen to finished tracks for some days"
+  },
+  {
+   "hear": "bass is still missing at one note",
+   "cause": "a hole by cancellation",
+   "fix": "take the boost out, move the seat 10 to 30 cm forward or back"
+  },
+  {
+   "hear": "right at the seat, awful one step beside it",
+   "cause": "too few points, cuts too narrow and deep",
+   "fix": "measure more points, limit cuts to 10 dB, Q below 8"
+  },
+  {
+   "hear": "playing keys feels late",
+   "cause": "linear phase mode",
+   "fix": "zero-delay mode while playing and recording"
+  },
+  {
+   "hear": "small ticks or a soft swell before kicks",
+   "cause": "pre-ringing of linear phase filters",
+   "fix": "mixed or zero-delay mode"
+  },
+  {
+   "hear": "everybody hears a hump at 100 Hz in all your mixes",
+   "cause": "left and right differ there, or the seat has a dip",
+   "fix": "measure exactly there, treat with thicker absorbers. Thin foam works only on mids and highs"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Trim switches on the speaker",
+   "change": "Low shelf down 2 to 6 dB for speakers near a wall or on a desk. No delay, no program, always on. Do this before anything else."
+  },
+  {
+   "name": "Correction built into the speakers",
+   "change": "The curve lives in the hardware. Nothing can be printed by accident, and every program profits."
+  },
+  {
+   "name": "Correction by hand",
+   "change": "A measuring program and any parametric EQ: three to five cuts below 300 Hz. As good as an automatic one if you measure again."
+  },
+  {
+   "name": "Correction for the speaker only",
+   "change": "Uses the speaker's published free-field curve, no microphone. Safe over the whole range, but it doesn't know your room."
+  },
+  {
+   "name": "Curve against your own habit",
+   "change": "If all your mixes come out too bright, turn the tweeters up by 1 to 2 dB: you then add less. For dull mixes the other way. This does not cure a hard, bare room."
+  },
+  {
+   "name": "Headphones",
+   "change": "The same path a second time, with the curve of that headphone and its own output, both fed by the master at 0 dB. You put the headphones on and hear the right curve, nothing to switch. Never use the speaker's curve on them. See headphone-mixing."
+  },
+  {
+   "name": "For the whole computer",
+   "change": "The curve sits behind everything that plays. References, streams and a DJ program then pass it as well as your mix. Use this or the one in the project, never both: the curve would act twice."
+  }
+ ],
+ "notes": [
+  "The order is position, treatment, then correction for the last few dB. When panels had brought both sides together, the software had far less to do.",
+  "Treatment is not sound insulation. If you record little, you need no quiet from the outside world, only a room that behaves inside.",
+  "Use a measuring program that shows how long each band rings. The before-and-after picture of a correction program shows only level, and it is partly a calculation.",
+  "A linear phase mode can make bass and stereo detail clearer. Compare it at equal loudness in your room, then keep one mode. It costs delay.",
+  "Correct streams and recordings of your screen separately: they should get the plain signal, not the corrected one.",
+  "The correction changes the level on its path, so any meter behind it reads wrong. Put meters before it.",
+  "A 2 dB difference between left and right harms more than a 2 dB bump in both, because it moves the whole picture. That is why the standard for listening rooms is stricter there.",
+  "Measure again after you move furniture, speakers or the seat.",
+  "Money goes further in the room than in the speakers. A decent pair, some deep absorbers and correction beat expensive speakers in a bare room."
+ ],
+ "refs": [
+  {
+   "name": "Recommendation ITU-R BS.1116-3, ITU, February 2015",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "DSP features in SoundID Reference, support page of the maker",
+   "url": "https://support.sonarworks.com/hc/en-us/articles/360020200680",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Why does GLM not fix dips on the frequency response?, support page of the maker",
+   "url": "https://support.genelec.com/hc/en-us/articles/360014218839-Why-does-GLM-not-fix-dips-on-frequency-response",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "speaker-placement",
+  "room-modes",
+  "room-treatment",
+  "headphone-mixing",
+  "monitoring-level",
+  "translation",
+  "reference-tracks",
+  "latency-and-alignment"
+ ],
+ "terms": [
+  "room EQ",
+  "speaker calibration",
+  "calibration microphone",
+  "target curve",
+  "house curve",
+  "null",
+  "monitor path",
+  "listening channel",
+  "linear phase"
+ ]
+}

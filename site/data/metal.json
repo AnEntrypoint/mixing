@@ -1,0 +1,627 @@
+{
+ "slug": "metal",
+ "title": "Metal",
+ "section": "styles",
+ "summary": "A complete mix plan for heavy, fast bands: a wall of two to four distorted guitars, a kick that owns the lowest octave, a bass that starts above it, and a voice that stands inside the wall.",
+ "choose": "For thrash, death, black, power, progressive metal, metalcore and all bands with distorted rhythm guitars and double kicks. For one or two crunchy guitars and an open kit take rock. For slow doom and stoner music use this page with the low end of rock, see the variants. For distorted chords over a programmed kick and sub, see electric-guitars.",
+ "why": "Distortion makes a guitar as steady and as broad as noise, and four of them leave no gap in time or pitch. So everything else must get its place by force: drums by very short, clicking hits, bass by its own lanes, voice by a tone at 2 to 4 kHz that the guitars give up. In dance music the bass owns the bottom together with the kick. Here kicks may follow each other every 60 to 80 ms. A long bass note under 80 Hz would join them into one rumble, so the kick keeps that floor alone and the bass begins at about 90 Hz.",
+ "steps": [
+  "Tempo first. A sixteenth lasts 15000 divided by the tempo: 94 ms at 160, 75 ms at 200, 63 ms at 240 beats a minute. The faster the feet, the shorter the drum and the higher its low cut. Write the figure down, it sets tails, releases and gates.",
+  "Edit. Kicks and guitar chugs start together within about 5 ms, noise between the chugs is cut with fades of 3 to 10 ms. Line up what was recorded twice: bass amplifier and bass DI (the clean pickup signal), two microphones on one cabinet.",
+  "Kick. Low cut 60 to 80 Hz, weight at 75 to 110 Hz without a lift under 75, a wide cut at 250 to 450 Hz, click at 4 or 8 kHz. Compress with an attack slower than 20 ms and a fairly fast release. If fast feet leave weak hits, lay samples under the drum or replace it (acoustic-kick). Listen: each hit of a run can be counted.",
+  "Snare. Low cut 110 to 170 Hz, body near 200, crack at 3 to 5 kHz, 3 to 6 dB of compression, a sample beside it that follows the player in about five steps. Overheads are cymbal microphones here: low cut 300 to 550 Hz, rooms 80 to 250 Hz. Overheads may move 2 to 3 ms earlier for a harder front.",
+  "Bass in lanes: clean lows about 95 to 285 Hz, amplifier 300 to 900 Hz, driven edge 950 Hz to 4.5 kHz. Hold the low lane very steady, 8:1, attack 5 ms, release 80 ms, 8 to 12 dB. Alone it sounds like three broken parts. Together with the kick it must read as one instrument.",
+  "Guitars: two takes hard left and right, or four with the inner pair at 60 to 80 % and 3 to 6 dB lower. Low cut 65 to 105 Hz by tuning, top closed from 8 to 12 kHz. Bring them up until they carry everything, then switch the bass off and on: without it they should turn thin.",
+  "Hold the thump of palm mutes (strings damped with the hand). It sits near 130 Hz and only on those notes, so use a moving cut there: Q about 2, attack near zero, release 60 to 100 ms, 3 to 6 dB.",
+  "Voice: low cut 120 to 160 Hz, compress in two stages up to 10 dB in all, find its spot between 2.5 and 4 kHz. Lift it there by 2 to 3 dB and take the same out of the guitar group. Two moderate moves clear as much as one large one with less damage. It ends 4 to 6 LU under the whole mix.",
+  "Space is short and dark: snare plate 0.5 to 0.85 s with 7 to 15 ms of pre-delay, low cut 200 Hz, and perhaps a room of 1.4 s very low. Voice: eighth or quarter echo, ducked while it sings. Rhythm guitars and bass dry.",
+  "Output: compressor 2:1, attack 10 to 30 ms, 2 to 3 dB. Bypass it at matched level. If kick, snare and bass sink and guitars and tails come up, use it only as a check. Then turn the monitor down: kick click, snare and the words should be the last to go."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in a full riff with voice",
+   "basis": "estimate",
+   "text": "Each part alone on a loudness meter over a full section, against the rhythm guitars. Added up, guitars lie about 4.5 and the voice 5.5 LU under the whole mix. The order is taught, the figures are ours.",
+   "unit": "LU against the rhythm guitars, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Rhythm guitars, all together",
+     "db": 0,
+     "note": "two or four takes"
+    },
+    {
+     "name": "Lead voice",
+     "db": -1,
+     "note": "4 to 6 LU under the whole mix"
+    },
+    {
+     "name": "Lead guitar in its solo",
+     "db": -1,
+     "note": "rhythm pair 1 to 2 dB down"
+    },
+    {
+     "name": "Snare",
+     "db": -5,
+     "note": "peaks as high as the kick or 1 dB over"
+    },
+    {
+     "name": "Kick",
+     "db": -7,
+     "note": "reads low on this meter"
+    },
+    {
+     "name": "Bass, all lanes",
+     "db": -7,
+     "note": "the edge 6 to 10 dB under the lows"
+    },
+    {
+     "name": "Overheads",
+     "db": -10,
+     "note": "low cut at 300 to 550 Hz"
+    },
+    {
+     "name": "Second or gang voices",
+     "db": -10,
+     "note": "stacks left and right"
+    },
+    {
+     "name": "Keys, choir, strings",
+     "db": -12,
+     "note": "more in symphonic styles"
+    },
+    {
+     "name": "Reverbs and echoes together",
+     "db": -13,
+     "note": "about 17 LU under the whole mix"
+    },
+    {
+     "name": "Rooms",
+     "db": -14,
+     "note": "more in slow parts"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above. The guitars are the walls of the room, all that hits stays in the middle. Nothing with body stands between 20 and 60 %, that zone is for toms, keys and cymbals.",
+   "items": [
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 5,
+     "depth": 8,
+     "note": "middle, doubles at 50 to 90 %"
+    },
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 10,
+     "note": "mono, dry"
+    },
+    {
+     "name": "Snare",
+     "pan": 0,
+     "width": 8,
+     "depth": 16,
+     "note": "short plate"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 22,
+     "note": "mono, width on the edge lane at most"
+    },
+    {
+     "name": "Rhythm 1",
+     "pan": -100,
+     "width": 5,
+     "depth": 26,
+     "note": "take one"
+    },
+    {
+     "name": "Rhythm 2",
+     "pan": 100,
+     "width": 5,
+     "depth": 26,
+     "note": "take two"
+    },
+    {
+     "name": "Rhythm 3",
+     "pan": -75,
+     "width": 5,
+     "depth": 38,
+     "note": "less drive, 4 dB lower"
+    },
+    {
+     "name": "Rhythm 4",
+     "pan": 75,
+     "width": 5,
+     "depth": 38,
+     "note": "less drive, 4 dB lower"
+    },
+    {
+     "name": "Lead guitar",
+     "pan": 0,
+     "width": 30,
+     "depth": 30,
+     "note": "echo at the sides"
+    },
+    {
+     "name": "Toms",
+     "pan": 0,
+     "width": 65,
+     "depth": 28,
+     "note": "spread from high to low"
+    },
+    {
+     "name": "Overheads",
+     "pan": 0,
+     "width": 90,
+     "depth": 48,
+     "note": "cymbals only"
+    },
+    {
+     "name": "Keys, choir",
+     "pan": 0,
+     "width": 80,
+     "depth": 72,
+     "note": "behind the guitars, low cut 250 Hz"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The rhythm guitar wall",
+   "basis": "estimate",
+   "text": "The group that defines the style. The moving cut near 130 Hz and the mirrored move at the voice are taught, the figures around them are ours. No compressor over the whole range: the drive has done that.",
+   "blocks": [
+    {
+     "name": "Each take",
+     "set": "gaps cut, tuning checked, panned",
+     "why": "two good takes beat four loose ones"
+    },
+    {
+     "name": "Drive",
+     "set": "a third less than feels right alone",
+     "why": "layers add up their distortion, attack returns"
+    },
+    {
+     "name": "Low cut",
+     "set": "65 to 105 Hz by tuning, 12 to 24 dB an octave",
+     "why": "under it there is only cabinet"
+    },
+    {
+     "name": "Moving cut",
+     "set": "131 Hz, Q 2, instant attack, release 80 ms, 3 to 6 dB",
+     "why": "palm mutes stay tight, open chords full"
+    },
+    {
+     "name": "Wide cut",
+     "set": "-2 dB at 300 to 500 Hz, Q 0.8",
+     "why": "box of four cabinets"
+    },
+    {
+     "name": "Dip for the voice",
+     "set": "-2 to -3 dB at 2.5 to 4 kHz, only while it sings",
+     "why": "words cut through"
+    },
+    {
+     "name": "High cut",
+     "set": "9 to 11 kHz, 12 dB an octave",
+     "why": "fizz off, cymbals keep the top"
+    },
+    {
+     "name": "Fader",
+     "set": "until it carries, then 1 dB back",
+     "why": "drums set the size"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "Kick at the floor, bass from about 90 Hz, guitars above. The lanes of the bass come from one worked mix. With low tunings the guitars reach under the bass lane: then raise their low cut before you cut the bass.",
+   "rows": [
+    {
+     "name": "Kick, weight",
+     "from": 50,
+     "to": 110,
+     "core": [
+      75,
+      100
+     ],
+     "note": "alone under 90 Hz"
+    },
+    {
+     "name": "Bass, clean lane",
+     "from": 95,
+     "to": 285,
+     "core": [
+      95,
+      200
+     ],
+     "note": "very steady"
+    },
+    {
+     "name": "Guitars, body",
+     "from": 85,
+     "to": 400,
+     "core": [
+      120,
+      250
+     ],
+     "note": "thump near 130 Hz held by a moving cut"
+    },
+    {
+     "name": "Snare, body",
+     "from": 160,
+     "to": 260,
+     "core": [
+      180,
+      220
+     ],
+     "note": "one narrow place"
+    },
+    {
+     "name": "Bass, amplifier lane",
+     "from": 305,
+     "to": 900,
+     "core": [
+      400,
+      800
+     ],
+     "note": "glue to the guitars"
+    },
+    {
+     "name": "Guitars, bite",
+     "from": 800,
+     "to": 5000,
+     "core": [
+      1200,
+      2500
+     ],
+     "note": "don't scoop this away"
+    },
+    {
+     "name": "Bass, edge lane",
+     "from": 950,
+     "to": 4500,
+     "core": [
+      1500,
+      3000
+     ],
+     "note": "picks heard behind the wall"
+    },
+    {
+     "name": "Voice",
+     "from": 1000,
+     "to": 6000,
+     "core": [
+      2500,
+      4000
+     ],
+     "note": "mirrored dip in the guitars"
+    },
+    {
+     "name": "Kick, click",
+     "from": 3500,
+     "to": 8500,
+     "note": "near 4 or near 8 kHz, not both"
+    },
+    {
+     "name": "Cymbals",
+     "from": 5000,
+     "to": 16000,
+     "core": [
+      7000,
+      12000
+     ],
+     "note": "low-cut up to 550 Hz"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Low cuts to begin with",
+   "basis": "several",
+   "text": "Two engineers' starting points, together with what changes them. They are far higher than in rock or jazz, where the overheads carry the kit.",
+   "head": [
+    "Part",
+    "Low cut",
+    "Higher when",
+    "Lower when"
+   ],
+   "rows": [
+    [
+     "Kick",
+     "60 to 80 Hz",
+     "feet run at 200 BPM and more",
+     "doom, half-time parts"
+    ],
+    [
+     "Bass",
+     "60 Hz, or 95 Hz on the clean lane",
+     "kick is long",
+     "kick is only click"
+    ],
+    [
+     "Rhythm guitars",
+     "65 to 105 Hz",
+     "standard tuning, busy bass",
+     "seven or eight strings"
+    ],
+    [
+     "Snare",
+     "110 to 170 Hz",
+     "blast beats",
+     "slow backbeat"
+    ],
+    [
+     "Rooms",
+     "80 to 250 Hz",
+     "fast songs",
+     "open breaks"
+    ],
+    [
+     "Overheads",
+     "up to 550 Hz",
+     "close tracks are samples",
+     "the kit is mostly natural"
+    ],
+    [
+     "Ride",
+     "400 Hz",
+     "its body rings",
+     "it leads the groove"
+    ],
+    [
+     "Voice",
+     "about 160 Hz",
+     "growls with much chest",
+     "clean singing, 90 to 120 Hz"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-6 to -4 LU",
+   "range": "-8 to -3 LU",
+   "below": "an instrumental with noise",
+   "above": "guitars sound like a backing track",
+   "moves": "clean choruses nearer to -4, black metal -8",
+   "basis": "published"
+  },
+  {
+   "name": "Rhythm guitars against the voice",
+   "sweet": "0 to +1 LU",
+   "range": "-3 to +4 LU",
+   "below": "rock with a loud singer",
+   "above": "words and snare go under",
+   "moves": "progressive and power metal lower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut of the kick",
+   "sweet": "60 to 80 Hz",
+   "range": "40 to 90 Hz",
+   "below": "fast runs melt together",
+   "above": "typewriter",
+   "moves": "tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Kick compressor",
+   "sweet": "attack 20 to 30 ms, release 50 to 80 ms, 6 to 10 dB",
+   "range": "10 to 40 ms, 30 to 120 ms",
+   "below": "click shaved off",
+   "above": "hits uneven",
+   "moves": "release shorter than the gap between two hits",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut of cymbal microphones",
+   "sweet": "300 to 550 Hz",
+   "range": "150 to 600 Hz",
+   "below": "kit smears, kick is there twice",
+   "above": "cymbals hang in the air without a kit",
+   "moves": "lower with a natural kit",
+   "basis": "several"
+  },
+  {
+   "name": "Clean lane of the bass, compression",
+   "sweet": "8:1, 5 ms, 80 ms, 8 to 12 dB",
+   "range": "4:1 to 10:1, 4 to 15 dB",
+   "below": "single low notes jump or vanish",
+   "above": "no fault while it stays under the wall",
+   "moves": "the amplifier lanes take less",
+   "basis": "several"
+  },
+  {
+   "name": "Dip in the guitars and lift of the voice, same spot",
+   "sweet": "2 to 3 dB each",
+   "range": "1 to 5 dB each",
+   "below": "voice still hidden",
+   "above": "guitars go dull, voice gets sharp",
+   "moves": "one spot between 2.5 and 4 kHz, 3.8 kHz in one worked mix",
+   "basis": "estimate"
+  },
+  {
+   "name": "Moving cut on palm mutes",
+   "sweet": "3 to 6 dB near 130 Hz",
+   "range": "2 to 9 dB, 90 to 200 Hz",
+   "below": "thump eats the kick",
+   "above": "chugs lose their weight",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Snare plate",
+   "sweet": "0.5 to 0.85 s, pre-delay 7 to 11 ms",
+   "range": "0.3 to 1.4 s, 0 to 20 ms",
+   "below": "sample glued on",
+   "above": "runs into the next hit",
+   "moves": "slow parts longer",
+   "basis": "several"
+  },
+  {
+   "name": "Bus compressor",
+   "sweet": "2:1, 10 ms, 3 to 4 dB on peaks, or none",
+   "range": "0 to 4 dB",
+   "below": "no fault",
+   "above": "kick, snare and bass go down, guitars and tails up",
+   "moves": "take it off for the export if in doubt",
+   "basis": "several"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter",
+   "sweet": "10 to 12 dB",
+   "range": "8 to 15 dB",
+   "below": "no hit left to stand out",
+   "above": "limiter bites on each snare",
+   "moves": "lower with samples and clipping",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, loud parts",
+   "sweet": "-8 to -6.5 LUFS",
+   "range": "-14 to -5 LUFS",
+   "below": "calm beside its neighbours, often sounds better",
+   "above": "kick and snare go first",
+   "moves": "slow and progressive styles nearer to -10",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "In the fastest run you can count the kicks, on small speakers too.",
+  "Mute the bass: the guitars lose their floor and turn thin. Mute the guitars: the bass sounds odd and clanky. Both are signs of a good split.",
+  "At low volume snare, kick click and voice stay, the wall turns into a hiss at the sides.",
+  "Palm mutes and open chords move the low meter by about the same amount, within 3 dB.",
+  "Left and right guitars read within 1 dB, and mono takes about 3 dB from them but not their tone.",
+  "After two songs at normal level the ears are not tired. If they are, look at cymbals and at 3 to 5 kHz first."
+ ],
+ "faults": [
+  {
+   "hear": "mud, chords without notes",
+   "cause": "guitars keep their lows, or bass is distorted down to the bottom",
+   "fix": "low cut up to 100 Hz, clean lane for the lows of the bass, drive only above 300 Hz"
+  },
+  {
+   "hear": "guitars huge alone, thin with the band",
+   "cause": "middle scooped out",
+   "fix": "bring 500 Hz to 2 kHz back by 3 to 5 dB. The scoop belongs to the bedroom"
+  },
+  {
+   "hear": "harsh on top and muddy below at once",
+   "cause": "too much drive on the bass",
+   "fix": "half the drive, low-pass its edge at 4 to 5 kHz"
+  },
+  {
+   "hear": "fast feet turn into a drone",
+   "cause": "kick tail longer than the gap, or bass under 80 Hz",
+   "fix": "shorter sample, higher low cut, bass lane from 95 Hz"
+  },
+  {
+   "hear": "fills sound like a machine gun",
+   "cause": "one sample for each hit",
+   "fix": "several samples per step, level from the player, more of the real drum"
+  },
+  {
+   "hear": "low chugs weak though loud on the meter",
+   "cause": "bass amplifier some ms behind the DI",
+   "fix": "line them up by the first wave, then test polarity (phase-and-polarity)"
+  },
+  {
+   "hear": "ears tired after one song",
+   "cause": "cymbals too loud, or fizz of four guitars at 5 to 10 kHz",
+   "fix": "overheads down 2 dB, guitar group closed at 9 kHz"
+  },
+  {
+   "hear": "snare and kick shrink when the limiter works",
+   "cause": "dense wall leaves no room for peaks",
+   "fix": "clip snare and kick 2 to 4 dB on their channels, guitars down 1 dB, or accept -8 LUFS"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Drum bus with a firm hand",
+   "change": "One compressor over kit and samples: 4:1, attack 20 to 30 ms, release 80 ms, 3 to 5 dB. Aim: kick and snare with a better front, and toms that no longer differ wildly from hit to hit. The same compressor once more on the output, gentler, gives a harder tone."
+  },
+  {
+   "name": "Speaker as a microphone for the floor",
+   "change": "A large cone in front of the kick holds the deepest region alone. The main kick microphone is then cut under 120 Hz and at 265 and 400 Hz. Wins with a real drum that should not sound like a sample."
+  },
+  {
+   "name": "Two bass compressors",
+   "change": "First fast with a high threshold for peaks, then slow on the group with a low threshold, 8:1 to 10:1, for the body (serial-compression)."
+  },
+  {
+   "name": "Doom, sludge, stoner",
+   "change": "Slow songs give the lows back: kick low cut 30 to 40 Hz, bass down to 40 Hz and nearly as loud as the guitars, rooms open, plates of 1.5 to 2 s, master at -11 to -9 LUFS."
+  },
+  {
+   "name": "Black metal",
+   "change": "Guitars wide and bright with a high low cut (120 Hz), voice far back at -8 LU with a long reverb, drums thin. The haze is meant. Keep the snare drier than the rest, or no pulse is left."
+  },
+  {
+   "name": "Symphonic and power metal",
+   "change": "Orchestra and choir take the sides behind the guitars. Close the guitars at 80 %, dip them 2 dB at 1 to 2 kHz, keys cut under 250 Hz. Voice at -4 LU with a plate of 1.5 s."
+  },
+  {
+   "name": "Low tunings and drops",
+   "change": "Guitars reach down to 55 Hz and play the role of the bass. The bass follows an octave apart or gives only a sine and an edge. A single long drum-machine note marks the first beat of a breakdown: 1 to 2 s, everything under 60 Hz free for it."
+  }
+ ],
+ "notes": [
+  "In award-nominated metal songs the voice stood 3.1 dB under all other parts together, and the guitars 2.4 dB over (A-weighted averages after software had separated them). No other style in that study had its voice under the band.",
+  "One worked song went out in two versions, at -6.5 LUFS with 7.5 dB between peak and loudness and at -16 LUFS with 12.5 dB. Its engineer thought the open one better once both played equally loud. An open version for streaming costs nothing.",
+  "Clearing the box: the kick usually gives up most (250 to 450 Hz), the guitars a little, the bass keeps some, since that is where it joins the guitars.",
+  "A sample can also feed only the snare reverb, fully wet. The tail is then free of hi-hat.",
+  "Mixes of rock and metal by many hands carry about 4 % of their energy under 80 Hz. If yours carries 10 %, the limiter will work on the kick alone.",
+  "Record or reamp with less drive than the player wants. The ear adds up the layers.",
+  "Screams are noise with little pitch. Cut 1 to 2 dB at 2 to 3 kHz if they hurt, and make them wide with doubles instead of loud.",
+  "Left for mastering: 0.5 to 1 dB of tone, 2 to 4 dB of limiting. Balance of kick, snare and guitars can't be repaired there.",
+  "For a program: compute the gap 15000 / tempo, set kick length to 60 to 80 % of it and compressor releases under it, then check kick, snare, guitars and voice in LUFS over the densest section."
+ ],
+ "refs": [
+  {
+   "name": "Lead-vocal level in recordings of popular music 1946 to 2020, Gerdes and Siedenburg, JASA Express Letters, April 2023",
+   "url": "https://www.geidai.ac.jp/~marui/course_enshu_2024/gerdes_siedenburg_202304.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Variation in multitrack mixes, Wilson and Fazenda, Journal of the AES 64 (7/8), 2016",
+   "url": "https://salford-repository.worktribe.com/OutputFile/1493955",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "electric-guitars",
+  "electric-bass",
+  "acoustic-kick",
+  "drum-group",
+  "overheads-and-rooms",
+  "parallel-distortion",
+  "rock",
+  "clipping"
+ ],
+ "terms": [
+  "metal mix",
+  "death metal",
+  "thrash",
+  "metalcore",
+  "djent",
+  "black metal",
+  "doom",
+  "double kick",
+  "blast beat",
+  "heavy metal"
+ ]
+}

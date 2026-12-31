@@ -1,0 +1,574 @@
+{
+ "slug": "level-automation",
+ "title": "Level automation",
+ "section": "balance",
+ "summary": "Drawn or recorded changes of level, filter, effect amount and width over the length of the piece. It turns a balanced loop into something that moves.",
+ "choose": "After balance, EQ and dynamics stand, for swells, builds, fades, transitions and for parts that must come forward for a moment. For uneven words and notes take level-rides. For how loud whole sections are against each other see levels-across-sections. If a section needs ten automated parts to become interesting, the arrangement lacks an idea.",
+ "why": "The ear stops noticing what stays the same. A part that comes up by 1 dB, opens by an octave of filter or moves a step closer is noticed again without being louder on average. And no fixed setting suits a whole song: the reverb that fills a break drowns the full section. Automation gives each moment its own setting. Its costs are hidden faults: filters change level, effects bring gain, and a fader under automation can no longer be moved by hand.",
+ "steps": [
+  "Keep the main faders free. Put a gain tool at the end of each chain, or on the group, and automate that. The fader then stays a balance control. For cuts and fades of single sounds draw them on the audio clip.",
+  "Write the large moves first, section by section: which part leads, what steps back, where it opens. Moves of 0.5 to 2 dB for balance, 3 to 10 dB for parts that enter or leave. Listen through whole transitions, not only to the bar where the move is.",
+  "Give long sounds a slow drift: level by 1 to 2 dB, filter by a third to one octave, pan by 10 to 20 %, over 4 to 16 bars. Two or three such drifts at a time are enough. They should be felt, not followed.",
+  "For a filter sweep, move the filter and then listen to the level. A high-pass takes energy out, a resonance puts it in at one spot. Correct with a gain curve on the same control, giving back about half of what was lost. A cutoff line drawn straight does not sound even: bend it until it does.",
+  "For builds let effects start one after the other: echo and reverb early, low cut later, compression or drive in the last quarter. Each has its own curve. One macro knob (one control that moves several) can lead them all.",
+  "For rolls that speed up, draw the level down as the hits get denser. The same peak at double speed is about 3 dB more energy. Take away 2 dB at each doubling and the roll still grows.",
+  "Set transitions by ear at their end. Everything that rose must be gone on the first beat: reset in the last 10 to 50 ms before it, or cut the clip at the bar line. Listen for clicks and for tails that hang over.",
+  "Move the space with the part: more reverb in the break, back to about 10 to 20 % when it returns to the front. Fade a fully wet copy in only near the end of a passage.",
+  "Record curves by hand where they should breathe. Take three passes, keep the best. Then tidy: remove surplus points, copy good curves to like places.",
+  "Listen to the whole piece at low volume without looking at the screen. Note each moment where you notice the automation and not the music, and halve that move."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "A roll that doubles its speed",
+   "basis": "worked",
+   "text": "Hits with equal peaks: average level rises by 3 dB each time the rate doubles. Turning the hits down by 2 dB at each doubling leaves a rise of 1 dB per step, so energy grows and the roll does not overtake the beat after it.",
+   "x": "beats",
+   "y": "dB, average level",
+   "lines": [
+    {
+     "name": "Equal peaks",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4.01,
+       3
+      ],
+      [
+       6,
+       3
+      ],
+      [
+       6.01,
+       6
+      ],
+      [
+       7,
+       6
+      ],
+      [
+       7.01,
+       9
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "text": "quarters, eighths, sixteenths, thirty-seconds"
+    },
+    {
+     "name": "Volume curve",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4.01,
+       -2
+      ],
+      [
+       6,
+       -2
+      ],
+      [
+       6.01,
+       -4
+      ],
+      [
+       7,
+       -4
+      ],
+      [
+       7.01,
+       -6
+      ],
+      [
+       8,
+       -6
+      ]
+     ],
+     "text": "-2 dB at each doubling"
+    },
+    {
+     "name": "Result",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4.01,
+       1
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       6.01,
+       2
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       7.01,
+       3
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "text": "+3 dB in all"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What a high-pass sweep takes away",
+   "basis": "worked",
+   "text": "Level lost when a 24 dB per octave low cut climbs through a full mix with the average spectrum of hit records: about 2 dB per octave. The lower line gives back half of it, so that it still thins but does not fall away. On a single part the loss depends on its lowest note.",
+   "x": "octaves the cutoff has risen above 100 Hz (4 = 1.6 kHz)",
+   "y": "dB",
+   "lines": [
+    {
+     "name": "Level lost",
+     "points": [
+      [
+       0,
+       -1.4
+      ],
+      [
+       1,
+       -3.3
+      ],
+      [
+       2,
+       -5.5
+      ],
+      [
+       3,
+       -8.0
+      ],
+      [
+       4,
+       -10.8
+      ]
+     ],
+     "text": "no correction"
+    },
+    {
+     "name": "With half given back",
+     "points": [
+      [
+       0,
+       -0.7
+      ],
+      [
+       1,
+       -1.7
+      ],
+      [
+       2,
+       -2.8
+      ],
+      [
+       3,
+       -4.0
+      ],
+      [
+       4,
+       -5.4
+      ]
+     ],
+     "text": "gain rises to +5.4 dB"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Eight bars before a drop",
+   "basis": "estimate",
+   "text": "One way to stagger a transition. Each move has its own start, and all return on the first beat of bar 9. Values are changes against the setting before.",
+   "x": "bar",
+   "y": "dB against the setting before",
+   "lines": [
+    {
+     "name": "Echo and reverb sends",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       8.9,
+       10
+      ],
+      [
+       9,
+       0
+      ]
+     ],
+     "text": "early"
+    },
+    {
+     "name": "Lows of the music group",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       7,
+       -6
+      ],
+      [
+       8.9,
+       -18
+      ],
+      [
+       9,
+       0
+      ]
+     ],
+     "text": "late"
+    },
+    {
+     "name": "Level of the music group",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       8.9,
+       -1.5
+      ],
+      [
+       9,
+       0
+      ]
+     ],
+     "text": "slightly down, so that the drop is up"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What to automate for which wish",
+   "basis": "estimate",
+   "text": "Level is the first choice, not the only one. Often another control does it with less side effect.",
+   "head": [
+    "Wish",
+    "Control",
+    "Amount"
+   ],
+   "rows": [
+    [
+     "Part comes forward",
+     "level, or a shelf from 8 kHz",
+     "+1 to +2 dB"
+    ],
+    [
+     "Part steps back",
+     "reverb send up, top down",
+     "+3 dB send, -2 dB shelf"
+    ],
+    [
+     "Part gets thinner but stays bright",
+     "high-pass up",
+     "100 to 400 Hz and back"
+    ],
+    [
+     "Part gets darker",
+     "low-pass down",
+     "from open to 1 to 3 kHz"
+    ],
+    [
+     "Part gets bigger with no new sound",
+     "width from narrow to full",
+     "20 to 100 %"
+    ],
+    [
+     "Soft phrase carries",
+     "bell near 1 kHz, that phrase only",
+     "+2 dB"
+    ],
+    [
+     "Acoustic part swells",
+     "level with a top shelf",
+     "+3 dB with +2 dB from 2 kHz"
+    ],
+    [
+     "Rhythm leaves, music stays",
+     "one low cut on the rhythm group",
+     "20 to 300 Hz in 4 to 8 bars"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Balance moves between moments",
+   "sweet": "0.5 to 2 dB",
+   "range": "0.3 to 4 dB",
+   "below": "nobody notices",
+   "above": "heard as a fader",
+   "moves": "larger for parts far back",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift in a chorus, lead or music group",
+   "sweet": "0.5 to 1.5 dB",
+   "range": "0 to 3 dB",
+   "below": "chorus does not open",
+   "above": "limiter in mastering takes it back",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip of the full music before a change",
+   "sweet": "0.5 to 1.5 dB over 2 to 8 bars",
+   "range": "0 to 3 dB",
+   "below": "no contrast",
+   "above": "the build sags",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Volume per doubling of a roll",
+   "sweet": "-2 dB",
+   "range": "-3 to 0 dB",
+   "below": "at -4 the roll shrinks",
+   "above": "at 0 the roll is stronger than the beat after it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain given back in a filter sweep",
+   "sweet": "about half of the loss",
+   "range": "0 to 100 %",
+   "below": "part disappears",
+   "above": "it gets loud and shrill at the end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb amount of a lead in the front",
+   "sweet": "10 to 20 %",
+   "range": "0 to 35 %",
+   "below": "dry, pasted on",
+   "above": "far away",
+   "moves": "in a break 40 to 80 %",
+   "basis": "estimate"
+  },
+  {
+   "name": "Return before the first beat",
+   "sweet": "10 to 50 ms",
+   "range": "0 to 200 ms",
+   "below": "click, or the first hit is still filtered",
+   "above": "a hole that sounds like a mistake",
+   "moves": "a wanted gap is longer: a beat to a bar",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drifts running at once",
+   "sweet": "2 to 3",
+   "range": "0 to 5",
+   "below": "static",
+   "above": "swimming, no hold",
+   "moves": "ambient and psychedelic styles more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter range when copied to another layer",
+   "sweet": "half of the first range, centre shifted by ear",
+   "range": "30 to 100 %",
+   "below": "movement not heard",
+   "above": "layer leaves the audible range",
+   "moves": "high-pass and band-pass layers need less",
+   "basis": "once"
+  },
+  {
+   "name": "Points on a drawn curve",
+   "sweet": "2 to 6 for a move",
+   "range": "2 to 30",
+   "below": "steps",
+   "above": "impossible to edit later",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Play the piece from the start at low volume: at each change of section your attention is handed on, never dropped.",
+  "The first beat after a transition is the strongest moment, on the meter as well as by ear.",
+  "With automation off the balance of the main section is still right.",
+  "All faders can be moved without a jump back.",
+  "Playing from any bar gives the same sound as playing from the start: no control is left in a wrong place.",
+  "No clicks at the points: solo the part and listen to each vertical line."
+ ],
+ "faults": [
+  {
+   "hear": "the fader jumps back when you move it",
+   "cause": "it carries automation",
+   "fix": "move the curve to a gain tool, or use a trim that shifts the whole curve"
+  },
+  {
+   "hear": "the drop is weak",
+   "cause": "the build was louder or as full in the lows",
+   "fix": "build down by 1 to 2 dB and thin below 200 Hz, a short gap before the drop"
+  },
+  {
+   "hear": "level leaps in the middle of a filter sweep",
+   "cause": "resonance passes a strong partial, or the cutoff scale is uneven",
+   "fix": "bounce it, look at the wave, draw a gain curve against the bulge, even if it looks odd"
+  },
+  {
+   "hear": "a layer disappears during a sweep",
+   "cause": "automation copied from another filter",
+   "fix": "scale it to about half and shift its centre"
+  },
+  {
+   "hear": "steps or zipper noise",
+   "cause": "points too far apart or a coarse controller",
+   "fix": "curves in place of steps, 5 to 20 ms of smoothing"
+  },
+  {
+   "hear": "a build drags the whole group down",
+   "cause": "rise and beat share one group",
+   "fix": "rises in their own group"
+  },
+  {
+   "hear": "a lead jumps out and vanishes as its filter moves",
+   "cause": "a band-pass is louder in some places",
+   "fix": "compressor after it, 2:1 to 3:1, blended at 50 to 70 %"
+  },
+  {
+   "hear": "first word or hit after a break is cut",
+   "cause": "the reset comes too late",
+   "fix": "reset 20 ms earlier, check against the wave"
+  },
+  {
+   "hear": "it sounds restless",
+   "cause": "everything moves",
+   "fix": "keep the anchor parts fixed, move one part per phrase"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Draw it",
+   "change": "Exact, repeatable, right for transitions on the bar line and for anything that must end on time."
+  },
+  {
+   "name": "Play it",
+   "change": "Ride faders and filters by hand over the whole song in a few recorded passes, then cut the best together. Wins for dub, ambient and organic music, where uneven fades are the charm."
+  },
+  {
+   "name": "Put it into the audio",
+   "change": "Fades, volume shapes and cut tails on the clip. Moves with the clip, leaves the fader free, removes a peak that would meet a kick."
+  },
+  {
+   "name": "Put it into the notes",
+   "change": "A velocity ramp over a roll, from soft to loud over sixteenths, for more push over thirty-seconds. A falling ramp at the end lands softly. One drag in place of fifty gains."
+  },
+  {
+   "name": "One knob for a transition",
+   "change": "On the kick and bass group a chain that is off by default: high-pass, a little reverb or echo, and the blend of the whole chain, all on one macro. Back to dry and it stops at once. Reverb on lows is normally wrong, for two bars in a build it works."
+  },
+  {
+   "name": "EQ or filter for thinning",
+   "change": "For a subtle loss of lows automate the low cut of a clean EQ: at rest it does next to nothing. A synth-type filter colours and resonates, so keep it for a drastic sweep."
+  },
+  {
+   "name": "Blend between two worlds",
+   "change": "Automate the mix of one processed layer against the dry one, for example from tuned and ringing to raw and percussive. One curve carries the whole change."
+  }
+ ],
+ "notes": [
+  "Real instruments change colour with loudness. An orchestra from very soft to very loud gains about 7 dB at 400 to 2000 Hz and more than 15 dB at 2 to 8 kHz. So a soft sample turned up sounds soft but loud. Open the top too, or use the louder layer.",
+  "To move a long lead without losing it, sweep a high-pass, not the usual low-pass: it thins and fills and stays present.",
+  "When one of two moving patterns drops out, open the other from narrow and off-centre to full width. It seems deeper with no new sound. Breaks have the room for it.",
+  "A wet copy of a lead on its own channel, faded in over the last 4 bars, keeps the part near and clear for most of its length and lets it dissolve at the change.",
+  "A too loud hit is better corrected in its velocity or clip than by a compressor for all hits.",
+  "In a break nearly emptied to one atmosphere the next beat seems louder at the same level. Contrast costs no headroom.",
+  "Uneven, galloping accents in a roll take speed away. They suit the way into a break. Even ramps push forward.",
+  "Linked clips change all repeats with one edit. Separate them before you vary one.",
+  "For a program: hold automation as points of time, value and curve, give each control its default, and check at every section start that all controls stand at the value planned for it."
+ ],
+ "refs": [
+  {
+   "name": "Concert hall design: new findings, Beranek, Proceedings of the Institute of Acoustics 36(3), 2014",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/ll_beranek_concert_hall_design_new_findings.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Spectral characteristics of popular commercial recordings 1950 to 2010, Pestana and others, AES 135th Convention, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Mix rescue, Sound On Sound, May 2012",
+   "url": "https://www.soundonsound.com/techniques/mix-rescue-mountaineering-club",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "level-rides",
+  "levels-across-sections",
+  "throws-and-tails",
+  "drawn-volume-shapes",
+  "risers-and-impacts",
+  "flat-mix",
+  "static-mix",
+  "stereo-width"
+ ],
+ "terms": [
+  "automation",
+  "volume automation",
+  "envelope",
+  "swell",
+  "fade",
+  "filter sweep",
+  "build-up",
+  "macro",
+  "touch",
+  "write mode",
+  "movement",
+  "transition"
+ ]
+}

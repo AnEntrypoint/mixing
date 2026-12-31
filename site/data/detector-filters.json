@@ -1,0 +1,450 @@
+{
+ "slug": "detector-filters",
+ "title": "Detector filters",
+ "section": "dynamics",
+ "summary": "A compressor listens to one signal and turns down another. Filter only what it listens to, and the kick or sub stays in the sound but no longer decides when everything else gets quieter.",
+ "choose": "When a group, a loop or a mix dips with each kick or sub hit and you do not want that. Or the reverse, when only the kick should make things move. Not needed on a part with little low end, on a single drum, or when the pump is the point. If the kick is also the loudest thing above 100 Hz, a low cut in the detector helps little: lower the kick, or compress the other parts as a group of their own.",
+ "why": "Low notes carry the most level but not the most loudness. A detector sees only level, so it follows the kick, and the hats, keys and voice go down with it. The inner path that feeds the detector is called the sidechain. A filter there changes what is measured, not what you hear. A 12 dB an octave high-pass at 100 Hz makes a 50 Hz sub look 12 dB quieter and a 60 Hz one 9 dB quieter, while a snare at 200 Hz counts nearly in full.",
+ "steps": [
+  "Find out what drives the compressor. Watch the needle: does it fall on each kick although the kick is not the problem? Listen to the detector alone if there is a button for it (often a headphone or \"listen\" sign).",
+  "Set the compressor as usual first: ratio, attack, release, and the reduction you want.",
+  "Switch the detector's high-pass on and raise it slowly from 20 Hz. The needle calms down. On a mix or a full group stop at about 100 Hz. On a drum group, where the kick should pass and the snare should steer, go to just below the snare's body: with a snare at about 300 Hz that is about 200 Hz.",
+  "The compressor now sees less, so lower the threshold by 1 to 3 dB until the reduction is the same as before. Skip this and you compare two amounts.",
+  "Listen to the kick and to the hats behind it. The kick should be fuller, the hats steady. If the low end now swells against the rest, the cut is too high: go down to 60 to 80 Hz.",
+  "Check with the difference monitor (only what is taken away). Without the filter you hear thumps, with it mainly snare, percussion and loud mid parts.",
+  "No filter in your compressor? Feed its external detector input from a copy of the sound with an EQ on it. The copy itself must stay silent: mix at zero or no output to the master. See routing-and-groups.",
+  "Compare filter on and off at equal loudness, then note the setting in your template."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "What the detector hears",
+   "basis": "once",
+   "text": "Three filters for the detector path only, never for the sound. The 100 and 200 Hz corners are taught, the slope is ours. The tilt is that of a known bus compressor: 10 dB for each tenfold frequency, the mirror image of pink noise, so that each range has an equal say.",
+   "curves": [
+    {
+     "name": "Mix or group",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 100,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Drum group, snare steers",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Tilt, 15 dB each way",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 30,
+       "db": -9.9,
+       "q": 0.45
+      },
+      {
+       "shape": "low-shelf",
+       "hz": 240,
+       "db": -8.5,
+       "q": 0.45
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 1670,
+       "db": 8.5,
+       "q": 0.45
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 13200,
+       "db": 9.9,
+       "q": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Gain over one bar of a loop with a sub hit",
+   "basis": "worked",
+   "text": "A made-up loop: sub hit at 0 ms, snare at 500 ms, hats all the way. 4:1, attack 10 ms, release 150 ms. Unfiltered, the sub pushes the whole loop down by 9 dB and holds it. With 100 Hz cut from the detector only the snare moves it. In this loop the sub has no click of its own; a kick with a strong click would still show.",
+   "lines": [
+    {
+     "name": "Detector hears all",
+     "points": [
+      [
+       0,
+       -1.2
+      ],
+      [
+       20,
+       -8.8
+      ],
+      [
+       50,
+       -9.3
+      ],
+      [
+       100,
+       -8.9
+      ],
+      [
+       150,
+       -8.2
+      ],
+      [
+       200,
+       -7.1
+      ],
+      [
+       250,
+       -5.9
+      ],
+      [
+       300,
+       -4.6
+      ],
+      [
+       400,
+       -2.4
+      ],
+      [
+       500,
+       -1.6
+      ],
+      [
+       520,
+       -4.0
+      ],
+      [
+       550,
+       -3.8
+      ],
+      [
+       600,
+       -2.9
+      ],
+      [
+       700,
+       -1.5
+      ],
+      [
+       800,
+       -0.8
+      ],
+      [
+       900,
+       -0.4
+      ],
+      [
+       999,
+       -0.2
+      ]
+     ],
+     "text": "the sub steers, hats sink with it"
+    },
+    {
+     "name": "Detector cut at 100 Hz",
+     "points": [
+      [
+       0,
+       -0.3
+      ],
+      [
+       20,
+       -0.8
+      ],
+      [
+       50,
+       -0.8
+      ],
+      [
+       100,
+       -0.6
+      ],
+      [
+       150,
+       -0.4
+      ],
+      [
+       200,
+       -0.3
+      ],
+      [
+       250,
+       -0.2
+      ],
+      [
+       300,
+       -0.1
+      ],
+      [
+       400,
+       -0.1
+      ],
+      [
+       500,
+       -0.5
+      ],
+      [
+       520,
+       -3.6
+      ],
+      [
+       550,
+       -3.4
+      ],
+      [
+       600,
+       -2.6
+      ],
+      [
+       700,
+       -1.3
+      ],
+      [
+       800,
+       -0.7
+      ],
+      [
+       900,
+       -0.4
+      ],
+      [
+       999,
+       -0.2
+      ]
+     ],
+     "text": "small, even movement on the snare"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A silent copy as the trigger",
+   "basis": "estimate",
+   "text": "For a compressor or ducker without its own filter. The path is taught, the figures are ours. Save it in your template under a clear name.",
+   "blocks": [
+    {
+     "name": "Kick channel",
+     "set": "as it is, to the mix",
+     "why": "what you hear"
+    },
+    {
+     "name": "Parallel copy",
+     "set": "same signal, never audible",
+     "why": "only a control signal"
+    },
+    {
+     "name": "EQ on the copy",
+     "set": "high-pass 150 to 300 Hz, so that mainly the click is left",
+     "why": "the duck follows the start and is over sooner"
+    },
+    {
+     "name": "Output of the copy",
+     "set": "mix at 0 %, taken off after the EQ",
+     "why": "nothing doubles in the mix"
+    },
+    {
+     "name": "Ducker on the bass or group",
+     "set": "external input: the copy, look-ahead 1 to 2 ms if needed",
+     "why": "makes up for the small shift a steep filter brings"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "High-pass, mix or full group",
+   "sweet": "about 100 Hz",
+   "range": "40 to 150 Hz",
+   "below": "the kick still pumps the rest",
+   "above": "lows get loud against everything else",
+   "moves": "higher when the kick has much 100 to 150 Hz",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass, drum group or breaks",
+   "sweet": "about 190 to 200 Hz",
+   "range": "80 to 300 Hz",
+   "below": "the kick is pressed, its punch goes",
+   "above": "the snare no longer steers either",
+   "moves": "just below the body of the snare",
+   "basis": "several"
+  },
+  {
+   "name": "Slope",
+   "sweet": "12 dB an octave",
+   "range": "6 to 24 dB an octave",
+   "below": "halves the effect",
+   "above": "jumpy near the corner",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Threshold after switching the filter on",
+   "sweet": "1 to 3 dB lower",
+   "range": "0 to 6 dB lower",
+   "below": "less reduction than planned",
+   "above": "more reduction than before, so the comparison is unfair",
+   "moves": "more when the sub carries most of the level",
+   "basis": "measured"
+  },
+  {
+   "name": "Tilt, from 20 Hz to 20 kHz",
+   "sweet": "-15 to +15 dB",
+   "range": "half of it: -7 to +7 dB",
+   "below": "kick and bass lead",
+   "above": "cymbals and sibilants begin to lead",
+   "moves": "the milder form suits bright mixes",
+   "basis": "published"
+  },
+  {
+   "name": "Tilt by hand, turning point",
+   "sweet": "600 Hz to 1 kHz",
+   "range": "400 Hz to 2 kHz",
+   "below": "the mids weigh too much",
+   "above": "the lows still lead",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Only the kick steers",
+   "sweet": "low-pass at 120 to 150 Hz, lift of 6 dB at 60 Hz",
+   "range": "low-pass at 80 to 250 Hz",
+   "below": "little triggers it",
+   "above": "snare and bass notes trigger it too",
+   "moves": "a steady kick is needed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shelf before and opposite shelf after, when there is no filter",
+   "sweet": "-12 dB before, +12 dB after, same corner",
+   "range": "6 to 15 dB",
+   "below": "small effect",
+   "above": "small mistakes in the match become an EQ",
+   "moves": "corner about 100 to 150 Hz",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute the kick: the rest of the group keeps nearly the same level and movement as with it.",
+  "The needle draws snare and loud chords, not each kick.",
+  "With the detector on \"listen\" you hear what you want to steer with. Switched back, the sound itself has lost no bass: an analyser shows the same lows.",
+  "Reduction is equal with filter on and off, and the filtered one moves less."
+ ],
+ "faults": [
+  {
+   "hear": "the bass got thin",
+   "cause": "the filter sits on the sound, not on the detector",
+   "fix": "find the sidechain EQ, take the other one off"
+  },
+  {
+   "hear": "nothing changed",
+   "cause": "an external input is connected, so the inner filter works on nothing, or it hears another signal",
+   "fix": "switch to internal, or filter the external signal"
+  },
+  {
+   "hear": "hardly any compression any more",
+   "cause": "threshold still where it was",
+   "fix": "lower it by 1 to 3 dB"
+  },
+  {
+   "hear": "the low end swells in loud parts",
+   "cause": "lows are no longer held at all",
+   "fix": "lower the corner, or a gentle low band compressor of its own (multiband-compression)"
+  },
+  {
+   "hear": "hats and voices now cause dips",
+   "cause": "cut or tilt too strong",
+   "fix": "lower corner, milder tilt, or a dip at 5 to 8 kHz in the detector"
+  },
+  {
+   "hear": "still pumping with a 100 Hz cut",
+   "cause": "the kick is the loudest thing above 100 Hz as well",
+   "fix": "corner up to 200 Hz, or keep the kick out of this group"
+  },
+  {
+   "hear": "the duck comes late or lasts too long",
+   "cause": "the detector follows the body of a heavy kick",
+   "fix": "high-pass the trigger, or shape it to a short click"
+  },
+  {
+   "hear": "tone changes with shelf before and after",
+   "cause": "the shelves do not mirror each other exactly",
+   "fix": "same type, corner and Q, opposite gain"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Let the kick breathe through the mix",
+   "change": "The other direction: take the top off the detector and lift the lows, so that only the kick counts. Clearer and more rhythmic than when the whole mix triggers. Variant: leave the middle almost alone and let this signal press only the sides. The width breathes, kick and bass stand still."
+  },
+  {
+   "name": "A transient shaper on the trigger",
+   "change": "Turns the kick into a short tick without moving it in time, which a steep high-pass may do. The cleanest key for ducking (kick-and-bass-ducking)."
+  },
+  {
+   "name": "EQ before the compressor",
+   "change": "Changes the sound and the trigger at once. Right when the rumble or ring should go anyway: on an overdriven kick a cleaned input needs far less reduction and stops pumping. See eq-before-or-after."
+  },
+  {
+   "name": "Lift instead of cut",
+   "change": "Raise in the detector what should be caught: 5 to 8 kHz for sibilants (de-essing), 2 to 4 kHz for a hard guitar."
+  },
+  {
+   "name": "Middle, side, linked",
+   "change": "Many detectors can listen to the middle only, the sides only, or left and right separately. For ducking keep them linked, so an off-centre trigger moves both sides alike. On a wide mix, partly unlinked channels let a loud guitar on one side duck only that side."
+  },
+  {
+   "name": "Shelf trick the other way",
+   "change": "Boost before and cut after, and the kick steers more, with no key routing."
+  }
+ ],
+ "notes": [
+  "Measured on our own test mix, a dance beat with a strong kick, 2:1: with a 100 Hz cut the threshold had to go 1 to 3 dB lower for the same reduction, and the front of the kick stood out 0.1 to 0.2 dB less than without. The movement of everything else did not get smaller there (about 1.5 dB with and without), because that kick was the loudest thing above 100 Hz too. The filter works when the pump comes from sub alone.",
+  "Peak detection suits triggers and drums, RMS (average) suits a mix. A slow average hides a part of the kick by itself.",
+  "In a multiband tool some let the low band drive the thresholds of the others. Then kick and bass move the whole mix, by choice.",
+  "A worked drum and bass example: whole kit through one bus compressor, slowest attack, 2 to 3 dB, detector cut at 190 Hz.",
+  "Some compressors have only one fixed switch, often between 60 and 150 Hz. Try it on each group, it costs nothing."
+ ],
+ "refs": [
+  {
+   "name": "API 2500 Bus Compressor Manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/4419505673620-API-2500-Bus-Compressor-Manual",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "group-compression",
+  "ducking",
+  "kick-and-bass-ducking",
+  "mix-bus-chain",
+  "pumping-and-breathing",
+  "drum-group",
+  "loops-and-breaks",
+  "eq-before-or-after"
+ ],
+ "terms": [
+  "sidechain filter",
+  "side-chain high-pass",
+  "sidechain EQ",
+  "key filter",
+  "external sidechain",
+  "detector high-pass",
+  "tilt",
+  "key input",
+  "trigger",
+  "sub hit pumping"
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "slug": "small-speaker-check",
+ "title": "Small speaker check",
+ "section": "listening",
+ "summary": "Play the mix in mono through something small, softly, for a minute. Whatever carries the track must still be there: the beat, the bass line, the voice, the hook.",
+ "choose": "Several times in every mix, first when the static balance stands, last before the export. Not as the main way to listen: a small speaker says nothing about bass level, and after some minutes you begin to starve the lows or to shout in the middle. For clubs and large systems it is the second check, not the first (mixes-for-club-and-stream).",
+ "why": "Phones, laptops, kitchen radios and single wireless boxes play little below 200 to 800 Hz, and most play one channel. Panning is gone, sub is gone, only 500 Hz to 4 kHz is left in full. The ear can still follow a bass line there, because it rebuilds the missing low note from its overtones. If the bass has none, it disappears. A small speaker also takes away the flattering parts of a mix, so wrong levels in the middle stand out.",
+ "steps": [
+  "Render or stream a minute with the fullest part and a minute with the emptiest, and play them on a phone lying on the table. Or use a filter on the listening path, behind the master, as follows.",
+  "Switch to mono (both sides added, 6 dB less for safety).",
+  "Set a high-pass at 200 Hz with 6 dB an octave. That is a laptop. Then 400 Hz, a tablet. Then 800 Hz, a phone. For a box in the kitchen take a band from 400 Hz to 6 kHz with 12 dB an octave on both sides.",
+  "Turn down until it is as loud as someone talking in the room.",
+  "Listen for one thing at a time: Where is the beat? Can you sing the bass line? Is every word clear? Is the hook louder than what accompanies it? Has anything vanished compared with stereo?",
+  "Write down what is missing. Take the filter off.",
+  "Fix it in the mix with everything on. Bass: add overtones between 100 and 800 Hz (harmonics-for-small-speakers). Kick: some knock between 1 and 4 kHz. A vanished lead: less stereo processing. Two parts that melt into one: another register, rhythm or level, since panning cannot help here.",
+  "Check again on the small speaker, then on the full speakers at matched level. The change should be small there.",
+  "Remove or bypass the filter before you export. Don't stay on it longer than 5 minutes."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Three imitations",
+   "basis": "once",
+   "text": "Put one of these on the listening path in mono. The three gentle cuts are taught for laptop, tablet and phone. Here the laptop and the phone, and the narrow box.",
+   "curves": [
+    {
+     "name": "Laptop",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 6
+      }
+     ]
+    },
+    {
+     "name": "Phone",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 800,
+       "slope": 6
+      }
+     ]
+    },
+    {
+     "name": "Small box",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 400,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 6000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "What the players play",
+   "basis": "estimate",
+   "text": "Usable range of ordinary devices. Published figures differ by an octave and more, as devices do.",
+   "rows": [
+    {
+     "name": "Phone",
+     "from": 400,
+     "to": 12000,
+     "core": [
+      800,
+      6000
+     ],
+     "note": "some give a little from 200 Hz up, some fall off above 9 kHz"
+    },
+    {
+     "name": "Laptop",
+     "from": 200,
+     "to": 15000,
+     "core": [
+      400,
+      8000
+     ],
+     "note": "thin, clear in the middle"
+    },
+    {
+     "name": "Tablet, small box",
+     "from": 150,
+     "to": 12000,
+     "core": [
+      300,
+      6000
+     ],
+     "note": "often one channel only"
+    },
+    {
+     "name": "Wireless box with bass",
+     "from": 70,
+     "to": 15000,
+     "core": [
+      100,
+      8000
+     ],
+     "note": "lifts 80 to 150 Hz by itself, limits when loud"
+    },
+    {
+     "name": "Television",
+     "from": 120,
+     "to": 14000,
+     "core": [
+      250,
+      8000
+     ],
+     "note": "speech boost is common"
+    },
+    {
+     "name": "5 to 6 inch speakers",
+     "from": 50,
+     "to": 20000,
+     "core": [
+      80,
+      18000
+     ],
+     "note": "the lowest octave is too soft"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "A 50 Hz bass note after a 400 Hz filter",
+   "basis": "worked",
+   "text": "Assumed overtones before the filter: 10, 16, 20 and 26 dB under the fundamental, octave by octave. After a high-pass of 12 dB an octave at 400 Hz the order is turned round. What people hear is the part from 200 to 800 Hz.",
+   "unit": "dB, fundamental before the filter = 0",
+   "rows": [
+    {
+     "name": "400 Hz",
+     "db": -23,
+     "note": "-20 before the filter"
+    },
+    {
+     "name": "800 Hz",
+     "db": -26.3,
+     "note": "-26 before"
+    },
+    {
+     "name": "200 Hz",
+     "db": -28.3,
+     "note": "-16 before"
+    },
+    {
+     "name": "100 Hz",
+     "db": -34.1,
+     "note": "-10 before"
+    },
+    {
+     "name": "50 Hz",
+     "db": -36.1,
+     "note": "0 before"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What must survive",
+   "basis": "estimate",
+   "text": "If a line fails, fix it in the mix, not on the filter.",
+   "head": [
+    "Part",
+    "What should be left",
+    "If it is gone"
+   ],
+   "rows": [
+    [
+     "Kick",
+     "a knock or click with its rhythm",
+     "1 to 3 dB more between 1.5 and 4 kHz, or a short layer"
+    ],
+    [
+     "Bass",
+     "the notes, to sing along",
+     "saturation, or a copy distorted above 150 Hz"
+    ],
+    [
+     "Snare",
+     "fully there, not louder than the voice",
+     "body near 200 Hz replaced by 1 to 3 kHz"
+    ],
+    [
+     "Voice",
+     "every word, clearly in front",
+     "level +1 dB, less masking at 1 to 4 kHz"
+    ],
+    [
+     "Hook",
+     "the loudest tune",
+     "less widening, one dry mono layer"
+    ],
+    [
+     "Pads",
+     "may shrink to a shimmer",
+     "nothing"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "High-pass for a laptop",
+   "sweet": "200 Hz, 6 dB an octave",
+   "range": "150 to 300 Hz",
+   "below": "bass still helps, no test",
+   "above": "turns into the phone test",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass for a phone",
+   "sweet": "800 Hz, 6 dB an octave",
+   "range": "400 to 800 Hz",
+   "below": "kinder than many phones",
+   "above": "only treble left, all mixes fail",
+   "moves": "one measured phone fell quickly below 600 Hz",
+   "basis": "several"
+  },
+  {
+   "name": "Band for a small box",
+   "sweet": "400 Hz to 6 kHz",
+   "range": "300 Hz to 9 kHz",
+   "below": "too full",
+   "above": "nothing to judge",
+   "moves": "slopes of 12 dB an octave or gentler",
+   "basis": "once"
+  },
+  {
+   "name": "Where the bass line must be readable",
+   "sweet": "from its range above 200 Hz",
+   "range": "from above 100 to above 400 Hz",
+   "below": "lost on laptop and phone",
+   "above": "growl or honk on large speakers",
+   "moves": "above 400 Hz for music heard mainly on phones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Listening level",
+   "sweet": "like talk in the room, 55 to 65 dB",
+   "range": "45 to 70 dB",
+   "below": "below the noise of the room",
+   "above": "the box distorts and compresses",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of one check",
+   "sweet": "1 to 3 minutes",
+   "range": "30 seconds to 5 minutes",
+   "below": "you miss sections",
+   "above": "ear adapts, you mix for the box",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loss of a part in mono",
+   "sweet": "0 to 1.5 dB",
+   "range": "0 to 3 dB",
+   "below": "none",
+   "above": "melody or harmony is gone in the kitchen",
+   "moves": "pads and rooms may lose more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction made after the check",
+   "sweet": "1 to 2 dB a move",
+   "range": "0.5 to 3 dB",
+   "below": "not heard",
+   "above": "full speakers now sound hard and thin",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Someone who has never heard the track can sing the bass line and the hook from the phone.",
+  "Kick, snare, bass movement and voice are all there at 400 Hz, and still hinted at with 800 Hz.",
+  "Switching from stereo to mono on the small path changes size, not order: the loudest part stays the loudest.",
+  "Back on full speakers the mix has not become nasal or thin."
+ ],
+ "faults": [
+  {
+   "hear": "no bass at all",
+   "cause": "pure sub with no overtones",
+   "fix": "saturate it lightly, or add a band-limited distorted copy, see harmonics-for-small-speakers"
+  },
+  {
+   "hear": "the lead has vanished",
+   "cause": "it lives on widening that cancels in mono",
+   "fix": "less widening, or a dry mono layer under it (mono-compatibility)"
+  },
+  {
+   "hear": "hats and hiss are all that is left",
+   "cause": "highs are high in level and the middle is empty",
+   "fix": "lower the hats 1 to 2 dB, give voice or lead more at 1 to 3 kHz"
+  },
+  {
+   "hear": "guitars and keys are one lump",
+   "cause": "they were parted by panning only",
+   "fix": "different octave, rhythm or level (making-room-with-eq)"
+  },
+  {
+   "hear": "the box buzzes or ducks at every kick",
+   "cause": "too much energy at 60 to 150 Hz for its limiter",
+   "fix": "shorter kick, 1 to 2 dB less there, compare with a finished track on the same box"
+  },
+  {
+   "hear": "fine on the phone, hard and hollow on speakers",
+   "cause": "mixed through the filter for too long",
+   "fix": "undo, use the filter only to look, not to work"
+  }
+ ],
+ "variants": [
+  {
+   "name": "A real phone",
+   "change": "Send yourself the file and lay the phone on the table, then hold it as people do. Slower, but includes its limiter and its two uneven speakers."
+  },
+  {
+   "name": "One small sealed speaker",
+   "change": "A closed box with one driver, in mono, beside the main pair. Its bass is weak but stops quickly, so it tells the truth about timing and about the middle. Wins for daily use because it is one button away."
+  },
+  {
+   "name": "Distortion as a magnifier",
+   "change": "If your speakers don't show the sub, put a strong distortion on the kick-and-bass group for a moment. Late notes, gaps and dips become plain. Take it off before you judge levels: it squeezes loud and soft together, so a sub that is too loud hides."
+  },
+  {
+   "name": "Sub an octave up",
+   "change": "Write the sub line and its level curve one octave higher, where you hear it, then drop it into place and check it against the kick (kick-and-bass-phase)."
+  },
+  {
+   "name": "From the next room",
+   "change": "Leave the door open and listen from the corridor. Only balance is left: voice, snare and bass should still be in order."
+  },
+  {
+   "name": "Opposite test",
+   "change": "A low-pass at 100 to 120 Hz: only what is felt outside a club. See translation."
+  }
+ ],
+ "notes": [
+  "A much-copied small sealed speaker from the seventies was measured with about 15 dB of variation between 85 Hz and 20 kHz, but with the shortest bass decay of those compared. Lesson for buying: quick and closed counts more than flat.",
+  "A ported box plays lower, but rings near its tuning, so it shows bass timing less clearly than a sealed one.",
+  "Most people don't sit in the middle. Moving 34 cm to the side makes the nearer speaker 1 ms early, which pulls the middle fully over to it. Only parts panned hard keep their place for everybody.",
+  "People meet new music on a phone. The hook has to work there even if the track is made for a big floor.",
+  "5 and 6 inch speakers don't show the lowest octave at its true level. For the tail of a kick look at an oscilloscope as well (meters-and-analysers).",
+  "In trap and similar styles a doubled low bass is common: the copy is distorted until it has content around 100 Hz and more, cut above about 6.5 kHz so that it doesn't hiss, and blended under the clean one. See parallel-distortion.",
+  "It is a myth that a mix must sound good on a phone in every way. It must be complete there. Weight belongs to larger speakers."
+ ],
+ "refs": [
+  {
+   "name": "The Yamaha NS10M: twenty years a reference monitor. Why?, Newell, Holland and Newell, Institute of Acoustics",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/pr_newell_kr_holland_jp_newell_the_yamaha_ns10m_twenty_years_a_reference_monitor._why.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Localization uncertainty in time-amplitude stereophonic reproduction, De Sena and others, 2020",
+   "url": "https://arxiv.org/pdf/1907.11425",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "harmonics-for-small-speakers",
+  "mono-compatibility",
+  "translation",
+  "sub-level",
+  "headphone-mixing",
+  "parallel-distortion",
+  "mixes-for-club-and-stream",
+  "vocal-level"
+ ],
+ "terms": [
+  "phone check",
+  "mono speaker",
+  "grot box",
+  "laptop speakers",
+  "Bluetooth box",
+  "band-pass monitoring",
+  "missing fundamental",
+  "mix cube"
+ ]
+}

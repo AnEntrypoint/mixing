@@ -1,0 +1,559 @@
+{
+ "slug": "jazz",
+ "title": "Jazz",
+ "section": "styles",
+ "summary": "A complete mix plan for small jazz groups and singers with a trio: the drum overheads or a main pair set the picture, everybody stands on one small stage in one room, and solos come forward by the fader.",
+ "choose": "For acoustic jazz from duo to big band, swing, bebop, ballads, Latin jazz, and for singers with a jazz group. Fusion, jazz-funk and electric groups lie between this page and rock: see the variants. For beats made from jazz samples take lo-fi or hip-hop-and-trap. If the band was recorded with one good pair, you may have nothing to do but set the level.",
+ "why": "The players have balanced themselves while they played, by listening. A mix that keeps this balance sounds like a band, one that builds each instrument new from close tracks sounds like a collection. Jazz lives on touch: ghost notes, brushes, the difference between a soft and a hard note. Compression takes exactly that. In a study of ten styles jazz lay between pop, which has the least spread of loud and quiet, and orchestras, which have the most. And its spectrum is the darkest of all: the ride cymbal shimmers, it does not lead.",
+ "steps": [
+  "Listen through once with all faders level and note who leads when: theme, solos in order, trading of fours, last theme. Choose the anchor, the tracks that hold the picture: the pair in front of the band, or else the overheads of the kit.",
+  "Open the anchor alone. Bring overheads in to about 50 % width: a kit as wide as the speakers next to a piano as wide as the speakers is not a band. Low cut 30 to 40 Hz at most, no compressor.",
+  "Fit the close tracks of the kit behind it. Kick and snare each from silence until the drum gets a clear edge, then back 1 dB. Flip the polarity of each once and keep the fuller side. No gates: spill is part of the kit here.",
+  "Double bass: line up microphone and pickup first, then use as little pickup as possible, 6 to 10 dB under. Low cut 35 to 40 Hz, 2 to 3 dB out at 150 to 250 Hz if notes boom, +1 to 2 dB near 1 kHz for the finger. 2 to 3 dB of slow compression, 2:1 to 3:1. Every note of the walking line should be there at low volume.",
+  "Piano: check it in mono, shift one microphone up to 2 ms against the other until the low middle is full (1.4 ms did it in one mix). Set the width at half to three quarters. Low cut 40 to 60 Hz with a bass. No boost at 2 to 5 kHz: that is where a bright solo starts to hurt.",
+  "Horns and guitar: low cut under their lowest note, 2 to 3 dB out near 300 Hz if a saxophone is boxy, a moving cut on hard notes at 2 to 5 kHz. Level by hand before any compressor (brass-and-woodwind).",
+  "Seat them. Bass near the middle, a horn a little left, guitar a little right, piano opposite to whoever plays chords with it. Everybody inside 60 %. Pan a close track where the anchor shows the instrument.",
+  "One room for everybody, a small club or a dark studio: sent lightly from all, less from the bass, nothing from the kick. Cut its lows below 200 Hz step by step and take 2 dB out near 4.8 kHz, so that cymbals don't light it up. Raise it until you hear a place, then back 5 dB.",
+  "Solos: raise the soloist by 1 to 2 dB from the first note, and take the other chord instrument down by 1 dB. Back on the last note. Draw it, don't compress it. The bass solo needs more, 3 to 4 dB, and quieter drums.",
+  "Output: nothing, or 2:1 that moves 2 to 3 dB only in the loudest passages, or 1.1:1 with a very low threshold. Compare at matched level: if the ride comes up or solos lie flatter, take it off."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance during a saxophone solo",
+   "basis": "estimate",
+   "text": "Quintet, each part alone on a loudness meter over a chorus, against the soloist. Added up, the soloist lies about 3.4 LU under the whole mix. The order is common practice, the figures are ours.",
+   "unit": "LU against the soloist, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Soloist",
+     "db": 0,
+     "note": "1 to 2 dB over the level of the theme"
+    },
+    {
+     "name": "Singer, when there is one",
+     "db": 0,
+     "note": "1.5 to 3 LU under the whole mix, others 1 to 2 lower"
+    },
+    {
+     "name": "Second horn, in the theme",
+     "db": -1,
+     "note": "silent in the solo"
+    },
+    {
+     "name": "Overheads or drum pair",
+     "db": -4,
+     "note": "ride and snare come from here"
+    },
+    {
+     "name": "Double bass",
+     "db": -5,
+     "note": "reads low on this meter"
+    },
+    {
+     "name": "Piano, comping",
+     "db": -7,
+     "note": "0 in its own solo"
+    },
+    {
+     "name": "Guitar, comping",
+     "db": -11,
+     "note": "one chord instrument at a time leads"
+    },
+    {
+     "name": "Common room",
+     "db": -11,
+     "note": "about 14 LU under the whole mix"
+    },
+    {
+     "name": "Snare, close",
+     "db": -13,
+     "note": "only for the edge"
+    },
+    {
+     "name": "Kick, close",
+     "db": -13,
+     "note": "peaks 1 to 4 dB under the snare"
+    },
+    {
+     "name": "Room microphones",
+     "db": -14,
+     "note": "if the room was good"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "A small stage",
+   "basis": "estimate",
+   "text": "From above, seen from a table in front. Drums at half width, nobody at the edge, everyone within a few steps. In a trio without horn open the piano: low strings 75 % left, high strings 35 % right, bass 20 % right against them.",
+   "items": [
+    {
+     "name": "Soloist",
+     "pan": -12,
+     "width": 6,
+     "depth": 8,
+     "note": "a step forward while soloing"
+    },
+    {
+     "name": "Double bass",
+     "pan": 8,
+     "width": 8,
+     "depth": 20,
+     "note": "near the middle, 20 % right in a trio"
+    },
+    {
+     "name": "Piano",
+     "pan": -42,
+     "width": 40,
+     "depth": 30,
+     "note": "low strings outside, narrower than recorded"
+    },
+    {
+     "name": "Guitar",
+     "pan": 42,
+     "width": 10,
+     "depth": 32,
+     "note": "amplifier, dark"
+    },
+    {
+     "name": "Second horn",
+     "pan": 18,
+     "width": 6,
+     "depth": 16,
+     "note": "beside the first"
+    },
+    {
+     "name": "Drums",
+     "pan": 5,
+     "width": 50,
+     "depth": 52,
+     "note": "overheads at 50 % each side"
+    },
+    {
+     "name": "Kick and snare, close",
+     "pan": 0,
+     "width": 8,
+     "depth": 46,
+     "note": "inside the picture of the overheads"
+    },
+    {
+     "name": "Room",
+     "pan": 0,
+     "width": 90,
+     "depth": 88,
+     "note": "one for all"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The one room",
+   "basis": "estimate",
+   "text": "The return that ties the group. One room for all, the low cut and the cut near 4.8 kHz are taught, from a trio with a decay of 3 s in a sampled empty club. Shorter ones work for fast tunes.",
+   "blocks": [
+    {
+     "name": "Sends",
+     "set": "soloist 0, piano 0, guitar -2, overheads -8, bass -10 dB, kick none",
+     "why": "far things need less, they bring room already"
+    },
+    {
+     "name": "Pre-delay",
+     "set": "20 to 40 ms",
+     "why": "players stay in front of the wall"
+    },
+    {
+     "name": "Reverb",
+     "set": "sampled small club or studio, 3 s for ballads, 0.8 to 1.5 s for fast tunes",
+     "why": "one address for everybody"
+    },
+    {
+     "name": "Low cut",
+     "set": "12 dB an octave from 200 Hz, or a slope that begins there",
+     "why": "bass line stays dry"
+    },
+    {
+     "name": "Bell",
+     "set": "-2 dB at 4.8 kHz, Q 1",
+     "why": "cymbals don't splash"
+    },
+    {
+     "name": "High cut",
+     "set": "8 kHz, 6 dB an octave",
+     "why": "dark walls"
+    },
+    {
+     "name": "Return",
+     "set": "until you hear a place, then 5 dB back, about 14 LU under the mix",
+     "why": "felt when muted"
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "Two ways to touch the whole mix",
+   "basis": "worked",
+   "text": "With peaks at -10 dB both take about 2.5 to 3 dB from the loudest moment. The first leaves everything under -18 dB alone. The second leans on the whole range evenly, so nothing seems to happen at any moment: touch and dynamics keep their shape.",
+   "from": -50,
+   "lines": [
+    {
+     "name": "2:1, only the loudest passages",
+     "kind": "down",
+     "threshold": -15,
+     "ratio": 2,
+     "knee": 6
+    },
+    {
+     "name": "1.1:1, very low threshold",
+     "kind": "down",
+     "threshold": -40,
+     "ratio": 1.1,
+     "knee": 6
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "Ranges as played, not as cut. Hardly anything is carved here. The table tells you where to look when two parts cloud each other.",
+   "rows": [
+    {
+     "name": "Double bass, note",
+     "from": 41,
+     "to": 250,
+     "core": [
+      55,
+      150
+     ],
+     "note": "one boomy note is normal: lower that one"
+    },
+    {
+     "name": "Kick",
+     "from": 55,
+     "to": 120,
+     "core": [
+      60,
+      100
+     ],
+     "note": "soft, open, tuned"
+    },
+    {
+     "name": "Piano, left hand",
+     "from": 60,
+     "to": 400,
+     "core": [
+      100,
+      300
+     ],
+     "note": "ask for less of it when bass walks"
+    },
+    {
+     "name": "Saxophone, tenor",
+     "from": 104,
+     "to": 2500,
+     "core": [
+      300,
+      1200
+     ],
+     "note": "body near 700 Hz"
+    },
+    {
+     "name": "Guitar, dark tone",
+     "from": 110,
+     "to": 3000,
+     "core": [
+      200,
+      900
+     ],
+     "note": "leave out what is above"
+    },
+    {
+     "name": "Bass, finger and wood",
+     "from": 700,
+     "to": 3000,
+     "core": [
+      800,
+      1500
+     ],
+     "note": "makes the line readable"
+    },
+    {
+     "name": "Singer, words",
+     "from": 1000,
+     "to": 5000,
+     "core": [
+      1500,
+      4000
+     ],
+     "note": "piano plays around it"
+    },
+    {
+     "name": "Trumpet, edge",
+     "from": 1500,
+     "to": 9000,
+     "core": [
+      2000,
+      5000
+     ],
+     "note": "moving cut on hard notes"
+    },
+    {
+     "name": "Snare, brushes",
+     "from": 1500,
+     "to": 9000,
+     "core": [
+      2500,
+      6000
+     ],
+     "note": "no gate"
+    },
+    {
+     "name": "Ride, hat",
+     "from": 3000,
+     "to": 15000,
+     "core": [
+      5000,
+      10000
+     ],
+     "note": "the pulse, never the loudest"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Width of the overheads",
+   "sweet": "50 % to each side, about 9 and 3 o'clock on the knobs",
+   "range": "30 to 80 %",
+   "below": "kit in one spot",
+   "above": "drums as wide as the stage",
+   "moves": "full width only in a duo or on a drum record",
+   "basis": "several"
+  },
+  {
+   "name": "Bus compression",
+   "sweet": "none, 1.1:1 with a very low threshold, or 2:1 touching only the loudest passages, 2 to 3 dB",
+   "range": "0 to 3 dB",
+   "below": "no fault",
+   "above": "cymbals and spill rise, solos go flat",
+   "moves": "fusion up to rock values",
+   "basis": "several"
+  },
+  {
+   "name": "Compression on single instruments",
+   "sweet": "1.7:1 to 3:1, 1 to 3 dB",
+   "range": "none to 4 dB",
+   "below": "fine",
+   "above": "every note has the same weight",
+   "moves": "beside the dry sound on piano and drums, so that touch stays",
+   "basis": "several"
+  },
+  {
+   "name": "Lift of a soloist",
+   "sweet": "1 to 2 dB on the fader",
+   "range": "0 to 4 dB",
+   "below": "melody lies in the band",
+   "above": "band leaves the stage",
+   "moves": "bass solo 3 to 4 dB",
+   "basis": "several"
+  },
+  {
+   "name": "Singer against the whole mix",
+   "sweet": "-3 to -1.5 LU",
+   "range": "-5 to -1 LU",
+   "below": "words behind the piano",
+   "above": "trio becomes a backing track",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Close kick and snare under the overheads",
+   "sweet": "8 to 10 LU",
+   "range": "6 LU to none",
+   "below": "kit falls apart into drums",
+   "above": "soft in a dense band, fine otherwise",
+   "moves": "more with a big band or bad overheads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pickup of the double bass under its microphone",
+   "sweet": "6 to 10 dB",
+   "range": "0 dB to none",
+   "below": "rubbery tone",
+   "above": "bass vanishes in loud passages",
+   "moves": "more on a loud live stage",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the common room",
+   "sweet": "0.8 to 1.5 s, ballads up to 3 s when very low in the mix",
+   "range": "0.4 to 3 s",
+   "below": "dry studio of the seventies, also a style",
+   "above": "fast lines blur",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the return",
+   "sweet": "from 200 Hz",
+   "range": "120 to 300 Hz",
+   "below": "bass line gets a cloud",
+   "above": "a hiss of a room",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "All reverbs under the whole mix",
+   "sweet": "about 14 LU",
+   "range": "10 to 20 LU",
+   "below": "concert hall",
+   "above": "players in separate booths",
+   "moves": "less if room microphones are used",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter",
+   "sweet": "14 to 18 dB",
+   "range": "12 to 22 dB",
+   "below": "drum accents are gone",
+   "above": "single rim shots stick out",
+   "moves": "lower for organ groups",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master",
+   "sweet": "-16 to -13 LUFS",
+   "range": "-20 to -10 LUFS",
+   "below": "quiet, no fault",
+   "above": "kit is pressed, bass blurs",
+   "moves": "electric groups -12 to -10",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can name the players and point at them, and the kit is no wider than its place on the stage.",
+  "Each note of the walking bass can be sung along at low volume.",
+  "Mute the close drum tracks: the kit loses some edge and stays complete.",
+  "Switch the output compressor off at matched level: ride and hiss stay where they are.",
+  "When the solo begins your eye goes to the soloist, and you did not hear a fader.",
+  "The softest chorus and the loudest differ by 6 LU or more."
+ ],
+ "faults": [
+  {
+   "hear": "piano or saxophone sounds stuck on",
+   "cause": "a bright reverb of its own",
+   "fix": "one common room for all, own reverb off"
+  },
+  {
+   "hear": "cymbals wash over everything",
+   "cause": "bus or drum compression, or a room that gets much treble",
+   "fix": "compress less than 3 dB, dip the return near 4.8 kHz, overheads down 1 dB"
+  },
+  {
+   "hear": "drums in front, band behind",
+   "cause": "full stereo width and close tracks loud",
+   "fix": "width to 50 %, kick and snare down 3 dB"
+  },
+  {
+   "hear": "bass is a rumble without notes",
+   "cause": "boom at 100 to 200 Hz, or a room on it",
+   "fix": "lower the loud notes by hand, dip 2 to 3 dB, no send, a little at 1 kHz"
+  },
+  {
+   "hear": "bass thin and plucky",
+   "cause": "too much pickup, or pickup and microphone out of step",
+   "fix": "align, flip, pickup 8 dB down"
+  },
+  {
+   "hear": "piano hollow in mono",
+   "cause": "two microphones at unequal distance",
+   "fix": "shift one by up to 2 ms, or use one"
+  },
+  {
+   "hear": "solo loud but no nearer",
+   "cause": "it was compressed instead of raised",
+   "fix": "compressor off, fader +1.5 dB, others -1 dB"
+  },
+  {
+   "hear": "sounds like pop with a saxophone",
+   "cause": "kick click, gated snare, bright top",
+   "fix": "kick without boost at 4 kHz, gates off, shelf of the master curve down 1 to 2 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Trio",
+   "change": "Piano opens up: low microphone 75 % left, high one 35 % right, bass 20 % right against the low strings. Parallel compression at 1.7:1 on the piano, so that touch survives. A dark club room of about 3 s, very low."
+  },
+  {
+   "name": "Singer with trio",
+   "change": "Voice in the middle, close, 2:1 to 3:1 with 2 to 4 dB behind careful rides, plate of 1.2 to 1.8 s. Piano 1 to 2 dB down while there are words, answers up again. Brushes: snare close track up a little, no low-pass."
+  },
+  {
+   "name": "Big band",
+   "change": "A pair or three microphones in front as picture, spots 6 to 12 dB under. Saxophones in front, trombones, then trumpets at the back. The bandleader's balance is the mix. Rides only for soloists and the bass."
+  },
+  {
+   "name": "Organ trio",
+   "change": "The organ's pedal or left hand is the bass. Put it in the middle below 150 Hz and let the rotating speaker spread above. Drums drier, everything warmer and louder, -13 to -11 LUFS."
+  },
+  {
+   "name": "Latin jazz",
+   "change": "Congas, timbales and cowbell need places of their own: congas 40 % right, timbales 40 % left. Bass and conga share 80 to 200 Hz, so keep the bass short. Cowbell -3 dB at 1 to 3 kHz."
+  },
+  {
+   "name": "Fusion and jazz-funk",
+   "change": "Close tracks lead the kit, bass is electric with 4 to 6 dB of compression, keys wide, bus 2 dB. Kick and bass from rock, solos as here."
+  },
+  {
+   "name": "Straight from two microphones",
+   "change": "Level, a low cut at 25 Hz, half a dB of tone. If the players were well placed, all other work makes it worse."
+  }
+ ],
+ "notes": [
+  "Finished acoustic jazz lies near -14 dB on an average meter by a mastering engineer's rough guide. Streaming services play it at that level anyway, so squeezing buys nothing.",
+  "A mix for jazz is clearly darker than one for pop: its spectrum falls fastest of all styles in one study, and the difference in the top reaches more than 10 dB against electronic music. Judge treble only against jazz.",
+  "Studios of the classic years rang for about 0.4 to 1.2 s. Stay near that for tunes at medium and high tempo.",
+  "Count-ins, breath, chair and key noise between tunes may stay. Take out hum and what repeats.",
+  "Edits between takes are normal. Cut on the ride cymbal's beat and keep its ring through a crossfade of 20 to 60 ms.",
+  "Trust the overheads for time: if a close snare is moved, move it towards them.",
+  "If the band played in one room, muting a player who rests also takes away room. Lower the track by 3 to 6 dB instead of cutting it.",
+  "Left for mastering: spacing and level between the tunes, 0.5 dB of tone, a limiter for single peaks of 1 to 2 dB.",
+  "For a program: take the anchor pair as reference, fit each close track under it by loudness, mark solo passages by who is densest in the middle range, and add 1.5 dB there with edges of 200 to 500 ms."
+ ],
+ "refs": [
+  {
+   "name": "Dynamic range across music genres, Kirchberger and Russo, Trends in Hearing, 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753356",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Spectral characteristics of popular commercial recordings 1950 to 2010, AES 135th Convention, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "overheads-and-rooms",
+  "piano-and-keys",
+  "brass-and-woodwind",
+  "electric-bass",
+  "front-to-back",
+  "panning",
+  "level-automation",
+  "acoustic-and-folk"
+ ],
+ "terms": [
+  "jazz mix",
+  "jazz trio",
+  "swing",
+  "bebop",
+  "big band",
+  "jazz vocal",
+  "walking bass",
+  "brushes",
+  "fusion",
+  "Latin jazz"
+ ]
+}

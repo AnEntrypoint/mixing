@@ -1,0 +1,605 @@
+{
+ "slug": "tuning-the-low-end",
+ "title": "Tuning the low end",
+ "section": "lowend",
+ "summary": "Which note the bass sits on decides how much sub a piece can have, and the pitch of a kick's tail decides whether it blends with the bass or beats against it. What to tune, how exactly, and when it does not matter.",
+ "choose": "When kick and bass sound at the same time and the kick has a tail you can hum: 808s, trance and techno kicks, deep house, resonant floor toms. Also when you choose the key of a new track. Skip it for short clicky kicks and for most recorded kits, where the pitch is vague and tone counts more. If kick and bass never overlap, tune by taste only. Pitch correction of played bass and voices is on timing-and-tuning.",
+ "why": "Two low tones that are close but not equal swell and shrink against each other, as often per second as their distance in Hz. At 49 Hz a semitone is 3 Hz: after 170 ms the two have gone from full support to full cancelling. Equal pitch keeps the relation still, so one correction of phase holds for the whole overlap. The other half of the matter is weight: systems and ears have a good region at about 40 to 60 Hz. A root there feels deep and is heard. A root at 33 Hz disappears on most systems, one at 75 Hz is a normal bass.",
+ "steps": [
+  "Find the root of the track and its frequency in the table below. Octave names differ between programs, so trust the Hz on the analyser, not the name.",
+  "Place the bass. Its lowest strong peak should lie between about 40 and 55 Hz for a sub, 55 to 100 Hz for a line above a deep kick. If the root falls outside (C, C sharp, D), choose: the octave above, another key, or leave the root to the kick and let the bass play the fifth.",
+  "Find the pitch of the kick. Only the tail has one: the start is a fall through many pitches. Loop the last third of the kick, or transpose the kick up by two octaves for a moment and compare it with a key of a piano. On a scope measure the length of one wave in the tail: 1000 divided by the ms gives Hz.",
+  "Decide on root or fifth. Tune the tail to the root of the bass, or to the fifth above or fourth below it, whichever has more weight on your sample. Listen to both with the bass playing, not alone.",
+  "Tune the body, not the click. With a synthesized kick set the end pitch and keep the pitch flat from about a quarter of its length. With a sample split click and body and transpose only the body. A whole kick can take 2 to 3 semitones before its front sounds wrong. After that take another sample.",
+  "Fine-tune with kick and bass looped, in steps of 5 to 10 cents (hundredths of a semitone), and stop where the overlap is steadiest and fullest. The scope over both shows it: the wave after the kick looks the same from beat to beat.",
+  "Check the other notes of the bass. Where the line leaves the root while the kick rings, shorten the kick or duck the sub. Don't retune the kick for each chord unless it is long.",
+  "Then line up the phase (kick-and-bass-phase), since a new pitch moves the wave.",
+  "Redo EQ points that sit on partials. A dip at 147 Hz made for G1 belongs at 165 Hz for A1."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Roots and what they give",
+   "basis": "worked",
+   "text": "Frequencies with A4 at 440 Hz and C1 at 32.7 Hz. The second and third partial are where small dips and lifts go. The last column is our judgement.",
+   "head": [
+    "Root",
+    "Hz",
+    "2nd",
+    "3rd partial",
+    "What to expect"
+   ],
+   "rows": [
+    [
+     "C1",
+     "32.7",
+     "65",
+     "98",
+     "below many systems. Use C2 or let 65 Hz carry it"
+    ],
+    [
+     "D1",
+     "36.7",
+     "73",
+     "110",
+     "deep, weak on small rigs"
+    ],
+    [
+     "D sharp 1",
+     "38.9",
+     "78",
+     "117",
+     "deep, still felt on good systems"
+    ],
+    [
+     "E1",
+     "41.2",
+     "82",
+     "124",
+     "lowest string of a bass guitar, strong in clubs"
+    ],
+    [
+     "F1",
+     "43.7",
+     "87",
+     "131",
+     "strong"
+    ],
+    [
+     "F sharp 1",
+     "46.2",
+     "92",
+     "139",
+     "strong"
+    ],
+    [
+     "G1",
+     "49.0",
+     "98",
+     "147",
+     "the middle of the good region"
+    ],
+    [
+     "G sharp 1",
+     "51.9",
+     "104",
+     "156",
+     "strong"
+    ],
+    [
+     "A1",
+     "55.0",
+     "110",
+     "165",
+     "firm, less deep"
+    ],
+    [
+     "A sharp 1",
+     "58.3",
+     "117",
+     "175",
+     "firm, more punch than sub"
+    ],
+    [
+     "B1",
+     "61.7",
+     "123",
+     "185",
+     "punchy, light on sub"
+    ],
+    [
+     "C2",
+     "65.4",
+     "131",
+     "196",
+     "a bass, no sub. Kick below it at 45 to 50 Hz"
+    ],
+    [
+     "E2",
+     "82.4",
+     "165",
+     "247",
+     "house bassline above a deep kick"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What detuning does while both sound",
+   "basis": "worked",
+   "text": "Sum of two equal low tones that start in step, the kick's tail at 49 Hz and a bass 10, 50 and 100 cents away. +6 dB is full support, 0 as loud as one alone. 10 cents stay together, half a semitone fades after 200 ms, a whole one collapses at 170 ms and comes back. A kick that is gone after 100 ms never gets there. The hole is cut off at -18.",
+   "low": -18,
+   "high": 7,
+   "y": "dB against one tone",
+   "lines": [
+    {
+     "name": "10 cents off",
+     "points": [
+      [
+       0,
+       6.0
+      ],
+      [
+       20,
+       6.0
+      ],
+      [
+       40,
+       6.0
+      ],
+      [
+       60,
+       6.0
+      ],
+      [
+       80,
+       6.0
+      ],
+      [
+       100,
+       6.0
+      ],
+      [
+       120,
+       6.0
+      ],
+      [
+       140,
+       6.0
+      ],
+      [
+       160,
+       5.9
+      ],
+      [
+       180,
+       5.9
+      ],
+      [
+       200,
+       5.9
+      ],
+      [
+       220,
+       5.9
+      ],
+      [
+       240,
+       5.8
+      ],
+      [
+       260,
+       5.8
+      ],
+      [
+       280,
+       5.7
+      ],
+      [
+       300,
+       5.7
+      ]
+     ],
+     "text": "steady"
+    },
+    {
+     "name": "50 cents off",
+     "points": [
+      [
+       0,
+       6.0
+      ],
+      [
+       20,
+       6.0
+      ],
+      [
+       40,
+       5.9
+      ],
+      [
+       60,
+       5.7
+      ],
+      [
+       80,
+       5.4
+      ],
+      [
+       100,
+       5.1
+      ],
+      [
+       120,
+       4.7
+      ],
+      [
+       140,
+       4.2
+      ],
+      [
+       160,
+       3.5
+      ],
+      [
+       180,
+       2.8
+      ],
+      [
+       200,
+       1.9
+      ],
+      [
+       220,
+       0.8
+      ],
+      [
+       240,
+       -0.6
+      ],
+      [
+       260,
+       -2.2
+      ],
+      [
+       280,
+       -4.4
+      ],
+      [
+       300,
+       -7.3
+      ]
+     ],
+     "text": "fades"
+    },
+    {
+     "name": "A semitone off",
+     "points": [
+      [
+       0,
+       6.0
+      ],
+      [
+       20,
+       5.9
+      ],
+      [
+       40,
+       5.4
+      ],
+      [
+       60,
+       4.6
+      ],
+      [
+       80,
+       3.4
+      ],
+      [
+       100,
+       1.7
+      ],
+      [
+       120,
+       -0.8
+      ],
+      [
+       140,
+       -4.9
+      ],
+      [
+       160,
+       -13.5
+      ],
+      [
+       180,
+       -16.3
+      ],
+      [
+       200,
+       -5.8
+      ],
+      [
+       220,
+       -1.3
+      ],
+      [
+       240,
+       1.4
+      ],
+      [
+       260,
+       3.2
+      ],
+      [
+       280,
+       4.5
+      ],
+      [
+       300,
+       5.3
+      ]
+     ],
+     "text": "swells and collapses"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How long an overlap can last",
+   "basis": "worked",
+   "text": "Tail at 49 Hz. Turn of phase after 100 ms, and the time until the two have moved apart by a quarter turn, where support is over.",
+   "head": [
+    "Bass away by",
+    "Difference",
+    "Turn after 100 ms",
+    "Quarter turn after"
+   ],
+   "rows": [
+    [
+     "5 cents",
+     "0.14 Hz",
+     "5 degrees",
+     "1.8 s"
+    ],
+    [
+     "10 cents",
+     "0.28 Hz",
+     "10 degrees",
+     "0.9 s"
+    ],
+    [
+     "25 cents",
+     "0.7 Hz",
+     "26 degrees",
+     "350 ms"
+    ],
+    [
+     "50 cents",
+     "1.4 Hz",
+     "52 degrees",
+     "174 ms"
+    ],
+    [
+     "a semitone",
+     "2.9 Hz",
+     "105 degrees",
+     "86 ms"
+    ],
+    [
+     "a whole tone",
+     "6.0 Hz",
+     "216 degrees",
+     "42 ms"
+    ],
+    [
+     "a fourth or more",
+     "16 Hz and up",
+     "over a full turn",
+     "heard as two notes or as roughness, not as one tone"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Root of a sub bass",
+   "sweet": "41 to 55 Hz, E1 to A1",
+   "range": "33 to 73 Hz, C1 to D2",
+   "below": "weight without pitch, many systems play little",
+   "above": "low punch gone, it becomes a middle bass",
+   "moves": "club music lower, small speakers higher",
+   "basis": "several"
+  },
+  {
+   "name": "Tail of the kick against the bass root",
+   "sweet": "the same note",
+   "range": "same note, fifth above, fourth below, octave above",
+   "below": "no lower limit, exact is best",
+   "above": "other intervals growl if the overlap is long",
+   "moves": "free if they never overlap",
+   "basis": "several"
+  },
+  {
+   "name": "Accuracy for overlaps up to 100 ms",
+   "sweet": "within 25 cents",
+   "range": "within 50 cents",
+   "below": "no fault",
+   "above": "the end of the kick thins out",
+   "moves": "within 10 cents for held 808 or sub under a long tail",
+   "basis": "worked"
+  },
+  {
+   "name": "Time after which the kick's pitch stays flat",
+   "sweet": "a quarter of its length, 30 to 80 ms",
+   "range": "20 to 150 ms",
+   "below": "short, dry, no sweep left",
+   "above": "no note to tune, the tail slides through the bass",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Transposing a whole kick sample",
+   "sweet": "up to 2 semitones",
+   "range": "up to 4 semitones",
+   "below": "no fault",
+   "above": "click and length change, sounds like a toy or a drum in a hall",
+   "moves": "more if only the body is moved",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tuning of the click layer",
+   "sweet": "leave it",
+   "range": "leave it",
+   "below": "no fault",
+   "above": "detuned clicks get noisy",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Step for fine tuning",
+   "sweet": "5 to 10 cents",
+   "range": "1 to 30 cents",
+   "below": "can't be heard",
+   "above": "you miss the best place",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Range to try by ear",
+   "sweet": "3 semitones up and down",
+   "range": "a fifth up and down",
+   "below": "you miss a better one",
+   "above": "another kick would be quicker",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tuning of a bass guitar",
+   "sweet": "within 3 cents on open strings, check the 12th fret",
+   "range": "within 10 cents",
+   "below": "no fault",
+   "above": "chords above it sound sour, beating with keys",
+   "moves": "new strings, tune with the pick or finger used in the part",
+   "basis": "estimate"
+  },
+  {
+   "name": "Long bends of an 808",
+   "sweet": "end on the note within 10 cents",
+   "range": "within 20 cents",
+   "below": "no fault",
+   "above": "the whole beat sounds out of tune",
+   "moves": "slides of an octave are safest under a kick",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Kick and bass together feel like one note that is struck, not like two.",
+  "The overlap has the same size on each beat of the bar, on the meter and on the scope.",
+  "Hum the tail of the kick, then the root of the song: the same note, a fifth, or you can't tell.",
+  "Mute the kick: chords and bass don't suddenly sound more in tune.",
+  "The lowest peak on the analyser stands where the table says it should."
+ ],
+ "faults": [
+  {
+   "hear": "low end swells and sinks slowly",
+   "cause": "tail and bass are 20 to 100 cents apart",
+   "fix": "tune one to the other, or shorten the kick"
+  },
+  {
+   "hear": "song sounds out of tune with the drums on",
+   "cause": "long resonant kick or tom on a wrong note",
+   "fix": "tune it, or shorten the tail until no note is left"
+  },
+  {
+   "hear": "kick is in tune now but weak",
+   "cause": "its weight moved out of the good region",
+   "fix": "go back and tune to the fifth, or take another sample"
+  },
+  {
+   "hear": "kick sounds plastic after tuning",
+   "cause": "click was transposed too",
+   "fix": "split it, move only the body"
+  },
+  {
+   "hear": "no sub in this key",
+   "cause": "root at C, D or above B",
+   "fix": "octave change, a kick with weight at 45 to 55 Hz, or move the song by 2 to 4 semitones"
+  },
+  {
+   "hear": "one section is hollow",
+   "cause": "bass changed its note under a tuned tail",
+   "fix": "shorter tail or full duck of the sub there"
+  },
+  {
+   "hear": "chosen by numbers, sounds worse",
+   "cause": "the ear judges the sum, not the theory",
+   "fix": "believe the ear: a few cents or a semitone off can sit better"
+  },
+  {
+   "hear": "one note always booms, whatever the tuning",
+   "cause": "a room mode at that pitch",
+   "fix": "check on headphones, see room-modes"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tune the bass, keep the kick",
+   "change": "If the kick is perfect and the song not yet written, choose the key by the kick. Move the bass until both sit, then write in that key. Saves an hour of repair."
+  },
+  {
+   "name": "Tuned layer under an untuned kick",
+   "change": "A sine at the root under the kick, triggered by each hit, starting softly after 10 to 30 ms and ending before the next bass note. Low-cut the original kick at 60 to 80 Hz. The sweep above may stay as it is. Works for thin drums as well."
+  },
+  {
+   "name": "One bend for each key",
+   "change": "Keep a kick that has worked. For a new key move only the end pitch, or the one bend where its fall meets the note of the bass. Between neighbouring keys the change is tiny."
+  },
+  {
+   "name": "No tuning at all",
+   "change": "Very short kicks (under 80 ms), rock, jazz and most break beats. Choose by tone. Tension between a dry kick and the bass can even separate them better."
+  },
+  {
+   "name": "Recorded drums",
+   "change": "Tune the drum before recording. Afterwards only a resonance can be moved: dampen a ringing floor tom or kick with a gate or a narrow dip on the ringing note, or lay a tuned sample under it (acoustic-kick, toms)."
+  },
+  {
+   "name": "Match a reference",
+   "change": "To find the key of a finished track, play your bass over it and move it until its lowest peak covers the peak of the reference."
+  }
+ ],
+ "notes": [
+  "Myth: every kick must be in key. Tuning helps in proportion to the overlap and the length of the tail. For a kick of 80 ms half a semitone turns the wave by only about 40 degrees.",
+  "Tuning alone is not the cure. Two tones on the same pitch can still oppose each other: then nothing but time, phase or ducking helps.",
+  "A fall in pitch counts as much as its end. The point where the sweep passes the pitch of the bass is where they meet, if the bass starts early.",
+  "Impacts, booms and long low drums before a drop want the root too, since they last long enough to be a note.",
+  "Rooms have notes of their own: walls 4 m apart lift 43 Hz near the walls and empty it in the middle. If the best key in your studio is always F, suspect the room.",
+  "If the drummer's snare or toms ring against the bass, treat them the same way: tune, dampen, or dip the ringing note by 3 to 6 dB.",
+  "Orchestral and jazz recordings are tuned together by the players. A pitch tool on the lows there does more harm than good."
+ ],
+ "refs": [],
+ "related": [
+  "kick-and-bass",
+  "kick-and-bass-phase",
+  "sub-level",
+  "electronic-kick",
+  "timing-and-tuning",
+  "resonances",
+  "room-modes",
+  "synth-bass"
+ ],
+ "terms": [
+  "kick tuning",
+  "tune the 808",
+  "key of the kick",
+  "root note",
+  "bass note frequencies",
+  "note to Hz",
+  "beating",
+  "detune",
+  "semitone",
+  "cents",
+  "best key for sub bass",
+  "pitch envelope"
+ ]
+}

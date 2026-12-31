@@ -1,0 +1,500 @@
+{
+ "slug": "synth-leads",
+ "title": "Synth leads",
+ "section": "parts",
+ "summary": "Making a synthesizer melody carry over kick, bass and drums: low cut, harsh zone, attack, even level while its filter moves, layers that share one place, and an echo that widens without pushing it back.",
+ "choose": "For the synth part that people should follow. If it gets lost, look first at what plays against it: another plucky part at the same moment, a pad in its range, an octave that is too low. Try moving it an octave before you touch an EQ. Whistling filter lines have a page of their own (acid-and-resonant-lines), short chords and running patterns another (plucks-and-arps). Sung leads: vocal-level.",
+ "why": "A lead is followed when three things are clear: when it starts (the attack), where it sits (its strongest band, mostly 500 Hz to 4 kHz) and that nothing else does the same there. Synths have no natural limits: a filter sweep can change their level by 10 to 20 dB, detuned voices start softly, and drive fills the whole spectrum. So most of the work is making the sound steady and smaller, not bigger.",
+ "steps": [
+  "Balance first. Let the track play and set the lead so that you follow it without effort, about 4 dB under the kick on the peak meter in dance music. If you need more than that, something else is in its way: mute parts one by one and find out which.",
+  "Low cut: 12 dB an octave at 250 Hz with kick and bass running, no resonance at the corner. Go up until the lead loses power, then back down a little. Between 170 and 300 Hz is usual. A sweet high line can take 1 kHz, a growling low one 100 Hz. Switch between solo and track quickly, since solo always says that you cut too much.",
+  "Hunt for what hurts. Play the loudest, brightest notes, sweep a narrow boost from 700 Hz to 6 kHz, and cut the tone that shouts by 3 to 6 dB (Q 4 to 8). A nasal twang is often near 900 Hz, bite at 2 to 6 kHz. For a general edge use a wide dip of 1 to 3 dB at 3 kHz instead. If the tone moves with a filter, a fixed cut is wrong: use a moving band (dynamic-eq) in front of the echoes.",
+  "Hold the level. Loop the place where the lead begins to be too loud as its filter opens. Compressor threshold a few dB under that level, 4:1, attack 10 to 30 ms, release 100 ms, and see that quiet places are untouched. If the compression is audible, turn its mix down to half and set it while the filter moves.",
+  "Give it a front if it starts softly. A click or noise burst with the lead's rhythm, lasting 10 to 30 ms, low-cut at 1 to 2 kHz: raise it until the notes can be counted, then take back 2 dB. Put it with the lead into one group with a light compressor, so that both become one sound.",
+  "Echo before reverb. A send with a ping-pong echo at a dotted eighth, own low cut at 300 to 500 Hz, two or three audible repeats. Raise it until you hear repeats, then lower it until you only notice width.",
+  "Reverb: a plate or short room, 0.8 to 1.5 s, low cut 300 Hz in front, dry sound 15 to 20 dB over it for a lead in the front row. Use more only where the lead should stand far away, and automate it back when it takes over.",
+  "Width: middle first. Keep the main layer near mono and let echoes, reverb and a second layer supply the sides. If the lead is too wide in one range, cut that range in the side signal by 2 to 4 dB rather than narrowing everything.",
+  "Check low cut and harsh zone again behind all effects: drive, resonance and echoes bring back what you cut. Then listen once in mono and on a phone speaker. The melody has to survive there."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "A front lead",
+   "basis": "estimate",
+   "text": "The order is taught in several places: drive, moving filter, level, EQ, then echo, then reverb. The amounts are starting values of ours.",
+   "blocks": [
+    {
+     "name": "Source",
+     "set": "one voice, legato, two oscillators or few unison voices",
+     "why": "overlapping notes make drive muddy"
+    },
+    {
+     "name": "Drive",
+     "set": "low cut in front, output down by what it adds",
+     "why": "lows in a clipper pump the whole lead"
+    },
+    {
+     "name": "Sweep filter",
+     "set": "after the drive, travel limited",
+     "why": "in front of the drive it changes the dirt instead"
+    },
+    {
+     "name": "Compressor",
+     "set": "4:1, threshold 4 dB under the loud place, 3 to 6 dB there",
+     "why": "loudness steady while the filter moves"
+    },
+    {
+     "name": "EQ",
+     "set": "low cut 250 Hz, narrow cut -4 dB at the ring",
+     "why": "clean before anything repeats it"
+    },
+    {
+     "name": "Echo",
+     "set": "dotted eighth, ping-pong, feedback 20 to 40 %, own low cut 400 Hz",
+     "why": "width and motion, middle stays free"
+    },
+    {
+     "name": "Reverb",
+     "set": "plate 1.2 s, low cut 300 Hz, 15 to 20 dB under the dry",
+     "why": "tail as colour, not distance"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "One lead, two layers that share",
+   "basis": "estimate",
+   "text": "First curve: a single lead cleaned. Second and third: two layers playing the same notes, the main one with its weight near 600 Hz, the bright one with everything there taken out. What one gives up is the other's place.",
+   "curves": [
+    {
+     "name": "Single lead",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 925,
+       "db": -4,
+       "q": 5
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -2,
+       "q": 0.9
+      }
+     ]
+    },
+    {
+     "name": "Main layer",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 600,
+       "db": 1.5,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 4000,
+       "db": -5
+      }
+     ]
+    },
+    {
+     "name": "Bright layer",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 700,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 900,
+       "db": -3,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 6000,
+       "db": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A lead that opens over 16 bars",
+   "basis": "worked",
+   "text": "Without control it grows by 22 dB. Threshold -22 dB and 4:1 bring the end to -18.5 dB, and the quiet beginning stays as it was. A limiter at -18 dB would reach the same end but sound squeezed.",
+   "x": "bars",
+   "y": "level, dB",
+   "lines": [
+    {
+     "name": "As played",
+     "points": [
+      [
+       0,
+       -30
+      ],
+      [
+       4,
+       -25
+      ],
+      [
+       8,
+       -19
+      ],
+      [
+       12,
+       -13
+      ],
+      [
+       16,
+       -8
+      ]
+     ],
+     "text": "-30 to -8 dB"
+    },
+    {
+     "name": "Compressed",
+     "points": [
+      [
+       0,
+       -30
+      ],
+      [
+       4,
+       -25
+      ],
+      [
+       6,
+       -22
+      ],
+      [
+       8,
+       -21.25
+      ],
+      [
+       12,
+       -19.75
+      ],
+      [
+       16,
+       -18.5
+      ]
+     ],
+     "text": "ends at -18.5 dB"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "A lead made of layers",
+   "basis": "estimate",
+   "text": "The centre layer carries the melody in mono, the rest supplies size.",
+   "items": [
+    {
+     "name": "Centre layer",
+     "pan": 0,
+     "width": 30,
+     "depth": 15,
+     "note": "plain, steady, width 60 %, no unison"
+    },
+    {
+     "name": "Attack layer",
+     "pan": 0,
+     "width": 0,
+     "depth": 12,
+     "note": "noise burst, 8 to 12 dB under the lead"
+    },
+    {
+     "name": "Side layer",
+     "pan": 0,
+     "width": 90,
+     "depth": 35,
+     "note": "wobbly or detuned, width 130 %, its middle lowered but not removed"
+    },
+    {
+     "name": "Echoes",
+     "pan": 0,
+     "width": 85,
+     "depth": 60,
+     "note": "ping-pong, dotted eighth"
+    },
+    {
+     "name": "Plate",
+     "pan": 0,
+     "width": 100,
+     "depth": 72,
+     "note": "fed mostly by the side layer"
+    },
+    {
+     "name": "Second lead",
+     "pan": 45,
+     "width": 15,
+     "depth": 42,
+     "note": "answers, opposite the arp"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut",
+   "sweet": "250 Hz",
+   "range": "100 Hz to 1 kHz",
+   "below": "clouds bass and echoes, eats headroom",
+   "above": "thin, lo-fi, no body in quiet sections",
+   "moves": "1 kHz only for sweet high lines in a full track",
+   "basis": "several"
+  },
+  {
+   "name": "Lead under the kick, peaks",
+   "sweet": "-6 to -3 dB",
+   "range": "-10 to 0 dB",
+   "below": "melody must be searched for",
+   "above": "drums turn small behind it",
+   "moves": "dense drops need less since other parts leave",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wide dip for the edge",
+   "sweet": "1 to 3 dB at 3 kHz, Q about 1",
+   "range": "0.5 to 5 dB",
+   "below": "bites at club level",
+   "above": "character leaves together with the bite",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Narrow cut of a ringing tone",
+   "sweet": "3 to 6 dB, Q 4 to 8",
+   "range": "2 to 10 dB",
+   "below": "you hear it each time once you know it",
+   "above": "hole, hollow vowel",
+   "moves": "move with a dynamic band if the filter moves",
+   "basis": "estimate"
+  },
+  {
+   "name": "Levelling an opening lead",
+   "sweet": "threshold 4 dB under the wanted end level, high ratio short of limiting",
+   "range": "2 to 8 dB under it, 3:1 to 10:1",
+   "below": "still jumps out",
+   "above": "flat, no build left",
+   "moves": "dense sounds: attack and release hardly matter",
+   "basis": "once"
+  },
+  {
+   "name": "Mix of the compressor behind a sweep",
+   "sweet": "50 to 60 %",
+   "range": "20 to 100 %",
+   "below": "level swings with the filter",
+   "above": "brutal, plucks vanish",
+   "moves": "set it while the filter moves",
+   "basis": "once"
+  },
+  {
+   "name": "Echo time",
+   "sweet": "dotted eighth, both sides, ping-pong",
+   "range": "eighth to dotted quarter",
+   "below": "blurs the notes",
+   "above": "loses the link to the line",
+   "moves": "dotted quarter for sparse leads (delay-times)",
+   "basis": "several"
+  },
+  {
+   "name": "Echo mix and feedback on an insert",
+   "sweet": "15 to 30 %, 20 to 40 %",
+   "range": "up to 40 %, up to 70 %",
+   "below": "dry and small",
+   "above": "echoes cover pattern and track",
+   "moves": "background leads may pass 50 % mix",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb mix on a fast gated lead",
+   "sweet": "about 5 %",
+   "range": "0 to 15 %",
+   "below": "dry, can be right",
+   "above": "gaps between notes close",
+   "moves": "slow lead at the front 10 to 20 %",
+   "basis": "once"
+  },
+  {
+   "name": "Width of centre and side layer",
+   "sweet": "60 % and 130 %",
+   "range": "20 to 160 %",
+   "below": "both in the same place",
+   "above": "hole in the middle, thin in mono",
+   "moves": "never take the middle of the side layer to zero",
+   "basis": "once"
+  },
+  {
+   "name": "Detuning of the voices",
+   "sweet": "5 to 12 cents",
+   "range": "0 to 25 cents",
+   "below": "one hard, piercing tone",
+   "above": "soft and broad, no cut",
+   "moves": "two layers with small and large detuning do both jobs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack layer",
+   "sweet": "10 to 30 ms long, 8 to 12 dB under the lead",
+   "range": "5 to 60 ms",
+   "below": "notes still start softly",
+   "above": "ticking beside the lead",
+   "moves": "only in busy sections",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Hum along at very low volume: every note can be followed, and kick and bass have not become smaller.",
+  "Mute the lead: bass and drums do not suddenly gain power. If they do, its low cut is too low.",
+  "The short-term loudness of the lead alone moves by less than 4 to 6 LU during a sweep that should stay in front.",
+  "In mono the melody loses at most 2 to 3 dB and none of its notes.",
+  "Bypass echo and reverb: the lead stays at the same distance and only gets narrower."
+ ],
+ "faults": [
+  {
+   "hear": "the lead is drowned, the notes run together",
+   "cause": "too much reverb or echo smears the starts",
+   "fix": "return down 3 to 6 dB, shorter tail; if it is printed, add an attack layer in the same rhythm"
+  },
+  {
+   "hear": "it hurts at one point of the sweep only",
+   "cause": "a narrow resonance passes 1 to 5 kHz",
+   "fix": "moving band or de-esser on that peak, in front of echo and reverb, checked with both switched off"
+  },
+  {
+   "hear": "the lead vanishes when the filter opens or closes",
+   "cause": "a sweep changes level; automation copied from another layer goes too far",
+   "fix": "halve the automation's range, compress behind it, filter mix at 95 % so that a little dry remains"
+  },
+  {
+   "hear": "rough, muddy drive",
+   "cause": "several notes ring into each other before the distortion",
+   "fix": "one voice with a short glide; low cut at 24 dB an octave in front of the clipper"
+  },
+  {
+   "hear": "dirty wash behind the lead",
+   "cause": "distortion sits after the reverb",
+   "fix": "move it in front, or lower it"
+  },
+  {
+   "hear": "the bass gets smaller although the lead is high-passed",
+   "cause": "a band-pass resting at its bottom still lets a rumble through; or drive after the EQ",
+   "fix": "bypass the filter when it rests, second low cut at the end"
+  },
+  {
+   "hear": "two leads fight",
+   "cause": "both are full range",
+   "fix": "one gets the mids, the other the top, or one the middle and one the sides (making-room-with-eq)"
+  },
+  {
+   "hear": "level jumps when a filter is switched in",
+   "cause": "resonance or make-up adds gain",
+   "fix": "match both states with a gain on the same control"
+  },
+  {
+   "hear": "too thin after the low cut",
+   "cause": "lowest harmonics are gone",
+   "fix": "go from 250 to about 170 Hz, or tune the source lower and keep the cut"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Four layers, four bands",
+   "change": "Same notes on four sounds: punch at 200 to 500 Hz, mids, upper mids, sparkle. Find what makes each worth having, keep it, thin the rest. The moves are small; without them the layers clash."
+  },
+  {
+   "name": "Pair at both sides",
+   "change": "Two related patterns, one reaching from the left to about 25 % past the middle, the other mirrored. When one stops, open the other to full width."
+  },
+  {
+   "name": "High-pass instead of low-pass movement",
+   "change": "Over long passages sweep a high-pass on the channel. The lead thins and fills but stays bright and present."
+  },
+  {
+   "name": "Huge room without a tail",
+   "change": "Large reverb, gate behind it: the size stays, the tail is cut. A gate with limited range leaves some ambience for bare sections (gated-and-reverse-reverb)."
+  },
+  {
+   "name": "Dirty echo, clean lead",
+   "change": "If the dry sound cuts already, saturate, low-cut and wobble the repeats and keep them low. Clean repeats compete with the lead. With wide gaps in the melody use more feedback and less dirt."
+  },
+  {
+   "name": "One mono voice is enough",
+   "change": "Mono lead, one good echo, one filtered send reverb. In a sparse track this fills the picture without any layer. Fast random lines also cut better with one voice than with unison."
+  },
+  {
+   "name": "Lead at the back",
+   "change": "Mix of the echo above 50 %, repeats just reaching the next phrase, 2 to 3 kHz down, gaps left in the melody for them. The echo is then the sound."
+  },
+  {
+   "name": "Compressor behind the tails",
+   "change": "For a dry looking, driven lead: low echo and small damped reverb first, then compression with a slow attack (20 to 40 ms), so that each start stands out from the tail."
+  },
+  {
+   "name": "Group glue",
+   "change": "1 to 2 dB at 2:1 over all synths gives them a similar start and they belong together (group-compression). Skip it if the track has little movement left."
+  },
+  {
+   "name": "Drive by band",
+   "change": "A multiband distortion as a repair tool: soft valve drive where the low mids are rough, harder drive above. Put a second EQ behind it, since drive returns what was cut."
+  },
+  {
+   "name": "Valve type compressor",
+   "change": "Slow, adds harmonics and body: right for a thin lead that needs weight as well as control."
+  }
+ ],
+ "notes": [
+  "Too much middle in the lead group costs loudness later: that range hits the limiter first. If the mix can't get loud cleanly, look here (clip-to-zero).",
+  "A deep hall puts the lead far away. A plate is flatter and stays near. Springs carry much middle and crowd it.",
+  "Pre-delay is taught both ways: short makes reverb part of the tone, longer (30 to 60 ms) separates dry and room. Try both in the track (pre-delay-and-decay).",
+  "Every exciter, drive and widener makes the lead louder. Take that gain back at once or you choose loudness, not colour.",
+  "A lead that is wide in the mids and narrow on top gets flat with a plain width knob. An EQ dip on the side signal in the mids makes the spread even.",
+  "With doubled guitars hard at both sides, leave them and narrow the lead. Change one of two rivals, not both.",
+  "One-shot synth hits often hide a lot of low end. Look before you widen them.",
+  "Panning: hold the lead in the middle and throw a few accents left and right. The contrast is what one hears, not constant motion.",
+  "A lead that starts in a low register at the drop takes energy from it. Start higher or raise the low cut there.",
+  "A sound that starts with a too sharp zap: exchange its first moment for a softer one. An EQ would dull the whole note.",
+  "Lines from frequency modulation throw energy all over the spectrum from step to step. A thorough EQ pass is normal for them.",
+  "A stray-peak limiter belongs in front of the echo, or each loud note is repeated loud.",
+  "A slow chorus in front of the drive works as a gentle tone control: change its delay and depth before you reach for an EQ.",
+  "If the ends of distorted notes are muddy, replace the low-pass in the chain with a high-pass: notes then die away in the highs.",
+  "Random start phase suits a loose, analogue sounding lead. For a hard, equal pluck fix the phase (the sound design guide covers it)."
+ ],
+ "related": [
+  "acid-and-resonant-lines",
+  "plucks-and-arps",
+  "lead-and-backing",
+  "delay-times",
+  "harshness",
+  "doubles-and-layers",
+  "high-pass-filters",
+  "stereo-width"
+ ],
+ "terms": [
+  "lead synth",
+  "supersaw",
+  "FM lead",
+  "melody",
+  "hook",
+  "topline synth",
+  "filter lead",
+  "unison",
+  "noise layer"
+ ]
+}

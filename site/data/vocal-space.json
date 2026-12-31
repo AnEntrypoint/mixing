@@ -1,0 +1,495 @@
+{
+ "slug": "vocal-space",
+ "title": "Reverb and delay on a voice",
+ "section": "voice",
+ "summary": "Giving a voice a room without sending it to the back: short ambience, slap, echo in time and plate, each with its times, tone and level, and how to keep words clear of them.",
+ "choose": "For every voice recorded close and dry, which on its own sounds glued to the loudspeaker. In a dense mix begin with a slap or an echo, in an open one with a plate or hall. Leave the voice nearly dry in rap verses, spoken word and intimate songs. If it was recorded in a lively room, that room is already on it: clean that up first (vocal-clean-up) and add little. If the voice is masked, more room makes it worse (buried-vocal).",
+ "why": "The ear judges distance by the share of reflected sound and by brightness. A voice stays in front if the dry sound comes first, is brighter than its room, and has 15 dB or more over it. A pause before the reverb lets each word be understood before the tail begins. An echo leaves the gaps between its repeats free, so it gives size at a much lower price than a tail.",
+ "steps": [
+  "Decide the distance in one word: at the ear, on the stage, far away. That sets everything below. Pick at most three tools: one for closeness (ambience or slap), one for size (echo), one for the room (plate or hall).",
+  "Set each up as a send (a copy of the voice into a channel of its own, 100 % wet), taken behind compressor and EQ. Put a de-esser in front of each effect: 10 to 20 dB on the esses, far more than the lead itself could bear.",
+  "Slap first: one repeat, mono, 80 to 140 ms, no feedback, low cut 200 Hz, high cut 5 kHz. Raise it until you hear it as a second voice, then turn it down by 6 dB. The voice gets thicker, not further away.",
+  "Reverb: plate, decay 1.2 s, pre-delay (the pause before the tail) 60 ms. Listen to the gaps between lines: the tail should be gone when the next line begins. Shorter for many words, up to 2 s or a little more for a ballad.",
+  "Tone of the tail: low cut 200 Hz, high cut 4 to 5 kHz, a dip of 3 dB near 2 kHz. Listen in the mix: the tail should be darker than the voice at once.",
+  "Level: turn the return up until you hear a room, then down until you only notice when it is muted. For a lead in front that is about 15 to 20 dB under the dry voice.",
+  "Echo in time: an eighth or an eighth triplet with one or two repeats for a constant one, a quarter for ends of lines. Low cut 300 to 400 Hz, high cut 3 to 5 kHz. The tempo table stands on delay-times.",
+  "Let the dry voice duck the echo: a compressor on the return that listens to the voice, 2:1, fastest attack, release about 150 ms, 4 to 10 dB while the voice sounds. The echo rises in the gaps. For the reverb 3 to 5 dB with 200 to 300 ms.",
+  "Go through the song. More room in the intro and the bridge, less in the full chorus where the tail fills up anyway. Moves of 2 to 3 dB. Long single echoes on last words belong to throws-and-tails.",
+  "Mute all voice effects in the chorus. The voice should get smaller and drier, not louder and clearer. If it gets clearer you had too much."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "How far under the dry voice",
+   "basis": "estimate",
+   "text": "Loudness of each return alone against the dry lead, for a voice that stands in front. Not all at once: two of them, at most three. A voice in the middle distance takes a reverb of -12 to -8 dB, a dream voice about 0.",
+   "unit": "LU against the dry voice, measured while it sings",
+   "rows": [
+    {
+     "name": "Last-word echo, first repeat",
+     "db": -8,
+     "note": "one moment only"
+    },
+    {
+     "name": "Slap",
+     "db": -12,
+     "note": "thicker, still near"
+    },
+    {
+     "name": "Bright ambience under 0.1 s",
+     "db": -14,
+     "note": "gloss, de-essed in front"
+    },
+    {
+     "name": "Plate, 1.2 s",
+     "db": -17,
+     "note": "room"
+    },
+    {
+     "name": "Echo in time, ducked",
+     "db": -18,
+     "note": "comes up to about -10 in the gaps"
+    },
+    {
+     "name": "Hall, 2.5 s",
+     "db": -22,
+     "note": "size in slow songs"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "An echo that waits for the gap",
+   "basis": "worked",
+   "text": "A line ends at 2 s, quarter echo of 600 ms at 40 % feedback. Without ducking the return must stay at -16 dB so as not to cover words. Ducked by 8 dB it may be set 6 dB higher: it is 2 dB quieter under the words and 6 dB louder in the gap.",
+   "x": "ms",
+   "y": "dB against the dry voice",
+   "low": -34,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Plain echo",
+     "points": [
+      [
+       0,
+       -16
+      ],
+      [
+       2600,
+       -16
+      ],
+      [
+       2601,
+       -24
+      ],
+      [
+       3200,
+       -24
+      ],
+      [
+       3201,
+       -32
+      ],
+      [
+       3800,
+       -32
+      ]
+     ],
+     "text": "always there, small in the gap"
+    },
+    {
+     "name": "Ducked echo, release 150 ms",
+     "points": [
+      [
+       0,
+       -18
+      ],
+      [
+       2000,
+       -18
+      ],
+      [
+       2050,
+       -15.7
+      ],
+      [
+       2100,
+       -14.1
+      ],
+      [
+       2200,
+       -12.1
+      ],
+      [
+       2300,
+       -11.1
+      ],
+      [
+       2450,
+       -10.4
+      ],
+      [
+       2600,
+       -10.1
+      ],
+      [
+       2601,
+       -18
+      ],
+      [
+       3200,
+       -18
+      ],
+      [
+       3201,
+       -26
+      ],
+      [
+       3800,
+       -26
+      ]
+     ],
+     "text": "steps back for the words"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Tone of the returns",
+   "basis": "estimate",
+   "text": "Three tails for a lead. The cuts are taught (150 to 400 Hz below, 3 to 4 kHz above for a dark one, a dip of 5 dB near 1.5 kHz in one real mix), the slopes are ours.",
+   "curves": [
+    {
+     "name": "Dark plate for a voice in front",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 2000,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "low-pass",
+       "hz": 4000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Echo that feeds a reverb",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 400,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 1500,
+       "db": -5,
+       "q": 1
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Airy tail for a sparse song",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 2500,
+       "db": -2,
+       "q": 1
+      },
+      {
+       "shape": "low-pass",
+       "hz": 10000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What to choose for which song",
+   "basis": "estimate",
+   "text": "Decay under 1 s for intimate and about 2 s for a ballad, the short burst and plate with voice and guitar and the dry rap verse are taught, the rest is ours.",
+   "head": [
+    "Song",
+    "First tool",
+    "Second tool",
+    "Leave out"
+   ],
+   "rows": [
+    [
+     "Rap verse",
+     "ambience or 1 % of a short room",
+     "eighth or sixteenth echo, ducked",
+     "long tails"
+    ],
+    [
+     "Dense pop, rock",
+     "slap at 80 to 120 ms",
+     "eighth echo; plate 1 to 1.5 s, low",
+     "hall in the chorus"
+    ],
+    [
+     "Pop with room, about 100 BPM",
+     "plate 1.5 to 2.4 s, pre-delay 60 to 100 ms",
+     "quarter echo at line ends",
+     "bright tail with a sharp singer"
+    ],
+    [
+     "Ballad",
+     "plate or hall 2 s, pre-delay 80 to 100 ms",
+     "quarter echo, very low",
+     "slap"
+    ],
+    [
+     "Singer with guitar",
+     "plate, pre-delay 20 to 80 ms",
+     "bright wide ambience of 50 ms",
+     "echoes one can count"
+    ],
+    [
+     "Folk, jazz in a hall",
+     "one hall of 1.4 s for all",
+     "none",
+     "different rooms for each player"
+    ],
+    [
+     "Trance, house",
+     "eighth or dotted eighth, into a reverb of 2 s",
+     "long hall in the break",
+     "tail under kick and bass below 300 Hz"
+    ],
+    [
+     "Dream pop, ambient",
+     "hall 3 to 6 s",
+     "dark echo in front of it",
+     "ducking so strong that it pumps"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Pre-delay of the reverb",
+   "sweet": "40 to 100 ms",
+   "range": "0 to 125 ms",
+   "below": "voice sinks into the tail",
+   "above": "splits off as an echo",
+   "moves": "shorter on tight rooms, near 20 ms with a lone guitar",
+   "basis": "several"
+  },
+  {
+   "name": "Decay",
+   "sweet": "under 1 s intimate, 1.2 to 2 s normal",
+   "range": "0.3 to 3.5 s",
+   "below": "a room that calls attention to itself, boxy",
+   "above": "words run together",
+   "moves": "shorter with more words and higher tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Reverb under the dry voice, lead in front",
+   "sweet": "15 to 20 dB",
+   "range": "8 to 26 dB",
+   "below": "dry, stuck to the speaker",
+   "above": "the voice walks backwards",
+   "moves": "about 20 % wet on an insert is in the same region",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the return",
+   "sweet": "200 Hz",
+   "range": "150 to 600 Hz",
+   "below": "boom behind each word",
+   "above": "only hiss of a room, thin",
+   "moves": "250 to 400 Hz in full mixes",
+   "basis": "several"
+  },
+  {
+   "name": "High cut on the return",
+   "sweet": "4 to 8 kHz",
+   "range": "3 to 12 kHz",
+   "below": "dull cloud",
+   "above": "esses splash",
+   "moves": "3 to 4 kHz for a dark one that stays behind",
+   "basis": "several"
+  },
+  {
+   "name": "Slap",
+   "sweet": "80 to 140 ms, one repeat, mono",
+   "range": "60 to 180 ms",
+   "below": "turns to doubling below about 40 ms",
+   "above": "heard as a separate word",
+   "moves": "shorter at higher tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Echo, constant",
+   "sweet": "an eighth or an eighth triplet, 1 to 3 repeats",
+   "range": "a sixteenth to a quarter",
+   "below": "flutter",
+   "above": "blurs the next words",
+   "moves": "longer only at line ends",
+   "basis": "several"
+  },
+  {
+   "name": "Ducking of the echo by the voice",
+   "sweet": "4 to 10 dB, release about 150 ms",
+   "range": "2 to 15 dB, 80 to 400 ms",
+   "below": "echo covers words",
+   "above": "echo jumps up and calls attention",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "De-essing in front of the effects",
+   "sweet": "10 to 20 dB on the ess only",
+   "range": "6 dB to full",
+   "below": "spray in the tail",
+   "above": "no fault you hear, the lead has its own esses",
+   "moves": "detector above about 7 kHz, lower for deep voices",
+   "basis": "once"
+  },
+  {
+   "name": "Bright ambience",
+   "sweet": "under 100 ms, pre-delay near 0, low cut",
+   "range": "30 to 150 ms",
+   "below": "a metallic ring",
+   "above": "a small room one can hear",
+   "moves": "for arrangements in which a tail would drown",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can repeat each word of a fast line while all effects run.",
+  "Muting the returns makes the voice smaller at once, but nobody would have named the effect before.",
+  "Solo the voice returns: no spray of esses, nothing below about 200 Hz, and clear pauses between lines.",
+  "All reverb returns of the mix together lie near 14 LU under the mix, never closer than 9 (reverb-sends).",
+  "In mono the voice stays as clear, only narrower."
+ ],
+ "faults": [
+  {
+   "hear": "the voice is loud but far away",
+   "cause": "too much reverb, no pre-delay, or a tail as bright as the voice",
+   "fix": "return down 4 dB, pre-delay 60 ms, high cut 4 kHz"
+  },
+  {
+   "hear": "spray after each s",
+   "cause": "esses feed the reverb",
+   "fix": "de-esser in front of it, 10 to 20 dB, or the turned gate on reverb-eq-and-ducking"
+  },
+  {
+   "hear": "words blur in fast lines",
+   "cause": "decay or feedback too long",
+   "fix": "half the decay, one repeat, more ducking"
+  },
+  {
+   "hear": "mud around 200 to 400 Hz in the chorus",
+   "cause": "returns of lead, doubles and backing voices add up",
+   "fix": "low cut at 300 to 400 Hz on all of them, less send from the doubles"
+  },
+  {
+   "hear": "the echo trips over the rhythm",
+   "cause": "free time where the ear expects the beat",
+   "fix": "set it to a note value, or make it so short that it has no beat (under 140 ms)"
+  },
+  {
+   "hear": "large in solo, gone in the mix",
+   "cause": "level was set without the band",
+   "fix": "set it with everything running, narrow it around 1 to 4 kHz instead of raising it"
+  },
+  {
+   "hear": "sour notes at chord changes",
+   "cause": "long repeats carry the last note into the new chord",
+   "fix": "fewer repeats, or close the send before the change"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Echo in front of the reverb",
+   "change": "The reverb hears only the echo, about 150 ms behind the voice. Returns cut under 400 Hz, a dip of 5 dB at 1.5 kHz, de-essed hard, the echo ducked by 4 to 6 dB, and a plate of 3.5 s shortened to about 1 s. Great depth, clear words. Wins in slow and middle tempo songs."
+  },
+  {
+   "name": "Uneven sides",
+   "change": "Left a single repeat at about 100 ms, right several hundred ms near the tempo with three or four repeats. Wide, and the middle stays free."
+  },
+  {
+   "name": "Size without distance",
+   "change": "A mono quarter echo with three or four dark repeats, low cut, raised until heard and taken back a little."
+  },
+  {
+   "name": "Both spaces",
+   "change": "Backing voices into a near wide ambience and a far one, the lead only into the far one with more pre-delay. All live in one house (backing-vocals)."
+  },
+  {
+   "name": "Ducking only the words",
+   "change": "A dynamic EQ on the return, driven by the voice: 10 dB down at 1 kHz, 2 dB at 2 kHz. The rest of the tail runs on unbroken."
+  },
+  {
+   "name": "Dotted eighth into a room",
+   "change": "Moderate feedback, echo first, room behind it. The usual sound on voices in trance and melodic dance music."
+  },
+  {
+   "name": "Dry on purpose",
+   "change": "Only 10 to 30 ms of early reflections, or nothing. Next to a wet band a dry voice stands very close."
+  }
+ ],
+ "notes": [
+  "Myth: more reverb makes a voice bigger. It makes it further away. Size comes from echoes, width from doubles, closeness from dryness and air.",
+  "Listeners accept too little reverb more readily than too much. When in doubt, take the drier version.",
+  "A real plate is dense from the first moment and names no room, so a voice can bloom in it without seeming to stand elsewhere. That is why it is the first choice. It usually needs EQ against a metallic edge.",
+  "Raising early reflections while lowering the tail thickens a voice without filling the gaps (early-reflections).",
+  "If a singer lives by quiet detail, reverb clouds it first. On sparse folk one plate, low, often is all.",
+  "Use the same reverb as the snare or the band at a low level, and the voice stands in the same place as they do. Give it only its own echo.",
+  "Slap times come from tape: two inches between the heads take 133 ms at 15 inches a second, 67 ms at 30.",
+  "For a program: solo the dry lead and its returns, read short-term loudness while the voice sounds, and flag returns closer than 8 LU in a style that wants the voice in front."
+ ],
+ "refs": [
+  {
+   "name": "Perceptual evaluation and analysis of reverberation in multitrack music production, J. Audio Eng. Soc. 65, 2017",
+   "url": "https://dspace.library.uvic.ca/server/api/core/bitstreams/bb2c7b52-aca8-45a1-b87f-f699d433aa31/content",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "pre-delay-and-decay",
+  "delay-as-space",
+  "delay-times",
+  "reverb-sends",
+  "reverb-eq-and-ducking",
+  "throws-and-tails",
+  "front-to-back",
+  "washed-out-mix"
+ ],
+ "terms": [
+  "vocal reverb",
+  "vocal delay",
+  "slapback",
+  "slap",
+  "plate on vocals",
+  "pre-delay",
+  "ducked delay",
+  "wet vocal",
+  "dry vocal",
+  "vocal ambience"
+ ]
+}

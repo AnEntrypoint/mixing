@@ -1,0 +1,620 @@
+{
+ "slug": "hip-hop-and-trap",
+ "title": "Hip-hop and trap",
+ "section": "styles",
+ "summary": "A complete mix plan for rapped music: one owner for the lowest octave, a dry voice in front of everything, hard short drums, and a narrow picture. With the differences between trap, drill, older sample-based beats and slow R&B.",
+ "choose": "For a rapped or half-sung voice over programmed drums and a long low bass, at 60 to 110 beats a minute, or 130 to 150 felt at half. If you have the beat only as one stereo file, go to voice-over-a-finished-beat. If a sung tune and stacked harmonies lead, take pop. For drums and bass without a voice in half-time club form take dubstep-and-bass-music, for soft instrumental beats lo-fi. The voice in detail stands on rap-vocals.",
+ "why": "The style lives from two extremes that hardly meet: a sub that is felt, and words that are close. Between them there is little, and that is what makes both big. The bass here is mostly an 808, a long tuned bass drum that plays the bass line. A single low note can last a whole beat, so it can't take turns with a kick as in fast dance music. One of the two must give up the bottom. In numbers the voice stands higher over the rest than in pop or rock, and the low end is stronger than in any other chart style, while the picture is the narrowest.",
+ "steps": [
+  "Decide who owns 30 to 60 Hz before you touch an EQ. Trap: the 808. Drill: the kick, and the sliding 808 gives way. Older sample-based beats: kick and bass in turn. Cut only the other one. If you cut both, there is a hole and the beat vanishes in a club.",
+  "Set kick and 808 before everything else, for they are what overloads the mix. Kick peak -12 dBFS. In trap the 808 peaks about as high, -1 to +1 dB, and on a slow meter at 50 to 60 Hz it stands 2 to 4 dB over the kick. In drill it peaks 2 to 4 dB under. The pair should peak no more than 1 to 2 dB over the kick alone. If it is more, check polarity and start times.",
+  "Kick in trap: take its bottom, a low shelf of -8 to -12 dB below 45 Hz, and give the chest back with +2 to +3 dB at 90 to 130 Hz. Click at 2 to 4 kHz. If it still sinks into a held note, duck the 808 by 3 to 9 dB for 50 to 80 ms. If you hear the bass gulp, use less.",
+  "808: one note at a time, mono, in tune (sing it an octave up to check). No low cut above 25 Hz. Then make it audible on phones: a driven copy with content from 100 Hz up, 8 to 14 dB under the clean one, low-pass near 6.5 kHz so that it doesn't hiss.",
+  "Snare or clap: body at 180 to 250 Hz, crack at 2 to 5 kHz, peak 1 to 4 dB under the kick, 3 to 5 dB off the tips. Room of 0.3 to 0.5 s or none. Hats dry and in front, low cut 500 Hz to 1 kHz, 9 to 14 dB under the kick, rolls with a rise or fall of 4 to 8 dB.",
+  "Voice in, at once, before the melody gets comfortable. Raise it until each word is followed at a whisper: about -3 LU against the whole mix, bass included. Dry: reverb 20 to 30 dB under. Doubles and ad-libs as on rap-vocals.",
+  "Melody or sample behind it: low cut 150 to 250 Hz, dip of 2 to 4 dB at 1 to 3 kHz, high cut 8 to 10 kHz if it hisses with the hats, 3 to 4 dB lower under the verse than in the intro. Listen for the voice: it should need no EQ of its own to stand out.",
+  "Route the voice past the group of drums and 808. A bus compressor must not turn words down on each long bass note. On the drum and bass group 1.5:1, 1 to 2 dB, slow attack, or nothing. For density use soft clipping: 1 to 2 dB off the peaks of the whole beat.",
+  "Movement by muting: 808 out for half a bar in front of a hook, all but the voice out on a punch line, an echo throw on the last word. Rides of 1 to 2 dB do the rest: hook +0.5 to +1 dB on drums and doubles.",
+  "Check on a phone (words, snare, the note of the 808), on one small mono speaker, then in a car or on large speakers for the length of the 808. A listening copy at about -9 LUFS through a limiter for the artist, then take the limiter off for mastering."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the hook",
+   "basis": "estimate",
+   "text": "Each part alone on a loudness meter, against the lead voice. This meter counts lows less, so kick and 808 seem low here although they hold the highest peaks. For peaks see the table below.",
+   "unit": "LU against the lead voice, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Lead voice",
+     "db": 0,
+     "note": "near -3 LU against the whole mix"
+    },
+    {
+     "name": "808 or bass",
+     "db": -5,
+     "note": "loud in peak, reads low on this meter"
+    },
+    {
+     "name": "Doubles, hook",
+     "db": -8,
+     "note": "6 to 10 under, only on key words in verses"
+    },
+    {
+     "name": "Snare or clap",
+     "db": -8,
+     "note": "as far in front as the voice allows"
+    },
+    {
+     "name": "Kick",
+     "db": -9,
+     "note": "the highest peak of the mix all the same"
+    },
+    {
+     "name": "Ad-libs",
+     "db": -9,
+     "note": "in gaps, 4 to 8 under a word they answer"
+    },
+    {
+     "name": "Main melody or sample",
+     "db": -11,
+     "note": "-7 when nobody raps"
+    },
+    {
+     "name": "Hats",
+     "db": -14,
+     "note": "dry, close, rolls move by 4 to 8 dB"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -15,
+     "note": "drier than any sung style"
+    },
+    {
+     "name": "Second melody, pad",
+     "db": -16,
+     "note": "missed when muted"
+    },
+    {
+     "name": "Percussion, open hat",
+     "db": -17,
+     "note": "one or two hits a bar"
+    },
+    {
+     "name": "Effects, risers, tape stops",
+     "db": -19,
+     "note": "edges of sections"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Four kinds, four low ends",
+   "basis": "estimate",
+   "text": "Peaks against the kick. Who owns the bottom in trap and drill is taught, the tempo of trap felt at half too. The numbers are ours and agree with kick-and-bass and drum-group.",
+   "head": [
+    "",
+    "Trap",
+    "Drill",
+    "Sample-based, older",
+    "Slow R&B"
+   ],
+   "rows": [
+    [
+     "Tempo",
+     "130 to 150, felt at half",
+     "138 to 145",
+     "85 to 100",
+     "60 to 90"
+    ],
+    [
+     "Owner of the bottom",
+     "808, 30 to 60 Hz",
+     "kick, 45 to 70 Hz",
+     "kick 60 to 90 Hz, bass between hits",
+     "bass, 40 to 80 Hz"
+    ],
+    [
+     "Bass or 808, peak",
+     "-1 to +1 dB",
+     "-4 to -2 dB",
+     "-3 to -1 dB",
+     "-1 to +1 dB"
+    ],
+    [
+     "Snare, clap",
+     "-3 to -1 dB",
+     "-3 to -1 dB",
+     "-1 to 0 dB",
+     "-5 to -3 dB"
+    ],
+    [
+     "Hats",
+     "-14 to -9 dB",
+     "-13 to -9 dB",
+     "-13 to -10 dB",
+     "-16 to -12 dB"
+    ],
+    [
+     "Voice against the mix",
+     "-3 to -1.5 LU",
+     "-3.5 to -2 LU",
+     "-3.5 to -2 LU",
+     "-2.5 to -1.5 LU"
+    ],
+    [
+     "Space on the voice",
+     "echo, short plate",
+     "next to none",
+     "one low slap at 90 ms",
+     "plate of 1.5 to 2 s, plainly heard"
+    ]
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above. The narrowest picture of all pop styles: width comes from few things and is saved for the hook.",
+   "items": [
+    {
+     "name": "Lead voice",
+     "pan": 0,
+     "width": 4,
+     "depth": 3,
+     "note": "dry, close"
+    },
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 10,
+     "note": "mono"
+    },
+    {
+     "name": "808",
+     "pan": 0,
+     "width": 0,
+     "depth": 16,
+     "note": "mono below 150 Hz, only its fuzz may be wide"
+    },
+    {
+     "name": "Snare or clap",
+     "pan": 0,
+     "width": 15,
+     "depth": 14,
+     "note": "layers a little wide"
+    },
+    {
+     "name": "Hat",
+     "pan": 10,
+     "width": 5,
+     "depth": 18,
+     "note": "some rolls at -30 and 30"
+    },
+    {
+     "name": "Ad-lib left",
+     "pan": -65,
+     "width": 8,
+     "depth": 45,
+     "note": "300 Hz to 3 kHz"
+    },
+    {
+     "name": "Ad-lib right",
+     "pan": 65,
+     "width": 8,
+     "depth": 45,
+     "note": "answers"
+    },
+    {
+     "name": "Hook doubles",
+     "pan": 0,
+     "width": 50,
+     "depth": 22,
+     "note": "two takes at 35 each side"
+    },
+    {
+     "name": "Melody or sample",
+     "pan": 0,
+     "width": 60,
+     "depth": 50,
+     "note": "dip at 1 to 3 kHz"
+    },
+    {
+     "name": "Percussion",
+     "pan": -40,
+     "width": 8,
+     "depth": 40,
+     "note": "single hits"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 90,
+     "depth": 80,
+     "note": "hook only"
+    },
+    {
+     "name": "Echo",
+     "pan": 0,
+     "width": 75,
+     "depth": 74,
+     "note": "ducked by the voice"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The 808",
+   "basis": "estimate",
+   "text": "The clean one keeps the sub, a copy speaks on small speakers. The copy with content from about 100 Hz, the lift near 3 kHz and the low-pass at 6.5 kHz are taught, levels are ours.",
+   "blocks": [
+    {
+     "name": "Source",
+     "set": "one voice, tuned, start phase fixed, fade of 5 ms where notes meet",
+     "why": "no clicks, equal hits"
+    },
+    {
+     "name": "Drive",
+     "set": "light, 1 to 2 dB off the peaks",
+     "why": "second and third partial come up"
+    },
+    {
+     "name": "EQ",
+     "set": "-2 dB at 180 to 250 Hz, Q 0.8; no low cut above 25 Hz",
+     "why": "voice and snare have their body there"
+    },
+    {
+     "name": "Duck, if needed",
+     "set": "3 to 9 dB, 50 to 80 ms, keyed by the kick; less in slow music",
+     "why": "the kick keeps its first moment"
+    },
+    {
+     "name": "Copy, drive",
+     "set": "hard, compressed 10 dB, low cut 100 Hz",
+     "why": "fuzz from the note, not from the sub"
+    },
+    {
+     "name": "Copy, EQ",
+     "set": "+3 dB at 3 kHz, low-pass 6.5 kHz, 24 to 48 dB an octave",
+     "why": "edge without hiss"
+    },
+    {
+     "name": "Copy, fader",
+     "set": "8 to 14 dB under the clean one",
+     "why": "heard on a phone, not noticed on large speakers"
+    },
+    {
+     "name": "Group with the kick",
+     "set": "soft clip 0 to 2 dB, no compressor",
+     "why": "a long note would pull everything down"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what in trap",
+   "basis": "estimate",
+   "text": "The gap between 200 Hz and 1 kHz is left to the voice and the snare. In drill change the first two rows round.",
+   "rows": [
+    {
+     "name": "808, sub",
+     "from": 30,
+     "to": 70,
+     "core": [
+      33,
+      55
+     ],
+     "note": "whole notes, alone here"
+    },
+    {
+     "name": "Kick, chest",
+     "from": 80,
+     "to": 160,
+     "core": [
+      90,
+      130
+     ],
+     "note": "bottom removed, click at 2 to 4 kHz"
+    },
+    {
+     "name": "808, driven copy",
+     "from": 100,
+     "to": 6500,
+     "core": [
+      120,
+      800
+     ],
+     "note": "low in level"
+    },
+    {
+     "name": "Snare, clap",
+     "from": 150,
+     "to": 9000,
+     "core": [
+      180,
+      250
+     ],
+     "note": "and crack at 2 to 5 kHz"
+    },
+    {
+     "name": "Voice",
+     "from": 110,
+     "to": 14000,
+     "core": [
+      300,
+      4000
+     ],
+     "note": "everything else dips for it"
+    },
+    {
+     "name": "Melody, sample",
+     "from": 200,
+     "to": 8000,
+     "core": [
+      400,
+      1500
+     ],
+     "note": "-2 to -4 dB at 1 to 3 kHz under words"
+    },
+    {
+     "name": "Hats",
+     "from": 700,
+     "to": 16000,
+     "core": [
+      7000,
+      12000
+     ],
+     "note": "2 dB less when esses fight"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "60 to 110 beats a minute, trap 130 to 150 felt at half",
+   "range": "60 to 160",
+   "below": "drags",
+   "above": "club music",
+   "basis": "published"
+  },
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-3 to -1.5 LU",
+   "range": "-5 to -1 LU",
+   "below": "words sink into the beat",
+   "above": "the beat turns to a backing track",
+   "moves": "award-nominated rap songs stand 3.2 dB over all else on average, about -1.7 LU by this measure",
+   "basis": "estimate"
+  },
+  {
+   "name": "808 peak against the kick, trap",
+   "sweet": "-1 to +1 dB",
+   "range": "-4 to +3 dB",
+   "below": "a click with no floor",
+   "above": "kick is gone, limiter follows the bass",
+   "moves": "drill -4 to -2",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bottom taken from the kick over an 808",
+   "sweet": "8 to 12 dB below 45 Hz",
+   "range": "0 to 18 dB",
+   "below": "two subs meet, notes wobble",
+   "above": "a knock on a door, if the chest isn't given back",
+   "moves": "12 dB at 30 Hz is one documented hit. In drill: 0",
+   "basis": "estimate"
+  },
+  {
+   "name": "Driven copy of the 808 under the clean one",
+   "sweet": "8 to 14 dB",
+   "range": "4 to 24 dB",
+   "below": "fuzz is the bass",
+   "above": "silent on phones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Top of the driven copy",
+   "sweet": "6.5 kHz, steep",
+   "range": "2 to 9 kHz",
+   "below": "felt, hardly heard",
+   "above": "hiss over the hats",
+   "basis": "once"
+  },
+  {
+   "name": "Duck of the 808",
+   "sweet": "3 to 9 dB, 50 to 80 ms, or none",
+   "range": "0 to 15 dB",
+   "below": "kick is covered",
+   "above": "bass gulps",
+   "moves": "none when the kick has lost its bottom",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression on the beat group",
+   "sweet": "none, or 1.5:1 with 1 to 2 dB",
+   "range": "0 to 3 dB",
+   "below": "no fault",
+   "above": "each long note pulls snare and hats down",
+   "moves": "sample-based beats bear 2:1 and 3 dB",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb on the voice, verse",
+   "sweet": "20 to 30 dB under it",
+   "range": "15 dB under to none at all",
+   "below": "nearer: flow blurs, voice steps back",
+   "above": "further: dry, which is right here",
+   "moves": "R&B 10 to 15",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sides under the middle, whole song",
+   "sweet": "8 to 12 LU",
+   "range": "6 to 16 LU",
+   "below": "as wide as pop: voice and 808 lose weight",
+   "above": "mono: may be wanted",
+   "moves": "all styles average 8.5, this one is the narrowest",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter",
+   "sweet": "9 to 12 dB",
+   "range": "8 to 15 dB",
+   "below": "flat, nothing hits",
+   "above": "a spike of kick with 808: lower the pair by 1 to 2 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master",
+   "sweet": "-9 to -7 LUFS integrated",
+   "range": "-12 to -6 LUFS",
+   "below": "weak in a playlist without levelling",
+   "above": "808 crackles, snare flat",
+   "moves": "-9 LUFS served as a listening copy in one hit",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "On a phone you can tell the notes of the 808, and each word.",
+  "Mute the voice: the beat seems empty in the middle. That is its place.",
+  "Kick and 808 together peak no more than 2 dB over the kick alone, on every note of the line.",
+  "The snare makes you move at low volume.",
+  "When the 808 stops for half a bar, the whole room seems to lift. If nothing changes, it was too quiet or not low enough.",
+  "The voice stays at the same distance while a long bass note comes and goes."
+ ],
+ "faults": [
+  {
+   "hear": "the low end is large in the studio and gone in the club",
+   "cause": "kick and 808 were both cut at 40 to 60 Hz",
+   "fix": "give the bottom back to one, fully"
+  },
+  {
+   "hear": "808 vanishes on phones",
+   "cause": "nearly pure tone",
+   "fix": "driven copy, lift at 100 to 200 Hz, not more sub"
+  },
+  {
+   "hear": "some bass notes shout, others are missing",
+   "cause": "room modes, or a fixed EQ peak under a moving line",
+   "fix": "check with headphones and meter, level per note, no narrow boosts below 100 Hz"
+  },
+  {
+   "hear": "voice ducks with the bass",
+   "cause": "shared bus compressor",
+   "fix": "voice past it, or detector low cut at 100 to 150 Hz"
+  },
+  {
+   "hear": "esses and hats make one long hiss",
+   "cause": "both full at 6 to 9 kHz",
+   "fix": "hats -2 dB there, de-esser on the voice, darker clap"
+  },
+  {
+   "hear": "muddy as soon as the sample plays",
+   "cause": "it brings its own bass and room",
+   "fix": "low cut 150 to 250 Hz, cut its middle channel below 200 Hz"
+  },
+  {
+   "hear": "the beat got small when the voice came in",
+   "cause": "beat was turned down as a whole",
+   "fix": "only the melody down by 3 dB, kick, snare and 808 back up"
+  },
+  {
+   "hear": "808 clicks at note changes",
+   "cause": "cut waves, overlapping tails",
+   "fix": "fade 3 to 10 ms, one voice, slides instead of new hits"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Older sample-based beats",
+   "change": "The break or sample is the record: leave its room and hiss, high cut 10 to 14 kHz. Kick and snare 2 dB louder than in trap, clipped, group compressor at 3 dB with a release in time. Bass guitar or filtered sub between the hits. Slap on the voice."
+  },
+  {
+   "name": "Drill",
+   "change": "Kick keeps its lows, the 808 slides above and around it with a shelf of -4 dB below 55 Hz, or ducks deeply at each kick. Dry, hard voice, hats and percussion wider. -8 LUFS and louder."
+  },
+  {
+   "name": "Slow R&B, bass in front",
+   "change": "A played kick with a machine kick below it. Bass guitar crushed on a second path and given a sub from a generator, until it acts like an 808. Bass and guitar dip slightly at each kick. The voice gets a plainly heard old-style reverb. Light bus work. It holds because little else lives below 200 Hz."
+  },
+  {
+   "name": "Melodic trap",
+   "change": "Voice tuned hard, eighth echo, plate 1.5 s at -15 dB, stacks in the hook. Melody and voice share the top: melody dark, voice bright."
+  },
+  {
+   "name": "Distorted, aggressive",
+   "change": "808 is meant to break up: drive on the whole sound, clipped with the kick by 3 to 4 dB. Keep a clean sine at the root underneath, or the pitch goes."
+  },
+  {
+   "name": "Club version",
+   "change": "808 5 to 10 % shorter, everything below 150 Hz mono, voice 1 LU lower, intro and end with drums only."
+  }
+ ],
+ "notes": [
+  "Spectrum of hits: the energy of hip-hop has its balance point low, at 662 Hz, against 868 Hz in pop. That comes from the bass, not from a dull top: the slope from 100 Hz to 10 kHz is even brighter than in pop. So a trap mix is dark below and bright above, with room in the middle.",
+  "Its strongest low peak stood about 5 dB over electronic music and 8 dB over pop and rock in the same study. Compare only with references of the same kind.",
+  "Pop, rap and rock have the least distance between loud and quiet moments of ten styles measured. Even words and even drums are part of the sound.",
+  "Order of the groups on the meter: drums hottest, music and voices plainly under them. By ear the voice still leads, since it holds the middle.",
+  "One engineer in the style never puts a limiter on the mix bus, another works into colour and soft clipping. Both keep compression away from the sum.",
+  "Key matters: a line around F to A (44 to 55 Hz) is strong on most systems. Below D (37 Hz) many speakers play only the overtones, so the driven copy has to carry it.",
+  "Times: at 140 a sixteenth is 107 ms, an eighth 214. At 90 a sixteenth is 167 ms, an eighth 333. The release of the voice compressor follows a 32nd (rap-vocals).",
+  "Left for mastering: 1 dB of tone, 2 to 4 dB of limiting or clipping, the ceiling. The balance of 808 and kick can't be changed there without moving the voice. Hand over an instrumental and a version with the voice 0.5 dB up."
+ ],
+ "refs": [
+  {
+   "name": "Lead-vocal level in recordings of popular music 1946 to 2020, Gerdes and Siedenburg, JASA Express Letters, April 2023",
+   "url": "https://www.geidai.ac.jp/~marui/course_enshu_2024/gerdes_siedenburg_202304.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Spectral Characteristics of Popular Commercial Recordings 1950 to 2010, AES convention paper, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Mastering trends in 2024, survey of 54 songs, iZotope, July 2024",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Dynamic Range Across Music Genres, Kirchberger and Russo, Trends in Hearing, 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753356",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Tempo and genre, Learning Music, Ableton",
+   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Tempo in music, Native Instruments",
+   "url": "https://blog.native-instruments.com/tempo-in-music/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "rap-vocals",
+  "kick-and-bass",
+  "sub-level",
+  "harmonics-for-small-speakers",
+  "voice-over-a-finished-beat",
+  "tuning-the-low-end",
+  "drum-group",
+  "kick-and-bass-ducking"
+ ],
+ "terms": [
+  "hip hop",
+  "trap",
+  "808",
+  "drill",
+  "boom bap",
+  "rap beat",
+  "R&B",
+  "RnB",
+  "grime",
+  "half-time",
+  "phonk"
+ ]
+}

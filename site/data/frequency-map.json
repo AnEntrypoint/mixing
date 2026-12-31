@@ -1,0 +1,540 @@
+{
+ "slug": "frequency-map",
+ "title": "Map of the frequencies",
+ "section": "basics",
+ "summary": "Which range does what, where each instrument and voice has its weight, its trouble and its bite, and which note lies at which frequency. Use it to know where to look before you turn an equalizer.",
+ "choose": "Use it when you hear a fault and need a first place to search, when you plan which part gets which range, and when you set a low cut (a filter that removes everything under a point). Do not use it as a list of settings. The numbers move with the note, the singer and the room, so search within the band and decide by ear (eq-by-ear). If two parts share the same octave, change the notes or the sound first: no map helps there.",
+ "why": "A pitched sound is a stack: the fundamental, which is the note itself, and harmonics (overtones) at 2, 3, 4 times that frequency and up. The fundamental gives weight, harmonics 2 to 5 give body, the higher ones give words, bite and shine. All instruments follow this scheme, so faults of the same kind lie in about the same place on each of them. The ear is most sensitive from about 2 to 5 kHz (see hearing-and-loudness), so a little too much there hurts before it would be noticed elsewhere.",
+ "steps": [
+  "Write down what the parts play. For each one take the lowest note of this piece and its frequency: A1 is 55 Hz, A2 110, A3 220, A4 440, each octave doubles. For parts made of notes in a sequencer this is more reliable than an analyser, because a resonant filter can show its largest peak far above the note.",
+  "Mark parts whose lowest notes fall in the same octave and that play at the same time. Those will clash. Move one of them up or down an octave, or give it another moment, before you equalize.",
+  "Give each octave below 250 Hz one owner at a time: for example kick 45 to 60 Hz, bass 60 to 120 Hz. Everything else gets a low cut just under its lowest note. Raise the cut until you hear the part get thinner in the full mix, then go back by a fifth of the value (from 150 to 120 Hz).",
+  "Say in one word what is wrong: boomy, boxy, nasal, harsh, hissing, dull. Look the word up in the first chart and put a bell (a rounded lift or cut) there, Q about 2 (Q is the narrowness: 1 is wide, 8 is a slit).",
+  "Lift the bell by 6 dB, sweep slowly across the band at low volume and note where the fault becomes strongest. Then turn the lift into a cut of 2 to 4 dB. Check with the bypass button at equal loudness.",
+  "Give each part one place where it may be strongest, a zone about an octave wide, and trim others there. A family helps: pads high and wide, squelching lines in the upper middle, gritty deep sounds in the low middle.",
+  "Watch the sum. In the two ranges where most parts pile up, 200 to 800 Hz and 2 to 6 kHz, ask for each part whether it has to be there. Lower the ones that do not.",
+  "Leave the very top to percussion and breath. If everything reaches above 10 kHz, nothing sparkles: put a gentle low-pass at 8 to 12 kHz on pads, bass and dull keys."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "What each range does",
+   "basis": "estimate",
+   "text": "Ranges overlap and the borders are soft. The dark part is where the character is strongest.",
+   "rows": [
+    {
+     "name": "Rumble",
+     "from": 20,
+     "to": 35,
+     "core": [20, 30],
+     "note": "steps, wind, engine noise. Little musical content, uses up headroom"
+    },
+    {
+     "name": "Sub",
+     "from": 30,
+     "to": 60,
+     "core": [40, 60],
+     "note": "felt more than heard, missing on small speakers"
+    },
+    {
+     "name": "Bass, weight",
+     "from": 60,
+     "to": 120,
+     "core": [60, 100],
+     "note": "size of kick and bass, low notes of piano and guitar"
+    },
+    {
+     "name": "Warmth, boom",
+     "from": 100,
+     "to": 250,
+     "core": [120, 200],
+     "note": "warm in one part, boomy in five"
+    },
+    {
+     "name": "Mud, box",
+     "from": 200,
+     "to": 500,
+     "core": [250, 400],
+     "note": "cardboard, closed rooms, crowded low chords"
+    },
+    {
+     "name": "Body, honk",
+     "from": 500,
+     "to": 1500,
+     "core": [800, 1300],
+     "note": "what a telephone keeps. Too much sounds nasal or like a horn"
+    },
+    {
+     "name": "Speech, bite, hurt",
+     "from": 1500,
+     "to": 5000,
+     "core": [2000, 4000],
+     "note": "words, pick, beater, snare crack. First range to tire the ear"
+    },
+    {
+     "name": "Esses, edge",
+     "from": 4500,
+     "to": 9000,
+     "core": [5000, 8000],
+     "note": "sibilance, hard cymbals, fizz of distorted guitar"
+    },
+    {
+     "name": "Air",
+     "from": 9000,
+     "to": 18000,
+     "core": [10000, 14000],
+     "note": "breath, shimmer, room. Hiss comes with it"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "From the lowest to the highest note",
+   "basis": "published",
+   "text": "Fundamentals only, rounded. Harmonics reach far higher. A low cut may go to just under the lowest note that is really played.",
+   "rows": [
+    {
+     "name": "Piano",
+     "from": 28,
+     "to": 4186,
+     "note": "most of what a band hears is 275 Hz and up"
+    },
+    {
+     "name": "Bass guitar",
+     "from": 41,
+     "to": 262,
+     "note": "five strings from 31"
+    },
+    {
+     "name": "Double bass",
+     "from": 41,
+     "to": 247,
+     "note": "bow and finger noise at 700 Hz to 3 kHz"
+    },
+    {
+     "name": "Bass voice",
+     "from": 87,
+     "to": 330,
+     "note": "baritone 87 to 349"
+    },
+    {
+     "name": "Tenor voice",
+     "from": 130,
+     "to": 523,
+     "note": "contralto 175 to 698"
+    },
+    {
+     "name": "Soprano voice",
+     "from": 262,
+     "to": 1047,
+     "note": ""
+    },
+    {
+     "name": "Guitar",
+     "from": 82,
+     "to": 1400,
+     "note": "low tunings reach 62 or lower"
+    },
+    {
+     "name": "Cello",
+     "from": 65,
+     "to": 659,
+     "note": "viola 131 to 1047"
+    },
+    {
+     "name": "Violin",
+     "from": 196,
+     "to": 2637,
+     "note": "a low cut at 180 is safe"
+    },
+    {
+     "name": "Trombone",
+     "from": 82,
+     "to": 466,
+     "note": "horn 62 to 699, bassoon 58 to 932"
+    },
+    {
+     "name": "Trumpet",
+     "from": 165,
+     "to": 932,
+     "note": "clarinet 147 to 1865"
+    },
+    {
+     "name": "Flute",
+     "from": 262,
+     "to": 2093,
+     "note": "oboe 233 to 1397"
+    },
+    {
+     "name": "Tenor saxophone",
+     "from": 104,
+     "to": 659,
+     "note": "baritone 65 to 440"
+    },
+    {
+     "name": "Harp",
+     "from": 31,
+     "to": 3322,
+     "note": "timpani 87 to 349"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where to look, part by part",
+   "basis": "several",
+   "text": "Places to search, gathered from engineers' articles and a microphone maker. Rows for electronic kick, electric bass and cymbals are our own estimate. The centre moves with the note and the player.",
+   "head": [
+    "Part",
+    "Weight",
+    "Trouble",
+    "Bite and clarity",
+    "Top"
+   ],
+   "rows": [
+    [
+     "Sung voice",
+     "100 to 250 Hz",
+     "box 200 to 400 Hz (thin out within 180 to 600), nasal 800 Hz to 1.5 kHz",
+     "2 to 4 kHz, soon too much",
+     "air 7 to 12 kHz"
+    ],
+    [
+     "Speech",
+     "85 to 250 Hz",
+     "warmth under 250 Hz covers consonants on small speakers",
+     "vowels 350 Hz to 2 kHz, consonants 1.5 to 4 kHz",
+     "esses 4 to 7 kHz"
+    ],
+    [
+     "Recorded kick",
+     "70 to 100 Hz",
+     "box 150 to 400 Hz, rumble below 50",
+     "beater 3 to 5 kHz",
+     "edge 5 to 8 kHz"
+    ],
+    [
+     "Electronic kick",
+     "45 to 60 Hz, thump to 120",
+     "150 to 350 Hz",
+     "click 2 to 6 kHz",
+     "rarely needed above 10 kHz"
+    ],
+    [
+     "Snare",
+     "100 to 250 Hz, fat up to 400",
+     "box and ring 250 Hz to 1.5 kHz, often two narrow tones",
+     "crack 3 to 5 kHz",
+     "crisp 4 to 8, wires 8 to 12 kHz"
+    ],
+    [
+     "Electric bass",
+     "50 to 120 Hz",
+     "180 to 350 Hz",
+     "finger or pick 700 Hz to 3 kHz",
+     "string noise above 5 kHz"
+    ],
+    [
+     "Electric guitar",
+     "warmth 125 to 250 Hz",
+     "boom under 80, mud 150 to 300 Hz",
+     "bite 800 Hz to 3 kHz, crisp 3 to 5 kHz",
+     "fizz 5 to 10 kHz"
+    ],
+    [
+     "Acoustic guitar",
+     "100 to 200 Hz",
+     "boom 80 to 150, box 150 to 300, honk 800 Hz to 1.5 kHz",
+     "2.5 to 5 kHz",
+     "jangle 5 to 10 kHz"
+    ],
+    [
+     "Piano",
+     "60 to 200 Hz when alone",
+     "box near 250 Hz, pedal thumps in the lows",
+     "1.5 to 4 kHz",
+     "8 kHz and up"
+    ],
+    [
+     "Cymbals and hats",
+     "300 to 600 Hz clang",
+     "clang, spill of the other drums",
+     "stick 2 to 5 kHz",
+     "8 to 14 kHz"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "The two shallow dips of a finished dance track",
+   "basis": "estimate",
+   "text": "Drawn against a straight falling line, not against flat. That the dips lie at about 200 to 800 Hz and 2 to 6 kHz is taught; the depths are ours. It is a picture of what well sorted parts add up to, not a curve to put on the mix.",
+   "curves": [
+    {
+     "name": "Tendency",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 70,
+       "db": 1.5,
+       "q": 0.8
+      },
+      {
+       "shape": "bell",
+       "hz": 400,
+       "db": -2,
+       "q": 0.7
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": -1.5,
+       "q": 0.9
+      }
+     ]
+    },
+    {
+     "name": "Gone too far, hollow",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 90,
+       "db": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 600,
+       "db": -6,
+       "q": 0.5
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut on a part",
+   "sweet": "just under its lowest note: 0.8 to 0.95 of that frequency",
+   "range": "none to 2 times the lowest note",
+   "below": "rumble and spill stay in",
+   "above": "thin, the note itself weakens",
+   "moves": "higher in dense mixes, where harmonics carry the part",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip of the whole mix, low middle",
+   "sweet": "200 to 800 Hz, shallow",
+   "range": "0 to 4 dB under the straight line",
+   "below": "muddy, kick and bass have no room",
+   "above": "hollow, no body on small speakers",
+   "moves": "a style habit of dance music. Rock, folk and jazz keep more here",
+   "basis": "once"
+  },
+  {
+   "name": "Dip of the whole mix, upper middle",
+   "sweet": "2 to 6 kHz, shallow",
+   "range": "0 to 4 dB under the straight line",
+   "below": "tires and hurts when loud",
+   "above": "voices and snares lose their words and crack",
+   "moves": "deeper for loud play in clubs",
+   "basis": "once"
+  },
+  {
+   "name": "Search range for mud and box",
+   "sweet": "150 to 400 Hz",
+   "range": "100 to 600 Hz",
+   "below": "you are in the boom",
+   "above": "you are in the honk",
+   "moves": "lower for big drums, higher for small guitars",
+   "basis": "several"
+  },
+  {
+   "name": "Search range for attack and bite",
+   "sweet": "3 to 5 kHz",
+   "range": "1.5 to 8 kHz",
+   "below": "nasal",
+   "above": "only hiss",
+   "moves": "lower for bass and big drums",
+   "basis": "several"
+  },
+  {
+   "name": "Consonants of speech",
+   "sweet": "1.5 to 4 kHz",
+   "range": "1 to 5 kHz",
+   "below": "words blur",
+   "above": "lisping, sharp",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Esses",
+   "sweet": "4 to 7 kHz",
+   "range": "4 to 10 kHz",
+   "below": "you cut words",
+   "above": "you cut air and miss the ess",
+   "moves": "higher for small voices",
+   "basis": "published"
+  },
+  {
+   "name": "Air of a voice",
+   "sweet": "7 to 12 kHz",
+   "range": "6 to 16 kHz",
+   "below": "lifts the esses",
+   "above": "lifts only hiss",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Weight of a dance kick and sub",
+   "sweet": "45 to 60 Hz",
+   "range": "35 to 80 Hz",
+   "below": "most systems do not play it",
+   "above": "small and boxy",
+   "moves": "key of the piece: F1 is 43.7, G1 49, A1 55 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slope of the whole mix on an analyser",
+   "sweet": "-4.5 dB per octave from 100 Hz to 10 kHz",
+   "range": "-6 to -3 dB per octave",
+   "below": "bright, thin, tiring",
+   "above": "dull, muffled",
+   "moves": "brighter in pop and rock, darker in jazz and dub",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can say for each part in which octave it is strongest, and no two leading parts give the same answer.",
+  "On an analyser with a tilt of 4.5 dB per octave the mix lies roughly level from 60 Hz to 10 kHz, with no single peak more than 5 dB over its neighbours apart from kick and bass.",
+  "Muting one part leaves a hole that you can name: weight, warmth, words or sparkle.",
+  "A search with a lifted bell shows one clear worst place. If it is ugly everywhere, the fault is not one of frequency."
+ ],
+ "faults": [
+  {
+   "hear": "boomy, one note larger than the others",
+   "cause": "a room resonance or a strong fundamental at 80 to 200 Hz",
+   "fix": "cut 2 to 6 dB, Q 3 to 6, at that note. Check on headphones that it is not your room, see room-modes"
+  },
+  {
+   "hear": "muddy though each part is fine",
+   "cause": "five parts with some warmth each at 150 to 400 Hz",
+   "fix": "leave it in one or two, take 2 to 4 dB from the rest, see mud-and-boxiness"
+  },
+  {
+   "hear": "thin after all the low cuts",
+   "cause": "cuts set in solo and too high",
+   "fix": "lower them by a third until the part has its weight in the mix"
+  },
+  {
+   "hear": "hurts when turned up",
+   "cause": "many parts strong at 2 to 5 kHz",
+   "fix": "lower the least important ones there by 2 to 3 dB, see harsh-mix"
+  },
+  {
+   "hear": "bright but not clear",
+   "cause": "air lifted, bite missing",
+   "fix": "less above 8 kHz, 1 to 2 dB more at 2 to 4 kHz on the lead only"
+  },
+  {
+   "hear": "a vowel sticks out, others do not",
+   "cause": "a formant, a resonance of the mouth, meets a static lift",
+   "fix": "dynamic cut there, or ride the word, see vocal-eq"
+  },
+  {
+   "hear": "the cut does nothing",
+   "cause": "the energy you see is a harmonic of another part",
+   "fix": "mute parts one by one to find whose it is"
+  }
+ ],
+ "variants": [
+  {
+   "name": "By note",
+   "change": "Set cuts and lifts at multiples of the note: for a bass on A1 look at 55, 110 and 165 Hz. Exact for parts on one note, useless for parts that move over octaves."
+  },
+  {
+   "name": "By word",
+   "change": "Go from the word (boxy, nasal, sharp) to the band. Quick, works for everything recorded."
+  },
+  {
+   "name": "By material",
+   "change": "For effects, squelches and noises: 1 to 10 kHz decides crinkle and plastic, below 1 kHz decides throat and body. A broad lift up there reads as a sheet of plastic, a narrow one as a resonating body. In the middle small cuts change the structure, broad ones take away too much."
+  },
+  {
+   "name": "By picture",
+   "change": "Watch four groups (kick and bass, percussion, synths, effects) in different colours on one analyser. Wins for finding who covers whom."
+  },
+  {
+   "name": "While choosing sounds",
+   "change": "Keep an analyser on the output, fill upward: kick and bass, one sound for the middle, pads, percussion on top. Take a new sound only when it fills a hole in range or in left and right. See sounds-that-fit."
+  }
+ ],
+ "notes": [
+  "Notes and frequencies: E1 41.2, F1 43.7, G1 49, A1 55, C2 65.4, E2 82.4, A2 110, C3 131, C4 262 (middle C), A4 440, C5 523, C6 1047 Hz. Programs count octaves differently: some call 262 Hz C3.",
+  "Vowels are two resonances of the mouth. For adult men, roughly: \"ee\" 270 and 2290 Hz, \"a\" as in father 730 and 1090, \"oo\" 300 and 870. A third lies near 2.2 to 3 kHz. A fixed cut at 300 or 700 Hz therefore changes some vowels and leaves others alone.",
+  "Trained opera voices have an extra peak at 2 to 3 kHz, where an orchestra has already fallen off. That is how they carry without a microphone. A pop voice gets the same space from a dip of 1 to 2 dB in the accompaniment there, with less risk of harshness than from a lift.",
+  "Guitar speakers fall off above about 4 kHz. Large lifts up there bring noise. If guitar, snare, synths and voice all want 2 to 4 kHz, take it from the cymbals first, then from the part of lowest rank.",
+  "Lifting a kick below 80 Hz is felt more than heard, so it is easily overdone. Read the meter too.",
+  "Alarms, screams and crying sit at 1 to 3 kHz and people react to them first. In games put alerts and hits there and leave that band open in the music. An explosion may be deep if it also has plenty of 1 to 3 kHz.",
+  "A smile curve is a tendency, not a goal. Without presence between 500 Hz and 2 kHz a mix disappears on a telephone.",
+  "A piano in mono turns boxy easily: a wide cut of 1 dB near 255 Hz with as much lift near 1.6 kHz in the middle channel has solved it.",
+  "An analyser misleads on moving, resonant sounds. For samples find the fundamental first: the lowest steady peak while the note rings."
+ ],
+ "refs": [
+  {
+   "name": "Playing Ranges of Instruments, Georgia State University, undated",
+   "url": "https://hyperphysics.gsu.edu/hbase/Music/orchins.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Audio Frequencies, reference page, modified 10 February 2025",
+   "url": "https://zytrax.com/tech/audio/audio.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "A Guide to Audio Processing and FX For Podcasting, microphone maker's guide, updated 21 March 2022",
+   "url": "https://rode.com/en/about/news-info/a-guide-to-audio-processing-and-fx-for-podcasting",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Vowel formant table after a study of 1952, Princeton University course page",
+   "url": "https://www.cs.princeton.edu/courses/archive/spr99/cs325/formants.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The Singing Formant, Georgia State University, undated",
+   "url": "https://hyperphysics.gsu.edu/hbase/Music/singfor.html",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "hearing-and-loudness",
+  "masking",
+  "eq-by-ear",
+  "high-pass-filters",
+  "making-room-with-eq",
+  "mud-and-boxiness",
+  "tonal-balance",
+  "bass-bands"
+ ],
+ "terms": [
+  "frequency chart",
+  "EQ cheat sheet",
+  "Hz",
+  "note to frequency",
+  "instrument ranges",
+  "sub bass",
+  "mids",
+  "presence",
+  "air",
+  "formant",
+  "boxy",
+  "nasal",
+  "boomy"
+ ]
+}

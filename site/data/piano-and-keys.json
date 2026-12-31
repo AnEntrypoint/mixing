@@ -1,0 +1,580 @@
+{
+ "slug": "piano-and-keys",
+ "title": "Piano, organ and electric piano",
+ "section": "parts",
+ "summary": "Keys span the whole range of a mix and can fill all of it. Thin the lows as soon as a bass plays, tame the hammer width, choose compression by tempo, and keep the chords out of the voice's way.",
+ "choose": "For grand and upright piano, sampled piano, electric pianos, organs and other keyboards that play chords. For synth chords and pads see pads-and-atmospheres, for short sequenced notes plucks-and-arps. When a piano plays alone or with one voice, use little more than level and room. When the left hand doubles the bass, the best tool is fewer notes, played higher.",
+ "why": "A piano's strings run from 27.5 Hz to 4.19 kHz, with hammer noise and overtones above. In a band only what lies from about 275 Hz upwards is really heard as piano: below it, bass and kick are louder. The note begins with a hammer blow, then falls slowly, so its peaks are high and its tail is long. A compressor mostly changes the ratio of the two. Close microphone pairs hear low strings in one and high strings in the other. That is why a recorded piano can seem as wide as the room and collapse in mono.",
+ "steps": [
+  "Say what the keys do in this song: the main instrument, chords behind a voice, rhythm, or colour. Listen with bass and drums. If the left hand plays the bass line too, move it up an octave or mute its lowest notes before you EQ.",
+  "Listen in mono first. If a recorded piano turns hollow or notes change their level, delay one microphone against the other in steps of 0.1 ms, up to about 2 ms, until the low middle is fullest. Or flip one polarity. If nothing helps, use one channel and add width with a room.",
+  "Set the width. Below 150 Hz both sides equal. The rest at about 75 % in a band, 100 % alone. No listener sits inside the piano: if low notes run left and high notes run right, it is still too wide.",
+  "High-pass, 12 dB an octave: none or 25 to 35 Hz alone, 60 to 120 Hz with a bass, up to 250 Hz when it only adds rhythm to a dense mix. Raise it until the chords lose body, then go back.",
+  "Clear the box. A wide cut of 1 to 3 dB between 200 and 400 Hz, Q about 1. If the box is only there in mono, cut in the middle channel alone, about 1 dB near 255 Hz, and give 1 dB back near 1.6 kHz.",
+  "If it should be found more easily, lift 1 to 3 dB wide at 1.5 to 3 kHz for the hammer or a shelf of 1 to 2 dB from 8 kHz for air. If a voice sings, leave 2 to 4 kHz alone or cut it only while there is singing.",
+  "Compress by tempo, 2:1, 2 to 4 dB on loud chords. Rhythmic part: attack 17 to 20 ms, release 75 to 150 ms. Ballad: attack 30 to 60 ms, release 200 to 350 ms. Listen to the tail: if it swells after the blow, make the release longer or reduce less.",
+  "Room by tempo. Start with 1 s of decay. In a ballad 1.5 s or longer with about 120 ms of pre-delay (the pause before the reverb). From about 100 BPM up shorten both, or runs blur.",
+  "Ride it. Chords 1 to 2 dB down while the voice sings, up between the lines. Look for the loudest single chords and lower those by hand."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Three jobs, three curves",
+   "basis": "estimate",
+   "text": "The corner frequencies follow the text. The band curve is thin on its own and right beside a bass.",
+   "curves": [
+    {
+     "name": "Alone",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 250,
+       "db": -1,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 1
+      }
+     ]
+    },
+    {
+     "name": "With bass, drums and voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 90,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -2.5,
+       "q": 0.9
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -1.5,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 1.5
+      }
+     ]
+    },
+    {
+     "name": "Rhythm in a dense pop or house mix",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 220,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 500,
+       "db": -2,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 2200,
+       "db": 2.5,
+       "q": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "One chord, two compressors",
+   "basis": "estimate",
+   "text": "Gain after a loud chord at time 0, 4 dB of reduction. The tail stays above the threshold for about 250 ms. The quick setting lets the level come back within the beat and pushes. The slow one lets the whole blow through and follows the chord calmly.",
+   "x": "ms",
+   "y": "gain, dB",
+   "lines": [
+    {
+     "name": "Rhythmic: attack 18 ms, release 100 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -1.7
+      ],
+      [
+       18,
+       -2.5
+      ],
+      [
+       40,
+       -3.6
+      ],
+      [
+       80,
+       -3.9
+      ],
+      [
+       250,
+       -3.9
+      ],
+      [
+       300,
+       -2.4
+      ],
+      [
+       350,
+       -1.4
+      ],
+      [
+       450,
+       -0.5
+      ],
+      [
+       600,
+       -0.1
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "text": "pushes, back in one beat at 110"
+    },
+    {
+     "name": "Ballad: attack 45 ms, release 280 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -0.8
+      ],
+      [
+       18,
+       -1.3
+      ],
+      [
+       40,
+       -2.4
+      ],
+      [
+       80,
+       -3.3
+      ],
+      [
+       250,
+       -4
+      ],
+      [
+       300,
+       -3.3
+      ],
+      [
+       350,
+       -2.8
+      ],
+      [
+       450,
+       -2
+      ],
+      [
+       600,
+       -1.1
+      ],
+      [
+       1000,
+       -0.3
+      ]
+     ],
+     "text": "hammer whole, tail even"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Piano in a trio, seen from a table near the stage",
+   "basis": "once",
+   "text": "The taught places of one jazz mix: low microphone 75 % left, high microphone 35 % right, bass 20 % right against it, drums drawn in to half width. Depth is ours.",
+   "items": [
+    {
+     "name": "Piano, low microphone",
+     "pan": -75,
+     "width": 14,
+     "depth": 24,
+     "note": "body and left hand"
+    },
+    {
+     "name": "Piano, high microphone",
+     "pan": 35,
+     "width": 14,
+     "depth": 34,
+     "note": "hammers and right hand"
+    },
+    {
+     "name": "Double bass",
+     "pan": 20,
+     "width": 8,
+     "depth": 14,
+     "note": "against the low strings of the piano"
+    },
+    {
+     "name": "Drums",
+     "pan": 0,
+     "width": 50,
+     "depth": 58,
+     "note": "overheads at 50 % each side"
+    },
+    {
+     "name": "Room",
+     "pan": 0,
+     "width": 90,
+     "depth": 88,
+     "note": "one small stage for all"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Other keys",
+   "basis": "estimate",
+   "text": "Starting values in a band. The first move is where most of the gain lies.",
+   "head": [
+    "Instrument",
+    "Low cut in a band",
+    "First move",
+    "Compression",
+    "Place and room"
+   ],
+   "rows": [
+    [
+     "Upright piano",
+     "90 to 130 Hz",
+     "cut 2 to 4 dB at 300 to 500 Hz",
+     "2:1, 2 to 4 dB",
+     "half width, short room"
+    ],
+    [
+     "Electric piano with tines (bell tone)",
+     "80 to 120 Hz",
+     "cut 2 to 3 dB at 200 to 350 Hz, lift 2 dB at 2 to 3 kHz",
+     "3:1, attack 20 ms, 2 to 4 dB on barking notes",
+     "slow stereo tremolo or chorus, little room"
+    ],
+    [
+     "Electric piano with reeds (nasal)",
+     "100 to 150 Hz",
+     "cut 2 dB at 700 Hz to 1 kHz if it honks, gentle drive",
+     "2:1, 1 to 3 dB",
+     "20 to 40 % aside, spring or short plate"
+    ],
+    [
+     "Tonewheel organ",
+     "80 to 120 Hz, none if its pedals are the bass",
+     "fewer drawbars, then cut 2 dB at 300 Hz",
+     "none, its level is already steady",
+     "rotating speaker, 60 to 80 % wide, lows in the middle"
+    ],
+    [
+     "Electric clavichord (funk)",
+     "120 to 180 Hz",
+     "cut 2 dB at 400 Hz, lift 2 dB at 1.5 to 3 kHz",
+     "4:1, attack 10 ms, 3 to 5 dB",
+     "40 to 60 % aside, dry"
+    ],
+    [
+     "Sampled or layered piano",
+     "100 to 250 Hz",
+     "switch its own reverb off, softer velocities",
+     "often none, samples are even",
+     "width down to 60 to 75 %, room of the song"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Recorded piano in a song",
+   "basis": "estimate",
+   "text": "Order and values in one view. Every stage may be left out.",
+   "blocks": [
+    {
+     "name": "Phase",
+     "set": "one microphone 0 to 2 ms later, by ear in mono",
+     "why": "firm low middle"
+    },
+    {
+     "name": "Width",
+     "set": "equal below 150 Hz, 75 % above",
+     "why": "no hammers in both ears"
+    },
+    {
+     "name": "High-pass",
+     "set": "90 Hz, 12 dB an octave",
+     "why": "room for the bass"
+    },
+    {
+     "name": "EQ",
+     "set": "-2.5 dB at 300 Hz, Q 0.9",
+     "why": "box and mud"
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1, 18 ms, 100 ms, 2 to 4 dB",
+     "why": "chords even, hammer kept"
+    },
+    {
+     "name": "Dynamic cut",
+     "set": "2 to 4 kHz, 2 dB, keyed by the voice",
+     "why": "words first"
+    },
+    {
+     "name": "Reverb send",
+     "set": "1 s, damping from 5 kHz, 12 dB under",
+     "why": "one place in the room"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "High-pass",
+   "sweet": "60 to 120 Hz with a bass, none to 35 Hz alone",
+   "range": "none to 250 Hz",
+   "below": "left hand and bass blur",
+   "above": "a tinkling toy",
+   "moves": "highest for house chords and dense pop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cut on the box",
+   "sweet": "1 to 3 dB at 200 to 400 Hz, Q 1",
+   "range": "0 to 5 dB",
+   "below": "thick, woolly chords",
+   "above": "hollow, all hammer",
+   "moves": "uprights 300 to 500 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1",
+   "range": "1.5:1 to 4:1",
+   "below": "loud chords still jump out",
+   "above": "blow and tail equally loud",
+   "moves": "jazz: beside the dry sound at 1.7:1 and a few dB",
+   "basis": "several"
+  },
+  {
+   "name": "Attack and release, rhythmic part",
+   "sweet": "17 to 20 ms, 75 to 150 ms",
+   "range": "5 to 40 ms, 50 to 250 ms",
+   "below": "hammer dulled, tail flutters",
+   "above": "no grip",
+   "moves": "shorter at high tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Attack and release, ballad",
+   "sweet": "30 to 60 ms, 200 to 350 ms",
+   "range": "20 to 100 ms, 150 ms to 1 s",
+   "below": "held chords breathe",
+   "above": "the next chord starts too soft",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Reduction on loud chords",
+   "sweet": "2 to 4 dB",
+   "range": "0 to 6 dB, more as a pop effect",
+   "below": "uneven",
+   "above": "tail swells, pedal noise and room come up",
+   "moves": "jazz and classical 0 to 2",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width in a band",
+   "sweet": "about 75 %",
+   "range": "40 to 100 %",
+   "below": "loses its size",
+   "above": "low notes run left, high ones right, hollow in mono",
+   "moves": "100 % alone",
+   "basis": "once"
+  },
+  {
+   "name": "Equal on both sides below",
+   "sweet": "150 Hz",
+   "range": "100 to 250 Hz",
+   "below": "lows wander, bass blurs",
+   "above": "narrow body",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb decay",
+   "sweet": "1 s, ballad 1.5 s or longer",
+   "range": "0.6 to 3 s",
+   "below": "dry studio",
+   "above": "runs blur",
+   "moves": "shorter above 100 BPM",
+   "basis": "once"
+  },
+  {
+   "name": "Pre-delay in a ballad",
+   "sweet": "about 120 ms",
+   "range": "40 to 150 ms",
+   "below": "blow is covered by the room",
+   "above": "heard as an echo",
+   "moves": "much shorter from 100 BPM up: 10 to 40 ms",
+   "basis": "once"
+  },
+  {
+   "name": "Where the reverb is damped",
+   "sweet": "from 5 kHz natural, from 8 kHz bright",
+   "range": "3 to 12 kHz",
+   "below": "dull cloud",
+   "above": "hissing tail",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Chords under a lead voice",
+   "sweet": "5 to 9 LU under it",
+   "range": "3 to 14 LU",
+   "below": "song loses its harmony",
+   "above": "words fight with the right hand",
+   "moves": "closer when the piano is the only partner",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Every chord change can be heard at low volume, and the voice loses no word when the piano enters.",
+  "In mono no note vanishes and the low middle does not turn hollow.",
+  "Mute it: harmony and warmth go, the bass line stays exactly as clear as before.",
+  "The compressor's needle is back near zero before the next loud chord in a rhythmic part.",
+  "Pedal thumps are not heard in the mix. If they are, there is too much lift in the lows."
+ ],
+ "faults": [
+  {
+   "hear": "muddy as soon as the bass plays",
+   "cause": "left hand and bass share 60 to 250 Hz",
+   "fix": "play fewer low notes, then low cut 90 to 120 Hz and -2 dB at 250 Hz"
+  },
+  {
+   "hear": "boxy in mono, fine in stereo",
+   "cause": "low middle adds up in the middle channel",
+   "fix": "cut 1 to 2 dB near 250 Hz in the middle only, give a little back near 1.6 kHz"
+  },
+  {
+   "hear": "huge and hollow",
+   "cause": "close pair over the hammers",
+   "fix": "75 % width, lows equal, or one channel plus a room"
+  },
+  {
+   "hear": "tail swells after each chord",
+   "cause": "release too short, too much reduction",
+   "fix": "200 ms or longer, 2 dB less"
+  },
+  {
+   "hear": "hard, clanging tone",
+   "cause": "loud playing recorded close, or a lift at 2 to 4 kHz",
+   "fix": "cut 2 dB wide at 2.5 kHz, soften with a slower attack or a dull room. A softer sample layer helps more"
+  },
+  {
+   "hear": "runs blur",
+   "cause": "reverb too long for the tempo",
+   "fix": "under 1 s, pre-delay 10 to 30 ms, 3 dB less send"
+  },
+  {
+   "hear": "thumps on pedal changes",
+   "cause": "lift in the lows, or a compressor that raises gaps",
+   "fix": "low cut 60 Hz or higher, less reduction, lower single thumps by hand"
+  },
+  {
+   "hear": "sampled piano stands in another place than the band",
+   "cause": "its own hall is still on",
+   "fix": "switch it off and send the piano to the room of the mix"
+  },
+  {
+   "hear": "electric piano loses its movement in mono",
+   "cause": "stereo tremolo cancels: one side rises while the other falls",
+   "fix": "tremolo in level on both sides, or accept it and keep the part strong without it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slow optical or quick transistor type",
+   "change": "A light-dependent compressor suits sparse, long chords. A fast transistor type suits busy, percussive playing and house stabs (compressor-types)."
+  },
+  {
+   "name": "Beside the dry sound",
+   "change": "1.7:1 with a few dB on a copy, mixed under. Keeps the player's touch. For jazz, classical and solo pieces."
+  },
+  {
+   "name": "Two jobs, two channels",
+   "change": "Split left and right hand to two tracks if you have the notes. Left hand narrow and dull, right hand wider and brighter. The cleanest cure for a full part."
+  },
+  {
+   "name": "Pop piano that cuts",
+   "change": "4:1, attack 10 ms, 5 to 8 dB, then +3 dB at 2 to 5 kHz and low cut at 200 Hz. Hard and bright on purpose, works only with drums around it."
+  },
+  {
+   "name": "Felt and lo-fi piano",
+   "change": "Low-pass at 3 to 6 kHz, gentle tape colour, noise of keys left in. It needs an empty mix. See lo-fi."
+  },
+  {
+   "name": "Reflections alone",
+   "change": "For a digital piano that sounds pasted on: short early reflections without a tail give it wood and air (early-reflections)."
+  },
+  {
+   "name": "House chords",
+   "change": "High-pass 200 to 300 Hz, ducked 3 to 6 dB by the kick, short room, 60 to 80 % wide. The notes may be a sample of a whole chord, moved up and down."
+  }
+ ],
+ "notes": [
+  "Low lifts are risky here: the same shelf that adds warmth makes pedal, stool and floor loud. For weight a layer of soft sub notes or the bass is the better place.",
+  "Two microphones on one piano can also be brought in step by delay. In one jazz mix 1.4 ms did it.",
+  "In a small group everyone stands on one stage. A piano as wide as the speakers next to a drum kit as wide as the speakers is not a band. Bring the drums in to half width too.",
+  "Solos: raise the fader by 1 to 2 dB. Compression makes a solo longer, not nearer.",
+  "Low left-hand octaves sound clear only when spread. Two notes closer than a fifth below about 130 Hz (C3) growl in any EQ.",
+  "An organ can cover a band without looking loud on the peak meter, because it never decays. Set it by loudness or by ear: often 10 LU under the voice, 2 dB up in the chorus.",
+  "The noise of a rotating speaker, a tine piano's amplifier or an old upright is part of the tone while it plays. Clean only the gaps.",
+  "Keys and guitars share the same middle. Give one the left and one the right side, or let one hold while the other plays rhythm."
+ ],
+ "related": [
+  "making-room-with-eq",
+  "mud-and-boxiness",
+  "compressor-controls",
+  "pre-delay-and-decay",
+  "mono-compatibility",
+  "stereo-width",
+  "jazz",
+  "pads-and-atmospheres"
+ ],
+ "terms": [
+  "grand piano",
+  "upright",
+  "electric piano",
+  "organ",
+  "keys",
+  "keyboard",
+  "tine piano",
+  "rotary speaker",
+  "hammer noise",
+  "pedal noise",
+  "house piano",
+  "sampled piano"
+ ]
+}

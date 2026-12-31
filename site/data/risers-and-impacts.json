@@ -1,0 +1,544 @@
+{
+ "slug": "risers-and-impacts",
+ "title": "Risers, impacts and other transition effects",
+ "section": "parts",
+ "summary": "Sounds that lead into a section and mark its first beat. How loud they grow, what must be cut from them, where they have to stop, and how to keep them from weakening the hit they announce.",
+ "choose": "When a change of section needs a signal: into a drop or chorus, into a break, at the end of a phrase. Leave it out when the change is strong by itself, for instance after a bar of silence or a drum fill: a drop is often stronger with nothing in front. How to build a riser belongs to the sound design guide, where to put one to the arrangement guide.",
+ "why": "A riser raises tension through level, brightness and density, and all three use up the room that the next section needs. The ear judges the drop against what came directly before it: the louder and brighter the last beat of the riser, the smaller the first kick. A limiter or bus compressor makes it worse, since it is still held down when the kick arrives. An impact does the opposite: it adds length and depth to a hit that is already there.",
+ "steps": [
+  "Collect the effects, turn them down before you listen: ready-made ones come very loud. As a group they may start at about -10 dB on the fader. Give each its own channel, since they need different processing.",
+  "Low cut on everything that rises or falls: 150 to 300 Hz. A sweep that touches the bottom clashes with the bass and fills the reverb with rumble. Impacts are the exception: only one thing at a time may own the range under 100 Hz, impact or kick with bass.",
+  "Set the level curve of the riser: start 20 to 25 dB under the kick, end 6 to 10 dB under it. Draw it in decibels against the picture of the rendered sound, and pull down places where a filter or resonance makes it bulge, even in the middle of the rise.",
+  "Stagger the effects instead of starting all at once. Echo and reverb rise over the whole way, the low cut (from 100 up to 400 to 600 Hz) moves only in the last quarter, a compressor behind it all fades in at the very end and brings up the tails.",
+  "End it on time. Stop the riser a sixteenth to an eighth before the downbeat, or fade it out in the last 30 to 50 ms, reverb and echo included: tails from before the drop get a gate, a mute or a fast fade on the return.",
+  "Put the impact on the first beat. Tune it to the root of the bass, take its click away if the kick supplies one, and either duck it by 4 to 8 dB under the first kicks or low-cut it at 80 to 120 Hz when bass and kick start at once. Into a break, with no kick after it, it may be full.",
+  "Give it a tail that fits: into a break 3 to 6 s, on a drop 1 to 2 s, low-cut at 200 Hz after its first half second.",
+  "Width and depth: risers may open from middle to full width, impacts keep their lows in the middle. A crash or splash goes above both, 8 to 12 dB under the kick.",
+  "Test the drop. Loop two bars before and two after, mute all effects, then switch them in one by one. If the first kick feels smaller with one of them, lower, darken or shorten it, or leave it out. Repeat with the limiter of the mix bus on."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Eight bars into a drop",
+   "basis": "estimate",
+   "text": "Level of the effects against the kick's peak (0 dB). The noise riser grows evenly and stops just before bar 9. The wash (echo and reverb of the lead) grows late. Both are gone when the kick arrives.",
+   "x": "bars",
+   "y": "dB under the kick",
+   "lines": [
+    {
+     "name": "Riser",
+     "points": [
+      [
+       0,
+       -25
+      ],
+      [
+       2,
+       -21.5
+      ],
+      [
+       4,
+       -17.5
+      ],
+      [
+       6,
+       -13
+      ],
+      [
+       7,
+       -10.5
+      ],
+      [
+       7.85,
+       -8
+      ],
+      [
+       7.93,
+       -20
+      ],
+      [
+       8,
+       -40
+      ]
+     ],
+     "text": "-25 to -8 dB"
+    },
+    {
+     "name": "Wash of the lead",
+     "points": [
+      [
+       0,
+       -36
+      ],
+      [
+       4,
+       -30
+      ],
+      [
+       6,
+       -23
+      ],
+      [
+       7,
+       -17
+      ],
+      [
+       7.6,
+       -12
+      ],
+      [
+       7.85,
+       -13
+      ],
+      [
+       7.95,
+       -26
+      ],
+      [
+       8,
+       -40
+      ]
+     ],
+     "text": "comes in the last two bars"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Reversed impact before the one",
+   "basis": "estimate",
+   "text": "Last 600 ms before the downbeat at 0. Left to run up to the bar, its loudest moment stands right before the first kick. Stopped 70 ms earlier with a short fade, quieter and without its front, it pulls into the beat and leaves a gap.",
+   "x": "ms",
+   "y": "dB under the kick",
+   "lines": [
+    {
+     "name": "Whole, too close",
+     "points": [
+      [
+       -600,
+       -26
+      ],
+      [
+       -400,
+       -20
+      ],
+      [
+       -250,
+       -15
+      ],
+      [
+       -120,
+       -9
+      ],
+      [
+       -40,
+       -4
+      ],
+      [
+       -5,
+       -1
+      ],
+      [
+       0,
+       -30
+      ]
+     ],
+     "text": "peaks 5 ms before the kick"
+    },
+    {
+     "name": "Cut short",
+     "points": [
+      [
+       -600,
+       -28
+      ],
+      [
+       -400,
+       -22
+      ],
+      [
+       -250,
+       -17
+      ],
+      [
+       -150,
+       -13
+      ],
+      [
+       -110,
+       -12
+      ],
+      [
+       -70,
+       -36
+      ],
+      [
+       0,
+       -40
+      ]
+     ],
+     "text": "70 ms of gap"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Impact from the track's own kick",
+   "basis": "estimate",
+   "text": "It fits because its sound is already in the song. The order is taught, the figures are ours. Print it and use it like a sample, also reversed.",
+   "blocks": [
+    {
+     "name": "Kick, rendered",
+     "set": "with its processing, tail shortened",
+     "why": "same material as the track"
+    },
+    {
+     "name": "Low-pass",
+     "set": "close from 2 kHz down to 200 to 500 Hz, until the click is gone",
+     "why": "the reverb never gets a sharp edge"
+    },
+    {
+     "name": "Reverb",
+     "set": "large hall or a recorded space, nearly all wet, 3 to 6 s",
+     "why": "dark boom with size"
+    },
+    {
+     "name": "EQ",
+     "set": "-3 to -6 dB where it piled up, mostly 150 to 350 Hz",
+     "why": "only the thump is left"
+    },
+    {
+     "name": "Tuning",
+     "set": "pitch to the root of the bass",
+     "why": "tied to what came before"
+    },
+    {
+     "name": "Print",
+     "set": "then fade, move, reverse",
+     "why": "easy to place"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Three effects, three curves",
+   "basis": "estimate",
+   "text": "Riser and falling sweep stay off the bottom. The feed of the impact's reverb is dark. The impact at a drop leaves the first octaves to kick and bass.",
+   "curves": [
+    {
+     "name": "Riser, sweep, splash",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": -2,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "Feed of the impact's reverb",
+     "bands": [
+      {
+       "shape": "low-pass",
+       "hz": 350,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Impact on a drop",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 90,
+       "slope": 18
+      },
+      {
+       "shape": "bell",
+       "hz": 250,
+       "db": -4,
+       "q": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Peaks of effects around a change",
+   "basis": "estimate",
+   "text": "Against the kick, for a club track. In songs with a voice take 3 dB less.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Impact into a break",
+     "db": -2,
+     "note": "no kick follows, it may be large"
+    },
+    {
+     "name": "Impact on a drop",
+     "db": -7,
+     "note": "ducked under the first kicks"
+    },
+    {
+     "name": "Riser at its end",
+     "db": -8,
+     "note": "then gone"
+    },
+    {
+     "name": "Crash, splash",
+     "db": -10,
+     "note": "low cut 300 Hz or higher"
+    },
+    {
+     "name": "Reversed bass or impact",
+     "db": -12,
+     "note": "stops before the beat"
+    },
+    {
+     "name": "Falling sweep",
+     "db": -14,
+     "note": "fades within one or two bars"
+    },
+    {
+     "name": "Riser at its start",
+     "db": -25,
+     "note": "comes in unnoticed"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Riser at its end, under the kick",
+   "sweet": "6 to 10 dB",
+   "range": "3 to 15 dB",
+   "below": "no pull",
+   "above": "the drop seems smaller than the build",
+   "moves": "voices and quiet styles 10 to 15 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rise from start to end",
+   "sweet": "12 to 18 dB",
+   "range": "6 to 30 dB",
+   "below": "static noise",
+   "above": "starts unheard, ends as a shock",
+   "moves": "longer risers take more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on rising and falling sounds",
+   "sweet": "150 to 300 Hz",
+   "range": "80 to 600 Hz",
+   "below": "rumble on kick and bass",
+   "above": "thin hiss",
+   "moves": "let the cut climb at the end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gap before the downbeat",
+   "sweet": "50 to 110 ms",
+   "range": "20 ms to a whole beat",
+   "below": "first kick is masked",
+   "above": "the push is lost, unless silence is the idea",
+   "moves": "one sixteenth: 107 ms at 140, 125 ms at 120",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass in front of an impact's reverb",
+   "sweet": "200 to 500 Hz",
+   "range": "100 Hz to 4 kHz",
+   "below": "only a mumble",
+   "above": "a clicky slap in a hall",
+   "moves": "leave a click in when the hit must cut through",
+   "basis": "estimate"
+  },
+  {
+   "name": "Impact's tail",
+   "sweet": "1 to 2 s on a drop, 3 to 6 s into a break",
+   "range": "0.5 to 10 s",
+   "below": "just another drum",
+   "above": "mud under the first bars",
+   "moves": "tempo and density of what follows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ducking an impact by the kick",
+   "sweet": "4 to 8 dB",
+   "range": "2 dB to silence",
+   "below": "two lows at once",
+   "above": "impact vanishes",
+   "moves": "none if no kick follows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch of an impact",
+   "sweet": "root of the bass",
+   "range": "root or fifth",
+   "below": "none",
+   "above": "sour first bar",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Mix of echo and reverb in a wash",
+   "sweet": "0 at the start to 40 to 60 % at the end",
+   "range": "0 to 100 %",
+   "below": "no lift",
+   "above": "the note itself disappears early",
+   "moves": "fully off in the main parts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut at the end of a wash",
+   "sweet": "400 to 600 Hz",
+   "range": "200 Hz to 1 kHz",
+   "below": "cloud over the drop",
+   "above": "telephone tone too early",
+   "moves": "starts to move in the last quarter",
+   "basis": "estimate"
+  },
+  {
+   "name": "Effects group at the start",
+   "sweet": "-10 dB on the fader",
+   "range": "-20 to 0 dB",
+   "below": "forgotten",
+   "above": "loud samples set the balance",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Turn away and listen: the first kick after the riser is the biggest event of the passage. If the last beat before it is, take the riser down by 3 dB.",
+  "Mute the effects: the change still works and is only less announced.",
+  "With the bus limiter on, its reduction on the first kick is no larger than on the fourth.",
+  "The short-term loudness in the last bar before a drop stays under that of the drop by 2 LU or more.",
+  "The low band shows one owner at each moment: the impact fades while kick and bass take over."
+ ],
+ "faults": [
+  {
+   "hear": "the first kick of the drop is weak",
+   "cause": "a reversed kick or loud riser runs right up to it",
+   "fix": "stop it 50 to 110 ms earlier, darker, 4 dB down, or leave it out"
+  },
+  {
+   "hear": "a reversed kick with softened front still weakens the drop",
+   "cause": "the ear has heard the kick's pitch sweep already, and the second time it is dull",
+   "fix": "reverse a long bass note on the root instead"
+  },
+  {
+   "hear": "the rise jumps up in the middle",
+   "cause": "a cutoff knob does not move evenly to the ear, or a resonance passes a strong tone",
+   "fix": "gain curve against it, drawn on the printed sound"
+  },
+  {
+   "hear": "mud in the first bar",
+   "cause": "tail of the impact or of the wash",
+   "fix": "low cut 200 Hz on the tail, gate or mute the return at the bar"
+  },
+  {
+   "hear": "a deep hit without weight, only noise",
+   "cause": "highs excite the reverb",
+   "fix": "low-pass in front of it, cut the piled-up band behind it"
+  },
+  {
+   "hear": "the effect colours the main parts though it is idle",
+   "cause": "a filter that is fully open is not off, least of all on kick and bass",
+   "fix": "put effects on a lane with its own mix at zero, or bypass them"
+  },
+  {
+   "hear": "the splash is only a whistle",
+   "cause": "it is dry",
+   "fix": "large reverb and echo behind a low cut: they are the explosion"
+  },
+  {
+   "hear": "a drum roll sounds like a machine",
+   "cause": "equal level for all repeats",
+   "fix": "rise in level of 6 to 12 dB for a build, fall for an ending, reverb only at the end"
+  },
+  {
+   "hear": "a reversed sound disturbs a fill",
+   "cause": "both carry lows",
+   "fix": "low cut on the reversed one, or keep fill and effect apart"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Reversed bass note",
+   "change": "A long note or saw on the root, rendered and reversed into the beat. It gives pull without spending the kick. Shape how steep it is with the original's envelope before printing."
+  },
+  {
+   "name": "Riser from the song's own sounds",
+   "change": "Take one word, chord or pad hit into a long echo and a huge reverb, let it ring far past the bar, print, reverse and fade. Copies of one source in one group share an EQ."
+  },
+  {
+   "name": "Growl as a background riser",
+   "change": "Low-cut a growling bass until only its crunchy top remains, large reverb behind it, movement slowed down. It can live behind kick and bass."
+  },
+  {
+   "name": "Three rooms for one hit",
+   "change": "Small, medium and large reverb side by side give body, space and tail together. Cut highs in front of them and the piled-up band after them."
+  },
+  {
+   "name": "Synthesized impact",
+   "change": "A long low tone on the bass root, click or none, some distortion if it should be rough, same reverb with no filter in front."
+  },
+  {
+   "name": "One control for a wash",
+   "change": "Echo mix, feedback, reverb, low cut and compressor on one control with a curve for each. At zero all of it is off. Quick to play by hand (throws-and-tails)."
+  },
+  {
+   "name": "Wet copy late",
+   "change": "Print or duplicate the lead fully wet and fade it in only near the end. The dry one keeps its own movement and stays near until the change dissolves it."
+  },
+  {
+   "name": "Filter in front of the reverb",
+   "change": "For a build that thins out: the filter closes on the dry sound while the tail keeps ringing naturally."
+  },
+  {
+   "name": "No effect",
+   "change": "Take away: mute kick and bass for the last beat or bar. Costs no level and makes the next kick larger than any riser."
+  }
+ ],
+ "notes": [
+  "Effects may stay without a common group when there are few and each is treated differently. A folder is enough. Use a group when one fader or one ducker should hold them.",
+  "Songs and film: impacts and risers go under the voice, 1 to 4 kHz lower by 3 dB, and usually need half the level of club music.",
+  "Rock and acoustic music have their own: reversed cymbal, tom fill, feedback, a breath. The same rules on gap and lows apply.",
+  "A row of close kicks before the drop has the same effect as a loud riser: equal peak, more loudness, and normal play afterwards seems to lose energy.",
+  "For a hidden cloud between sections: print the wash, turn it down, take out lows and low mids. It should be air above the drop, never a cloud under the bass.",
+  "Check effects in mono. Noise that is only wide gets much quieter there, and a riser that vanishes on a phone doesn't lead anywhere.",
+  "The change itself may be made larger by the mix: 0.5 to 1 dB less and a little less width before, full afterwards (levels-across-sections)."
+ ],
+ "related": [
+  "throws-and-tails",
+  "levels-across-sections",
+  "gated-and-reverse-reverb",
+  "level-automation",
+  "reverb-eq-and-ducking",
+  "lost-kick",
+  "ducking",
+  "tuning-the-low-end"
+ ],
+ "terms": [
+  "riser",
+  "uplifter",
+  "downlifter",
+  "impact",
+  "boom",
+  "sub drop",
+  "whoosh",
+  "sweep",
+  "crash",
+  "reverse",
+  "build-up",
+  "transition",
+  "splash"
+ ]
+}

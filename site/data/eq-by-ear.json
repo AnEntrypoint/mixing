@@ -1,0 +1,367 @@
+{
+ "slug": "eq-by-ear",
+ "title": "Equalizing by ear",
+ "section": "eq",
+ "summary": "A repeatable way to find what a sound needs, set it, and know that it got better and not just different.",
+ "choose": "Use it for every part that still sounds wrong once its level is right. Skip it when nothing bothers you: an equalizer that is opened \"because one always does\" takes something away without giving anything. If the fault is there only on some notes or loud moments, find it as described here and treat it with dynamic-eq. If you already know that two parts hide each other, start at making-room-with-eq.",
+ "why": "The ear is good at saying \"this is worse than that\" and bad at judging one sound alone. It also gets used to any colour within a minute or so and prefers whatever is louder. So every step here is a comparison: too much against right, with against without, at equal loudness, in the full mix. An exaggerated setting shows where a frequency lies, the full mix shows how much of it is needed.",
+ "steps": [
+  "First set the level. Move the fader with the full mix running until the part is as good as level alone can make it. Then open the equalizers that are already there and look for forgotten lifts from the days of writing. Taking back an old +4 dB is better than a new cut elsewhere.",
+  "Say what is wrong in one word while the full mix plays: boomy, muddy, boxy, nasal, harsh, sharp, dull, thin. The first chart turns the word into a range. This word is your test at the end.",
+  "Work in three passes, in this order: repair (bad tones out), room (lows out that disturb kick and bass), taste (fit it to the others). Finish one before you begin the next. Usually only the third needs the full mix all the time.",
+  "Search. Turn the monitors down, because a lifted tone can hurt, above all on headphones. Set a bell to +8 dB, Q 4, loop the part and sweep slowly through the range of your word. It gets worse, then better again. Go back to the worst point. Then open Q to 1.5 and close it to 8: some faults only show when the neighbours are lifted too.",
+  "Check the find. Everything sounds ugly under +8 dB, so that alone is no reason to cut. Set the band to 0. If you cannot hear the fault now, there is none, and you leave it.",
+  "Turn the lift into a cut of 3 dB. Lower it until the fault is no longer what you notice, usually 2 to 6 dB. Then widen Q a little so that the cut does not sit like a slit.",
+  "If you hear that something is in the way but cannot find it by lifting, search with cuts: -6 dB, Q 1.4, move it through the sound step by step. Where the part suddenly opens up, that range was the problem. You often notice a fault only once it is gone.",
+  "Listen three ways while you move the band: alone, with its group, with everything. Alone tells you what you caught, everything tells you how much. A hat or a drum that is thin alone is often right in the mix, since others fill the gap.",
+  "Match the loudness and use bypass, first alone, then in the mix. A repair should be subtle: the sound is only steadier. If the change is large, you cut more than the fault.",
+  "Leave it, work on another part for ten minutes, and come back. Once the mix is fuller, go round again: a first setting made in solo is only a guess."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "From the word to the range",
+   "basis": "estimate",
+   "text": "Where to begin the search. The numbers move with the note and the instrument, see frequency-map for each instrument.",
+   "head": [
+    "You say",
+    "Search in",
+    "First try",
+    "If that is wrong"
+   ],
+   "rows": [
+    [
+     "rumbling",
+     "20 to 50 Hz",
+     "high-pass under the lowest note",
+     "it is the room or the fan, see noise-and-hum"
+    ],
+    [
+     "boomy",
+     "80 to 200 Hz",
+     "-3 dB, Q 3",
+     "one note only: a room mode, see room-modes"
+    ],
+    [
+     "muddy",
+     "150 to 400 Hz",
+     "-3 dB, Q 1",
+     "it is another part, mute to find it"
+    ],
+    [
+     "boxy",
+     "250 to 600 Hz",
+     "-3 dB, Q 1.5",
+     "too close or too small a room in the recording"
+    ],
+    [
+     "nasal, honking",
+     "700 Hz to 1.5 kHz",
+     "-3 dB, Q 2",
+     "single tone: Q 6"
+    ],
+    [
+     "harsh, shouting",
+     "2 to 5 kHz",
+     "-2 dB, Q 1",
+     "only when loud: dynamic-eq"
+    ],
+    [
+     "sharp, hissing",
+     "5 to 10 kHz",
+     "-3 dB shelf or bell",
+     "only on the letter s: de-essing"
+    ],
+    [
+     "dull",
+     "4 to 12 kHz",
+     "+2 dB shelf",
+     "covered by another part, see masking"
+    ],
+    [
+     "thin",
+     "100 to 300 Hz",
+     "take the low cut back first",
+     "polarity of two layers, see phase-and-polarity"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Search and cut",
+   "basis": "estimate",
+   "text": "The narrow lift finds the tone, here 2.1 kHz in a snare. The cut that stays is smaller and a little wider.",
+   "curves": [
+    {
+     "name": "Search",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 2100,
+       "db": 8,
+       "q": 4
+      }
+     ]
+    },
+    {
+     "name": "What stays",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 2100,
+       "db": -4,
+       "q": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Beside the lump, not on it",
+   "basis": "estimate",
+   "text": "A snare with a thick lump at 250 Hz. Taking the lump out removes its punch. A dip right above it leaves the punch and makes the lump stand clear. That it works better beside the lump is taught, the numbers are ours.",
+   "curves": [
+    {
+     "name": "On the lump, lifeless",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 250,
+       "db": -6,
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Beside it, clear",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 420,
+       "db": -4,
+       "q": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Two ways to more presence",
+   "basis": "estimate",
+   "text": "Both make 3 kHz stand out by about the same amount against the rest. The second one costs no headroom and does not get louder, so it is easier to judge.",
+   "curves": [
+    {
+     "name": "Lift the range",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": 3,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "Lower what lies under it",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 700,
+       "db": -3,
+       "q": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Search lift",
+   "sweet": "+6 to +10 dB",
+   "range": "+4 to +15 dB",
+   "below": "the worst place is not clear",
+   "above": "everything is ugly, and your ears tire",
+   "moves": "less when you work loud",
+   "basis": "estimate"
+  },
+  {
+   "name": "Q while searching",
+   "sweet": "open and close between 1.5 and 8",
+   "range": "1 to 20",
+   "below": "you find a region, not the tone",
+   "above": "clusters of tones go unnoticed",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Cut that stays",
+   "sweet": "2 to 6 dB",
+   "range": "1 to 12 dB",
+   "below": "the fault is still what you notice",
+   "above": "a hole, the sound loses its nature",
+   "moves": "deeper when narrower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift that stays",
+   "sweet": "1 to 3 dB",
+   "range": "0.5 to 6 dB",
+   "below": "no difference",
+   "above": "louder rather than better",
+   "moves": "less with a wide band: it lifts more of the sound",
+   "basis": "estimate"
+  },
+  {
+   "name": "Listening level while searching",
+   "sweet": "quiet speech, 60 to 70 dB SPL",
+   "range": "55 to 75 dB SPL",
+   "below": "lows and air are hard to judge",
+   "above": "lifted tones hurt and tire",
+   "moves": "see monitoring-level",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time on one tone before a pause",
+   "sweet": "1 to 2 minutes",
+   "range": "0.5 to 5 minutes",
+   "below": "you decide before you have heard it",
+   "above": "you got used to it and cut too much",
+   "moves": "a bypass every 10 to 20 s helps",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness match for the comparison",
+   "sweet": "within 0.2 dB",
+   "range": "0 to 0.5 dB",
+   "below": "cannot be lower",
+   "above": "the louder one wins, whichever it is",
+   "moves": "a bell of -2 dB at 250 Hz takes about 0.6 LU off a full mix",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bands for one part",
+   "sweet": "1 to 3",
+   "range": "0 to 6",
+   "below": "fine, if nothing was wrong",
+   "above": "you are building a new sound. Change the source",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Overload for the squash test",
+   "sweet": "10 to 15 dB into a limiter",
+   "range": "6 to 20 dB",
+   "below": "harsh tones do not come up",
+   "above": "everything is just noise",
+   "moves": "only for the test, then off again",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The word from step 2 no longer comes to mind when the full mix plays.",
+  "Bypass at equal loudness: with the equalizer off you miss something, and you can say what.",
+  "Muting the part still leaves the hole it should leave. If not, you cut its reason to be there.",
+  "Squash test: drive the part 10 to 15 dB into a limiter. Every harsh tone jumps forward. If the crushed loop does not hurt, the equalizer before it is right. Take the drive and the limiter off again.",
+  "The next day, before you touch anything, the part does not stand out as treated."
+ ],
+ "faults": [
+  {
+   "hear": "the more bands, the worse it gets",
+   "cause": "chasing faults that only exist under a lifted bell",
+   "fix": "reset the equalizer, start from the word"
+  },
+  {
+   "hear": "great alone, gone in the mix",
+   "cause": "set in solo",
+   "fix": "move the bands with everything playing. Expect a brighter and thinner setting than in solo"
+  },
+  {
+   "hear": "a fault comes and goes with the notes",
+   "cause": "a fixed cut on a part that moves",
+   "fix": "dynamic-eq, or correct it in the synth, see resonances"
+  },
+  {
+   "hear": "the tone you wanted gone is still there",
+   "cause": "you caught an octave relative",
+   "fix": "search again one octave above and one below the first find"
+  },
+  {
+   "hear": "better at first, dull after a break",
+   "cause": "you got used to the cut and went on",
+   "fix": "take all cuts back by half and compare again"
+  },
+  {
+   "hear": "percussion got louder although you equalized the synths",
+   "cause": "the band is on the group or the mix",
+   "fix": "put it on the channel that needs it"
+  },
+  {
+   "hear": "a kick seems too sharp and clicky",
+   "cause": "judged only with the bass",
+   "fix": "decide on its top when all bright parts play. In a dense mix it needs more click than you think"
+  }
+ ],
+ "variants": [
+  {
+   "name": "By analyser first",
+   "change": "Look which part of the spectrum pokes out against its neighbours, then confirm by ear. Quick for single hits and for lows that your speakers do not show. The picture proves nothing about whether it bothers."
+  },
+  {
+   "name": "By the notes",
+   "change": "On a part that stays on one note use its harmonics as a map: fundamental, 2 times, 3 times, 4 times. On a bass try a dip on the 3rd harmonic, then instead on the 4th, and keep the better one. It is a starting place, not a rule, and it fails when the notes change."
+  },
+  {
+   "name": "By reference",
+   "change": "Match loudness, compare one range at a time, see reference-tracks. Use a matching curve only to see which range is off, then find the track that causes it. The drawn correction is nearly always far too strong. See matching-and-automatic-eq."
+  },
+  {
+   "name": "By advice from an automatic tool",
+   "change": "Let it look at the group, solo one sound after another and see what it wants for each. Give that to the channel's own equalizer by hand and check whether the wish disappears. Then switch the tool off and judge by ear. Where it asks for a shelf, a bell on the missing range is often enough."
+  },
+  {
+   "name": "Without a picture",
+   "change": "Close the window or use an equalizer without a display. You stop decorating the curve. Good for tone, poor for narrow faults."
+  },
+  {
+   "name": "Other tone tools",
+   "change": "Drive, a slow light chorus, a different microphone position or a filter in the synth change tone more softly than an equalizer. Try them when the sound needs character and not correction."
+  }
+ ],
+ "notes": [
+  "\"Cut narrow, lift wide\" is a good habit, not a law. A cut for tone is wide too, and a narrow lift of 2 dB can give a bass its click.",
+  "\"Never equalize in solo\" is half true. Solo is right for finding a single bad tone, wrong for deciding how much of a range the part may have.",
+  "An ear may name the wrong octave. A low \"donk\" in a snare can turn out to be a tone near 2.1 kHz. Trust the sweep more than the guess.",
+  "The same three passes on a snare that is too full in the middle: narrow dip on the ring, low cut, then either a high shelf up, or a small dip in the middle, or half of both.",
+  "On groups equalize only roughly. Too much cleaning takes the life out of raw or recorded material.",
+  "The ordinary equalizer of your program is enough for nearly everything. Take a special one only when a job needs it.",
+  "A large correction on a bass or a group is a message: go back to the patch, the layers or the levels.",
+  "For sounds with random or moving parts, sweep while the movement runs. With one frozen note you would tune the equalizer to that note.",
+  "A frequency from someone else's mix, yours from last year included, is a place to look, never a setting."
+ ],
+ "related": [
+  "eq-shapes",
+  "frequency-map",
+  "resonances",
+  "making-room-with-eq",
+  "level-matched-comparison",
+  "ear-training",
+  "dynamic-eq",
+  "reference-tracks"
+ ],
+ "terms": [
+  "sweep",
+  "boost and sweep",
+  "find frequencies",
+  "surgical EQ",
+  "corrective EQ",
+  "tonal EQ",
+  "solo",
+  "bypass",
+  "A/B",
+  "subtractive EQ",
+  "additive EQ"
+ ]
+}

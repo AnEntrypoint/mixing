@@ -1,0 +1,471 @@
+{
+ "slug": "hearing-compression",
+ "title": "Hearing compression",
+ "section": "dynamics",
+ "summary": "A way to learn what a compressor does: crush the sound on purpose, set the times while everything is plain to hear, then take it back to the amount you need, and judge it at equal loudness.",
+ "choose": "When you turn the knobs and hear nothing, when you set compressors from presets, or when you meet one you do not know. Ten minutes on a drum loop are enough to begin. It is a way of setting, not an amount: the crushed state never stays in the mix. If a part needs no compression, this shows it too, because every version loses against bypass.",
+ "why": "At 2 dB of reduction the change is smaller than the change in loudness that comes with it, so you hear loudness and call it compression. At 15 dB the shape of each hit is redrawn, and small moves of attack and release change the picture. Once you know the pressed sound, you find it again in small amounts, in your mix and in other people's.",
+ "steps": [
+  "Take a group with uneven levels: a drum loop with room, all synths together, a voice. Turn your speakers down by about 10 dB, since the next steps get loud.",
+  "Automatic make-up off, knee hard (0 dB), automatic release off: all three hide what happens. Use the plain compressor of your program.",
+  "Ratio to the maximum, threshold down until 15 to 20 dB are taken off, release at its shortest, make-up up until it is as loud as before. The sound is now ruined on purpose.",
+  "Switch bypass on and off at equal loudness. Listen in this order: does the start of the hit pass, what happens behind it, how loud is the room between hits, does the level move with the beat.",
+  "Turn attack from shortest to longest and back, slowly. You hear the start of each hit appear and sink. Leave it where the start is right. Then turn release: from nervous, through dancing, to flat and small. Leave it where the movement fits the groove.",
+  "Make-up down to about half first. Then raise the threshold and lower the ratio in turns, a little at a time. The squashing fades, the chosen movement stays. Do not touch attack and release again.",
+  "Stop when you hear the effect only by switching bypass. Then take off another 1 to 2 dB of reduction: the ear has got used to too much.",
+  "Listen to the difference (only what the compressor removes; some have a button, otherwise add an uncompressed copy with inverted polarity, both at equal level with no make-up). Short separate ticks are good. The body of the drum, or a steady pump, means too deep.",
+  "Match the level within 0.5 dB, compare in the full mix, and once more after a break or the next day."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "What you hear when it is crushed",
+   "basis": "worked",
+   "text": "Level of one plucked note, in bypass and with two attacks at 20:1, about 30 dB of reduction, all brought to equal average loudness. The short attack makes a flat block that hangs on, the long one leaves a sharp start and a hole behind it, then a tail that hangs on.",
+   "lines": [
+    {
+     "name": "Bypass",
+     "points": [
+      [
+       0,
+       -18.0
+      ],
+      [
+       2,
+       -18.1
+      ],
+      [
+       5,
+       -18.3
+      ],
+      [
+       10,
+       -18.6
+      ],
+      [
+       20,
+       -19.2
+      ],
+      [
+       30,
+       -19.8
+      ],
+      [
+       50,
+       -21.0
+      ],
+      [
+       75,
+       -22.5
+      ],
+      [
+       100,
+       -24.0
+      ],
+      [
+       150,
+       -27.0
+      ],
+      [
+       200,
+       -30.0
+      ],
+      [
+       300,
+       -36.0
+      ],
+      [
+       400,
+       -42.0
+      ]
+     ],
+     "text": "falls evenly"
+    },
+    {
+     "name": "Shortest attack",
+     "points": [
+      [
+       0,
+       -21.5
+      ],
+      [
+       2,
+       -21.6
+      ],
+      [
+       5,
+       -21.7
+      ],
+      [
+       10,
+       -22.0
+      ],
+      [
+       20,
+       -22.5
+      ],
+      [
+       30,
+       -23.0
+      ],
+      [
+       50,
+       -23.7
+      ],
+      [
+       75,
+       -24.5
+      ],
+      [
+       100,
+       -25.0
+      ],
+      [
+       150,
+       -25.8
+      ],
+      [
+       200,
+       -26.2
+      ],
+      [
+       300,
+       -26.8
+      ],
+      [
+       400,
+       -27.2
+      ]
+     ],
+     "text": "no start, a long level tail"
+    },
+    {
+     "name": "Attack 30 ms",
+     "points": [
+      [
+       0,
+       -6.1
+      ],
+      [
+       2,
+       -8.3
+      ],
+      [
+       5,
+       -11.3
+      ],
+      [
+       10,
+       -15.8
+      ],
+      [
+       20,
+       -22.7
+      ],
+      [
+       30,
+       -27.6
+      ],
+      [
+       50,
+       -33.8
+      ],
+      [
+       75,
+       -37.5
+      ],
+      [
+       100,
+       -39.2
+      ],
+      [
+       150,
+       -41.2
+      ],
+      [
+       200,
+       -42.3
+      ],
+      [
+       300,
+       -43.4
+      ],
+      [
+       400,
+       -44.0
+      ]
+     ],
+     "text": "start stands out, body carved away"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "From crushed to finished",
+   "basis": "estimate",
+   "text": "A drum group taken back in stages. The order is taught, the figures are ours. The two times never change after the second line.",
+   "head": [
+    "Stage",
+    "Threshold",
+    "Ratio",
+    "Attack, release",
+    "Reduction on hits",
+    "Make-up"
+   ],
+   "rows": [
+    [
+     "Crushed",
+     "-40 dB",
+     "20:1",
+     "0.1 ms, shortest",
+     "15 to 20 dB",
+     "+12 dB"
+    ],
+    [
+     "Times found",
+     "-40 dB",
+     "20:1",
+     "12 ms, 90 ms",
+     "15 to 20 dB",
+     "+12 dB"
+    ],
+    [
+     "Make-up first",
+     "-40 dB",
+     "20:1",
+     "12 ms, 90 ms",
+     "15 to 20 dB",
+     "+6 dB"
+    ],
+    [
+     "Half way back",
+     "-28 dB",
+     "6:1",
+     "12 ms, 90 ms",
+     "7 to 9 dB",
+     "+4 dB"
+    ],
+    [
+     "Finished",
+     "-20 dB",
+     "3:1",
+     "12 ms, 90 ms",
+     "2 to 4 dB",
+     "+2 dB, then matched"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What to listen for",
+   "basis": "estimate",
+   "text": "Each sound points to one control.",
+   "head": [
+    "You hear",
+    "It comes from",
+    "Turn"
+   ],
+   "rows": [
+    [
+     "The hit has no edge",
+     "attack too short",
+     "attack longer"
+    ],
+    [
+     "Only a tick, no body",
+     "attack long and reduction deep",
+     "ratio down, or attack shorter"
+    ],
+    [
+     "Room and breath swell after each hit",
+     "release short, reduction deep",
+     "release longer"
+    ],
+    [
+     "Following hits are smaller",
+     "release longer than the gap",
+     "release shorter"
+    ],
+    [
+     "Everything small and close, nothing moves",
+     "never leaves reduction",
+     "threshold up"
+    ],
+    [
+     "Lows buzz",
+     "times within one wave",
+     "both longer"
+    ],
+    [
+     "Everything dips with the kick",
+     "lows drive the detector",
+     "detector-filters"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Reduction while you learn and set times",
+   "sweet": "15 to 20 dB",
+   "range": "10 to 30 dB",
+   "below": "too small to tell the times apart",
+   "above": "the noise floor hides the rest",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio while you learn",
+   "sweet": "the maximum, 10:1 or more",
+   "range": "6:1 to a limiter",
+   "below": "the changes blur",
+   "above": "a limiter hides nothing, but its own times may be fixed",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Knee while you learn",
+   "sweet": "hard, 0 dB",
+   "range": "0 to 3 dB",
+   "below": "cannot be lower",
+   "above": "hides where it begins",
+   "moves": "bring the soft knee back at the end",
+   "basis": "once"
+  },
+  {
+   "name": "Automatic make-up while you learn",
+   "sweet": "off",
+   "range": "off",
+   "below": "cannot be less",
+   "above": "the level moves by itself and hides the effect",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Reduction when done, sound stays natural",
+   "sweet": "up to 4 or 5 dB on peaks",
+   "range": "1 to 8 dB",
+   "below": "hardly worth a compressor",
+   "above": "it can be heard as compression",
+   "moves": "voices up to 8 dB in dense pop, 1 to 2 dB on a mix",
+   "basis": "once"
+  },
+  {
+   "name": "Reduction as an open effect",
+   "sweet": "10 to 20 dB",
+   "range": "8 to 30 dB",
+   "below": "neither natural nor an effect",
+   "above": "breath, noise and distortion lead",
+   "moves": "crushed voices and rooms",
+   "basis": "several"
+  },
+  {
+   "name": "Loudness match for the comparison",
+   "sweet": "within 0.5 dB",
+   "range": "within 1 dB",
+   "below": "cannot be lower",
+   "above": "the louder one always wins",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time in the crushed state",
+   "sweet": "2 to 5 minutes",
+   "range": "up to 10 minutes",
+   "below": "not yet sure of the times",
+   "above": "the ear takes it for normal",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can say with closed eyes, at equal loudness, which one is compressed, and why the compressed one is better.",
+  "The difference monitor plays ticks, or loud syllables, not music.",
+  "Reduction is gone between phrases, and the loudest moment shows no more than you planned.",
+  "In a finished recording that you like you can point to the pump, the held body, or a hit with a carved tail.",
+  "The next day the setting still wins against bypass."
+ ],
+ "faults": [
+  {
+   "hear": "no difference at all",
+   "cause": "threshold over the peaks, or ratio at 1:1",
+   "fix": "lower the threshold until the meter moves; at 1:1 nothing happens at any threshold"
+  },
+  {
+   "hear": "the compressed one always wins",
+   "cause": "it is louder",
+   "fix": "lower the make-up until the loudness meter shows the same short-term value"
+  },
+  {
+   "hear": "it seemed fine, a day later it is squashed",
+   "cause": "you stopped while it was overdone",
+   "fix": "reduce by half, compare again after a break"
+  },
+  {
+   "hear": "a tail or a fade after each hit is suddenly plain",
+   "cause": "quiet parts came up",
+   "fix": "this is an edit: lengthen the notes, or put every second hit on a copy of the channel and let it fill the gap"
+  },
+  {
+   "hear": "the removed part sounds good",
+   "cause": "the compressor takes what you like",
+   "fix": "less reduction, a longer attack, a mix control, or another detector filter; or add that removed signal back as a layer of its own"
+  },
+  {
+   "hear": "the setting does not work on another song",
+   "cause": "threshold belongs to one level",
+   "fix": "keep attack and release as a memory, set the threshold anew"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Comparing compressors",
+   "change": "Put each candidate into the same crushed state at equal loudness. Its own sound comes out: how it treats the start, how it returns, what it adds. Better than any description. Then take back the one you choose."
+  },
+  {
+   "name": "Finding release on a limiter",
+   "change": "The same act: push far too much in, turn release until the display recovers evenly between hits, then ease the input back."
+  },
+  {
+   "name": "Exaggerate to find faults",
+   "change": "Put a drastic multiband compressor over a part for a moment. Tails, clicks, crackle and uneven notes come forward. They would come out later anyway, once the part is driven and loud. Repair them, take the tool off."
+  },
+  {
+   "name": "Steer it with an EQ in front",
+   "change": "Loud ranges reach the threshold first and decide for all others. Listen to the removed part while you switch an EQ before the compressor on and off: cut what triggers it wrongly, lift what should be held. On a bass aim to remove only loose, floppy bits."
+  },
+  {
+   "name": "Automatic threshold and gain",
+   "change": "Usable as a fair first position, never as the result. Tune by ear from there."
+  }
+ ],
+ "notes": [
+  "Threshold and ratio are the amount, attack and release are the sound.",
+  "Rules such as \"always compress the bass\" are useful at first, since they make you listen for it. Later ask what the rule is for and try the opposite.",
+  "Some compressors can bend their curve over the threshold so that more of the attack passes. On one kick sample this shapes the click finely. On a group or mix it makes the first kick after a break jump out.",
+  "A capped maximum reduction keeps one wild hit from being pushed far lower than the rest, see compressor-controls.",
+  "If the difference comes out as a separate signal only, the mix with the dry sound must be made on a second channel, not inside the tool.",
+  "Practice for a week: one part a day, five minutes, attack only, then release only. See ear-training."
+ ],
+ "refs": [],
+ "related": [
+  "compressor-controls",
+  "attack-and-release",
+  "level-matched-comparison",
+  "ear-training",
+  "compressor-types",
+  "group-compression",
+  "pumping-and-breathing"
+ ],
+ "terms": [
+  "overcompress",
+  "squash",
+  "delta",
+  "difference signal",
+  "hear compression",
+  "compression ear training",
+  "back off",
+  "pumping",
+  "crushed"
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "slug": "harsh-mix",
+ "title": "Harsh mix",
+ "section": "faults",
+ "summary": "The mix bites, tires and makes you turn down. Mostly too much between 2 and 5 kHz at certain moments, sometimes grit from clipping, and quite often only tired ears.",
+ "choose": "Come here when it hurts or when you turn down after some minutes. If single words spit, start with de-essing. If you hear crackle or sand, clicks-and-distortion. If everything is dark and still hurts, this is the page: the pain and the treble are two different places.",
+ "why": "The ear is most sensitive from about 1 to 5 kHz, the range of a scream. A peak there seems much louder than the same peak elsewhere, and most lead sounds, snares, guitars and voices have their edge just there, so it piles up. It also rises with volume: what is exciting at talking level hurts at club level. After loud hours hearing around 4 kHz is dulled for a while, so you add exactly what will hurt the next morning.",
+ "steps": [
+  "Stop for five minutes, after a long loud session until tomorrow. Then play a finished track at the same loudness. If it hurts too, it is your ears, the level or the room. If only yours does, go on.",
+  "Raise the monitor by 6 dB for ten seconds in the fullest part. What hurts first is your suspect. Mute in this order: hats and cymbals, percussion, driven guitars or resonant synths, voice, snare. Stop at the mute that takes the pain away, and turn that part down by 1 to 2 dB before anything else. Often that was all.",
+  "No single mute helps: find the region. Bell of -4 dB, Q 1, on the mix bus as a test, first at 3 kHz, then 1.5, then 7. The place that brings relief is the region. Take the bell off again. At 1.5 kHz it is honk (guitars, leads), at 3 kHz bite, at 7 kHz spit from hats and esses.",
+  "Is it grit and not tone? Bypass clippers, limiters and distortion one after another, the ones on the mix bus first, at matched level. If the sand goes, less drive, or 4 to 8 times oversampling. A cut would only darken it.",
+  "Ask when it hurts. All the time: a fixed bell on the culprit, 3 kHz, Q 1, -2 dB, moved between 2 and 6 kHz. Only on loud words or notes: a moving band at 2 to 5 kHz, 4:1, attack 10 to 20 ms, release 50 to 100 ms, 4 to 6 dB there and nothing on the soft ones. Only at one point of a filter sweep: loop the whole sweep, note that moment, less resonance, or the moving band.",
+  "Only when all play: 1 to 3 dB less at 2 to 5 kHz on the helpers, cymbals first, then guitars, synths and pads. The lead keeps its edge. Short stabs and percussion hits between 500 Hz and 2 kHz also jump out of a full mix. An average spectrum does not show them: look at the peak at the moment of the hit, and lower the hit.",
+  "Look at the low end. A mix with a hard middle is often balanced by adding bass, and the next day both are too much. If bass and top were both raised, take both back by 2 dB.",
+  "Turn up by 6 dB again: it should get bigger and not sting. Then whisper level: words and the crack of the snare must still be there. If they are gone, take half of the cuts back."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "Rest and reference first: they cost nothing and settle many cases.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Rest, then a finished track at equal loudness",
+     "it hurts too",
+     "ears, level or room",
+     "pause, lower level, soft things on hard walls"
+    ],
+    [
+     "+6 dB for ten seconds, mute part by part",
+     "one mute ends the pain",
+     "that part is loud or bright",
+     "fader -1 to -2 dB, then EQ"
+    ],
+    [
+     "The same",
+     "the pain needs all parts",
+     "small sums at 2 to 5 kHz",
+     "-1 to -3 dB there on the helpers"
+    ],
+    [
+     "Test bell -4 dB on the sum",
+     "relief at 1.5 kHz",
+     "honk of guitars, leads, stabs",
+     "dip there on that group"
+    ],
+    [
+     "The same",
+     "relief at 3 kHz",
+     "bite",
+     "wide dip or moving band"
+    ],
+    [
+     "The same",
+     "relief at 7 kHz",
+     "hats, esses",
+     "lower them, de-ess"
+    ],
+    [
+     "Clippers, limiters, drive bypassed",
+     "sand is gone",
+     "overload or false tones",
+     "less drive, 4 to 8 times oversampling"
+    ],
+    [
+     "Loop with loud and soft words",
+     "only the loud ones hurt",
+     "tone changes with force",
+     "moving band, 4 to 6 dB"
+    ],
+    [
+     "Reverb and delay returns muted",
+     "the pain goes",
+     "the tail repeats the edge",
+     "high cut 5 to 8 kHz, cure in front of the send"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "The mix against a reference, before and after",
+   "basis": "estimate",
+   "text": "Zero is a finished track at equal loudness. A harsh mix often stands 3 to 5 dB over it around 3 kHz while the air above 10 kHz is not even high. Pulling the whole top down would leave the hump and take the air.",
+   "curves": [
+    {
+     "name": "Harsh",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3200,
+       "db": 4.5,
+       "q": 1.1
+      },
+      {
+       "shape": "bell",
+       "hz": 7500,
+       "db": 2,
+       "q": 1.5
+      }
+     ]
+    },
+    {
+     "name": "After work on single parts",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3200,
+       "db": 1,
+       "q": 1.1
+      },
+      {
+       "shape": "bell",
+       "hz": 7500,
+       "db": 0.3,
+       "q": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Where it hurts, and what it is called",
+   "basis": "estimate",
+   "text": "The regions overlap. Name the feeling first, then look there.",
+   "rows": [
+    {
+     "name": "Honk",
+     "from": 800,
+     "to": 2000,
+     "core": [
+      1000,
+      1600
+     ],
+     "note": "like a trumpet through a pipe: guitars, resonant lines, stabs"
+    },
+    {
+     "name": "Bite",
+     "from": 2000,
+     "to": 5000,
+     "core": [
+      2500,
+      4000
+     ],
+     "note": "the real pain: voice, snare, leads, distortion"
+    },
+    {
+     "name": "Spit",
+     "from": 5000,
+     "to": 9000,
+     "core": [
+      6000,
+      8000
+     ],
+     "note": "esses, hats, shakers"
+    },
+    {
+     "name": "Hiss",
+     "from": 9000,
+     "to": 18000,
+     "core": [
+      10000,
+      14000
+     ],
+     "note": "tires, seldom hurts: noise, crashes, risers"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Your mix against a reference, 2 to 5 kHz",
+   "sweet": "within 2 dB",
+   "range": "-3 to +3 dB, averaged over the section",
+   "below": "words and snare lose their crack",
+   "above": "stings when loud: here the fault begins",
+   "moves": "peaks at single hits may stand 3 to 6 dB higher for an instant",
+   "basis": "estimate"
+  },
+  {
+   "name": "Test: louder for ten seconds",
+   "sweet": "+6 dB",
+   "range": "+3 to +10 dB",
+   "below": "it hides",
+   "above": "everything hurts",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fixed wide dip on the culprit",
+   "sweet": "-3 to -1 dB at 2 to 5 kHz, Q 0.7 to 1.5",
+   "range": "-5 to 0 dB, 1.5 to 8 kHz",
+   "below": "dull, the words are gone",
+   "above": "still hurts when loud",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Moving band",
+   "sweet": "4 to 6 dB on hard passages, none on soft",
+   "range": "1 to 8 dB",
+   "below": "no change",
+   "above": "lisping",
+   "moves": "2 to 3 dB on groups",
+   "basis": "once"
+  },
+  {
+   "name": "Its attack and release",
+   "sweet": "10 to 20 ms, 50 to 100 ms",
+   "range": "1 to 30 ms, 30 to 250 ms",
+   "below": "consonants go soft, flutter",
+   "above": "the first shout passes, dull after loud words",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Fader move on the culprit, before any EQ",
+   "sweet": "-2 to -1 dB",
+   "range": "-3 to 0 dB",
+   "below": "the part is missed",
+   "above": "no fault",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Oversampling of a hard clipper on bright sounds",
+   "sweet": "8 times",
+   "range": "2 to 16 times",
+   "below": "sand over cymbals and leads",
+   "above": "load for nothing",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Wait after 4 hours at 100 dB before you judge the top",
+   "sweet": "until the next day",
+   "range": "4 to 24 hours",
+   "below": "you add too much treble",
+   "above": "no harm",
+   "moves": "hearing at 4 kHz was 6 dB worse just after, mostly back 4 hours later",
+   "basis": "published"
+  },
+  {
+   "name": "Length of a session before a break",
+   "sweet": "45 to 60 minutes",
+   "range": "20 to 90 minutes",
+   "below": "no fault",
+   "above": "you raise the top bit by bit",
+   "moves": "louder means shorter",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "After 20 minutes at normal level you do not reach for the volume.",
+  "6 dB louder it grows and does not sting.",
+  "Against a reference at equal loudness your 2 to 5 kHz is neither in front nor behind.",
+  "At a whisper every word and the snare are there.",
+  "The moving band shows nothing in soft passages."
+ ],
+ "faults": [
+  {
+   "hear": "dull, and it still hurts",
+   "cause": "the top was lowered, the pain sits at 3 kHz",
+   "fix": "shelf back to 0, wide dip at 2 to 5 kHz"
+  },
+  {
+   "hear": "a glide or a whistle runs against the melody",
+   "cause": "false tones of a clipper or drive",
+   "fix": "oversampling, less treble in front"
+  },
+  {
+   "hear": "only the drop hurts",
+   "cause": "one or two bright layers come in there, or noise sweeps pile up",
+   "fix": "lower or shorten those, leave the rest"
+  },
+  {
+   "hear": "distorted bass: thick below and sharp above",
+   "cause": "too much drive",
+   "fix": "less drive, low-pass the dirty copy at 2 to 3 kHz (harmonics-for-small-speakers)"
+  },
+  {
+   "hear": "cymbals tire you though they are clean",
+   "cause": "simply too loud",
+   "fix": "overheads or crash down by 2 dB"
+  },
+  {
+   "hear": "a lead is fine until its filter passes 3 kHz",
+   "cause": "a narrow resonance rings there",
+   "fix": "less resonance, or a moving band only at that place"
+  },
+  {
+   "hear": "hurts on earphones, not on speakers",
+   "cause": "many earphones lift 3 to 8 kHz",
+   "fix": "compare with a finished track on the same earphones, change nothing if it hurts too"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Softer sources",
+   "change": "Darker cymbals, a ribbon type microphone, the filter of the patch a third of an octave lower, less drive with more level. Wins whenever the sound is still yours to change."
+  },
+  {
+   "name": "Saturate instead of cut",
+   "change": "Gentle saturation shaves the spikes of a sharp hit and leaves its tone. For hats and picks with 1 to 3 dB of peaks shaved, oversampled."
+  },
+  {
+   "name": "Moving cut on the sum",
+   "change": "A dynamic band at 2.5 to 4 kHz, 1 to 2 dB, on the mix bus only when the loudest bars alone hurt. If it works all the time, go back to the parts."
+  },
+  {
+   "name": "Move it aside",
+   "change": "A part that stings in the middle beside the voice may be fine 50 % to the side and 1 dB lower."
+  }
+ ],
+ "notes": [
+  "Speech esses lie at about 5 kHz and up, the pain of a shrill lead lower. Set the band of a de-esser for a synth in the high middle, not where it stands for a voice.",
+  "Do not pull the region down for good on a resonant lead: outside of the peak it is what makes it alive.",
+  "Usual suspects are frequency-modulated leads behind a band-pass, strong distortion, and sweeping filters with high resonance.",
+  "A hard room mirrors 2 to 5 kHz from the desk and the side walls. If all your mixes come out dull elsewhere, that is why."
+ ],
+ "refs": [
+  {
+   "name": "Temporary changes of hearing after digital music players, study of 2012",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480981",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Oversampling, limiter manual",
+   "url": "https://www.fabfilter.com/help/pro-l/using/oversampling",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "harshness",
+  "de-essing",
+  "dynamic-eq",
+  "aliasing-and-oversampling",
+  "hats-and-cymbals",
+  "dull-mix",
+  "breaks-and-ear-health",
+  "hearing-and-loudness"
+ ],
+ "terms": [
+  "harsh",
+  "shrill",
+  "piercing",
+  "tiring",
+  "ear fatigue",
+  "too bright",
+  "strident",
+  "aggressive",
+  "sharp"
+ ]
+}

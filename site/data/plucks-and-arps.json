@@ -1,0 +1,476 @@
+{
+ "slug": "plucks-and-arps",
+ "title": "Plucks, stabs and arpeggios",
+ "section": "parts",
+ "summary": "Short notes that repeat: how to keep their fronts clear beside the drums, their lows away from the bass, their level even, and their echoes between the notes instead of on top of them.",
+ "choose": "For running arpeggios, sequences, short chords, stabs, mallets and plucked samples. If the pattern is the main melody, combine this page with synth-leads. If it whistles, see acid-and-resonant-lines. If the pattern plays all sixteenths and the track is full, first remove notes or lower it: no effect makes room that the notes have taken.",
+ "why": "A pluck is mostly front: 5 to 30 ms carry its rhythm, the rest carries its pitch. Fronts that fall exactly on kick, hat and snare are hidden behind them, and reverb blurs what is left. Repetition works the other way: the ear follows a running pattern at a low level because it knows what comes, so such parts can sit far lower than a lead.",
+ "steps": [
+  "Set the level with the track playing. A running arpeggio starts about 9 dB under the kick on the peak meter; stabs on the off-beat 6 to 8 dB under it. Lower it until you hear the pattern only when you listen for it, then go up 1 to 2 dB.",
+  "Low cut at 250 Hz, 12 dB an octave, in front of echo and reverb. High, bright patterns can go to 400 Hz or more. Chord stabs in house and dub keep warmth from 100 to 150 Hz. Look at the analyser: many plucks have a thump at 100 to 200 Hz that you don't notice alone.",
+  "Even out the notes. Loop the softest place that still sounds good, set the compressor so that it does not touch it, then widen the loop and stop as soon as you hear distortion. 3:1, attack 10 to 20 ms, release 30 to 60 ms for fast patterns. With random or resonant patches add a limiter for the one note that jumps out, and put it in front of the echo.",
+  "Shape front and body. Pluck is buried: more attack (transient-shaping) or a compressor with a slow attack of 20 to 50 ms, 4 to 8 dB, short release. The front passes, the body right behind it is carved out, the tail returns. Overdo it to see the shape, then take back half.",
+  "Move it off the grid by a hair. Kick, hat and stab that start on the same sample hide each other. Let the stab start 3 to 10 ms late with a fade-in of 1 to 3 ms. It pokes out without a level rise. If you hear it as late, it is too much.",
+  "Add the echo: ping-pong, dotted eighth on both sides, so that the repeats fall between running eighths. In running sixteenths they land on the note three steps later and act as a second voice (delay-times). Own low cut 300 to 500 Hz, mix 15 to 30 %, feedback 20 to 40 %. Raise until you hear it as echo, then lower.",
+  "Room last and small. Low-cut the send at 250 to 400 Hz, then a short bright room or plate (0.5 to 1.2 s) or, in a thin arrangement, a hall. Turn it up until the notes run together, then down by 6 dB.",
+  "Place it: dry sound at one side 30 to 60 %, or in the middle with echoes left and right. Give it a partner of the same weight opposite.",
+  "Listen in the fullest and in the thinnest section. When parts join, take the wet level down by 2 to 4 dB; when they leave, bring it back."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "What a slow attack does to a stab",
+   "basis": "estimate",
+   "text": "A stab with a long tail. The compressor starts to close when the front has passed, takes most from the body at 60 to 120 ms and lets go while the tail fades.",
+   "x": "ms",
+   "y": "level, dB",
+   "lines": [
+    {
+     "name": "As played",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       15,
+       -2
+      ],
+      [
+       40,
+       -4
+      ],
+      [
+       80,
+       -6
+      ],
+      [
+       150,
+       -10
+      ],
+      [
+       250,
+       -15
+      ],
+      [
+       400,
+       -22
+      ],
+      [
+       600,
+       -32
+      ]
+     ],
+     "text": "front 4 to 6 dB over the body"
+    },
+    {
+     "name": "Compressed, attack 30 ms",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       15,
+       -3
+      ],
+      [
+       40,
+       -8
+      ],
+      [
+       80,
+       -12.5
+      ],
+      [
+       150,
+       -15.5
+      ],
+      [
+       250,
+       -17.5
+      ],
+      [
+       400,
+       -22.5
+      ],
+      [
+       600,
+       -32
+      ]
+     ],
+     "text": "front 8 to 12 dB over the body"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Arpeggio, stab and what goes to the reverb",
+   "basis": "estimate",
+   "text": "The arpeggio gives up everything under 250 Hz and a little at 3 kHz, the chord stab keeps its warmth, the feed of the reverb is thinner than both.",
+   "curves": [
+    {
+     "name": "Running arpeggio",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -2,
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "House or dub stab",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 120,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -2,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 1500,
+       "db": 1.5,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "Send to the reverb",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 400,
+       "slope": 12
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 6000,
+       "db": -3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Running arpeggio",
+   "basis": "estimate",
+   "text": "Clean and level first, echo then room: this order is taught in several places. The values are starting points of ours.",
+   "blocks": [
+    {
+     "name": "Low cut",
+     "set": "250 Hz, 12 dB an octave",
+     "why": "echoes and room stay clean"
+    },
+    {
+     "name": "Compressor",
+     "set": "3:1, 15 ms, 40 ms, 2 to 4 dB",
+     "why": "notes of equal weight"
+    },
+    {
+     "name": "Limiter",
+     "set": "1 to 3 dB on single notes",
+     "why": "a loud note would be repeated loudly"
+    },
+    {
+     "name": "Pan inside the synth",
+     "set": "20 to 60 %, by note or velocity",
+     "why": "the source moves, the room stands still"
+    },
+    {
+     "name": "Echo",
+     "set": "dotted eighth, ping-pong, mix 20 %, feedback 30 %, low cut 400 Hz",
+     "why": "fills gaps, middle stays dry"
+    },
+    {
+     "name": "Send to a room",
+     "set": "low cut 300 Hz, 12 to 18 dB under the dry",
+     "why": "air, not distance"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Where running parts sit",
+   "basis": "estimate",
+   "text": "Dry sounds have a clear place, echoes surround them.",
+   "items": [
+    {
+     "name": "Lead",
+     "pan": 0,
+     "width": 20,
+     "depth": 14,
+     "note": "for reference"
+    },
+    {
+     "name": "Arpeggio",
+     "pan": -45,
+     "width": 15,
+     "depth": 42,
+     "note": "9 dB under the kick"
+    },
+    {
+     "name": "Second pattern",
+     "pan": 45,
+     "width": 15,
+     "depth": 44,
+     "note": "other register, other accents"
+    },
+    {
+     "name": "Chord stab",
+     "pan": 0,
+     "width": 60,
+     "depth": 35,
+     "note": "wide above 200 Hz, off-beat"
+    },
+    {
+     "name": "Echoes of the arpeggio",
+     "pan": 0,
+     "width": 85,
+     "depth": 62,
+     "note": "ping-pong, darker than the dry"
+    },
+    {
+     "name": "Room",
+     "pan": 0,
+     "width": 100,
+     "depth": 80,
+     "note": "short, low cut 300 Hz"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut",
+   "sweet": "250 Hz",
+   "range": "100 to 600 Hz",
+   "below": "blurs bass and echoes",
+   "above": "ticks without a note",
+   "moves": "chord stabs 100 to 150 Hz; bright lines moved up an octave 400 Hz and more",
+   "basis": "several"
+  },
+  {
+   "name": "Running pattern under the kick, peaks",
+   "sweet": "-11 to -8 dB",
+   "range": "-18 to -5 dB",
+   "below": "motion is gone",
+   "above": "nervous, covers the voice",
+   "moves": "higher when it is the hook",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor release on fast patterns",
+   "sweet": "30 to 60 ms",
+   "range": "15 to 120 ms",
+   "below": "buzz, grit",
+   "above": "second note arrives while the first still holds it down",
+   "moves": "one sixteenth is 107 ms at 140 beats a minute",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow attack for more pluck",
+   "sweet": "20 to 50 ms, 4 to 8 dB",
+   "range": "10 to 80 ms, 2 to 12 dB",
+   "below": "pluck is squashed",
+   "above": "nothing happens before the note ends",
+   "moves": "body then sinks: bring the fader up",
+   "basis": "estimate"
+  },
+  {
+   "name": "Late start of a stab",
+   "sweet": "3 to 10 ms, fade-in 1 to 3 ms",
+   "range": "0 to 20 ms",
+   "below": "hidden behind the kick's click",
+   "above": "heard as late or soft",
+   "moves": "loose styles take 10 to 20 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo time on a running part",
+   "sweet": "dotted eighth, both sides",
+   "range": "sixteenth to quarter",
+   "below": "doubles notes",
+   "above": "loses the pattern",
+   "moves": "sparse patterns: dotted quarter (delay-times)",
+   "basis": "several"
+  },
+  {
+   "name": "Echo over a full track, mix and feedback",
+   "sweet": "15 to 30 %, 20 to 40 %",
+   "range": "up to 40 %, up to 70 %",
+   "below": "dry and small",
+   "above": "echoes cover pattern and drums",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Two-head tape echo",
+   "sweet": "one side 66 %, the other 100 % of a dotted eighth",
+   "range": "50 to 100 %",
+   "below": "both sides alike",
+   "above": "tangle",
+   "moves": "saturation and worn tone for contrast",
+   "basis": "once"
+  },
+  {
+   "name": "Dip where sequences turn harsh",
+   "sweet": "1 to 3 dB at 3 kHz, Q 1",
+   "range": "1 to 6 dB, 2 to 5 kHz",
+   "below": "stings after a minute",
+   "above": "dull, falls back",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut in front of the reverb",
+   "sweet": "250 to 400 Hz",
+   "range": "150 to 600 Hz",
+   "below": "cloud under the notes",
+   "above": "only hiss comes back",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb on short notes",
+   "sweet": "0.5 to 1.2 s, 12 to 18 dB under the dry",
+   "range": "0.2 to 4 s, 0 to 25 dB under",
+   "below": "glued to the speaker",
+   "above": "notes melt into a chord",
+   "moves": "long halls only when little else plays",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can tap the pattern with your finger at low volume, in the fullest section.",
+  "Mute it: the track loses motion, but no melody and no low end.",
+  "Stop playback: the echoes die within one bar, the room within one beat or two.",
+  "The peaks of the single notes lie within 3 to 4 dB, unless accents are meant.",
+  "In mono the pattern stays as clear; only the echoes move closer together."
+ ],
+ "faults": [
+  {
+   "hear": "the stab can't be heard although it is loud on the meter",
+   "cause": "its front falls on the kick's click",
+   "fix": "step 5, or shorten the fade of the kick's click, or move the stab to the off-beat"
+  },
+  {
+   "hear": "the front is soft and far away",
+   "cause": "reverb smears it",
+   "fix": "less reverb, 20 to 40 ms pre-delay, or tail made in the patch (see below)"
+  },
+  {
+   "hear": "single notes jump out and echo on",
+   "cause": "resonance or random settings",
+   "fix": "limiter in front of the echo"
+  },
+  {
+   "hear": "the compressor lifts abrupt endings of the notes",
+   "cause": "short release and make-up bring up cut tails",
+   "fix": "longer fades, alternate notes on a second channel with longer tails, or a little room to cover the ends"
+  },
+  {
+   "hear": "distortion on soft notes",
+   "cause": "release too short or threshold too low",
+   "fix": "longer release, 1 to 2 dB less"
+  },
+  {
+   "hear": "the whole room leans to one side",
+   "cause": "panned after the reverb",
+   "fix": "pan in front of it, inside the synth or on a dry channel with a send"
+  },
+  {
+   "hear": "sour notes under chord changes",
+   "cause": "an echo from the old chord meets the new one",
+   "fix": "shorter feedback, or send down before the change"
+  },
+  {
+   "hear": "hissing, crisp edge",
+   "cause": "multiband up-and-down compression on a deep pluck",
+   "fix": "single band compressor and blend; keep the multiband for effects and sirens"
+  },
+  {
+   "hear": "the pluck covers the lead",
+   "cause": "both are plucky at the same moment",
+   "fix": "thin the pluck, move it an octave, or soften its attack by 5 ms"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Space made in the patch",
+   "change": "For short hits: strong dry front, very quiet long release, a faint high octave with many detuned voices, some noise, all low-cut at 24 dB an octave. It sounds like a room but the front stays dry and the size is under control. Only a small real reverb at the end. Long pads don't need this."
+  },
+  {
+   "name": "Rave stab",
+   "change": "In the synth: multiband compressor mixed low, small washy reverb. Behind it: compressor driven hard with the slowest attack, amount then reduced; EQ that takes out the tonal lows and a little middle; last a low reverb. The cut in front of the last reverb keeps its tail out of the bass."
+  },
+  {
+   "name": "Echo by cutting",
+   "change": "Render the pattern, repeat a slice of three sixteenths. It acts like a dotted eighth echo, but you choose the notes, and nothing piles up over the drop. Close a filter slowly over it for the darkening of a dub echo."
+  },
+  {
+   "name": "Dry middle, dirty echo",
+   "change": "Saturated, low-cut, slightly unstable repeats behind a clean dry pattern: the contrast keeps both readable (delay-as-space)."
+  },
+  {
+   "name": "Give way to the lead",
+   "change": "Duck the pattern by 2 to 4 dB from the lead or voice, release 150 to 250 ms (see ducking). Better than turning it down for the whole song."
+  },
+  {
+   "name": "Real plucked instruments",
+   "change": "Mallets, harp, plucked strings: no low cut above the lowest note, gentle 2:1 with 20 ms, more room (1.2 to 2 s), panned to where they would sit."
+  }
+ ],
+ "notes": [
+  "Ping-pong with the same time on both sides suits running parts. Different times per side get too complicated there.",
+  "Big space on a pluck works when only kick, bass and drums play beside it.",
+  "Two arpeggios: different register, side and accents. If both run in the same octave, one has to go.",
+  "Brightness rises and falls with the pattern's filter. Set level and EQ at its brightest place, then check that the darkest is still heard.",
+  "A pattern that repeats for minutes needs slow change in level, filter or space of 1 to 3 dB per section, otherwise the ear stops hearing it.",
+  "A pluck with an attack layer of its own has peaks enough. More click only makes the limiter work.",
+  "The moving pan can follow velocity, so that accents sit at other places than soft notes.",
+  "Octave up instead of EQ: a pattern that lies over the chords needs neither a cut in them nor in itself."
+ ],
+ "related": [
+  "synth-leads",
+  "delay-times",
+  "transient-shaping",
+  "reverb-eq-and-ducking",
+  "timing-and-tuning",
+  "attack-and-release",
+  "delay-as-space",
+  "masking"
+ ],
+ "terms": [
+  "arpeggio",
+  "sequence",
+  "stab",
+  "chord stab",
+  "pluck",
+  "mallet",
+  "sequencer line",
+  "ostinato",
+  "rave stab"
+ ]
+}

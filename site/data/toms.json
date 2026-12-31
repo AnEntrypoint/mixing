@@ -1,0 +1,474 @@
+{
+ "slug": "toms",
+ "title": "Toms",
+ "section": "parts",
+ "summary": "Toms play seldom and ring always. Clean the gaps, take out the box, shorten the ring to fit the tempo, and give each its place, so that a fill is big without leaving a hum behind.",
+ "choose": "For recorded toms, for sampled kits and for drum-machine toms used as percussion. If the overheads give a full, clear tom sound (jazz, light folk), leave the close microphones low or off. If one tom rings badly on every kick, editing by hand is better than any gate.",
+ "why": "A tom is a tuned drum with a strong fundamental: about 60 to 100 Hz for a floor tom, 90 to 200 Hz for the smaller ones. The head keeps vibrating whenever kick or bass sound, so an open tom microphone adds a low hum and cymbal spill for the whole song, while it is needed for a few bars. Bright attack and cymbals can also hide the lows of a tom: it seems thin although the lows are there.",
+ "steps": [
+  "Clean the gaps. Cut each tom track to its hits. Start 5 to 10 ms before the hit with a short fade-in, keep the natural ring for 0.5 to 1.5 s, fade out over 200 to 500 ms. By hand this takes ten minutes for a song and sounds best.",
+  "If there are too many hits, gate: detector high-passed above the kick (120 to 200 Hz) and low-passed under the cymbals (2 kHz), attack 0.1 to 1 ms, hold 100 to 200 ms, release 200 to 400 ms, range 15 to 20 dB. Listen to soft fills: every hit must open it.",
+  "Check polarity against the overheads: play a fill, flip each tom, keep the fuller side. Then listen to the snare, because a tom microphone can thin it.",
+  "High-pass: floor tom 40 to 60 Hz, rack toms 60 to 100 Hz, 12 dB an octave.",
+  "Take out the box: 3 to 6 dB, Q about 1, between 300 and 600 Hz. That alone makes most toms sound finished. Then a narrow cut if one tone rings on.",
+  "Add attack: +2 to 5 dB at 4 to 6 kHz. Raise the lows only if needed, 1 to 3 dB at the drum's own fundamental. The resonance is strong already.",
+  "Compress lightly: 3:1 to 5:1, attack 5 to 15 ms, release 100 to 150 ms, 3 to 6 dB. A transient shaper does it too: attack +2 dB, sustain -4 to -8 dB for a ring that is too long.",
+  "Pan each tom to where the overheads show it. Test by moving its fader: if the drum jumps sideways, the pan is wrong.",
+  "Level: a fill should be as loud as the snare, not louder. Send them to the snare's room or plate, up to 1.2 s. Then listen to the bar after the fill: kick and bass must stand as clear as before."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Floor, rack, drum machine",
+   "basis": "estimate",
+   "text": "Regions are taught, amounts are ours. The drum-machine curve follows a taught example from minimal techno: steep cut at 175 Hz and a slight high shelf down, which lets the low middle come forward.",
+   "curves": [
+    {
+     "name": "Floor tom",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 45,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 90,
+       "db": 2,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 400,
+       "db": -5,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 5000,
+       "db": 3,
+       "q": 0.9
+      }
+     ]
+    },
+    {
+     "name": "Rack tom",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 75,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 160,
+       "db": 1.5,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 500,
+       "db": -4,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 5500,
+       "db": 3,
+       "q": 0.9
+      }
+     ]
+    },
+    {
+     "name": "Drum-machine tom as percussion",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 175,
+       "slope": 24
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 4000,
+       "db": -3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Three ways to end a ring",
+   "basis": "estimate",
+   "text": "Level of a rack tom track after a hit. The open track never gets quiet. The gate is clean but its closing can be heard when the kit plays alone. The hand fade keeps the start of the ring and is not noticed.",
+   "low": -60,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Left open, with spill",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -14
+      ],
+      [
+       1000,
+       -26
+      ],
+      [
+       1500,
+       -34
+      ],
+      [
+       2000,
+       -36
+      ]
+     ],
+     "text": "rests at the spill, -36 dB"
+    },
+    {
+     "name": "Gate, hold 150, release 100 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -4
+      ],
+      [
+       250,
+       -24
+      ],
+      [
+       2000,
+       -56
+      ]
+     ],
+     "text": "20 dB range, a cut you can hear alone"
+    },
+    {
+     "name": "Hand fade from 600 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       -17
+      ],
+      [
+       1000,
+       -60
+      ],
+      [
+       2000,
+       -60
+      ]
+     ],
+     "text": "natural start, then silence"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Kit seen from the front",
+   "basis": "estimate",
+   "text": "Close tracks follow the picture of the overheads, here opened to about 80 %. For the drummer's view swap the sides, but use one view for all tracks.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 5,
+     "depth": 15,
+     "note": "middle"
+    },
+    {
+     "name": "Snare",
+     "pan": 5,
+     "width": 5,
+     "depth": 15,
+     "note": "middle, or a little aside"
+    },
+    {
+     "name": "High tom",
+     "pan": 25,
+     "width": 15,
+     "depth": 25,
+     "note": "where the overheads show it"
+    },
+    {
+     "name": "Mid tom",
+     "pan": -10,
+     "width": 15,
+     "depth": 25,
+     "note": ""
+    },
+    {
+     "name": "Floor tom",
+     "pan": -50,
+     "width": 15,
+     "depth": 25,
+     "note": ""
+    },
+    {
+     "name": "Overheads",
+     "pan": 0,
+     "width": 80,
+     "depth": 40,
+     "note": "set first"
+    },
+    {
+     "name": "Hi-hat",
+     "pan": 50,
+     "width": 10,
+     "depth": 25,
+     "note": "low or muted"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A recorded tom",
+   "basis": "estimate",
+   "text": "Order for each tom. A shared group for all toms then takes the compressor and the room.",
+   "blocks": [
+    {
+     "name": "Edited track",
+     "set": "silent between the fills",
+     "why": "no hum, no spill"
+    },
+    {
+     "name": "High-pass",
+     "set": "60 to 100 Hz, floor tom 40 to 60",
+     "why": "kick stays out"
+    },
+    {
+     "name": "EQ",
+     "set": "-4 dB at 500 Hz, +3 dB at 5 kHz",
+     "why": "box out, stick in"
+    },
+    {
+     "name": "Compressor",
+     "set": "4:1, attack 10 ms, release 120 ms, 4 dB",
+     "why": "even fill"
+    },
+    {
+     "name": "Clipper",
+     "set": "2 to 3 dB off the tips",
+     "why": "a fill no longer drives the bus"
+    },
+    {
+     "name": "Send",
+     "set": "room or plate 0.8 to 1.2 s, low cut 150 Hz",
+     "why": "size"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "High-pass",
+   "sweet": "rack 60 to 100 Hz, floor 40 to 60 Hz",
+   "range": "30 to 150 Hz",
+   "below": "kick and rumble in every tom track",
+   "above": "boxes, no drums",
+   "moves": "higher for small toms and for metal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Box cut",
+   "sweet": "3 to 6 dB, Q 1, at 300 to 600 Hz",
+   "range": "1 to 10 dB, 250 to 800 Hz",
+   "below": "cardboard",
+   "above": "two sounds, a boom and a tick",
+   "moves": "less in jazz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack lift",
+   "sweet": "+2 to +5 dB at 4 to 6 kHz",
+   "range": "0 to +8 dB, 3 to 8 kHz",
+   "below": "dull thud behind the guitars",
+   "above": "clicks, cymbal spill comes up",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low lift",
+   "sweet": "0 to +3 dB at 80 to 250 Hz",
+   "range": "-3 to +5 dB",
+   "below": "thin",
+   "above": "a fill booms and hides the bass",
+   "moves": "own fundamental: floor near 80 to 100, rack 100 to 200 or higher",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor",
+   "sweet": "3:1 to 5:1, attack 5 to 15 ms, release 100 to 150 ms",
+   "range": "2:1 to 8:1, 1 to 30 ms, 50 to 300 ms",
+   "below": "uneven fill",
+   "above": "no stick, long drone",
+   "moves": "longer release on slow songs",
+   "basis": "several"
+  },
+  {
+   "name": "Reduction",
+   "sweet": "3 to 6 dB",
+   "range": "0 to 10 dB",
+   "below": "weak hits get lost",
+   "above": "ring is as loud as the hit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the ring",
+   "sweet": "0.4 to 1 s",
+   "range": "0.15 to 2 s",
+   "below": "plastic, drum-machine like",
+   "above": "drones into the next bar",
+   "moves": "about one beat in fast songs, two in slow ones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gate range",
+   "sweet": "15 to 20 dB",
+   "range": "8 dB to full",
+   "below": "spill stays",
+   "above": "holes are heard when the kit plays alone",
+   "moves": "full in metal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pan",
+   "sweet": "as in the overheads, high to floor 25 % to 50 % on both sides",
+   "range": "0 to 80 %",
+   "below": "a fill stays in one spot",
+   "above": "toms at the walls, a huge kit",
+   "moves": "narrower in small groups",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut, drum-machine tom as percussion",
+   "sweet": "150 to 175 Hz, 24 dB an octave",
+   "range": "80 to 300 Hz",
+   "below": "meets kick and bass",
+   "above": "only knock",
+   "moves": "lower when the tom plays the bass line",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb on snare and toms",
+   "sweet": "up to 1.2 s",
+   "range": "0.4 to 1.5 s, longer in ballads",
+   "below": "close and small",
+   "above": "the fill smears the downbeat",
+   "moves": "shorter with tempo",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "With the tom tracks muted outside the fills nothing in the mix changes.",
+  "A fill moves across the picture in the order in which it was played.",
+  "The peak of the drum group rises by no more than 1 to 3 dB in a fill.",
+  "The first kick after a fill is as big as any other.",
+  "The tuning of each drum can be heard, and none hums on after the bar line."
+ ],
+ "faults": [
+  {
+   "hear": "a low hum under the whole song",
+   "cause": "tom microphones open, heads ring with kick and bass",
+   "fix": "cut the gaps"
+  },
+  {
+   "hear": "cymbals jump up when a tom gate opens",
+   "cause": "spill, and a strong lift at 5 kHz",
+   "fix": "lower lift, low-pass at 8 kHz, gate range smaller, or samples"
+  },
+  {
+   "hear": "the tail breaks off",
+   "cause": "gate closes too soon",
+   "fix": "longer hold and release, or a hand fade"
+  },
+  {
+   "hear": "thin although the spectrum reaches down to 60 Hz",
+   "cause": "loud attack and highs hide the lows",
+   "fix": "high shelf down by 2 to 4 dB, not more bass"
+  },
+  {
+   "hear": "some toms get smaller with the overheads on",
+   "cause": "polarity or time",
+   "fix": "flip, or shift by a few samples"
+  },
+  {
+   "hear": "a fill jumps out of the speakers",
+   "cause": "each hit adds full peaks to a full mix",
+   "fix": "clipper of 2 to 3 dB on the tom group, or 2 dB down by automation"
+  },
+  {
+   "hear": "one note rings on in every fill",
+   "cause": "one overtone of the head",
+   "fix": "narrow cut of 4 to 8 dB there, or a shorter envelope"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sampled kits",
+   "change": "Shorten the volume envelope in the sampler before any EQ. Acoustic toms come with far more ring than a dense mix can hold."
+  },
+  {
+   "name": "Samples under real toms",
+   "change": "Same rules as for kick and snare: choose for what is missing, line up, follow the player's strength. In metal the sample often leads."
+  },
+  {
+   "name": "Tribal or minimal percussion",
+   "change": "Drum-machine toms with a low cut at 150 to 175 Hz, steep, since 12 to 18 dB an octave leaves too much. High shelf down, short delay behind the EQ, panned in pairs. In psytrance cut higher, because the bass reaches further up."
+  },
+  {
+   "name": "Tom as bass line",
+   "change": "Then it is the bass: no high-pass, middle, tuned to the key, ducked by the kick."
+  },
+  {
+   "name": "Gated room",
+   "change": "Big toms of rock ballads and synthwave: large dense reverb that stops after an eighth or a quarter (gated-and-reverse-reverb)."
+  },
+  {
+   "name": "Jazz",
+   "change": "No gates and no cuts deeper than 3 dB. Overheads give the tom, the close microphone 10 dB under adds a little front."
+  }
+ ],
+ "notes": [
+  "Use one linked gate for a stereo pair of toms, so that the picture does not jump.",
+  "A tail cut short is more obvious than a little spill.",
+  "There are no fixed numbers for a drum: compare its spectrum with kick and bass and see where each is strongest. In a track whose kick and bass stay below 150 Hz, toms may keep more of their low middle.",
+  "Small shelves and dips often do more than removing a whole range.",
+  "Tuning before recording saves most of this. Two toms a third to a fifth apart are heard as different drums.",
+  "Low floor toms and the bass guitar share 60 to 120 Hz. In a long tom groove let one of them step back by 2 to 3 dB."
+ ],
+ "related": [
+  "drum-group",
+  "overheads-and-rooms",
+  "gates-and-expanders",
+  "clean-up-and-editing",
+  "percussion",
+  "transient-shaping",
+  "acoustic-kick",
+  "panning"
+ ],
+ "terms": [
+  "floor tom",
+  "rack tom",
+  "drum fill",
+  "tom gate",
+  "909 tom",
+  "roto tom",
+  "tom ring",
+  "drum resonance"
+ ]
+}

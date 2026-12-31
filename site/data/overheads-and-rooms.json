@@ -1,0 +1,454 @@
+{
+ "slug": "overheads-and-rooms",
+ "title": "Overheads and rooms",
+ "section": "parts",
+ "summary": "Two microphones above the kit and one or more in the room hold the drums as one instrument, with cymbals, width and air. Decide whether they are the picture of the kit or only cymbals and size, then fit the close tracks to them in polarity and time.",
+ "choose": "For recorded kits. Overheads as the main picture: jazz, folk, soul, open rock. Overheads as cymbal microphones: metal, dense pop. Room tracks: when drums should sound like a place. Mute rooms for tight, dry drums or when you want to process each drum far from its natural sound. For programmed drums a short room reverb does this job (reverb-types).",
+ "why": "Every drum reaches every microphone, each at another time: sound needs 2.9 ms for a metre. An overhead 1.8 m above the snare hears it 5 to 6 ms after the close microphone. The sum of both has a rise at some frequencies and holes at others, and polarity decides which. Compression matters too: overheads and rooms hold little of the front and much of the ring, so lowering the peaks lifts cymbals and walls.",
+ "steps": [
+  "Mute all close tracks. Bring up the overheads in stereo and check that the snare sits near the middle. If it leans, compare the wave of its hit left and right. Shift the late side until both start together, or accept it if the rest of the picture suffers.",
+  "Set their width: 70 to 100 % for rock and pop, about 50 % for a small jazz group. This picture is now the law for all close tracks (panning).",
+  "Decide: picture or cymbals. Picture: high-pass at 30 to 50 Hz only, keep the lows. Cymbals: high-pass at 120 to 400 Hz, which also removes most of the low conflict with the close tracks, at the price of shell and glue.",
+  "Add close tracks one at a time, kick, snare, toms. Flip the polarity of each once and keep the side with more body. Then pull each fader down: if the drum grows, that track was cancelling.",
+  "Decide on time. Leave it natural, or move the overheads 2 to 3 ms earlier for one hard front. Compare at equal level. Moved: tighter, drier, smaller. Natural: longer, larger, softer. If the kit shrinks, put some of the delay back.",
+  "EQ gently: 1 to 3 dB out at 300 to 500 Hz if the room is boxy, a narrow cut on a singing cymbal, +1 to 2 dB at 10 to 12 kHz at most.",
+  "Compress little or not at all: 2:1 to 3:1, attack 20 to 30 ms, release 200 to 300 ms, 1 to 3 dB. Stop as soon as cymbals swell after a snare.",
+  "Bring in the room from silence with the cymbals playing. High-pass it at 80 to 250 Hz. Raise it until the kit gets bigger, then go back 2 dB. Then ride it: more in the chorus, less in the verse, 2 to 6 dB.",
+  "Play the whole mix in mono once. Kick and snare should keep their weight, the cymbals get a little softer."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Distance, delay, first hole",
+   "basis": "worked",
+   "text": "Sound at 343 m a second. The first hole in the sum of a close and a far microphone lies at 500 divided by the delay in ms, the next at 3 and 5 times that. The larger the level difference between the two, the shallower the holes.",
+   "head": [
+    "Extra distance",
+    "Delay",
+    "Samples at 48 kHz",
+    "First hole"
+   ],
+   "rows": [
+    [
+     "0.3 m",
+     "0.9 ms",
+     "42",
+     "570 Hz"
+    ],
+    [
+     "0.6 m",
+     "1.7 ms",
+     "84",
+     "290 Hz"
+    ],
+    [
+     "1 m",
+     "2.9 ms",
+     "140",
+     "170 Hz"
+    ],
+    [
+     "1.8 m",
+     "5.2 ms",
+     "252",
+     "95 Hz"
+    ],
+    [
+     "3 m",
+     "8.7 ms",
+     "420",
+     "57 Hz"
+    ],
+    [
+     "5 m",
+     "14.6 ms",
+     "700",
+     "34 Hz"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Two jobs for the same pair, and a room",
+   "basis": "estimate",
+   "text": "The low cuts are taught, the small moves are ours.",
+   "curves": [
+    {
+     "name": "Overheads as the picture",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 40,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 350,
+       "db": -1.5,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 11000,
+       "db": 1.5,
+       "q": 0.7
+      }
+     ]
+    },
+    {
+     "name": "Overheads as cymbals, dense mix",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 350,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": -2,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 11000,
+       "db": 1.5,
+       "q": 0.7
+      }
+     ]
+    },
+    {
+     "name": "Room",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 120,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 450,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 7000,
+       "db": -3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "A rock kit seen from the front",
+   "basis": "estimate",
+   "text": "Overheads first, everything else follows them. Jazz: the same with half the width.",
+   "items": [
+    {
+     "name": "Rooms",
+     "pan": 0,
+     "width": 100,
+     "depth": 80,
+     "note": "high-passed, 10 to 20 dB under"
+    },
+    {
+     "name": "Overheads",
+     "pan": 0,
+     "width": 85,
+     "depth": 45,
+     "note": "sets the picture"
+    },
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 5,
+     "depth": 15,
+     "note": "close microphone in the middle"
+    },
+    {
+     "name": "Snare",
+     "pan": 5,
+     "width": 5,
+     "depth": 15,
+     "note": "as in the overheads"
+    },
+    {
+     "name": "Hi-hat",
+     "pan": 50,
+     "width": 10,
+     "depth": 30,
+     "note": "mostly from the overheads"
+    },
+    {
+     "name": "Ride",
+     "pan": -45,
+     "width": 10,
+     "depth": 35,
+     "note": ""
+    },
+    {
+     "name": "Crushed mono room",
+     "pan": 0,
+     "width": 5,
+     "depth": 60,
+     "note": "felt, not heard"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Crushed mono room",
+   "basis": "estimate",
+   "text": "Method and ratio are taught, levels are ours. The stereo tracks stay open, one mono track supplies the violence.",
+   "blocks": [
+    {
+     "name": "One room microphone, middle",
+     "set": "polarity checked against the kick",
+     "why": "weight adds"
+    },
+    {
+     "name": "High-pass",
+     "set": "80 to 250 Hz",
+     "why": "the kick no longer pumps everything"
+    },
+    {
+     "name": "Compressor",
+     "set": "8:1 or more, shortest attack and release, 15 to 20 dB, until it distorts",
+     "why": "walls and tails come up"
+    },
+    {
+     "name": "Low-pass",
+     "set": "6 to 8 kHz",
+     "why": "cymbals stay bearable"
+    },
+    {
+     "name": "Fader",
+     "set": "from silence to 12 to 18 dB under the kit",
+     "why": "energy without a second sound"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut, overheads as the picture",
+   "sweet": "30 to 50 Hz",
+   "range": "none to 100 Hz",
+   "below": "rumble from stands and floor",
+   "above": "loses shells and glue",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut, overheads as cymbals",
+   "sweet": "120 to 400 Hz",
+   "range": "80 to 600 Hz",
+   "below": "lows of kick and snare are there twice",
+   "above": "brittle, cymbals hang in the air",
+   "moves": "up to 550 Hz in metal",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut on rooms",
+   "sweet": "80 to 250 Hz",
+   "range": "40 to 400 Hz",
+   "below": "boom, late kick",
+   "above": "no size",
+   "moves": "lower when the room should give the weight",
+   "basis": "once"
+  },
+  {
+   "name": "Compression of overheads",
+   "sweet": "2:1 to 3:1, attack 20 to 30 ms, release 200 to 300 ms",
+   "range": "none to 4:1",
+   "below": "fine without it",
+   "above": "cymbals swell after each snare",
+   "moves": "only the range above 5 kHz at 1.4:1 for a splashy top",
+   "basis": "once"
+  },
+  {
+   "name": "Reduction on overheads",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 5 dB",
+   "below": "fine",
+   "above": "hits go flat, hiss rises",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width of the overheads",
+   "sweet": "70 to 100 %, 50 % in a small jazz group",
+   "range": "40 to 100 %",
+   "below": "small, all in the middle",
+   "above": "drums as wide as the stage",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Overheads moved towards the close tracks",
+   "sweet": "0, or 2 to 3 ms earlier in metal",
+   "range": "0 to 6 ms",
+   "below": "soft, long hits",
+   "above": "small dry kit",
+   "moves": "full alignment only if the kit does not shrink",
+   "basis": "several"
+  },
+  {
+   "name": "Rooms moved",
+   "sweet": "0, or 5 to 15 ms earlier for a tight kick",
+   "range": "30 ms later to 15 ms earlier",
+   "below": "a later room is larger and more separate",
+   "above": "the room no longer seems like one",
+   "moves": "depends on the distance at the recording",
+   "basis": "several"
+  },
+  {
+   "name": "Time difference of the snare between both overheads",
+   "sweet": "under 0.3 ms",
+   "range": "0 to 0.7 ms",
+   "below": "cannot be lower",
+   "above": "the snare leans to one side, at 1.5 ms fully",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spacing of two microphones on two sources",
+   "sweet": "3 times the distance to the source",
+   "range": "2 to 5 times",
+   "below": "comb-like colour from spill",
+   "above": "fine",
+   "moves": "no cure for two microphones on one drum",
+   "basis": "published"
+  },
+  {
+   "name": "Stereo rooms under the rest of the kit",
+   "sweet": "10 to 20 dB",
+   "range": "6 dB to off",
+   "below": "the kit moves back",
+   "above": "dry",
+   "moves": "rides of 2 to 6 dB between sections",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crushed mono room under the kit",
+   "sweet": "12 to 18 dB",
+   "range": "6 to 30 dB",
+   "below": "cymbals smear, the kit distorts",
+   "above": "no effect",
+   "moves": "higher in bare parts",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With overheads alone you hear a balanced kit, or, in the other case, clean cymbals without a boom on each kick.",
+  "Each close track makes its drum firmer and moves it neither sideways nor up in pitch.",
+  "Rooms off: the kit gets smaller but not clearer. If it gets clearer, they were too loud.",
+  "Cymbal tails fall evenly. They don't breathe with kick and snare.",
+  "In mono kick and snare lose less than about 1 to 2 dB."
+ ],
+ "faults": [
+  {
+   "hear": "kick or snare lose weight when the overheads come in",
+   "cause": "low end out of step",
+   "fix": "flip the close track, then raise the low cut, then shift"
+  },
+  {
+   "hear": "cymbals pump",
+   "cause": "too much compression here or on the drum group",
+   "fix": "less reduction, slower release, or compress only close tracks"
+  },
+  {
+   "hear": "splashy, tiring top",
+   "cause": "bright room or cheap cymbals",
+   "fix": "compress only above 5 kHz, dip 2 dB at 3 to 5 kHz, close microphones a little up"
+  },
+  {
+   "hear": "the kit flams, two fronts are heard",
+   "cause": "rooms or overheads far away and loud",
+   "fix": "take attack off them with a transient shaper (-3 to -6 dB), or move them earlier"
+  },
+  {
+   "hear": "snare off the middle",
+   "cause": "microphones at unequal distance",
+   "fix": "shift one side, or put the close snare where the picture shows it"
+  },
+  {
+   "hear": "all size and no hit",
+   "cause": "rooms too loud, close tracks too low",
+   "fix": "rooms down 4 dB, then lift the close kick and snare"
+  },
+  {
+   "hear": "small and hard after aligning",
+   "cause": "every arrival was brought together",
+   "fix": "put 1 to 3 ms back on overheads, leave rooms as they were"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Nearly only overheads",
+   "change": "Two overheads and a kick microphone, sometimes a snare. Best for jazz, folk and old-style soul. The player's balance is the mix. 1 to 2 dB rides, almost no EQ."
+  },
+  {
+   "name": "Sums and differences",
+   "change": "Turn the pair into middle and side: less of the middle clears a loud snare from the overheads, more of the sides widens the cymbals (middle-and-sides)."
+  },
+  {
+   "name": "Duck the overheads by the snare",
+   "change": "2 to 3 dB for 50 to 100 ms, when a sampled snare fights the one in the overheads."
+  },
+  {
+   "name": "Room as the ballad reverb",
+   "change": "A long, soft room 6 to 10 dB under the kit replaces a hall. Delay it by 10 to 30 ms to make it larger."
+  },
+  {
+   "name": "Room keyed by the snare",
+   "change": "A gate on the crushed room opened by the snare: size on the backbeat, dryness between (gated-and-reverse-reverb)."
+  },
+  {
+   "name": "Pumping room",
+   "change": "In modern rock and pop one room track is compressed until it swells in rhythm and is raised by section. It is what makes a chorus grow."
+  },
+  {
+   "name": "No room recorded",
+   "change": "Send kick and snare, not cymbals, to a short room of 0.5 to 0.9 s and compress the return."
+  }
+ ],
+ "notes": [
+  "When neither polarity is good, a phase rotator or a small delay finds a place between.",
+  "A room for a big pop kit rings about 0.5 to 1.2 s in the middle frequencies. Longer than that belongs to orchestras.",
+  "Leave stereo rooms almost untouched and do the hard work on one mono track. The picture stays wide and clean.",
+  "FET compressors with all ratio buttons in are the usual tool for crushed rooms: about 12:1 to 20:1 and plenty of distortion (compressor-types).",
+  "Shift tracks as whole groups. Moving only one of three toms or one room side breaks the picture.",
+  "Lift the overheads by 1 to 2 dB in the last chorus before you add any new effect."
+ ],
+ "refs": [
+  {
+   "name": "Recording Drums Part 5: Phase Cancellation, Shure, 12 May 2015",
+   "url": "https://www.shure.com/en-US/insights/recording-drums-part-5-phase-cancellation",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "phase-and-polarity",
+  "latency-and-alignment",
+  "drum-group",
+  "parallel-compression",
+  "acoustic-kick",
+  "hats-and-cymbals",
+  "toms",
+  "panning"
+ ],
+ "terms": [
+  "overhead microphones",
+  "room mics",
+  "drum room",
+  "crushed room",
+  "spaced pair",
+  "drum phase",
+  "three to one rule",
+  "mono room",
+  "ambience mics"
+ ]
+}

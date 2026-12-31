@@ -1,0 +1,504 @@
+{
+ "slug": "dj-levels",
+ "title": "DJ levels",
+ "section": "stage",
+ "summary": "How to set gain, blend two finished tracks and leave the output clean on a club mixer or in software: meter marks, the order of a blend, what the EQ knobs really take away, headroom for several decks, files that play everywhere.",
+ "choose": "For playing finished tracks one into the other, in a club, at home or in a program. It is also for producers: it shows what a DJ's knobs will do to your track (mixes-for-club-and-stream). If you want to change parts inside the songs, see live-electronic-set. Don't look here for a way to repair a dull or harsh track: a set needs no extra mastering, it needs even levels.",
+ "why": "A master has no room above it, so two of them together must be made smaller, not only pushed together. Unrelated music adds up by about 3 dB, but two kicks on the same grid add up by as much as 6, or cancel. That is why lows are swapped and never shared, and why the incoming track starts with less than its full range. The channel meter reads before the fader: only the gain knob decides whether the channel is clean.",
+ "steps": [
+  "At home, choose lossless files at 44.1 or 48 kHz, 16 or 24 bit, WAV or AIFF: they load on every player, old ones too. Bring the tracks to one loudness by their gain value: read the full passage of each, and turn the loud ones down. Never raise a master, it clips.",
+  "In the booth set all EQs to flat, all effects off, channel fader up, crossfader out of use. Listen to what is playing and note where its meter stands.",
+  "Load the first track and go to its fullest passage: kick, bass, percussion and synths together, not the intro. Turn the gain until the channel meter stands around 0 with the highest peaks near +6, on mixers whose meter shows an average. On those that show peaks, highest peaks at 0. Set the output so that it reads the same, then leave the output alone.",
+  "Cue the next track on headphones while its fader is still down. Listen for effects left on. Then blend cue and output half and half and hear whether they fit. Set its gain by the meter first, then by ear against the running track.",
+  "Before it comes in: low knob fully down, mid knob down to about a third. Start it on the first beat of a phrase of 8 or 16 bars. Raise the fader over 4 to 8 bars.",
+  "Over the next 8 to 16 bars cross the mids slowly in opposite directions, correcting by ear. High knobs a little down on one of them if two hi-hats hiss together.",
+  "Swap the lows in one move on the first beat of a phrase, a drop or a break: one hand down, one hand up. Never both up. This is the moment the room feels the change.",
+  "If two kicks knock or sound hollow though tempo and grid agree, nudge one track by 2 to 10 ms until the knock is gone. If that fails, take the old track out sooner.",
+  "Take the old track out: mids, then highs, then fader. Set its knobs back to flat at once, or the next track starts thin.",
+  "Every half hour look at the output meter and compare with your first note. If it stands higher, bring gains down on the next track, not up on the last."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "A blend in 32 bars",
+   "basis": "estimate",
+   "text": "Old track A, new track B. That lows change places at once and mids slowly is taught in several places, bars and depth are ours. The mids of A are the mirror image of those of B. -30 stands for gone.",
+   "x": "bars",
+   "y": "dB against full",
+   "low": -30,
+   "high": 3,
+   "lines": [
+    {
+     "name": "Lows of A",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       24,
+       0
+      ],
+      [
+       24.1,
+       -30
+      ],
+      [
+       32,
+       -30
+      ]
+     ],
+     "text": "out in one move at bar 24"
+    },
+    {
+     "name": "Lows of B",
+     "points": [
+      [
+       0,
+       -30
+      ],
+      [
+       24,
+       -30
+      ],
+      [
+       24.1,
+       0
+      ],
+      [
+       32,
+       0
+      ]
+     ],
+     "text": "in at the same beat"
+    },
+    {
+     "name": "Mids of B",
+     "points": [
+      [
+       0,
+       -30
+      ],
+      [
+       4,
+       -15
+      ],
+      [
+       8,
+       -10
+      ],
+      [
+       16,
+       -5
+      ],
+      [
+       24,
+       0
+      ],
+      [
+       32,
+       0
+      ]
+     ],
+     "text": "over 24 bars"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "What the knobs take away",
+   "basis": "published",
+   "text": "Corner points as the manuals of two large club mixers give them: low knob at 180 to 200 Hz, down to nothing, mid knob at 1.1 to 1.2 kHz, down to -26 dB. The shapes between are our drawing. With the lows out a track must live from what is above 200 Hz.",
+   "curves": [
+    {
+     "name": "Low knob fully down",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 190,
+       "slope": 24
+      }
+     ]
+    },
+    {
+     "name": "Mid knob fully down",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 1150,
+       "db": -26,
+       "q": 0.5
+      }
+     ]
+    },
+    {
+     "name": "Low knob fully up",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 190,
+       "db": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where the meter should stand",
+   "basis": "published",
+   "text": "From the manuals of two makers and one DJ program. Beyond these marks you get distortion, not volume. The warning signs on the right are partly ours.",
+   "head": [
+    "Place",
+    "Set it to",
+    "Too much when"
+   ],
+   "rows": [
+    [
+     "Channel, meter with averages",
+     "moves between -6 and +6, average 0",
+     "+10 stays lit"
+    ],
+    [
+     "Channel, meter with peaks",
+     "highest peaks about 0 dB",
+     "the clip light blinks"
+    ],
+    [
+     "Output of the mixer",
+     "peaks near 0",
+     "red, or the system distorts"
+    ],
+    [
+     "Two decks mixed in software",
+     "-3 dB on the output",
+     "red"
+    ],
+    [
+     "Two decks with EQ and effects",
+     "-6 dB",
+     "red"
+    ],
+    [
+     "More than two decks",
+     "-9 dB",
+     "red"
+    ],
+    [
+     "Four busy decks",
+     "-13 dB",
+     "limiter works all the time"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A deck built in a music program",
+   "basis": "estimate",
+   "text": "For playing with a studio program instead of a DJ mixer. Order taught, time shift values ours.",
+   "blocks": [
+    {
+     "name": "Track",
+     "set": "finished master, tempo by pitch, not by stretching",
+     "why": "kicks stay sharp"
+    },
+    {
+     "name": "EQ",
+     "set": "three bands, only cutting, each doubled for about -32 dB",
+     "why": "one band of -16 dB leaves the bass audible"
+    },
+    {
+     "name": "Gain",
+     "set": "top of the knob = 0 dB",
+     "why": "fully open is the original, never more"
+    },
+    {
+     "name": "Time shift",
+     "set": "0 to 10 ms",
+     "why": "brings two kicks into phase"
+    },
+    {
+     "name": "Cue send",
+     "set": "before EQ and gain, to a second output",
+     "why": "you hear the closed deck"
+    },
+    {
+     "name": "Output",
+     "set": "-3 to -6 dB, then a limiter at -1 dBFS",
+     "why": "net only"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Channel meter on the fullest passage",
+   "sweet": "average 0, peaks to +6 (average meter) or peaks at 0 (peak meter)",
+   "range": "-10 to +6",
+   "below": "next to the others too soft, hiss in old mixers",
+   "above": "distortion that no fader cures",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Headroom in software, two decks",
+   "sweet": "-3 dB, with EQ and effects -6 dB",
+   "range": "-13 to 0 dB",
+   "below": "quieter, else no fault: make it up at the club mixer",
+   "above": "two kicks clip the output",
+   "moves": "-9 for more than two, -13 for four busy ones",
+   "basis": "published"
+  },
+  {
+   "name": "Match between two tracks",
+   "sweet": "within 1 dB by ear",
+   "range": "within 2 dB",
+   "below": "cannot be lower",
+   "above": "the floor feels a step, the system's limiter works",
+   "moves": "match the full passages, not the intros",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lows of both tracks together",
+   "sweet": "never",
+   "range": "up to 1 bar",
+   "below": "cannot be less",
+   "above": "6 dB more or a hole, no punch",
+   "moves": "bass-free intros may overlap",
+   "basis": "several"
+  },
+  {
+   "name": "Swap of the lows",
+   "sweet": "one move on the first beat of a phrase",
+   "range": "up to 1 bar",
+   "below": "cannot be shorter",
+   "above": "weak, phasing low end",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Exchange of the mids",
+   "sweet": "8 to 16 bars",
+   "range": "2 to 64 bars",
+   "below": "abrupt",
+   "above": "two songs argue",
+   "moves": "long in melodic styles, short in hip-hop",
+   "basis": "several"
+  },
+  {
+   "name": "Boost by an EQ knob",
+   "sweet": "0 dB",
+   "range": "0 to +3 dB",
+   "below": "a cut is always safe",
+   "above": "clips and steals the headroom, +6 is the end of the knob",
+   "moves": "cut the others instead",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change of tempo by pitch",
+   "sweet": "up to 3 %, half a semitone",
+   "range": "up to 6 %, one semitone",
+   "below": "no fault",
+   "above": "keys and voices sound wrong",
+   "moves": "drum tools stand more",
+   "basis": "worked"
+  },
+  {
+   "name": "Nudge for kicks that knock",
+   "sweet": "2 to 10 ms",
+   "range": "0 to 15 ms",
+   "below": "knock stays",
+   "above": "audible double beat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Output attenuator when the system distorts with a tame meter",
+   "sweet": "-6 to -3 dB",
+   "range": "-12 to 0 dB",
+   "below": "hiss",
+   "above": "the house amplifier or recorder still clips",
+   "moves": "there can be 19 dB above meter zero",
+   "basis": "published"
+  },
+  {
+   "name": "Booth monitor",
+   "sweet": "just loud enough to beat without strain",
+   "range": "85 to 100 dBA",
+   "below": "you turn up the headphones instead",
+   "above": "ringing ears",
+   "moves": "cut its lows first: that knob does not touch the room",
+   "basis": "estimate"
+  },
+  {
+   "name": "File for the booth",
+   "sweet": "WAV or AIFF, 44.1 or 48 kHz, 16 or 24 bit",
+   "range": "MP3 at 320 kbit/s as the lowest",
+   "below": "128 to 192 kbit/s sound rough on a large system",
+   "above": "96 kHz, 32-bit float and FLAC don't load on older players",
+   "moves": "AIFF carries names and pictures more safely",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "With both tracks up in the middle of a blend the output meter stands no more than 2 to 3 dB higher than with one.",
+  "At the swap the room gets a new bass, not a louder or a softer one.",
+  "Nobody could say from the level where one track ended.",
+  "In mono (many mixers have a switch for the booth) neither bass nor level drops.",
+  "The recording needs one gain value for the whole set."
+ ],
+ "faults": [
+  {
+   "hear": "distorts though the output meter is fine",
+   "cause": "channel gain or a boosted EQ is too high: the fader comes after it",
+   "fix": "channel gain down until peaks are at the mark, EQ to flat"
+  },
+  {
+   "hear": "distorts though all meters are fine",
+   "cause": "the mixer sends more than the amplifier or recorder can take",
+   "fix": "output attenuator -3 to -12 dB, or ask the house"
+  },
+  {
+   "hear": "muddy, weak low end in the blend",
+   "cause": "two basses, two kicks",
+   "fix": "one low knob always down"
+  },
+  {
+   "hear": "new track comes in much too soft or loud",
+   "cause": "gain was set on its intro",
+   "fix": "set it on the full passage"
+  },
+  {
+   "hear": "hollow or doubled kick",
+   "cause": "bodies out of phase on a perfect grid",
+   "fix": "nudge a few ms, or swap sooner"
+  },
+  {
+   "hear": "grainy, soft kick",
+   "cause": "tempo changed at fixed pitch",
+   "fix": "key lock off for small changes"
+  },
+  {
+   "hear": "the bass of the closed track still comes through",
+   "cause": "the EQ takes only about 16 dB",
+   "fix": "use the isolator setting, two EQs in a row, or the channel's filter"
+  },
+  {
+   "hear": "an old or open track sounds small after a loud one",
+   "cause": "its average is lower by 4 to 6 dB",
+   "fix": "turn the loud ones down at home. At the mixer raise it only while its peaks stay under the mark"
+  },
+  {
+   "hear": "booth booms, so you turn up more",
+   "cause": "lows from the subs collect on the stage",
+   "fix": "low knob of the booth down, subs turned away or further off (live-sound-basics)"
+  },
+  {
+   "hear": "the set gets louder and duller by the hour",
+   "cause": "each gain a little higher, system limiter at work",
+   "fix": "note the mark at the start and go back to it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Fader and lows only",
+   "change": "Two controls, mids flat. Good for tracks with bare intros and ends. Quick to learn."
+  },
+  {
+   "name": "Filter instead of EQ",
+   "change": "Turn the high-pass of the old track up slowly, new track in, swap at the drop. Keep a filter on every channel rather than trading it for a reverb."
+  },
+  {
+   "name": "Loop the end",
+   "change": "Loop a passage with rhythm or arpeggio but no bass, fade it slowly while the bass of the next one is in. A good ending of a track gives a DJ just that."
+  },
+  {
+   "name": "Hard cut",
+   "change": "At the first beat of a phrase. No headroom question at all. For hip-hop and tempo jumps, with levels matched even closer."
+  },
+  {
+   "name": "Bridge from 140 to 85 bpm",
+   "change": "Send the running track into an echo in time with high feedback, take the track out, let the echoes run while the tempo slides down: they bend in pitch and land in time for the new track. Keep a limiter behind the echo."
+  },
+  {
+   "name": "Own masters with more peak",
+   "change": "If you play only your own set and the engineer knows about it, use versions with 2 to 3 dB more peak at the same average level. The system's limiter then has less to flatten, and kicks hit harder. Never for tracks that others will play, and no single one may stick out."
+  }
+ ],
+ "notes": [
+  "In a DJ set nothing levels the tracks for you, as a streaming service does. Raw loudness counts, which is why dance masters end close to each other.",
+  "All under about 85 to 95 Hz comes from separate subs whose level belongs to the house. The kick's upper part at 100 to 120 Hz comes from the main speakers.",
+  "Many clubs run in mono. Tracks that live from width shrink there.",
+  "The digital output of one common mixer puts meter zero at -21 dBFS. A quiet recording from it is normal, and can be raised afterwards without harm.",
+  "To record a set, lower the recorder's input so that nothing clips, raise the file afterwards, and limit by 1 to 3 dB at most. More EQ and compression takes life out of every record.",
+  "Limits for the room: at most 100 dBA averaged over 15 minutes, and level creeps up by 10 to 15 dB in a night if nobody watches. At 100 dB a week's allowance for the ears is used up in 20 minutes: wear plugs (breaks-and-ear-health).",
+  "Switch off automatic gain in the software if you set it by hand: two hands on one knob.",
+  "Six minutes take about 63 MB as WAV or AIFF, 35 to 40 as FLAC. A stick holds hundreds, so space is no reason for lossy files.",
+  "If your sets always sound worse than others on the same system, suspect the player, the cable or the mixer first."
+ ],
+ "refs": [
+  {
+   "name": "Xone:96 user guide, Allen & Heath",
+   "url": "https://support.allen-heath.com/hc/en-gb/articles/43053562464017-Xone-96-User-Guide",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "DJM-V10-LF operating instructions, Pioneer DJ",
+   "url": "https://www.adorama.com/col/productManuals/PIDJMV10LF.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "DJM-750MK2 operating instructions, Pioneer DJ",
+   "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Handling levels in Traktor, Native Instruments Support",
+   "url": "https://support.native-instruments.com/support/solutions/articles/69000879489-digital-djing-and-sound-quality-handling-levels-in-traktor",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Gain structure for DJs, Serato Support",
+   "url": "https://support.serato.com/hc/en-us/articles/202538480-Gain-Structure-for-DJs",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "File formats of DJ players, compiled from manuals",
+   "url": "https://github.com/joeselway/Pioneer-DJ-File-Formats",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Technical tutorial on safe listening at venues, ITU, 2024",
+   "url": "https://www.itu.int/dms_pub/itu-t/opb/tut/T-TUT-EHT-2024-3-PDF-E.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "mixes-for-club-and-stream",
+  "live-electronic-set",
+  "kick-and-bass",
+  "mono-compatibility",
+  "gain-staging",
+  "live-sound-basics",
+  "breaks-and-ear-health",
+  "clicks-and-distortion"
+ ],
+ "terms": [
+  "DJ mixer",
+  "trim",
+  "gain",
+  "transition",
+  "beatmatching",
+  "bass swap",
+  "EQ kill",
+  "isolator",
+  "cue",
+  "booth monitor",
+  "crossfader",
+  "headroom DJ",
+  "club mixer",
+  "DJ set recording",
+  "autogain",
+  "key lock"
+ ]
+}

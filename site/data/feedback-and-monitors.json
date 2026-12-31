@@ -1,0 +1,587 @@
+{
+ "slug": "feedback-and-monitors",
+ "title": "Feedback and monitors",
+ "section": "stage",
+ "summary": "Feedback is a microphone hearing its own loudspeaker. How to get enough level before it rings, how to find and cut the ringing tones, and how to give players a monitor mix (what they hear on stage) they can work with.",
+ "choose": "Whenever an open microphone and a loudspeaker share a room: concerts, theatre, speech, streaming with speakers on. Placement comes first and is free, EQ comes second and costs tone. If you need more than about 6 dB beyond what the placement gives, EQ will not find it: move something, or go over to in-ear monitors. With machines and no open microphone there is no feedback, see live-electronic-set.",
+ "why": "Sound leaves the speaker, reaches the microphone, is amplified, and leaves the speaker again. When one trip round comes back as loud as it started, at one frequency, that tone grows until something stops it. It is always the frequency where microphone, speaker and room together are strongest. So two things help: weaken the way from speaker to microphone (distance, angle, fewer open microphones), or make the wanted sound at the microphone stronger, so that less gain is needed.",
+ "steps": [
+  "Place the wedge (a monitor speaker lying on the floor) where the microphone is deaf. A cardioid microphone is deaf straight behind: wedge directly in front of the singer, microphone tilted so that its cable end looks at the wedge. A supercardioid is deaf at about 125 degrees: two wedges to the left and right of the middle, or one off to the side. Keep all microphones behind the main speakers.",
+  "Get the mouth to 1 to 5 cm from the grille. Every halving of that distance gives 6 dB. Show the singer how to hold the microphone: by the handle. A hand round the grille takes away its direction and it howls at once.",
+  "Mute all microphones that nobody uses. Every halving of the number of open ones gives 3 dB. Eight open against one cost 9 dB.",
+  "Set the low cut of the voice before anything else: raise it until the voice gets thin, 200 Hz at most, then a little back. Send it to the wedge from before the channel's fader (pre-fader), so that your moves in the hall don't change the stage.",
+  "Build the wedge mix: the player's own voice or instrument first, then only what they need for pitch and time. Usually voice, one harmony instrument, a little kick or snare. Ask for one thing at a time: less of what, more of what. First take away, then add.",
+  "Ring it out, wedge first: with everyone warned, raise the send slowly until one tone just begins to hang on after words. Find it by its sound (table) or with an analyser, cut it by 3 dB on a graphic EQ (fixed bands) or 5 to 6 dB with a narrow band, Q 8 to 12. Raise again, find the next.",
+  "Stop after five to seven rounds, or when three tones ring together. More cuts take the voice apart and give nothing. Then bring the send down by 6 dB, or as far as the player allows. That is your margin for the show.",
+  "Do the same with the main speakers, usually two or three cuts. Then check with the full band and with the singer walking where they will walk, also in front of the main speakers.",
+  "In the show: at the first hint of a ring pull down the send or channel that was raised last, by 3 dB, at once. Look for the frequency afterwards."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Gain you have before it rings",
+   "basis": "worked",
+   "text": "Worked from the usual formula for a small room: last listener 6 m from the talker, microphone 4 m from the speaker, listener 3 m from the speaker, with 6 dB of safety taken off. From 1.5 m to 40 cm you win more than 11 dB, no EQ gives that. In a room that rings you get less.",
+   "x": "mouth to microphone, cm",
+   "y": "gain, dB",
+   "low": -5,
+   "high": 45,
+   "lines": [
+    {
+     "name": "1 open microphone",
+     "points": [
+      [
+       5,
+       38.1
+      ],
+      [
+       7.5,
+       34.6
+      ],
+      [
+       10,
+       32.1
+      ],
+      [
+       15,
+       28.5
+      ],
+      [
+       20,
+       26.0
+      ],
+      [
+       30,
+       22.5
+      ],
+      [
+       40,
+       20.0
+      ],
+      [
+       60,
+       16.5
+      ],
+      [
+       80,
+       14.0
+      ],
+      [
+       100,
+       12.1
+      ],
+      [
+       150,
+       8.5
+      ]
+     ],
+     "text": "38.1 dB at 5 cm, 8.5 dB at 1.5 m"
+    },
+    {
+     "name": "3 open microphones",
+     "points": [
+      [
+       5,
+       33.3
+      ],
+      [
+       7.5,
+       29.8
+      ],
+      [
+       10,
+       27.3
+      ],
+      [
+       15,
+       23.8
+      ],
+      [
+       20,
+       21.3
+      ],
+      [
+       30,
+       17.7
+      ],
+      [
+       40,
+       15.2
+      ],
+      [
+       60,
+       11.7
+      ],
+      [
+       80,
+       9.2
+      ],
+      [
+       100,
+       7.3
+      ],
+      [
+       150,
+       3.8
+      ]
+     ],
+     "text": "33.3 dB at 5 cm, 3.8 dB at 1.5 m"
+    },
+    {
+     "name": "8 open microphones",
+     "points": [
+      [
+       5,
+       29.1
+      ],
+      [
+       7.5,
+       25.5
+      ],
+      [
+       10,
+       23.0
+      ],
+      [
+       15,
+       19.5
+      ],
+      [
+       20,
+       17.0
+      ],
+      [
+       30,
+       13.5
+      ],
+      [
+       40,
+       11.0
+      ],
+      [
+       60,
+       7.5
+      ],
+      [
+       80,
+       5.0
+      ],
+      [
+       100,
+       3.0
+      ],
+      [
+       150,
+       -0.5
+      ]
+     ],
+     "text": "29.1 dB at 5 cm, -0.5 dB at 1.5 m"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What rings, by its sound",
+   "basis": "estimate",
+   "text": "The first three sounds and the frequencies named as usual suspects (400 and 630 Hz, 1.6 and 4 kHz) are from a maker's guide, the rest is ours. One step of a graphic EQ with 31 bands is a third of an octave.",
+   "head": [
+    "You hear",
+    "Where to look",
+    "First cure"
+   ],
+   "rows": [
+    [
+     "Deep hum that swells with the kick",
+     "60 to 200 Hz",
+     "low cut higher, subs away from the stage"
+    ],
+    [
+     "Howl, like \"ooo\"",
+     "250 to 500 Hz, often 400",
+     "low cut, microphone nearer, then -3 dB"
+    ],
+    [
+     "Honk or singing tone",
+     "630 Hz to 1.2 kHz",
+     "narrow cut, 5 dB"
+    ],
+    [
+     "Whistle",
+     "1.6 to 4 kHz",
+     "angle of the wedge, then narrow cut"
+    ],
+    [
+     "Thin squeal",
+     "5 to 10 kHz",
+     "less treble in the wedge, microphone off its axis"
+    ],
+    [
+     "Several at once",
+     "everywhere",
+     "you are at the limit: move or turn down"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "EQ on a wedge",
+   "basis": "estimate",
+   "text": "First curve: a normal result after ringing out, the voice keeps its shape. Second curve: too many rounds, with a broad cut at every ring. The voice is hollow and 6 dB quieter, so somebody turns it up again.",
+   "curves": [
+    {
+     "name": "Enough",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 160,
+       "slope": 18
+      },
+      {
+       "shape": "bell",
+       "hz": 400,
+       "db": -3,
+       "q": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 1600,
+       "db": -5,
+       "q": 10
+      },
+      {
+       "shape": "bell",
+       "hz": 4000,
+       "db": -4,
+       "q": 8
+      }
+     ]
+    },
+    {
+     "name": "Overdone",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 220,
+       "slope": 18
+      },
+      {
+       "shape": "bell",
+       "hz": 400,
+       "db": -6,
+       "q": 2
+      },
+      {
+       "shape": "bell",
+       "hz": 630,
+       "db": -5,
+       "q": 2
+      },
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": -4,
+       "q": 2
+      },
+      {
+       "shape": "bell",
+       "hz": 1600,
+       "db": -7,
+       "q": 2
+      },
+      {
+       "shape": "bell",
+       "hz": 2500,
+       "db": -5,
+       "q": 2
+      },
+      {
+       "shape": "bell",
+       "hz": 4000,
+       "db": -6,
+       "q": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "A singer's wedge",
+   "basis": "estimate",
+   "text": "A first mix that suits most singers. Own voice well above the rest. What stands loud beside them on stage needs no send at all.",
+   "unit": "dB on average, own voice = 0",
+   "rows": [
+    {
+     "name": "Own voice",
+     "db": 0,
+     "note": "dry, no reverb"
+    },
+    {
+     "name": "Keys or guitar for the pitch",
+     "db": -6,
+     "note": "one of them"
+    },
+    {
+     "name": "Other voices",
+     "db": -8,
+     "note": "-3 for close harmony"
+    },
+    {
+     "name": "Snare or hi-hat",
+     "db": -12,
+     "note": "only on wide stages"
+    },
+    {
+     "name": "Kick",
+     "db": -12,
+     "note": "only on wide stages"
+    },
+    {
+     "name": "Bass",
+     "db": -15,
+     "note": "usually heard anyway"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Mouth to microphone",
+   "sweet": "1 to 5 cm",
+   "range": "0 to 15 cm",
+   "below": "pops, boomy",
+   "above": "needs 6 dB more for each doubling",
+   "moves": "a loud shout backs off to 10 cm",
+   "basis": "estimate"
+  },
+  {
+   "name": "Safety under the first ring",
+   "sweet": "6 dB",
+   "range": "3 to 12 dB",
+   "below": "rings on hard words, sounds metallic before it",
+   "above": "no fault, but quieter than possible",
+   "moves": "more with moving singers",
+   "basis": "published"
+  },
+  {
+   "name": "Low cut on a voice",
+   "sweet": "up to 200 Hz, then a little back",
+   "range": "80 to 250 Hz",
+   "below": "howls at 250 Hz and below, rumble",
+   "above": "thin",
+   "moves": "lower for deep voices and in in-ear mixes",
+   "basis": "several"
+  },
+  {
+   "name": "Cut for one ringing tone, graphic EQ",
+   "sweet": "3 dB",
+   "range": "3 to 6 dB",
+   "below": "rings again soon",
+   "above": "takes voice with it",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Cut for one ringing tone, narrow band",
+   "sweet": "5 to 6 dB, Q 8 to 12",
+   "range": "3 to 12 dB, Q 5 to 30",
+   "below": "no gain",
+   "above": "notch next to the tone misses when the air warms",
+   "moves": "wider Q near walking singers",
+   "basis": "published"
+  },
+  {
+   "name": "Rounds of ringing out",
+   "sweet": "5 to 7",
+   "range": "2 to 8",
+   "below": "margin left unused",
+   "above": "hollow voice, no more level",
+   "moves": "stop when three tones ring together",
+   "basis": "once"
+  },
+  {
+   "name": "Bands to look at first",
+   "sweet": "400 to 800 Hz and 1.6 to 4 kHz",
+   "range": "200 Hz to 8 kHz",
+   "below": "lows: use the low cut",
+   "above": "highs: turn the wedge",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Open microphones",
+   "sweet": "only those in use",
+   "range": "1 to 8",
+   "below": "no fault",
+   "above": "3 dB less for each doubling",
+   "moves": "choirs: few, further away",
+   "basis": "worked"
+  },
+  {
+   "name": "Sound to ear by way of the desk",
+   "sweet": "under 5 ms",
+   "range": "0 to 12 ms in wedges",
+   "below": "cannot be too short",
+   "above": "own voice hollow, then late",
+   "moves": "in-ear systems need the shorter end; players in a study accepted from 1.4 to 42 ms",
+   "basis": "once"
+  },
+  {
+   "name": "Compression in a monitor send",
+   "sweet": "none",
+   "range": "up to 3 dB",
+   "below": "no fault",
+   "above": "it lifts the gaps and rings there",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter in in-ear systems",
+   "sweet": "6 dB over the normal loudest moment",
+   "range": "3 to 10 dB over",
+   "below": "dull, no way to feel level",
+   "above": "no protection against a dropped microphone",
+   "moves": "always on",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At show level a clap and a hard \"tsch\" into the open microphone end at once, no tone hangs on.",
+  "The send goes up by 3 dB without a ring, also with the singer turned sideways.",
+  "With the wedge EQ switched off and on at equal loudness the voice is still the same person.",
+  "The player stops pointing at the ceiling after the second song.",
+  "Muting all wedges makes the sound in the hall clearer, but the balance stays."
+ ],
+ "faults": [
+  {
+   "hear": "rings only when the singer takes the microphone off the stand",
+   "cause": "hand round the grille, or the microphone points at the wedge",
+   "fix": "hold by the handle, show it in the check"
+  },
+  {
+   "hear": "rings only in the pauses",
+   "cause": "compressor or automatic gain raises the silence",
+   "fix": "less make-up, no compressor in the send, or a soft gate with 6 to 10 dB of range"
+  },
+  {
+   "hear": "voice sounds nasal and far, still rings",
+   "cause": "too many cuts",
+   "fix": "reset the EQ, change the placement, begin again with three cuts"
+  },
+  {
+   "hear": "the player wants more of everything",
+   "cause": "something on stage is too loud",
+   "fix": "find it, turn that down. A mix with everything up is where it began"
+  },
+  {
+   "hear": "acoustic guitar booms and howls near 100 to 200 Hz",
+   "cause": "the body picks up the wedge",
+   "fix": "low cut 120 Hz, narrow cut at the tone, a plug in the sound hole, polarity switch"
+  },
+  {
+   "hear": "turntable or kick microphone rumbles and grows",
+   "cause": "subs shake the stage",
+   "fix": "subs turned away or further off, low cut, foam under the deck"
+  },
+  {
+   "hear": "own voice is thin and hollow in earphones",
+   "cause": "the late copy meets the voice heard through the skull",
+   "fix": "shorten the chain under 3 ms, flip the polarity of the microphone and keep the fuller one"
+  },
+  {
+   "hear": "singers with earphones drift in pitch or feel alone",
+   "cause": "one ear out, or no room in the mix",
+   "fix": "both ears in, two room microphones at a low level"
+  },
+  {
+   "hear": "feedback in one spot of the stage only",
+   "cause": "the singer passes in front of a main speaker",
+   "fix": "mark the line on the floor, mute there"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Without provoking it",
+   "change": "Instead of ringing out, lift one band by 3 to 6 dB gently and move it: where the tone starts to hang on, cut. Same knowledge, no howl. Better with an audience in the room, or with nervous artists. Makers of microphones teach the ringing way."
+  },
+  {
+   "name": "In-ear monitors",
+   "change": "Take the wedges and their feedback away and need far less level on stage. They ask for a limiter, a full mix with some reverb, and room microphones. Wins for loud stages and click tracks. Set them quiet: the ear sits right at the source."
+  },
+  {
+   "name": "Side fills",
+   "change": "Two larger speakers at the sides of the stage, for dancers and singers who walk. More level for all, more feedback risk."
+  },
+  {
+   "name": "Automatic feedback filter",
+   "change": "Finds tones and sets narrow notches. Good for speech with nobody at the desk. Let it find a few fixed ones in the check, and don't let it hunt during music: it takes held notes for feedback."
+  },
+  {
+   "name": "Shifting the frequency",
+   "change": "A box moves all sound by 3 to 5 Hz, so no tone meets itself again. Gives 2 to 4 dB for speech. For music it beats and sounds sour."
+  },
+  {
+   "name": "Headset or lapel microphone",
+   "change": "Always the same distance, but further from the mouth and open to all sides: expect 10 dB less than with a microphone at the lips. Main speakers well in front, no wedges."
+  }
+ ],
+ "notes": [
+  "Doubling the distance between microphone and speaker gives 6 dB too, and halving the distance between speaker and audience the same. Often one step forward by the singer is worth more than all filters.",
+  "The drum kit heard without a PA is the lowest level a wedge has to beat. Each extra wedge brings the ring nearer and muddies the hall.",
+  "A boost brings the ring nearer at that frequency by the same number of dB. If the player wants more clarity, take 3 dB at 250 Hz instead of adding 3 dB at 3 kHz.",
+  "Feedback changes with temperature, people and position. Settings from the afternoon are a start, not a promise.",
+  "Just before it rings, a voice gets a metallic edge and a short tail. Learn that sound: it is the last warning.",
+  "Reverb in a wedge needs gain and tells the singer less. If they ask for it, 15 dB under the voice, short.",
+  "The same trip round happens at home when a studio microphone is live with the speakers on. Mute the speakers, or work on closed headphones.",
+  "Myth: a better microphone doesn't feed back. Every microphone does. Better ones have a flatter answer and a deeper dead zone, which gives a few dB."
+ ],
+ "refs": [
+  {
+   "name": "Calculating potential and needed acoustic gain, Biamp Support",
+   "url": "https://support.biamp.com/General/Audio/Calculating_PAG_and_NAG",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "How to control feedback in a sound system, Shure",
+   "url": "https://www.shure.com/en-IN/insights/how-to-control-feedback-in-a-sound-system",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "How to fight feedback, part 2, Yamaha",
+   "url": "https://hub.yamaha.com/how-to-fight-feedback-part-2",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The effects of latency on live sound monitoring, AES convention 123, 2007 (abstract)",
+   "url": "https://aes.org/publications/elibrary-page/?id=14256",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "live-sound-basics",
+  "latency-and-alignment",
+  "eq-by-ear",
+  "resonances",
+  "high-pass-filters",
+  "gates-and-expanders",
+  "acoustic-guitar",
+  "breaks-and-ear-health"
+ ],
+ "terms": [
+  "howling",
+  "ringing",
+  "ring out",
+  "wedge",
+  "stage monitor",
+  "in-ear monitor",
+  "IEM",
+  "gain before feedback",
+  "graphic EQ",
+  "notch filter",
+  "foldback",
+  "side fill",
+  "cardioid",
+  "microphone technique",
+  "squeal"
+ ]
+}

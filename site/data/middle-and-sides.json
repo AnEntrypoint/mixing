@@ -1,0 +1,420 @@
+{
+ "slug": "middle-and-sides",
+ "title": "Middle and sides",
+ "section": "stereo",
+ "summary": "Treating what both speakers share apart from what makes them differ: with EQ, compression, transients, drive or effects. Solves clashes in the stereo picture and corrects width in one range, in small moves.",
+ "choose": "When a fault or a need sits only in the centre or only at the edges: a lead that is too wide in its mids, clicks of a synth at the sides that cover the percussion, a dull room, a reverb that lies on the voice. It also works on material that cannot be split any more, such as a loop or a finished beat. If you still have the single tracks, change level, pan or EQ of the track first, that is cleaner. Not on a mono part (it has no sides) and not on two takes that are already hard left and right.",
+ "why": "Any stereo signal can be written in two ways: left and right, or middle and side. Middle is half of left plus right, side is half of left minus right. Left is then middle plus side, right is middle minus side, and nothing is lost on the way there and back. Kick, bass, snare and lead live mostly in the middle. Rooms, reverbs, doubles and wide synths fill the side. So one tool can now reach one group and leave the other alone. The split is not by instrument though: a guitar hard at one side is equally strong in both halves, so every move on one half also moves such parts.",
+ "steps": [
+  "Name the task in one sentence: what is too loud or too weak, and is it in the centre or at the edges? Listen to the middle alone, then to the side alone. Expect kick, bass and voice in the first, room and air in the second.",
+  "Set up the split. Easiest: an EQ or compressor with a mid/side switch. Or two parallel lanes: in the first set the width to 0 % (middle only), in the second turn the middle down to nothing (side only). Before you add anything switch the whole split off and on. There must be no change at all.",
+  "Check first whether ordinary EQ and level have been done. Middle and side work comes after them, for what is left.",
+  "Give two clashing parts a place each. Lead: lower its side in the range of the clash by 2 to 4 dB. Ornaments: lower their middle in the same range by 2 to 4 dB, then widen a little if needed. Two small moves do the work of a big one.",
+  "To find the amount go too far on purpose, 8 to 10 dB, and hear what it hits. Then return to a third of it or less.",
+  "Clean the sides of a group or return: low cut on the side signal, 120 to 150 Hz, 12 dB an octave. Then, if air is missing, a shelf of 1 to 2 dB from 8 kHz on the side only: backing voices and room brighten, the lead stays.",
+  "Watch a correlation display split by frequency (+1 both sides equal, 0 unrelated, -1 opposite). If one range sinks below 0, too much middle was taken there: back off until it stays between 0 and +1.",
+  "Press mono. The sides are gone completely, so the middle alone must carry the song. Then compare everything done in this way off against on at equal loudness, and keep only what you miss."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Two parts sharing one range",
+   "basis": "estimate",
+   "text": "The lead gives up its edges, the ornaments give up the centre, both around 1.2 kHz. The method is taught, the frequencies and amounts are ours: take the range where your two parts meet.",
+   "curves": [
+    {
+     "name": "Lead, side only",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 1200,
+       "db": -4,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "Ornaments, middle only",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 1200,
+       "db": -3,
+       "q": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Side signal of a music group",
+   "basis": "estimate",
+   "text": "Low cut and a little air on the side only. The middle is untouched. The cut empties the bottom of the sides, not of the song.",
+   "curves": [
+    {
+     "name": "Side",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 130,
+       "slope": 12
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 8000,
+       "db": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where a panned sound ends up",
+   "basis": "worked",
+   "text": "One mono sound, pan control with a -3 dB law. A move on the middle of a part at 50 % changes that part more than a move on the side.",
+   "head": [
+    "Pan",
+    "Side against middle",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "0 %",
+     "no side",
+     "only middle moves reach it"
+    ],
+    [
+     "25 %",
+     "-14 dB",
+     "nearly all middle"
+    ],
+    [
+     "50 %",
+     "-7.7 dB",
+     "mostly middle"
+    ],
+    [
+     "75 %",
+     "-3.5 dB",
+     "both"
+    ],
+    [
+     "100 %",
+     "0 dB",
+     "both halves equally, side moves push it past the speaker"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What a side gain does to a hard panned sound",
+   "basis": "worked",
+   "text": "Turning the side up sends an upside-down copy of a hard left sound into the right speaker. That gives the feeling of sound outside the speakers, and also the hollow one.",
+   "head": [
+    "Side",
+    "In its own speaker",
+    "In the other speaker",
+    "Polarity there"
+   ],
+   "rows": [
+    [
+     "-6 dB",
+     "-2.5 dB",
+     "-12 dB",
+     "same: narrower"
+    ],
+    [
+     "-3 dB",
+     "-1.4 dB",
+     "-17 dB",
+     "same"
+    ],
+    [
+     "+1 dB",
+     "+0.5 dB",
+     "-24 dB",
+     "opposite"
+    ],
+    [
+     "+2 dB",
+     "+1.1 dB",
+     "-18 dB",
+     "opposite, hardly noticed"
+    ],
+    [
+     "+3 dB",
+     "+1.6 dB",
+     "-14 dB",
+     "opposite, the end of discreet"
+    ],
+    [
+     "+6 dB",
+     "+3.5 dB",
+     "-6 dB",
+     "opposite, an effect"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Wide percussive synth: punch in the middle, soft sides",
+   "basis": "estimate",
+   "text": "Two lanes that add up to one sound. Order and direction are taught, numbers are ours.",
+   "blocks": [
+    {
+     "name": "Lane 1: middle only",
+     "set": "width 0 %",
+     "why": "holds the rhythm, also in mono"
+    },
+    {
+     "name": "Lane 1: transient shaper",
+     "set": "attack +3 dB, sustain -2 dB",
+     "why": "the middle pulses"
+    },
+    {
+     "name": "Lane 2: side only",
+     "set": "middle at zero",
+     "why": "only the edges"
+    },
+    {
+     "name": "Lane 2: transient shaper",
+     "set": "attack -6 dB, sustain +2 dB",
+     "why": "clicks leave the sides, room for percussion"
+    },
+    {
+     "name": "Lane 2: EQ",
+     "set": "-3 dB at 3 kHz, Q 0.8",
+     "why": "takes the rest of the tick, body stays"
+    },
+    {
+     "name": "Lane 2: fader",
+     "set": "+1 to +2 dB",
+     "why": "gives back the level that was lost"
+    },
+    {
+     "name": "Sum",
+     "set": "both lanes at 0 dB",
+     "why": "one sound with a hard core and a soft edge"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "EQ move on one half",
+   "sweet": "1 to 3 dB",
+   "range": "0.5 to 6 dB",
+   "below": "not heard",
+   "above": "the picture tears: tone in the centre and at the edges no longer belong together",
+   "moves": "wide bells, Q 0.5 to 1.2",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the sides",
+   "sweet": "120 to 150 Hz, 12 dB an octave",
+   "range": "80 to 300 Hz",
+   "below": "lows wander, clubs lose bass",
+   "above": "guitars and pads get thin at the edges",
+   "moves": "higher on returns",
+   "basis": "several"
+  },
+  {
+   "name": "Air shelf on the sides",
+   "sweet": "+1 to +2 dB from 8 kHz",
+   "range": "0 to +4 dB",
+   "below": "no change",
+   "above": "hiss, cymbals at the edges, brittle in headphones",
+   "moves": "less if the sides hold cymbals",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side level of a group or mix",
+   "sweet": "0 to +2 dB",
+   "range": "-6 to +4 dB",
+   "below": "nearly mono",
+   "above": "hollow centre, less left in mono",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side under middle over the whole song",
+   "sweet": "about -8.5 LU",
+   "range": "-11 to -6 LU",
+   "below": "narrower than most released songs",
+   "above": "wider than most",
+   "moves": "pop wide, hip-hop narrow",
+   "basis": "published"
+  },
+  {
+   "name": "Compressor on the middle of a group",
+   "sweet": "1.5:1 to 2:1, soft knee, 1 to 2 dB",
+   "range": "0 to 3 dB of reduction",
+   "below": "no effect",
+   "above": "kick and lead lose their front",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor on the sides",
+   "sweet": "3:1 to 4:1, 2 to 4 dB",
+   "range": "1 to 6 dB of reduction",
+   "below": "no effect",
+   "above": "room swells after every hit, the picture breathes",
+   "moves": "that the sides may be pressed harder is taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Middle dip of a reverb return under a voice",
+   "sweet": "-3 dB from 1 to 4 kHz",
+   "range": "-6 to 0 dB",
+   "below": "reverb lies on the words",
+   "above": "a hole behind the voice",
+   "moves": "or do it with a ducker, see reverb-eq-and-ducking",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hole for a voice in a finished beat, middle only, while the voice sounds",
+   "sweet": "-2 to -4 dB at 200 to 300 Hz and 2 to 5 kHz",
+   "range": "-6 to -1 dB",
+   "below": "voice buried",
+   "above": "snare and lead of the beat duck audibly",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive on the middle of a drum loop",
+   "sweet": "2 to 4 dB of peaks shaved, sides clean",
+   "range": "1 to 8 dB",
+   "below": "no change",
+   "above": "centre and room no longer fit",
+   "moves": "match loudness before you judge",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With all middle and side moves off the song still works. With them on it is easier to point at the lead.",
+  "In mono the lead, bass and drums are as strong as before the treatment.",
+  "The correlation display stays between 0 and +1 in every band.",
+  "The side meter reads 6 to 10 dB below the middle in full sections.",
+  "The split alone, with nothing in it, cancels to silence against the original with one polarity flipped."
+ ],
+ "faults": [
+  {
+   "hear": "flat, artificial, no centre",
+   "cause": "the middle of a wide layer was taken to zero",
+   "fix": "leave at least -12 dB of it, better -6"
+  },
+  {
+   "hear": "one range vanishes on some systems",
+   "cause": "too much middle removed there, the range is out of phase",
+   "fix": "halve the cut, look at correlation by band"
+  },
+  {
+   "hear": "the whole part got narrow, the top dull",
+   "cause": "a plain width knob closed all of it",
+   "fix": "a side cut only in the range that is too wide, then a small overall reduction"
+  },
+  {
+   "hear": "a hard panned guitar changed tone or place",
+   "cause": "it lives in both halves",
+   "fix": "undo, treat the guitar's own track or the other part"
+  },
+  {
+   "hear": "muddy drum loop after drive",
+   "cause": "room and tails were driven too",
+   "fix": "drive only the middle, EQ before it: less boom, more snare"
+  },
+  {
+   "hear": "the side compressor does nothing",
+   "cause": "its detector adds left and right, and a side signal cancels there",
+   "fix": "detector to side or per channel"
+  },
+  {
+   "hear": "the hats dip whenever a click is caught",
+   "cause": "both sit in the middle in the same range",
+   "fix": "this tool cannot part them, go back to the track"
+  },
+  {
+   "hear": "wider, and quieter in mono than last week",
+   "cause": "sides were raised step by step",
+   "fix": "all side gains back to 0, compare, start again"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two lanes",
+   "change": "Any effect can work on one half: delay, chorus, auto-pan, saturation. The most open form, and it works in every program that has a width control and parallel channels (routing-and-groups)."
+  },
+  {
+   "name": "Matrix around an old tool",
+   "change": "Convert left/right to middle/side, run any processor with separate left and right controls, convert back. The left knobs are now the middle, the right ones the side. If in doubt which is which, turn one and listen in mono."
+  },
+  {
+   "name": "Reverb or chorus only in the side",
+   "change": "Adds space around a loop without covering its centre. Duck the effect with the input so that hits stay dry. Set it up at full strength, then keep a very small share of it."
+  },
+  {
+   "name": "Movement only in the side",
+   "change": "A slow auto-pan on the side lane: the edges travel, the centre and the mono sum stand still. Good on percussion that would swim otherwise."
+  },
+  {
+   "name": "Sides that pump, a centre that does not",
+   "change": "Compress the sides from the kick and leave the middle alone. The width breathes with the beat. A dance effect, 2 to 4 dB."
+  },
+  {
+   "name": "Filter apart",
+   "change": "A stereo filter in mid/side mode with its spread control: the cutoff of the centre moves away from that of the edges. Balanced left to right, unlike a left/right spread."
+  },
+  {
+   "name": "Background out of the way",
+   "change": "For a bed layer without needed lows: low cut at 300 to 500 Hz in its middle, only 150 to 200 Hz in its sides. It seems wider and leaves the centre to kick, bass and lead."
+  },
+  {
+   "name": "More edge from the centre",
+   "change": "Beside middle and side add a quiet, widened copy of the middle, 10 dB or more under. For sounds that are weak outside without being narrow."
+  }
+ ],
+ "notes": [
+  "Myth: parts in the middle and at the sides cannot mask each other. They mask less on two speakers and on headphones. In mono, on a phone or across a room they meet again, so a clash must also be solved by register or rhythm.",
+  "Change one of two clashing parts, not both, when one of them already sits well. A doubled guitar pair hard left and right owns the sides: then bring the lead in by a side cut in its mids and leave the guitars.",
+  "In mono every dB you added to the sides makes the song that much smaller by comparison. The side level itself never alters the mono sound.",
+  "An ordinary EQ turns phase around its band. On one half only, this shifts hard panned parts a little. With small wide moves nobody hears it. Large or steep ones: use linear phase (linear-phase-eq) or don't.",
+  "In a serial chain it does not matter which converter setting comes first, as long as the second one undoes the first.",
+  "A width tool in bands does the same job coarsely: narrow or widen just the range that the display shows as wrong. With a mid/side split a partial dry mix is harmless, in a split by frequency it is not.",
+  "A dynamic band on the middle can catch a click that only sits there, but only while the click is the loudest thing in that range.",
+  "Reading: a mix whose side meter equals the middle leans to one side or is incoherent. Side under middle by 6 dB costs about 1 dB in mono, by 10 dB 0.4 dB.",
+  "Processing the finished stereo file this way belongs to the mastering guide. In the mix use groups and single parts, where the cause sits."
+ ],
+ "refs": [
+  {
+   "name": "Mastering trends in 2024, July 2024",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "stereo-width",
+  "mono-compatibility",
+  "low-end-in-mono",
+  "making-room-with-eq",
+  "transient-shaping",
+  "routing-and-groups",
+  "voice-over-a-finished-beat",
+  "narrow-mix"
+ ],
+ "terms": [
+  "mid side",
+  "M/S",
+  "mid-side EQ",
+  "side signal",
+  "mid channel",
+  "M/S compression",
+  "matrix",
+  "encode decode",
+  "side low cut",
+  "stereo EQ",
+  "mono and stereo content"
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "slug": "mud-and-boxiness",
+ "title": "Mud and boxiness",
+ "section": "eq",
+ "summary": "Too much between about 150 and 600 Hz makes a mix sound veiled, thick or like a cardboard box. It is nearly always a sum of many parts, so it is cured by many small decisions and not by one big cut.",
+ "choose": "Use this page for the equalizer work on single parts and groups. If you don't know yet why the whole mix is muddy, start at muddy-mix: reverb, arrangement and level are as often the cause. If one note booms, see resonances and boomy-mix. If your mixes are muddy in your room only, or never there and always elsewhere, look at room-modes and room-treatment before you cut anything. Warm styles (jazz, folk, soul, lo-fi) want more of this range than dance or metal: compare with a reference of the same style.",
+ "why": "Nearly every instrument has its fundamental or first harmonics here: voice, guitar, piano, snare, strings, pads, and the upper partials of bass and kick. Each alone is pleasantly warm. Five equally strong ones are 7 dB louder than one. Loud sound in this range also hides what lies above it: masking spreads upward and grows faster than the level. So clarity at 2 kHz is often won at 250 Hz. The range is hard to judge, because small rooms falsify it and because the ear gets used to a slow build-up while you work.",
+ "steps": [
+  "Compare first. Play a reference of the same style at the same loudness and switch every few seconds. Is yours thicker below the voice? Check on headphones too. If the difference is only in the room, stop here.",
+  "Find the parts. On the mix bus set a temporary band-pass from 150 to 500 Hz (high-pass and low-pass, 12 dB per octave), so that you hear only this range. Mute one part after another and note which ones make it empty. Remove the band-pass.",
+  "Decide who may be warm. One or two parts per section keep their low middle: usually the voice, or the main guitar, or the pad, or the bass. All others give theirs up.",
+  "Before you equalize: fewer notes in the left hand of keys, no close chords below about C3 (131 Hz), pads an octave higher, one of two doubled layers out.",
+  "Low-cut the parts that have no job there (high-pass-filters). Also the returns: reverb and delay from 200 to 300 Hz.",
+  "On each remaining helper set a bell at 300 Hz, Q 1, -3 dB, with the full mix running. Move the centre between 180 and 600 Hz and stay where bass and voice step forward. Boxy sounds usually end near 400 to 500 Hz, muddy ones near 250.",
+  "On a drum or a voice do not cut on the thick spot itself but right beside it. The punch or the chest stays, the crowd around it goes. If a dull puff lies just below the body of a snare, take that out with Q 2, then low-cut under it.",
+  "Look behind saturation and compression: both raise this range. Put a wide -1 to -3 dB at 200 to 300 Hz behind the drive, then match its level.",
+  "Listen to the sum. If still too full, take 1 to 2 dB off a whole group at 250 to 400 Hz, Q 0.8. Leave 1 kHz alone, or lift it by 1 dB, so that the middle does not get hollow.",
+  "Test on a small speaker and quietly. The mix must be clearer than before and still have a body. If voice or guitars have shrunk, give one of them its range back."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "What parts add up to in the low middle",
+   "basis": "worked",
+   "text": "Level around 300 Hz when unrelated parts of equal strength play together. Four small cuts do more than any treatment of the sum, and one part stays whole.",
+   "unit": "dB against one part alone",
+   "rows": [
+    {
+     "name": "Eight equal parts",
+     "db": 9.0,
+     "note": "veil"
+    },
+    {
+     "name": "Five equal parts",
+     "db": 7.0,
+     "note": "thick"
+    },
+    {
+     "name": "Two full, three cut by 4 dB",
+     "db": 5.0,
+     "note": ""
+    },
+    {
+     "name": "One full, four cut by 4 dB",
+     "db": 4.1,
+     "note": "nearly 3 dB clearer"
+    },
+    {
+     "name": "One part",
+     "db": 0,
+     "note": "warm"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "What the words mean",
+   "basis": "estimate",
+   "text": "The borders are soft and move with the size of the instrument.",
+   "rows": [
+    {
+     "name": "Boom",
+     "from": 80,
+     "to": 250,
+     "core": [
+      100,
+      180
+     ],
+     "note": "one or few notes swell. Often the room"
+    },
+    {
+     "name": "Mud",
+     "from": 150,
+     "to": 450,
+     "core": [
+      200,
+      350
+     ],
+     "note": "veil over the bass, several parts at once"
+    },
+    {
+     "name": "Box, cardboard",
+     "from": 250,
+     "to": 700,
+     "core": [
+      350,
+      550
+     ],
+     "note": "small room, close microphone, drum shell"
+    },
+    {
+     "name": "Honk, nose",
+     "from": 600,
+     "to": 1500,
+     "core": [
+      800,
+      1200
+     ],
+     "note": "another fault, see eq-by-ear"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Three typical cuts",
+   "basis": "estimate",
+   "text": "Shallow and fairly wide. Search the centre for each sound.",
+   "curves": [
+    {
+     "name": "Rhythm guitar or keys beside a voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 110,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -3,
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Boxy snare",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 450,
+       "db": -4,
+       "q": 1.6
+      }
+     ]
+    },
+    {
+     "name": "Close voice with too much chest",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 280,
+       "db": -3,
+       "q": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Who brings it, and what to do",
+   "basis": "estimate",
+   "text": "First tries for a full mix. In a sparse one do half.",
+   "head": [
+    "Part",
+    "Where",
+    "What",
+    "Leave"
+   ],
+   "rows": [
+    [
+     "Pads, organs, strings",
+     "200 to 500 Hz",
+     "-3 to -6 dB, wide, or play higher",
+     "everything when the pad is the only harmony"
+    ],
+    [
+     "Piano, keys",
+     "200 to 400 Hz",
+     "-2 to -4 dB, thinner left hand",
+     "the body in a duo"
+    ],
+    [
+     "Strummed or driven guitars",
+     "150 to 350 Hz",
+     "-2 to -4 dB on their group",
+     "one of them full, if there is no pad"
+    ],
+    [
+     "Voice",
+     "200 to 400 Hz, up to 600",
+     "-2 to -3 dB, dynamic if it is only close words",
+     "chest of a lead in a quiet verse"
+    ],
+    [
+     "Snare, toms",
+     "300 to 800 Hz",
+     "-3 to -6 dB, Q 1.5",
+     "the hump with the punch"
+    ],
+    [
+     "Kick",
+     "200 to 400 Hz",
+     "-3 to -6 dB, recorded kicks up to -8",
+     "some of it in jazz"
+    ],
+    [
+     "Bass",
+     "180 to 350 Hz",
+     "0 to -3 dB",
+     "more than that belongs in the sound itself"
+    ],
+    [
+     "Reverb returns",
+     "below 300 Hz",
+     "low cut, see reverb-eq-and-ducking",
+     ""
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Cut on a helping part",
+   "sweet": "2 to 4 dB",
+   "range": "1 to 8 dB",
+   "below": "no change in the sum",
+   "above": "thin, only the attack remains",
+   "moves": "deeper with more parts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Centre",
+   "sweet": "250 to 450 Hz",
+   "range": "150 to 700 Hz",
+   "below": "you take weight",
+   "above": "you take the voice of the instrument",
+   "moves": "low for mud, high for box",
+   "basis": "several"
+  },
+  {
+   "name": "Q",
+   "sweet": "0.8 to 1.5",
+   "range": "0.5 to 3",
+   "below": "the part gets quieter as a whole",
+   "above": "a small hole, the veil stays",
+   "moves": "1.5 to 2 on single drums",
+   "basis": "estimate"
+  },
+  {
+   "name": "Boxy zone of a voice",
+   "sweet": "200 to 400 Hz",
+   "range": "180 to 600 Hz",
+   "below": "chest and warmth go",
+   "above": "the voice turns nasal or loses its vowels",
+   "moves": "moves with singer and note. Some engineers cut near 500 Hz by habit",
+   "basis": "several"
+  },
+  {
+   "name": "Dip of a finished dance mix just above the bass",
+   "sweet": "200 to 300 Hz, shallow",
+   "range": "0 to 4 dB under the straight line",
+   "below": "fundamentals of kick and bass are covered",
+   "above": "hollow",
+   "moves": "trance and most club music. Warm styles have none. It comes from sorted parts, not from an equalizer on the sum",
+   "basis": "several"
+  },
+  {
+   "name": "Cut on the mix bus or a large group",
+   "sweet": "0 to 2 dB, Q 0.8",
+   "range": "0 to 3 dB",
+   "below": "fine, if the parts are sorted",
+   "above": "all parts lose body, also the good ones",
+   "moves": "-2 dB at 250 Hz took 0.5 to 0.7 LU off our test mixes: match the level",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wide cut on a bass below 500 Hz",
+   "sweet": "0 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "fine, if the bass is clear",
+   "above": "another bass. Change the patch or the pickup",
+   "moves": "6 dB at 240 Hz was judged too much by one engineer",
+   "basis": "estimate"
+  },
+  {
+   "name": "Behind a saturator on bass",
+   "sweet": "-3 to -1 dB near 200 Hz",
+   "range": "-6 to 0 dB",
+   "below": "low middle piles up",
+   "above": "the drive is no longer worth it",
+   "moves": "more with more drive",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift near 1 kHz after a low-mid dip",
+   "sweet": "0 to +1 dB, narrow",
+   "range": "0 to +3 dB",
+   "below": "hollow on small speakers",
+   "above": "honk",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The bass line can be followed note by note, though you did not raise it.",
+  "The voice is clearer without any lift at 3 kHz.",
+  "Bypass all these cuts together at equal loudness: a veil comes down.",
+  "With a band-pass from 150 to 500 Hz on the mix bus you hear one or two leading parts and not a lump.",
+  "On a small speaker the mix still has body. In a second comparison with the reference neither is clearly thicker."
+ ],
+ "faults": [
+  {
+   "hear": "clear, but cold and small",
+   "cause": "everything cut",
+   "fix": "give one part its low middle back, lower the rest by fader"
+  },
+  {
+   "hear": "still muddy after all cuts",
+   "cause": "long reverb or delay, or a resonance of the room",
+   "fix": "mute the returns, compare on headphones. See muddy-mix"
+  },
+  {
+   "hear": "the snare has no punch",
+   "cause": "the hump itself was cut",
+   "fix": "0 dB there, dip above it instead"
+  },
+  {
+   "hear": "mud only in the chorus",
+   "cause": "two or three extra layers bring it",
+   "fix": "cut or thin these layers, automate"
+  },
+  {
+   "hear": "one synth in a group sometimes dips too low",
+   "cause": "a fixed cut would thin the others",
+   "fix": "dynamic band on that range, or a cut on this synth only, see dynamic-eq"
+  },
+  {
+   "hear": "the voice booms on some words",
+   "cause": "distance to the microphone changed",
+   "fix": "dynamic cut at 150 to 300 Hz, or ride it, see vocal-eq"
+  },
+  {
+   "hear": "more highs did not help",
+   "cause": "mud hides the top",
+   "fix": "take the lift back, cut 2 dB at 250 Hz first"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Less bass instead",
+   "change": "If the bass itself is too loud at 100 Hz, -2 dB there frees the low middle better than +2 dB on the covered part, since loud lows hide what lies above them."
+  },
+  {
+   "name": "Lift under, dip above",
+   "change": "A lift at 40 Hz with a wide dip at 160 to 200 Hz in one move, as passive tube equalizers do: more sub without mud. See eq-shapes."
+  },
+  {
+   "name": "Moving cut",
+   "change": "A band that acts only when the range gets too full. Wins on voices, acoustic guitar, groups of changing parts."
+  },
+  {
+   "name": "Middle channel only",
+   "change": "The crowd usually stands in the middle. A cut of 2 dB at 300 Hz in the middle leaves warm sides. See middle-and-sides."
+  },
+  {
+   "name": "Drive in one band",
+   "change": "A little tube-like saturation on a rough low middle makes it simpler and smoother. Try it when a cut takes away the character."
+  },
+  {
+   "name": "By fader",
+   "change": "If a pad only makes mud, take it down 3 dB. The quickest repair of all."
+  }
+ ],
+ "notes": [
+  "Know your own habit. Many mixers find the same two faults in all their work, for example too much at 200 to 400 Hz and at 2 to 4 kHz. Start each check there, but let the ear confirm it. Other rooms give other habits.",
+  "Myth: \"cut 300 Hz on everything\". Then nothing has a body and the mix disappears on small speakers. A rule for some parts, not for all.",
+  "Myth: a dip seen in finished tracks belongs on the mix bus. It is what sorted parts add up to.",
+  "When a loud mix is pushed into a clipper or limiter, an overfull middle shows at once. Fixing it wins clean loudness, because it no longer uses up the headroom.",
+  "A dark low pad in the dip above the bass is a fine exception when it is meant, best where kick and bass pause.",
+  "A wide lift of the low middle builds up unnoticed over hours. A reference at the start of each session shows it."
+ ],
+ "refs": [
+  {
+   "name": "Masking and frequency selectivity, University of Washington",
+   "url": "https://faculty.washington.edu/akclee/PDF/Masking_Fequency_Selectivity.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "muddy-mix",
+  "making-room-with-eq",
+  "high-pass-filters",
+  "masking",
+  "reverb-eq-and-ducking",
+  "tonal-balance",
+  "harshness",
+  "thin-mix"
+ ],
+ "terms": [
+  "muddy",
+  "boxy",
+  "low mids",
+  "low middle",
+  "cardboard",
+  "woolly",
+  "thick",
+  "congested",
+  "warmth",
+  "250 Hz",
+  "300 Hz",
+  "400 Hz"
+ ]
+}

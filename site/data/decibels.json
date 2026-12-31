@@ -1,0 +1,404 @@
+{
+ "slug": "decibels",
+ "title": "Decibels and what they count",
+ "section": "basics",
+ "summary": "A decibel is a ratio, not an amount. What a figure means depends on what stands after dB and on what kind of meter gave it. With six numbers in your head you can predict most sums and level changes in a mix.",
+ "choose": "Use this page to read meters, to work out how far to lower things after adding copies, to connect outboard gear, and to translate between peak, average and loudness figures. To set channel levels in practice take gain-staging, for choosing and reading meters meters-and-analysers, for the difference between peaks and body peaks-and-average-level.",
+ "why": "Hearing works in ratios: ten times the power sounds about twice as loud, whether you start from a whisper or a shout. A scale of ratios fits that, turns multiplying into adding, and packs a range of a million to one into 120 steps. Because it is a ratio it needs a zero point. In a file zero is full scale, so levels are negative. In the air zero is the threshold of hearing, so levels are positive.",
+ "steps": [
+  "Read the unit first. dB alone means \"more or less than before\", as on a fader. dBFS is the height of a wave in a file, 0 is the highest value the file can store. LUFS is loudness over time. dB SPL is pressure in the air. Never compare figures with different endings.",
+  "Learn six numbers: +6 dB is double the height of the wave, -6 dB half. +3 dB is double the power. +10 dB sounds about twice as loud. +20 dB is ten times the height. 1 dB is just heard on one part. 0.1 dB is heard by nobody.",
+  "Work out sums before you hear them. Two identical copies add 6 dB, two different sounds of equal level add 3 dB, and a sound 10 dB under another adds only 0.4 dB. So after doubling a track, lower both by 3 to 6 dB, then compare.",
+  "Change levels in useful steps. Fader: 1 to 2 dB to try, 0.5 dB to finish. Equalizer: 2 to 4 dB. If you cannot hear a move of 2 dB on a part, something covers it (see masking), and more of it will not help.",
+  "Check your loudness meter in one minute. Make a sine of 1 kHz at -18 dBFS peak on both channels of a stereo track. It must read -18 LUFS within 0.1. With only one channel playing it reads 3 lower, -21.",
+  "Check your averaging meter with the same sine. If its RMS (average power) reads -21, it shows true values. If it reads -18, it follows the convention that lifts all figures by 3 dB. Note which, before you compare with figures from others.",
+  "With outboard gear, find the \"maximum output at 0 dBFS\" in the interface's data sheet, for example +18 or +24 dBu. Take that figure from the device's level: a signal of +4 dBu then sits at -14 or -20 dBFS. Send at that level and return at the same level.",
+  "If the balance is right but the output is over 0 dBFS, link all group faders and pull them down together by the overshoot plus 3 dB. The balance stays exactly as it was, unless compressors sit behind the faders."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Decibels as ratios",
+   "basis": "worked",
+   "text": "The same number of decibels always means the same ratio, wherever you start. Loudness in the last column is a rule of thumb for middle frequencies.",
+   "head": [
+    "Change",
+    "Wave height",
+    "Power",
+    "How it seems"
+   ],
+   "rows": [
+    [
+     "+20 dB",
+     "10 times",
+     "100 times",
+     "about four times as loud"
+    ],
+    [
+     "+10 dB",
+     "3.16 times",
+     "10 times",
+     "about twice as loud"
+    ],
+    [
+     "+6 dB",
+     "2 times",
+     "4 times",
+     "clearly louder"
+    ],
+    [
+     "+3 dB",
+     "1.41 times",
+     "2 times",
+     "louder"
+    ],
+    [
+     "+1 dB",
+     "1.12 times",
+     "1.26 times",
+     "just noticed"
+    ],
+    [
+     "0 dB",
+     "the same",
+     "the same",
+     "no change"
+    ],
+    [
+     "-3 dB",
+     "0.71",
+     "half",
+     "softer"
+    ],
+    [
+     "-6 dB",
+     "half",
+     "a quarter",
+     "clearly softer"
+    ],
+    [
+     "-20 dB",
+     "a tenth",
+     "a hundredth",
+     "about a quarter as loud"
+    ],
+    [
+     "-60 dB",
+     "a thousandth",
+     "a millionth",
+     "gone under music"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What a second sound adds",
+   "basis": "worked",
+   "text": "How much the sum rises over the louder one, by how far the second lies under it. Identical copies follow the upper line, unrelated sounds the lower one. Compressed or filtered copies fall between the two.",
+   "x": "second sound under the first, dB",
+   "y": "sum rises by, dB",
+   "lines": [
+    {
+     "name": "Identical copy, in step",
+     "points": [
+      [0, 6.02], [1, 5.53], [2, 5.08], [3, 4.65], [4, 4.25], [5, 3.88], [6, 3.53], [7, 3.21], [8, 2.91], [9, 2.64], [10, 2.39], [11, 2.16], [12, 1.95], [13, 1.75], [14, 1.58], [15, 1.42], [16, 1.28], [17, 1.15], [18, 1.03], [19, 0.92], [20, 0.83]
+     ],
+     "text": "+6 dB when equal, +2.4 when 10 dB under"
+    },
+    {
+     "name": "Unrelated sound",
+     "points": [
+      [0, 3.01], [1, 2.54], [2, 2.12], [3, 1.76], [4, 1.46], [5, 1.19], [6, 0.97], [7, 0.79], [8, 0.64], [9, 0.51], [10, 0.41], [11, 0.33], [12, 0.27], [13, 0.21], [14, 0.17], [15, 0.14], [16, 0.11], [17, 0.09], [18, 0.07], [19, 0.05], [20, 0.04]
+     ],
+     "text": "+3 dB when equal, +0.4 when 10 dB under"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Which decibel is it",
+   "basis": "published",
+   "text": "What zero means on each scale, and what the scale is good for. Definitions from the measuring standards and from voltage tables.",
+   "head": [
+    "Unit",
+    "Zero is",
+    "Counts",
+    "Use it for"
+   ],
+   "rows": [
+    [
+     "dBFS",
+     "the highest value of the file",
+     "single samples",
+     "clipping, room on a channel"
+    ],
+    [
+     "dBTP",
+     "the same, for the wave between samples",
+     "estimated true peak",
+     "the ceiling of a finished file"
+    ],
+    [
+     "dBFS RMS",
+     "full scale, by two conventions 3 dB apart",
+     "average power",
+     "body of a part"
+    ],
+    [
+     "LUFS, also LKFS",
+     "full scale, weighted for the ear",
+     "loudness over 0.4 s, 3 s or the whole piece",
+     "comparing versions and records"
+    ],
+    [
+     "LU",
+     "any level you choose",
+     "difference in loudness",
+     "balance between parts"
+    ],
+    [
+     "dB SPL",
+     "the threshold of hearing",
+     "pressure in the air",
+     "volume at your seat"
+    ],
+    [
+     "dBu",
+     "0.775 volts",
+     "voltage",
+     "studio gear, line level +4"
+    ],
+    [
+     "dBV",
+     "1 volt",
+     "voltage",
+     "home gear, line level -10"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Studio levels against the file",
+   "basis": "published",
+   "text": "The two common alignments of analogue voltage and digital level. The data sheet of your interface decides which one applies to you.",
+   "head": [
+    "Voltage",
+    "European practice, 0 dBu = -18 dBFS",
+    "American practice, +4 dBu = -20 dBFS"
+   ],
+   "rows": [
+    [
+     "+24 dBu",
+     "over full scale",
+     "0 dBFS"
+    ],
+    [
+     "+18 dBu",
+     "0 dBFS",
+     "-6 dBFS"
+    ],
+    [
+     "+4 dBu, studio line level",
+     "-14 dBFS",
+     "-20 dBFS"
+    ],
+    [
+     "0 dBu",
+     "-18 dBFS",
+     "-24 dBFS"
+    ],
+    [
+     "-7.8 dBu, home gear at -10 dBV",
+     "-25.8 dBFS",
+     "-31.8 dBFS"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Fader move while searching",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 6 dB",
+   "below": "you are not sure you heard it",
+   "above": "the balance has to be started again",
+   "moves": "smaller for the lead",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fader move while finishing",
+   "sweet": "0.5 dB",
+   "range": "0.2 to 1 dB",
+   "below": "pointless",
+   "above": "a new balance, not a finish",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Take off after doubling with an identical copy",
+   "sweet": "6 dB",
+   "range": "4.5 to 6 dB",
+   "below": "louder, so it only seems better",
+   "above": "quieter than before",
+   "moves": "3 dB for two different takes",
+   "basis": "worked"
+  },
+  {
+   "name": "Take off after splitting a part into attack and body and adding them again",
+   "sweet": "3 dB",
+   "range": "0 to 6 dB",
+   "below": "louder than before",
+   "above": "softer than before",
+   "moves": "0 for a clean split into middle and sides",
+   "basis": "once"
+  },
+  {
+   "name": "Level of a sound that no longer matters to the peak",
+   "sweet": "20 dB under the loudest",
+   "range": "15 dB under and lower",
+   "below": "nothing wrong, it only adds no peak",
+   "above": "at 6 dB under it still adds 1 to 3.5 dB",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Test tone for a loudness meter",
+   "sweet": "1 kHz, -18 dBFS peak, both channels",
+   "range": "-40 to -6 dBFS",
+   "below": "the meter may leave out very low levels",
+   "above": "the device or the speakers overload",
+   "moves": "must read the same figure in LUFS, 3 less with one channel",
+   "basis": "published"
+  },
+  {
+   "name": "Line level from studio to home gear",
+   "sweet": "lower by 12 dB",
+   "range": "11.8 dB exactly",
+   "below": "the home input overloads",
+   "above": "thin and hissy",
+   "moves": "use the +4 / -10 switch if there is one",
+   "basis": "published"
+  },
+  {
+   "name": "Noise used to set speakers",
+   "sweet": "-20 dBFS RMS giving 83 dB SPL C-weighted per speaker",
+   "range": "73 to 83 dB SPL",
+   "below": "too quiet for judging bass",
+   "above": "too loud for a small room",
+   "moves": "the smaller the room, the lower, see monitoring-level",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "A sine at -18 dBFS on both channels reads -18 LUFS, and on one channel -21.",
+  "Two copies of a track, one with polarity inverted (turned upside down), at the same fader level give silence. Move one by 1 dB: the rest is about 19 dB under the original. This shows that your faders and your picture of decibels agree.",
+  "After pulling all groups down by the same amount the mix sounds the same, only quieter. If its tone changed, a compressor or clipper sits behind the faders.",
+  "You can say, for each figure in your notes, which meter and which unit it came from."
+ ],
+ "faults": [
+  {
+   "hear": "each added part makes the sum too hot",
+   "cause": "every doubling of equal parts adds 3 dB: 16 of them add 12 dB",
+   "fix": "start 10 to 12 dB lower, see gain-staging"
+  },
+  {
+   "hear": "sound from outboard gear is thin and hissy",
+   "cause": "a device at home level feeds an input set for studio level",
+   "fix": "switch the input, or add 12 dB before it"
+  },
+  {
+   "hear": "outboard gear distorts, meters look fine",
+   "cause": "studio level into a home input, or an output that can give more than the next box takes",
+   "fix": "lower the output, not the channel faders"
+  },
+  {
+   "hear": "two people quote different averages for the same file",
+   "cause": "one meter lifts RMS by 3 dB, the other not",
+   "fix": "test both with a sine"
+  },
+  {
+   "hear": "a copy underneath seems a great improvement",
+   "cause": "it added 1 to 3 dB",
+   "fix": "lower the sum by that amount, compare again, see level-matched-comparison"
+  },
+  {
+   "hear": "the mix distorts with all channels under zero",
+   "cause": "the sum is over 0 dBFS, or a limiter on the output hides how far it goes",
+   "fix": "look before the limiter, pull all groups down together"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Work in LU",
+   "change": "Set one part as zero and describe all others by their loudness against it. Wins for programs and for notes on balance."
+  },
+  {
+   "name": "Work in peaks",
+   "change": "Fast and exact for headroom. Wrong for loudness: two sounds with equal peaks can differ by 10 dB in loudness, see peaks-and-average-level."
+  },
+  {
+   "name": "Work by voltage",
+   "change": "Only for cables, inserts and stage gear. Convert once, write it on the device, and forget it."
+  }
+ ],
+ "notes": [
+  "A dB on a compressor's threshold is dBFS at that point of the chain. If you raise the level before it by 3 dB, you also change how much it compresses.",
+  "0 dBu is 0.775 volts, 0 dBV is 1 volt. +4 dBu is 1.228 volts, -10 dBV is 0.316 volts. The gap between the two line levels is 11.8 dB, not 14.",
+  "Texts disagree on whether the American figure of -20 dBFS stands for 0 or +4 dBu. Do not argue, read the maximum output in the data sheet.",
+  "83 and 85 dB for speaker calibration are the same setting: noise at -20 dBFS gives 83, noise at -18 gives 85. A figure for volume without noise level, weighting and \"per speaker\" says little. Both speakers with separate noise read about 3 dB more, with the same noise up to 6 dB more at the seat.",
+  "Most programs calculate inside with so much range that a channel over 0 dBFS is not clipped until it meets a converter, a fixed point file or a plug-in that models gear. Keep channels lower all the same: thresholds and models expect it.",
+  "A volume knob at -20 dB is not \"a fifth\". It is a tenth of the wave and seems about a quarter as loud.",
+  "The slope of a filter is in dB per octave: 12 means that each further octave past the corner loses another 12 dB.",
+  "The last box of a chain can be the weak one. A club mixer may give 19 dB above its meter's normal mark, more than many amplifiers and recorders accept, see dj-levels."
+ ],
+ "refs": [
+  {
+   "name": "Rec. ITU-R BS.1770-6, loudness and true-peak measurement, ITU",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "dB and volt calculator",
+   "url": "https://sengpielaudio.com/calculator-db-volt.htm",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "All about digital audio, part 2 (alignment levels)",
+   "url": "https://www.soundonsound.com/sound-advice/all-about-digital-audio-part-2",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Rec. ITU-R BS.1726, signal level of digital audio in programme exchange, 2005",
+   "url": "https://itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1726-0-200504-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Monitor calibration, mastering studio's guide",
+   "url": "https://www.digido.com/?p=1406",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "gain-staging",
+  "peaks-and-average-level",
+  "meters-and-analysers",
+  "hearing-and-loudness",
+  "monitoring-level",
+  "level-matched-comparison",
+  "dj-levels"
+ ],
+ "terms": [
+  "dB",
+  "dBFS",
+  "dBu",
+  "dBV",
+  "LUFS",
+  "LU",
+  "dB SPL",
+  "RMS",
+  "headroom",
+  "sum of levels",
+  "line level",
+  "calibration"
+ ]
+}

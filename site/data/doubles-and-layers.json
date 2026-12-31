@@ -1,0 +1,463 @@
+{
+ "slug": "doubles-and-layers",
+ "title": "Doubles and layers",
+ "section": "stereo",
+ "summary": "Several recordings or sounds playing the same notes, heard as one: two takes for width, stacked sounds for body and detail. How to give each one a job by range, place, depth and time, at which level, and how to fuse them.",
+ "choose": "Doubles (the same part played again): guitars, backing voices, choruses, strings, percussion that should be wide and stay strong in mono. Layers (different sounds on the same notes): a lead, pad, kick or snare that lacks something one sound cannot give. Not when one good sound does it alone: each extra layer costs clarity, level and time. If two parts play different notes, that is an arrangement, not a stack: see making-room-with-eq. Sung doubles have their own page, vocal-doubles.",
+ "why": "Two performances are never equal. Small differences in time, pitch and tone make left and right unrelated, so the ear hears width, and mono has nothing to cancel. A copy of one take has none of that: panned apart it stays in the middle, shifted it combs. Layers fuse for the ear when they start together, move together and share a room. They fall apart, or turn to mush, when two of them do the same job in the same range.",
+ "steps": [
+  "Say what is missing in one word: width, body, attack, air, tail. Add a layer only for that word. For width take a second performance. For the rest take another sound.",
+  "For a double play or program the part again, all the way through, with another instrument, pick, position, velocity set or sample group. Two takes left and right, 90 to 100 % out for guitars. Edit only what is plainly wrong: starts within 10 to 30 ms are alive, over 40 ms sound like a mistake.",
+  "For a stack mute all layers but the most important one and set its level in the mix. Pull the next one to silence, and raise it until the sound changes. Stop there. Loading all at full level gives a lump you cannot judge.",
+  "Give each layer a job and cut away the rest: low mids for punch, mids for body, high mids for bite, top for sparkle. Take away 6 to 12 dB with shelves, or low and high cuts, where another layer does the work. Small lifts of 1 to 2 dB where it is needed.",
+  "Check start and polarity for drums and basses. Zoom in, line up the first movement, then shift by fractions of a millisecond and flip one polarity. Keep what has more body. If the sum gets thinner when a layer comes in, they cancel (phase-and-polarity).",
+  "Give each a place. The steady, plain sound holds the middle: width about 60 %. The moving, wide one goes outside: width about 130 %, its middle lowered but never to zero.",
+  "Put all in one room: one shared reverb on a send, less from the centre layer, 4 to 6 dB more from the wide one. The first stands in front, the second behind it.",
+  "Send all to one group. A compressor there, 2:1 to 4:1, 1 to 3 dB, attack 10 to 30 ms, ties them together, and one filter or ducker moves all at once.",
+  "Judge the stack only with the song. Solo is for finding faults. Mute one layer after another: what nobody misses goes out for good."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Four layers of one lead",
+   "basis": "estimate",
+   "text": "All play the same notes. Each owns one region and is thinned in the others. Four roles are taught, the frequencies are ours, for a lead around middle C to two octaves above.",
+   "rows": [
+    {
+     "name": "Punch",
+     "from": 180,
+     "to": 900,
+     "core": [
+      250,
+      600
+     ],
+     "note": "low mids, short, middle"
+    },
+    {
+     "name": "Body",
+     "from": 500,
+     "to": 3000,
+     "core": [
+      800,
+      2000
+     ],
+     "note": "the tune itself, loudest, middle"
+    },
+    {
+     "name": "Bite",
+     "from": 1500,
+     "to": 7000,
+     "core": [
+      2500,
+      5000
+     ],
+     "note": "buzz, a little wider"
+    },
+    {
+     "name": "Sparkle",
+     "from": 5000,
+     "to": 16000,
+     "core": [
+      7000,
+      12000
+     ],
+     "note": "noise or bells, wide, quiet"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Two layers that fit each other",
+   "basis": "estimate",
+   "text": "Where one steps back the other steps forward. Moves on real layers may be smaller, 2 to 4 dB often do.",
+   "curves": [
+    {
+     "name": "Body layer",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 150,
+       "slope": 12
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 5000,
+       "db": -5
+      }
+     ]
+    },
+    {
+     "name": "Buzz layer",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 600,
+       "slope": 12
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 5000,
+       "db": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Doubles and layers in the picture",
+   "basis": "estimate",
+   "text": "A chorus with two guitar takes, a second pair and a layered lead. Different takes outside, single firm sounds in the middle.",
+   "items": [
+    {
+     "name": "Lead, steady layer",
+     "pan": 0,
+     "width": 20,
+     "depth": 12,
+     "note": "width about 60 % of its own"
+    },
+    {
+     "name": "Lead, moving layer",
+     "pan": 0,
+     "width": 75,
+     "depth": 42,
+     "note": "middle lowered, more reverb"
+    },
+    {
+     "name": "Guitar take 1",
+     "pan": -95,
+     "width": 8,
+     "depth": 30,
+     "note": "hard left"
+    },
+    {
+     "name": "Guitar take 2",
+     "pan": 95,
+     "width": 8,
+     "depth": 30,
+     "note": "hard right, other tone"
+    },
+    {
+     "name": "Take 3",
+     "pan": -68,
+     "width": 8,
+     "depth": 58,
+     "note": "3 to 6 dB lower"
+    },
+    {
+     "name": "Take 4",
+     "pan": 68,
+     "width": 8,
+     "depth": 58,
+     "note": "3 to 6 dB lower"
+    },
+    {
+     "name": "Sung double",
+     "pan": 0,
+     "width": 35,
+     "depth": 74,
+     "note": "30 % left and right, 3 to 10 dB under the lead"
+    },
+    {
+     "name": "Backing stack",
+     "pan": 0,
+     "width": 95,
+     "depth": 92,
+     "note": "two takes per side and part"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How much louder a stack gets",
+   "basis": "worked",
+   "text": "Equal layers added. Real layers lie between the columns, basses and copies near the first, different takes near the second. Turn the group down by that before you judge.",
+   "head": [
+    "Layers",
+    "Same wave, in step",
+    "Unrelated"
+   ],
+   "rows": [
+    [
+     "2",
+     "+6.0 dB",
+     "+3.0 dB"
+    ],
+    [
+     "3",
+     "+9.5 dB",
+     "+4.8 dB"
+    ],
+    [
+     "4",
+     "+12.0 dB",
+     "+6.0 dB"
+    ],
+    [
+     "8",
+     "+18.1 dB",
+     "+9.0 dB"
+    ],
+    [
+     "2, second one 6 dB lower",
+     "+3.5 dB",
+     "+1.0 dB"
+    ],
+    [
+     "2, second one 10 dB lower",
+     "+2.4 dB",
+     "+0.4 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Two guitar takes",
+   "sweet": "90 to 100 % left and right",
+   "range": "60 to 100 %",
+   "below": "they stick to the middle and mask the voice",
+   "above": "cannot be higher",
+   "moves": "a second pair at 60 to 80 %, 3 to 6 dB lower",
+   "basis": "several"
+  },
+  {
+   "name": "Level of a sung double under the lead",
+   "sweet": "3 to 10 dB",
+   "range": "3 to 20 dB",
+   "below": "two singers, words blur",
+   "above": "only colour",
+   "moves": "closest in the chorus",
+   "basis": "once"
+  },
+  {
+   "name": "Place of a sung double",
+   "sweet": "middle for thickness, 30 % left and right for width",
+   "range": "0 to 100 %",
+   "below": "covers the lead",
+   "above": "an extra singer at the edge",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Takes per part for a wide backing stack",
+   "sweet": "4: two left, two right",
+   "range": "2 to 8",
+   "below": "one side sounds like one person",
+   "above": "no more detail, breath and s pile up",
+   "moves": "1 or 2 for a plain harmony",
+   "basis": "once"
+  },
+  {
+   "name": "Start of one take against the other",
+   "sweet": "10 to 30 ms",
+   "range": "0 to 40 ms",
+   "below": "sounds like one, width shrinks",
+   "above": "flam, sloppy",
+   "moves": "under 10 ms for staccato guitars and percussion",
+   "basis": "estimate"
+  },
+  {
+   "name": "Layers in one sound",
+   "sweet": "2 to 4",
+   "range": "1 to 6",
+   "below": "something may be missing",
+   "above": "mush, no front",
+   "moves": "each needs its own job",
+   "basis": "estimate"
+  },
+  {
+   "name": "Support layer under the main one",
+   "sweet": "-12 to -6 dB",
+   "range": "-20 to 0 dB",
+   "below": "nobody misses it when muted",
+   "above": "two sounds compete",
+   "moves": "sparkle and noise at the low end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drum layers: start against each other",
+   "sweet": "0 to 0.5 ms",
+   "range": "0 to 3 ms, tails may come later on purpose",
+   "below": "cannot be lower",
+   "above": "thin or double hit",
+   "moves": "a long low layer may fade in over 25 to 30 ms so that it adds no click",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width of centre layer and side layer",
+   "sweet": "60 % and 130 %",
+   "range": "20 to 160 %",
+   "below": "both lie on top of each other",
+   "above": "side layer flat and artificial",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Extra reverb send of the wide layer",
+   "sweet": "4 to 6 dB more",
+   "range": "0 to 12 dB",
+   "below": "both at the same distance",
+   "above": "layers part into front and back sounds",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor over the stack",
+   "sweet": "1 to 3 dB at 2:1 to 4:1",
+   "range": "0 to 6 dB",
+   "below": "layers stay loose",
+   "above": "attack goes, noise comes up",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Copy of a good phrase as an emergency double",
+   "sweet": "20 to 35 ms late, 6 dB or more under",
+   "range": "15 to 60 ms",
+   "below": "comb, no double",
+   "above": "an echo",
+   "moves": "one phrase, never a whole song",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Someone who does not know the session hears one instrument, not several.",
+  "Muting any one layer takes something away that you can name.",
+  "In mono the stack keeps its tone. Pairs drop by up to 3 dB, nothing gets hollow.",
+  "The front of each note is one hit, on the scope one start.",
+  "Left and right doubles read within 1 dB of each other over the song."
+ ],
+ "faults": [
+  {
+   "hear": "two copies left and right, still in the middle",
+   "cause": "they are equal",
+   "fix": "a real second take, or the ways in haas-and-micro-delay and modulation-for-width"
+  },
+  {
+   "hear": "fat alone, unclear in the mix",
+   "cause": "all layers cover the full range",
+   "fix": "job per layer, cut the rest, mute one"
+  },
+  {
+   "hear": "adding a layer makes the drum thinner",
+   "cause": "starts apart by fractions of a ms, or polarity against each other",
+   "fix": "shift and flip while listening to the body at 100 to 250 Hz and to the knock in the mids"
+  },
+  {
+   "hear": "the noise or top layer sounds like a separate tick",
+   "cause": "it is treated on its own",
+   "fix": "into the group, compress all together, shape its decay like the lead's"
+  },
+  {
+   "hear": "the layers fit on some notes only",
+   "cause": "fixed EQ ranges, a tune that moves far",
+   "fix": "part them by width and depth instead of by frequency"
+  },
+  {
+   "hear": "wide layer sounds flat and false",
+   "cause": "its middle is at zero",
+   "fix": "bring it back to -10 to -6 dB"
+  },
+  {
+   "hear": "guitars turn to fizz with four takes",
+   "cause": "drive adds up with every take",
+   "fix": "less gain on each than you like alone, about a quarter less"
+  },
+  {
+   "hear": "breaths and s sounds come twice",
+   "cause": "doubles keep every noise",
+   "fix": "cut breaths and soften the s in all but one take (vocal-doubles)"
+  },
+  {
+   "hear": "a very bright, brittle top",
+   "cause": "two layers rich in highs",
+   "fix": "low-pass the plain one, leave the richer one open"
+  },
+  {
+   "hear": "layers swim apart in long tails",
+   "cause": "each has its own delay and reverb",
+   "fix": "dry layers, one shared space"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Split by range",
+   "change": "EQ or crossover-like cuts. Best for pads, chords, drums and leads within an octave."
+  },
+  {
+   "name": "Split by place",
+   "change": "Centre against sides, or one left, one right, one in the middle as the rough form. Best for tunes with wide jumps."
+  },
+  {
+   "name": "Split by time",
+   "change": "One layer is the click, one the body, one the tail. Best for drums and plucks: the tail layer loses its attack, the attack layer is cut short. A kick: a sample for the click, a short sine for the punch, a long lower sine for the ring."
+  },
+  {
+   "name": "Split by partials",
+   "change": "In an additive synth give each layer its own harmonics instead of filtering full sounds. Cleanest for unison lines and basses."
+  },
+  {
+   "name": "Split by resonance",
+   "change": "A resonance suppressor on the layer with the nice texture, set to output only what it removes: keep that as the layer. The same setting, normal output, on the other layer leaves the place free. Delay and reverb off first, back on afterwards. An experiment."
+  },
+  {
+   "name": "Low and high detune",
+   "change": "One voice pair with little detune cuts through, a second with much is broad and soft. Two layers, two jobs."
+  },
+  {
+   "name": "An ensemble from different rooms",
+   "change": "Four players or plucked sounds, some dry and short, some with echo, some with more room, all in one group. Depth inside the section, unlike one effect over all."
+  },
+  {
+   "name": "Layer a voice with a synth",
+   "change": "A spectral vocoder on the voice, fed from the lead group before its fader. The voice takes on the harmonics of the chords and sits in them. Upper band only for a light touch."
+  },
+  {
+   "name": "Strong glue",
+   "change": "A heavy multiband compressor over the stack, blended low (20 to 40 %). Fuses, lifts tails and noise. Shorten the decays again afterwards."
+  },
+  {
+   "name": "Print it",
+   "change": "Once the stack works, record it to one stereo or mono file. One fader, one start, no phase surprises."
+  }
+ ],
+ "notes": [
+  "Myth: more layers are bigger. Two that differ are bigger than six that agree. Equal ones add level, not size.",
+  "Myth: a shifted copy is a double. It is a comb with a delay. It helps for one broken phrase, or when nothing else exists.",
+  "Doubles survive mono better when both sides have different tones: other guitar, pickup, amplifier or microphone.",
+  "A mono sampled guitar is a common sign of a programmed track. Real ones are nearly always two takes, amplifiers or microphones.",
+  "Avoid stacking harmony voices where they cross on the same note, the level jumps there.",
+  "Effects per layer, glue for all: a comb filter or gate only on the layer that needs it, then one shared chain with compression and a low cut. Light drive by bands on the group (soft on low mids, harder on the mids) also ties layers. Dip the low mids where they overlap first.",
+  "A low octave under a voice stays dry and close, a high octave takes more reverb.",
+  "A layer with holes that move, such as a filtered or modulated tone, gains from a quiet, plain saw under it. High-pass that filler so that it does not take the lows.",
+  "Pads: start with the two ends, a low body and an airy top. Listen, then add only what is missing between.",
+  "A layer that seems too bright alone can be right in the song. Turn it up until you hear it, then back 1 to 2 dB.",
+  "If a filtered layer goes dull on high notes, let its cutoff follow the keyboard, but only partly.",
+  "Kick and bass layers: one sound for the lowest octave, never two (low-end-in-mono)."
+ ],
+ "related": [
+  "vocal-doubles",
+  "backing-vocals",
+  "electric-guitars",
+  "stereo-width",
+  "haas-and-micro-delay",
+  "making-room-with-eq",
+  "phase-and-polarity",
+  "group-compression"
+ ],
+ "terms": [
+  "double tracking",
+  "doubling",
+  "layering",
+  "stacking",
+  "unison takes",
+  "quad tracking",
+  "overdub",
+  "sound layering",
+  "drum layering",
+  "thicken",
+  "layered lead",
+  "ADT"
+ ]
+}

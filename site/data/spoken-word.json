@@ -1,0 +1,548 @@
+{
+ "slug": "spoken-word",
+ "title": "Speech: podcasts, films, audiobooks and samples",
+ "section": "voice",
+ "summary": "Making speech clear, even and pleasant to hear for a long time, setting music and noise under it, and delivering it at the loudness each place asks for. Also spoken samples inside music.",
+ "choose": "Whenever words carry the message: podcast, voice-over, audiobook, film dialogue, lecture, guided meditation, a sampled speaker in a track. A sung or rapped lead goes to vocal-chain. If the recording is echoing or badly distorted, record it again if there is any way: no tool gives back a dry close voice.",
+ "why": "A listener to speech has no melody and no beat to hold on to, only the words, and gives up when following becomes work. The vowels carry the power and lie below 2 kHz, the consonants carry the meaning and are weak, at 1.5 to 4 kHz. Everything on this page either protects these consonants or keeps the level so steady that nobody touches the volume. Speech has pauses, so everything that lifts the voice also shows the room in the gaps.",
+ "steps": [
+  "Record close, 10 to 20 cm, off the axis, in a room with soft things. Then record 10 seconds of silence in the same place: you need it to fill cuts.",
+  "Edit: take out false starts, long pauses and mouth clicks. Shorten pauses, don't remove them all. Fill each hole with the recorded room sound and fade 5 to 20 ms at each cut.",
+  "Take noise down before any compression, since each dB of make-up gain raises it too: teach the tool a few hundred ms of pure noise and take off 6 to 10 dB. Listen for watery chirps and stop before them.",
+  "Low cut 80 Hz, 12 to 18 dB an octave, 100 Hz for high voices. Then -2 to -3 dB at 200 to 400 Hz if the room or the closeness booms, +1 to +3 dB at 2 to 4 kHz if words are dull.",
+  "Expander or gate only if the gaps disturb. Threshold between the noise and the softest end of a word, about -40 dBFS for a normal take. Opening 1 to 5 ms, hold 50 to 100 ms, closing 100 to 300 ms. Lower the gaps by 10 to 20 dB, never to silence: a hole draws more attention than a soft room.",
+  "Bring the speakers to one level by clip gain, person by person and passage by passage, within about 2 LU (1 LU is a step of 1 dB on a loudness meter).",
+  "Compress: 2:1 to 4:1, attack 3 to 5 ms, release about 100 ms, soft knee, 3 to 6 dB on loud words. The needle should rest in pauses. De-ess behind it, 2 to 5 dB.",
+  "Set music and sounds under it. Speech at least 10 LU over the music and 15 LU over ambience. If the bed should rise in long gaps, let the voice duck it: 2:1, attack 15 to 20 ms, release 600 to 1000 ms.",
+  "Set the loudness of the finished programme for the place it goes to (table). Turn the whole up or down by the difference, then a true peak limiter at -1 dBTP (the highest point between samples), 1 to 3 dB of work on single peaks.",
+  "Listen to five minutes on a phone speaker, in a noisy kitchen or a car, and to the change from one speaker to the next. If you reach for the volume once, go back to step 6."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Where it goes and how loud",
+   "basis": "published",
+   "text": "What each place states. LUFS is measured with a gate, so pauses hardly count. RMS for audiobooks counts pauses and reads lower.",
+   "head": [
+    "Place",
+    "Loudness",
+    "Highest peak",
+    "Remarks"
+   ],
+   "rows": [
+    [
+     "Apple Podcasts",
+     "-16 LKFS, 1 dB either way",
+     "-1 dBFS true peak",
+     "set before encoding"
+    ],
+    [
+     "Advertising in Spotify podcasts",
+     "-16 LUFS, 1.5 either way",
+     "-2 dBTP",
+     ""
+    ],
+    [
+     "Audio engineering society, streams without picture",
+     "speech -18 LUFS, music -16",
+     "-1 dBTP",
+     "speech needs less to seem as loud"
+    ],
+    [
+     "Audiobooks, ACX (Audible)",
+     "-23 to -18 dB RMS, aim at -20",
+     "-3 dB",
+     "noise floor -60 dB or lower, MP3 at 192 kbps or more, constant rate, 44.1 kHz"
+    ],
+    [
+     "European radio and television, EBU R 128",
+     "-23 LUFS, 1 LU either way for live",
+     "-1 dBTP",
+     "not a level for music releases"
+    ],
+    [
+     "Streams of European broadcasters",
+     "-23 preferred, else -20 to -16 LUFS",
+     "-1 dBTP",
+     ""
+    ],
+    [
+     "Television in the USA, ATSC A/85",
+     "-24 LKFS",
+     "-2 dBTP",
+     "if nothing else is agreed"
+    ],
+    [
+     "Films for the home, EBU",
+     "speech no more than 5 LU under the whole",
+     "",
+     "cinema mixes reach 15 and more"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Music under a speaker",
+   "basis": "estimate",
+   "text": "Level of a music bed against the speech, which stands at 0. The intro plays about 2 LU over the voice, falls to 12 LU under it when the words begin, and rises only in the long gap from 8 to 11 s, not in short breaths. Release 800 ms. The distances rest on a listening study, the course is ours.",
+   "x": "seconds",
+   "y": "LU against the speech",
+   "low": -20,
+   "high": 4,
+   "lines": [
+    {
+     "name": "Music bed",
+     "points": [
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       3.6,
+       -8
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       8,
+       -12
+      ],
+      [
+       8.8,
+       -8
+      ],
+      [
+       9.6,
+       -5
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       11.4,
+       -9
+      ],
+      [
+       11.8,
+       -12
+      ],
+      [
+       16,
+       -12
+      ]
+     ],
+     "text": "12 LU under the words"
+    },
+    {
+     "name": "For hearing loss and instruction",
+     "points": [
+      [
+       0,
+       -20
+      ],
+      [
+       16,
+       -20
+      ]
+     ],
+     "text": "20 dB under, no swells"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "One microphone, podcast or voice-over",
+   "basis": "estimate",
+   "text": "The order is common practice. Taught are the depth of the noise reduction, the gate threshold, the compressor and the low cut, the rest is ours.",
+   "blocks": [
+    {
+     "name": "Noise reduction",
+     "set": "6 to 10 dB, learned from a pause",
+     "why": "before the compressor lifts it"
+    },
+    {
+     "name": "Low cut",
+     "set": "80 Hz, 18 dB an octave",
+     "why": "costs most speaking voices nothing"
+    },
+    {
+     "name": "Expander",
+     "set": "threshold about -40 dBFS, gaps 10 to 15 dB down",
+     "why": "quiet, not dead"
+    },
+    {
+     "name": "EQ",
+     "set": "-2 dB at 250 Hz, +2 dB at 3 kHz, Q 1",
+     "why": "consonants before warmth"
+    },
+    {
+     "name": "Compressor",
+     "set": "3:1, attack 4 ms, release 100 ms, 3 to 6 dB",
+     "why": "one distance"
+    },
+    {
+     "name": "De-esser",
+     "set": "2 to 5 dB at 4 to 7 kHz",
+     "why": "the compressor brought them up"
+    },
+    {
+     "name": "Loudness",
+     "set": "gain to the target of the place",
+     "why": "measured over the whole"
+    },
+    {
+     "name": "Limiter",
+     "set": "-1 dBTP, 1 to 3 dB",
+     "why": "laughs and p sounds"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "The ranges of a speaking voice",
+   "basis": "published",
+   "text": "As a microphone maker maps them. Warmth added in the lowest row covers the third on small speakers.",
+   "rows": [
+    {
+     "name": "Chest, fundamentals",
+     "from": 85,
+     "to": 250,
+     "note": "warmth, soon too much"
+    },
+    {
+     "name": "Vowels",
+     "from": 350,
+     "to": 2000,
+     "note": "power of the voice"
+    },
+    {
+     "name": "Consonants",
+     "from": 1500,
+     "to": 4000,
+     "note": "the words are understood here"
+    },
+    {
+     "name": "Esses",
+     "from": 4000,
+     "to": 7000,
+     "note": "de-esser"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Loudness of a podcast",
+   "sweet": "-16 LUFS, with 1 dB of tolerance",
+   "range": "-20 to -14 LUFS",
+   "below": "listeners turn it up, noise of the street covers it",
+   "above": "tiring, limiter works on each word",
+   "moves": "follow the place that publishes it",
+   "basis": "published"
+  },
+  {
+   "name": "True peak",
+   "sweet": "-1 dBTP",
+   "range": "-3 to -1 dBTP",
+   "below": "no fault, a little quieter",
+   "above": "distorts after encoding",
+   "moves": "-2 for some advertising, -3 dB for audiobooks",
+   "basis": "published"
+  },
+  {
+   "name": "Speech over music bed",
+   "sweet": "10 to 15 LU",
+   "range": "4 to 20 LU",
+   "below": "words cost effort",
+   "above": "music sounds like a leak from next door",
+   "moves": "ordinary listeners want about 4 LU more distance than engineers do",
+   "basis": "published"
+  },
+  {
+   "name": "Speech over ambience",
+   "sweet": "15 to 20 LU",
+   "range": "10 to 25 LU",
+   "below": "noise distracts",
+   "above": "the place is empty",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Speech over all else, instruction and hearing loss",
+   "sweet": "20 dB or more",
+   "range": "20 to 30 dB",
+   "below": "some cannot follow",
+   "above": "no fault",
+   "moves": "offer a version without music",
+   "basis": "published"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "80 Hz",
+   "range": "60 to 120 Hz",
+   "below": "table knocks and pops push the compressor",
+   "above": "thin, like a phone",
+   "moves": "100 Hz and more for high voices",
+   "basis": "published"
+  },
+  {
+   "name": "Compressor",
+   "sweet": "2:1 to 4:1, 3 to 5 ms, 100 ms, 3 to 6 dB",
+   "range": "1.5:1 to 6:1, up to 10 dB",
+   "below": "words come and go",
+   "above": "breath and room in front, tiring",
+   "moves": "less in audiobooks, more for noisy places",
+   "basis": "several"
+  },
+  {
+   "name": "Gate threshold",
+   "sweet": "about -40 dBFS",
+   "range": "-60 to -30 dBFS",
+   "below": "noise opens it",
+   "above": "eats soft word ends",
+   "moves": "lies between noise and softest word end, so measure both",
+   "basis": "published"
+  },
+  {
+   "name": "Depth of gate or expander",
+   "sweet": "10 to 20 dB",
+   "range": "6 to 40 dB",
+   "below": "noise still jumps out",
+   "above": "holes between words",
+   "moves": "6 to 10 dB with loud steady noise behind the words",
+   "basis": "estimate"
+  },
+  {
+   "name": "Noise reduction",
+   "sweet": "6 to 10 dB",
+   "range": "3 to 15 dB",
+   "below": "hiss after compression",
+   "above": "chirps, underwater",
+   "moves": "two light passes beat one deep one",
+   "basis": "several"
+  },
+  {
+   "name": "Difference between speakers",
+   "sweet": "within 2 LU",
+   "range": "up to 4 LU",
+   "below": "no fault",
+   "above": "hand on the volume",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release of a ducked bed",
+   "sweet": "600 to 1000 ms",
+   "range": "300 ms to 2 s",
+   "below": "bed breathes with each pause",
+   "above": "gap filled too late",
+   "moves": "above 3 dB of ducking never under 200 ms",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "Someone doing the dishes follows five minutes without asking back.",
+  "The meter reads the target of the place over the whole file, and the loudness range lies near 4 to 8 LU.",
+  "Pauses hold a soft steady room, no switching is heard, not even on headphones.",
+  "Music in and out is noticed, music under the words is not.",
+  "The noise floor in a pause is at -60 dB or lower for audiobooks, and at least 40 dB under the words elsewhere."
+ ],
+ "faults": [
+  {
+   "hear": "silence falls in between words, then noise returns with each one",
+   "cause": "gate with full depth over loud background noise",
+   "fix": "an expander at 1:1.5 to 1:2, 6 to 10 dB, and noise reduction before it"
+  },
+  {
+   "hear": "starts of words are cut",
+   "cause": "attack too slow or threshold too high",
+   "fix": "1 ms, look-ahead of 5 ms, threshold 5 dB lower"
+  },
+  {
+   "hear": "warm and rich in the studio, not understood on the phone",
+   "cause": "too much below 250 Hz",
+   "fix": "cut 2 to 4 dB at 150 to 300 Hz, lift 2 to 4 kHz by 2 dB"
+  },
+  {
+   "hear": "watery, metallic voice",
+   "cause": "noise reduction over 10 to 12 dB",
+   "fix": "half of it, and leave some noise"
+  },
+  {
+   "hear": "one speaker loud, one soft",
+   "cause": "levels were set by peaks",
+   "fix": "match by loudness, person by person, before the common compressor"
+  },
+  {
+   "hear": "hollow when two microphones are open",
+   "cause": "the same voice arrives twice, some ms apart",
+   "fix": "lower the microphone of whoever is silent by 10 to 20 dB, or automatic microphone mixing (phase-and-polarity)"
+  },
+  {
+   "hear": "music covers words only in some places",
+   "cause": "a melody or voice at 1 to 4 kHz in the bed",
+   "fix": "other music, a dip of 3 to 6 dB there, or lower it there"
+  },
+  {
+   "hear": "it has the right number and still seems too quiet",
+   "cause": "many long pauses or a dull voice",
+   "fix": "compress 2 dB more, lift 2 to 4 kHz, check the voice without music"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Voice-over and advertising",
+   "change": "Dry, close, 6 to 10 dB of compression in two stages, gate between words, bed at -10 LU. Must win against everything."
+  },
+  {
+   "name": "Audiobook",
+   "change": "Light: 2:1, 2 to 4 dB, no music, pauses with room sound. EQ before the limiter. Check each chapter by RMS, since long pauses lower the reading."
+  },
+  {
+   "name": "Interview outdoors",
+   "change": "Keep the place. Expander with 6 dB, low cut at 100 to 120 Hz, a constant bed of the same street under all cuts."
+  },
+  {
+   "name": "Film and series",
+   "change": "Speech in the centre loudspeaker, music mostly left, right and around it. In stereo keep solo lines and dense mids of the score out of the middle at 1 to 4 kHz while people speak. Dialogue scenes measured with music at 14 to 17 LU under it, commentary at 10 to 15."
+  },
+  {
+   "name": "Music back without turning it down",
+   "change": "A second file of the music holding only its early reflections, blended in while people talk. The orchestra seems some 10 m further back at nearly the same loudness, so less ducking is needed."
+  },
+  {
+   "name": "Speech sample in trance or techno",
+   "change": "Gate first, threshold just over the loudest background, then extreme drive, then heavy compression, a filter if you like. Without the gate the music and noise between the words come up as loud as the words. Then mix it into a gap of the beat, about -6 to -3 LU under the whole, with an echo (throws-and-tails)."
+  },
+  {
+   "name": "Old and quiet recordings",
+   "change": "First clean and level, print, then chop and bend. Words that are unclear before heavy editing are gone after it."
+  },
+  {
+   "name": "Guided meditation, poetry over ambient",
+   "change": "Slow and close, 2 to 3 dB of compression, breaths left in, bed at -12 to -15 LU, a plate of 2 s at -20 dB for poetry, none for instruction."
+  }
+ ],
+ "notes": [
+  "Rooms built for talk have a reverberation of 0.25 s, for radio drama 0.4 s. If you add a room to speech, stay near these. Dry speech in a dry room is normal and sounds near.",
+  "A mono file that plays from two loudspeakers sounds 3 dB louder than its reading as one channel. So mono at -19 LUFS equals stereo at -16. See whether your meter counts one channel or two.",
+  "Measured in 2013, 18 podcasts lay at -19 LUFS on average, from -26.5 to -15, with peaks over full scale. An old one beside a new one may differ by 10 dB.",
+  "Music alone in a podcast plays about 2 LU above the talk. Under talk it must drop far lower.",
+  "For British broadcast at least 4 LU between speech and the rest is asked for, German advice names 7. Both are lower limits, not aims. Within 3 LU of their own choice listeners in the study were content.",
+  "In films don't push speech up to the loudness of the whole: then score and effects have no size left. The example of the EBU takes a film with speech at -29 LUFS inside a whole of -17 and brings it to speech at -26 inside -21.",
+  "Fast opening of a gate is what lets the starts of words cut through. For singing it may open more slowly (gates-and-expanders).",
+  "Some large video sites ride loud and soft parts closer together by themselves, on by default for normal uploads. Don't rely on quiet parts staying quiet there.",
+  "For podcast files Apple recommends AAC or MP3 at 64 to 128 kbps mono or 128 to 256 kbps stereo, at 44.1 or 48 kHz.",
+  "Myth: speech needs bass to sound professional. The deep radio sound is closeness plus level. On a phone nothing under 250 Hz is left of it.",
+  "For a program: measure the speech alone with a gate, set each speaker to the target minus the loudness of the rest, check bed distance over windows of 3 s, and flag any below 10 LU."
+ ],
+ "refs": [
+  {
+   "name": "Audio requirements, Apple Podcasts for Creators",
+   "url": "https://podcasters.apple.com/support/audio-requirements",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Podcast ads minimum requirements, Spotify Advertising",
+   "url": "https://ads.spotify.com/guide-to-creating-audio-ads/podcast-ads-minimum-requirements/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Loudness normalization, AES loudness project (TD1008)",
+   "url": "https://aes.org/resources/audio-topics/loudness-project/loudness-normalization/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Mastering audiobooks, ACX, October 2015",
+   "url": "https://www.acx.com/mp/blog/mastering-audiobooks-with-alex-the-audio-scientist",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "RMS loudness normalization for Audible and ACX, Auphonic, January 2026",
+   "url": "https://us.auphonic.com/blog/2026/01/15/rms-loudness-normalization-for-audible-acx/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU R 128 v5.0, November 2023",
+   "url": "https://tech-qual.ebu.ch/files/live/sites/tech/files/shared/r/r128v5_0.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU R 128 s2, streaming, June 2021",
+   "url": "https://knowledgehub.ebu.ch/files/live/sites/tech/files/shared/r/r128s2v2_0.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU R 128 s4, cinematic content",
+   "url": "https://tech.ebu.ch/docs/r/r128s4.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "ATSC A/85, July 2026",
+   "url": "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Preferred levels for background ducking, Journal of the Audio Engineering Society 67 (12), 2019",
+   "url": "https://salford-repository.worktribe.com/OutputFile/1488623",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "G56, W3C Techniques for WCAG",
+   "url": "https://www.w3.org/TR/WCAG-TECHS/G56.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Audio processing for podcasting, RODE, March 2022",
+   "url": "https://rode.com/en/about/news-info/a-guide-to-audio-processing-and-fx-for-podcasting",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Loudness targets for mobile audio, podcasts, radio and TV, Auphonic",
+   "url": "https://us.auphonic.com/blog/2013/01/07/loudness-targets-mobile-audio-podcasts-radio-tv/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Acoustic design of BBC studios, Institute of Acoustics, 1985",
+   "url": "https://www.ioa.org.uk/system/files/publications/DJ%20MEARES%20ACOUSTIC%20DESIGN%20OF%20BBC%20STUDIOS.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Stable volume, help page of a video service",
+   "url": "https://support.google.com/youtube/answer/14106294",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "noise-and-hum",
+  "gates-and-expanders",
+  "ducking",
+  "vocal-clean-up",
+  "loudness-while-mixing",
+  "exporting-the-mix",
+  "de-essing",
+  "game-audio"
+ ],
+ "terms": [
+  "podcast",
+  "voice-over",
+  "narration",
+  "dialogue",
+  "audiobook",
+  "commentary",
+  "music bed",
+  "background music",
+  "speech sample",
+  "LUFS podcast",
+  "ACX",
+  "dialog",
+  "film sample"
+ ]
+}

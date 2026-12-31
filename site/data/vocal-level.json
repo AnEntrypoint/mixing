@@ -1,0 +1,403 @@
+{
+ "slug": "vocal-level",
+ "title": "How loud the voice should be",
+ "section": "voice",
+ "summary": "Finding the level of a lead voice against everything else, keeping it there word by word, and shifting it a little between sections. The most noticed fader in any song.",
+ "choose": "For every song with a sung or rapped lead, once the voice is cleaned, tuned and compressed (vocal-chain). If single words sink while others jump out, the fader is not the fault: ride or compress first (level-rides, vocal-compression). If no fader position works, the voice is masked or too dull: see buried-vocal. Speech over a bed of music follows other numbers, see spoken-word. A chopped or processed voice used as a sound is not a lead: treat it like a synth.",
+ "why": "Listeners follow words before anything else, so an error of 1 dB on the voice is heard where 3 dB on a pad is not. The voice must be loud enough that every word is understood at low volume, and no louder, because each dB more makes the band behind it smaller. The mixer knows the text by heart and therefore sets the voice too low; the singer in the room often asks for the opposite.",
+ "steps": [
+  "Finish the voice first: words within about 6 dB of each other, the dull and the sharp taken care of. A fader can only place a voice that already stays in one place.",
+  "Loop the fullest chorus. Set the monitor to the level of quiet speech, 60 to 65 dB SPL, and mono if you can. At low level the lows and highs fall away and the voice stands bare against snare and chords.",
+  "Pull the voice down until you lose words. Raise it until you follow each word without effort. Note this fader value as the lower mark.",
+  "Raise it further until the band seems to shrink and the singer stands in front of a recording. That is the upper mark. The two mostly lie 3 to 4 dB apart. Set the fader between them, nearer the upper one for pop, rap and folk, nearer the lower one for rock, metal and club music.",
+  "Now measure. Solo the lead with its effects and read the loudness over the chorus (LUFS, the standard loudness figure), then read the whole mix over the same bars. The voice should lie 1 to 4 LU under the mix (1 LU is a step of 1 dB). At 3 LU it is exactly as loud as all the rest together.",
+  "Leave the voice alone and move the rest. If the voice needs more than 1 dB beyond the upper mark, take chords and guitars down by 1 to 2 dB or make room at 2 to 4 kHz (making-room-with-eq). Listen for the voice coming forward although its fader stayed.",
+  "Go through the song with the fader in hand. Ride single words by 0.5 to 3 dB: starts of lines that hide behind a drum, falling ends, one word that jumps. Listen to the meaning, not to the meter. This comes behind the compressor, or it would undo the ride.",
+  "Set the sections against each other. The voice in the chorus 0.5 to 1.5 dB higher than in the verse if the band grows a lot there, in a bare verse 1 to 2 dB lower than you first think.",
+  "Render three versions: as it is, voice up 0.5 dB, voice up 1 dB. Listen the next day on a phone, in a car and at a whisper, best with someone who does not know the words. Keep the lowest version in which that person can repeat the text."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "The voice against the band in award-nominated songs",
+   "basis": "published",
+   "text": "Mean level of the lead voice against everything else, in songs of 1990 to 2020. Measured as an A-weighted average after software had separated the voice, so it is not a LUFS figure. Read it as a direction: in country the voice rules, in metal it stands inside the guitars.",
+   "unit": "dB against all other parts together, 0 = equally loud",
+   "rows": [
+    {
+     "name": "Country",
+     "db": 3.9,
+     "note": "about -1.5 dB against the whole mix, voice included"
+    },
+    {
+     "name": "Rap",
+     "db": 3.2,
+     "note": "about -1.7"
+    },
+    {
+     "name": "Pop",
+     "db": 2.7,
+     "note": "about -1.9; solo artists 3.5 dB higher than bands"
+    },
+    {
+     "name": "Rock",
+     "db": 0.2,
+     "note": "about -2.9; solo artists 2.5 dB higher than bands"
+    },
+    {
+     "name": "Metal",
+     "db": -3.1,
+     "note": "about -4.8, the guitars alone stand at +2.4"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "One line before and after riding",
+   "basis": "estimate",
+   "text": "Loudness of each word of a sung line against the wanted level. After compression the words still differ by 7 dB. Rides of 1 to 3 dB bring all important words within 2 dB, the small word in the middle stays low on purpose.",
+   "x": "seconds",
+   "y": "dB against the wanted level",
+   "low": -7,
+   "high": 4,
+   "lines": [
+    {
+     "name": "After the compressor",
+     "points": [
+      [
+       0,
+       -4
+      ],
+      [
+       0.5,
+       -4
+      ],
+      [
+       0.51,
+       -1
+      ],
+      [
+       1.1,
+       -1
+      ],
+      [
+       1.11,
+       -5
+      ],
+      [
+       1.3,
+       -5
+      ],
+      [
+       1.31,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2.01,
+       -1
+      ],
+      [
+       2.6,
+       -3
+      ],
+      [
+       3.2,
+       -5
+      ]
+     ],
+     "text": "first word hidden, one word jumps, the end falls"
+    },
+    {
+     "name": "After the ride",
+     "points": [
+      [
+       0,
+       -1
+      ],
+      [
+       0.5,
+       -1
+      ],
+      [
+       0.51,
+       -0.5
+      ],
+      [
+       1.1,
+       -0.5
+      ],
+      [
+       1.11,
+       -4
+      ],
+      [
+       1.3,
+       -4
+      ],
+      [
+       1.31,
+       0.5
+      ],
+      [
+       2,
+       0.5
+      ],
+      [
+       2.01,
+       0
+      ],
+      [
+       2.6,
+       -0.5
+      ],
+      [
+       3.2,
+       -2
+      ]
+     ],
+     "text": "+3 dB, +0.5, +1, -1.5, then +1 to +3"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where to start, by kind of music",
+   "basis": "estimate",
+   "text": "Voice against the whole mix, voice included, over the fullest section. The order follows the study above, the figures for a loudness meter are ours. How such a figure converts to voice against band is shown on lead-and-backing.",
+   "head": [
+    "Music",
+    "Lead voice",
+    "What decides"
+   ],
+   "rows": [
+    [
+     "Singer with guitar or piano, country, ballad",
+     "-2 to -1 LU",
+     "breath and detail may be heard"
+    ],
+    [
+     "Pop, rap",
+     "-3 to -1.5 LU",
+     "each word at phone level"
+    ],
+    [
+     "Jazz with a singer",
+     "-3 to -1.5 LU",
+     "instruments answer in the gaps"
+    ],
+    [
+     "Rock, indie bands",
+     "-4 to -2.5 LU",
+     "guitars must stay large"
+    ],
+    [
+     "House, trance and other club music with a sung lead",
+     "-5 to -3 LU in the drop, -2 in the break",
+     "kick and bass keep the front"
+    ],
+    [
+     "Metal, dense rock",
+     "-6 to -4 LU",
+     "screams cut by tone, not by level"
+    ],
+    [
+     "Spoken samples in trance or techno",
+     "-6 to -3 LU for the seconds they last",
+     "carried by a gap in the music"
+    ],
+    [
+     "Dream pop, voice as texture",
+     "-8 to -5 LU",
+     "words may get lost"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-4 to -1 LU",
+   "range": "-7 to -1 LU",
+   "below": "words get lost, the song becomes an instrumental",
+   "above": "the band sounds small, like singing over a recording",
+   "moves": "by style, see the table",
+   "basis": "published"
+  },
+  {
+   "name": "Lead voice against all other parts, A-weighted",
+   "sweet": "0 to 3 dB higher",
+   "range": "-5 to +5 dB",
+   "below": "part of the band",
+   "above": "as on records of 1946",
+   "moves": "bands lower, solo artists higher",
+   "basis": "published"
+  },
+  {
+   "name": "Distance between \"words lost\" and \"band shrinks\"",
+   "sweet": "3 to 4 dB",
+   "range": "2 to 8 dB",
+   "below": "the mix is too full at 2 to 4 kHz, no place fits",
+   "above": "sparse music, anything goes",
+   "moves": "wide in sparse music, narrow in dense",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spread of important words after riding",
+   "sweet": "within 2 dB",
+   "range": "1 to 5 dB",
+   "below": "ironed flat, no expression",
+   "above": "words sink at low volume",
+   "moves": "jazz, folk and theatre wider, rap and pop narrower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Single ride",
+   "sweet": "0.5 to 3 dB",
+   "range": "0.3 to 6 dB",
+   "below": "not heard",
+   "above": "sounds like a hand on a fader",
+   "moves": "more for a word sung off the microphone",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voice in the chorus against the verse",
+   "sweet": "+0.5 to +1.5 dB",
+   "range": "-1 to +3 dB",
+   "below": "the voice drowns when the band opens",
+   "above": "chorus sounds like karaoke",
+   "moves": "less when doubles and backing voices come in",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drop of loud backing parts while the voice sounds",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "no gain",
+   "above": "the band pumps",
+   "moves": "release 200 to 400 ms so that nobody notices, near 1 s for an open radio effect",
+   "basis": "several"
+  },
+  {
+   "name": "Steps for the alternative versions",
+   "sweet": "0.5 dB",
+   "range": "0.3 to 1 dB",
+   "below": "cannot be told apart",
+   "above": "one of them is plainly wrong",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At a whisper you still follow the text, and you also hear snare and bass line.",
+  "Someone who does not know the song can repeat a line after one hearing.",
+  "Mute the voice: the band sounds complete but waits for something. Mute the band: no word jumps by more than about 3 dB.",
+  "The loudness meter shows the solo voice 1 to 4 LU under the full mix in the chorus, 5 to 6 at most in metal and club music.",
+  "In mono on one small speaker the balance stays. If the voice jumps forward there, wide guitars or pads lose level in mono: repair those, not the voice (mono-compatibility)."
+ ],
+ "faults": [
+  {
+   "hear": "the words are clear in the verse and gone in the chorus",
+   "cause": "the band grows by 4 to 6 dB, the voice does not",
+   "fix": "+1 dB on the voice, -1 to -2 dB on guitars and pads in the chorus, or a moving dip at 2 to 4 kHz in them"
+  },
+  {
+   "hear": "the voice is loud and still not in front",
+   "cause": "too dull, too wet or late in its attack",
+   "fix": "lift 3 to 5 kHz by 1 to 2 dB, take the reverb down 3 dB, slower compressor attack (vocal-eq, vocal-space)"
+  },
+  {
+   "hear": "it sounds like karaoke",
+   "cause": "voice too loud, too dry, or with another tone than the band",
+   "fix": "down in steps of 0.5 dB, add a short common room, let the band share the bus compressor"
+  },
+  {
+   "hear": "one word shouts in every line",
+   "cause": "level or a single ringing note",
+   "fix": "if it is loud in all ranges ride it down, if only one tone rings use a moving cut (dynamic-eq)"
+  },
+  {
+   "hear": "you set it lower each day",
+   "cause": "you know the text by now",
+   "fix": "go by the meter value of a song you trust, or ask fresh ears"
+  },
+  {
+   "hear": "right on speakers, too loud on headphones",
+   "cause": "headphones put the middle inside the head and take the room away",
+   "fix": "decide on speakers, allow 0.5 dB of difference"
+  },
+  {
+   "hear": "after the limiter the voice is louder than before",
+   "cause": "the limiter turns drums down and leaves the voice",
+   "fix": "check the balance through the loudness you expect at the end, then lower the voice by 0.5 to 1 dB (loudness-while-mixing)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Voice first",
+   "change": "Set the voice to a fixed level alone, then build the song around it, drums and bass first. The band can never grow over it. Wins in pop, folk and rap."
+  },
+  {
+   "name": "Band first",
+   "change": "Balance the instrumental, then raise the voice into it. Wins in rock, metal and dance music, where the groove must not shrink."
+  },
+  {
+   "name": "Loudness from a second path",
+   "change": "Leave the lead at a moderate level and bring up a heavily compressed copy, about 20 dB of reduction, 15 to 20 dB below it. The soft syllables come up, the loud ones do not. Usual in dense pop (parallel-compression)."
+  },
+  {
+   "name": "Backing gives way",
+   "change": "A compressor on chords and guitars that listens to the voice, 1 to 2 dB, attack 15 to 20 ms. Better still only at 1 to 4 kHz. See ducking."
+  },
+  {
+   "name": "Automatic rider",
+   "change": "A tool that moves the fader toward a target level, within 2 to 3 dB up and down. Good for the first pass on long songs. Draw the important words by hand afterwards."
+  }
+ ],
+ "notes": [
+  "The voice in hits stood about 5 dB above the band in 1946 and sank to about 1 dB by 1975. Since then it has hardly moved. The measuring error is 0.7 dB without and 1.6 dB with backing voices.",
+  "Eight trained engineers who mixed eight songs put the lead voice at -2.7 LU against the whole mix on average, with a spread of 1.6. That is a good figure when you have no other.",
+  "The study of hits held no electronic dance styles, so for them only the direction is known.",
+  "Speech sounds louder than music at the same reading. In a podcast that is why speech is set about 2 LU lower than a song (spoken-word).",
+  "A change of about 1 dB in one backing part can decide whether the voice sits. Try that before the third plug-in on the voice.",
+  "Put doubles and backing voices in place before the final level: they add 1 to 3 dB to the feeling of loudness of the lead (vocal-doubles, backing-vocals).",
+  "Mastering for loudness brings the voice up by about 0.5 dB or more against the drums. Hand over the version you like and one with the voice 0.5 dB lower if in doubt.",
+  "For a program: take the lead with its effects, measure short-term loudness (3 s) of lead and mix wherever the lead sounds, and flag places outside -5 to -1 LU. Ignore gaps, or the average misleads."
+ ],
+ "refs": [
+  {
+   "name": "Lead-vocal level in recordings of popular music 1946 to 2020, Gerdes and Siedenburg, JASA Express Letters, April 2023",
+   "url": "https://www.geidai.ac.jp/~marui/course_enshu_2024/gerdes_siedenburg_202304.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "An analysis and evaluation of audio features for multitrack music mixtures, De Man, Leonard, King, Reiss, ISMIR 2014",
+   "url": "https://archives.ismir.net/ismir2014/paper/000293.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "lead-and-backing",
+  "level-rides",
+  "buried-vocal",
+  "vocal-compression",
+  "making-room-with-eq",
+  "ducking",
+  "levels-across-sections",
+  "small-speaker-check"
+ ],
+ "terms": [
+  "vocal balance",
+  "vocal up",
+  "vocal down",
+  "vocal ride",
+  "voice too loud",
+  "voice too quiet",
+  "karaoke effect",
+  "lead vocal level",
+  "LU against the mix"
+ ]
+}

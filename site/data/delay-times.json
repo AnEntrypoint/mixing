@@ -1,0 +1,560 @@
+{
+ "slug": "delay-times",
+ "title": "Delay times",
+ "section": "space",
+ "summary": "Which echo time to choose for which part, in milliseconds or note values, how many repeats to let through, and how to set left and right against each other.",
+ "choose": "Use this page when an echo should be heard as rhythm, thickness or a second voice. How loud, how dark and how far back it sits is a separate decision (delay-as-space). Don't reach for a delay when the part already fills every sixteenth and the mix is full: the repeats only cover it, and a short reverb or nothing at all does better.",
+ "why": "The ear sorts a copy by how late it comes. Under 1 ms it moves the sound sideways. Up to about 30 ms it melts into the sound and colours it. From about 60 ms on most sounds it stands alone as an echo, and once echoes come regularly the ear counts them as rhythm. A repeat that falls on the grid of the song (its sixteenth notes) supports the groove, one that misses it by 20 to 40 ms sounds like bad playing. Where the repeat meets a gap it is heard at a low level, where it meets another note it has to share the place.",
+ "steps": [
+  "Set the session to the true tempo. One beat (a quarter note) lasts 60000 divided by the beats per minute: 500 ms at 120. Halve it for an eighth, halve again for a sixteenth. Times 1.5 makes it dotted, times 0.667 makes it a triplet.",
+  "Put the delay on a send (a second path that feeds a channel of its own), 100 % wet, both sides linked, feedback (the share of the output that goes round again) at zero. You now hear exactly one repeat.",
+  "Look at the part. Running eighths: try a dotted eighth, the first repeat lands between the notes. Long gaps: try a quarter or a dotted quarter. A voice: an eighth or an eighth triplet. No idea: an eighth, or a quarter when the song is slower than about 80 beats a minute.",
+  "Turn the return up until the repeat is as loud as the part and let the drums play. Listen only to whether the echo sits in the groove or trips over it. Try the two neighbouring note values before you decide.",
+  "Raise the feedback and count repeats, not percent. Two or three audible repeats suit most parts. Stop as soon as the last repeat of one phrase reaches the first word or note of the next.",
+  "Check the harmony. Each repeat sounds together with the note that is playing then. Where the chord changes, listen for sour notes and shorten the feedback or automate the send down before the change.",
+  "Set left against right: linked for a clear pulse, ping-pong (repeats alternate between the sides) for width with a free middle, or two different note values for a woven pattern.",
+  "Bring the return down until you miss it when it is muted, no louder. Then listen once in mono: a ping-pong has twice as many repeats there."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Times by tempo, in ms",
+   "basis": "worked",
+   "text": "Quarter = 60000 / tempo, everything else follows. Drum and bass at 174 can also be counted at 87: then all values double and the echo sits calmly behind the drums.",
+   "head": [
+    "Tempo",
+    "Sixteenth",
+    "Eighth triplet",
+    "Eighth",
+    "Dotted eighth",
+    "Quarter",
+    "Dotted quarter"
+   ],
+   "rows": [
+    [
+     "70",
+     "214",
+     "286",
+     "429",
+     "643",
+     "857",
+     "1286"
+    ],
+    [
+     "90",
+     "167",
+     "222",
+     "333",
+     "500",
+     "667",
+     "1000"
+    ],
+    [
+     "100",
+     "150",
+     "200",
+     "300",
+     "450",
+     "600",
+     "900"
+    ],
+    [
+     "120",
+     "125",
+     "167",
+     "250",
+     "375",
+     "500",
+     "750"
+    ],
+    [
+     "128",
+     "117",
+     "156",
+     "234",
+     "352",
+     "469",
+     "703"
+    ],
+    [
+     "138",
+     "109",
+     "145",
+     "217",
+     "326",
+     "435",
+     "652"
+    ],
+    [
+     "145",
+     "103",
+     "138",
+     "207",
+     "310",
+     "414",
+     "621"
+    ],
+    [
+     "174",
+     "86",
+     "115",
+     "172",
+     "259",
+     "345",
+     "517"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where the repeats land",
+   "basis": "worked",
+   "text": "A note on step 1 of a bar of 16 sixteenths, first four repeats. Compare with the steps the part itself plays.",
+   "head": [
+    "Delay",
+    "Repeats on steps",
+    "Effect on running eighths (steps 1, 3, 5 ...)",
+    "Effect on running sixteenths"
+   ],
+   "rows": [
+    [
+     "Sixteenth",
+     "2, 3, 4, 5",
+     "fills every gap, rolls",
+     "doubles the next note, blurs"
+    ],
+    [
+     "Eighth",
+     "3, 5, 7, 9",
+     "always on a note, thickens",
+     "on every second note"
+    ],
+    [
+     "Dotted eighth",
+     "4, 7, 10, 13",
+     "first and third repeat in a gap, second on a note",
+     "always on a note, but the note three steps later: harmony changes"
+    ],
+    [
+     "Quarter",
+     "5, 9, 13, 1",
+     "on a note, calm",
+     "on the note a beat later, calm"
+    ],
+    [
+     "Dotted quarter",
+     "7, 13, 3, 9",
+     "on notes, crosses the beat",
+     "on notes, crosses the beat"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How fast the repeats fade",
+   "basis": "worked",
+   "text": "Drop per repeat = 20 log of the feedback. The first repeat stands at 0. At 30 % three repeats bring it down by 30 dB, at 50 % five, at 70 % ten. A filter in the loop makes it faster.",
+   "x": "repeats after the first",
+   "y": "dB",
+   "low": -42,
+   "high": 2,
+   "lines": [
+    {
+     "name": "30 % feedback",
+     "points": [
+      [
+       0,
+       -0.0
+      ],
+      [
+       1,
+       -10.5
+      ],
+      [
+       2,
+       -20.9
+      ],
+      [
+       3,
+       -31.4
+      ],
+      [
+       4,
+       -41.8
+      ]
+     ],
+     "text": "10.5 dB a repeat"
+    },
+    {
+     "name": "50 %",
+     "points": [
+      [
+       0,
+       -0.0
+      ],
+      [
+       1,
+       -6.0
+      ],
+      [
+       2,
+       -12.0
+      ],
+      [
+       3,
+       -18.1
+      ],
+      [
+       4,
+       -24.1
+      ],
+      [
+       5,
+       -30.1
+      ],
+      [
+       6,
+       -36.1
+      ]
+     ],
+     "text": "6 dB a repeat"
+    },
+    {
+     "name": "70 %",
+     "points": [
+      [
+       0,
+       -0.0
+      ],
+      [
+       1,
+       -3.1
+      ],
+      [
+       2,
+       -6.2
+      ],
+      [
+       3,
+       -9.3
+      ],
+      [
+       4,
+       -12.4
+      ],
+      [
+       5,
+       -15.5
+      ],
+      [
+       6,
+       -18.6
+      ],
+      [
+       7,
+       -21.7
+      ],
+      [
+       8,
+       -24.8
+      ]
+     ],
+     "text": "3.1 dB a repeat"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "First choice by part",
+   "basis": "estimate",
+   "text": "Starting points for all kinds of music. Dotted eighth on lines, dotted quarter on sparse leads and short times on voices are taught, the rest is our judgement.",
+   "head": [
+    "Part",
+    "Time",
+    "Audible repeats"
+   ],
+   "rows": [
+    [
+     "Running synth line or arpeggio",
+     "dotted eighth",
+     "1 to 3"
+    ],
+    [
+     "Sparse lead, solo guitar",
+     "quarter or dotted quarter",
+     "3 to 5"
+    ],
+    [
+     "Sung lead in a verse",
+     "one slap at 80 to 140 ms, or an eighth",
+     "1 to 2"
+    ],
+    [
+     "Sung lead, end of a phrase",
+     "quarter",
+     "3 to 4"
+    ],
+    [
+     "Rap",
+     "eighth or sixteenth, filtered",
+     "1 to 2"
+    ],
+    [
+     "Rhythm guitar, one take",
+     "60 to 100 ms on the other side",
+     "1"
+    ],
+    [
+     "Chord stabs in dub styles",
+     "dotted eighth or quarter triplet",
+     "4 to 8"
+    ],
+    [
+     "Snare or clap accent",
+     "eighth or dotted eighth",
+     "2 to 4"
+    ],
+    [
+     "Kick, bass",
+     "none",
+     "0"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Time when undecided",
+   "sweet": "an eighth, synced",
+   "range": "sixteenth to quarter",
+   "below": "blurs into the sound, reads as roughness",
+   "above": "drags, arrives when the phrase is over",
+   "moves": "a quarter when the song is under about 80 beats a minute",
+   "basis": "published"
+  },
+  {
+   "name": "Time on a running line",
+   "sweet": "dotted eighth",
+   "range": "eighth triplet to quarter",
+   "below": "roll, hard to follow",
+   "above": "the echo belongs to a phrase that has gone",
+   "moves": "straight eighths when the groove feels crooked",
+   "basis": "several"
+  },
+  {
+   "name": "Time on a sparse lead",
+   "sweet": "dotted quarter on both sides",
+   "range": "eighth to half note",
+   "below": "busy, takes the calm away",
+   "above": "the gap stays empty, then a stray note",
+   "moves": "fewer notes allow longer times",
+   "basis": "once"
+  },
+  {
+   "name": "Time on a voice, constant",
+   "sweet": "eighth or eighth triplet, sixteenth for rap",
+   "range": "70 ms to a quarter",
+   "below": "doubling instead of echo",
+   "above": "words cover words",
+   "moves": "longer only at phrase ends (throws-and-tails)",
+   "basis": "several"
+  },
+  {
+   "name": "Slapback (one short echo, not synced)",
+   "sweet": "80 to 140 ms, 1 repeat, mono",
+   "range": "60 to 180 ms",
+   "below": "fuses, sounds like a double or a comb",
+   "above": "trips over the rhythm",
+   "moves": "shorter for picked and struck sounds",
+   "basis": "several"
+  },
+  {
+   "name": "Feedback in normal use",
+   "sweet": "30 to 40 %",
+   "range": "0 to 70 %",
+   "below": "one repeat, no line",
+   "above": "repeats of three phrases at once",
+   "moves": "percent scales differ: count repeats",
+   "basis": "several"
+  },
+  {
+   "name": "Feedback for long dub tails",
+   "sweet": "80 to 90 %",
+   "range": "60 to 95 %",
+   "below": "ends too soon for a build",
+   "above": "grows by itself, needs a limiter",
+   "moves": "saturation or a resonant filter in the loop makes it run away earlier",
+   "basis": "once"
+  },
+  {
+   "name": "Second side against the first, single echoes",
+   "sweet": "66 and 100 % of a dotted eighth",
+   "range": "equal to 50 and 100 %",
+   "below": "no width",
+   "above": "two rhythms that fight",
+   "moves": "with few notes the sides may differ more",
+   "basis": "once"
+  },
+  {
+   "name": "Echo of one take on the opposite side",
+   "sweet": "60 to 100 ms",
+   "range": "40 to 130 ms",
+   "below": "fuses with the direct sound and combs in mono",
+   "above": "a plain echo",
+   "moves": "picked sounds separate earlier than strummed ones",
+   "basis": "once"
+  },
+  {
+   "name": "Deliberate offset from the grid",
+   "sweet": "0 ms",
+   "range": "-10 to +25 ms",
+   "below": "the echo rushes",
+   "above": "flam (two hits close together)",
+   "moves": "later feels relaxed, on the same principle as laid-back playing",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the drums and the delayed part alone, your foot keeps the same pulse whether the delay is on or muted.",
+  "Mute the return: the part gets smaller or stiffer. Unmute it: nobody could say at once that an echo came in.",
+  "The last audible repeat of a phrase is at least 20 dB under the part when the next phrase starts.",
+  "In mono the rhythm is still readable.",
+  "Loop the bar where the chord changes: no sour overlap."
+ ],
+ "faults": [
+  {
+   "hear": "the groove stumbles as soon as the delay is on",
+   "cause": "time not in tempo, or the track has swing and the delay has none",
+   "fix": "check the tempo first, then set the time in ms to the swung step (see the notes below)"
+  },
+  {
+   "hear": "it is suddenly twice as fast as the note value says",
+   "cause": "some ping-pong delays count left and right as one repeat, others as two",
+   "fix": "set it by ear, halve or double the value"
+  },
+  {
+   "hear": "a second echo, a few ms late, with the first",
+   "cause": "delay compensation does not cover this return, for example because it is sent on into an audio track or the track is monitored at low latency",
+   "fix": "see latency-and-alignment, or print the return"
+  },
+  {
+   "hear": "words can't be understood",
+   "cause": "repeats too long or too many",
+   "fix": "an eighth instead of a quarter, one repeat, duck it (reverb-eq-and-ducking)"
+  },
+  {
+   "hear": "a sour or crowded harmony",
+   "cause": "repeats reach into the next chord",
+   "fix": "less feedback, a shorter value, or send only the notes that fit both chords"
+  },
+  {
+   "hear": "metallic ring in place of an echo",
+   "cause": "time under about 20 ms with feedback: it has become a tone",
+   "fix": "longer time, or feedback to zero"
+  },
+  {
+   "hear": "clicks or zips when the time is automated",
+   "cause": "the delay jumps in its memory",
+   "fix": "choose a mode that fades between times, or change the time only in a gap"
+  },
+  {
+   "hear": "the low end rolls and swells",
+   "cause": "bass notes repeat too",
+   "fix": "low cut before the delay at 200 to 300 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Ping-pong",
+   "change": "Both sides at the same note value, dry sound in the middle. Best for leads and lines that need width with a steady centre. The second side comes after its own time plus the first: 150 ms and 200 ms are heard at 150 and 350 ms. For even eighths set both to an eighth."
+  },
+  {
+   "name": "Different whole steps per side",
+   "change": "For example 2, 3 and 4 sixteenths on left, centre and right, each with its own level and filter. The echoes weave and rarely meet. For sparse parts; on a running line it becomes a tangle."
+  },
+  {
+   "name": "Uneven voice delay",
+   "change": "One side a single repeat at about 100 ms, the other several hundred ms near the tempo with three or four repeats. Wide, and the middle stays clear."
+  },
+  {
+   "name": "Three-head tape echo",
+   "change": "Three taps at 36, 69 and 100 % of the longest time, as on a well-known tape machine. With the longest on a dotted eighth the other two swing around the grid. That is its groove."
+  },
+  {
+   "name": "Several taps written by hand",
+   "change": "Feedback at zero, taps at 3, 5, 7 and 10 sixteenths, each with its own level, side and filter. Syncopated, closer to an added rhythm than to an echo. A second delay of one beat after it loops the group."
+  },
+  {
+   "name": "Echo by cutting",
+   "change": "Render the part, cut a slice three sixteenths long and place it again where you want it, a little quieter and darker. You choose which notes come back and nothing piles up over the next section."
+  },
+  {
+   "name": "Two copies by hand",
+   "change": "Duplicate the track twice, move one copy a quarter and the other a different value, pan them apart. Each echo gets its own EQ and rides."
+  },
+  {
+   "name": "A time for each frequency range",
+   "change": "Lows with a slow simple echo or none, highs with the short dotted one. Keeps the low end clean and the top lively."
+  }
+ ],
+ "notes": [
+  "A common belief says that a dotted eighth falls between running sixteenths. It does not: three sixteenths later there is another sixteenth. It falls between running eighths. On sixteenths it adds a second pitch to each note, which is why it sounds like harmony there.",
+  "A note value tells nothing about swing. At 125 beats a minute an eighth is 240 ms. With swing at 62 % the second sixteenth comes 149 ms after the first instead of 120. A dotted eighth from the downbeat should then be 389 ms, not 360.",
+  "In a listening test with six songs, delays locked to the tempo were clearly liked better than free ones. The eighth won for five songs (167 to 357 ms), the quarter for the slowest at 67 beats a minute. Free times are for slaps, doubling and rooms, which are too short to have a beat.",
+  "Where an echo starts depends on the sound. In studies one click became two at about 5 ms, piano tones at 7 to 26 ms, speech at up to about 40 ms. So the same 25 ms thickens a voice and splits a hi-hat. More in haas-and-micro-delay.",
+  "Tape echo time = distance between the heads divided by the tape speed. Two inches give 267 ms at 7.5 inches a second, 133 ms at 15, 67 ms at 30. That is where the classic slap times come from.",
+  "Time against decay: an eighth at 145 beats a minute with 50 % feedback has died after about 1 s, with 80 % after 3.3 s.",
+  "Moving the delay time while sound is in it does one of two things. Re-pitching delays bend the repeats up and down like tape, good for psychedelic movement and dub. Fading delays cross to the new time without a bend, good when the change should pass unnoticed.",
+  "Below about 20 ms with feedback the time is a pitch: 1000 divided by the frequency in Hz. 9.1 ms rings at 110 Hz. That belongs to the sound design guide, but it explains why very short delays sound metallic.",
+  "Several layers sharing one delay sound like one instrument. To spread them, give each its own time, for example 2, 3 and 6 sixteenths, only one or two of them as ping-pong.",
+  "A few loud repeats (return high, feedback low) sound dense and clear up quickly. Many faint ones (return low, feedback high) make a cloud. Same loudness, very different room for the next part.",
+  "Half-time and double-time styles: people feel drum and bass and dubstep at either speed. An echo counted from the slow pulse calms, one counted from the fast pulse adds rush."
+ ],
+ "refs": [
+  {
+   "name": "User Preference on Artificial Reverberation and Delay Time Parameters, Pestana, Reiss, Barbosa, 2017",
+   "url": "https://core.ac.uk/download/77614849.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The Precedence Effect in Sound Localization, Brown, Stecker, Tollin, JARO 16, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310855",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Roland RE-201 Space Echo Manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/33538271334164-Roland-RE-201-Space-Echo-Manual",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "A Crowdsourced Experiment for Tempo Estimation of Electronic Dance Music, Schreiber, Mueller, ISMIR 2018",
+   "url": "https://ismir2018.ismir.net/doc/pdfs/220_Paper.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "delay-as-space",
+  "throws-and-tails",
+  "haas-and-micro-delay",
+  "reverb-eq-and-ducking",
+  "pre-delay-and-decay",
+  "vocal-space",
+  "plucks-and-arps",
+  "latency-and-alignment"
+ ],
+ "terms": [
+  "echo",
+  "ping-pong delay",
+  "dotted eighth",
+  "slapback",
+  "slap delay",
+  "tempo-synced delay",
+  "feedback",
+  "note value",
+  "multi-tap",
+  "tape echo",
+  "delay calculator",
+  "ms per beat",
+  "triplet delay"
+ ]
+}

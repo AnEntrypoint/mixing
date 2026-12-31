@@ -1,0 +1,393 @@
+{
+ "slug": "narrow-mix",
+ "title": "Narrow mix",
+ "section": "faults",
+ "summary": "The mix sits in a small spot between the speakers. Too many parts are panned to the middle, wide sounds are only two equal copies, or everything is a little wide so that nothing is.",
+ "choose": "Come here when a finished track beside yours seems to open the walls. If the sides are full and it is still small, the missing thing is contrast or depth: flat-mix. For mono club systems, phones and voice-led hip-hop a narrow mix can be right: check your style before you widen.",
+ "why": "Width is difference between left and right. A sound that is equal on both sides stands in the middle, however many effects it has. So width comes from different takes, different notes or different tone on each side, and from parts that stand in single places. It is judged against the narrow things: a dry mono bass and voice make the guitars seem wide.",
+ "steps": [
+  "Check your seat first. The two speakers and your head form a triangle with equal sides, both tweeters aimed at you. Speakers one metre apart at two metres distance make every mix narrow. Play a finished track: if it is wide here, go on.",
+  "Measure. Read the loudness of the sides alone (left minus right) and of the middle alone (left plus right) over the whole song with one tool. Hits lie about 8.5 LU apart, most between 6 and 11. More than 11 LU under the middle is narrow. No such tool: press mono. If only the reverb changes, the mix is nearly mono.",
+  "Write down where each part stands. Count what is in the middle besides kick, bass, snare and lead. Everything else there is your reserve.",
+  "Put single parts in single places, 30 to 70 % out, each with a partner of like weight and range on the other side: guitar against keys, shaker against hat. This costs nothing in mono but a little level and needs no effect.",
+  "Look at the parts that should be wide. Solo each and flip to mono. No change means both sides are equal: a panned pair of copies, or a stereo channel with a mono sound. Record or play a second take, use another voicing or another patch on one side, or put a short echo or a stereo room at the sides only.",
+  "Widen two or three parts, not ten: pads, backing voices, a second lead, returns. Begin above 120 to 150 Hz, raise until the part opens, then a quarter back, and lower its fader by 0.5 to 1 dB, since wide is also louder.",
+  "Look at the shared reverbs. Mono in and out, or both sides equal, makes a tunnel. Use a stereo return, wide open.",
+  "Give it time. Verse narrow, chorus wide. Even 20 % less width in the verse makes the chorus open.",
+  "Mono for a full pass. Lead, kick, bass and snare lose nothing, wide helpers at most 3 dB. If more goes, step 6 went too far."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "Seat, numbers, then the list of places. Wideners come last.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Finished track at your seat",
+     "it is narrow too",
+     "speakers too close or turned",
+     "equal triangle, about 60 degrees"
+    ],
+    [
+     "Sides against middle, whole song",
+     "more than 11 LU apart",
+     "few differences between left and right",
+     "next rows"
+    ],
+    [
+     "Mono switch",
+     "nothing changes",
+     "all in the middle",
+     "pan side parts 30 to 70 %"
+    ],
+    [
+     "Solo a wide part, mono",
+     "nothing changes",
+     "two equal copies",
+     "second take, other voicing, or side-only effect"
+    ],
+    [
+     "The same",
+     "it gets hollow",
+     "width by delay or inversion",
+     "other method (stereo-width)"
+    ],
+    [
+     "Returns alone",
+     "a line in the middle",
+     "mono reverb",
+     "stereo return, wide"
+    ],
+    [
+     "Count the wide parts",
+     "more than three",
+     "no contrast",
+     "bring half of them in"
+    ],
+    [
+     "Spread by frequency",
+     "only the top is wide",
+     "widening starts too high, or only hats are wide",
+     "guitars, keys and pads from 150 Hz up"
+    ],
+    [
+     "Mix bus bypassed",
+     "it opens",
+     "a width tool, a mono maker set too high, or a compressor on the middle",
+     "reset, mono only below 120 to 150 Hz"
+    ]
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Before: all in the middle",
+   "basis": "estimate",
+   "text": "A band mix as it often arrives. The guitar was copied to both sides, so it stands in the middle too.",
+   "items": [
+    {
+     "name": "Kick, bass",
+     "pan": 0,
+     "width": 5,
+     "depth": 4,
+     "note": ""
+    },
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 10,
+     "depth": 14,
+     "note": ""
+    },
+    {
+     "name": "Guitar, two equal copies",
+     "pan": 0,
+     "width": 8,
+     "depth": 34,
+     "note": "left and right hold the same wave"
+    },
+    {
+     "name": "Keys",
+     "pan": 0,
+     "width": 25,
+     "depth": 44,
+     "note": "stereo patch, hardly different"
+    },
+    {
+     "name": "Hat",
+     "pan": 0,
+     "width": 5,
+     "depth": 24,
+     "note": ""
+    },
+    {
+     "name": "Backing voices",
+     "pan": 0,
+     "width": 10,
+     "depth": 55,
+     "note": ""
+    },
+    {
+     "name": "Room",
+     "pan": 0,
+     "width": 20,
+     "depth": 80,
+     "note": "mono reverb"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "After: single places and two wide parts",
+   "basis": "estimate",
+   "text": "Four parts keep the middle. One pair and the backing voices are wide, everything else has one place.",
+   "items": [
+    {
+     "name": "Kick, bass",
+     "pan": 0,
+     "width": 5,
+     "depth": 4,
+     "note": "mono below 120 Hz"
+    },
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 10,
+     "depth": 14,
+     "note": ""
+    },
+    {
+     "name": "Guitar, take 1",
+     "pan": -90,
+     "width": 5,
+     "depth": 25,
+     "note": ""
+    },
+    {
+     "name": "Guitar, take 2",
+     "pan": 90,
+     "width": 5,
+     "depth": 25,
+     "note": "a real second take"
+    },
+    {
+     "name": "Keys",
+     "pan": -45,
+     "width": 20,
+     "depth": 42,
+     "note": "partner of the shaker and second guitar"
+    },
+    {
+     "name": "Hat",
+     "pan": 15,
+     "width": 5,
+     "depth": 25,
+     "note": ""
+    },
+    {
+     "name": "Shaker",
+     "pan": 50,
+     "width": 5,
+     "depth": 36,
+     "note": ""
+    },
+    {
+     "name": "Backing voices",
+     "pan": 0,
+     "width": 80,
+     "depth": 55,
+     "note": "two or four takes"
+    },
+    {
+     "name": "Room",
+     "pan": 0,
+     "width": 100,
+     "depth": 80,
+     "note": "stereo return, low cut 200 Hz"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Sides under the middle, whole song",
+   "sweet": "-8.5 LU on average",
+   "range": "-11 to -6 LU",
+   "below": "narrower than most hits: here the fault begins",
+   "above": "weak in mono",
+   "moves": "pop wide, hip-hop and rap narrow",
+   "basis": "published"
+  },
+  {
+   "name": "Correlation of the whole mix",
+   "sweet": "+0.3 to +0.9",
+   "range": "0 to +1",
+   "below": "parts cancel in mono",
+   "above": "nearly mono",
+   "moves": "over +0.95 all through a full part is narrow",
+   "basis": "estimate"
+  },
+  {
+   "name": "Single supporting parts",
+   "sweet": "30 to 70 % out",
+   "range": "20 to 100 %",
+   "below": "still in the way of the lead",
+   "above": "tiring on headphones, missing in one earbud",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Two takes of one part",
+   "sweet": "90 to 100 % left and right",
+   "range": "60 to 100 %",
+   "below": "crowds the voice",
+   "above": "cannot go further",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Parts that are really wide at once",
+   "sweet": "2 to 3",
+   "range": "1 to 4",
+   "below": "small",
+   "above": "no contrast, soft middle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width begins at",
+   "sweet": "120 to 150 Hz",
+   "range": "100 to 600 Hz",
+   "below": "the lows wander",
+   "above": "only hiss is wide",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Raising the sides of a group",
+   "sweet": "0 to +2 dB",
+   "range": "-6 to +4 dB",
+   "below": "narrower",
+   "above": "hollow middle",
+   "moves": "last means, only works if there is a difference already",
+   "basis": "estimate"
+  },
+  {
+   "name": "Angle between the speakers at the seat",
+   "sweet": "60 degrees",
+   "range": "50 to 70 degrees",
+   "below": "every mix seems narrow",
+   "above": "a hole in the middle, you mix too narrow",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loss of a hard-panned part in mono against the middle",
+   "sweet": "3 dB at a -3 dB pan law",
+   "range": "3 to 4.5 dB with the usual laws",
+   "below": "cannot be lower than the law gives",
+   "above": "it sinks behind the voice",
+   "moves": "raise it by 1 dB if it matters",
+   "basis": "worked"
+  }
+ ],
+ "right": [
+  "With the eyes closed you can point at five places, not at one cloud.",
+  "Sides read 6 to 11 LU under the middle over the song.",
+  "Mono shrinks the mix but nothing is missing and nothing turns hollow.",
+  "Left and right are within 1 dB over the song.",
+  "The chorus opens when you compare its first bar with the bar before."
+ ],
+ "faults": [
+  {
+   "hear": "two copies panned apart and still in the middle",
+   "cause": "they are equal",
+   "fix": "change take, tone, pitch or time of one"
+  },
+  {
+   "hear": "wide on headphones, narrow on speakers",
+   "cause": "headphones leave out the crosstalk between the ears",
+   "fix": "decide on speakers, place parts firmly aside"
+  },
+  {
+   "hear": "wide, but the lead went soft",
+   "cause": "the widener sits on the sum or on the lead",
+   "fix": "take it off, dry middle for the lead"
+  },
+  {
+   "hear": "everything wide and it feels small",
+   "cause": "no narrow thing to compare",
+   "fix": "bass and lead dry and mono, half of the parts to single places"
+  },
+  {
+   "hear": "it leans to one side",
+   "cause": "single parts without a partner",
+   "fix": "weigh both sides by range, not by number"
+  },
+  {
+   "hear": "all in the middle though EQ and levels are right",
+   "cause": "the step of placing was left out",
+   "fix": "a small spread on each side lead and effect, 10 to 30 %, not mono to full width"
+  },
+  {
+   "hear": "wide gets lost in a club or on a phone",
+   "cause": "sides 6 dB or more too strong, dry middle missing",
+   "fix": "a dry copy in the middle, 6 to 10 dB under the wide sound"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Left, middle, right only",
+   "change": "Hard left, hard right and the middle, nothing between. Stays put when the listener moves, sounds large and open, common in rock. A part in one speaker needs a partner on the other side, or a little of it as delay or reverb over there."
+  },
+  {
+   "name": "Width by band",
+   "change": "Lows mono, middle a little, top wide. A width tool with bands, set for each lead and effect, moves small amounts. It also changes tone, so compare at equal level."
+  },
+  {
+   "name": "Split a sound",
+   "change": "Low part in the middle, high part of the same sound at the sides. For basses and big leads (doubles-and-layers)."
+  },
+  {
+   "name": "Wide space, narrow parts",
+   "change": "Keep all parts in single places and let two wide returns do the rest, about 14 LU under the mix. Safest in mono."
+  }
+ ],
+ "notes": [
+  "Places halfway out need about 6.5 dB of difference between the sides and wander when the listener moves. That is the reason for the left, middle, right school.",
+  "A limiter or bus compressor with unlinked sides can pull the picture about. Link them at 100 %.",
+  "Read middle and side with the same convention in both your mix and the reference: some tools add 6 dB to the middle when they sum."
+ ],
+ "refs": [
+  {
+   "name": "Mastering trends in 2024, study of 54 hit songs, July 2024",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "stereo-width",
+  "panning",
+  "doubles-and-layers",
+  "middle-and-sides",
+  "mono-compatibility",
+  "haas-and-micro-delay",
+  "speaker-placement",
+  "flat-mix"
+ ],
+ "terms": [
+  "narrow",
+  "mono sounding",
+  "no width",
+  "small stereo image",
+  "LCR",
+  "everything in the middle",
+  "not wide enough"
+ ]
+}

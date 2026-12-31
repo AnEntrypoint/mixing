@@ -1,0 +1,453 @@
+{
+ "slug": "parallel-compression",
+ "title": "Parallel compression",
+ "section": "dynamics",
+ "summary": "A heavily compressed copy is mixed under the untouched sound. Quiet detail and body come up, the attacks stay as they were.",
+ "choose": "For drums, percussion, voices and bass that need more body or presence without losing their attack, and for a whole group that feels thin in quiet moments. If single loud hits are the trouble, take a normal compressor or a clipper instead (compressor-controls, clipping): a parallel copy never lowers a peak. If the sound is already dense, the copy adds only noise and room.",
+ "why": "Above the threshold the copy is held down, so at loud moments the dry sound is much stronger and the sum hardly changes. At quiet moments both are close in level and add up, by as much as 6 dB when they are equal. The result is upward compression: the floor rises, the peaks stay. The ear reads that as fuller, not as squashed.",
+ "steps": [
+  "Finish the dry sound first: level, clean-up, any EQ. Make a bus (a channel that others feed) and send the sound to it at full level, after its own processing. A mix knob on the compressor does the same job.",
+  "On the copy set a compressor to ratio 8:1, attack 1 to 5 ms, release 50 to 100 ms, make-up gain off. Lower the threshold until the meter shows 12 to 20 dB of gain reduction on loud hits. Alone, the copy should sound flat and restless. That is right.",
+  "Turn the copy's fader fully down. Raise it while the whole mix plays until you just notice that the part has got bigger, then take it back 1 to 2 dB. On the meters it usually ends 12 to 15 dB under the dry drums in loud moments, 15 to 20 dB under a voice. If make-up has brought the copy back to the loudness of the dry sound, that is also the fader value. With make-up off the reduction itself makes the distance, and the fader ends near 0 dB.",
+  "Match the level: lower the group so that it is as loud as before, and switch the copy on and off. Keep it only if the part is better and not merely louder.",
+  "Shape the copy. A high-pass at 80 to 120 Hz keeps the kick's lows from pumping and from doubling. For drums a wide lift of 2 to 4 dB at 100 Hz and at 8 to 10 kHz gives weight and air. For a voice a dip at 300 Hz keeps it clear, and a firm de-esser is needed, firmer than you would dare on the lead itself.",
+  "Check the timing between copy and dry. Put both at the same level, invert the polarity of one with the compressor doing nothing: they must cancel to silence. If they don't, the copy is late (latency-and-alignment).",
+  "Automate the copy's fader if you like: 1 to 3 dB more in the fullest part, less where the arrangement is open."
+ ],
+ "charts": [
+  {
+   "kind": "level",
+   "name": "What the sum does",
+   "basis": "worked",
+   "text": "Compressor at -40 dB, 8:1, copy at the same level and 6 dB under it. Quiet input gains 6 dB or 3.5 dB, input at full level less than 1 dB.",
+   "lines": [
+    {
+     "name": "Copy as loud as the dry",
+     "kind": "parallel",
+     "threshold": -40,
+     "ratio": 8,
+     "knee": 6,
+     "blend": 0
+    },
+    {
+     "name": "Copy 6 dB under",
+     "kind": "parallel",
+     "threshold": -40,
+     "ratio": 8,
+     "knee": 6,
+     "blend": -6
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What the copy adds",
+   "basis": "worked",
+   "text": "Rise of the sum against the copy's own gain (fader plus make-up). Quiet parts under the threshold rise by up to 6 dB. A loud hit that the compressor holds down by 20 dB rises by 0.8 dB at most, one held down by only 6 dB rises by 3.5 dB: then it is mostly plain gain. That is why the copy needs deep reduction.",
+   "x": "gain of the copy, dB",
+   "y": "rise, dB",
+   "low": 0,
+   "high": 6.5,
+   "lines": [
+    {
+     "name": "Quiet parts",
+     "points": [
+      [
+       -24,
+       0.5
+      ],
+      [
+       -21,
+       0.7
+      ],
+      [
+       -18,
+       1.0
+      ],
+      [
+       -15,
+       1.4
+      ],
+      [
+       -12,
+       1.9
+      ],
+      [
+       -9,
+       2.6
+      ],
+      [
+       -6,
+       3.5
+      ],
+      [
+       -3,
+       4.6
+      ],
+      [
+       0,
+       6.0
+      ]
+     ],
+     "text": "0.5 to 6 dB"
+    },
+    {
+     "name": "Loud hit, 6 dB reduction",
+     "points": [
+      [
+       -24,
+       0.3
+      ],
+      [
+       -21,
+       0.4
+      ],
+      [
+       -18,
+       0.5
+      ],
+      [
+       -15,
+       0.7
+      ],
+      [
+       -12,
+       1.0
+      ],
+      [
+       -9,
+       1.4
+      ],
+      [
+       -6,
+       1.9
+      ],
+      [
+       -3,
+       2.6
+      ],
+      [
+       0,
+       3.5
+      ]
+     ],
+     "text": "up to 3.5 dB"
+    },
+    {
+     "name": "Loud hit, 20 dB reduction",
+     "points": [
+      [
+       -24,
+       0.1
+      ],
+      [
+       -21,
+       0.1
+      ],
+      [
+       -18,
+       0.1
+      ],
+      [
+       -15,
+       0.2
+      ],
+      [
+       -12,
+       0.2
+      ],
+      [
+       -9,
+       0.3
+      ],
+      [
+       -6,
+       0.4
+      ],
+      [
+       -3,
+       0.6
+      ],
+      [
+       0,
+       0.8
+      ]
+     ],
+     "text": "under 1 dB"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A drum group with a parallel copy",
+   "basis": "estimate",
+   "text": "The order on the copy's channel. The dry group stays untouched beside it. Amount and distance are taught, the EQ is ours.",
+   "blocks": [
+    {
+     "name": "Send",
+     "set": "full level, after the group's own processing",
+     "why": "the copy hears the finished sound"
+    },
+    {
+     "name": "High-pass",
+     "set": "90 Hz, 12 dB an octave",
+     "why": "the kick no longer drives the compressor alone"
+    },
+    {
+     "name": "Compressor",
+     "set": "8:1, attack 3 ms, release 80 ms, 15 dB gain reduction",
+     "why": "flattens hits, lifts room and tails"
+    },
+    {
+     "name": "EQ",
+     "set": "+3 dB shelf from 8 kHz",
+     "why": "brings air back that the compressor dulled"
+    },
+    {
+     "name": "Fader",
+     "set": "copy 12 to 15 dB under the dry in loud moments",
+     "why": "felt, not heard as a second sound"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "EQ of the copy",
+   "basis": "estimate",
+   "text": "Two starting shapes. Both go on the copy only.",
+   "curves": [
+    {
+     "name": "Drums",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 45,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 100,
+       "db": 3,
+       "q": 0.8
+      },
+      {
+       "shape": "bell",
+       "hz": 400,
+       "db": -3,
+       "q": 0.9
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 8000,
+       "db": 3
+      }
+     ]
+    },
+    {
+     "name": "Voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 120,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": 2,
+       "q": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Copy under the dry, on the meters in loud moments",
+   "sweet": "drums -15 to -12 dB, voice -20 to -15 dB",
+   "range": "-30 to -6 dB",
+   "below": "no difference",
+   "above": "the flat copy becomes the sound, attacks sink",
+   "moves": "lower on full groups, higher on a single dry drum",
+   "basis": "several"
+  },
+  {
+   "name": "Gain reduction on the copy",
+   "sweet": "12 to 20 dB",
+   "range": "6 to 30 dB",
+   "below": "the copy only makes it louder",
+   "above": "noise, room and breath come forward",
+   "moves": "less on noisy recordings and with compressors that distort early",
+   "basis": "several"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "8:1 or more",
+   "range": "2:1 with a very low threshold, to limiting",
+   "below": "copy keeps its own peaks and adds to the dry ones",
+   "above": "no fault in itself, the copy turns to a flat line",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Attack",
+   "sweet": "1 to 5 ms",
+   "range": "0.1 to 30 ms",
+   "below": "crackle on low notes",
+   "above": "the copy adds a second attack, clicky",
+   "moves": "longer if you want more snap from the copy too",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "50 to 100 ms",
+   "range": "20 to 300 ms",
+   "below": "distortion on bass, flutter",
+   "above": "the copy stays down and lifts nothing between hits",
+   "moves": "shorter at high tempo: it should recover before the next hit",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass on the copy",
+   "sweet": "80 to 120 Hz",
+   "range": "none to 250 Hz",
+   "below": "the kick pumps everything in the copy",
+   "above": "the copy gives no body, only presence",
+   "moves": "leave it out when the copy is meant to add weight; a copy of the kick alone 50 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix knob on one compressor",
+   "sweet": "about 50 % when it takes 9 dB or more",
+   "range": "15 to 70 %",
+   "below": "no body",
+   "above": "flat, the hits sink",
+   "moves": "with less reduction the dry share matters less",
+   "basis": "once"
+  },
+  {
+   "name": "Timing between copy and dry",
+   "sweet": "0 samples",
+   "range": "0 to 0.02 ms",
+   "below": "cannot be lower",
+   "above": "hollow top end: at 0.05 ms late the sum has a hole at 10 kHz",
+   "moves": "",
+   "basis": "worked"
+  }
+ ],
+ "right": [
+  "With the copy muted the part gets smaller, but nobody would have pointed at the copy while it was on.",
+  "The peak meter of the group rises less than 1 to 2 dB while the short-term loudness rises 1 to 3 LU (loudness units, the same size as dB).",
+  "Quiet notes, ghost hits and word ends can be followed at low volume.",
+  "At matched level it still wins after a pause of a minute."
+ ],
+ "faults": [
+  {
+   "hear": "hollow or phasey drums",
+   "cause": "the copy arrives late, or an EQ on it turns the phase where both are equally loud",
+   "fix": "delay compensation on, the null test of step 6, gentler EQ"
+  },
+  {
+   "hear": "cymbals hiss and swell between hits",
+   "cause": "the copy lifts everything quiet, cymbals first",
+   "fix": "send kick, snare and toms only, or low-pass the copy at 6 to 8 kHz"
+  },
+  {
+   "hear": "the attack has gone soft",
+   "cause": "copy too loud",
+   "fix": "take it down 3 dB, or attack at 20 to 30 ms on the copy"
+  },
+  {
+   "hear": "boomy low end",
+   "cause": "the lows are there twice",
+   "fix": "high-pass the copy at 100 Hz"
+  },
+  {
+   "hear": "it is better, but only until the levels are matched",
+   "cause": "you heard loudness",
+   "fix": "leave it out (level-matched-comparison)"
+  },
+  {
+   "hear": "hollow tone when you turn a multiband compressor's mix knob",
+   "cause": "its crossovers move the phase of the wet part",
+   "fix": "sweep the knob and listen; use a tool that corrects for it, linear phase, or a single band"
+  },
+  {
+   "hear": "breaths, headphone spill and hiss on a voice",
+   "cause": "everything under the threshold comes up by the same amount",
+   "fix": "clean the send, 3 dB less copy, de-ess it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Mix knob",
+   "change": "One compressor on the channel. Set it at 100 % wet until the squashing is plain, 9 dB of gain reduction or more, listen to what it removes, then turn the mix to about 50 %. At 50 % both halves are 6 dB lower than on two channels, so bring the output up. Quick, always in time, but no separate EQ for the copy."
+  },
+  {
+   "name": "Several copies",
+   "change": "One bright and fast, one dark and slow, each on its own fader. Useful on a voice: ride the bright one for the chorus. One equal copy narrows the range by 6 dB at most, three by 12 dB."
+  },
+  {
+   "name": "Upward compressor",
+   "change": "Does the same in one step and with a threshold that says where the lift begins. See upward-compression."
+  },
+  {
+   "name": "Distorted copy",
+   "change": "Saturation in place of the compressor. Adds harmonics as well as density. See parallel-distortion."
+  },
+  {
+   "name": "Gentle school",
+   "change": "2:1 with the threshold about 40 dB under the peaks and short times. Lifts detail, leaves peaks alone, and forgives a copy that is too loud. The hard school (4:1 up to limiting, blended low) adds more dirt and energy."
+  },
+  {
+   "name": "Crushed mono room",
+   "change": "One room microphone at 8:1, fast attack and release, pushed until it distorts, high-passed somewhere between 80 and 250 Hz. Bring it in from silence with the cymbals playing: they turn ugly first (overheads-and-rooms)."
+  },
+  {
+   "name": "Against a filter sweep",
+   "change": "A lead that gets quieter as its filter moves: compressor after the filter, mix a little over half, set while the filter moves. The level stays closer together and the plucks keep their start."
+  },
+  {
+   "name": "Lanes for hit and tail",
+   "change": "Two parallel lanes with one transient shaper each, the first keeps the attacks, the second the tails, both at the same speed setting. Then treat them apart, for instance something wide on the tail only. Lanes that share material come out about 3 dB louder: turn them down before you judge."
+  }
+ ],
+ "notes": [
+  "Two equal copies that match exactly add 6 dB, copies that have nothing in common add 3 dB. Real compressed copies lie between the two, so always lower the group afterwards.",
+  "Sending the snare and kick only, not the cymbals, avoids most trouble on a recorded kit.",
+  "A parallel copy of the whole mix is possible at 15 to 20 dB under. Leave that to mastering unless the mix was built on it.",
+  "Peaks are not always safe. Measured on our own test mix with a copy at 4:1, 3 ms attack and 12 dB of reduction: at equal loudness the true peak was 0.4, 0.9 and 1.4 dB higher with 20, 35 and 50 % of copy, since the attack lets the fronts through twice. Where headroom counts, use a limiter-like copy with the shortest attack.",
+  "Noise under the threshold rises like everything else: a floor at -80 dB comes to -74 dB with one equal copy, to -68 dB with three.",
+  "In dense pop the loud, close voice often comes from such a path at about 20 dB of reduction, and the drums from one at 12 to 15 dB, not from the mix bus.",
+  "Compensation has gaps: a return sent on into an audio track, a track monitored at low latency, or a synced effect behind a slow tool can still be late. Print the part if the null test fails (latency-and-alignment).",
+  "An EQ on the copy that turns the phase changes the sum where both are close in level. Linear phase avoids that (linear-phase-eq)."
+ ],
+ "related": [
+  "compressor-controls",
+  "upward-compression",
+  "group-compression",
+  "drum-group",
+  "vocal-compression",
+  "parallel-distortion",
+  "overheads-and-rooms",
+  "level-matched-comparison"
+ ],
+ "terms": [
+  "New York compression",
+  "upward compression",
+  "crushed copy",
+  "drum smash",
+  "mix knob",
+  "dry wet",
+  "New York drums",
+  "blend",
+  "wet dry mix"
+ ]
+}

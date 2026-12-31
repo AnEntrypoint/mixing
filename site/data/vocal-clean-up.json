@@ -1,0 +1,522 @@
+{
+ "slug": "vocal-clean-up",
+ "title": "Cleaning up a voice",
+ "section": "voice",
+ "summary": "Choosing takes, joining them unheard, and removing noise, pops, clicks and loud breaths before any EQ or compression. What stays in comes up later by as much as the voice is compressed.",
+ "choose": "On every recorded voice, before the chain, for singing, rap and speech. Do more when the voice stands alone or gets 6 dB and more of compression, less in a dense band where small noises are covered. Don't clean a live, folk or jazz take until it is sterile: breath and lips belong to the person. If noise or room is louder than about 25 dB under the words, a new take saves more time than any tool.",
+ "why": "A close voice holds many things that nobody noticed in the room: air blasts on p and b, lip clicks, stand knocks, headphone spill, the hiss of the preamp. They are 30 to 50 dB under the words. A compressor with 8 dB of make-up and a parallel copy lift them by 8 to 15 dB, bright EQ lifts them again. After that they sit in the ear's most sensitive range. Removed one by one at the source, each costs nothing in tone. Removed later by a filter or gate over the whole track, they take part of the voice along.",
+ "steps": [
+  "Listen once from start to end on closed headphones with the band muted, and set marks: noise, pops, clicks, spill, wrong words. Decide nothing yet about tone.",
+  "Choose takes. Four to eight full passes are a good stock. Take the best whole pass of each section as the base and patch only weak lines. Listen for the line as a whole: a comp of single words has no breath.",
+  "Join where it hides: in silence, in the stop before t, k or p, in a breath, in an s. About 2 ms of crossfade before a hard consonant, 30 to 100 ms inside a breath. In a held vowel line the waves up and fade over one or two waves only, 5 to 10 ms at 200 Hz.",
+  "Take out steady noise, before any compression: teach the tool with 200 to 500 ms of pure noise and take off 6 to 10 dB. Listen to word ends: if they chirp or gurgle, halve it.",
+  "Low cut for all: go up from 60 Hz until the voice changes its tone, then back. If rumble lies right under the voice, use a steep one (48 dB an octave) with its corner safely under the lowest note.",
+  "Pops one by one: select the 50 to 150 ms of the p or b, high-pass only that piece at about 100 Hz (up to 180 for a bad one), fade 5 ms at both ends. Clicks of lips and tongue: cut 1 to 5 ms and join, redraw the wave, or use a click remover at low strength, only on those you hear at normal volume.",
+  "Breaths: turn them down by 3 to 7 dB, keep the sound and keep the rhythm. In front of a strong entry leave them nearly whole. Remove only double breaths and gasps cut in half.",
+  "Gaps: lower rests by 10 to 20 dB with fades of 20 to 100 ms, or mute them when the band covers the change. For long material use an expander with 6 to 10 dB of depth.",
+  "Turn down single esses and shouted words by 3 to 6 dB while you are there. Move words that are plainly late, by cutting in the gaps.",
+  "Test: put a compressor with 10 dB of reduction on the track and listen to the pauses. Repair what appears, remove it, print a clean file and keep the raw one."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Gain moves over one line",
+   "basis": "estimate",
+   "text": "A phrase of four seconds. The breath stays, 5 dB lower. The gap falls by 12 dB, not to silence. An ess loses 4 dB, a shouted word 3 dB. All ramps are 20 to 80 ms.",
+   "x": "ms",
+   "y": "gain, dB",
+   "lines": [
+    {
+     "name": "Clip gain",
+     "points": [
+      [
+       0,
+       -12
+      ],
+      [
+       300,
+       -12
+      ],
+      [
+       350,
+       -5
+      ],
+      [
+       620,
+       -5
+      ],
+      [
+       660,
+       0
+      ],
+      [
+       1180,
+       0
+      ],
+      [
+       1200,
+       -4
+      ],
+      [
+       1290,
+       -4
+      ],
+      [
+       1310,
+       0
+      ],
+      [
+       1750,
+       0
+      ],
+      [
+       1790,
+       -3
+      ],
+      [
+       2100,
+       -3
+      ],
+      [
+       2140,
+       0
+      ],
+      [
+       2600,
+       0
+      ],
+      [
+       2680,
+       -12
+      ],
+      [
+       3150,
+       -12
+      ],
+      [
+       3200,
+       -5
+      ],
+      [
+       3420,
+       -5
+      ],
+      [
+       3460,
+       0
+      ],
+      [
+       4000,
+       0
+      ]
+     ],
+     "text": "gap, breath, words with an ess and a shout, gap, breath, words"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Three low cuts for three jobs",
+   "basis": "estimate",
+   "text": "The gentle one may stay on the whole track. The middle one is only for the piece with the pop. The steep one removes rumble close under a high voice whose lowest note is 165 Hz, and takes nothing from it.",
+   "curves": [
+    {
+     "name": "Whole voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 85,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "On the pop only",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 110,
+       "slope": 24
+      }
+     ]
+    },
+    {
+     "name": "Rumble under a high voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 110,
+       "slope": 48
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "Gate or expander in the pauses",
+   "basis": "estimate",
+   "text": "Threshold at -42 dBFS, room noise at -55, soft word ends at -38. The expander brings the noise down by 13 dB and turns gently. The gate sends it to nothing: clean, but the change is heard when the noise under the words is loud.",
+   "from": -70,
+   "lines": [
+    {
+     "name": "Expander, 1:2",
+     "kind": "expand",
+     "threshold": -42,
+     "ratio": 2,
+     "knee": 6
+    },
+    {
+     "name": "Gate-like, 1:8",
+     "kind": "expand",
+     "threshold": -42,
+     "ratio": 8,
+     "knee": 2
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Noise, tool, limit",
+   "basis": "estimate",
+   "text": "Work from top to bottom. The last column says when to stop.",
+   "head": [
+    "You hear",
+    "Tool",
+    "Start",
+    "Stop when"
+   ],
+   "rows": [
+    [
+     "Hiss, fan, computer",
+     "noise reduction that learns the noise",
+     "6 to 10 dB",
+     "word ends chirp"
+    ],
+    [
+     "Hum at 50 or 60 Hz",
+     "narrow cuts at it and its multiples",
+     "Q 8 to 20, 2 to 5 cuts",
+     "low notes get thin"
+    ],
+    [
+     "Rumble, steps",
+     "low cut",
+     "60 to 110 Hz",
+     "tone changes"
+    ],
+    [
+     "Pop on p, b",
+     "low cut on that piece",
+     "100 Hz, 24 dB an octave",
+     "the word sounds thin"
+    ],
+    [
+     "Lip clicks",
+     "cut, redraw, click remover",
+     "1 to 5 ms each",
+     "consonants soften"
+    ],
+    [
+     "Headphone spill",
+     "lower the gaps, expander",
+     "10 to 15 dB",
+     "words start late"
+    ],
+    [
+     "Room echo",
+     "expander, reverb remover",
+     "3 to 6 dB",
+     "voice sounds under water"
+    ],
+    [
+     "Clipped words",
+     "clip repair, then another take",
+     "as little as needed",
+     "it lisps or sounds dull"
+    ],
+    [
+     "Harsh ess",
+     "gain on that piece",
+     "-3 to -6 dB",
+     "it lisps"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Order of repairs",
+   "basis": "estimate",
+   "text": "Broad faults first, single ones after, level last. Print, then begin the mix chain.",
+   "blocks": [
+    {
+     "name": "Comp",
+     "set": "best passes, joins hidden",
+     "why": "repair only what is used"
+    },
+    {
+     "name": "Clip and click repair",
+     "set": "on the raw file",
+     "why": "other tools smear clicks"
+    },
+    {
+     "name": "Hum and noise",
+     "set": "cuts at 50 or 60 Hz, reduction 6 to 10 dB",
+     "why": "before any gain is added"
+    },
+    {
+     "name": "Low cut",
+     "set": "60 to 110 Hz",
+     "why": "rumble"
+    },
+    {
+     "name": "Single pieces",
+     "set": "pops 100 Hz filter, esses -3 to -6 dB, breaths -3 to -7 dB",
+     "why": "by hand, exact"
+    },
+    {
+     "name": "Gaps",
+     "set": "-10 to -20 dB, fades 20 to 100 ms",
+     "why": "quiet, not dead"
+    },
+    {
+     "name": "Timing and pitch",
+     "set": "cuts in gaps, wrong notes only",
+     "why": "on clean material"
+    },
+    {
+     "name": "Print",
+     "set": "one file, raw take kept",
+     "why": "the chain starts fresh"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Full takes to choose from",
+   "sweet": "4 to 8",
+   "range": "2 to 12",
+   "below": "weak lines have no spare",
+   "above": "singer tires, you stop hearing",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut on the whole voice",
+   "sweet": "80 to 110 Hz",
+   "range": "50 to 180 Hz",
+   "below": "thumps push the compressor",
+   "above": "low voices lose their chest",
+   "moves": "by ear: until the tone changes, then back. Dense metal about 160",
+   "basis": "several"
+  },
+  {
+   "name": "Slope against rumble right below the voice",
+   "sweet": "48 dB an octave",
+   "range": "24 to 48 dB an octave",
+   "below": "lows stay, or the corner must go too high",
+   "above": "rings at the corner: keep it below the lowest note",
+   "moves": "12 to 18 dB an octave for tone",
+   "basis": "once"
+  },
+  {
+   "name": "Filter on a pop, that piece only",
+   "sweet": "about 100 Hz",
+   "range": "70 to 180 Hz",
+   "below": "thump stays",
+   "above": "thin word",
+   "moves": "higher for high voices",
+   "basis": "once"
+  },
+  {
+   "name": "Breaths",
+   "sweet": "3 to 7 dB lower",
+   "range": "0 to 12 dB lower",
+   "below": "they jump out after compression",
+   "above": "unreal, no run-up to the phrase",
+   "moves": "more after heavy compression",
+   "basis": "once"
+  },
+  {
+   "name": "Noise reduction",
+   "sweet": "6 to 10 dB",
+   "range": "3 to 15 dB",
+   "below": "noise comes back with the make-up",
+   "above": "chirps, voice eaten",
+   "moves": "less when the voice stands alone",
+   "basis": "several"
+  },
+  {
+   "name": "Crossfade before a hard consonant",
+   "sweet": "2 ms",
+   "range": "1 to 5 ms",
+   "below": "click",
+   "above": "double click",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Crossfade inside a breath",
+   "sweet": "30 to 100 ms",
+   "range": "15 to 200 ms",
+   "below": "change of tone is heard",
+   "above": "two breaths",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Crossfade in a held vowel",
+   "sweet": "1 to 2 waves, 5 to 10 ms at 200 Hz",
+   "range": "1 to 4 waves",
+   "below": "click",
+   "above": "short chorus",
+   "moves": "longer for low notes",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of an expander on singing",
+   "sweet": "6 to 10 dB at 1:1.5 to 1:2",
+   "range": "3 to 20 dB",
+   "below": "spill stays",
+   "above": "gaps drop out",
+   "moves": "attack 5 to 20 ms, release 200 to 500 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gate on speech in a quiet room",
+   "sweet": "10 to 20 dB, attack 1 to 5 ms",
+   "range": "6 dB to full",
+   "below": "no effect",
+   "above": "abrupt holes between words",
+   "moves": "loud background: take the expander",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time moves of single words",
+   "sweet": "10 to 60 ms",
+   "range": "0 to 150 ms",
+   "below": "leave it",
+   "above": "phrase falls apart",
+   "moves": "no limit is taught: the band decides",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With 10 dB of compression as a test no click, thump or breath draws attention.",
+  "With the band playing you can't tell where takes were joined.",
+  "The gaps are quiet but not dead: no edge when the voice stops or starts.",
+  "The low band meter below 60 Hz shows nothing on p and b.",
+  "Compared with the raw take at the same level the voice has the same colour. If it is duller, the noise tool did too much."
+ ],
+ "faults": [
+  {
+   "hear": "voice sounds as from a bad phone call",
+   "cause": "noise or reverb remover too deep",
+   "fix": "half the depth, or two light passes, and leave the noise that music covers"
+  },
+  {
+   "hear": "noise under each word, silence between",
+   "cause": "gate with loud background",
+   "fix": "expander with 6 to 10 dB, or reduce the noise first"
+  },
+  {
+   "hear": "first consonants missing",
+   "cause": "gate opens late",
+   "fix": "attack 1 ms, look-ahead 5 ms, threshold 3 dB lower"
+  },
+  {
+   "hear": "word ends cut off",
+   "cause": "release too short or threshold too high",
+   "fix": "200 to 500 ms, hold 50 to 150 ms"
+  },
+  {
+   "hear": "singer never seems to breathe",
+   "cause": "breaths deleted",
+   "fix": "bring them back at -5 dB"
+  },
+  {
+   "hear": "jump in tone in the middle of a line",
+   "cause": "takes with another distance to the microphone",
+   "fix": "join in a gap, not in the word, or match with 1 to 2 dB at 200 Hz and at 8 kHz"
+  },
+  {
+   "hear": "the whole voice is thin",
+   "cause": "low cut set for the worst pop",
+   "fix": "filter the pops alone, set the general cut back to 80 to 100 Hz"
+  },
+  {
+   "hear": "clicks appear only in the mix",
+   "cause": "bright EQ and compression raised them",
+   "fix": "go back to the clean stage, repair, print again"
+  },
+  {
+   "hear": "band heard inside the voice",
+   "cause": "loud open headphones",
+   "fix": "lower the gaps, polarity or level tricks don't help. Closed headphones for the next take"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Expander for singing, gate for speech",
+   "change": "A gate gives real silence and suits dry speech, where a fast opening keeps the punch of word starts. Sung lines want a softer opening and some remaining sound: an expander."
+  },
+  {
+   "name": "By hand",
+   "change": "Split at the gaps, fade, lower. For a song of three minutes it takes about half an hour and beats every automatic tool. Automatic for podcasts and long stock."
+  },
+  {
+   "name": "Strip silence",
+   "change": "The program cuts everything under a threshold. Set it 6 dB under the softest word, with 50 ms of lead-in and 200 ms of run-out, then check each start."
+  },
+  {
+   "name": "Match the room instead",
+   "change": "If patches come from another day, put a trace of the same short room on both, 20 dB under. The join is covered."
+  },
+  {
+   "name": "Old or found speech",
+   "change": "Clean, lift 2 to 5 kHz, level, print, and only then chop it up. Quiet, noisy words don't survive heavy cutting."
+  },
+  {
+   "name": "Keep it dirty",
+   "change": "For lo-fi, punk and field recordings: only pops and clipped peaks. Noise can be a layer. Then let it run through the gaps evenly, so that it doesn't blink."
+  }
+ ],
+ "notes": [
+  "Prevention is cheaper: a pop screen, 15 to 20 cm of distance, the microphone slightly above or beside the mouth, thick curtains or panels behind the singer, closed headphones not too loud, a glass of water.",
+  "The microphone filter of 80 Hz at 18 dB an octave can stay on for most voices. For a deep voice leave it off and cut later by ear.",
+  "When a voice will be processed hard, the microphone's own noise matters more than its colour. A small excess in the highs is easily turned down later. A dip can only be filled by raising the noise with it.",
+  "Pops can hold energy down to 20 Hz that small speakers don't show. Look at the wave: a slow, large swing at the start of a word is a pop.",
+  "Treat timing with cuts. Stretch only where an edit leaves a hole that nothing else fills. Don't pull a lead to the grid in bulk: early and late words are phrasing.",
+  "Doubles and backing voices can lose nearly all their breaths and many of their final consonants. The lead brings them.",
+  "Noise tools add delay and can smear: print, and check that the clean file lines up with the raw one.",
+  "Clean one minute, then listen to it with the band. You soon find how much of the work the song hides."
+ ],
+ "related": [
+  "clean-up-and-editing",
+  "noise-and-hum",
+  "gates-and-expanders",
+  "timing-and-tuning",
+  "de-essing",
+  "vocal-chain",
+  "level-rides",
+  "spoken-word"
+ ],
+ "terms": [
+  "comping",
+  "plosive",
+  "pop",
+  "popping p",
+  "breath",
+  "mouth noise",
+  "lip smack",
+  "denoise",
+  "de-click",
+  "de-reverb",
+  "spill",
+  "bleed",
+  "strip silence",
+  "vocal editing",
+  "crossfade"
+ ]
+}

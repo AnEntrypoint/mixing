@@ -1,0 +1,692 @@
+{
+ "slug": "goa-trance",
+ "title": "Goa trance",
+ "section": "styles",
+ "summary": "A mix plan at 142 beats a minute in the manner of the 1990s: melodies in front, a boomy kick and a droning bass further back than today's habit, few voices and loud, short echoes.",
+ "choose": "For melodic psychedelic trance at 138 to 146 beats a minute in which three or four synth voices grow for minutes over a bass that never really stops. If kick and bass shall be the front and leads take turns, use full-on-psytrance. If chords and one great break carry the piece, use uplifting-trance. Some goa tracks have a punchy, separate bass: then take the low end of full-on and the upper half of this plan.",
+ "why": "In modern psytrance the low end is the message and leads decorate it. Here it is the other way round: the line that gains notes is the message, and kick and bass are the ground it walks on. A drone under the melody fills the holes that make modern bass so punchy, so the track pushes less per beat and flows more. If you set the low end by today's habit, it covers the melodies and the style is gone, whatever sounds you chose.",
+ "steps": [
+  "Note the times at 142: sixteenth 106 ms, eighth 211, dotted eighth 317, beat 423, bar 1690. Groups: kick and bass, drums, melodies, acid line, pads and voices, returns (channels with only reverb or echo).",
+  "Begin with the main melody at its fullest stage, not with the kick. Set it to a comfortable level with its echo. This is the anchor to which you return each time you are lost.",
+  "Kick: two layers. The boom with a chesty middle at 100 to 200 Hz starts a little slowly and so leaves a gap, the click fills that gap. One crossfade between them sets the ratio. Alone it is easily too clicky, so set it again when the bass plays. Channel peak -12 dBFS, weight at 45 to 60 Hz, over after 180 to 260 ms.",
+  "Bass: straight sixteenths without gaps, also on the kick. A clean sub that sounds throughout with a slight push per note, above it a saw with a short filter envelope and its top rolled off. Peak 2 to 4 dB under the kick. It drones and has no holes, so it is louder than it reads.",
+  "Carve the kick out of it: a volume shape of one beat on the whole bass, down to -20 dB or lower at the kick, open again by half after about 130 ms, whole near the third sixteenth. As the kick rings out the sub comes up behind it. That swell is the sound of the style. Too short a shape makes it modern, too long a shape makes a pump.",
+  "Now set the pair against the melody. Kick and bass together stand 2 to 4 dB lower than you would set them in modern psytrance. Test: turn down until you barely hear anything. The melody must go last.",
+  "Melodies: a high-pass with resonance as the lead's own filter makes room below and gives the nasal, singing tone. In the channel a low cut at 200 to 250 Hz. A second filter behind the synth does the long sweeps. A rising high-pass takes level away, so put a limiter or compressor behind it that keeps the line at its place (3 to 6 dB).",
+  "Two lines at once: one keeps 400 Hz to 1.5 kHz, the other 1.5 to 5 kHz. Set them 30 to 50 % left and right, or one in the middle and one in its echoes. Dip each by 2 to 3 dB where the other has its core.",
+  "Echo is the space of the style: ping-pong at a dotted eighth (317 ms) with a high mix and low feedback, so one or two loud repeats and then nothing. It is dense and rhythmic and clears at once. Low cut 300 Hz in it. Reverb only a little, a plate of 1.5 s. Big halls belong to pads and breaks.",
+  "Joins: under a roll take the bass out, or cut it anew at each kick. First hit on the main kick channel with all its lows, the following sixteenths on a second kick channel with the lows cut and a rising velocity. The roll stays 1 to 3 dB under the kick. So the first beat of the new bar is the strongest."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance at the fullest stage",
+   "basis": "estimate",
+   "text": "Peak of each part alone, the kick as measure. That kick and bass stand back and melodies lead is taught, the numbers are ours. In modern full-on the lead would stand at -4.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "whole pair 2 to 4 dB lower than in modern styles"
+    },
+    {
+     "name": "Main melody",
+     "db": -1.5,
+     "note": "the anchor"
+    },
+    {
+     "name": "Bass, drone",
+     "db": -3,
+     "note": "sub loud, front soft"
+    },
+    {
+     "name": "Snare roll, at its end",
+     "db": -3,
+     "note": "only in joins"
+    },
+    {
+     "name": "Second melody",
+     "db": -4,
+     "note": "enters late"
+    },
+    {
+     "name": "Acid line",
+     "db": -4,
+     "note": "may lead for a stretch"
+    },
+    {
+     "name": "Snare or clap",
+     "db": -7,
+     "note": "small"
+    },
+    {
+     "name": "Voice, sample",
+     "db": -7,
+     "note": "breaks and joins"
+    },
+    {
+     "name": "Open hat",
+     "db": -8,
+     "note": "off-beat, drum machine type"
+    },
+    {
+     "name": "Echoes and reverbs, together",
+     "db": -10,
+     "note": "10 to 13 LU under the whole mix"
+    },
+    {
+     "name": "Percussion",
+     "db": -11,
+     "note": "runs through the joins"
+    },
+    {
+     "name": "Closed hat",
+     "db": -12,
+     "note": ""
+    },
+    {
+     "name": "Gated choir or pad",
+     "db": -12,
+     "note": "chopped in rhythm"
+    },
+    {
+     "name": "Sweeps and noises",
+     "db": -14,
+     "note": "colour, not events"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above, listener in front. The melody stands before the kick. Echoes reach far out to the sides, so the dry lines can stay narrow.",
+   "items": [
+    {
+     "name": "Main melody",
+     "pan": 0,
+     "width": 20,
+     "depth": 6,
+     "note": "dry in the middle, echo wide"
+    },
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 22,
+     "note": "round, a short room is allowed"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 28,
+     "note": "mono"
+    },
+    {
+     "name": "Second melody",
+     "pan": 40,
+     "width": 15,
+     "depth": 20,
+     "note": "opposite the acid line"
+    },
+    {
+     "name": "Acid line",
+     "pan": -40,
+     "width": 15,
+     "depth": 18,
+     "note": "own echo"
+    },
+    {
+     "name": "Snare",
+     "pan": 0,
+     "width": 15,
+     "depth": 38,
+     "note": "small room or gated"
+    },
+    {
+     "name": "Open hat",
+     "pan": 15,
+     "width": 10,
+     "depth": 35,
+     "note": ""
+    },
+    {
+     "name": "Percussion",
+     "pan": -30,
+     "width": 30,
+     "depth": 48,
+     "note": ""
+    },
+    {
+     "name": "Echoes",
+     "pan": 0,
+     "width": 95,
+     "depth": 45,
+     "note": "loud, one or two repeats"
+    },
+    {
+     "name": "Choir, gated",
+     "pan": 0,
+     "width": 90,
+     "depth": 65,
+     "note": "reverb before the gate"
+    },
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 30,
+     "depth": 55,
+     "note": "hall 2.5 s"
+    },
+    {
+     "name": "Sweeps",
+     "pan": 0,
+     "width": 100,
+     "depth": 80,
+     "note": "slow phaser"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A growing melody",
+   "basis": "estimate",
+   "text": "The group that defines the style. The resonant high-pass, the separate sweep filter with a limiter behind it and the loud short echo are taught, the numbers are ours.",
+   "blocks": [
+    {
+     "name": "Synth",
+     "set": "one saw or square voice, own high-pass with resonance, short decay",
+     "why": "nasal, clear start of each note, room below"
+    },
+    {
+     "name": "Drive",
+     "set": "light, 1 to 3 dB off the peaks, output matched",
+     "why": "density without a second voice"
+    },
+    {
+     "name": "Sweep filter",
+     "set": "separate, over 16 to 32 bars, behind the drive",
+     "why": "the patch stays as it is"
+    },
+    {
+     "name": "Limiter or compressor",
+     "set": "3 to 6 dB where the line is loudest",
+     "why": "a rising high-pass no longer makes it vanish"
+    },
+    {
+     "name": "EQ",
+     "set": "low cut 220 Hz, -2 to -3 dB at 3 kHz, Q 1",
+     "why": "bass stays free, sixteenths don't hurt"
+    },
+    {
+     "name": "Echo",
+     "set": "ping-pong, 317 ms, mix 35 to 45 %, feedback 10 to 20 %, low cut 300 Hz",
+     "why": "few loud repeats weave a second line"
+    },
+    {
+     "name": "Reverb",
+     "set": "plate 1.5 s, 15 to 18 dB under the dry",
+     "why": "ties the echoes together"
+    },
+    {
+     "name": "Fader",
+     "set": "1 to 3 dB under the kick, up 0.5 dB for each new stage",
+     "why": "growth by notes first, by level second"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "The bass is deep and dull, the kick has its chest above it, and all from 400 Hz up belongs to the melodies.",
+   "rows": [
+    {
+     "name": "Bass, sub",
+     "from": 36,
+     "to": 75,
+     "core": [
+      41,
+      62
+     ],
+     "note": "sounds all the time except at the kick"
+    },
+    {
+     "name": "Kick, weight",
+     "from": 42,
+     "to": 85,
+     "core": [
+      45,
+      60
+     ],
+     "note": "on the beat only"
+    },
+    {
+     "name": "Kick, chest",
+     "from": 90,
+     "to": 250,
+     "core": [
+      100,
+      200
+     ],
+     "note": "the boom of the style"
+    },
+    {
+     "name": "Bass, saw layer",
+     "from": 90,
+     "to": 500,
+     "core": [
+      100,
+      300
+     ],
+     "note": "top rolled off above 500 Hz to 1 kHz"
+    },
+    {
+     "name": "Main melody",
+     "from": 300,
+     "to": 5000,
+     "core": [
+      500,
+      1800
+     ],
+     "note": ""
+    },
+    {
+     "name": "Acid, second melody",
+     "from": 500,
+     "to": 7000,
+     "core": [
+      1500,
+      4000
+     ],
+     "note": "resonance moves through here"
+    },
+    {
+     "name": "Choir, pad",
+     "from": 250,
+     "to": 3500,
+     "core": [
+      400,
+      1200
+     ],
+     "note": "gives way to the melody"
+    },
+    {
+     "name": "Kick, click",
+     "from": 2000,
+     "to": 6000,
+     "core": [
+      2500,
+      4500
+     ],
+     "note": "less than today"
+    },
+    {
+     "name": "Hats, noise",
+     "from": 5000,
+     "to": 15000,
+     "core": [
+      7000,
+      11000
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "The bass is carved, not left out",
+   "basis": "estimate",
+   "text": "142 BPM, level under 120 Hz over one beat, kick alone at its peak = 0. In the old manner the drone rises behind the ringing kick and never stops. The modern bass waits a whole sixteenth and then stands at once. The idea is taught, the curves are ours.",
+   "low": -36,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Boomy kick",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       -1
+      ],
+      [
+       60,
+       -3
+      ],
+      [
+       110,
+       -8
+      ],
+      [
+       170,
+       -16
+      ],
+      [
+       230,
+       -28
+      ],
+      [
+       260,
+       -36
+      ]
+     ],
+     "text": "rings for half a beat"
+    },
+    {
+     "name": "Goa drone",
+     "points": [
+      [
+       0,
+       -30
+      ],
+      [
+       60,
+       -28
+      ],
+      [
+       100,
+       -15
+      ],
+      [
+       130,
+       -9
+      ],
+      [
+       170,
+       -6
+      ],
+      [
+       211,
+       -4
+      ],
+      [
+       317,
+       -3
+      ],
+      [
+       410,
+       -3
+      ],
+      [
+       420,
+       -20
+      ],
+      [
+       423,
+       -30
+      ]
+     ],
+     "text": "comes up behind it"
+    },
+    {
+     "name": "Modern bass, for comparison",
+     "points": [
+      [
+       0,
+       -36
+      ],
+      [
+       101,
+       -36
+      ],
+      [
+       108,
+       -5
+      ],
+      [
+       195,
+       -6
+      ],
+      [
+       209,
+       -26
+      ],
+      [
+       214,
+       -2
+      ],
+      [
+       300,
+       -3
+      ],
+      [
+       314,
+       -26
+      ],
+      [
+       319,
+       -2
+      ],
+      [
+       400,
+       -4
+      ],
+      [
+       414,
+       -36
+      ],
+      [
+       423,
+       -36
+      ]
+     ],
+     "text": "separate notes"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Main melody under the kick, peaks",
+   "sweet": "1 to 3 dB",
+   "range": "2 dB above it to 6 dB under",
+   "below": "the beat is lost",
+   "above": "it becomes modern psytrance with a tune in the back",
+   "moves": "lower again with a punchy, modern low end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick and bass, against the habit of modern psytrance",
+   "sweet": "2 to 4 dB lower",
+   "range": "0 to 6 dB lower",
+   "below": "low end covers the melodies",
+   "above": "no ground, thin on a dance floor",
+   "moves": "the direction is taught, the amount is ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass peak under the kick",
+   "sweet": "2 to 4 dB",
+   "range": "0 to 6 dB",
+   "below": "floods everything, since it has no holes",
+   "above": "kick stands alone",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on melodies",
+   "sweet": "200 to 250 Hz",
+   "range": "120 to 500 Hz",
+   "below": "rubs against drone and chest of the kick",
+   "above": "thin, no singing tone",
+   "moves": "higher for the brighter of two lines",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo: mix and feedback",
+   "sweet": "35 to 45 %, 10 to 20 %",
+   "range": "20 to 50 %, 0 to 35 %",
+   "below": "line stands bare",
+   "above": "cloud that hides the notes",
+   "moves": "normal insert values for other styles are 15 to 30 % and 20 to 40 % (synth-leads)",
+   "basis": "once"
+  },
+  {
+   "name": "Echo time",
+   "sweet": "dotted eighth, 317 ms",
+   "range": "eighth (211 ms) to dotted quarter (634 ms)",
+   "below": "blurs the sixteenths",
+   "above": "loses the line",
+   "moves": "a running line of sixteenths wants the dotted eighth",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass back to half after the kick",
+   "sweet": "about 130 ms",
+   "range": "80 to 210 ms",
+   "below": "boom and sub add up",
+   "above": "a pump",
+   "moves": "longer with a longer kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick roll and snare roll under the kick",
+   "sweet": "1 to 3 dB at the end",
+   "range": "0 to 8 dB",
+   "below": "the drop after it is smaller than the roll",
+   "above": "no lift",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cut on the rolling kicks",
+   "sweet": "low cut at 80 to 120 Hz",
+   "range": "none to 200 Hz",
+   "below": "too much low energy just before the bar line",
+   "above": "rattle without weight",
+   "moves": "the first hit keeps its lows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Returns against the whole mix",
+   "sweet": "10 to 13 LU under it",
+   "range": "9 to 16 LU under it",
+   "below": "nearer: the notes drown",
+   "above": "further: dry, bare voices",
+   "moves": "echo counts in it, reverb alone 14 or more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter, full part",
+   "sweet": "12 to 14 dB",
+   "range": "9 to 16 dB",
+   "below": "melodies already squared off",
+   "above": "kick and roll steer the limiter",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, full part",
+   "sweet": "-10 to -8 LUFS short-term",
+   "range": "-14 to -7 LUFS",
+   "below": "sounds small between modern tracks",
+   "above": "drone turns to mud, leads to sand",
+   "moves": "the older sound sits at the quiet end",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At a whisper you hear the melody, then the hat, and the kick only as a pulse.",
+  "Mute the melody group: something essential is gone. Mute the bass: the track floats but goes on.",
+  "Between two kicks the low end never falls silent, and yet each kick is clear.",
+  "Stages of the melody can be told apart with closed eyes, without a jump in level of more than 1 to 2 dB.",
+  "Stop the track: the echo is gone within a second."
+ ],
+ "faults": [
+  {
+   "hear": "low end fights the melody",
+   "cause": "kick and bass set by modern habit",
+   "fix": "pair down 2 to 4 dB, melodies low-cut at 250 Hz, bass top rolled off"
+  },
+  {
+   "hear": "sounds modern although the sounds are old",
+   "cause": "bass notes separate, kick short and clicky",
+   "fix": "close the gaps between bass notes, duck instead, crossfade towards the boom"
+  },
+  {
+   "hear": "one low hum from start to end",
+   "cause": "no carving, or drone and kick tail on the same pitch and equally long",
+   "fix": "deeper dip at the kick, shorten the kick to 200 ms"
+  },
+  {
+   "hear": "the lead disappears while its filter opens",
+   "cause": "the high-pass takes away its body and level",
+   "fix": "limiter behind the filter, or stop the sweep earlier"
+  },
+  {
+   "hear": "a haze behind the lines",
+   "cause": "feedback too high, or reverb on every voice",
+   "fix": "feedback 10 to 20 %, reverb only on one return"
+  },
+  {
+   "hear": "mess before each new section",
+   "cause": "rolls lie on the running bass",
+   "fix": "bass out for the roll, or cut at each kick with fades of a few ms"
+  },
+  {
+   "hear": "stop and go at each join",
+   "cause": "percussion is taken out and in again",
+   "fix": "let it run through, take it out only before a true break"
+  },
+  {
+   "hear": "piercing at 2 to 4 kHz after some minutes",
+   "cause": "resonances of two or three lines meet",
+   "fix": "dip 2 to 3 dB at 3 kHz on the group, moving band on the worst line"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Modern weight",
+   "change": "Kick and bass of full-on-psytrance, melodies 2 dB lower than in the chart. Wins in a set among new tracks. Keep the loud echo."
+  },
+  {
+   "name": "Compressor in place of a drawn shape",
+   "change": "As in the early days: the kick opens a compressor on the bass. 6:1 to 10:1, attack 1 to 3 ms, release about 150 ms, 10 dB or more. Rounder, and it follows extra kicks by itself (kick-and-bass-ducking)."
+  },
+  {
+   "name": "Gated choir",
+   "change": "Long chord, reverb, then a volume gate in rhythm, only a touch of reverb behind it. The room is chopped too and gets dense. At -12 dB it fills the picture without taking it."
+  },
+  {
+   "name": "Rough",
+   "change": "Few channels, light tape colour, hats a little too loud, width only from echoes. Drive on the drum group 1 to 2 dB. Suits music that wants to sound like its time."
+  },
+  {
+   "name": "Quiet join",
+   "change": "Energy falls by taking parts away, not by the master fader: bass out for 8 bars, kick on. The mix then falls by 3 to 5 LU by itself."
+  }
+ ],
+ "notes": [
+  "The old way of ducking and the modern way differ in the notes. There the bass plays on the kick and is pushed away, here the notes on the kick are left out. The first gives a floor, the second gives punch.",
+  "Few voices means that each can be broad in frequency. Don't thin a line that plays alone, only when the second one enters.",
+  "Some tracks let roll and bass run on together. It is a choice, but small speakers won't tell you what happens below 60 Hz. Look at the meter: the pair should not peak more than 2 dB over the plain groove.",
+  "Let the fullest stage be the loudest and set all others with fewer notes, not lower faders. A line with half the notes is about 3 dB quieter on a loudness meter by itself.",
+  "Fade every cut in the bass over 2 to 5 ms, or each join clicks.",
+  "An acid line needs its own guard against whistling: a moving band at 1 to 5 kHz (acid-and-resonant-lines).",
+  "The step gate at the end of a chain must not chop the echo: gate first, echo after it.",
+  "Left for mastering: 1 to 2 dB of limiting, perhaps a little warmth at 100 to 200 Hz. The place of the low end against the melody can't be moved there without moving the melody's body as well."
+ ],
+ "related": [
+  "lead-and-backing",
+  "kick-and-bass-ducking",
+  "acid-and-resonant-lines",
+  "delay-times",
+  "synth-leads",
+  "levels-across-sections",
+  "full-on-psytrance",
+  "uplifting-trance"
+ ],
+ "terms": [
+  "goa",
+  "goa trance",
+  "old school psytrance",
+  "1990s trance",
+  "droning bass",
+  "melodic psytrance",
+  "acid line",
+  "142 BPM",
+  "neo goa"
+ ]
+}

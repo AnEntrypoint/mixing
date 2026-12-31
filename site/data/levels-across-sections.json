@@ -1,0 +1,523 @@
+{
+ "slug": "levels-across-sections",
+ "title": "Levels across sections",
+ "section": "balance",
+ "summary": "How loud, how full and how wide each section of a piece is against the others, so that a chorus lifts, a drop arrives and a break rests.",
+ "choose": "When the fullest section is balanced and you begin to work on the song as a whole. Also when a chorus falls flat although it is loud. Not for short swells (level-automation) and not for deciding the order of sections, which belongs to the arrangement guide. In pieces meant to stay even, such as background music or DJ tools, keep differences small on purpose.",
+ "why": "Loudness is judged by comparison with the last few seconds. After ten thin seconds a normal beat feels huge, after a full build it feels small. So the level before a change counts as much as the level after it. Most of the difference should come from the number of parts, the low end, the brightness and the width, because these survive a limiter. A pure fader difference is partly taken back in mastering and by services and players that even out loudness.",
+ "steps": [
+  "Finish the fullest section first: balance, tone, low end. It is the ceiling. Nothing else may be louder, and nothing may be as full.",
+  "Work backwards into the thinner ones. Play each thin section right after the full one and ask what should be missing. Don't EQ it to the same curve: a piece can't start at full energy, and an automatic EQ that fills up an intro spoils the plan.",
+  "Measure each section with a loudness meter in short-term mode (a window of 3 s, in LUFS, the unit of loudness). Write the numbers down in a row. Song: verse 3 to 6 LU under the last chorus. Dance: break 6 to 12 LU under the drop. If all numbers lie within 2 LU, there is no shape.",
+  "Make the difference by taking parts away first, then by lows, then by width and brightness, and by group faders last, 0.5 to 1.5 dB. Listen to the change itself, starting 8 bars before it.",
+  "Clear the last bars before the big moment. Cut lows and low mids below about 200 Hz from the build, take the bass out, narrow the picture. Leave the last beat or bar almost empty, perhaps one atmosphere cut exactly at the bar line.",
+  "Check the order of energy: main groove first, build or roll a bit below it, main groove again. If a roll with extra kicks over a running bass is stronger than the groove, thin the roll kicks below 100 Hz or take the bass out there.",
+  "Give thin sections their own low end if they need one. Parts borrowed from the full section had their lows cut for kick and bass and sound thin alone. Add a quiet low pad or drone in intro and break, and remove it when kick and bass enter.",
+  "Guard the arrival. What enters with the drop, such as a wide atmosphere or a low starting lead, should come darker or higher, so that it does not take attention or lows from kick and bass in the first bars.",
+  "Keep the lead at the same place through the song. In a fuller chorus the voice needs 0.5 to 1.5 dB more, or it seems to shrink.",
+  "Play only the seams: 4 bars before and 4 after each change, one after the other, at low volume. Then test with a limiter doing 3 dB on the output: the contrast must still be there. Take it off again."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "A song and a dance track over their length",
+   "basis": "estimate",
+   "text": "Short-term loudness against the loudest section, before mastering. The song climbs in small steps and saves the most for the end. The dance track stays on one height and falls deep in the break. The sharp dip is the empty moment before the second drop, drawn as momentary loudness (0.4 s), since a 3 s window would smooth it away.",
+   "x": "bar",
+   "y": "LU against the loudest section",
+   "lines": [
+    {
+     "name": "Song with a voice",
+     "points": [
+      [
+       0,
+       -8
+      ],
+      [
+       8,
+       -7
+      ],
+      [
+       9,
+       -5
+      ],
+      [
+       24,
+       -4.5
+      ],
+      [
+       25,
+       -1.5
+      ],
+      [
+       40,
+       -1.5
+      ],
+      [
+       41,
+       -4
+      ],
+      [
+       56,
+       -3.5
+      ],
+      [
+       57,
+       -1
+      ],
+      [
+       72,
+       -1
+      ],
+      [
+       73,
+       -7
+      ],
+      [
+       88,
+       -5
+      ],
+      [
+       89,
+       0
+      ],
+      [
+       112,
+       0
+      ],
+      [
+       120,
+       -6
+      ]
+     ],
+     "text": "verse -5, chorus -1.5, last chorus 0"
+    },
+    {
+     "name": "Dance track",
+     "points": [
+      [
+       0,
+       -7
+      ],
+      [
+       16,
+       -5
+      ],
+      [
+       32,
+       -3
+      ],
+      [
+       33,
+       -1
+      ],
+      [
+       64,
+       -0.5
+      ],
+      [
+       65,
+       -9
+      ],
+      [
+       80,
+       -8
+      ],
+      [
+       95,
+       -3
+      ],
+      [
+       95.2,
+       -18
+      ],
+      [
+       96,
+       -18
+      ],
+      [
+       96.2,
+       0
+      ],
+      [
+       144,
+       0
+      ],
+      [
+       145,
+       -3
+      ],
+      [
+       160,
+       -6
+      ]
+     ],
+     "text": "groove -1, break -9, drop 0"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Ways to make a section bigger",
+   "basis": "estimate",
+   "text": "In the order in which to try them. The first four survive a limiter and loudness levelling, the last one only partly.",
+   "head": [
+    "Way",
+    "Thin section",
+    "Full section",
+    "Note"
+   ],
+   "rows": [
+    [
+     "Number of parts",
+     "3 to 5",
+     "6 to 12",
+     "the strongest"
+    ],
+    [
+     "Lows",
+     "high-pass at 100 to 150 Hz, or no bass",
+     "full to 40 Hz",
+     "leave it out 4 to 16 bars before the return"
+    ],
+    [
+     "Width",
+     "20 to 50 %",
+     "80 to 100 %",
+     "narrow last bars before the change"
+    ],
+    [
+     "Brightness",
+     "shelf from 8 kHz 2 to 4 dB down",
+     "open",
+     "darken groups, not the lead"
+    ],
+    [
+     "Distance",
+     "lead far, more reverb",
+     "lead dry and close",
+     "bring it forward over 4 to 8 bars"
+    ],
+    [
+     "Polish",
+     "rough, moving drums",
+     "exact, tight drums",
+     "a separate drum group per section"
+    ],
+    [
+     "Fader",
+     "-1.5 to -0.5 dB",
+     "0 dB",
+     "last touch"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Loudness range: what the number says",
+   "basis": "published",
+   "text": "Loudness range (LRA) compares quiet and loud stretches of a whole file: it takes loudness over 3 s, drops silence and very quiet parts, and measures from the 10th to the 95th percentile. It says how far sections differ, not how punchy the drums are.",
+   "head": [
+    "LRA",
+    "Typical for",
+    "Reading"
+   ],
+   "rows": [
+    [
+     "under 3 LU",
+     "crushed records, or one groove with no break",
+     "little shape"
+    ],
+    [
+     "about 5 LU",
+     "narrow commercial material in the test of the standard",
+     "even"
+    ],
+    [
+     "3.7 to 6.8 LU",
+     "middle half of 54 top ten songs in the world, 2024",
+     "verses clearly under choruses"
+    ],
+    [
+     "3 to 15 LU",
+     "most pop, by a magazine's advice",
+     "normal"
+    ],
+    [
+     "about 15 LU",
+     "drama in the test of the standard",
+     "too wide for a car or a train"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "The bars before the drop",
+   "basis": "estimate",
+   "text": "EQ of the music group in the last 4 bars of a build, against the full section. The missing lows are what makes the drop arrive.",
+   "curves": [
+    {
+     "name": "Last bars of the build",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 180,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 350,
+       "db": -2,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "From the drop on",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Verse under the last chorus, song",
+   "sweet": "3 to 6 LU short-term",
+   "range": "1 to 10 LU",
+   "below": "chorus does not open",
+   "above": "verse lost in a car",
+   "moves": "folk and rock wider, club pop narrower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Break under the drop, dance",
+   "sweet": "6 to 12 LU",
+   "range": "3 to 20 LU",
+   "below": "drop has nothing to come from",
+   "above": "floor empties, listener turns up and then is hit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Build or roll under the main groove",
+   "sweet": "1 to 3 LU at its end",
+   "range": "0 to 6 LU",
+   "below": "at 0 the drop shrinks",
+   "above": "no tension",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Empty moment before the drop",
+   "sweet": "1 beat to 1 bar",
+   "range": "1/8 note to 2 bars",
+   "below": "not noticed",
+   "above": "the flow breaks",
+   "moves": "longer once in a piece, shorter elsewhere",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass out before its return",
+   "sweet": "4 to 16 bars",
+   "range": "1 to 32 bars",
+   "below": "ear has not adapted",
+   "above": "energy gone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fader lift of a chorus",
+   "sweet": "0.5 to 1.5 dB",
+   "range": "0 to 3 dB",
+   "below": "no lift if nothing else changes",
+   "above": "the limiter holds it back later",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voice, chorus against verse",
+   "sweet": "+0.5 to +1.5 dB",
+   "range": "0 to +3 dB",
+   "below": "voice shrinks in the band",
+   "above": "voice shouts",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness range of a finished pop song",
+   "sweet": "4 to 7 LU",
+   "range": "3 to 15 LU",
+   "below": "flat",
+   "above": "quiet parts lost outside",
+   "moves": "classical and film above, club below",
+   "basis": "published"
+  },
+  {
+   "name": "Loudest passage above the average of the whole song",
+   "sweet": "2 to 4 LU",
+   "range": "1 to 6 LU",
+   "below": "no climax",
+   "above": "average far down, whole song is turned up by services",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Limiter for the contrast test",
+   "sweet": "3 dB of gain reduction on the loudest part",
+   "range": "1 to 6 dB",
+   "below": "shows nothing",
+   "above": "flattens anything",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With eyes closed you know at each change that a new section has begun, also at a whisper.",
+  "The first beat of the drop or chorus is the highest point of short-term loudness within the 16 bars around it.",
+  "Short-term values of the sections make steps that you planned, not a straight line.",
+  "With 3 dB of limiting on the output the steps shrink by less than about 1 to 2 LU.",
+  "The voice or lead seems equally close in verse and chorus.",
+  "After the song you don't reach for the volume knob, in a car as little as at home."
+ ],
+ "faults": [
+  {
+   "hear": "the drop or chorus feels small",
+   "cause": "what comes before is as loud, as low or as wide",
+   "fix": "thin the last 4 bars: lows out, narrower, 1 to 2 dB down, a short gap"
+  },
+  {
+   "hear": "the chorus is louder but not bigger",
+   "cause": "only the fader moved",
+   "fix": "add width, low end, another octave, or take more from the verse"
+  },
+  {
+   "hear": "the break jumps out louder than the beat",
+   "cause": "an output limiter was held down by kick and bass and lets go when they stop",
+   "fix": "lower the break by the gain reduction of the full part, see mixing-into-a-chain"
+  },
+  {
+   "hear": "intro thin and cold",
+   "cause": "its parts have their lows cut for a kick that isn't there",
+   "fix": "a separate low pad for intro and break, or the low cut opened there"
+  },
+  {
+   "hear": "the first bars after the drop are blurred",
+   "cause": "a tail or a low lead runs over kick and bass",
+   "fix": "cut the tail at the bar line, high-pass it, start the lead higher"
+  },
+  {
+   "hear": "a roll sounds stronger than the groove after it",
+   "cause": "full kicks over a running bass",
+   "fix": "cut the lows of the roll kicks but leave the first hit whole, or stop the bass"
+  },
+  {
+   "hear": "two sections don't belong together",
+   "cause": "all changes at one point",
+   "fix": "let a tail of the old section run softly into the new one, lows and low mids cut, turned down"
+  },
+  {
+   "hear": "stop and go in every fill",
+   "cause": "percussion is taken out and in again",
+   "fix": "keep percussion running through small fills, remove it only before a real break"
+  },
+  {
+   "hear": "quiet parts vanish on a phone or in a car",
+   "cause": "range too wide for the place",
+   "fix": "lift the quiet sections by 2 to 3 dB, leave the loud ones"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Steps upward",
+   "change": "Each chorus a little fuller than the last, one new part each time. Wins for songs."
+  },
+  {
+   "name": "One height with holes",
+   "change": "The groove stays at one level all through, contrast comes from breaks and short gaps. Wins for dance music and for DJs, who need even levels."
+  },
+  {
+   "name": "One slow curve",
+   "change": "No steps, one rise over minutes. Wins for ambient, post-rock and film."
+  },
+  {
+   "name": "Contrast by cleanness",
+   "change": "One section exact and static, the next rough and colourful with its own drum group and processing. Marks a new scene more strongly than a new melody."
+  },
+  {
+   "name": "Measured by stages",
+   "change": "Take the curve of a reference at several stages: kick and bass alone, with percussion, full. Compare the same stages in your track. A wrong part shows where it enters, not in an average."
+  },
+  {
+   "name": "Two versions",
+   "change": "For film or cinema full range and deep lows, for home and earbuds a separate mix with both reduced. See mixes-for-club-and-stream."
+  }
+ ],
+ "notes": [
+  "Common belief: loud masters have no dynamics between sections. A study of released records found that the crest factor, the distance from average to peak, fell by about 3 dB from the early 1980s on, but no clear fall of loudness range after 1991. Limiting flattened hits, not song form.",
+  "The same shows in the world's top ten songs of early 2024: average -8.3 LUFS for the whole song, loudest passage about -6, range from section to section not strongly linked to loudness.",
+  "Use the right window: momentary (0.4 s) for a hit or word, short-term (3 s) to compare sections, integrated for the whole file only.",
+  "An extra attack layer that helps a lead in the busy part is mute in the empty one.",
+  "Extra kicks and older styles: some goa tracks let roll and bass run together. It is a choice, but on small speakers you can't hear what it does in the lows.",
+  "In a break, open one pattern slowly from narrow to full width while its partner drops out. The same notes become deeper.",
+  "In games the sections are states: the mix changes levels of voice, music and effects as the scene changes, and for small speakers it lifts ambience and music. See game-audio.",
+  "How far a master may push the loud sections against the quiet ones is a matter for the mastering guide.",
+  "For a program: compute short-term loudness per section, take the median of each, and compare with a planned list of steps. Flag any build whose last 3 s exceed the first 3 s after the change."
+ ],
+ "refs": [
+  {
+   "name": "EBU Tech 3341, loudness metering, version 4, November 2023",
+   "url": "https://tech.ebu.ch/docs/tech/tech3341.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU Tech 3342, loudness range",
+   "url": "https://tech.ebu.ch/docs/tech/tech3342.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Mastering trends in 2024, iZotope, July 2024",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The end of the loudness war?, Sound On Sound",
+   "url": "https://www.soundonsound.com/techniques/end-loudness-war",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Dynamic range and the loudness war, Sound On Sound",
+   "url": "https://www.soundonsound.com/sound-advice/dynamic-range-loudness-war",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "level-automation",
+  "static-mix",
+  "order-of-mixing",
+  "flat-mix",
+  "loudness-while-mixing",
+  "stereo-width",
+  "peaks-and-average-level",
+  "risers-and-impacts"
+ ],
+ "terms": [
+  "dynamics between sections",
+  "macro dynamics",
+  "loudness range",
+  "LRA",
+  "drop",
+  "chorus lift",
+  "contrast",
+  "verse and chorus",
+  "break",
+  "build",
+  "short-term loudness",
+  "energy"
+ ]
+}

@@ -1,0 +1,625 @@
+{
+ "slug": "multiband-compression",
+ "title": "Multiband compression",
+ "section": "dynamics",
+ "summary": "A crossover splits the sound into two to six ranges and each gets its own compressor. It evens out one range without moving the others, and it changes the sound a little even when it does nothing.",
+ "choose": "When a single range is unsteady and the rest is fine: a bass whose low notes jump, a voice that gets boomy close to the microphone and hard when loud, a group whose bottom pumps the top. It is the right tool for wide ranges that move together. For one ringing tone or a narrow fault take dynamic-eq, which leaves the signal alone until it acts. For a fixed surplus take a fixed EQ. For esses see de-essing. If the whole part moves in level, use one plain compressor (compressor-controls). If you can treat the one track that causes it, do that and leave the group alone.",
+ "why": "A single compressor hears the loudest range, nearly always the lows, and turns everything down with it. Split first, and a kick no longer pulls the hats down. The price is in the split. Low-pass and high-pass parts add up to a flat level again only because each split point (crossover) turns the phase: the lows arrive a few ms later than the highs. This happens with every knob at zero. One such split is hardly heard, but it moves a bass against a kick that was aligned with it, and it makes the wave taller or flatter. The second price is balance: each band with its own gain is also an equalizer that never rests.",
+ "steps": [
+  "Say which range is wrong and when: \"below 120 Hz the notes jump by 6 dB\", \"2 to 5 kHz hurts on loud words\". One sentence, one band. Start with one active band, not with four.",
+  "Put the tool in and set nothing. Compare with a real bypass. If the bass already sounds different or thinner, move the lowest split or choose another mode (step 3). Never leave an idle one in a chain: take it out.",
+  "Set the split points beside the body of the part, not through it. Solo the band and move its edges until it holds the fault and little else. On a bass alone keep the lowest split above about 450 Hz, on a whole group with kick and bass set it at 100 to 150 Hz. On a single sound use the normal mode, on a full mix the linear phase or the \"no splitting\" mode if the tool has one.",
+  "While the band is soloed set the times. Longer in the lows, shorter in the highs: attack 20 to 30 ms and release 150 to 250 ms below 120 Hz, attack 1 to 5 ms and release 30 to 60 ms above 5 kHz. Listen for buzz on low notes: that means release or attack is too short.",
+  "Un-solo. From here on judge only in the full sound. Lower the threshold until the band moves on the bad moments and rests on the good ones. Ratio 2:1 for evening out, up to 4:1 for a fault. 1 to 3 dB on groups, 4 to 6 dB on a single hard range of a voice.",
+  "Give each band back what it lost, by its own make-up, not by one gain for all. With one common gain the band that was hardly reduced, mostly the lows, suddenly leaps out.",
+  "Match the total level and compare with bypass, then listen to the tone, not to the dynamics: is it brighter or thinner than before? If so, trim the band gains by 0.5 to 1 dB, or go back to the EQ and correct there.",
+  "If the feel is right but the top or the bottom is taken too much, tilt all bands a little (threshold or amount up at one end, down at the other). Do not start again band by band: round after round of compress and add gain ends loud and muddy.",
+  "Check kick and bass together again, also in mono, and move the later one if needed (kick-and-bass-phase)."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Four bands for a group or a full mix",
+   "basis": "estimate",
+   "text": "Where to split and what each band is for. The idea of more punch at the bottom and only evenness above is taught, the numbers are ours. Fewer bands are better: use only those you can give a reason for.",
+   "rows": [
+    {
+     "name": "Low",
+     "from": 20,
+     "to": 120,
+     "note": "attack 30 ms, release 200 ms, 2:1: the front of the kick stays, tails even out"
+    },
+    {
+     "name": "Low mid",
+     "from": 120,
+     "to": 500,
+     "note": "attack 15 ms, release 120 ms, 1.5:1 to 2:1: holds thick moments of several parts together"
+    },
+    {
+     "name": "High mid",
+     "from": 500,
+     "to": 5000,
+     "note": "attack 10 ms, release 80 ms, 1.5:1: voice and leads, touch it least"
+    },
+    {
+     "name": "High",
+     "from": 5000,
+     "to": 20000,
+     "note": "attack 3 ms, release 50 ms, 2:1: single sharp hats and esses"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Jobs for one or two bands",
+   "basis": "estimate",
+   "text": "The first three rows are taught except where marked, the last three are our starting points. Reduction is what the band's meter shows on the bad moments.",
+   "head": [
+    "Job",
+    "Band",
+    "Ratio",
+    "Attack",
+    "Release",
+    "Reduction"
+   ],
+   "rows": [
+    [
+     "Voice hard when loud",
+     "2 to 5 kHz",
+     "4:1",
+     "10 to 20 ms",
+     "50 to 100 ms",
+     "4 to 6 dB, none on soft words"
+    ],
+    [
+     "Singer moves to and from the microphone",
+     "below 300 Hz",
+     "2:1 to 3:1 (ours)",
+     "10 ms",
+     "40 ms",
+     "2 to 5 dB (ours)"
+    ],
+    [
+     "Singer turns the head",
+     "above 5 kHz",
+     "2:1 (ours)",
+     "1 ms",
+     "1 ms",
+     "2 to 4 dB (ours)"
+    ],
+    [
+     "Uneven low notes of a bass guitar",
+     "below 200 Hz",
+     "3:1 to 4:1",
+     "20 ms",
+     "150 ms",
+     "3 to 6 dB"
+    ],
+    [
+     "Palm-muted guitars that boom",
+     "80 to 250 Hz",
+     "3:1 to 4:1",
+     "5 to 10 ms",
+     "80 to 120 ms",
+     "3 to 6 dB, none on open chords"
+    ],
+    [
+     "Piano or acoustic guitar that thickens on low chords",
+     "100 to 350 Hz",
+     "2:1",
+     "20 ms",
+     "200 ms",
+     "2 to 4 dB"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How late an idle split makes the lows",
+   "basis": "worked",
+   "text": "Delay of each frequency behind a common 24 dB per octave split with nothing set. A split at 100 Hz holds the kick's body back by about 5 ms, one at 450 Hz by 1 ms. Two splits add up.",
+   "x": "Hz",
+   "y": "ms late",
+   "low": 0,
+   "high": 6,
+   "lines": [
+    {
+     "name": "Split at 100 Hz",
+     "points": [
+      [
+       20,
+       4.7
+      ],
+      [
+       40,
+       5.1
+      ],
+      [
+       60,
+       5.4
+      ],
+      [
+       100,
+       4.5
+      ],
+      [
+       150,
+       2.4
+      ],
+      [
+       200,
+       1.3
+      ],
+      [
+       300,
+       0.5
+      ],
+      [
+       400,
+       0.3
+      ],
+      [
+       600,
+       0.1
+      ]
+     ],
+     "text": "5.3 ms at 50 Hz, 4.5 ms at 100 Hz"
+    },
+    {
+     "name": "Split at 200 Hz",
+     "points": [
+      [
+       20,
+       2.3
+      ],
+      [
+       40,
+       2.3
+      ],
+      [
+       60,
+       2.4
+      ],
+      [
+       100,
+       2.6
+      ],
+      [
+       150,
+       2.7
+      ],
+      [
+       200,
+       2.3
+      ],
+      [
+       300,
+       1.2
+      ],
+      [
+       400,
+       0.7
+      ],
+      [
+       600,
+       0.3
+      ]
+     ],
+     "text": "2.4 ms at 50 Hz, 2.6 ms at 100 Hz"
+    },
+    {
+     "name": "Split at 450 Hz",
+     "points": [
+      [
+       20,
+       1.0
+      ],
+      [
+       40,
+       1.0
+      ],
+      [
+       60,
+       1.0
+      ],
+      [
+       100,
+       1.0
+      ],
+      [
+       150,
+       1.1
+      ],
+      [
+       200,
+       1.2
+      ],
+      [
+       300,
+       1.2
+      ],
+      [
+       400,
+       1.1
+      ],
+      [
+       600,
+       0.7
+      ]
+     ],
+     "text": "1 ms, nearly even through the whole bass"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Why the mix knob can hollow it out",
+   "basis": "worked",
+   "text": "A split at 120 Hz (24 dB per octave, nothing compressed) mixed with the untouched sound. At half and half the two cancel completely at the split point, since the split has turned that frequency upside down. Shown down to -24 dB. Tools that correct the dry path do not do this.",
+   "x": "Hz",
+   "y": "level, dB",
+   "low": -24,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Mix 50 %",
+     "points": [
+      [
+       20,
+       -0.2
+      ],
+      [
+       40,
+       -1.1
+      ],
+      [
+       60,
+       -2.8
+      ],
+      [
+       80,
+       -5.9
+      ],
+      [
+       100,
+       -12.0
+      ],
+      [
+       110,
+       -18.3
+      ],
+      [
+       120,
+       -24
+      ],
+      [
+       130,
+       -19.0
+      ],
+      [
+       140,
+       -13.4
+      ],
+      [
+       160,
+       -8.4
+      ],
+      [
+       200,
+       -4.4
+      ],
+      [
+       250,
+       -2.5
+      ],
+      [
+       300,
+       -1.6
+      ],
+      [
+       400,
+       -0.9
+      ],
+      [
+       500,
+       -0.5
+      ]
+     ],
+     "text": "a full hole at 120 Hz"
+    },
+    {
+     "name": "Mix 30 %",
+     "points": [
+      [
+       20,
+       -0.2
+      ],
+      [
+       40,
+       -0.9
+      ],
+      [
+       60,
+       -2.2
+      ],
+      [
+       80,
+       -4.2
+      ],
+      [
+       100,
+       -6.7
+      ],
+      [
+       110,
+       -7.6
+      ],
+      [
+       120,
+       -8.0
+      ],
+      [
+       130,
+       -7.7
+      ],
+      [
+       140,
+       -7.0
+      ],
+      [
+       160,
+       -5.5
+      ],
+      [
+       200,
+       -3.3
+      ],
+      [
+       250,
+       -2.0
+      ],
+      [
+       300,
+       -1.3
+      ],
+      [
+       400,
+       -0.7
+      ],
+      [
+       500,
+       -0.4
+      ]
+     ],
+     "text": "8 dB missing at 120 Hz"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Number of active bands",
+   "sweet": "1 or 2",
+   "range": "1 to 4",
+   "below": "none: you need another tool",
+   "above": "nobody can say what the sum does, tone wanders",
+   "moves": "many hundreds of narrow bands are another tool, see notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lowest split on a bass alone",
+   "sweet": "above 450 Hz",
+   "range": "400 to 600 Hz",
+   "below": "the wave of the bass changes with nothing set, near 225 Hz plainly",
+   "above": "the low band holds growl as well as fundamental",
+   "moves": "split the bass into separate layers instead and nothing is turned, see bass-bands",
+   "basis": "once"
+  },
+  {
+   "name": "Lowest split on a group with kick and bass",
+   "sweet": "about 120 Hz",
+   "range": "80 to 200 Hz",
+   "below": "only sub is held, thump stays wild",
+   "above": "low mids and voices move with the kick",
+   "moves": "above the kick's body, not through it",
+   "basis": "once"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "1.5:1 to 3:1",
+   "range": "1.2:1 to 5:1",
+   "below": "no effect to hear",
+   "above": "the range goes flat and the tone with it",
+   "moves": "4:1 for one hard range that acts on a few words only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction per band, group or mix",
+   "sweet": "1 to 3 dB",
+   "range": "0.5 to 6 dB",
+   "below": "ask why it is there",
+   "above": "tone changes with every note, lifeless",
+   "moves": "4 to 6 dB on a single hard range of a voice",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release, low band against high band",
+   "sweet": "150 to 250 ms low, 30 to 60 ms high",
+   "range": "80 to 500 ms low, 10 to 150 ms high",
+   "below": "low notes buzz, highs flutter",
+   "above": "the band never comes back, the range is just turned down",
+   "moves": "shorter at high tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack, low band against high band",
+   "sweet": "20 to 30 ms low, 1 to 5 ms high",
+   "range": "5 to 60 ms low, 0.5 to 20 ms high",
+   "below": "kick loses its front, tops go dull",
+   "above": "peaks pass untouched",
+   "moves": "long at the bottom, so that the punch sits there and nowhere else",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slope of a split you build yourself",
+   "sweet": "24 dB an octave, Linkwitz-Riley type (bands at -6 dB where they cross)",
+   "range": "12 to 48 dB an octave",
+   "below": "ranges overlap, one band hears the other",
+   "above": "ringing at the split",
+   "moves": "the 12 dB type needs one band turned upside down, 24 and 48 dB do not; plain Butterworth pairs add up to a bump of 3 dB",
+   "basis": "published"
+  },
+  {
+   "name": "Look-ahead",
+   "sweet": "about 2 ms",
+   "range": "0 to 5 ms",
+   "below": "sharp peaks slip by",
+   "above": "a dip before the hit",
+   "moves": "0 when somebody plays through it",
+   "basis": "once"
+  },
+  {
+   "name": "Idle or phase-only splits in one chain",
+   "sweet": "0",
+   "range": "0 to 3",
+   "below": "nothing lost",
+   "above": "lows arrive clearly later, ten in a row wobble",
+   "moves": "about six turns in total on purpose, for a crisp synthetic bass",
+   "basis": "once"
+  },
+  {
+   "name": "Mix knob",
+   "sweet": "100 %, less amount instead",
+   "range": "30 to 100 %, if the tool corrects the dry path",
+   "below": "no effect left",
+   "above": "cannot be higher",
+   "moves": "sweep it and listen for a hollow tone",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The band's meter rests during the good moments and moves on the bad ones. A band that is down all the time is an EQ cut: use one.",
+  "At matched level, with your eyes closed, you hear a steadier range, not a different tone.",
+  "With all thresholds at the top, in and out of the chain sound the same on kick and bass, also in mono.",
+  "Mute the highs: the low band still sounds like the instrument, with no buzz and no gaps.",
+  "The kick is still the event with the most punch. If hats, leads and voice hit as hard, the low end no longer stands out."
+ ],
+ "faults": [
+  {
+   "hear": "bass lost weight or changed shape although nothing is set",
+   "cause": "a split runs through its body",
+   "fix": "split above 450 Hz, or a mode without splitting, or dynamic-eq"
+  },
+  {
+   "hear": "the low end suddenly leaps out",
+   "cause": "one common make-up gain: the least reduced band gains most",
+   "fix": "make-up for each band by its own reduction"
+  },
+  {
+   "hear": "hollow, phasey tone",
+   "cause": "mixed with the dry sound by the mix knob or on a second channel",
+   "fix": "100 % wet, linear phase, or a tool that corrects it"
+  },
+  {
+   "hear": "flat, small and loud",
+   "cause": "all bands work all the time",
+   "fix": "half the reduction, then switch bands off one by one and keep those you miss"
+  },
+  {
+   "hear": "highs hiss or bite",
+   "cause": "high band pushed up or pumping, typical for hard up-and-down settings",
+   "fix": "lower that band's output 2 to 3 dB, mix down to 20 %, longer release on top"
+  },
+  {
+   "hear": "the hit lost its snap after a linear phase split",
+   "cause": "quiet ringing before the hit (pre-ringing), lifted by later compression",
+   "fix": "normal or dynamic mode on drums, gentler slopes"
+  },
+  {
+   "hear": "kick and bass no longer lock",
+   "cause": "only one of them goes through a split",
+   "fix": "put the tool in before you align, or both through the same one"
+  },
+  {
+   "hear": "audible pump in fast music",
+   "cause": "release of the high bands too short or in odd time",
+   "fix": "longer times on the upper bands, leave the bass"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Lows only, raised from below",
+   "change": "One split at 120 Hz with the steepest slope. Peak detector, threshold between the peaks of the bass (below it) and of the kick (above it), about 2:1. The kick is pulled a little towards the bass, then the band is raised as a whole. Tails of both gain length. The band's output is at the same time a low shelf. If the lows were too loud, turn the band down a little: the low mids of the bass get clearer."
+  },
+  {
+   "name": "Another part as the key",
+   "change": "The low band of a melodic drum or pad listens to the bass: below about 325 Hz it makes way while the bass plays and fills the gaps when it rests. The top keeps going. See ducking."
+  },
+  {
+   "name": "Three modes",
+   "change": "Normal (minimum phase): no delay, fixed phase turn at each split, best on single sounds. Linear phase: no turn, long delay, ringing before hits, for a full mix without hard drums. Dynamic phase (moving filters, no splitting): nothing happens until a band moves, the first choice on a mix bus."
+  },
+  {
+   "name": "Hard up and down in three bands",
+   "change": "Lifts everything quiet and presses everything loud. Recognized at once: crisp, hissing, dense. Right for synths, effects and growling basses at 15 to 30 % mix, wrong for a deep soft pluck and for repair work on drums. It lifts the top, so take the highs down again in the EQ behind it. See upward-compression."
+  },
+  {
+   "name": "Groove out of the room of a drum loop",
+   "change": "On a hand drum group use up and down together: the quiet room and ghost hits come up, each loud hit pushes them down, and a new pulse appears. Overdo it, set release until the background breathes in tempo, pick the band where it sounds best, then back off."
+  },
+  {
+   "name": "Saturation tied to the reduction",
+   "change": "Some tools add harmonics only where and when a band is reduced. That warms the lows and leaves the rest clean. Try it on a group, compare with plain compression: often plain wins."
+  },
+  {
+   "name": "Split by hand",
+   "change": "Two or three copies, each with a low-pass or high-pass of 24 dB per octave at the same frequency. Lows under 300 Hz clean and steady, highs over 400 Hz driven and wide. See electric-bass and bass-bands."
+  }
+ ],
+ "notes": [
+  "Measured on our own two test mixes and a quiet piece: a single split at 120 Hz with nothing set raised the true peak by 0.3 to 1.35 dB at the same loudness. Compressing the lows at 2:1 then gave no headroom. Use it for evenness, not to win level.",
+  "Several idle units in a row spread the sound in time: highs first, lows behind. One is hardly heard, five are. A low end that should get tighter gets looser through the tool meant to repair it.",
+  "Many people who love a bass enhancer at its default setting love only this phase turn. An all-pass filter chain does the same with less load and with control (phase-and-polarity).",
+  "A widely used three-band unit splits at about 88 Hz and 2.5 kHz. A tone at 75 Hz leaves it turned by about 160 degrees with the amount at zero.",
+  "The turn can be undone by two all-pass filters at the same frequencies played in reverse phase, at the price of about 0.7 s of delay. Worth it only as a print, and only if the split must stay at the same place.",
+  "Tools with hundreds of bands (spectral compression) press each tone by itself. Listen to the removed part first, set the character between clean and dirty, lower the amount until you stop noticing it, then fine-tune threshold and ratio. Too much makes everything equally grey. See matching-and-automatic-eq.",
+  "A detector may hear something else than its band: only the lows of the mix, only the middle, only the sides. So kick and bass can move all bands. See detector-filters.",
+  "Oversampling on top of linear phase adds two kinds of ringing. A clean, slow multiband needs none (aliasing-and-oversampling).",
+  "On the finished stereo file the same tool follows other rules, with less than 2 dB per band. The mastering guide covers this."
+ ],
+ "refs": [
+  {
+   "name": "Linkwitz-Riley Crossovers: A Primer (RaneNote 160), Rane",
+   "url": "https://www.ranecommercial.com/legacy/note160.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Processing mode, multiband dynamics manual, FabFilter",
+   "url": "https://www.fabfilter.com/help/pro-mb/using/processingmode",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "dynamic-eq",
+  "compressor-controls",
+  "upward-compression",
+  "de-essing",
+  "bass-bands",
+  "linear-phase-eq",
+  "phase-and-polarity",
+  "mix-bus-chain"
+ ],
+ "terms": [
+  "multiband compressor",
+  "crossover",
+  "band split",
+  "frequency split",
+  "Linkwitz-Riley",
+  "dynamic phase",
+  "spectral compression",
+  "upward and downward compression",
+  "split-band compression",
+  "phase dispersion",
+  "make-up gain per band"
+ ]
+}

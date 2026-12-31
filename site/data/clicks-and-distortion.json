@@ -1,0 +1,421 @@
+{
+ "slug": "clicks-and-distortion",
+ "title": "Clicks and distortion",
+ "section": "faults",
+ "summary": "Ticks, crackle, buzz, sand or a rough edge that nobody wanted. Each kind has its own cause: a cut in the wave, an overload, gain that moves too fast, false tones, or a computer that cannot keep up. When it comes tells you which.",
+ "choose": "Come here for sounds that should not be there. If the tone is only too bright, harsh-mix. For hum and hiss, noise-and-hum. If the dirt is wanted and only too much, saturation. A bass that needs its click to be followed on small speakers has no fault: see the last fault line below.",
+ "why": "A click is a jump in the wave. It comes from a cut away from the zero line, a note that starts or ends without a fade, a gain that switches in an instant, or missing samples. Distortion is a bent wave: something ran into its ceiling, or a compressor followed the single swings of a low note. Bent low notes are heard at once, as buzz. Bent highs hide well, but in a digital tool their overtones fold back as tones that do not belong to the music.",
+ "steps": [
+  "Play the place three times. Same spot each time: it is in the audio or the settings, go on. Another spot each time, or gone when you stop other programs: the computer drops samples. Export the passage offline and listen to the file. Clean: raise the audio buffer to 512 or 1024 samples while mixing, print heavy tracks. Nothing in the mix is wrong.",
+  "Turn the monitor down by 10 dB, then try headphones on another device. If the distortion goes, it is the speaker, amplifier or the phone, not the mix. If a finished track at the same level rattles too, it is the system.",
+  "Bring it to one track: mute groups, then tracks, until it stops. Then bypass the first half of the effects on that track, then the second half, and so on. In four or five moves you have the tool or the bare clip.",
+  "It is the bare clip: zoom in at the spot. A step at a cut: fade in under 1 ms, fade out 2 to 5 ms, or crossfade. On short percussion at least 10 samples, one sample is too little. The same sample elsewhere in the song has the same fault: mend each one. A flat top in a recording is an overload that no fader can undo: use another take or a repair tool.",
+  "It comes at each note of a synth: start phase away from zero, or attack or release at 0 ms. Phase to zero, attack 1 to 3 ms, release 5 to 10 ms. If the note then sits badly against the kick, shift the whole track by samples, do not turn the phase back.",
+  "It comes with a tool: lower the level in front of the tool by 6 dB and raise it by 6 behind. If it is clean now, it was overload. Do this at every stage that models hardware or clips. Between channels a floating point program does no harm above 0 dBFS, but the output, a fixed-point file and many tools clip there. Keep output peaks under -1 dBTP.",
+  "It buzzes on low notes only: bypass compressors, limiters and clippers. A release of 10 ms bends a 50 Hz tone by 8 %. Set it to 100 ms or more, or add a hold of at least 10 ms. Behind a clipper raise the threshold until only the click is cut, not the body.",
+  "It is sand on cymbals or a whistle that falls while the melody rises: false tones. Oversampling 4 to 8 times on clippers and drive, or a low-pass at 10 to 14 kHz in front.",
+  "It is a tick on each kick in a pad or a reverb: the ducker acts late or jumps. Look-ahead or trigger 2 to 5 ms early, corners rounded by 5 to 10 ms. In a drawn curve look at both ends for a stray point: solo the bass and watch its level.",
+  "Listen again after each big clean-up. When the low rumble and the tails are gone, small ticks come out that nobody noticed before."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "When it happens says more than how it sounds.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Play it three times",
+     "another place each time",
+     "dropped samples",
+     "larger buffer, print heavy tracks"
+    ],
+    [
+     "Monitor 10 dB lower, other headphones",
+     "it is gone",
+     "speaker or amplifier",
+     "leave the mix alone"
+    ],
+    [
+     "Same spot, bare clip",
+     "a step in the wave",
+     "cut without a fade",
+     "0.5 ms in, 2 to 5 ms out"
+    ],
+    [
+     "Same spot, flat tops in the wave",
+     "clipped recording",
+     "overload before the program",
+     "other take, repair tool"
+    ],
+    [
+     "At each synth note",
+     "start or end of the note",
+     "phase, attack or release at 0",
+     "phase 0, 1 to 3 ms, 5 to 10 ms"
+    ],
+    [
+     "Level in front of a tool -6 dB",
+     "clean",
+     "that tool is overdriven",
+     "keep it, make up behind"
+    ],
+    [
+     "Low notes only",
+     "buzz",
+     "release too short, or the body is clipped",
+     "100 ms or hold 10 ms, higher threshold"
+    ],
+    [
+     "A rising glide",
+     "a second tone falls",
+     "false tones",
+     "4 to 8 times oversampling"
+    ],
+    [
+     "On each kick, in pads or tails",
+     "tick or lisp",
+     "ducker late or too steep",
+     "2 to 5 ms early, round corners"
+    ],
+    [
+     "Only the uploaded or coded file",
+     "rough at loud places",
+     "peaks between the samples",
+     "ceiling -1 dBTP, -2 for loud files"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A duck that comes late, and one that comes early",
+   "basis": "worked",
+   "text": "Gain of a pad around the front of a kick at 0 ms, 12 dB of ducking. With the late one pad and click overlap at full level for 3 ms: a tick. With 3 ms of look-ahead and a rounded corner the pad is out of the way in time.",
+   "lines": [
+    {
+     "name": "3 ms late, no rounding",
+     "points": [
+      [
+       -10,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3.3,
+       -12
+      ],
+      [
+       30,
+       -12
+      ]
+     ],
+     "text": "overlap, and a jump"
+    },
+    {
+     "name": "3 ms early, rounded",
+     "points": [
+      [
+       -10,
+       0
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -2,
+       -1.2
+      ],
+      [
+       -1,
+       -5
+      ],
+      [
+       0,
+       -9.5
+      ],
+      [
+       1,
+       -11.5
+      ],
+      [
+       3,
+       -12
+      ],
+      [
+       30,
+       -12
+      ]
+     ],
+     "text": "clean"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Short release bends low notes",
+   "basis": "worked",
+   "text": "Calculated for a 50 Hz tone 12 dB over the threshold at 4:1 with an attack of 0.1 ms. At 100 Hz it is about half. A hold of 10 ms removes it.",
+   "x": "release, ms",
+   "y": "distortion, %",
+   "low": 0,
+   "high": 9,
+   "lines": [
+    {
+     "name": "50 Hz",
+     "points": [
+      [
+       10,
+       8
+      ],
+      [
+       50,
+       2.5
+      ],
+      [
+       100,
+       1.3
+      ],
+      [
+       200,
+       0.7
+      ]
+     ],
+     "text": "8 % at 10 ms, 1.3 % at 100 ms"
+    },
+    {
+     "name": "100 Hz",
+     "points": [
+      [
+       10,
+       4
+      ],
+      [
+       50,
+       1.3
+      ],
+      [
+       100,
+       0.7
+      ],
+      [
+       200,
+       0.4
+      ]
+     ],
+     "text": "about half"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Fade at the end of a cut",
+   "sweet": "2 to 5 ms",
+   "range": "10 samples to 20 ms",
+   "below": "a tick",
+   "above": "the end is swallowed",
+   "moves": "one wave at 50 Hz lasts 20 ms: bass takes more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack and release of a synth sound that clicks",
+   "sweet": "1 to 3 ms, 5 to 10 ms",
+   "range": "0.3 to 10 ms, 2 to 30 ms",
+   "below": "click",
+   "above": "soft start, notes run together",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crossfade between takes in a held note",
+   "sweet": "1 to 2 waves, 5 to 10 ms at 200 Hz",
+   "range": "1 to 4 waves",
+   "below": "click",
+   "above": "short chorus",
+   "moves": "2 ms before a hard consonant, 30 to 100 ms in a breath",
+   "basis": "once"
+  },
+  {
+   "name": "Release on anything with sub",
+   "sweet": "100 ms or more",
+   "range": "50 to 500 ms",
+   "below": "buzz: 2.5 % at 50 ms, 8 % at 10 ms",
+   "above": "the level stays down",
+   "moves": "or a hold of half a wave, 10 ms at 50 Hz, 25 ms at 20 Hz",
+   "basis": "worked"
+  },
+  {
+   "name": "Length of flat tops",
+   "sweet": "under 1 ms if rare, under 0.2 ms if frequent",
+   "range": "up to 3 ms as an effect",
+   "below": "no fault",
+   "above": "heard as distortion",
+   "moves": "low notes show it first",
+   "basis": "once"
+  },
+  {
+   "name": "Ducker ahead of the hit",
+   "sweet": "2 to 5 ms",
+   "range": "0 to 10 ms",
+   "below": "tick on the front",
+   "above": "the part ends audibly before the hit",
+   "moves": "more with heavy processing in front of the trigger. One set-up needed 2.7 ms",
+   "basis": "once"
+  },
+  {
+   "name": "Oversampling of a hard clipper",
+   "sweet": "8 times",
+   "range": "2 to 16 times",
+   "below": "sand, falling whistle",
+   "above": "load for nothing",
+   "moves": "soft drive 2 to 4 times",
+   "basis": "published"
+  },
+  {
+   "name": "True peak of a file that will be coded",
+   "sweet": "-1 dBTP",
+   "range": "-2 to -0.1 dBTP",
+   "below": "no harm",
+   "above": "crackle on playback",
+   "moves": "-2 for files louder than about -14 LUFS",
+   "basis": "published"
+  },
+  {
+   "name": "Channel meter of a club mixer",
+   "sweet": "average at 0, peaks near +6",
+   "range": "-6 to +6 dB",
+   "below": "noise, weak",
+   "above": "distortion, not volume. At a steady +10 turn the channel gain down",
+   "moves": "the fader does not help: the meter and the overload sit in front of it. Other makes ask for peaks at 0: read the manual",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "The passage is clean in solo at high level on headphones, three times in a row.",
+  "The exported file sounds like the session.",
+  "A held bass note is as smooth with the compressor as without it.",
+  "No output or tool meter is at its red mark in the loudest bar, and the true peak of the file is at or under -1 dBTP.",
+  "Every pad and tail ducks without a tick in solo."
+ ],
+ "faults": [
+  {
+   "hear": "a crackle that comes and goes over the whole system",
+   "cause": "buffer too small, or two devices with unlinked digital clocks",
+   "fix": "512 to 1024 samples, one device as clock for all"
+  },
+  {
+   "hear": "a tick each time the loop comes round",
+   "cause": "end and start do not meet",
+   "fix": "cut on the beat, fade over 10 samples to 5 ms"
+  },
+  {
+   "hear": "a small burst of bass under each kick",
+   "cause": "the drawn curve has a stray value at its end",
+   "fix": "one more zero point at the end, or start the curve a degree later"
+  },
+  {
+   "hear": "zipper noise when a control moves",
+   "cause": "automation in steps",
+   "fix": "a ramp of 5 to 20 ms, or a smoothed control"
+  },
+  {
+   "hear": "an echo grows until it roars",
+   "cause": "feedback at or over 100 %, or boosts in its loop",
+   "fix": "a limiter and a high cut inside the return, feedback under 80 %"
+  },
+  {
+   "hear": "distorted though every meter is green",
+   "cause": "the recording or sample is clipped, or a tool clips inside",
+   "fix": "look at the wave, bypass in halves"
+  },
+  {
+   "hear": "the bass has a sharp tick at each note, and you need it on small speakers",
+   "cause": "a saw started at its top corner",
+   "fix": "keep it and lower it: this click carries the line. If it is missing, look at the start phase before you add treble"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Print and mend",
+   "change": "If a ducked tail ticks at a few places only, render it and fade those spots by hand. Faster than hunting settings."
+  },
+  {
+   "name": "Spectral repair",
+   "change": "A single click or lip noise in a voice: a repair tool on that spot of some ms. For more than a few per line re-record."
+  },
+  {
+   "name": "Hide it",
+   "change": "A rare overload under 1 ms in a dense part goes unheard. Test with the mix playing before you spend an hour."
+  },
+  {
+   "name": "Make it a sound",
+   "change": "Move the drive to a parallel path 10 to 18 dB under the drums and keep the main path clean (parallel-distortion)."
+  }
+ ],
+ "notes": [
+  "A 32-bit float file of the mix with peaks over 0 dBFS can be turned down later without damage. A 24-bit one cannot.",
+  "High sounds take much more clipping than low ones and even seem livelier. As long as the low body of the wave stays round on a scope for this one channel, you are safe.",
+  "The attack knob of a compressor says how slowly the reduction sets in, look-ahead says how early. On some duckers the knob called attack does the second: try it.",
+  "Steps of a normal track delay are often too coarse for a fit of kick and bass. Use a sample delay.",
+  "A tick of a loop-cutting effect goes away when the cut lies exactly on the beat."
+ ],
+ "refs": [
+  {
+   "name": "Oversampling, limiter manual",
+   "url": "https://www.fabfilter.com/help/pro-l/using/oversampling",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Loudness normalization, Spotify for Artists",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Club mixer, user guide, channel levels",
+   "url": "https://support.allen-heath.com/hc/en-gb/articles/43053562464017-Xone-96-User-Guide",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Club mixer of another maker, operating instructions",
+   "url": "https://www.adorama.com/col/productManuals/PIDJMV10LF.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "clean-up-and-editing",
+  "clipping",
+  "aliasing-and-oversampling",
+  "gain-staging",
+  "attack-and-release",
+  "ducking",
+  "latency-and-alignment",
+  "sample-rate-and-bit-depth"
+ ],
+ "terms": [
+  "click",
+  "pop",
+  "crackle",
+  "clipping",
+  "distorted",
+  "buzz",
+  "glitch noise",
+  "tick",
+  "dropouts",
+  "overload",
+  "digital noise"
+ ]
+}

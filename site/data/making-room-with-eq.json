@@ -1,0 +1,473 @@
+{
+ "slug": "making-room-with-eq",
+ "title": "Making room with EQ",
+ "section": "eq",
+ "summary": "Two parts that are strongest in the same range hide each other. Give each a place where it leads and take that place out of the others, in small cuts, so that all can be heard at ordinary levels.",
+ "choose": "Use it when two parts that play at the same time fight for one range and both have to stay. Try cheaper ways first: lower one, move it an octave, shift it in the rhythm or to the side (masking, panning, sounds-that-fit). If they never sound together, there is nothing to separate. If the clash comes and goes, a cut that moves is better than a fixed one (dynamic-eq, ducking). In sparse music, a duo or a piano song, keep parts full: there room is not scarce.",
+ "why": "The ear sorts sound into overlapping filters, about 46 Hz wide at 200 Hz and 133 Hz at 1 kHz. Inside one filter the stronger part wins and the other is gone. You cannot hear all of every part anyway, so you decide which piece of each you hear. A part is recognized by its focus, a zone of about an octave. Take away what lies outside it and in the mix nobody misses it, because another part fills that range. The gain is mostly a sum: one cut of 2 dB is nothing, twenty of them are a clear mix.",
+ "steps": [
+  "Write the parts in order of importance for this section, for example voice, kick, snare, bass, guitars, pads. The lower one always gives way to the higher one.",
+  "Find the focus of each: solo it, sweep a wide bell (+6 dB, Q 1) and note where it is most itself: words, growl, pick, sparkle. An analyser shows the strongest region as a check. Write it down in Hz.",
+  "Compare the lists. Mark each pair with a focus less than an octave apart that sounds at the same time. Only these need work.",
+  "Clear the ends first: high-pass what has no job in the lows, turn down the top of what has no job there with a shelf of -3 to -6 dB (high-pass-filters, eq-shapes). In many mixes that is already half of the way.",
+  "Now cut the less important part of a pair at the focus of the other: Q 1, -3 dB, with the full mix running. Move the centre by a third of an octave each way and stay where the leading part steps forward most. Then set the depth: as small as still works, usually 2 to 4 dB.",
+  "If that is not enough, mirror it: +1.5 dB on the leading part at the same place. Two moderate moves clear as much as one large one and damage less.",
+  "Do single clear sounds first, then groups and samples that hold several instruments. The mixed ones spread everywhere, so they are fitted into what is left.",
+  "Judge three ways: alone, with the group, with everything. A part that has become thin alone and right in the mix is finished. Do not repair it in solo.",
+  "Bypass all these equalizers together at matched loudness, then one by one. All together must make a clear difference. Take out each one that you do not miss.",
+  "Go through the piece. In an open section without the rival the cut part may sound empty: automate the cut away there."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Three synths share one spectrum",
+   "basis": "estimate",
+   "text": "The first has its weight at 600 Hz, the second lives on top, the third holds the low middle. What one loses is the place of another. The plan and the corner at 200 Hz are taught, the other amounts are ours.",
+   "curves": [
+    {
+     "name": "Middle, focus 600 Hz",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 3000,
+       "db": -5
+      }
+     ]
+    },
+    {
+     "name": "Bright, focus 5 kHz",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 600,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 800,
+       "db": -3,
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Low, focus 200 Hz",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 600,
+       "db": -4,
+       "q": 1
+      },
+      {
+       "shape": "low-pass",
+       "hz": 2000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Voice and guitars, mirrored",
+   "basis": "estimate",
+   "text": "One place near 3.8 kHz for the words, up on the voice and down on the guitar group. That it is done on both sides is taught, the gains are ours.",
+   "curves": [
+    {
+     "name": "Guitars",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3800,
+       "db": -2.5,
+       "q": 1.2
+      }
+     ]
+    },
+    {
+     "name": "Voice",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3800,
+       "db": 1.5,
+       "q": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Kick and bass on A1",
+   "basis": "estimate",
+   "text": "The bass has partials at 55, 110 and 165 Hz. The kick is lowered slightly at two of them, the bass gives way to the kick's click and knock. Other notes, other numbers.",
+   "curves": [
+    {
+     "name": "Kick",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 110,
+       "db": -2,
+       "q": 3
+      },
+      {
+       "shape": "bell",
+       "hz": 165,
+       "db": -2,
+       "q": 3
+      }
+     ]
+    },
+    {
+     "name": "Bass",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -2,
+       "q": 1.4
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": -3,
+       "q": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who leads where",
+   "basis": "estimate",
+   "text": "Two plans to start from. The dark part is the focus that others leave alone. Overlap outside it is normal.",
+   "rows": [
+    {
+     "name": "Dance: kick",
+     "from": 40,
+     "to": 6000,
+     "core": [
+      45,
+      60
+     ],
+     "note": "second focus at 2 to 5 kHz for the click"
+    },
+    {
+     "name": "Dance: bass",
+     "from": 50,
+     "to": 2500,
+     "core": [
+      60,
+      150
+     ],
+     "note": ""
+    },
+    {
+     "name": "Dance: gritty low synth",
+     "from": 150,
+     "to": 1500,
+     "core": [
+      200,
+      450
+     ],
+     "note": "stays under the middle synth"
+    },
+    {
+     "name": "Dance: acid, main synth",
+     "from": 300,
+     "to": 5000,
+     "core": [
+      600,
+      1500
+     ],
+     "note": "lows and highs trimmed"
+    },
+    {
+     "name": "Dance: squelch, lead",
+     "from": 700,
+     "to": 9000,
+     "core": [
+      1500,
+      4000
+     ],
+     "note": "high-passed far up"
+    },
+    {
+     "name": "Dance: hats, sparkle",
+     "from": 3000,
+     "to": 18000,
+     "core": [
+      8000,
+      14000
+     ],
+     "note": "the only owner of the top"
+    },
+    {
+     "name": "Band: bass guitar",
+     "from": 40,
+     "to": 3000,
+     "core": [
+      60,
+      150
+     ],
+     "note": "pick at 700 Hz to 1.5 kHz"
+    },
+    {
+     "name": "Band: guitars",
+     "from": 100,
+     "to": 6000,
+     "core": [
+      500,
+      1500
+     ],
+     "note": "dip where the words are"
+    },
+    {
+     "name": "Band: keys",
+     "from": 150,
+     "to": 8000,
+     "core": [
+      250,
+      600
+     ],
+     "note": "or up at 1.5 to 3 kHz, not both"
+    },
+    {
+     "name": "Band: voice",
+     "from": 100,
+     "to": 14000,
+     "core": [
+      1500,
+      4000
+     ],
+     "note": "body at 150 to 400 Hz"
+    },
+    {
+     "name": "Band: cymbals",
+     "from": 400,
+     "to": 18000,
+     "core": [
+      8000,
+      14000
+     ],
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Cut on the part that gives way",
+   "sweet": "2 to 4 dB",
+   "range": "1 to 8 dB",
+   "below": "the other part gains nothing",
+   "above": "hollow, the part is only filler",
+   "moves": "deeper on pads, noise, effects",
+   "basis": "estimate"
+  },
+  {
+   "name": "Q of the cut",
+   "sweet": "0.8 to 1.5",
+   "range": "0.5 to 4",
+   "below": "the part gets quieter as a whole",
+   "above": "only one note makes room",
+   "moves": "narrower for partials of a bass (3 to 4)",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift on the leading part",
+   "sweet": "0 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "fine, the cut alone is enough",
+   "above": "the lead turns hard, and covers the next part",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance between two foci",
+   "sweet": "1 octave",
+   "range": "0.5 to 3 octaves",
+   "below": "they read as one sound",
+   "above": "a gap that another part should fill",
+   "moves": "can be closer when rhythm, place or tone differ",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on a middle synth with focus near 600 Hz",
+   "sweet": "200 Hz",
+   "range": "120 to 300 Hz",
+   "below": "covers the bass",
+   "above": "loses its own body",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Cuts in the kick at partials of the bass",
+   "sweet": "1 to 3 dB at 2 partials",
+   "range": "0 to 5 dB at 3 partials",
+   "below": "bass and kick melt together",
+   "above": "hollow kick",
+   "moves": "moves with the key. Useless if the bass changes notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place for the words of a voice",
+   "sweet": "2 to 5 kHz",
+   "range": "1 to 6 kHz",
+   "below": "vowels only",
+   "above": "only esses get free",
+   "moves": "one engineer's example lies at 3.8 kHz",
+   "basis": "several"
+  },
+  {
+   "name": "Dip in the bass against a kick with much middle",
+   "sweet": "-3 to -2 dB above 200 Hz",
+   "range": "-6 to 0 dB",
+   "below": "knock and bass blur",
+   "above": "the bass vanishes on small speakers",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift of the bass's top so that it reads",
+   "sweet": "+1 to +2 dB above 1.2 kHz",
+   "range": "0 to +5 dB",
+   "below": "only felt, not followed",
+   "above": "an obvious click",
+   "moves": "set it in the full mix, alone you hardly hear it. The place is taught, the amount is ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room for a voice in a finished beat",
+   "sweet": "200 to 300 Hz and 2 to 5 kHz, middle channel, only while the voice sounds",
+   "range": "0 to 5 dB",
+   "below": "the voice sits on top of the beat",
+   "above": "snare and lead of the beat duck audibly",
+   "moves": "see voice-over-a-finished-beat",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Lower the leading part by 2 dB: it can still be followed.",
+  "Bypass all cuts at the same loudness: the mix closes up, one or two parts drop back.",
+  "Each part has one range in which it is on top. Mute it, and you can name what is missing.",
+  "No part needed a fader move of more than 1 to 2 dB after the cuts. If one did, it had been covered and turned up.",
+  "In mono the two parts can still be told apart."
+ ],
+ "faults": [
+  {
+   "hear": "everything is clear, but thin and cold",
+   "cause": "every part cut, nobody left with a body",
+   "fix": "give the low middle back to one or two parts, see thin-mix"
+  },
+  {
+   "hear": "no difference after ten cuts",
+   "cause": "the parts play the same notes in the same octave at the same time",
+   "fix": "change octave, rhythm or sound"
+  },
+  {
+   "hear": "the clash returns on one note of the bar",
+   "cause": "a slide or melody walks into the other's focus",
+   "fix": "check moving notes. A bass that glides up to 160 Hz meets the kick's punch: dip there, or shorten the slide"
+  },
+  {
+   "hear": "the mix is a row of separate boxes",
+   "cause": "no overlap left",
+   "fix": "open the filters again by a third of an octave, let neighbours touch"
+  },
+  {
+   "hear": "a cut on the mix bus freed the voice but dulled the snare",
+   "cause": "the sum was treated, not the culprit",
+   "fix": "find the fault on the bus, repair it on the channel"
+  },
+  {
+   "hear": "a layer slides out of its band in the melody",
+   "cause": "fixed bands do not follow the notes",
+   "fix": "split the layers left and right, or use bands that track the key"
+  },
+  {
+   "hear": "kick and bass no longer sound related",
+   "cause": "carved apart although they alternate",
+   "fix": "share a tone, see the variants"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Below instead of on it",
+   "change": "To bring a range forward, lower the range right under it in the same part. A lift at 40 Hz with a dip at 160 to 200 Hz makes the bottom rounder, not muddier."
+  },
+  {
+   "name": "Shared tone instead of separation",
+   "change": "For kick and bass that never overlap, as in rolling dance bass: find the top peak of the kick and give the bass a small narrow lift there. Both seem to stand in one room. Then take some middle out of the bass. As soon as a sub lies under the kick, go back to separating."
+  },
+  {
+   "name": "By filter type",
+   "change": "A band-pass, 12 dB per octave on each side, for a sound that shall own just one band. A high-pass alone for a deep wide pad that shall only stay off the bottom."
+  },
+  {
+   "name": "By layer",
+   "change": "Four sounds on the same notes: sparkle, upper middle, middle, low middle for punch. Keep of each only what it was chosen for. Where one loses its buzz, lift the same range in its partner by 1 to 2 dB. See doubles-and-layers."
+  },
+  {
+   "name": "Moving room",
+   "change": "The accompaniment dips only while the voice sounds, for example keys at 900 Hz and 2 kHz. Wins for loud pop voices, see dynamic-eq."
+  },
+  {
+   "name": "In the arrangement",
+   "change": "Choose the octaves so that each part has its own. Then hardly any cut is needed. The largest saving of time of all."
+  },
+  {
+   "name": "Around a new part",
+   "change": "Plan ahead: roll the top off the bass when growling low synths are still to come."
+  }
+ ],
+ "notes": [
+  "In the lows overlap is worst, because waves add and cancel in turn and the level wanders. In the middle there is more tolerance, some overlap even glues parts together.",
+  "While writing, equalize only what plainly disturbs. Set exact places when most parts are in. Before that you aim at neighbours that may still change.",
+  "Homes that often work: squelching sounds in the middle, pads high, gritty deep sounds in the low middle. Strings and pads around a voice: thin at 2 to 4 kHz.",
+  "A full-range lead gets its cut before gating, tuning or resonance tools, so that these react to what will be heard. A lead made like a bass loses all below 200 Hz.",
+  "Growls and effects built on the root note hold a pure low tone that competes with the sub. A low cut behind the synth and a slower attack take it away.",
+  "A stab that feeds a reverb is cut before the reverb, otherwise its tail clouds the bass.",
+  "For a snare: keep the hump that carries the punch, dip a little right above it. Synths come through there and the hit stays.",
+  "\"Every instrument needs its own frequency\" is a myth when taken literally. Every instrument spans many octaves. What needs an owner is the place of greatest attention at a given moment.",
+  "One equalizer each on kick, bass, percussion, synths and a light one on the sum is a quick version for small productions. Look at the four spectra side by side to see the shared zones."
+ ],
+ "refs": [
+  {
+   "name": "Equivalent Rectangular Bandwidth, CCRMA, Stanford University",
+   "url": "https://ccrma.stanford.edu/~jos/sasp/Equivalent_Rectangular_Bandwidth.html",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "masking",
+  "frequency-map",
+  "high-pass-filters",
+  "dynamic-eq",
+  "kick-and-bass",
+  "sounds-that-fit",
+  "crowded-mix",
+  "voice-over-a-finished-beat"
+ ],
+ "terms": [
+  "complementary EQ",
+  "mirrored EQ",
+  "carving",
+  "pocket",
+  "slotting",
+  "separation",
+  "unmasking",
+  "frequency split",
+  "EQ clash",
+  "space for the vocal"
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "slug": "kick-and-bass-ducking",
+ "title": "Ducking the bass under the kick",
+ "section": "lowend",
+ "summary": "The bass goes down while the kick sounds and comes back in time. It ends the fight for the same octave, frees peak room and, if you want, becomes part of the groove.",
+ "choose": "When kick and bass share the same moment and neither can be shortened or moved: held bass, long kicks, 808 lines, rolling sixteenths, a bass guitar under a dense kit. Try the free cures first: shorter kick, shorter notes, a bass pattern that leaves the hit alone (kick-and-bass). In jazz, folk and orchestra leave it out. For the tool in general, keys, detectors and speech see ducking, for drawing the curve see drawn-volume-shapes.",
+ "why": "A kick masks what lies near it in pitch, so for its first 50 to 100 ms the bass is hardly heard anyway but still adds to the peak. Taking it away costs nothing and frees 2 to 5 dB. There is a second reason, also when no note lies on the kick: a bass tail that has not reached zero pushes the start of the kick off its centre line, and the peak comes out higher than on the first bar. What the ear does notice is the return. If the bass is back within its own note, you hear a clean low end. If it is back on the off-beat, you hear a bounce. If it comes back later, you hear a pump.",
+ "steps": [
+  "Fix the kick first, length and tone. Each new kick needs a new duck.",
+  "Choose what goes down: the whole bass if it has one layer, only the part under 120 Hz if it has layers or a clear middle. The second is less audible, since the mids carry the note on. Put all sub layers in one group and duck the group once.",
+  "Choose the tool. The same pattern all the time: a volume shape drawn in tempo, a quarter note long. A kick that pauses or plays broken rhythms: a compressor on the bass that listens to the kick, taken before the kick's fader. Make-up gain off.",
+  "Start too deep, to silence. For a drawn shape: silent from just before the kick to the start of the next note, edges of 5 to 10 ms on sub. For a compressor: 4:1 or more, attack as fast as it goes without a click, threshold low, release a sixth of the beat (78 ms at 128 BPM).",
+  "Set the time. Watch kick and bass together on an oscilloscope. First clean picture, then make the gap shorter step by step. Stop at the point where the sum begins to bend or its peak passes the kick's. Go back one step.",
+  "Set the depth by style with the table below: 2 to 3 dB for a played bass, up to 6 dB if nobody should notice, more for a pump. If the ducker is right in time but too much, turn down its mix instead of redrawing.",
+  "Listen to the first note after the kick. In a rolling line of three notes it should be softer than the others but there. If it is gone, the roll turns into a gallop. Let it in earlier, or take only its sub away.",
+  "Level again. Notes that fall between the kicks are not ducked and now stick out: turn them down by 1 to 3 dB, or lower their velocity.",
+  "Listen to the whole mix with the ducker off and on at equal loudness. Then go to a passage without the kick: the bass must be whole there. If you compress or replace the bass later, set the duck anew after it."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Gain of the bass over one beat",
+   "basis": "estimate",
+   "text": "128 BPM, kick at 0, sixteenths every 117 ms. The square shape gives the kick its own sixteenth. The light one is a compressor with 78 ms release: back by the off-beat, not noticed. The deep one has 150 ms and is heard as a pump. The forms are taught, the numbers are ours. -20 stands for silence.",
+   "low": -20,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Rolling bass, drawn",
+     "points": [
+      [
+       0,
+       -20
+      ],
+      [
+       111,
+       -20
+      ],
+      [
+       118,
+       0
+      ],
+      [
+       455,
+       0
+      ],
+      [
+       463,
+       -20
+      ],
+      [
+       469,
+       -20
+      ]
+     ],
+     "text": "silent for a sixteenth, then whole"
+    },
+    {
+     "name": "House or garage bass, compressor",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       -5
+      ],
+      [
+       45,
+       -5.0
+      ],
+      [
+       65,
+       -3.9
+      ],
+      [
+       90,
+       -2.8
+      ],
+      [
+       125,
+       -1.8
+      ],
+      [
+       175,
+       -0.9
+      ],
+      [
+       245,
+       -0.4
+      ],
+      [
+       335,
+       -0.1
+      ],
+      [
+       460,
+       -0.0
+      ]
+     ],
+     "text": "5 dB, gone by the off-beat"
+    },
+    {
+     "name": "Held bass as a pump",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       -14
+      ],
+      [
+       60,
+       -14.0
+      ],
+      [
+       80,
+       -12.3
+      ],
+      [
+       105,
+       -10.4
+      ],
+      [
+       140,
+       -8.2
+      ],
+      [
+       190,
+       -5.9
+      ],
+      [
+       260,
+       -3.7
+      ],
+      [
+       350,
+       -2.0
+      ],
+      [
+       460,
+       -1.0
+      ]
+     ],
+     "text": "14 dB, swells through the beat"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Starting points by kind of bass",
+   "basis": "estimate",
+   "text": "The depth for played bass, garage and rolling bass is taught, the rest is ours. A sixteenth lasts 15,000 divided by the tempo, in ms.",
+   "head": [
+    "Bass",
+    "Depth",
+    "Back",
+    "What goes down"
+   ],
+   "rows": [
+    [
+     "Bass guitar in rock, pop",
+     "2 to 3 dB",
+     "60 to 100 ms",
+     "whole bass, or below 150 Hz"
+    ],
+    [
+     "Pop with a held synth bass",
+     "3 to 6 dB",
+     "by the off-beat",
+     "below 120 to 150 Hz"
+    ],
+    [
+     "House, garage",
+     "4 to 6 dB",
+     "by the off-beat",
+     "whole bass or sub"
+    ],
+    [
+     "Slow house, future styles as a pump",
+     "10 to 20 dB",
+     "an eighth to a full beat",
+     "bass and pads together"
+    ],
+    [
+     "Techno, held sub",
+     "10 dB to silence",
+     "one to two sixteenths",
+     "sub group"
+    ],
+    [
+     "Psytrance, trance, rolling",
+     "silence",
+     "after one sixteenth",
+     "sub to silence, mids less"
+    ],
+    [
+     "Long kick, progressive styles",
+     "silence",
+     "after one and a half sixteenths",
+     "first note after the kick most"
+    ],
+    [
+     "Drum and bass, dubstep",
+     "6 to 12 dB",
+     "60 to 90 ms, from a short key",
+     "sub only"
+    ],
+    [
+     "Trap 808 under a kick",
+     "3 to 9 dB",
+     "50 to 80 ms",
+     "the 808, or none if the kick has lost its bottom"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Three ways with the first note after the kick",
+   "basis": "several",
+   "text": "For a line of three sixteenths behind a kick with a long tail. The third way needs a bass with its own sub layer.",
+   "head": [
+    "What you do",
+    "Peak of the pair",
+    "What you hear"
+   ],
+   "rows": [
+    [
+     "Leave the note whole",
+     "up to 4 dB over the kick",
+     "full, but a bump, less room for all else"
+    ],
+    [
+     "Duck the note away",
+     "that of the kick",
+     "clean, line gallops, two notes left of three"
+    ],
+    [
+     "Take only its lowest partial away",
+     "that of the kick",
+     "clean and rolling, nobody misses the sub"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Reduction from threshold and ratio",
+   "basis": "worked",
+   "text": "For a compressor keyed by the kick. How far the key stands above the threshold decides the depth, so a louder kick ducks deeper. A range control, if there is one, caps it.",
+   "head": [
+    "Key over the threshold",
+    "2:1",
+    "4:1",
+    "10:1"
+   ],
+   "rows": [
+    [
+     "4 dB",
+     "2 dB",
+     "3 dB",
+     "3.6 dB"
+    ],
+    [
+     "8 dB",
+     "4 dB",
+     "6 dB",
+     "7.2 dB"
+    ],
+    [
+     "12 dB",
+     "6 dB",
+     "9 dB",
+     "10.8 dB"
+    ],
+    [
+     "16 dB",
+     "8 dB",
+     "12 dB",
+     "14.4 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Depth, not to be noticed",
+   "sweet": "3 to 6 dB",
+   "range": "1 to 6 dB",
+   "below": "the overlap stays",
+   "above": "the bass audibly breathes",
+   "moves": "deeper is hidden too if only the sub goes down",
+   "basis": "several"
+  },
+  {
+   "name": "Depth on a played bass",
+   "sweet": "2 to 3 dB",
+   "range": "1 to 4 dB",
+   "below": "no change",
+   "above": "sounds odd, the player seems to stumble",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Depth on a sub that rolls in sixteenths",
+   "sweet": "to silence",
+   "range": "-12 dB to silence",
+   "below": "kick and first note add up",
+   "above": "cannot be more",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Depth as a pump",
+   "sweet": "10 to 14 dB",
+   "range": "6 dB to silence",
+   "below": "sounds like a mistake",
+   "above": "no bass left under the beat",
+   "moves": "slow styles take most",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silent time in a rolling bass",
+   "sweet": "one sixteenth, 107 ms at 140 BPM",
+   "range": "half to one and a half sixteenths",
+   "below": "body of the kick and note overlap",
+   "above": "gallop",
+   "moves": "follows the tail of the kick: tight kicks less, boomy ones more",
+   "basis": "several"
+  },
+  {
+   "name": "Edges of a drawn shape on sub",
+   "sweet": "5 to 10 ms",
+   "range": "2 to 20 ms",
+   "below": "click",
+   "above": "note starts late and soft",
+   "moves": "2 to 5 ms if mids and highs go through it too",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack of the compressor",
+   "sweet": "0.5 to 3 ms",
+   "range": "0.1 to 10 ms",
+   "below": "crackle at the start of the dip",
+   "above": "the peak of both is through before it acts",
+   "moves": "2 to 5 ms if it clicks",
+   "basis": "several"
+  },
+  {
+   "name": "Release",
+   "sweet": "a sixth of the beat, 70 to 85 ms at 120 to 145 BPM",
+   "range": "20 to 420 ms",
+   "below": "buzz: the gain follows the wave of the kick",
+   "above": "bass never comes back",
+   "moves": "a third of a sixteenth to be back before the first sixteenth",
+   "basis": "worked"
+  },
+  {
+   "name": "First of three notes against the others",
+   "sweet": "2 to 6 dB softer",
+   "range": "silent to equal",
+   "below": "gallop",
+   "above": "sticks out, lies on the tail",
+   "moves": "by taste: this is the groove knob",
+   "basis": "estimate"
+  },
+  {
+   "name": "Upper limit of a low-only duck",
+   "sweet": "100 to 150 Hz",
+   "range": "80 to 250 Hz",
+   "below": "second partial still collides",
+   "above": "the note itself is heard to dip",
+   "moves": "about twice the bass note",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "4:1",
+   "range": "2:1 to 20:1",
+   "below": "threshold must sit very low",
+   "above": "nothing wrong, depth depends only on the range",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The pair peaks no more than 1 dB over the kick, on each beat.",
+  "Ducker off: the low end gets thicker and less clear at the same level. Ducker on: you hear the kick better and don't notice the bass move (hidden kind).",
+  "You can hum the bassline with every note in it.",
+  "On the scope the wave is at zero when each kick starts.",
+  "The return lands with the rhythm: you can clap on it (pumping kind).",
+  "In the break the bass is whole."
+ ],
+ "faults": [
+  {
+   "hear": "rolling bass gallops",
+   "cause": "first note is swallowed",
+   "fix": "open the gap earlier, or remove only its sub"
+  },
+  {
+   "hear": "bass is weak from start to end",
+   "cause": "deep dip with a slow return at a fast tempo",
+   "fix": "shorter release, or a shorter key"
+  },
+  {
+   "hear": "bass stays away for the whole length of the kick",
+   "cause": "the kick's long tail holds the detector",
+   "fix": "key from a click cut out of the kick, or low-cut the key at 150 Hz and up (ducking, detector-filters)"
+  },
+  {
+   "hear": "tick on every kick",
+   "cause": "edge too steep, or starts late",
+   "fix": "5 to 10 ms edges, start 2 to 5 ms before the hit"
+  },
+  {
+   "hear": "notes start blunt, then swell",
+   "cause": "one long curve over short notes",
+   "fix": "one step per note, nearly straight, level up just before the note"
+  },
+  {
+   "hear": "buzz in the dip",
+   "cause": "attack and release faster than one wave",
+   "fix": "release over 50 ms, hold 10 to 20 ms"
+  },
+  {
+   "hear": "off-beat notes boom",
+   "cause": "they are not ducked and are louder than the rest",
+   "fix": "1 to 3 dB less on those notes"
+  },
+  {
+   "hear": "kick got clearer, the groove died",
+   "cause": "too deep, all of the bass goes",
+   "fix": "duck the sub only, or 3 dB less"
+  },
+  {
+   "hear": "worked yesterday, fights today",
+   "cause": "kick changed or bass was compressed after the duck was set",
+   "fix": "set the duck again, always last"
+  },
+  {
+   "hear": "intro made from the loop has holes",
+   "cause": "the duck still runs without a kick",
+   "fix": "key it from the kick, or switch it off there"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sub only",
+   "change": "The bass is built from a sine for the lowest partial and a layer for all the rest (bass-bands). A nearly square shape mutes the sine during the kick, for up to half a beat, and the rest plays on. Clears the clash fully and hardly anyone hears it. With both: sub to silence, whole bass 2 to 4 dB."
+  },
+  {
+   "name": "By velocity",
+   "change": "Velocity of each note sets the level of the sub layer. The note after the kick is played softly and so has no sub. The pattern then does the ducking, without any processor. Check which way your velocity runs."
+  },
+  {
+   "name": "One knob",
+   "change": "Two shapes, one with the first note open, one with it shut, and a control that moves between them. In each new song turn that knob with only kick and bass playing until the first note sits."
+  },
+  {
+   "name": "Moving low cut",
+   "change": "A high-pass of 12 dB per octave without resonance jumps from 20 to about 200 Hz at the kick and sweeps back. Mids go on. It gives room, not punch."
+  },
+  {
+   "name": "Band ducker",
+   "change": "A moving EQ band or the lowest band of a multiband compressor on the bass, keyed by the kick. On a finished bass this is the quickest low-only duck. The band split turns the phase of the lows, so line up afterwards, or use its linear-phase mode and check for a soft swell before notes."
+  },
+  {
+   "name": "Short dummy key",
+   "change": "A muted closed hat or click on each kick as the key. The dip is as short as your release, whatever the kick does. Good for dubstep, trap and broken beats."
+  },
+  {
+   "name": "Bass that never stops",
+   "change": "The bass plays every sixteenth, also on the kick, and the shape carves the hit out. As the kick rings out the sub rises behind it: a droning, boomy floor for older trance styles and slow techno."
+  },
+  {
+   "name": "Slow return after a short kick",
+   "change": "Full silence for the hit, then a slope up to the third sixteenth. Weight moves to the later notes. Slight at home, strong on a large system."
+  },
+  {
+   "name": "Let the knock through",
+   "change": "Set the start of the dip a few ms late on the mid band of the bass, so that the front of the note is heard with the kick while its sub is down. More punch, same peak."
+  }
+ ],
+ "notes": [
+  "When a deep duck that meets your level target breaks the groove, the tool is wrong. Change what the note contains or how long the kick is.",
+  "If you bring in a new cure, such as a first note without sub, ease the old one. Otherwise you have both faults.",
+  "For a bass that leads the track don't go to silence. A floor of 6 to 12 dB and a rounded return sound more natural.",
+  "The duck also evens the pattern: the first note after a kick often has the sharpest pluck and sticks out, while the later notes should carry the weight.",
+  "Don't shape the audible kick to make the ducker work better. Use a silent copy as the key.",
+  "A lightly compressed mix bus adds its own 1 to 2 dB of ducking on every kick. Set this duck with the bus chain on.",
+  "In dance music the reverb of a kick (rumble) counts as bass: duck it from the dry kick too, or it covers the next hit (techno).",
+  "Also let the second instrument make room: a lower octave of pads or a warm drum can duck to the bass under about 300 Hz and fill its gaps.",
+  "Keep a view with kick, bass and the shape side by side. A change at one is then followed by a look at the other."
+ ],
+ "refs": [],
+ "related": [
+  "ducking",
+  "drawn-volume-shapes",
+  "kick-and-bass",
+  "kick-and-bass-phase",
+  "bass-bands",
+  "sub-level",
+  "pumping-and-breathing",
+  "detector-filters"
+ ],
+ "terms": [
+  "sidechain",
+  "side-chain compression",
+  "volume shaper",
+  "LFO ducking",
+  "pump",
+  "bass ducking",
+  "ghost kick",
+  "multiband sidechain",
+  "sub ducking",
+  "gallop",
+  "808 sidechain",
+  "rolling bass"
+ ]
+}

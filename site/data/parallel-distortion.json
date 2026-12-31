@@ -1,0 +1,542 @@
+{
+ "slug": "parallel-distortion",
+ "title": "Parallel distortion",
+ "section": "colour",
+ "summary": "A clean sound and a filthy copy of it, side by side. The clean one keeps hit, pitch and weight, the copy adds grit, density and overtones, filtered to the range where you want them.",
+ "choose": "For drums that need energy in bare sections, basses that must be heard on small speakers, voices that need an edge, synths too polite for the track. Better than plain saturation when you want strong dirt but not its damage. Not for a light warmth: one gentle stage on the channel does that (saturation). Not on chords with thirds, where sums and differences turn sour, and not on sounds full of room or cymbals.",
+ "why": "Strong distortion flattens the wave: the hit is gone, lows turn to mud. If the clean sound runs beside it, its hits stand out of the flat copy, and the lows come from the clean side only. As the copy has its own channel, you can filter it, compress it, gate it and ride it. A mix knob can't do that. Quiet moments gain most: the copy is dense and nearly constant, so it fills the space between hits.",
+ "steps": [
+  "Finish the clean sound. Then make a return channel and send to it before the fader, so that you can mute the clean group and hear the dirt alone. Return it into the same group, so that one fader and one EQ still hold everything.",
+  "Choose what feeds it. Per drum: main snare full, ghost snare a little less, closed hat a hint, open hat and crash nothing. The send is the amount of dirt for each part.",
+  "Filter in front of the drive: high-pass at 100 to 200 Hz for drums and basses, 150 to 300 for voices. Lows that go in come out as mud. Exception: a pure sine bass, where you filter behind.",
+  "Drive it hard, 6 to 12 dB over the end of the curve. Alone it should sound ugly. Now 3 dB more or less is another tone, so try three amounts at the same output level.",
+  "Filter behind it: low-pass at 5 to 8 kHz for drums, 2 to 6.5 kHz for basses, and a dip where it bites, often 2 to 5 kHz.",
+  "Level it: a compressor behind the drive, 4:1, attack 5 to 10 ms, release 80 to 150 ms, 4 to 8 dB of reduction. Set attack and release until the copy moves with the groove.",
+  "If dirty tails smear the rhythm, shape the return with a gate or a drawn volume pulse in eighths or sixteenths.",
+  "Start with the return fully down. Raise it in the whole mix until energy comes, stop before the front of the hits turns clicky and nasty. It will be about 10 to 18 dB under the clean sound.",
+  "Check polarity and time: flip the copy once. Keep the position with more body. If both sound hollow, one path is late (latency-and-alignment).",
+  "Match the group's loudness and compare with and without. Then listen to the barest and to the fullest section."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "Dirt return for drums",
+   "basis": "estimate",
+   "text": "Order and sends are taught in two places, one with a compressor behind the drive, one with a gate. The values are ours.",
+   "blocks": [
+    {
+     "name": "Sends, before the fader",
+     "set": "snare 0 dB, ghost snare -3, closed hat -12, open hat and crash off",
+     "why": "dirt for each drum"
+    },
+    {
+     "name": "High-pass",
+     "set": "150 Hz, 24 dB an octave",
+     "why": "kick and low toms stay clean"
+    },
+    {
+     "name": "Distortion",
+     "set": "6 to 12 dB over the end of the curve, 4 times oversampling",
+     "why": "dense, no peaks left"
+    },
+    {
+     "name": "Compressor, tube type",
+     "set": "4:1, 5 ms, 100 ms, driven 4 to 8 dB",
+     "why": "moves with the groove"
+    },
+    {
+     "name": "EQ",
+     "set": "-3 dB at 3.5 kHz, low-pass 7 kHz",
+     "why": "takes off the nasty click"
+    },
+    {
+     "name": "Pulse or gate, if needed",
+     "set": "sixteenths, 60 % open",
+     "why": "tails off the next hit"
+    },
+    {
+     "name": "Return fader",
+     "set": "10 to 18 dB under the clean drums, into the drum group",
+     "why": "one fader holds all"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How much colour reaches the sum",
+   "basis": "worked",
+   "text": "Third overtone in the sum of clean sound and copy, for a soft curve driven to its end, 6 dB and 12 dB over. At -12 dB a hard-driven copy brings it to -25 to -29 dB: clear colour. At -30 dB nobody hears it. With the lowest range filtered off the copy the figure is up to 6 dB higher, since only the overtones are added.",
+   "x": "copy against the clean sound, dB",
+   "y": "3rd overtone in the sum, dB",
+   "low": -56,
+   "high": -14,
+   "lines": [
+    {
+     "name": "Driven to the end",
+     "points": [
+      [
+       -30,
+       -53.8
+      ],
+      [
+       -24,
+       -48.0
+      ],
+      [
+       -20,
+       -44.3
+      ],
+      [
+       -16,
+       -40.8
+      ],
+      [
+       -12,
+       -37.4
+      ],
+      [
+       -9,
+       -35.1
+      ],
+      [
+       -6,
+       -33.0
+      ],
+      [
+       -3,
+       -31.1
+      ],
+      [
+       0,
+       -29.5
+      ]
+     ],
+     "text": "-54 to -30 dB"
+    },
+    {
+     "name": "6 dB over",
+     "points": [
+      [
+       -30,
+       -45.8
+      ],
+      [
+       -24,
+       -40.0
+      ],
+      [
+       -20,
+       -36.3
+      ],
+      [
+       -16,
+       -32.8
+      ],
+      [
+       -12,
+       -29.4
+      ],
+      [
+       -9,
+       -27.1
+      ],
+      [
+       -6,
+       -25.0
+      ],
+      [
+       -3,
+       -23.1
+      ],
+      [
+       0,
+       -21.5
+      ]
+     ],
+     "text": "-46 to -22 dB"
+    },
+    {
+     "name": "12 dB over",
+     "points": [
+      [
+       -30,
+       -41.6
+      ],
+      [
+       -24,
+       -35.8
+      ],
+      [
+       -20,
+       -32.1
+      ],
+      [
+       -16,
+       -28.6
+      ],
+      [
+       -12,
+       -25.2
+      ],
+      [
+       -9,
+       -22.9
+      ],
+      [
+       -6,
+       -20.8
+      ],
+      [
+       -3,
+       -18.9
+      ],
+      [
+       0,
+       -17.3
+      ]
+     ],
+     "text": "-42 to -17 dB"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "The range of the copy",
+   "basis": "estimate",
+   "text": "What is left of the copy after both filters. Bass from 250 Hz up to between 2 and 5 kHz is taught for metal, from 100 Hz to 2 kHz for other styles. Drums and voice are ours.",
+   "curves": [
+    {
+     "name": "Drums",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 150,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "low-pass",
+       "hz": 7000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Bass, metal",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 300,
+       "slope": 24
+      },
+      {
+       "shape": "low-pass",
+       "hz": 4000,
+       "slope": 24
+      }
+     ]
+    },
+    {
+     "name": "Voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 2000,
+       "db": 3,
+       "q": 0.7
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Starting points by part",
+   "basis": "estimate",
+   "text": "Level is the copy against the clean sound on a peak meter in loud moments. By ear in the mix it is where you just miss it when it is muted.",
+   "head": [
+    "Part",
+    "Range of the copy",
+    "Kind of dirt",
+    "Level"
+   ],
+   "rows": [
+    [
+     "Drum group",
+     "150 Hz to 7 kHz",
+     "tube or tape driven hard",
+     "-18 to -10 dB"
+    ],
+    [
+     "Snare alone",
+     "200 Hz to 8 kHz",
+     "hard clip, amplifier",
+     "-12 to -6 dB"
+    ],
+    [
+     "Picked or synth bass",
+     "100 or 250 Hz to 2 or 5 kHz",
+     "amplifier, fuzz",
+     "-14 to -6 dB"
+    ],
+    [
+     "Sine bass",
+     "100 Hz to 1.5 kHz, filter behind the drive",
+     "lopsided",
+     "-14 to -8 dB"
+    ],
+    [
+     "Lead voice",
+     "250 Hz to 5 kHz",
+     "tube, amplifier",
+     "-20 to -14 dB"
+    ],
+    [
+     "Synth lead",
+     "500 Hz to 8 kHz",
+     "fuzz, bit reduction",
+     "-15 to -6 dB"
+    ],
+    [
+     "Pads, chords",
+     "1 to 6 kHz only",
+     "soft",
+     "-24 to -18 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Copy against the clean sound, drums",
+   "sweet": "-18 to -10 dB",
+   "range": "-30 to -3 dB",
+   "below": "no difference",
+   "above": "clicky, small, tiring",
+   "moves": "higher in bare sections, automate it",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass in front of the drive",
+   "sweet": "100 to 200 Hz",
+   "range": "80 to 400 Hz",
+   "below": "mud, kick blurs",
+   "above": "only fizz",
+   "moves": "voices 150 to 300 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Range of a dirty bass",
+   "sweet": "100 Hz to 2 kHz, metal 250 to 400 Hz up to 2 to 5 kHz",
+   "range": "80 Hz to 6.5 kHz",
+   "below": "it blurs the kick",
+   "above": "hiss and pick noise",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Split of a bass in two tracks",
+   "sweet": "lows under 300 Hz, dirt over 400 Hz, 24 dB an octave each",
+   "range": "150 to 600 Hz",
+   "below": "rough sub",
+   "above": "two instruments",
+   "moves": "the gap avoids a bump where they meet",
+   "basis": "once"
+  },
+  {
+   "name": "Drive on the copy",
+   "sweet": "6 to 12 dB over the end of a soft curve",
+   "range": "0 to 20 dB",
+   "below": "only a quieter double",
+   "above": "white noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass behind it",
+   "sweet": "5 to 8 kHz drums, 2 to 6.5 kHz bass",
+   "range": "1.5 to 12 kHz",
+   "below": "no edge",
+   "above": "sand",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression behind it",
+   "sweet": "4 to 8 dB at 4:1",
+   "range": "0 to 15 dB",
+   "below": "uneven dirt",
+   "above": "noise and room stand still in front",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Send of closed hats",
+   "sweet": "a hint, -12 dB or less against the snare",
+   "range": "none to -6 dB",
+   "below": "no fault",
+   "above": "harsh, snapping top",
+   "moves": "open hats and crash none",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix for bit or rate reduction",
+   "sweet": "15 to 25 %",
+   "range": "5 to 40 %",
+   "below": "nothing",
+   "above": "glassy, cheap",
+   "moves": "it lays a false upper tone over the sound",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time between both paths",
+   "sweet": "0 samples",
+   "range": "0 to 0.02 ms",
+   "below": "cannot be lower",
+   "above": "hollow: 0.05 ms late makes a hole at 10 kHz",
+   "moves": "",
+   "basis": "worked"
+  }
+ ],
+ "right": [
+  "Muted, the part becomes smaller and politer, but nobody would have said there was distortion.",
+  "The hits are as high above the body as before. The peak meter of the group rises by less than 2 dB.",
+  "In the bare section the drums fill the space, in the full one they don't change character.",
+  "Kick and bass are as clean below 100 Hz as without it.",
+  "At low volume you can follow the part more easily."
+ ],
+ "faults": [
+  {
+   "hear": "nasty clicks at each hit",
+   "cause": "the copy is too loud or too bright",
+   "fix": "3 dB down, low-pass lower, dip at 3 to 5 kHz"
+  },
+  {
+   "hear": "hats bite",
+   "cause": "they feed the dirt",
+   "fix": "lower only their sends, the snare keeps its own"
+  },
+  {
+   "hear": "mud, the kick has lost its edge",
+   "cause": "lows went into the drive",
+   "fix": "high-pass in front, steeper"
+  },
+  {
+   "hear": "hollow or thin low mids",
+   "cause": "filters turn the phase of the copy",
+   "fix": "flip the polarity, change the corner by a third, or split with matching 24 dB filters"
+  },
+  {
+   "hear": "a wash behind the drums",
+   "cause": "rooms, reverb and tails are lifted",
+   "fix": "feed close sounds only, gate the return"
+  },
+  {
+   "hear": "sour chord",
+   "cause": "several notes in one drive",
+   "fix": "single notes, fifths, or only above 1 kHz and low"
+  },
+  {
+   "hear": "it is louder, not better",
+   "cause": "no level match",
+   "fix": "lower the group, compare again"
+  },
+  {
+   "hear": "noise becomes hectic",
+   "cause": "noise layers go through the drive",
+   "fix": "send them round it, dry"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Mix knob",
+   "change": "Quick and always in time. No filter, no send for each drum. For single sounds: drive until ugly, then 10 to 30 %."
+  },
+  {
+   "name": "Other dirt for each band",
+   "change": "A multiband distortion on a group: tube on rough low mids, plain drive above, an amplifier model on top. It also repairs layers with a hole: drive only the band that is missing. If you own only one-band tools, put two in a row, one for lows, one for highs."
+  },
+  {
+   "name": "Split with crossovers",
+   "change": "For a bass or synth cut in two: 24 dB Linkwitz-Riley filters, which stand at -6 dB where they meet and add up flat. Two ordinary 24 dB filters add up to a bump of 3 dB. Two ordinary 12 dB cuts in a row on each side do the same as one proper filter."
+  },
+  {
+   "name": "Dirty space",
+   "change": "Drive only the echo or the reverb, 100 % wet on a lane of its own, then filter. The source stays clear and its room rusts."
+  },
+  {
+   "name": "Harsh clip with body",
+   "change": "Mix dry back in instead of clipping less, then restore the front with a transient shaper."
+  },
+  {
+   "name": "Without the first partial",
+   "change": "Take the lowest partial out of detuned saws, let a clean sine play the pitch, distort the rest. The low end stops beating."
+  },
+  {
+   "name": "Replace what broke",
+   "change": "If an effect has eaten the hit, lay a plain untreated sample under the same notes, about half and half."
+  },
+  {
+   "name": "Film speech",
+   "change": "Gate just above the background noise, extreme distortion, heavy compression, filter. Without the gate the background comes up as loud as the words (spoken-word)."
+  }
+ ],
+ "notes": [
+  "The return can hold reverb and dirt on two channels side by side, both into the drum group, each with its own EQ. Then set both for each drum.",
+  "The same path gives a mix knob to any tool that has none. A filter beside the dry hit adds its coloured band and the punch stays.",
+  "With fast fills and glitches leave kick, bass and main snare out of the dirt. The backbone stays, the edges burn.",
+  "Two notes in one drive make sums and differences: 220 and 330 Hz give 110 and 440, in key. 220 and 277 Hz give 163 and 334, sour. A 60 Hz bass with a voice gives a growl on each word. So one line, one drive.",
+  "Compare with parallel-compression: that lifts what is there, this adds what was not. They stack well in the order drive, then compressor.",
+  "The copy is a good thing to automate: 2 to 4 dB more in the break, or only in the last chorus.",
+  "The dry side must be the untouched one. If both go through different EQs with phase turns, the sum has holes (phase-and-polarity)."
+ ],
+ "refs": [
+  {
+   "name": "Mixing DI Bass Guitar, August 2022",
+   "url": "https://www.soundonsound.com/techniques/mixing-di-bass-guitar",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Linkwitz-Riley Crossovers: A Primer, RaneNote 160",
+   "url": "https://www.ranecommercial.com/legacy/note160.html",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "saturation",
+  "parallel-compression",
+  "harmonics-for-small-speakers",
+  "drum-group",
+  "electric-bass",
+  "clipping",
+  "latency-and-alignment",
+  "metal"
+ ],
+ "terms": [
+  "parallel saturation",
+  "distortion send",
+  "dirt bus",
+  "drum smash",
+  "fuzz blend",
+  "multiband distortion",
+  "amp simulation",
+  "dry wet",
+  "bitcrusher",
+  "bass split"
+ ]
+}

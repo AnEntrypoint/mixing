@@ -1,0 +1,277 @@
+{
+ "slug": "what-mastering-can-fix",
+ "title": "What mastering can fix",
+ "section": "handover",
+ "summary": "Where the line runs between the mix and the master. Mastering works on all sounds at once: it can tilt, tighten and raise the whole. It can't move one part without the others.",
+ "choose": "Read this when you catch yourself saying that mastering will sort it out, or when a master comes back and something still bothers you. If the project can be opened, mend it there. If only the stereo file is left, a compromise on the sum is all there is. How the master itself is made is in the mastering guide.",
+ "why": "A stereo file has no faders. A tool on it knows only frequency, level and side. A hi-hat that is 3 dB too loud shares its range with the voice, the snare and every reverb, so a cut at 8 kHz takes from all of them. In the mix one fader does it, and nothing else moves. Each repair on the sum also has a side effect, the side effect asks for the next repair, and small harm piles up. What suits the sum is what is wrong, or missing, in everything alike.",
+ "steps": [
+  "Play the finished mix with nothing on the output and write down what bothers you, each point in a few words.",
+  "Ask of each point: is it one sound, or everything? One sound goes back to its channel. If the whole is a little dark, thin or loose, it may stay for the master.",
+  "Test the ones you are unsure of. Put a wide EQ (Q about 0.7) on the output and move it 1 to 2 dB. If the fault goes and nothing else suffers, it is a matter for the sum. If the voice or the snare changes with it, take the EQ off and mend the channel.",
+  "Look at the size. More than 2 dB of EQ, 3 dB of compression or 4 dB of limiting to make it work means that the mix isn't ready.",
+  "Test the peaks: a limiter with 6 to 7 dB of gain should reduce only a little, at single tips. If it works hard, find the sound that sets it off and tame it at its source. See final-checks.",
+  "Give this pass half an hour to an hour. It saves more than any tool does later.",
+  "Take all test devices off the output. What you mixed through from the start may stay, see mix-bus-chain.",
+  "Tell the engineer what is on purpose: a thin middle left open for space, a dull intro, a very loud kick. What isn't named may be corrected away. See preparing-for-mastering."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Mix or master",
+   "basis": "estimate",
+   "text": "The principle is taught, the sorting is common practice.",
+   "head": [
+    "Fault",
+    "Where",
+    "Why"
+   ],
+   "rows": [
+    [
+     "the whole is a little dark, bright, thin or thick",
+     "master, up to 2 dB",
+     "it concerns all parts alike"
+    ],
+    [
+     "sections or songs of an album differ in level or tone",
+     "master",
+     "needs the view over all of them"
+    ],
+    [
+     "the parts don't quite hold together",
+     "master, 1 to 2 dB of compression, a trace of colour",
+     "only a shared processor does this"
+    ],
+    [
+     "final loudness, ceiling, file formats",
+     "master",
+     "last step by nature"
+    ],
+    [
+     "voice or lead too loud or too soft",
+     "mix; at 0.5 dB a second version of the mix",
+     "the sum has no fader for it"
+    ],
+    [
+     "kick against bass",
+     "mix",
+     "both live in the same octave"
+    ],
+    [
+     "sharp hat, boxy snare, one ringing note",
+     "mix",
+     "a cut on the sum hits all neighbours"
+    ],
+    [
+     "too much reverb",
+     "mix",
+     "it can't be taken out of a finished file cleanly"
+    ],
+    [
+     "stereo bass, parts that vanish in mono",
+     "mix",
+     "the sum can only narrow everything there"
+    ],
+    [
+     "clicks, distortion, noise in one part",
+     "mix",
+     "restoration tools exist, but they leave traces"
+    ],
+    [
+     "no contrast between verse and chorus",
+     "mix or arrangement",
+     "level can be ridden later, density can't"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "A move for the sum and a move for a channel",
+   "basis": "estimate",
+   "text": "The first curve is wide and shallow: it shifts the tone of everything and nobody hears an EQ. The second takes a sharp snare down. On its channel it is an ordinary cut. On the sum it would put a hole into voice, guitars and cymbals.",
+   "curves": [
+    {
+     "name": "Fits the whole mix",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 260,
+       "db": -1,
+       "q": 0.7
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 1
+      }
+     ]
+    },
+    {
+     "name": "Belongs on one channel",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3200,
+       "db": -5,
+       "q": 4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Wide EQ move that the sum bears",
+   "sweet": "0.5 to 1.5 dB",
+   "range": "up to 2 dB, 3 as the last resort",
+   "below": "not heard",
+   "above": "one part suffers: back to the mix",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level error of voice or lead that a second mix file covers",
+   "sweet": "0.5 dB",
+   "range": "0.3 to 1.5 dB",
+   "below": "no need",
+   "above": "send a new mix",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression on the sum in mastering",
+   "sweet": "1 to 2 dB",
+   "range": "0 to 3 dB",
+   "below": "parts stay side by side",
+   "above": "the kick shrinks, the mix pumps",
+   "moves": "less in jazz and classical",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter reduction at the loudest hits",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 4 dB, 6 in very loud styles",
+   "below": "quieter than it could be, no harm",
+   "above": "kick and snare lose their front",
+   "moves": "single peaks in the mix raise it",
+   "basis": "once"
+  },
+  {
+   "name": "Gain that a ready mix takes with little reduction",
+   "sweet": "6 to 7 dB or more",
+   "range": "3 to 10 dB",
+   "below": "peaks are still in the way",
+   "above": "the mix is dense already",
+   "moves": "loud electronic music",
+   "basis": "once"
+  },
+  {
+   "name": "What taming peaks in the channels saves the limiter",
+   "sweet": "about 3 dB",
+   "range": "one dense test mix: 2.8 to 3.2 dB",
+   "below": "the drums were calm already, little to win",
+   "above": "the peaks were far out of line",
+   "moves": "more with peaky drums",
+   "basis": "measured"
+  },
+  {
+   "name": "Extra time in the mix before you hand over",
+   "sweet": "30 to 60 min",
+   "range": "15 min to 3 hours",
+   "below": "the engineer repairs instead of adding",
+   "above": "you begin the mix anew",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Share of the finished sound made on the sum",
+   "sweet": "about 5 %",
+   "range": "0 to 10 %",
+   "below": "the mix may already be a record",
+   "above": "the master carries the mix",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "For each point on your list you can say in one word where it belongs.",
+  "With an empty output the mix already sounds like the record, only quieter and a little looser.",
+  "No test EQ on the output needs more than 2 dB.",
+  "The master sounds like your mix and not like another one."
+ ],
+ "faults": [
+  {
+   "hear": "the master lifts the bass and the voice gets thick",
+   "cause": "more low end was needed in one part, not in all",
+   "fix": "raise the bass or the kick in the mix"
+  },
+  {
+   "hear": "the master is louder and the kick is gone",
+   "cause": "peaks of other sounds drove the limiter",
+   "fix": "tame them in the channels (clipping, clip-to-zero)"
+  },
+  {
+   "hear": "one repair on the output calls for the next",
+   "cause": "each moves everything else",
+   "fix": "take all off, start with the first fault in its channel"
+  },
+  {
+   "hear": "the space you left open was filled up",
+   "cause": "the engineer didn't know that it was on purpose",
+   "fix": "write it into the note"
+  },
+  {
+   "hear": "your raw mix seems small beside a record",
+   "cause": "the record has gone through its last stage: colour, density, loudness",
+   "fix": "compare at equal loudness (level-matched-comparison)"
+  },
+  {
+   "hear": "an automatic mastering tool made it worse",
+   "cause": "it corrects toward an average curve and doesn't know which sound is at fault",
+   "fix": "use its curve as a hint, mend the channel, switch it off"
+  }
+ ],
+ "variants": [
+  {
+   "name": "You master it yourself",
+   "change": "Mastering your own mix means hearing it critically as a whole and then mending most of what you find in the project. Put a night between the two, and keep the mix file and the master as separate steps."
+  },
+  {
+   "name": "Go back with one point",
+   "change": "When the master shows a fault, change only that in the mix and send the file again, same length, same start. Cheaper and cleaner than any repair on the sum."
+  },
+  {
+   "name": "Stems instead of a stereo file",
+   "change": "For a project that can't be opened any more. It invites a second mix by someone else's taste, which is why some engineers refuse it. See stem-mixing."
+  },
+  {
+   "name": "Mastering chain on while you write",
+   "change": "In loud electronic music the last stage is often part of the sound from the first day. Then the line moves, but not the rule: what is wrong with one sound is mended in that sound. See mixing-into-a-chain."
+  }
+ ],
+ "notes": [
+  "Myth: mastering makes a good mix out of a weak one. It makes a finished record out of a good mix. The weaker the mix, the more a master can only choose between faults.",
+  "Two views meet here, and both hold. Mend everything in the mix and let the last limiter take only peaks. And: some of the sound is made on the sum, since all parts pass one processor together and join in a way that single channels can't. A little saturation, a little width, light dynamics, no repairs.",
+  "An engineer who is good at it first assumes that what you did was meant, and asks for a new mix only when something really needs it.",
+  "On one test mix, tips cut on kick, snare, hats, lead and bass in their own channels let the limiter work 3 dB less for the same loudness."
+ ],
+ "related": [
+  "preparing-for-mastering",
+  "final-checks",
+  "mix-bus-chain",
+  "loudness-while-mixing",
+  "clip-to-zero",
+  "stem-mixing",
+  "revisions-and-recall"
+ ],
+ "terms": [
+  "fix it in the master",
+  "mastering or mixing",
+  "mix problems",
+  "glue",
+  "polish",
+  "automatic mastering",
+  "back to the mix"
+ ]
+}

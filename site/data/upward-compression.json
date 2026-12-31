@@ -1,0 +1,471 @@
+{
+ "slug": "upward-compression",
+ "title": "Upward compression",
+ "section": "dynamics",
+ "summary": "Turns quiet moments up and leaves loud ones alone. Tails, ghost notes, room and breath come forward, while the hits keep their peaks.",
+ "choose": "When the loud moments are right and the quiet ones get lost: tails of a kick or bass, soft fingering, word ends, the room of a drum loop, layers that should read as one. Not for a part that is too loud in places, since it lowers nothing. Not on noisy recordings before cleaning: it lifts hiss first (clean-up-and-editing). On a voice in a sparse song a ride is more natural (level-rides).",
+ "why": "An ordinary compressor works above its threshold and turns down. This one works below it and turns up. At 2:1 a sound 20 dB under the threshold is raised by 10 dB. The peaks are not touched, so the average rises while the peak stays, and that is heard as denser and closer. The price is that the quietest things are raised most: noise, hum, spill. So a limit for the lift belongs to every setting. An ordinary compressor with make-up gain ends with a like picture, but it touches the hits on the way.",
+ "steps": [
+  "Clean first: cut silence, hum and clicks. Listen to the quietest second at high volume, because that is what comes up.",
+  "Use an upward compressor, or a multiband one with a control called \"below\", \"upward\" or \"lift\". Set ratio to 2:1 and the maximum lift to 6 dB. If you have none, take a parallel copy (parallel-compression).",
+  "Set the threshold between the two worlds: under the hits, over the tails. On the meter hits may peak at -8 dB and tails lie at -30 dB: begin with -24 dB.",
+  "Set attack short, 1 to 5 ms. Mind that it means something else here: how fast the lift is taken away when a hit comes. Too long, and the hit is still lifted and jumps out.",
+  "Set release, how fast the lift comes back, while the lift is much too strong. 50 to 100 ms makes the room breathe with the beat, 200 to 500 ms lifts calmly. Choose the one that moves in time.",
+  "Now reduce the lift until you notice the tails only when you switch it off. Mostly 2 to 6 dB are left.",
+  "Shorten what has grown. Tails and note ends are longer now, so trim envelopes, gates or reverb until the gaps are clear again.",
+  "Match the loudness, then check quiet places: intro, breaks, the last tail. If hiss rises there, lower the maximum lift or switch the tool off in those bars."
+ ],
+ "charts": [
+  {
+   "kind": "level",
+   "name": "Three ways to lift quiet sound",
+   "basis": "worked",
+   "text": "At -50 dB in, the upward compressor adds 10 dB, the equal parallel copy 6 dB, the ordinary compressor 8 dB, which is its make-up. At 0 dB in, the first adds nothing, the second under 1 dB, the third takes 14.5 dB off. Without a limit the upward one lifts noise at -60 dB by 15 dB.",
+   "lines": [
+    {
+     "name": "Upward, 2:1 below -30 dB",
+     "kind": "up",
+     "threshold": -30,
+     "ratio": 2,
+     "knee": 6
+    },
+    {
+     "name": "Parallel copy, 8:1 from -40 dB, as loud as the dry",
+     "kind": "parallel",
+     "threshold": -40,
+     "ratio": 8,
+     "knee": 6,
+     "blend": 0
+    },
+    {
+     "name": "Downward, 4:1 from -30 dB, +8 dB make-up",
+     "kind": "down",
+     "threshold": -30,
+     "ratio": 4,
+     "knee": 6,
+     "makeup": 8
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A hit and its room",
+   "basis": "worked",
+   "text": "A hit at -6 dB with a room tail that begins at -32 dB. Threshold -24 dB, 2:1, release 80 ms, attack with look-ahead, so that the lift is gone when the hit comes. The start stays, the end of the tail comes up by 13 dB if nothing holds it, by 6 dB with a limit. The limited one keeps its fall and sounds natural.",
+   "lines": [
+    {
+     "name": "Dry",
+     "points": [
+      [
+       0,
+       -6.0
+      ],
+      [
+       10,
+       -8.0
+      ],
+      [
+       20,
+       -10.0
+      ],
+      [
+       40,
+       -14.0
+      ],
+      [
+       60,
+       -17.9
+      ],
+      [
+       80,
+       -21.8
+      ],
+      [
+       100,
+       -25.6
+      ],
+      [
+       120,
+       -29.3
+      ],
+      [
+       150,
+       -34.2
+      ],
+      [
+       200,
+       -39.8
+      ],
+      [
+       250,
+       -43.0
+      ],
+      [
+       300,
+       -45.5
+      ],
+      [
+       350,
+       -47.7
+      ],
+      [
+       400,
+       -50.0
+      ],
+      [
+       450,
+       -52.2
+      ],
+      [
+       499,
+       -54.5
+      ]
+     ],
+     "text": "tail falls from -32 to -54 dB"
+    },
+    {
+     "name": "Lift without limit",
+     "points": [
+      [
+       0,
+       -6.0
+      ],
+      [
+       10,
+       -8.0
+      ],
+      [
+       20,
+       -10.0
+      ],
+      [
+       40,
+       -14.0
+      ],
+      [
+       60,
+       -17.9
+      ],
+      [
+       80,
+       -21.8
+      ],
+      [
+       100,
+       -25.6
+      ],
+      [
+       120,
+       -28.8
+      ],
+      [
+       150,
+       -32.6
+      ],
+      [
+       200,
+       -35.8
+      ],
+      [
+       250,
+       -36.8
+      ],
+      [
+       300,
+       -37.4
+      ],
+      [
+       350,
+       -38.1
+      ],
+      [
+       400,
+       -39.0
+      ],
+      [
+       450,
+       -40.0
+      ],
+      [
+       499,
+       -41.1
+      ]
+     ],
+     "text": "the tail hangs on, room gets loud"
+    },
+    {
+     "name": "Lift, 6 dB at most",
+     "points": [
+      [
+       0,
+       -6.0
+      ],
+      [
+       10,
+       -8.0
+      ],
+      [
+       20,
+       -10.0
+      ],
+      [
+       40,
+       -14.0
+      ],
+      [
+       60,
+       -17.9
+      ],
+      [
+       80,
+       -21.8
+      ],
+      [
+       100,
+       -25.6
+      ],
+      [
+       120,
+       -28.8
+      ],
+      [
+       150,
+       -32.6
+      ],
+      [
+       200,
+       -36.2
+      ],
+      [
+       250,
+       -38.3
+      ],
+      [
+       300,
+       -40.2
+      ],
+      [
+       350,
+       -42.1
+      ],
+      [
+       400,
+       -44.2
+      ],
+      [
+       450,
+       -46.4
+      ],
+      [
+       499,
+       -48.5
+      ]
+     ],
+     "text": "same shape, 6 dB higher"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Longer kick and bass, lows only",
+   "basis": "once",
+   "text": "For dance music with an even kick and bass, on their group or the mix. Corner, detector and threshold rule are taught, ratio, times and amounts are ours. It holds the kick slightly and lifts the whole band: downward compression with an upward result.",
+   "blocks": [
+    {
+     "name": "Split",
+     "set": "120 Hz, steepest slope there is",
+     "why": "everything above stays as it is"
+    },
+    {
+     "name": "Detector",
+     "set": "peak",
+     "why": "tells kick and bass apart by height"
+    },
+    {
+     "name": "Threshold",
+     "set": "above the bass peaks, below the kick peaks",
+     "why": "only the kick is touched"
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1, attack 10 ms, release 100 ms, 1 to 2 dB on the kick",
+     "why": "brings it a little towards the bass"
+    },
+    {
+     "name": "Band output",
+     "set": "+1 to 2 dB",
+     "why": "tails of kick and bass come up; acts as a low shelf too"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Threshold",
+   "sweet": "5 to 10 dB over the level of the tails",
+   "range": "just over the noise to just under the hits",
+   "below": "nothing is lifted",
+   "above": "everything is lifted: plain gain",
+   "moves": "again for each part, it depends on level",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "1.5:1 to 2:1",
+   "range": "1.2:1 to 4:1",
+   "below": "not noticed",
+   "above": "tails as loud as notes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Maximum lift",
+   "sweet": "3 to 6 dB",
+   "range": "1 to 12 dB",
+   "below": "no difference",
+   "above": "noise, clicks and breaths lead",
+   "moves": "up to 15 dB as an audible effect",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack (taking the lift away)",
+   "sweet": "1 to 5 ms",
+   "range": "0.1 to 20 ms",
+   "below": "crackle on low notes",
+   "above": "each hit starts with a spike",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release (bringing it back)",
+   "sweet": "50 to 100 ms in rhythm, 200 to 500 ms calm",
+   "range": "30 ms to 1 s",
+   "below": "flutter, lows distort",
+   "above": "the lift arrives after the next hit",
+   "moves": "tempo, see attack-and-release",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift from an equal parallel copy",
+   "sweet": "6 dB on all under its threshold",
+   "range": "1.9 dB (copy 12 dB lower) to 6 dB",
+   "below": "hardly noticed",
+   "above": "one copy cannot do more; three equal copies give 12 dB",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Split for a lows-only version",
+   "sweet": "120 Hz",
+   "range": "80 to 150 Hz",
+   "below": "misses the bass notes",
+   "above": "colours the low mids",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Mix of a three-band up-and-down compressor",
+   "sweet": "15 to 30 %",
+   "range": "5 to 100 %",
+   "below": "nothing",
+   "above": "its fizzy colour is recognised at once",
+   "moves": "more on a single synth, near 0 on groups and mix",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Switched off, the part seems shorter and further away. Switched on, nobody points at a tail.",
+  "The peak meter reads the same within 0.5 dB, the average rose by 1 to 3 dB.",
+  "Hits start as in bypass: no added tick, no softer edge.",
+  "In the pauses you hear room, not hiss. Solo the quietest bar to check.",
+  "The gaps between kick and bass are still there on the waveform."
+ ],
+ "faults": [
+  {
+   "hear": "hiss, hum or headphone spill appears",
+   "cause": "the lift works hardest on the quietest",
+   "fix": "maximum lift 3 dB, a gate or edit before it, or threshold band limited to the mids"
+  },
+  {
+   "hear": "each hit begins with a spike",
+   "cause": "the lift is not gone yet when the hit arrives",
+   "fix": "attack 1 ms, or look-ahead of 1 to 3 ms"
+  },
+  {
+   "hear": "washed out, the groove has no gaps",
+   "cause": "tails grew into the next note",
+   "fix": "less lift, shorter notes, shorter reverb"
+  },
+  {
+   "hear": "fizzy, glassy, the same sound as on many synth presets",
+   "cause": "a three-band up-and-down compressor at a high mix",
+   "fix": "mix down to 15 to 30 %, or lift one band only"
+  },
+  {
+   "hear": "hollow tone when mixed with the dry sound",
+   "cause": "the crossovers turn the phase of the wet part",
+   "fix": "a tool that corrects for it, linear phase, or one band (phase-and-polarity)"
+  },
+  {
+   "hear": "intro and breaks are too loud",
+   "cause": "under the threshold all the time, so always lifted",
+   "fix": "automate the bypass or lower the maximum lift there"
+  },
+  {
+   "hear": "cymbals become a carpet",
+   "cause": "they are the longest quiet sound",
+   "fix": "low-pass the lifted part at 6 kHz, or leave the overheads out"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Parallel copy",
+   "change": "Everything under its threshold rises by up to 6 dB, by a fixed amount instead of ever more for quieter sound. So noise at -80 dB comes to -74 dB, while a 2:1 upward compressor with a threshold of -20 dB would bring it to -50 dB. The safer choice on recordings."
+  },
+  {
+   "name": "Hidden groove",
+   "change": "On hand drums or a break: lift strongly, so that room and ghost hits come up, and let each loud hit push them down. Set release until the background breathes in tempo, look for the band where it sounds best, then take back threshold and ratio but leave some of the pumped room. A downward stage evens the peaks. At its first setting it is always far too strong."
+  },
+  {
+   "name": "Glue for layers",
+   "change": "On stacked oscillators or layered plucks a strong lift in all bands makes them read as one sound and pulls the noise after the hit up like a small room. Very audible, so a low mix, then trim the envelopes again."
+  },
+  {
+   "name": "Ordinary compressor with make-up",
+   "change": "Same narrowing of the range, but the hits are shaped too. Take it when the hits need holding anyway."
+  },
+  {
+   "name": "By hand",
+   "change": "Raise the tails with clip gain or automation. Best for the three places in a song where it matters."
+  }
+ ],
+ "notes": [
+  "Two jobs: repair, hardly audible, with one clean band, and colour, clearly audible, with several bands. Do not repair with the colour tool.",
+  "Three-band lifting tools are sharp and distorted on drums and pleasant on synths. On a mix they are heard at once, and so are often frowned on.",
+  "With several bands each one lifts by itself, so the tone moves: dull sounds get bright, quiet highs come up most. Check the tonal balance afterwards.",
+  "The reverse, turning quiet sound further down, is expansion (gates-and-expanders).",
+  "On the finished file the same technique belongs to the mastering guide. There 1 dB is already a lot."
+ ],
+ "refs": [],
+ "related": [
+  "parallel-compression",
+  "multiband-compression",
+  "compressor-controls",
+  "gates-and-expanders",
+  "synth-bass",
+  "loops-and-breaks",
+  "doubles-and-layers",
+  "level-rides"
+ ],
+ "terms": [
+  "upward compressor",
+  "low-level lift",
+  "up and down compression",
+  "over the top",
+  "multiband upward",
+  "bring up tails",
+  "ghost notes",
+  "lift quiet detail",
+  "noise floor"
+ ]
+}

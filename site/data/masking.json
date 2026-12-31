@@ -1,0 +1,358 @@
+{
+ "slug": "masking",
+ "title": "Masking: why parts hide each other",
+ "section": "basics",
+ "summary": "A loud sound makes quieter sounds near it in frequency and time impossible to hear, although they are still there. Most mixing is the art of finding which part covers which, and changing the one that matters less.",
+ "choose": "Think of masking when a part cannot be made out at any sensible level, when percussion sounds dull only in the full mix, or when each part is good alone and the sum is grey. Do not reach for a lift on the hidden part first: it covers the next one in turn. If two parts play the same octave at the same time, change notes, octave or rhythm. If the hidden part is itself drowned in reverb or has no attack, no cut elsewhere will bring it out (see front-to-back, transient-shaping).",
+ "why": "The inner ear sorts sound into overlapping filters. Inside one filter only the stronger sound gets through. The filters are about 36 Hz wide at 100 Hz, 133 Hz at 1 kHz and 565 Hz at 5 kHz, so in the bass one filter spans a large part of an octave and there is room for one part only. Masking spreads mainly upward: a loud low sound hides what lies above it far more than what lies below. That spread grows faster than the level, so turning everything up makes it worse. Masking also reaches a little in time, about 100 ms after a loud hit and a few ms before it.",
+ "steps": [
+  "Loop the fullest section at moderate volume. Name the part that should be heard and is not. Raise it by 3 dB for a moment. If that brings it out and nothing else suffers, it was only too low. If you need more than 3 dB, it is masked.",
+  "Find the culprit: mute the other parts one after another and listen only to the hidden one. When it suddenly steps forward, you have found what covers it. Start with wide pads and atmospheres, reverb returns, low percussion layers and distorted parts.",
+  "Decide which of the two matters less at this moment. That one gets changed.",
+  "Ask about notes first. Do both play in the same octave? Move one up or down an octave, thin out its chord, or shift it to a gap in the rhythm. This costs nothing and beats any equalizer.",
+  "Then cut. On the less important part put a bell (rounded cut) with Q about 1 (Q is the narrowness, 1 is wide) where the hidden part has its focus, and lower it 2 to 4 dB while the full mix plays. Remember the upward spread: if a boomy bass at 100 Hz hides a guitar at 300 Hz, 2 dB less at 100 Hz can do more than 2 dB more at 300.",
+  "Trim what nobody hears: a low cut on each part up to just under where it starts to get thin, and a gentle high shelf cut on dull parts. With 20 or more channels these small rests add up to a layer of noise.",
+  "Try place and time. Move one of two similar parts to the sides and the other to the middle, or give one more width and less middle. Let a stab start a few ms behind the kick so that its front is not hidden by the click. If you hear it as late, it is too much.",
+  "If a part only covers another now and then, use ducking (one part lowers another when it plays) of 2 to 4 dB with a release near 100 ms, or a dynamic cut, see dynamic-eq. For the settings see ducking.",
+  "Go round again after each larger cut. What was covered now steps forward, a snare for example, and may need less level or a correction of its own."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Width of the ear's filters",
+   "basis": "published",
+   "text": "Two parts within one width compete, further apart they can be told apart. The width follows 0.108 times the frequency plus 24.7 Hz. The last column turns it into musical distance.",
+   "head": [
+    "Around",
+    "Width of one filter",
+    "In musical distance",
+    "Meaning in a mix"
+   ],
+   "rows": [
+    [
+     "50 Hz",
+     "30 Hz",
+     "about 10 semitones",
+     "one part only"
+    ],
+    [
+     "100 Hz",
+     "36 Hz",
+     "about 6 semitones",
+     "kick or bass, not both at once"
+    ],
+    [
+     "200 Hz",
+     "46 Hz",
+     "about 4 semitones",
+     "one warm part, others thinned"
+    ],
+    [
+     "500 Hz",
+     "79 Hz",
+     "under 3 semitones",
+     "close chords turn thick"
+    ],
+    [
+     "1 kHz",
+     "133 Hz",
+     "just over 2 semitones",
+     "two or three parts can share if they differ in tone"
+    ],
+    [
+     "3 kHz",
+     "349 Hz",
+     "2 semitones",
+     "much room, but the ear tires here"
+    ],
+    [
+     "5 kHz",
+     "565 Hz",
+     "2 semitones",
+     "hats and esses share easily, noise covers all"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How far a loud tone hides others above and below it",
+   "basis": "estimate",
+   "text": "The level another tone must have, against the loud one, to be heard. Shape as known from listening tests, figures rounded by us. Below the loud tone the curve falls steeply, above it slowly, and the louder tone hides much more above itself.",
+   "x": "distance from the loud tone, octaves",
+   "y": "needed level, dB",
+   "lines": [
+    {
+     "name": "Loud tone at 85 dB",
+     "points": [
+      [-1.5, -68], [-1, -56], [-0.5, -34], [-0.2, -17], [0, -6], [0.2, -12], [0.5, -20], [1, -27], [1.5, -34], [2, -42]
+     ],
+     "text": "an octave above, everything 27 dB down is gone"
+    },
+    {
+     "name": "The same tone at 60 dB",
+     "points": [
+      [-1.5, -60], [-1, -52], [-0.5, -34], [-0.2, -18], [0, -6], [0.2, -17], [0.5, -31], [1, -44], [1.5, -52], [2, -57]
+     ],
+     "text": "an octave above, 44 dB down can still be heard"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Masking around a kick hit",
+   "basis": "estimate",
+   "text": "How much a quiet sound in the same range is pushed under, before, during and after a hit that begins at 0 and lasts 60 ms. The spans of about 20 ms before and 100 ms after are reported in studies, the shape is ours.",
+   "y": "hidden by, dB",
+   "lines": [
+    {
+     "name": "Hidden by",
+     "points": [
+      [-30, 0], [-20, -1], [-10, -4], [-3, -12], [0, -30], [20, -30], [60, -27], [80, -19], [100, -13], [130, -6], [160, -2], [200, 0]
+     ],
+     "text": "most in the hit, gone about 100 ms after it ends"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Two synths that share out the range",
+   "basis": "estimate",
+   "text": "A keeps its focus at 600 Hz and loses its loose ends. B keeps only the upper part and a further dip where A lives. The low cut at about 200 Hz on A and the idea are taught, the other amounts are ours.",
+   "curves": [
+    {
+     "name": "Synth A, focus 600 Hz",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 3000,
+       "db": -6
+      }
+     ]
+    },
+    {
+     "name": "Synth B, bright",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 700,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 900,
+       "db": -3,
+       "q": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Cut on the covering part",
+   "sweet": "2 to 4 dB, Q about 1",
+   "range": "1 to 10 dB",
+   "below": "no change for the hidden part",
+   "above": "the covering part sounds hollow",
+   "moves": "deeper on noise, pads and effects",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance between two parts that play together",
+   "sweet": "1 octave or more",
+   "range": "a third (4 semitones) to 3 octaves",
+   "below": "both sound like one thick part",
+   "above": "nothing wrong, but the middle may be empty",
+   "moves": "can be less when they differ in tone, rhythm or place",
+   "basis": "several"
+  },
+  {
+   "name": "Lift of the hidden part before you look for the culprit",
+   "sweet": "up to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "you never learn whether it was only too low",
+   "above": "the lifted part hides the next one",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay of a stab behind the kick",
+   "sweet": "5 to 10 ms, not audible as late",
+   "range": "2 to 20 ms",
+   "below": "front still hidden by the click",
+   "above": "drags behind the beat",
+   "moves": "shorter at high tempo. The trick is taught, the numbers are ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on wide atmospheres",
+   "sweet": "150 to 250 Hz",
+   "range": "80 to 500 Hz",
+   "below": "kick and bass lose their punch",
+   "above": "the pad turns to hiss",
+   "moves": "lower in sparse music, where the pad is the bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Recovery of a duck so that nobody hears a gap",
+   "sweet": "about 100 ms after the hit",
+   "range": "50 to 200 ms",
+   "below": "the front of the next note is still under the hit",
+   "above": "a hole, audible pumping",
+   "moves": "shorter at high tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut for the lower of two synths with focus at 600 Hz",
+   "sweet": "200 Hz",
+   "range": "120 to 300 Hz",
+   "below": "its lows still cover the bass",
+   "above": "it loses its own body",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Highest peak of the spectrum",
+   "sweet": "the fundamental of the bass or kick",
+   "range": "others 3 dB over it to 12 dB under it",
+   "below": "the low end stands alone, the mix is dark",
+   "above": "what stands above it covers the mix",
+   "moves": "a rule of dance music. In a song the voice may stand higher",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Lower the lead by 2 dB: it can still be followed. If it drops out at once, it is still being covered.",
+  "Mute the part you changed. The hidden one should hardly gain anything now.",
+  "Switch all cuts of one group on and off together at matched loudness. With them on, you hear more parts and not less body.",
+  "On an analyser with groups in different colours each group is on top somewhere, and none is on top everywhere.",
+  "A small movement in panning is plain to hear. If panning seems to do nothing, the parts still overlap."
+ ],
+ "faults": [
+  {
+   "hear": "kick and bass lose punch when the atmosphere enters",
+   "cause": "wide layers with a lot of low end",
+   "fix": "cut their lows down, do not delete the layer. First take back earlier lifts on it, see pads-and-atmospheres"
+  },
+  {
+   "hear": "after a cut the snare is suddenly too loud",
+   "cause": "it had been covered and turned up",
+   "fix": "lower it 1 to 3 dB, then go round again"
+  },
+  {
+   "hear": "bass sounds gritty only in the full drop",
+   "cause": "low rests of clap or snare layers sit on harmonics 2 and 3 of the bass",
+   "fix": "low cut on these layers, dip of 2 to 4 dB at that range, judge with all percussion cuts on and off"
+  },
+  {
+   "hear": "a tom or percussion hit sounds thin though it reaches down to 60 Hz",
+   "cause": "its own loud highs cover its body",
+   "fix": "high shelf cut of 2 to 4 dB, not a low lift"
+  },
+  {
+   "hear": "the lead disappears when it gets busy",
+   "cause": "reverb smears its start, plucks at the same moments draw the ear",
+   "fix": "thin or move the plucks, less reverb, or a sharper attack on the lead"
+  },
+  {
+   "hear": "mud with only five good sounds",
+   "cause": "all written around the same note and octave",
+   "fix": "one down an octave, one up, spread the pads. No equalizing yet"
+  },
+  {
+   "hear": "piercing haze over the percussion",
+   "cause": "small ringing tones in many samples add up",
+   "fix": "clean each sample, narrow cuts of 3 to 6 dB, see resonances"
+  },
+  {
+   "hear": "few tracks, yet it sounds like many",
+   "cause": "several of them share middle and top at the same time",
+   "fix": "remove, vary or echo out one, before any cut"
+  }
+ ],
+ "variants": [
+  {
+   "name": "By register",
+   "change": "Another octave for one part. Wins whenever you can still change notes. An octave higher, the same notes are often heard at once."
+  },
+  {
+   "name": "By rhythm",
+   "change": "Parts that fill each other's gaps never mask each other. Three simple tones then read as one lively line. Wins for plucks, percussion and stabs."
+  },
+  {
+   "name": "By place",
+   "change": "Lead in the middle, embellishments of the same range on the sides. Sounds from two speakers hardly cancel each other and are easier to tell apart. It is lost in mono, so combine it with a small cut."
+  },
+  {
+   "name": "By width",
+   "change": "Two pads: one very wide with little middle, one narrower with some. Both get clearer without equalizing. Check in mono, where the wide one drops."
+  },
+  {
+   "name": "By attack",
+   "change": "Music soft in attack and compressed, alerts and leads with sharp fronts. They stand out without being louder. Wins in games and under speech."
+  },
+  {
+   "name": "By tone",
+   "change": "Clean against lightly distorted, plucked against bowed. A nylon guitar over nylon arpeggios gets lost, a lightly driven one is heard."
+  },
+  {
+   "name": "By movement",
+   "change": "Dynamic cuts that follow the lead. Wins when the clash comes and goes. See dynamic-eq, or for level see ducking."
+  }
+ ],
+ "notes": [
+  "Demonstration: play white noise over speech and no word can be understood. Cut the middle out of the noise and the speech is clear, though the noise is still loud.",
+  "Overlap is allowed. Aim for a clear focus of each part with little spill into the other's focus, not for separate boxes.",
+  "Do these cuts on the channels, not on the whole mix. Every cut uncovers something else, and on the sum you cannot answer that part by part.",
+  "To predict clashes compare the lowest harmonics, that is the written notes. The picture of a resonant sound on an analyser can mislead.",
+  "A weak drum may be a good drum that is covered. Check that before you replace it.",
+  "Masking is also useful: a quiet noise layer hides an edit, a kick hides the start of a bass note, percussion hides the hiss of a recording.",
+  "A layer so quiet that nobody misses it when muted only covers others. Take it out, unless the groove falls apart without it.",
+  "In mono everything shares one place, so masking is worst there. A balance that is clear in mono is nearly always clear in stereo."
+ ],
+ "refs": [
+  {
+   "name": "Equivalent Rectangular Bandwidth, CCRMA, Stanford University",
+   "url": "https://ccrma.stanford.edu/~jos/sasp/Equivalent_Rectangular_Bandwidth.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Masking and frequency selectivity, University of Washington",
+   "url": "https://faculty.washington.edu/akclee/PDF/Masking_Fequency_Selectivity.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Auditory masking, encyclopedia article",
+   "url": "https://en.wikipedia.org/wiki/Auditory_masking",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "making-room-with-eq",
+  "frequency-map",
+  "crowded-mix",
+  "muddy-mix",
+  "kick-and-bass",
+  "sounds-that-fit",
+  "ducking",
+  "panning"
+ ],
+ "terms": [
+  "frequency masking",
+  "clash",
+  "separation",
+  "clarity",
+  "critical band",
+  "ERB",
+  "hidden parts",
+  "complementary EQ",
+  "unmasking",
+  "carving"
+ ]
+}

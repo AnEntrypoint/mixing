@@ -1,0 +1,693 @@
+{
+ "slug": "uplifting-trance",
+ "title": "Uplifting trance",
+ "section": "styles",
+ "summary": "A mix plan at 138 beats a minute for chords, a great break and an anthem: a sub that moves with the harmony, several bass layers with their own ducks, and a wide saw lead that must stay clear.",
+ "choose": "For trance with a chord progression and a melody that returns in full over the beat, at 132 to 142 beats a minute, with or without a singer. If the bass stays on one root and sounds are strange, take goa-trance or full-on-psytrance. If the groove leads, take techno or progressive-psytrance. For a sung pop song over such a beat, start from pop and take the low end from here.",
+ "why": "Two things are hard at once. The anthem stacks everything that is wide and bright: saws in many voices, pads, crash, reverb. And the bass follows chords, so its lowest tone moves, in A minor for example between 44 and 65 Hz, and never fits the kick in the same way twice. Order comes from strict zones. Below 150 Hz only kick and sub. Around 150 to 500 Hz the bass layers. Above that one melody, and everything wide bows to the kick, each layer by its own amount. The great break then does the rest: after a minute or more without lows the same balance feels twice as large.",
+ "steps": [
+  "Note the times at 138: sixteenth 109 ms, eighth 217, dotted eighth 326, beat 435, bar 1739. Groups: kick, sub, middle basses, drums, lead stack, plucks and arps, pads and strings, voice, effects, returns (channels with only reverb or echo). Loop the anthem, the fullest part, and mix that first.",
+  "Kick: weight 45 to 60 Hz, 150 to 220 ms, clear click at 2 to 5 kHz, peak -12 dBFS. It is over before the main bass note, so it needn't follow the chords in pitch.",
+  "Sub: a sine or a soft saw under a low-pass, one voice, in the middle, playing only the root. Choose the octave of each root so that all lie between 41 and 73 Hz (E1 to D2). Go through the chords one by one and level the notes by velocity until each is equally firm at 1 to 3 dB under the kick.",
+  "Middle basses: two to four layers that play above the sub, all low-cut at 150 Hz with 24 dB an octave. Give them jobs: one plucked in the off-beats, one rolling in sixteenths, one acid line on top. Low-pass the rolling one at 1 to 2 kHz so that it doesn't cover the kick's click. Together 4 dB under the kick.",
+  "Duck by layers, with two or three different settings. Sub to silence for one sixteenth (109 ms). Middle basses 8 to 10 dB, release 90 ms. Leads, pads and returns 4 to 6 dB, release 70 to 80 ms. If all get the same dip the whole mix breathes as one block.",
+  "Lead stack: a dry centre voice that carries the notes, a wide detuned layer 4 to 6 dB under it, an octave on top 8 to 10 dB under it. Low cut 250 Hz on the centre, 400 Hz on the wide one, 1 kHz on the octave. Group: dip 2 to 3 dB at 300 to 400 Hz and 1 to 3 dB at 3 kHz, compressor 2:1 with 1 to 2 dB. The group peaks 3 to 5 dB under the kick.",
+  "Fit pads and strings around the lead. Low cut 300 Hz or more in the middle, 150 to 200 Hz at the sides, dip where the melody has its core (600 Hz to 2 kHz), wide. Mute them: the chord should get smaller, the melody clearer by only a little.",
+  "Drums: clap low-cut at 200 Hz with a short room, open hat on the off-beat, closed hat and a ride for the second anthem. Crash on the first beat, 8 dB under the kick, high-passed at 500 Hz.",
+  "Space: echo at a dotted eighth or a quarter on the lead, reverb 1.5 to 2 s in the anthem, 3 to 5 s in the break, both from the same return by automation or from two returns. Low cut 300 to 400 Hz, high cut 7 to 8 kHz. All returns 12 to 15 LU under the mix in the anthem, nearer in the break.",
+  "Now the break. Lift pad, piano or voice by 3 to 6 dB there, but keep the whole 6 to 12 LU under the anthem at its quiet start and 1 to 3 LU under it at the end of the climb. Hold back sub, crash and full width. Take reverb tails down in the last beat. Then play from the climb into the anthem: the first bar must be the largest moment of the piece."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the anthem",
+   "basis": "estimate",
+   "text": "Peak of each group alone, the kick as measure. Saw stacks have flat peaks, so they are louder than they read here: if the kick seems small, lower the lead group before anything else. The numbers are ours.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "-12 dBFS on the channel"
+    },
+    {
+     "name": "Sub",
+     "db": -2,
+     "note": "each root equally firm"
+    },
+    {
+     "name": "Middle basses, together",
+     "db": -4,
+     "note": "low cut 150 Hz"
+    },
+    {
+     "name": "Lead stack, together",
+     "db": -4,
+     "note": "centre voice alone about -5"
+    },
+    {
+     "name": "Voice, if there is one",
+     "db": -4,
+     "note": "lead stack then -7"
+    },
+    {
+     "name": "Clap or snare",
+     "db": -6,
+     "note": "on 2 and 4"
+    },
+    {
+     "name": "Open hat, off-beat",
+     "db": -8,
+     "note": "the lift of the style"
+    },
+    {
+     "name": "Riser, end of the climb",
+     "db": -8,
+     "note": ""
+    },
+    {
+     "name": "Crash",
+     "db": -8,
+     "note": "first beat only"
+    },
+    {
+     "name": "Plucks, arps",
+     "db": -9,
+     "note": "answer the lead"
+    },
+    {
+     "name": "Acid line on top",
+     "db": -10,
+     "note": ""
+    },
+    {
+     "name": "Pads, strings",
+     "db": -12,
+     "note": "-7 in the break"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -13,
+     "note": "12 to 15 LU under the mix"
+    },
+    {
+     "name": "Closed hat, ride",
+     "db": -13,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "The anthem from above",
+   "basis": "estimate",
+   "text": "Listener in front. One narrow column in the middle, a wide half circle behind it. The more parts are wide, the less each seems wide, so basses, clap and centre voice stay narrow.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 5,
+     "note": "mono"
+    },
+    {
+     "name": "Sub",
+     "pan": 0,
+     "width": 0,
+     "depth": 10,
+     "note": "mono"
+    },
+    {
+     "name": "Middle basses",
+     "pan": 0,
+     "width": 40,
+     "depth": 22,
+     "note": "only above 150 to 300 Hz"
+    },
+    {
+     "name": "Lead, centre",
+     "pan": 0,
+     "width": 20,
+     "depth": 14,
+     "note": "dry over reverb 15 dB"
+    },
+    {
+     "name": "Lead, wide layer",
+     "pan": 0,
+     "width": 100,
+     "depth": 35,
+     "note": "middle lowered, not empty"
+    },
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 10,
+     "depth": 12,
+     "note": ""
+    },
+    {
+     "name": "Clap",
+     "pan": 0,
+     "width": 30,
+     "depth": 28,
+     "note": "room 0.6 s"
+    },
+    {
+     "name": "Open hat",
+     "pan": 10,
+     "width": 15,
+     "depth": 30,
+     "note": ""
+    },
+    {
+     "name": "Pluck",
+     "pan": -45,
+     "width": 25,
+     "depth": 42,
+     "note": "echo to the right"
+    },
+    {
+     "name": "Arp",
+     "pan": 45,
+     "width": 25,
+     "depth": 45,
+     "note": ""
+    },
+    {
+     "name": "Strings, pads",
+     "pan": 0,
+     "width": 95,
+     "depth": 75,
+     "note": "dark, low cut 300 Hz"
+    },
+    {
+     "name": "Hall",
+     "pan": 0,
+     "width": 100,
+     "depth": 90,
+     "note": "1.8 s, in the break 4 s"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Lead stack as a group",
+   "basis": "estimate",
+   "text": "The group that defines the style. Layers are cleaned first, the group only binds and yields. Order and amounts are ours.",
+   "blocks": [
+    {
+     "name": "Layers",
+     "set": "centre 0 dB, wide -5, octave -9, low cuts 250, 400 and 1000 Hz",
+     "why": "one melody, three jobs"
+    },
+    {
+     "name": "EQ",
+     "set": "-2.5 dB at 350 Hz, Q 1; -2 dB at 3 kHz, Q 0.9",
+     "why": "no cloud over the basses, no pain"
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1, attack 20 ms, release 120 ms, 1 to 2 dB",
+     "why": "layers move as one"
+    },
+    {
+     "name": "Clipper, soft",
+     "set": "1 to 2 dB off the tips",
+     "why": "flat enough for a loud master"
+    },
+    {
+     "name": "Duck",
+     "set": "5 dB from the kick, release 75 ms",
+     "why": "kick speaks first, gap is not heard"
+    },
+    {
+     "name": "Echo send",
+     "set": "dotted eighth 326 ms, ping-pong, 25 % feedback, low cut 400 Hz",
+     "why": "motion between long notes"
+    },
+    {
+     "name": "Reverb send",
+     "set": "1.8 s, pre-delay 27 to 54 ms, low cut 350 Hz, ducked with the group",
+     "why": "size without moving back"
+    },
+    {
+     "name": "Fader",
+     "set": "3 to 5 dB under the kick",
+     "why": "kick and melody share the front"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "Strict zones. The rule that nothing but kick and sub lives below 150 Hz is taught, the other edges are ours.",
+   "rows": [
+    {
+     "name": "Kick, weight",
+     "from": 42,
+     "to": 75,
+     "core": [
+      45,
+      60
+     ],
+     "note": "first sixteenth"
+    },
+    {
+     "name": "Sub, roots",
+     "from": 41,
+     "to": 80,
+     "core": [
+      43,
+      65
+     ],
+     "note": "moves with the chords"
+    },
+    {
+     "name": "Middle basses",
+     "from": 150,
+     "to": 1500,
+     "core": [
+      160,
+      500
+     ],
+     "note": "two to four layers"
+    },
+    {
+     "name": "Pads, strings",
+     "from": 250,
+     "to": 6000,
+     "core": [
+      400,
+      900
+     ],
+     "note": "step aside at 600 Hz to 2 kHz"
+    },
+    {
+     "name": "Lead, centre",
+     "from": 250,
+     "to": 6000,
+     "core": [
+      600,
+      2500
+     ],
+     "note": ""
+    },
+    {
+     "name": "Voice",
+     "from": 150,
+     "to": 12000,
+     "core": [
+      1000,
+      4000
+     ],
+     "note": "if it sings, the lead rests or dips"
+    },
+    {
+     "name": "Kick, click",
+     "from": 2000,
+     "to": 5000,
+     "core": [
+      2500,
+      4000
+     ],
+     "note": ""
+    },
+    {
+     "name": "Acid, plucks",
+     "from": 600,
+     "to": 8000,
+     "core": [
+      2000,
+      5000
+     ],
+     "note": ""
+    },
+    {
+     "name": "Lead, wide and octave",
+     "from": 1000,
+     "to": 12000,
+     "core": [
+      3000,
+      8000
+     ],
+     "note": "shine, not body"
+    },
+    {
+     "name": "Hats, crash, noise",
+     "from": 5000,
+     "to": 17000,
+     "core": [
+      8000,
+      13000
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Three depths of ducking",
+   "basis": "estimate",
+   "text": "138 BPM, gain over one beat, kick at 0. Sub: silent for a sixteenth. Middle basses: 10 dB, release 90 ms. Leads, pads and returns: 5 dB, release 72 ms, a sixth of the beat. That parts are ducked by different amounts is taught, the curves are ours. -30 stands for silence.",
+   "low": -30,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Sub",
+     "points": [
+      [
+       0,
+       -30
+      ],
+      [
+       101,
+       -30
+      ],
+      [
+       109,
+       0
+      ],
+      [
+       424,
+       0
+      ],
+      [
+       432,
+       -30
+      ],
+      [
+       435,
+       -30
+      ]
+     ],
+     "text": "silent, then whole"
+    },
+    {
+     "name": "Middle basses",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       -10
+      ],
+      [
+       50,
+       -10
+      ],
+      [
+       80,
+       -7.2
+      ],
+      [
+       120,
+       -4.6
+      ],
+      [
+       170,
+       -2.6
+      ],
+      [
+       240,
+       -1.2
+      ],
+      [
+       330,
+       -0.4
+      ],
+      [
+       435,
+       -0.1
+      ]
+     ],
+     "text": "10 dB"
+    },
+    {
+     "name": "Leads, pads, returns",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       -5
+      ],
+      [
+       40,
+       -5
+      ],
+      [
+       75,
+       -3.1
+      ],
+      [
+       110,
+       -1.9
+      ],
+      [
+       150,
+       -1.1
+      ],
+      [
+       220,
+       -0.4
+      ],
+      [
+       435,
+       0
+      ]
+     ],
+     "text": "5 dB"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut on everything but kick and sub",
+   "sweet": "150 Hz",
+   "range": "100 to 250 Hz",
+   "below": "low end wanders with every chord",
+   "above": "hollow between sub and mids",
+   "moves": "piano and strings in the break may go lower when the bass is out",
+   "basis": "once"
+  },
+  {
+   "name": "Sub under the kick, peaks",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 5 dB",
+   "below": "the kick drowns on low chords",
+   "above": "bass line reads only on small speakers",
+   "moves": "more level for a sub that plays between the kicks only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Roots of the sub",
+   "sweet": "41 to 73 Hz",
+   "range": "37 to 82 Hz",
+   "below": "some chords lose their floor",
+   "above": "some chords are a thin bass, not a sub",
+   "moves": "flip a root by an octave rather than EQ it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Middle bass layers",
+   "sweet": "2 to 4",
+   "range": "1 to 5",
+   "below": "bass gone on small speakers",
+   "above": "a block of 150 to 500 Hz",
+   "basis": "once"
+  },
+  {
+   "name": "Ducks with different depth",
+   "sweet": "2 or 3 settings",
+   "range": "1 to 4",
+   "below": "everything pumps as one block",
+   "above": "groove falls apart",
+   "basis": "once"
+  },
+  {
+   "name": "Duck on lead and pads",
+   "sweet": "4 to 6 dB, release 70 to 80 ms",
+   "range": "2 to 12 dB",
+   "below": "kick has no front",
+   "above": "the melody stutters",
+   "moves": "8 dB or more as a wanted pump on pads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lead stack under the kick, peaks",
+   "sweet": "3 to 5 dB",
+   "range": "1 to 8 dB",
+   "below": "drums become small",
+   "above": "no anthem",
+   "moves": "with a singer 3 dB lower while the voice sounds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb in the anthem and in the break",
+   "sweet": "1.5 to 2 s, 3 to 5 s",
+   "range": "0.8 to 3 s, 2 to 8 s",
+   "below": "small, bare",
+   "above": "anthem in fog, tail covers the first kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "Returns against the mix in the anthem",
+   "sweet": "12 to 15 LU under it",
+   "range": "9 to 18 LU under it",
+   "below": "nearer: melody moves to the back row",
+   "above": "further: the wide layers stand bare",
+   "moves": "the break may come to 9",
+   "basis": "estimate"
+  },
+  {
+   "name": "Break under the anthem",
+   "sweet": "6 to 12 LU at its quiet start, 1 to 3 at the end of the climb",
+   "range": "3 to 20 LU, 0 to 6",
+   "below": "the anthem has nothing to add",
+   "above": "the floor falls asleep, or a fright",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter, anthem",
+   "sweet": "10 to 12 dB",
+   "range": "8 to 14 dB",
+   "below": "stack already flat",
+   "above": "kick and crash steer the limiter",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, anthem",
+   "sweet": "-9 to -7 LUFS short-term",
+   "range": "-11 to -6 LUFS",
+   "below": "smaller than others in a set",
+   "above": "saws turn to noise, kick to a click",
+   "moves": "the break must stay lower, so read the anthem, not the average",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Put a low-pass at 120 Hz on the whole mix for a moment: only kick and sub, each chord's root equally clear.",
+  "In the anthem you can sing the melody and tap the kick without choosing between them.",
+  "Mute the wide layer: the melody stays, only the shine goes. In mono the stack loses no more than 3 dB.",
+  "The first bar of the anthem reads the highest short-term loudness of the piece, or within 1 LU of it.",
+  "In the last beat of the climb the tails are gone, and the first kick starts from near silence."
+ ],
+ "faults": [
+  {
+   "hear": "muddy anthem",
+   "cause": "pads, middle basses and lead all full at 200 to 500 Hz",
+   "fix": "low cuts of the plan, dip 2 to 3 dB at 350 Hz on the lead group, pad 3 dB down"
+  },
+  {
+   "hear": "some chords boom, some are weak",
+   "cause": "roots lie in different octaves, or the room",
+   "fix": "move roots into 41 to 73 Hz, level by velocity, check on headphones"
+  },
+  {
+   "hear": "the anthem is loud and small",
+   "cause": "break just as wide and bright, or everything wide at once",
+   "fix": "narrow the break's lead, keep crash, octave and sub for the anthem"
+  },
+  {
+   "hear": "lead is huge alone and thin in the track",
+   "cause": "too many detuned voices, no centre",
+   "fix": "dry centre voice up 2 to 3 dB, wide layer down"
+  },
+  {
+   "hear": "kick gone as soon as the saws play",
+   "cause": "stack full at 2 to 5 kHz and too loud",
+   "fix": "stack 2 dB down, duck 6 dB, dip 2 dB at 3 kHz"
+  },
+  {
+   "hear": "whole mix breathes",
+   "cause": "one duck for all, or a bus compressor that hears the kick",
+   "fix": "different depths, detector of the bus compressor cut at 100 Hz"
+  },
+  {
+   "hear": "melody blurs when chords change",
+   "cause": "reverb and echo hold the old chord",
+   "fix": "decay 1.5 s, feedback 20 %, duck the returns by the lead itself, 3 dB"
+  },
+  {
+   "hear": "bright and tiring after one anthem",
+   "cause": "octave layer, noise, crash and hats all live at 6 to 12 kHz",
+   "fix": "octave layer -3 dB, hats low, one air source at a time"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Trance gate",
+   "change": "Chords or voices chopped in rhythm by a volume shape. Main reverb in front of the gate gives a dense tail with hard edges, only a touch behind it. Reverb behind the gate washes the rhythm out. Edges 3 to 8 ms. If the gaps seem too hard, let the gate close to -12 dB instead of silence."
+  },
+  {
+   "name": "Off-beat bass",
+   "change": "One long note on the off-beat in place of a roll. Sub and middle bass together, kick up to 220 ms long. Calmer, wins at 130 to 134."
+  },
+  {
+   "name": "Tougher kind",
+   "change": "Bass on one root, lead shortened to one or two layers, returns 3 dB lower, kick 1 dB up, drive on the middle bass. Goes towards techno."
+  },
+  {
+   "name": "With a singer",
+   "change": "The voice takes the place of the centre voice: stack as a wide frame, dipped 2 to 4 dB at 1 to 4 kHz and ducked 2 to 3 dB by the voice. Long throws only at line ends (throws-and-tails)."
+  },
+  {
+   "name": "Orchestral break",
+   "change": "Piano, strings and choir with a real hall of 2.5 to 4 s. No duck, low cuts opened to 60 to 100 Hz as long as the bass is out. Close them again 1 bar before the beat."
+  }
+ ],
+ "notes": [
+  "Teaching pages of two makers give 120 to 140 and 125 to 150 beats a minute for trance. In a listening study over 65 % of trance and techno excerpts gave one clear tempo, so count echo and pump times from the written beat, not from half of it.",
+  "Partials move with the chords. A narrow dip that is right for A is wrong for F: use wide dips, or an EQ that follows the notes.",
+  "A saw stack of 7 voices is 8 dB louder on a loudness meter than one voice, not 17: unlike voices add by power. So few loud voices beat many quiet ones for clearness.",
+  "Bright leads under a slowly opening filter keep their force when the filter sits behind the drive. Watch the level: it rises by 6 to 12 dB. Let a compressor hold the last third.",
+  "The second anthem should get one more part, not more level: ride, counter line, octave. The meter then rises by 0.5 to 1 LU by itself.",
+  "White noise under the lead gives air at -20 dB. Duck it like the lead or it covers the click.",
+  "Left for mastering: 1 to 3 dB of limiting, a wide lift of 0.5 to 1 dB at the top, the ceiling. The ratio of break to anthem has to be right in the mix, since a limiter shrinks it by 1 to 3 LU."
+ ],
+ "refs": [
+  {
+   "name": "Tempo and genre, Learning Music, Ableton",
+   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Trance music, Native Instruments",
+   "url": "https://www.native-instruments.com/blogs/blog/trance-music",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "A Crowdsourced Experiment for Tempo Estimation of Electronic Dance Music, Schreiber and Mueller, ISMIR 2018",
+   "url": "https://ismir2018.ismir.net/doc/pdfs/220_Paper.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "kick-and-bass-ducking",
+  "synth-leads",
+  "pads-and-atmospheres",
+  "levels-across-sections",
+  "doubles-and-layers",
+  "stereo-width",
+  "bass-bands",
+  "goa-trance"
+ ],
+ "terms": [
+  "trance",
+  "uplifting",
+  "anthem",
+  "supersaw",
+  "breakdown",
+  "trance gate",
+  "138 BPM",
+  "epic trance",
+  "vocal trance",
+  "chord bass"
+ ]
+}

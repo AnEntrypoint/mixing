@@ -1,0 +1,525 @@
+{
+ "slug": "vocal-chain",
+ "title": "The vocal chain, from raw take to finished lead",
+ "section": "voice",
+ "summary": "Which tools a lead voice passes, in which order, how much each may do, and why the order matters. Each stage does a little, and each makes the work of the next one easier.",
+ "choose": "For the lead voice of a song, sung or rapped, once level and song are clear. Build it stage by stage and stop when the voice sits: many voices need four stages, not ten. For the details of one stage go to its own page: vocal-clean-up, vocal-eq, vocal-compression, de-essing, vocal-space. Harmonies and doubles get a shorter, harder chain (backing-vocals, vocal-doubles). If the take is weak, out of tune or full of room, record again. No chain repairs a performance.",
+ "why": "A sung line moves by 15 to 25 dB, a dense mix leaves room for 5 to 8. No single tool closes that gap without being heard. Several small steps do. The order counts because level-dependent tools react to everything in front of them: a thump makes a compressor duck, a compressor brings up breaths and esses, a drive stage turns esses into spit, a reverb repeats all of it. So faults go first, level next, tone and colour after it, space last and beside the voice.",
+ "steps": [
+  "Record or choose the level. Peaks between -18 and -10 dBFS at 24 bits, no compressor needed. On a mix channel bring the average to about -18 dBFS, so that tools modelled on hardware get the level they expect.",
+  "Clean and comp (join the best takes): noise, pops, clicks, breaths, gaps. Print the clean version. Everything left in comes up later. See vocal-clean-up.",
+  "Tune first of all tools. Set the key, speed about 20 ms (up to 50) and light for a natural voice, close to 0 for the hard, robotic effect. A corrector finds the note best on the raw, uncompressed take. Better still: correct only wrong notes by hand (timing-and-tuning).",
+  "Level the audio itself. Bring phrases within 6 dB of each other and turn shouted words down by 2 to 6 dB. Listen on a small speaker at low volume: no line should drop away.",
+  "First EQ, cuts only: low cut 80 to 110 Hz, 2 to 4 dB out where it is boxy between 200 and 500 Hz. The compressor's meter should stop jumping on p and b.",
+  "Two compressors, 2 to 4 dB each. A fast one for single words (4:1, attack 1 to 5 ms, release 50 to 100 ms), a slow one for the line (2:1 to 3:1, attack 10 to 30 ms, long or automatic release). With a calm singer one is enough.",
+  "De-esser behind them, 3 to 6 dB on the sharpest esses. If a drive stage or an air shelf follows, check again behind it.",
+  "Second EQ, lifts: +1 to +3 dB wide at 3 to 5 kHz, a shelf of +1 to +3 dB from 10 to 12 kHz. Stop when the words step out of the band. Still thin? Add saturation until you hear it on loud words, then go back until you miss it only in bypass, output matched.",
+  "Space on sends, not in the chain: a short room or plate, an echo in tempo, each with low cut and de-esser on its own channel. Raise until you notice, then back by 5 dB.",
+  "Rides last, behind everything: 0.5 to 2 dB for words and phrase ends. Then switch every stage off and on at matched level, and delete each one that you don't miss."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "A lead in a modern song",
+   "basis": "estimate",
+   "text": "In signal order. The order and most ranges are taught, the exact values are starting points for a voice in a dense mix.",
+   "blocks": [
+    {
+     "name": "Clean-up",
+     "set": "breaths -3 to -7 dB, pops filtered, gaps quiet",
+     "why": "what stays in will be amplified"
+    },
+    {
+     "name": "Pitch correction",
+     "set": "20 ms, or single notes by hand",
+     "why": "works best on the raw take"
+    },
+    {
+     "name": "Clip gain",
+     "set": "phrases within 6 dB",
+     "why": "no compressor should have to do this"
+    },
+    {
+     "name": "EQ, cuts",
+     "set": "low cut 90 Hz, -3 dB at 300 Hz, Q 1.2",
+     "why": "the next stage reacts to the voice alone"
+    },
+    {
+     "name": "Fast compressor",
+     "set": "4:1, 2 ms, 60 ms, 2 to 4 dB",
+     "why": "single shouted words"
+    },
+    {
+     "name": "Slow compressor",
+     "set": "2:1 to 3:1, 10 ms or optical type, automatic release, 2 to 4 dB",
+     "why": "one distance for all lines"
+    },
+    {
+     "name": "De-esser",
+     "set": "near 7 kHz, 3 to 6 dB",
+     "why": "esses came up with the make-up"
+    },
+    {
+     "name": "EQ, lifts",
+     "set": "+2 dB at 4 kHz, Q 0.8; shelf +2 dB from 12 kHz",
+     "why": "words and air, not fought by a compressor"
+    },
+    {
+     "name": "Saturation",
+     "set": "light, output matched",
+     "why": "body on small speakers"
+    },
+    {
+     "name": "Sends",
+     "set": "room or plate, echo; low cut 200 to 250 Hz, de-esser 8 to 12 dB",
+     "why": "space beside the voice"
+    },
+    {
+     "name": "Rides",
+     "set": "0.5 to 2 dB",
+     "why": "meaning"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Where the distance between soft and loud words goes",
+   "basis": "estimate",
+   "text": "How far the softest important word lies under the loudest one, after each stage, in a dense song. No step takes more than 6 dB. In folk or jazz stop at 8 to 10.",
+   "unit": "dB between the softest and the loudest important word",
+   "rows": [
+    {
+     "name": "Raw take",
+     "db": 18,
+     "note": "lively singer"
+    },
+    {
+     "name": "Clip gain",
+     "db": 12,
+     "note": "by hand, unheard"
+    },
+    {
+     "name": "Fast compressor",
+     "db": 9.5,
+     "note": "shouts"
+    },
+    {
+     "name": "Slow compressor",
+     "db": 7.5,
+     "note": "lines"
+    },
+    {
+     "name": "Parallel copy",
+     "db": 6,
+     "note": "soft word ends lifted"
+    },
+    {
+     "name": "Rides",
+     "db": 4.5,
+     "note": "what is left is wanted"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Two equalizers in one chain",
+   "basis": "estimate",
+   "text": "The first clears in front of the compressors, the second shines behind them. The third line is both together.",
+   "curves": [
+    {
+     "name": "In front, cuts",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 90,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -3,
+       "q": 1.2
+      }
+     ]
+    },
+    {
+     "name": "Behind, lifts",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 4000,
+       "db": 2,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 12000,
+       "db": 2
+      }
+     ]
+    },
+    {
+     "name": "Sum",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 90,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -3,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 4000,
+       "db": 2,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 12000,
+       "db": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What happens if you swap two stages",
+   "basis": "estimate",
+   "text": "There is no law, only consequences. Each row can also be wanted.",
+   "head": [
+    "Swap",
+    "What changes",
+    "When it is right"
+   ],
+   "rows": [
+    [
+     "Compressor in front of the low cut",
+     "thumps and p sounds duck the voice",
+     "with no lows in the take"
+    ],
+    [
+     "Pitch correction behind compressor or drive",
+     "more misread notes, effects get tuned too",
+     "never needed"
+    ],
+    [
+     "De-esser in front of the compressor",
+     "the compressor no longer jumps on esses, but lifts what is left",
+     "with a very sharp microphone: use one in front and one behind, 2 to 3 dB each"
+    ],
+    [
+     "Lifts in front of the compressor",
+     "at 4:1 only about a quarter of the lift remains on loud words",
+     "when it should glue the brightness in"
+    ],
+    [
+     "Drive in front of the compressor",
+     "loud words get dirty, soft ones stay clean",
+     "rock, rap, close and rough"
+    ],
+    [
+     "Reverb in front of the compressor",
+     "the tail pumps and grows",
+     "as an effect only"
+    ],
+    [
+     "Rides in front of the compressor",
+     "it undoes part of them",
+     "for the coarse levelling, not for expression"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "The same chain in other music",
+   "basis": "estimate",
+   "text": "All stages together on loud words, and what to change. Shares of compression agree with vocal-compression.",
+   "head": [
+    "Music",
+    "Compression",
+    "Tone and colour",
+    "Space"
+   ],
+   "rows": [
+    [
+     "Folk, jazz, classical song",
+     "2 to 4 dB, rides do the rest",
+     "cuts only, no drive",
+     "one real-sounding room or hall"
+    ],
+    [
+     "Singer with guitar or piano",
+     "4 to 6 dB",
+     "little presence, some air",
+     "plate, 60 to 80 ms pre-delay"
+    ],
+    [
+     "Pop",
+     "6 to 10 dB, two stages and a parallel copy",
+     "both lifts, light saturation",
+     "short bright space, echo, plate"
+    ],
+    [
+     "Rap",
+     "5 to 10 dB, quick release",
+     "low cut to 130 Hz, drive, firm de-esser",
+     "nearly dry, short room, throws"
+    ],
+    [
+     "Rock",
+     "5 to 15 dB",
+     "drive in front of the compressor, 3 to 5 kHz",
+     "short echo, room"
+    ],
+    [
+     "Metal screams",
+     "6 to 12 dB",
+     "low cut to 160 Hz, 3 to 4 kHz shared with the guitars",
+     "short, dark, low"
+    ],
+    [
+     "Club music with a sung lead",
+     "6 to 10 dB",
+     "low cut 120 to 150 Hz, more air",
+     "echo and plate, ducked by the voice"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Peaks when recording, 24 bits",
+   "sweet": "-18 to -10 dBFS",
+   "range": "-30 to -6 dBFS",
+   "below": "harmless: the room is louder than the converter",
+   "above": "a shout clips, and that stays",
+   "moves": "wild singers lower",
+   "basis": "several"
+  },
+  {
+   "name": "Speed of pitch correction, natural",
+   "sweet": "about 20 ms",
+   "range": "10 to 50 ms",
+   "below": "stepped, vibrato gone",
+   "above": "slow slides stay out of tune",
+   "moves": "0 ms is the audible effect",
+   "basis": "published"
+  },
+  {
+   "name": "Phrases against each other before the first compressor",
+   "sweet": "within 6 dB",
+   "range": "3 to 10 dB",
+   "below": "no fault, only work",
+   "above": "compressor grabs in one line and sleeps in the next",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "80 to 110 Hz",
+   "range": "50 to 180 Hz",
+   "below": "thumps drive the compressor",
+   "above": "chest is gone",
+   "moves": "under the lowest note sung",
+   "basis": "several"
+  },
+  {
+   "name": "Reduction in each compressor",
+   "sweet": "2 to 4 dB, 3 to 5 dB if there is only one",
+   "range": "1 to 8 dB",
+   "below": "voice wanders",
+   "above": "flat, breaths as loud as words",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "De-essing on the lead",
+   "sweet": "3 to 6 dB",
+   "range": "1 to 10 dB",
+   "below": "esses spit",
+   "above": "lisp",
+   "moves": "more after hard compression",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low band held against changing distance",
+   "sweet": "below 300 Hz, attack 10 ms, release 40 ms",
+   "range": "1 to 6 dB",
+   "below": "close words boom",
+   "above": "much faster times distort",
+   "moves": "only for singers who move",
+   "basis": "once"
+  },
+  {
+   "name": "High band held against a turning head",
+   "sweet": "above 5 kHz, attack and release 1 ms",
+   "range": "1 to 4 dB",
+   "below": "words change between dull and bright",
+   "above": "lisp",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Lifts behind the compressors",
+   "sweet": "+1 to +3 dB each at 3 to 5 kHz and from 10 to 12 kHz",
+   "range": "0 to +5 dB",
+   "below": "words behind the band",
+   "above": "hard, hissing",
+   "moves": "dark microphones take more air",
+   "basis": "estimate"
+  },
+  {
+   "name": "Saturation on the lead",
+   "sweet": "peaks 1 to 3 dB lower at equal loudness, hardly heard as such",
+   "range": "0 to 6 dB",
+   "below": "sterile",
+   "above": "esses crackle, words blur",
+   "moves": "more in rock and rap",
+   "basis": "estimate"
+  },
+  {
+   "name": "All returns of the voice under the dry voice",
+   "sweet": "15 to 20 dB in front of a dense mix",
+   "range": "6 to 30 dB",
+   "below": "pasted on",
+   "above": "behind the band",
+   "moves": "ballads 10 to 14 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Active stages in series",
+   "sweet": "4 to 8",
+   "range": "1 to 12",
+   "below": "fine if it sits",
+   "above": "nobody knows any more what does what",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Bypass the whole chain at matched loudness: with it on every word is followed at low volume, and it is still the same person.",
+  "Bypass one stage at a time: you hear a loss each time. A stage nobody misses goes out.",
+  "No compressor shows more than about 5 dB on normal words, and all return to near zero between lines.",
+  "Alone, the lead measures -4 to -1 LU against the full mix over a chorus.",
+  "The loudest ess is no louder than the vowels around it, and breaths lie about 10 dB under the words.",
+  "Dry and bright on headphones, warm on small speakers, nowhere boomy on large ones."
+ ],
+ "faults": [
+  {
+   "hear": "dull and small after five plug-ins",
+   "cause": "each takes a little attack and top",
+   "fix": "bypass all, bring back one at a time, attack 10 ms or longer on the slow stage"
+  },
+  {
+   "hear": "esses get worse with each stage",
+   "cause": "compression, drive and lifts all raise them",
+   "fix": "de-ess behind the last stage that raises them, less drive, shelf from 12 kHz"
+  },
+  {
+   "hear": "hiss, room and headphone spill in front",
+   "cause": "noise was not removed before 10 dB of make-up",
+   "fix": "back to vocal-clean-up, then less compression"
+  },
+  {
+   "hear": "voice jumps between near and far",
+   "cause": "no levelling before the compressor",
+   "fix": "clip gain, then lower the threshold again"
+  },
+  {
+   "hear": "robotic notes although set to natural",
+   "cause": "wrong key, or a speed under 10 ms",
+   "fix": "set the scale by hand, correct single notes only"
+  },
+  {
+   "hear": "good alone, lost in the song",
+   "cause": "the chain was built in solo",
+   "fix": "build it with the band playing, cut 2 to 4 kHz in guitars and synths (buried-vocal)"
+  },
+  {
+   "hear": "chorus shouts, verse mumbles",
+   "cause": "one chain for two voices",
+   "fix": "split the verse and the chorus to two channels with their own threshold and EQ"
+  },
+  {
+   "hear": "singer hears themselves late while recording",
+   "cause": "slow tools in the chain",
+   "fix": "record through low cut, one compressor and reverb only. Tuning and look-ahead come later"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Four tools",
+   "change": "Low cut and box cut, one compressor (3:1, 10 ms, 100 ms, 5 dB), de-esser, one send. For demos, folk and most speech. Start here."
+  },
+  {
+   "name": "One-knob channel",
+   "change": "A single tool with all stages in fixed order. Quick and even. Look what it does to esses, and set the input to the level it expects."
+  },
+  {
+   "name": "EQ behind tuning, compression and harmonies",
+   "change": "Another taught order: tune, compress, de-ess, add the harmonies, then EQ, light saturation, and a reverb with its own EQ. It works when the take is clean below, since no thump reaches the compressor."
+  },
+  {
+   "name": "Two bands for a moving singer",
+   "change": "Before the first compressor: lows below 300 Hz and highs above 5 kHz each in a band of their own, with the times of the table. Distance and head turns are evened out where they happen."
+  },
+  {
+   "name": "Parallel lanes",
+   "change": "Dry lead, squeezed copy 15 to 20 dB under it, driven copy with its lows and top cut 12 to 18 dB under it. Ride the lanes by section instead of changing the lead (parallel-compression, parallel-distortion)."
+  },
+  {
+   "name": "Voice over a finished beat",
+   "change": "One stereo file under it: quick attack, 50 ms release, about 4 dB and up to 7, a split-band de-esser of about 4 dB between 6 and 14 kHz, a little out at 200 to 700 Hz, a lift at 2 to 5 kHz, air from 12 kHz. Then make room in the beat (voice-over-a-finished-beat)."
+  },
+  {
+   "name": "Chopped or processed voice",
+   "change": "In electronic music clean and level the source first, print it, then cut, stretch and drive. Words that are noisy and uneven get lost in heavy processing."
+  }
+ ],
+ "notes": [
+  "Save the chain without its thresholds. Order, times and shapes carry over to the next singer, thresholds and EQ centres don't.",
+  "Give all lead tracks (verse, chorus, ad-libs) their own light repairs and send them to one lead group with the shared compressor, lifts and sends.",
+  "A singer near the microphone gains lows, by 6 dB and more at a few centimetres. That is why the same words change from thin to boomy.",
+  "Myth: a special microphone or preamp makes the finished sound. Distance, room and performance come first, then level and EQ. The colour of the hardware is a last tenth.",
+  "Myth: more stages sound more professional. Commercial voices have been through many hands, but each stage moves by 1 to 3 dB.",
+  "If two tools fight, such as a presence lift and a dynamic cut at the same place, remove both and listen.",
+  "Order for a program: render each stage at matched loudness (within 0.5 LU), log its reduction in dB, and drop stages whose effect stays under 0.5 dB on every band.",
+  "The mastering of the song will lift the voice's esses and breaths again by 1 to 3 dB. Leave a little reserve."
+ ],
+ "refs": [
+  {
+   "name": "Auto-Tune Realtime Advanced Manual, Antares and Universal Audio",
+   "url": "https://media.uaudio.com/support/manuals/dd/Auto-Tune%20Realtime%20Advanced%20Manual.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "vocal-clean-up",
+  "vocal-eq",
+  "vocal-compression",
+  "de-essing",
+  "vocal-space",
+  "vocal-level",
+  "eq-before-or-after",
+  "serial-compression"
+ ],
+ "terms": [
+  "vocal processing",
+  "signal chain",
+  "plug-in order",
+  "lead vocal chain",
+  "vocal bus",
+  "vocal preset",
+  "autotune",
+  "pitch correction",
+  "retune speed",
+  "ad-lib",
+  "order of effects"
+ ]
+}

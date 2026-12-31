@@ -1,0 +1,458 @@
+{
+ "slug": "drawn-volume-shapes",
+ "title": "Drawn volume shapes",
+ "section": "dynamics",
+ "summary": "A volume curve you draw once and that repeats in tempo: a dip on each kick, an envelope for each note, a gate for a held sound. It does what a keyed compressor does, but exactly the shape you draw, every time.",
+ "choose": "When the pattern repeats: a straight kick, a rolling bass, a loop, a pad that should breathe. The curve sets how long the silence is and how fast the sound returns as two separate things, which a compressor ties together, and it reaches full silence. Take a keyed compressor (ducking) when the kick pauses, plays broken rhythms or changes often, since that follows by itself. For one spot in the song draw plain automation (level-automation). For played music without a fixed tempo this is mostly the wrong tool.",
+ "why": "A compressor waits for a level and then answers it. A drawn curve knows in advance where the beat is. So there is no late start, no click from an overlap, no dependence on how loud the kick was, and each beat is the same. The ear takes the length of the gap and the speed of the return as rhythm: a steep return keeps a straight, tight groove, a slow one sways. Low notes need care, because any gain change faster than half a wave (10 ms at 50 Hz) is itself a click or buzz.",
+ "steps": [
+  "Put the shape last on the channel, or on the group if several sounds should dip together (all sub tracks in one group). Anything that sits behind it, such as a reverb, fills the gap again. Any tool that moves a gain from 0 to 100 % in tempo gives the same result.",
+  "Set the length: a quarter note for a dip on every kick in straight music, a half note for something on every snare, a sixteenth for an envelope on each bass note. It must start new on each beat or note, not run free. Best is a start fired by the kick's group with the last point at full level, so that without a kick the sound simply stays.",
+  "Draw it too strong first: down to 0 % at the hit. Play kick and part together and find the time at which the part may return. For a bass that rolls in sixteenths this is the start of the second sixteenth, 107 ms after the kick at 140 BPM.",
+  "Choose the return: nearly vertical for tight, straight lines, a slope over an eighth note or more for a sway. A long curve on short notes eats their start and swells their body, so notes blur.",
+  "Slant every edge a little: 2 to 5 ms on mid and high sounds, 5 to 10 ms on sub. Let the level rise just before the next note begins, so that its start is whole.",
+  "Make start and end of the shape meet at the same value, with an extra point if needed. A tiny peak at the very end is the usual reason for a tick on each beat.",
+  "Now take it back: turn down the mix of the shaper, or raise the floor. A mix of 50 % leaves a dip of 6 dB. For a leading bass and for pads do not go to silence.",
+  "Look at kick and part summed on an oscilloscope: where the kick's tail meets the first note the wave should not be taller than the kick itself. Then judge with the whole track, not alone. A shape that seems small alone may decide the groove.",
+  "Copy it to the next part and change only the depth. Bypass it in passages without a kick, if it does not follow the kick by itself."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Three dips over one beat",
+   "basis": "estimate",
+   "text": "One quarter note, the kick at 0, sixteenths at 1, 2 and 3. The square one clears the first sixteenth and gives the notes back whole. The curve sways and is meant to be heard. The shallow one only leaves the kick's front free. The square form and its use are taught, the numbers are ours.",
+   "x": "sixteenth notes after the kick",
+   "y": "gain, %",
+   "low": 0,
+   "high": 100,
+   "lines": [
+    {
+     "name": "Square, for a rolling bass",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.9,
+       0
+      ],
+      [
+       0.97,
+       100
+      ],
+      [
+       3.96,
+       100
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "text": "silent on the kick, edges 4 to 8 ms"
+    },
+    {
+     "name": "Curve, for a pump",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.25,
+       4
+      ],
+      [
+       0.5,
+       12
+      ],
+      [
+       0.75,
+       24
+      ],
+      [
+       1,
+       38
+      ],
+      [
+       1.5,
+       66
+      ],
+      [
+       2,
+       87
+      ],
+      [
+       2.5,
+       97
+      ],
+      [
+       3,
+       100
+      ],
+      [
+       3.95,
+       100
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "text": "nearly back on the off-beat"
+    },
+    {
+     "name": "Shallow, for tops and pads",
+     "points": [
+      [
+       0,
+       60
+      ],
+      [
+       0.2,
+       64
+      ],
+      [
+       0.5,
+       78
+      ],
+      [
+       0.8,
+       92
+      ],
+      [
+       1.1,
+       100
+      ],
+      [
+       3.95,
+       100
+      ],
+      [
+       4,
+       60
+      ]
+     ],
+     "text": "4.4 dB at the deepest"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A dip for one snare",
+   "basis": "estimate",
+   "text": "On the snare group, half a bar long, so it meets every snare. Only the first ms are 3 dB lower. The peak falls by 3 dB with nearly the same loudness: that is taught, the exact form is ours.",
+   "x": "ms, snare at 0",
+   "y": "gain, dB",
+   "low": -4,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Dip",
+     "points": [
+      [
+       -20,
+       0
+      ],
+      [
+       -2,
+       0
+      ],
+      [
+       0,
+       -3
+      ],
+      [
+       6,
+       -3
+      ],
+      [
+       15,
+       -1
+      ],
+      [
+       25,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "text": "3 dB for 6 ms, back after 25 ms"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Percent into dB",
+   "basis": "worked",
+   "text": "Shapers often show percent of amplitude. The second column is the same floor made with a shape that goes to zero and a mix knob.",
+   "head": [
+    "Lowest point",
+    "Or mix of a full dip",
+    "Gain there",
+    "Use (ours)"
+   ],
+   "rows": [
+    [
+     "90 %",
+     "10 %",
+     "-0.9 dB",
+     "hardly anything"
+    ],
+    [
+     "80 %",
+     "20 %",
+     "-1.9 dB",
+     "tops, strings"
+    ],
+    [
+     "70 %",
+     "30 %",
+     "-3.1 dB",
+     "tops, keys, backing"
+    ],
+    [
+     "50 %",
+     "50 %",
+     "-6 dB",
+     "pads, bass that leads the track"
+    ],
+    [
+     "35 %",
+     "65 %",
+     "-9.1 dB",
+     "pads in dance music, reverbs"
+    ],
+    [
+     "25 %",
+     "75 %",
+     "-12 dB",
+     "clear pump"
+    ],
+    [
+     "10 %",
+     "90 %",
+     "-20 dB",
+     "sounds like silence in a mix"
+    ],
+    [
+     "0 %",
+     "100 %",
+     "silence",
+     "bass and sub on the kick"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Length of the shape",
+   "sweet": "a quarter note for kicks, a half for snares, a sixteenth per bass note",
+   "range": "1/32 note to 2 bars",
+   "below": "a buzz of its own, not a rhythm",
+   "above": "becomes automation",
+   "moves": "follows what it should make room for",
+   "basis": "several"
+  },
+  {
+   "name": "Depth on a bass or sub at the kick",
+   "sweet": "to silence",
+   "range": "-12 dB to silence",
+   "below": "kick and bass add up, peaks jump",
+   "above": "cannot be more",
+   "moves": "for a bass that carries the track, 6 to 12 dB",
+   "basis": "several"
+  },
+  {
+   "name": "Depth on tops and loops",
+   "sweet": "2 to 4 dB",
+   "range": "1 to 6 dB",
+   "below": "no bounce",
+   "above": "hats come and go, a hole on each beat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Depth on pads and reverbs",
+   "sweet": "6 to 10 dB",
+   "range": "3 dB to silence",
+   "below": "kick stays covered",
+   "above": "obvious pump: fine if it is the style",
+   "moves": "reverb deeper than the sound itself",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silent time on a rolling bass",
+   "sweet": "one sixteenth",
+   "range": "half to one and a half sixteenths",
+   "below": "kick's body and note overlap",
+   "above": "first note after the kick is lost, gallop",
+   "moves": "60,000 divided by tempo and by 4: 107 ms at 140 BPM",
+   "basis": "several"
+  },
+  {
+   "name": "Edges",
+   "sweet": "2 to 5 ms, sub 5 to 10 ms",
+   "range": "1 to 20 ms",
+   "below": "click at each edge",
+   "above": "note starts softly, groove limps",
+   "moves": "never faster than half a wave of the lowest tone if you can hear it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Return for a sway",
+   "sweet": "an eighth to three sixteenths",
+   "range": "one sixteenth to a full beat",
+   "below": "tight, no sway",
+   "above": "still low when the next kick comes",
+   "moves": "slower at high tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip on a snare that pokes out",
+   "sweet": "3 dB on the first ms",
+   "range": "1 to 5 dB, 3 to 15 ms long",
+   "below": "limiter still jumps",
+   "above": "soft, late snare",
+   "moves": "only where the snare always falls at the same place",
+   "basis": "once"
+  },
+  {
+   "name": "Mix of a step gate on a held pad",
+   "sweet": "60 to 90 %",
+   "range": "30 to 100 %",
+   "below": "still a carpet",
+   "above": "chopped, the mood is gone",
+   "moves": "delay behind it closes the gaps again",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "No tick at any edge: listen to the sub alone, on headphones, for four bars.",
+  "The scope shows no bass in the first sixteenth and no peak above the kick's own.",
+  "Every kick has the same peak on the meter. If the first is lower than those after it, the tail of the last note still lies under them.",
+  "With the shaper bypassed the low end gets thicker and less clear at the same level.",
+  "In the break the part is whole, with no holes."
+ ],
+ "faults": [
+  {
+   "hear": "tick on each beat",
+   "cause": "vertical edge, or start and end of the shape do not meet",
+   "fix": "slant by 2 to 10 ms, extra point at the end"
+  },
+  {
+   "hear": "small bump at the start of the loop",
+   "cause": "the shape is smoothed or interpolated between two forms",
+   "fix": "move its phase by about 1 degree or edit the first point"
+  },
+  {
+   "hear": "notes blur, no attack",
+   "cause": "a long curve over short notes",
+   "fix": "straight steps, one per note, level up just before the note"
+  },
+  {
+   "hear": "dips where no kick plays",
+   "cause": "shape runs on through the break",
+   "fix": "fire it by the kick, or automate it off"
+  },
+  {
+   "hear": "tail stays while the sound dips",
+   "cause": "reverb or delay comes behind the shape",
+   "fix": "shape last, or a second one on the return"
+  },
+  {
+   "hear": "a hole in the groove",
+   "cause": "too deep or too long for a leading part",
+   "fix": "floor at 50 %, return earlier and rounder"
+  },
+  {
+   "hear": "drifts against the beat",
+   "cause": "free-running shape, or a delay that is not made up for",
+   "fix": "restart on each beat, delay compensation (latency-and-alignment)"
+  },
+  {
+   "hear": "the kick after a bass note is louder than the first kick",
+   "cause": "last note's tail lies under the next attack",
+   "fix": "shape down 2 to 5 ms before the kick"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sub only",
+   "change": "The bass is made of layers: only the sine or the band under 120 Hz drops out on the kick, all harmonics play on. One hardly notices that the lowest tone is missing for that moment. Often better than aligning phases (kick-and-bass-phase)."
+  },
+  {
+   "name": "One knob for the length",
+   "change": "A table with two end shapes: one opens for the first note after the kick, one shuts it. A knob moves between them. In rolling basslines that is nearly the only thing to set: how loud the first of the three notes is."
+  },
+  {
+   "name": "Slow return after a short kick",
+   "change": "Full silence for the kick, then a slope up to the third sixteenth. Weight moves to the later notes. Small at home, strong on large systems."
+  },
+  {
+   "name": "Bass that never stops",
+   "change": "The bass plays all sixteenths, also on the kick, and the shape carves the kick out. As the kick rings out the sub comes up behind it: the droning floor of older trance styles (goa-trance)."
+  },
+  {
+   "name": "Envelope for a printed bass",
+   "change": "A sixteenth-long shape, restarted on each note, gives a sample a new attack and decay without a compressor. Overdo it, then mix it down until it is an accent. The same curve on a low-pass replaces a missing filter movement."
+  },
+  {
+   "name": "Move the accent of a loop",
+   "change": "A dip on the beat of a percussion loop puts the weight on the off-beat. Several loops share a bar when each gets another sixteenth. It keeps the sound of the loop, where slicing often gets choppy (loops-and-breaks)."
+  },
+  {
+   "name": "Low cut instead of level",
+   "change": "The same curve on a high-pass clears only the lows and leaves the top running, with less pumping. See ducking."
+  },
+  {
+   "name": "Step gate for a carpet",
+   "change": "A held sound that would not sit for weeks may have the wrong rhythm, not the wrong EQ. Gate it in tempo, keep some of the held tone with the mix, delay behind it."
+  },
+  {
+   "name": "A peak instead of a dip",
+   "change": "Behind a fully wet reverb, a short rise at each hit gives the front back that the reverb took."
+  },
+  {
+   "name": "Fired by the drums",
+   "change": "A level follower on kick and snare starts the curve. Works on broken beats and stays exact in shape."
+  }
+ ],
+ "notes": [
+  "Fit the shape to the kick, not to a picture. A kick with a long boom needs a longer gap or a lower first note. Change the kick and you must look again.",
+  "Duck only the first note after the kick and leave the others whole: the bass still sounds unbroken, and the bump where tail and note meet is gone.",
+  "Lower velocity on the first note only suggests the dip. Use velocity for groove and the shape for the exact gap.",
+  "To judge a very small move on a quiet return, put a gain behind it, turn it up by 12 dB while you listen, then turn it back.",
+  "Compare the curve with a finished track in the same style: is the bass really gone at the hit there, or only low?",
+  "In styles with a straight, driving bass a curved return softens the groove. In house and slow styles it is the groove.",
+  "Notes placed off the kick in the first place need less shaping. That is a matter of the pattern: see kick-and-bass."
+ ],
+ "refs": [],
+ "related": [
+  "ducking",
+  "kick-and-bass-ducking",
+  "level-automation",
+  "transient-shaping",
+  "gates-and-expanders",
+  "loops-and-breaks",
+  "pumping-and-breathing",
+  "pads-and-atmospheres"
+ ],
+ "terms": [
+  "volume shaper",
+  "LFO volume",
+  "sidechain curve",
+  "envelope tool",
+  "trance gate",
+  "step gate",
+  "volume LFO",
+  "gain automation in tempo",
+  "ducking curve",
+  "rhythmic volume",
+  "pump curve"
+ ]
+}

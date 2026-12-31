@@ -1,0 +1,605 @@
+{
+ "slug": "acoustic-and-folk",
+ "title": "Acoustic and folk",
+ "section": "styles",
+ "summary": "A complete mix plan for a singer with a guitar and for small acoustic groups: one voice in front, a few instruments close around it in one believable room, and as little processing as the recording allows.",
+ "choose": "For singer-songwriters, folk, bluegrass, Celtic and other traditional music, unplugged sets and chamber pop, from one performer to about eight. With a full rock kit and electric guitars take rock, with improvised solos and a swinging drummer jazz, for string quartets and orchestras orchestral-and-score. For the details of the main instrument see acoustic-guitar.",
+ "why": "Few parts mean that nothing is hidden: each breath, squeak and edit can be heard, and so can each compressor. The listener takes the song for a performance by people in a room. That picture holds as long as distances, room and dynamics fit together, and it breaks when one part is bright and dry and the next one far and wet. There is little masking, so the usual tools have little to do. What decides is the level of the voice, the low middle, where all wooden bodies ring between 100 and 300 Hz, and one good room.",
+ "steps": [
+  "Find out how it was recorded. One performer who sang and played at once: two tracks with much of each other in them. Overdubs: clean tracks with no common room. A live group: a main pair plus spots. The first is balanced by polarity and time, the second needs a room, the third starts from the pair.",
+  "Singing and playing at once: put voice and guitar track at mix level, flip the polarity of one and keep the side with more body. If the tone stays hollow, move one track against the other in steps of 0.1 ms, up to about 1.5 ms. From now on every EQ on one changes the other a little, so work in small moves.",
+  "Tidy by hand: lower loud squeaks, thumps and lip noise by 3 to 6 dB, not to zero. Leave breaths, 3 to 7 dB lower at most.",
+  "Set the voice. Alone with one instrument it stands 1 to 2 LU under the whole mix (LU is a step of loudness, equal to 1 dB), in a small group 2 to 3. Then bring the guitar up from silence until voice and guitar seem to be one person.",
+  "Clear the wood. Low cut per part: guitar 70 to 90 Hz under a voice, 120 to 180 Hz in a group with bass, fiddle 150 Hz, mandolin and banjo 150 to 200 Hz, piano 60 to 90 Hz. Then look for the one note that roars at 100 to 300 Hz and take 2 to 3 dB out there, in the part that causes it.",
+  "Even out the voice with rides first: phrases within 6 dB, more freedom than in pop. Then a compressor, 2:1 to 4:1, attack 10 to 20 ms, release about 150 ms, 3 to 4 dB on loud words. Turn it up until you hear it work and go halfway back.",
+  "Places: voice and bass in the middle, the rest within 20 to 60 %, as people stand on a small stage. Nobody at the edge. A single guitar stands a little aside, 10 to 30 %, or in the middle under the voice.",
+  "One room for all: 0.6 to 1.4 s, low cut 200 Hz, soft top from 6 kHz. The voice may get a plate of its own with about 20 ms of pre-delay. For the guitar only a 20 ms burst of early reflections. Raise each until you notice it, then take 5 dB back.",
+  "Ride for the story: instruments up 2 to 3 dB between the sung lines, back as the voice returns. A second verse may be 1 dB larger than the first. This is where most of the mixing time belongs.",
+  "Listen to the whole song once without touching anything, on speakers and on headphones. Note only what pulled you out of the song. Output stage: empty, or 1.5:1 with 1 dB. No limiter in the mix."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance of a small group in the last verse",
+   "basis": "estimate",
+   "text": "Each part alone on a loudness meter while all play, against the voice. Added up, the voice lies about 2.7 LU under the whole mix. With voice and guitar alone take the first two rows and set the guitar at -4 to -3.",
+   "unit": "LU against the lead voice, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Lead voice",
+     "db": 0,
+     "note": "2 to 3 LU under the whole mix"
+    },
+    {
+     "name": "Main acoustic guitar",
+     "db": -5,
+     "note": "2 to 6 under the voice"
+    },
+    {
+     "name": "Fiddle or whistle in an answer",
+     "db": -5,
+     "note": "only between the lines"
+    },
+    {
+     "name": "Harmony voice",
+     "db": -9,
+     "note": "closer in duets, down to -3"
+    },
+    {
+     "name": "Fiddle under the voice",
+     "db": -10,
+     "note": "back here when words return"
+    },
+    {
+     "name": "Double or acoustic bass",
+     "db": -11,
+     "note": "reads low on this meter, felt more than read"
+    },
+    {
+     "name": "Mandolin, banjo or second guitar",
+     "db": -12,
+     "note": "lives by its attack"
+    },
+    {
+     "name": "Piano or accordion",
+     "db": -12,
+     "note": "accordion covers words easily"
+    },
+    {
+     "name": "Reverbs together",
+     "db": -12,
+     "note": "about 15 LU under the whole mix"
+    },
+    {
+     "name": "Cajon, brushes, foot",
+     "db": -14,
+     "note": "a pulse, not a kit"
+    },
+    {
+     "name": "Room microphones or audience",
+     "db": -15,
+     "note": "live recordings only"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places on a small stage",
+   "basis": "estimate",
+   "text": "From above. Everyone stands within reach of each other. The edges stay empty, only the room goes there.",
+   "items": [
+    {
+     "name": "Lead voice",
+     "pan": 0,
+     "width": 4,
+     "depth": 8,
+     "note": "close, dry over the plate by 15 dB"
+    },
+    {
+     "name": "Main guitar",
+     "pan": -15,
+     "width": 18,
+     "depth": 14,
+     "note": "half a step behind the voice"
+    },
+    {
+     "name": "Double bass",
+     "pan": 5,
+     "width": 8,
+     "depth": 28,
+     "note": "middle, mono under 100 Hz"
+    },
+    {
+     "name": "Harmony voice",
+     "pan": 22,
+     "width": 8,
+     "depth": 24,
+     "note": "one step back"
+    },
+    {
+     "name": "Fiddle",
+     "pan": 45,
+     "width": 10,
+     "depth": 34,
+     "note": "thin low end"
+    },
+    {
+     "name": "Mandolin or banjo",
+     "pan": -48,
+     "width": 8,
+     "depth": 38,
+     "note": "against the fiddle"
+    },
+    {
+     "name": "Piano or accordion",
+     "pan": -32,
+     "width": 35,
+     "depth": 52,
+     "note": "narrower than recorded"
+    },
+    {
+     "name": "Cajon or brushes",
+     "pan": 12,
+     "width": 18,
+     "depth": 48,
+     "note": "behind the group"
+    },
+    {
+     "name": "Room",
+     "pan": 0,
+     "width": 90,
+     "depth": 85,
+     "note": "the same for all"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The voice",
+   "basis": "estimate",
+   "text": "The part everybody listens to. Ratio, release and the two short spaces are taught in one worked song, the other numbers are ours. Every stage may be left out.",
+   "blocks": [
+    {
+     "name": "Rides on the clip",
+     "set": "loud words -2 to -4 dB, soft ends +1 to +3 dB",
+     "why": "the compressor has less to do"
+    },
+    {
+     "name": "Low cut",
+     "set": "70 to 90 Hz, 12 dB an octave",
+     "why": "steps and pops, not chest"
+    },
+    {
+     "name": "EQ",
+     "set": "-2 dB at 200 to 300 Hz if close, -1 to -2 dB near 4 kHz if hard, Q 1",
+     "why": "small moves, one at a time"
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1 to 4:1, attack 15 ms, release 150 ms, 3 to 4 dB, up to 8 in one loud passage of a concert",
+     "why": "near and even"
+    },
+    {
+     "name": "De-esser",
+     "set": "2 to 3 dB at 5 to 8 kHz",
+     "why": "bright condenser microphones"
+    },
+    {
+     "name": "Plate send",
+     "set": "1.2 to 1.6 s, pre-delay 18 ms, low cut 200 Hz, 15 to 18 dB under",
+     "why": "one step into the room"
+    },
+    {
+     "name": "Second, very short space",
+     "set": "50 ms, bright, wide, 14 dB under or lower",
+     "why": "gloss without a tail"
+    },
+    {
+     "name": "Fader",
+     "set": "rides of 0.5 to 2 dB for meaning",
+     "why": "the last tool, the best one"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "There is little to fight over except from 100 to 300 Hz, where every wooden body rings, and from 2 to 4 kHz, where the words are.",
+   "rows": [
+    {
+     "name": "Double bass",
+     "from": 41,
+     "to": 250,
+     "core": [
+      55,
+      120
+     ],
+     "note": "notes, with finger noise at 700 Hz to 3 kHz"
+    },
+    {
+     "name": "Voice, chest",
+     "from": 100,
+     "to": 300,
+     "core": [
+      120,
+      250
+     ],
+     "note": "warm in a duo, cut a little in a group"
+    },
+    {
+     "name": "Guitar, body",
+     "from": 90,
+     "to": 250,
+     "core": [
+      100,
+      200
+     ],
+     "note": "single notes roar here"
+    },
+    {
+     "name": "Cello, viola, viol",
+     "from": 65,
+     "to": 500,
+     "core": [
+      100,
+      300
+     ],
+     "note": "leave out the piano's left hand"
+    },
+    {
+     "name": "Piano, accordion",
+     "from": 150,
+     "to": 2000,
+     "core": [
+      300,
+      1000
+     ],
+     "note": "thin at 300 Hz, soft at 2 kHz"
+    },
+    {
+     "name": "Voice, words",
+     "from": 1000,
+     "to": 4000,
+     "core": [
+      1500,
+      3500
+     ],
+     "note": "nobody is louder here"
+    },
+    {
+     "name": "Fiddle, whistle",
+     "from": 400,
+     "to": 6000,
+     "core": [
+      700,
+      3000
+     ],
+     "note": "answers, does not talk along"
+    },
+    {
+     "name": "Guitar, strings and pick",
+     "from": 2500,
+     "to": 10000,
+     "core": [
+      5000,
+      9000
+     ],
+     "note": "the light of the mix"
+    },
+    {
+     "name": "Breath, air",
+     "from": 8000,
+     "to": 15000,
+     "note": "shelf of +1 dB at most"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Instruments around a sung line",
+   "basis": "estimate",
+   "text": "Two lines with a gap of 3 seconds. The group rises when the voice stops and is back before it returns. A lift of 2 to 3 dB is taught, the fiddle's answer is ours. Drawn by hand, each edge about half a second.",
+   "x": "seconds",
+   "y": "gain, dB",
+   "low": -6,
+   "high": 6,
+   "lines": [
+    {
+     "name": "Guitar and rest of the group",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       5.6,
+       2.5
+      ],
+      [
+       8,
+       2.5
+      ],
+      [
+       8.6,
+       0
+      ],
+      [
+       14,
+       0
+      ]
+     ],
+     "text": "+2.5 dB in the gap"
+    },
+    {
+     "name": "Fiddle",
+     "points": [
+      [
+       0,
+       -1
+      ],
+      [
+       5,
+       -1
+      ],
+      [
+       5.4,
+       4
+      ],
+      [
+       7.8,
+       4
+      ],
+      [
+       8.4,
+       -1
+      ],
+      [
+       14,
+       -1
+      ]
+     ],
+     "text": "+5 dB: the answer"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-2 to -1 LU with one instrument, -3 to -2 in a group",
+   "range": "-5 to -0.5 LU",
+   "below": "words need effort",
+   "above": "speech with music behind it",
+   "moves": "higher when the text tells a story",
+   "basis": "estimate"
+  },
+  {
+   "name": "Guitar under the voice, as its only partner",
+   "sweet": "2 to 6 LU",
+   "range": "0 to 10 LU",
+   "below": "guitar leads",
+   "above": "singer stands naked",
+   "moves": "equal in instrumental lines",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voice compression",
+   "sweet": "2:1 to 4:1, 3 to 4 dB on loud words",
+   "range": "none to 8 dB",
+   "below": "fine if it was ridden by hand",
+   "above": "breath and room pump, feeling gone",
+   "moves": "up to 8 dB only in loud passages of a concert",
+   "basis": "several"
+  },
+  {
+   "name": "Release on the voice",
+   "sweet": "about 150 ms",
+   "range": "80 to 300 ms",
+   "below": "breath jumps up",
+   "above": "next word too low",
+   "moves": "slower songs longer",
+   "basis": "once"
+  },
+  {
+   "name": "Instruments between the sung lines",
+   "sweet": "+2 to +3 dB",
+   "range": "0 to +5 dB",
+   "below": "empty gaps",
+   "above": "seesaw",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Room for the group",
+   "sweet": "0.6 to 1.4 s",
+   "range": "0.3 to 2.2 s",
+   "below": "small, boxed or none",
+   "above": "church, words smear",
+   "moves": "1.4 s is a recital hall; ballads and harp longer",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb under the dry voice",
+   "sweet": "15 to 18 dB",
+   "range": "8 to 26 dB",
+   "below": "voice clouds over, the usual fault here",
+   "above": "pasted on, no place",
+   "moves": "less than you first like: judge it the next day",
+   "basis": "estimate"
+  },
+  {
+   "name": "Early reflections on the guitar",
+   "sweet": "a burst of 20 ms, 20 ms late, narrow",
+   "range": "10 to 80 ms",
+   "below": "no place",
+   "above": "a box around it",
+   "moves": "add a tail only when it plays alone",
+   "basis": "once"
+  },
+  {
+   "name": "Width of the whole group",
+   "sweet": "within 60 % to each side",
+   "range": "30 to 80 %",
+   "below": "all in one spot",
+   "above": "players in different rooms",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression on the output",
+   "sweet": "none, or 1.5:1 with 1 dB",
+   "range": "0 to 2 dB",
+   "below": "no fault",
+   "above": "strings lose their pick, room comes up",
+   "moves": "stomp and folk-rock up to 2 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter",
+   "sweet": "14 to 18 dB",
+   "range": "11 to 22 dB",
+   "below": "already pressed",
+   "above": "single slaps or shouts stick out",
+   "moves": "higher for picking",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, whole song",
+   "sweet": "-16 to -12 LUFS",
+   "range": "-20 to -10 LUFS",
+   "below": "listener has to turn up",
+   "above": "closeness gone, room noise in front",
+   "moves": "a big folk group may touch -10 LUFS for a moment",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With closed eyes you can point at each player, and all of them stand in the same room.",
+  "Every word is understood at the level of quiet speech.",
+  "Bypass all plug-ins at matched level. The song is still there and nearly as good. If it falls apart, the recording or the balance is at fault.",
+  "Nobody asks about the reverb. When you mute it, the players seem to stand in a cupboard.",
+  "In mono nothing turns hollow, and voice against guitar stays within 1 dB.",
+  "Loud and soft lines still differ by 4 dB or more."
+ ],
+ "faults": [
+  {
+   "hear": "low middle blooms on some chords",
+   "cause": "guitar boom at 100 to 220 Hz, plus chest tone and bass",
+   "fix": "2 to 3 dB, Q 1.5 to 3, at that spot on the guitar, or a moving band on that note"
+  },
+  {
+   "hear": "voice behind a veil",
+   "cause": "reverb too loud or too long, often shared by all",
+   "fix": "3 to 5 dB less, shorter, pre-delay 20 to 40 ms, or only one plate"
+  },
+  {
+   "hear": "voice hard when it gets loud",
+   "cause": "4 kHz region of voice and microphone",
+   "fix": "moving cut of 2 to 4 dB near 4 kHz, only on loud notes (dynamic-eq)"
+  },
+  {
+   "hear": "hollow guitar, worse in mono",
+   "cause": "two spaced microphones, or voice and guitar microphone out of step",
+   "fix": "line up by the first wave, or keep one"
+  },
+  {
+   "hear": "sounds like separate recordings",
+   "cause": "each part has another distance and another reverb, or none",
+   "fix": "one shared room for all, treble of the brightest part down 1 to 2 dB"
+  },
+  {
+   "hear": "glossy, artificial room",
+   "cause": "bright digital hall",
+   "fix": "a plate or a small dull room, top closed from 5 to 6 kHz"
+  },
+  {
+   "hear": "strumming louder than the singer",
+   "cause": "pick peaks above 5 kHz",
+   "fix": "de-ess the picks, dip 2 dB at 2 to 4 kHz while there is singing, then level"
+  },
+  {
+   "hear": "live tracks: cymbals or audience jump with each compressor move",
+   "cause": "spill",
+   "fix": "less compression, narrower bands per instrument, rides instead"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One performer, one or two microphones",
+   "change": "Voice and guitar in one take. Choose the pair that sounds best and treat it as one track: 1 to 2 dB of EQ, 2 dB of compression, one short room. Separation is given up and nothing sounds more real."
+  },
+  {
+   "name": "Singer with band around",
+   "change": "One small room for the players, the voice with a plate of its own. Doubled voice: 8:1, cut under 400 Hz, 3 dB down above 5.5 kHz, so that it thickens without being heard."
+  },
+  {
+   "name": "Folk ensemble in concert",
+   "change": "Main pair or room microphone as the picture, with a dip near 200 Hz against boxiness. Spots limited to the range of their instrument, for instance fiddle 150 Hz to 5 kHz, viol 40 Hz to 6 kHz, because of spill. Hall of 1.4 s, about 20 % of it on the voice."
+  },
+  {
+   "name": "Bluegrass",
+   "change": "No drums: the mandolin chop is the snare, the bass the kick. Players step to the front for solos: +3 to 5 dB by fader. Banjo 2 dB down at 2 to 3 kHz. Short room."
+  },
+  {
+   "name": "Voices in harmony",
+   "change": "Three to five equal voices: no lead, spread over 60 %, low cut 120 to 150 Hz, one compressor on the group with 2 dB, one real plate. Dynamics stay."
+  },
+  {
+   "name": "Indie folk with drums",
+   "change": "Drums far back, from overheads and one room track, with little or no EQ. Kick soft, 70 to 100 Hz. Voice at -3 LU. No heavy limiting later, or the size is lost."
+  },
+  {
+   "name": "Folk with electronics",
+   "change": "A pad or drone under the group at -15 LU or lower, dull, wide, low cut 200 Hz. Bass either acoustic or synthetic, never both under 80 Hz. See ambient for the bed."
+  }
+ ],
+ "notes": [
+  "Of the styles compared in one study of number-one singles, folk had its balance point lowest (603 Hz against 868 for pop) and, next to jazz, the darkest slope. A pop record as reference makes a folk mix thin and sharp.",
+  "Between styles the treble differs by more than 10 dB. Take two references of the same line-up, not of the same mood.",
+  "Only 10 to 15 % of acoustic albums lie under -16 LUFS. There is no need to be louder than -14, and a softer file is not a fault.",
+  "A trained ear hears 0.5 dB on the voice here, since only two or three parts play. Work with half-size moves.",
+  "Low noise is allowed. Hum and air conditioning are not: take them out before anything else (noise-and-hum).",
+  "If the guitar carries the song alone at first and a bass enters later, move its low cut from 60 up to 120 Hz at that point.",
+  "Microphone distance is worth more than EQ: 10 cm further away takes out the boom of a voice better than a filter.",
+  "Left for mastering: tone by 0.5 to 1 dB, level, single peaks. A mix that needs 3 dB of compression there was not finished.",
+  "For a program: rank the voice first, find gaps longer than 1.5 s in it, lift the group by 2 to 3 dB there with edges of 0.5 s, and check that voice against mix stays between -3 and -1 LU while it sings."
+ ],
+ "refs": [
+  {
+   "name": "Spectral characteristics of popular commercial recordings 1950 to 2010, AES 135th Convention, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Audio loudness in production, mastering and distribution, AES loudness project",
+   "url": "https://aes.org/resources/audio-topics/loudness-project/audio-loudness-in-production-mastering-and-distribution-insights-from-professionals/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "acoustic-guitar",
+  "vocal-level",
+  "level-rides",
+  "vocal-space",
+  "early-reflections",
+  "strings-and-orchestra",
+  "spoken-word",
+  "jazz"
+ ],
+ "terms": [
+  "folk mix",
+  "singer-songwriter",
+  "acoustic mix",
+  "unplugged",
+  "bluegrass",
+  "Celtic",
+  "voice and guitar",
+  "country",
+  "Americana"
+ ]
+}

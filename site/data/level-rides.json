@@ -1,0 +1,363 @@
+{
+ "slug": "level-rides",
+ "title": "Level rides",
+ "section": "balance",
+ "summary": "Moving a level by hand, word by word, note by note or hit by hit, so that a part stays in its place. Before the compressor it evens out, after it it gives expression.",
+ "choose": "For voices, bass, solo instruments and speech whose single notes jump or sink, and whenever a compressor would need more than about 6 dB to hold them. Not for changes of whole sections (level-automation, levels-across-sections). Parts from a machine that play at one level need few rides. A few jumps in a hundred bars: ride them and leave the compressor out.",
+ "why": "A compressor knows only level. It can't tell a shouted word from an important one, and works hardest where the singer meant most. A hand knows. If the large differences are gone before the compressor, it runs in a small zone, always with the same sound. A move on the fader changes loudness and nothing else: no attack is blunted, no breath is lifted. The ear accepts moves of 1 to 2 dB inside a phrase without hearing them as moves.",
+ "steps": [
+  "Finish the balance first with the fader at one place. Loop the song at low volume and mark every spot where the part vanishes or jumps out. Mark, don't fix. Under ten marks: do them by hand. Everywhere: go on with the next step.",
+  "First pass on the audio itself, with clip gain (the level of a piece of audio, before all effects). Split or draw at the gaps between words. Bring loud words down and soft words up by about half of what they are off, until the phrases lie within about 6 dB of one another. Look at the wave for the coarse work, close your eyes for the rest.",
+  "In the same pass lower loud breaths by 4 to 8 dB, hard s sounds by 3 to 6 dB and single pops by 6 dB or a short low cut. Don't erase breaths, a voice without them seems cut out.",
+  "Now set the compressor. It should show 2 to 5 dB on most words, no longer 10 on a few. Listen for the tone staying the same from soft to loud.",
+  "Second pass after the compressor, on the fader or, better, on a gain tool at the end of the chain. Play the whole mix at low level, a finger on the fader, and follow the words. Moves of 0.5 to 2 dB. Look away from the screen. Record it, repeat a passage in update mode, where the fader writes only while you touch it.",
+  "Listen for the ends of phrases. Singers let the last word drop: lift it by 1 to 3 dB. Lift first words of a verse and the small notes that carry the groove. Let the high loud notes go down by 1 to 2 dB.",
+  "Ride what answers. In the rests of the voice raise the guitar, the fill or the echo by 1 to 3 dB, and return before the next word.",
+  "Make moves in the gaps. Ramps of 20 to 100 ms between words, 5 to 10 ms before a hard consonant, longer curves of 0.2 to 1 s inside held notes. No step inside a tone.",
+  "Bypass all rides at the same average level. With them the part should seem to stand still. If you hear the moves themselves, halve them."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "One phrase, before and after",
+   "basis": "estimate",
+   "text": "Level of five words, the ride that corrects about two thirds of the difference, and the result. A spread of 12 dB becomes 4 dB. The last word, which had dropped away, gets the largest lift.",
+   "x": "word",
+   "y": "dB against the wanted level",
+   "lines": [
+    {
+     "name": "As sung",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       3,
+       -2
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       5,
+       -7
+      ]
+     ],
+     "text": "spread 12 dB"
+    },
+    {
+     "name": "Ride",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       -3.5
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       4,
+       -1
+      ],
+      [
+       5,
+       4.5
+      ]
+     ],
+     "text": "-3.5 to +4.5 dB"
+    },
+    {
+     "name": "Result",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1.5
+      ],
+      [
+       3,
+       -1
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       -2.5
+      ]
+     ],
+     "text": "spread 4 dB"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What clip gain spares the compressor",
+   "basis": "worked",
+   "text": "Three words into a compressor with threshold at -22 dB and ratio 3:1. If the differences are halved by hand first, the compressor works 2 dB less and the result is more even.",
+   "head": [
+    "Word",
+    "As sung, in and out",
+    "Halved by hand first, in and out"
+   ],
+   "rows": [
+    [
+     "Loud",
+     "-14 in, -19.3 out (5.3 dB down)",
+     "-17 in, -20.3 out (3.3 dB down)"
+    ],
+    [
+     "Middle",
+     "-20 in, -21.3 out (0.7 dB down)",
+     "-20 in, -21.3 out (0.7 dB down)"
+    ],
+    [
+     "Soft",
+     "-26 in, -26.0 out (untouched)",
+     "-23 in, -23.0 out (untouched)"
+    ],
+    [
+     "Spread left",
+     "6.7 dB",
+     "2.7 dB"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Where the two rides sit",
+   "basis": "estimate",
+   "text": "The first evens out for the machine, the second speaks to the listener.",
+   "blocks": [
+    {
+     "name": "Clip gain",
+     "set": "phrases within 6 dB, moves up to 6 dB",
+     "why": "the compressor sees an even part"
+    },
+    {
+     "name": "EQ, low cut",
+     "set": "90 Hz on a voice",
+     "why": "rumble no longer drives the compressor"
+    },
+    {
+     "name": "Compressor",
+     "set": "3:1, 2 to 5 dB of gain reduction",
+     "why": "evens the rest at one colour"
+    },
+    {
+     "name": "Gain tool, automated",
+     "set": "0.5 to 2 dB, sometimes 3",
+     "why": "words and phrase ends, by ear in the mix"
+    },
+    {
+     "name": "Fader",
+     "set": "stays put",
+     "why": "free for the balance"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Spread between phrases before the compressor",
+   "sweet": "within 6 dB",
+   "range": "3 to 10 dB",
+   "below": "flat reading, no life",
+   "above": "compressor sounds different on each word",
+   "moves": "rap and speech narrower, jazz and folk wider",
+   "basis": "estimate"
+  },
+  {
+   "name": "Single move on the audio",
+   "sweet": "1 to 4 dB",
+   "range": "0.5 to 10 dB",
+   "below": "too much work for nothing",
+   "above": "noise and room jump along",
+   "moves": "repair of a word sung off the microphone: more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Move after the compressor",
+   "sweet": "0.5 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "inaudible",
+   "above": "heard as a hand on the fader",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift of falling phrase ends",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "last word lost",
+   "above": "room and breath come up",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Breaths",
+   "sweet": "4 to 8 dB down",
+   "range": "0 to 15 dB down",
+   "below": "gasps, worse after compression",
+   "above": "gaps, unnatural",
+   "moves": "rap and close pop voices keep more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ramp between words",
+   "sweet": "20 to 100 ms",
+   "range": "5 to 300 ms",
+   "below": "click or bump",
+   "above": "neighbour word is bent too",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Range of an automatic rider",
+   "sweet": "3 dB up and down",
+   "range": "1 to 6 dB",
+   "below": "little use",
+   "above": "lifts breaths and spill, kills phrasing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass notes: spread by ear",
+   "sweet": "within 2 to 3 dB",
+   "range": "1 to 5 dB",
+   "below": "stiff",
+   "above": "single notes boom or vanish",
+   "moves": "judge on a small speaker as well",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass notes between ducked kicks",
+   "sweet": "1 to 3 dB lower than drawn",
+   "range": "0 to 4 dB",
+   "below": "they stick out, since the ducker lets them pass",
+   "above": "bass line limps",
+   "moves": "depends on depth and release of the ducking",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At a whisper you follow every word of the song without effort.",
+  "With the rides bypassed at the same average you notice at once that words are missing, and with them on nobody would guess that something moves.",
+  "The compressor's meter moves between about 2 and 5 dB all through the song.",
+  "The room behind the voice stays at one level. No breath is louder than the word after it.",
+  "The short-term loudness of the voice alone (a 3 s window) stays within about 4 LU inside one section."
+ ],
+ "faults": [
+  {
+   "hear": "the fader is heard moving",
+   "cause": "ramps in the middle of a tone, or moves over 3 dB",
+   "fix": "move them into the gap, halve them, do large repairs on the audio"
+  },
+  {
+   "hear": "noise or room comes and goes",
+   "cause": "soft words lifted by a lot",
+   "fix": "lift less, clean up first, fill gaps with room tone, see noise-and-hum"
+  },
+  {
+   "hear": "rides seem to do nothing",
+   "cause": "they sit before a compressor that takes them back",
+   "fix": "put expressive moves after it"
+  },
+  {
+   "hear": "the voice is even and dead",
+   "cause": "every word at one level",
+   "fix": "leave 3 to 4 dB between soft and loud lines, let emphasis stand"
+  },
+  {
+   "hear": "all rides are lost when you change the balance",
+   "cause": "they were written on the main fader",
+   "fix": "use a gain tool in the chain, or a trim over the automation"
+  },
+  {
+   "hear": "some bass notes boom",
+   "cause": "a room mode or a resonance, not the player",
+   "fix": "check on headphones before you ride, see room-modes and resonances"
+  },
+  {
+   "hear": "the bass is too loud between the kicks",
+   "cause": "only notes under the kick are ducked",
+   "fix": "take the free notes down by 1 to 3 dB, or give the first note a softer velocity"
+  },
+  {
+   "hear": "a reverb swells with single words",
+   "cause": "the send is taken after the ride",
+   "fix": "normal and often good. If it disturbs, take the send before the last gain"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Automatic rider",
+   "change": "A tool that measures the part and moves a gain, slower than a compressor and with no change of tone. Good before a compressor for live bass, guitar or speech with wild level. On a finished electronic mix it does harm: it fills breaks and holds back the return of the beat."
+  },
+  {
+   "name": "By velocity",
+   "change": "For played or programmed parts change the notes, not the audio. Velocity can move level or tone. Softer first notes of a bass group already sound like ducking, though a drawn volume shape is more exact."
+  },
+  {
+   "name": "By hand in passes",
+   "change": "Record the fader three times, keep the best take. Hands make curves that clicks don't. A pad that turns the force of a hit into the speed of the move, hard for a jump and soft for a glide, does the same on stage."
+  },
+  {
+   "name": "Slow compressor in place of rides",
+   "change": "Ratio 2:1, attack 30 ms, release 300 ms or more, 3 dB. Quick, right for backing parts nobody listens to singly."
+  },
+  {
+   "name": "Split the loud lines to another track",
+   "change": "When screams and whispers need different tone too, not only level. Each track gets its own chain."
+  },
+  {
+   "name": "Around zero on stage",
+   "change": "Set the balance with the gains so that all faders stand at 0 dB. Then a pair of dB upward stays free for a moment that must step out, and you always find the way back. If something fails, move slowly: a slow fade is taken as meant."
+  }
+ ],
+ "notes": [
+  "Order of worth when time is short: lead voice, then bass, then solos and answers, then snare fills. The rest rarely pays.",
+  "Clip gain changes what goes into gates, compressors and drive. After heavy clip gain check their thresholds once more.",
+  "Judge rides at low level and in the mix. In solo every part seems too uneven, and at high level all words seem clear.",
+  "Take meter and monitor correction or a safety limiter off while you ride: a limiter on the listening path flattens exactly what you try to hear.",
+  "Speech and film dialogue may be ridden with hardly any compression at all. It keeps a natural voice under changing music. See spoken-word.",
+  "For a program: measure each word or note over 0.4 s, take the difference from the median of its section, correct by two thirds of it, limit moves to 4 dB, put ramps into gaps. Leave the fine pass to a person."
+ ],
+ "related": [
+  "static-mix",
+  "level-automation",
+  "vocal-level",
+  "vocal-compression",
+  "vocal-clean-up",
+  "serial-compression",
+  "electric-bass",
+  "drawn-volume-shapes"
+ ],
+ "terms": [
+  "gain riding",
+  "fader riding",
+  "vocal riding",
+  "clip gain",
+  "volume automation",
+  "rider",
+  "word by word",
+  "leveling",
+  "touch",
+  "latch"
+ ]
+}

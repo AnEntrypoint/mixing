@@ -1,0 +1,505 @@
+{
+ "slug": "front-to-back",
+ "title": "Front to back",
+ "section": "space",
+ "summary": "Depth is the line from the listener to the farthest sound. Four things set it: level, the share of reverb, the top end and the sharpness of the attack.",
+ "choose": "For every mix in which all parts seem to stand in one row, and whenever two parts are both needed but only one should lead. Decide depth before you widen anything: a part that is only pushed to the sides is still at the front (panning, stereo-width). Leave everything close when the style wants it: dry rap, dry funk and much hard techno live from two rows, near and very near. If a part is hidden because another covers its range, distance does not help. Make room first (masking, making-room-with-eq).",
+ "why": "Outdoors a sound loses 6 dB each time the distance doubles, in a hall about 4 dB, while the reverb of the room stays nearly the same everywhere. The ear therefore reads the ratio between the dry sound and its room as distance. Reflections 10 to 50 ms behind the sound push it away too. Loss of treble only speaks of places beyond about 15 m, so a dull sound means very far, not one step back. And a listener can still point at a player whose room is 10 dB louder than the direct sound, as long as the start of each note and its overtones from 1 to 6 kHz arrive clean. The attack holds a sound in place.",
+ "steps": [
+  "Write three rows on paper: front, middle, back. Put one or two parts in front (voice or lead, and in dance music kick and bass), the rhythm and answering parts in the middle, pads, long tails and distant hits at the back. Three rows are about what a full mix can hold.",
+  "Set the rows with the faders first, all reverb off. For a part that should stand twice as far away take the dry sound down by about 6 dB. Listen whether it already steps back. Often that is enough.",
+  "Set up one shared reverb on a send (a tap that feeds a copy of the sound to another channel), 100 % wet, see reverb-sends. Feed all rows into it by different amounts. The same room for all is what makes the difference in amount readable as distance.",
+  "Leave the reverb where it is when you move something back: fader down 6 dB and, if the send is taken after the fader, send up 6 dB. Turning only the reverb up makes the mix wetter, not the part farther.",
+  "Check the rows in numbers. Solo the dry channel, read its loudness, then solo its reverb alone and read again. Start with the dry sound 15 to 20 dB over its reverb in front, 8 to 12 dB in the middle, 0 to 4 dB at the back. Two rows need at least 6 dB between their ratios, less is heard as the same place.",
+  "Now the tone, in small moves. Middle: a high shelf of -1 to -2 dB from 8 kHz. Back: a low-pass (it takes everything above a frequency down) at 6 to 8 kHz with a gentle slope, and 2 to 3 dB less below 200 Hz. Front: leave the top open.",
+  "Then the attack. Front parts keep theirs: longer pre-delay (the pause before the reverb starts, 40 to 100 ms) or a reverb that ducks while the part sounds. Back parts lose it: slower attack in the instrument, a fast compressor, or almost no pre-delay.",
+  "Turn the monitor down until the mix is just audible and close your eyes. Name what stands in front. If it is not the part from your list, that part is too wet, too dull or too soft in its start, or something behind it is too bright.",
+  "Move the rows with the song. A lead may stand far away in the break, with 40 to 80 % of reverb, and walk to the front over 8 bars until it is at 10 to 20 %."
+ ],
+ "charts": [
+  {
+   "kind": "field",
+   "name": "A song in three rows",
+   "basis": "estimate",
+   "text": "A starting picture for a song with voice. Depth is made by level and reverb share together, width comes on top.",
+   "items": [
+    {
+     "name": "Lead voice",
+     "pan": 0,
+     "width": 0,
+     "depth": 8,
+     "note": "dry over reverb 16 dB, pre-delay 60 ms"
+    },
+    {
+     "name": "Kick and bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 14,
+     "note": "no reverb, or a room under 0.4 s on the kick click only"
+    },
+    {
+     "name": "Snare",
+     "pan": 0,
+     "width": 15,
+     "depth": 26,
+     "note": "short plate, 14 dB under it"
+    },
+    {
+     "name": "Guitar or synth left",
+     "pan": -60,
+     "width": 10,
+     "depth": 40,
+     "note": "dry over reverb 10 dB"
+    },
+    {
+     "name": "Keys right",
+     "pan": 60,
+     "width": 10,
+     "depth": 46,
+     "note": "dry over reverb 9 dB, shelf -1.5 dB from 8 kHz"
+    },
+    {
+     "name": "Percussion",
+     "pan": 35,
+     "width": 20,
+     "depth": 54,
+     "note": "near room at full send, middle room 9 dB under it"
+    },
+    {
+     "name": "Backing voices",
+     "pan": 0,
+     "width": 80,
+     "depth": 66,
+     "note": "cut at 180 Hz, near room -3 dB, far room -6 dB"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 100,
+     "depth": 86,
+     "note": "low-pass 7 kHz, dry over reverb 2 dB"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "The three rows in values",
+   "basis": "estimate",
+   "text": "Each column goes in the same direction. Two or three of them are enough to move a part, all at once is a special effect.",
+   "head": [
+    "",
+    "Front",
+    "Middle",
+    "Back"
+   ],
+   "rows": [
+    [
+     "Fader against its front setting",
+     "0 dB",
+     "-3 to -8 dB",
+     "-8 to -16 dB"
+    ],
+    [
+     "Dry over its own reverb",
+     "15 to 20 dB",
+     "8 to 12 dB",
+     "0 to 4 dB"
+    ],
+    [
+     "Top end",
+     "untouched",
+     "shelf -1 to -2 dB from 8 kHz",
+     "low-pass at 6 to 8 kHz"
+    ],
+    [
+     "Low end",
+     "full",
+     "cut to taste at 80 to 150 Hz",
+     "2 to 3 dB less below 200 Hz"
+    ],
+    [
+     "Pre-delay",
+     "40 to 100 ms",
+     "15 to 30 ms",
+     "0 to 10 ms"
+    ],
+    [
+     "Attack",
+     "sharp",
+     "as it is",
+     "softened"
+    ],
+    [
+     "Reverb",
+     "plate or short bright room",
+     "room, 0.5 to 1.2 s",
+     "hall, 1.8 s or longer"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Level of dry sound and room against distance",
+   "basis": "worked",
+   "text": "Outdoor law for the dry sound: 6 dB less for each doubling. The room is drawn as constant. Where the lines cross the room is as loud as the sound itself. Past that point only the attack still says where it is.",
+   "x": "distance, m",
+   "y": "dB",
+   "low": -26,
+   "high": 2,
+   "lines": [
+    {
+     "name": "Dry sound",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       1.5,
+       -3.5
+      ],
+      [
+       2,
+       -6
+      ],
+      [
+       3,
+       -9.5
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       6,
+       -15.6
+      ],
+      [
+       8,
+       -18
+      ],
+      [
+       12,
+       -21.6
+      ],
+      [
+       16,
+       -24.1
+      ]
+     ],
+     "text": "-6 dB for each doubling"
+    },
+    {
+     "name": "Room",
+     "points": [
+      [
+       1,
+       -14
+      ],
+      [
+       16,
+       -14
+      ]
+     ],
+     "text": "-14 dB everywhere, equal to the dry sound at 5 m"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Tone for one step, and for far away",
+   "basis": "estimate",
+   "text": "The middle row needs hardly any EQ. The second curve is for the back row, the third says landscape.",
+   "curves": [
+    {
+     "name": "Middle",
+     "bands": [
+      {
+       "shape": "high-shelf",
+       "hz": 8000,
+       "db": -1.5
+      }
+     ]
+    },
+    {
+     "name": "Back",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 200,
+       "db": -3
+      },
+      {
+       "shape": "low-pass",
+       "hz": 7000,
+       "slope": 6
+      }
+     ]
+    },
+    {
+     "name": "Far outdoors",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 6
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": -4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Dry level for twice the distance",
+   "sweet": "-6 dB, reverb left as it was",
+   "range": "-4 to -6 dB",
+   "below": "still in the same row",
+   "above": "two or three steps at once",
+   "moves": "4 dB in a reverberant hall, 6 dB in the open",
+   "basis": "published"
+  },
+  {
+   "name": "Smallest step worth making in the dry to reverb ratio",
+   "sweet": "2 to 3 dB",
+   "range": "2 to 8 dB",
+   "below": "nobody hears it",
+   "above": "a jump",
+   "moves": "in very dry or very wet sounds 6 to 8 dB are needed",
+   "basis": "published"
+  },
+  {
+   "name": "Distance between two rows in that ratio",
+   "sweet": "6 to 8 dB",
+   "range": "4 to 14 dB",
+   "below": "the rows melt into one",
+   "above": "the back sounds like another recording",
+   "moves": "more when the parts play at the same time",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of rows",
+   "sweet": "3",
+   "range": "2 to 4",
+   "below": "flat, or everything in your face",
+   "above": "no row is clear",
+   "moves": "fewer in dense and fast music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dry over reverb, whole orchestra or choir",
+   "sweet": "+4 to +6 dB",
+   "range": "0 to +12 dB",
+   "below": "drowned",
+   "above": "players in a dead studio",
+   "moves": "only far instruments go below +4",
+   "basis": "published"
+  },
+  {
+   "name": "Reverb mix of a lead that walks to the front",
+   "sweet": "10 to 20 % at the front, 40 to 80 % while it is far",
+   "range": "0 to 100 %",
+   "below": "pasted on",
+   "above": "gone in the fog",
+   "moves": "slower songs carry more",
+   "basis": "once"
+  },
+  {
+   "name": "Backing voices, near room and far room",
+   "sweet": "3 dB and 6 dB under the usual send",
+   "range": "12 dB under it to equal",
+   "below": "they stand beside the lead",
+   "above": "the words blur",
+   "moves": "the lead goes only into the far one",
+   "basis": "once"
+  },
+  {
+   "name": "Hand percussion, near room and middle room",
+   "sweet": "usual send and 9 dB under it",
+   "range": "20 dB under it to equal",
+   "below": "on the drum kit",
+   "above": "in the voice's space",
+   "moves": "pan the second send opposite for a mono part",
+   "basis": "once"
+  },
+  {
+   "name": "Treble of the middle row",
+   "sweet": "shelf -1 to -2 dB from 8 kHz",
+   "range": "0 to -4 dB",
+   "below": "no harm, level does the work",
+   "above": "muffled, not farther",
+   "moves": "less for cymbals, they live there",
+   "basis": "estimate"
+  },
+  {
+   "name": "Treble of the back row",
+   "sweet": "low-pass at 6 to 8 kHz, 6 to 12 dB an octave",
+   "range": "3 to 14 kHz",
+   "below": "a radio behind a wall",
+   "above": "comes forward again",
+   "moves": "a clean sine-like pad needs none",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At low volume you can name three rows with closed eyes, and the lead is the first thing you name.",
+  "With all reverb returns muted the order of the rows stays the same, only shallower. If it collapses, the reverb was doing the job of the faders.",
+  "Dry and wet readings of two rows differ by 6 dB or more.",
+  "In mono the front stays in front. Width disappears, depth must not.",
+  "A back part can be switched off and the mix gets smaller, not clearer."
+ ],
+ "faults": [
+  {
+   "hear": "everything is wet and nothing is far",
+   "cause": "the same amount of reverb on all parts",
+   "fix": "take it off the front parts, 8 dB less on the middle, keep it only at the back"
+  },
+  {
+   "hear": "the lead is loud but behind the band",
+   "cause": "soft attack, dull top, a deep hall on it",
+   "fix": "plate in place of the hall, longer pre-delay, 3 dB less reverb, +1 to 2 dB at 3 to 5 kHz"
+  },
+  {
+   "hear": "a back part keeps jumping forward",
+   "cause": "its attack is sharp or its top bright",
+   "fix": "soften the attack, low-pass at 7 kHz, only then more reverb"
+  },
+  {
+   "hear": "a part sounds muffled, not distant",
+   "cause": "treble cut alone was used for one step back",
+   "fix": "undo it, use level and reverb share"
+  },
+  {
+   "hear": "the mix goes hazy as soon as the reverb is up",
+   "cause": "low mids of many tails add up",
+   "fix": "low cut on the return, shorter decay, see reverb-eq-and-ducking"
+  },
+  {
+   "hear": "sounds stand in different buildings",
+   "cause": "each part brings its own reverb",
+   "fix": "switch the built-in effects off, send all to one room, see reverb-sends"
+  },
+  {
+   "hear": "orchestra samples sound small",
+   "cause": "only the close microphones are used",
+   "fix": "build it from the distance: main array about half, a higher one 30 %, close and far about 10 % each"
+  },
+  {
+   "hear": "soft part turned up still sounds soft and far",
+   "cause": "loud playing is brighter, not only louder",
+   "fix": "open its top or take the louder sample layer at the climax"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wet but near",
+   "change": "A lead with a heavy reverb that must stay in front: plate in place of a hall, a slightly smaller size, both ends of the reverb cut. For the pre-delay there are two schools. Nearly none makes the tail a colour of the sound. 60 ms and more keeps the start clear of the tail. Try both at the same level."
+  },
+  {
+   "name": "By reflections alone",
+   "change": "A copy that holds only early reflections, no tail, mixed under the part. It moves back at nearly the same loudness. Used on game music under speech: the orchestra seems about 11 m farther away and needs less turning down. See early-reflections."
+  },
+  {
+   "name": "By two sounds instead of effects",
+   "change": "One pad low and wide in the low mids, a second one or two octaves higher as a faint shimmer. The gap between them is heard as space. Alone the high one seems too much, so judge it with everything playing."
+  },
+  {
+   "name": "Dry and wet players in one section",
+   "change": "A choir of plucks from four sounds: some short and dry, some with an echo, some with more reverb. Depth appears inside the section. One effect on all four would flatten it."
+  },
+  {
+   "name": "Moving through the room",
+   "change": "Link two controls: panning left and right, reverb share near and far, with the level and the top a little lower on the way back. A slow random walk reads as someone walking around you. A slow circle needs nothing more than that."
+  },
+  {
+   "name": "Far wall from a harsh sound",
+   "change": "Drive a stab far harder than you would allow in a mix, turn it down, cut lows and top, then much reverb. Its density becomes a broad wall at the back."
+  },
+  {
+   "name": "Dirty echo behind a clean line",
+   "change": "Repeats with saturation, slight pitch wobble and a low cut fall behind a dry, clear lead. Clean repeats compete with it. A low cut near 300 Hz and a high cut of 10 kHz or lower inside the feedback path send each repeat farther away than the one before, see delay-as-space."
+  },
+  {
+   "name": "Room microphones",
+   "change": "Moving them 5 to 15 ms earlier tightens a loose kick, later makes the room larger and separates it. The right value depends on how far away they stood, see overheads-and-rooms."
+  }
+ ],
+ "notes": [
+  "Order of effect: level first, then reverb share, attack, tone. In orchestral work with samples the order is balance, panning, microphone distance, reverb last.",
+  "Treble lost in air at 20 degrees and 50 % humidity: at 10 kHz 1.6 dB over 10 m, 16 dB over 100 m. That is nothing across a room and a lot across a field. A tail of 2 s has travelled nearly 700 m, which is why natural tails go dark.",
+  "A mix that copied a seat in a real hall would drown. Half the seats in many halls have the reverb 8 dB or more over the direct sound. There it comes from all sides, from two speakers it comes from the front.",
+  "Orchestra seating is an old mix plan: basses, brass and drums at the back, melodic high strings in front, spread from left to right. Something placed farther back may be thinner in the lows as well as quieter. That closeness makes bass is strictly true of directional microphones, not of ears.",
+  "From very soft to very loud an orchestra gains about 7 dB between 400 and 2000 Hz but more than 15 dB between 2 and 8 kHz. Loud means bright, and bright means near.",
+  "Kick, bass and sub normally get no room in the lows. In a mix the front can be their loudness and dryness alone.",
+  "Short sounds suffer most from reverb, since it smears their start. Build most of the tail into the sound itself, with a faint release and some high-passed noise, and add only a small wash, see plucks-and-arps.",
+  "A crash can serve as air: turn it down, cut the lows very high up, put it into a huge reverb with its modulation off. It nearly hides and still opens the drop.",
+  "A hit so low in the mix that you notice it only when it is muted gives air behind a dry front. If you hear it as a part of its own it is too loud.",
+  "Within 1 m the ears compare left with right and hear closeness. Headphones can show that, speakers cannot, so check depth on speakers.",
+  "Compression moves things too. A slow compressor sharpens the attack and brings a part nearer, a fast one dulls it and sends it back, see attack-and-release."
+ ],
+ "refs": [
+  {
+   "name": "Auditory distance perception in humans, review of 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744263",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The importance of the direct to reverberant ratio, Proceedings of the Institute of Acoustics 30(6), 2008",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/d_griesinger_the_importance_of_the_direct_to_reverberant_ratio_in_the_perception_of_distance_localisa.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The effects of early reflections on proximity, localization and loudness, Proceedings of the Institute of Acoustics 37(3), 2015",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/d_griesinger_the_effects_of_early_reflections_on_proximity_localization_and_loudness.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Concert hall design: new findings, Proceedings of the Institute of Acoustics 36(3), 2014",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/ll_beranek_concert_hall_design_new_findings.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Damping of air, calculation after ISO 9613-1",
+   "url": "https://sengpielaudio.com/AirdampingFormula.htm",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Reverberation and placement, help page of a sample library maker, 6 November 2019",
+   "url": "https://orchestraltools.helpscoutdocs.com/article/128-reverbation-and-placement",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "reverb-sends",
+  "early-reflections",
+  "reverb-types",
+  "pre-delay-and-decay",
+  "lead-and-backing",
+  "space-in-a-dense-mix",
+  "static-mix",
+  "washed-out-mix"
+ ],
+ "terms": [
+  "depth",
+  "distance",
+  "near and far",
+  "foreground",
+  "background",
+  "upfront",
+  "push back",
+  "three-dimensional",
+  "planes",
+  "wet dry ratio",
+  "direct to reverberant ratio"
+ ]
+}

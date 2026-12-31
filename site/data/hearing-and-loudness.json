@@ -1,0 +1,392 @@
+{
+ "slug": "hearing-and-loudness",
+ "title": "How the ear hears level and tone",
+ "section": "basics",
+ "summary": "The ear is not a flat meter. It hears middle ranges best, loses bass when the volume drops, prefers whatever is louder and gets used to every fault within minutes. Mixing means working around these four facts.",
+ "choose": "Read it before you set the low end, compare two versions, or trust a decision made after three hours. It explains why a mix changes when you turn the volume knob. For the speaker level to work at take monitoring-level, for fair comparisons level-matched-comparison, for rest and safe exposure breaks-and-ear-health.",
+ "why": "The outer ear and ear canal favour about 2 to 5 kHz, and the inner ear needs far more pressure at low frequencies before it reports anything. At high volume these differences shrink, at low volume they grow. Loudness is also added up over about a fifth of a second, so short sounds seem quieter than long ones of the same peak. Above all, hearing is relative: after a while the present sound becomes the normal one, and everything is judged against it.",
+ "steps": [
+  "Choose one moderate volume and mark the knob. At that level you can talk to someone beside you with a slightly raised voice, about 70 to 80 dB SPL (sound pressure in the air, slow and C-weighted on a meter app). Make all decisions on bass, highs and voice level there.",
+  "Compare only at equal loudness. Match two versions within 0.5 dB on a loudness meter over the same passage, then switch. If you skip this, the louder one wins and seems to have more bass and more air.",
+  "Set the low end at the marked level next to a finished piece of the same style, also at equal loudness. Switch every 10 to 15 seconds. Listen for the size of kick and bass against the voice or snare, not for the bass alone.",
+  "Then turn down by 20 dB. Bass and the very top will shrink, that is normal. Check only this: is the lead still clear, does the bass line still exist through its harmonics (overtones)? Do not add bass here.",
+  "Turn up for one minute, 6 to 10 dB over the mark, and listen for pain between 2 and 5 kHz. What hurts there is too loud also at low volume, you just did not notice.",
+  "After you removed an excess, for example 6 dB of sub, do not judge at once. The corrected version will seem thin. Rest 5 to 10 minutes or play a reference for one minute, then decide.",
+  "Once per hour let something fixed have a say: a reference piece, or its averaged curve on an analyser. Ears drift, the reference does not.",
+  "Next morning, before you play anything else, listen once from start to end at the marked level and write down the first three thoughts. These are worth more than the last hour of the evening."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Sound pressure needed to seem equally loud",
+   "basis": "published",
+   "text": "In dB SPL, for single steady tones from the front and young listeners. Read down a column: a tone at 50 Hz must be 22 dB stronger than one at 1 kHz in the loudest column, 38 dB in the quietest. Calculated from the parameters printed in the standard.",
+   "head": [
+    "Tone",
+    "As loud as 80 dB at 1 kHz",
+    "As loud as 60 dB at 1 kHz",
+    "As loud as 40 dB at 1 kHz"
+   ],
+   "rows": [
+    [
+     "20 Hz",
+     "119",
+     "110",
+     "100"
+    ],
+    [
+     "40 Hz",
+     "105",
+     "94",
+     "83"
+    ],
+    [
+     "50 Hz",
+     "102",
+     "90",
+     "78"
+    ],
+    [
+     "63 Hz",
+     "98",
+     "86",
+     "73"
+    ],
+    [
+     "100 Hz",
+     "92",
+     "79",
+     "64"
+    ],
+    [
+     "200 Hz",
+     "86",
+     "70",
+     "53"
+    ],
+    [
+     "500 Hz",
+     "81",
+     "62",
+     "43"
+    ],
+    [
+     "1 kHz",
+     "80",
+     "60",
+     "40"
+    ],
+    [
+     "3.15 kHz",
+     "77",
+     "56",
+     "36"
+    ],
+    [
+     "5 kHz",
+     "82",
+     "61",
+     "40"
+    ],
+    [
+     "10 kHz",
+     "92",
+     "73",
+     "54"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "What turning the volume down does to the tone",
+   "basis": "worked",
+   "text": "The change of balance against 1 kHz, as if an equalizer had been switched on. A simple shelf drawn through the values of the standard, right within 1 dB up to 8 kHz. Above 10 kHz a further 1 to 3 dB are lost. This is what your ear does, not a curve to correct with.",
+   "curves": [
+    {
+     "name": "10 dB quieter",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 120,
+       "db": -5.5,
+       "q": 0.45
+      }
+     ]
+    },
+    {
+     "name": "20 dB quieter",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 120,
+       "db": -11,
+       "q": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "What a tone counts for on a loudness meter",
+   "basis": "measured",
+   "text": "Tones of the same peak level, read in LUFS against 1 kHz. The meter also discounts bass, but far less than the ear does at moderate volume. Deep sub still uses the whole headroom (the free room under full scale).",
+   "unit": "LU, a tone at 1 kHz = 0",
+   "rows": [
+    {
+     "name": "5 kHz and up",
+     "db": 3.3,
+     "note": "hats and esses count more"
+    },
+    {
+     "name": "3 kHz",
+     "db": 3.1,
+     "note": ""
+    },
+    {
+     "name": "2 kHz",
+     "db": 2.4,
+     "note": ""
+    },
+    {
+     "name": "1 kHz",
+     "db": 0,
+     "note": ""
+    },
+    {
+     "name": "500 Hz",
+     "db": -0.7,
+     "note": ""
+    },
+    {
+     "name": "200 Hz",
+     "db": -1.0,
+     "note": ""
+    },
+    {
+     "name": "100 Hz",
+     "db": -1.8,
+     "note": "bass guitar, upper kick"
+    },
+    {
+     "name": "60 Hz",
+     "db": -3.6,
+     "note": "kick"
+    },
+    {
+     "name": "50 Hz",
+     "db": -4.6,
+     "note": ""
+    },
+    {
+     "name": "40 Hz",
+     "db": -6.3,
+     "note": "low sub"
+    },
+    {
+     "name": "30 Hz",
+     "db": -9.0,
+     "note": "costs peak, gives almost no reading"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Short sounds need more level",
+   "basis": "estimate",
+   "text": "Extra level a short burst needs to seem as loud as a long tone. Loudness builds up over about 200 ms. That is why a click may peak 10 dB over a pad and still seem no louder, and why a longer decay makes a drum louder without a fader.",
+   "x": "length of the sound, ms",
+   "y": "extra level, dB",
+   "lines": [
+    {
+     "name": "Burst against a long tone",
+     "points": [
+      [5, 16], [10, 13], [20, 10], [35, 7.5], [50, 6], [75, 4.3], [100, 3], [150, 1.3], [200, 0], [300, 0]
+     ],
+     "text": "about 3 dB for each halving of the length under 200 ms"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Level match before comparing",
+   "sweet": "within 0.5 dB",
+   "range": "0 to 1 dB",
+   "below": "cannot be closer than exact",
+   "above": "the louder one wins",
+   "moves": "0.2 dB for very small changes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Working level for tone decisions",
+   "sweet": "70 to 80 dB SPL, always the same",
+   "range": "65 to 85 dB SPL",
+   "below": "you add too much bass and highs",
+   "above": "you mix the bass too thin for quiet play, and ears tire",
+   "moves": "5 dB lower in small rooms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loss of bass that is normal 20 dB lower",
+   "sweet": "6 dB at 100 Hz, 8 dB at 50 Hz against 1 kHz",
+   "range": "3 and 4 dB when 10 dB lower, 12 and 16 dB when 40 dB lower",
+   "below": "the mix may be bass heavy at normal level",
+   "above": "the bass has no harmonics to carry it",
+   "moves": "more at the very bottom: 10.5 dB at 20 Hz",
+   "basis": "published"
+  },
+  {
+   "name": "Range where the ear is most sensitive",
+   "sweet": "3 to 4 kHz",
+   "range": "1 to 5 kHz",
+   "below": "less urgent, more nasal",
+   "above": "esses and hiss, noticed but less painful",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Rest after hearing an excess",
+   "sweet": "5 to 10 minutes",
+   "range": "1 to 30 minutes",
+   "below": "the corrected mix still seems thin",
+   "above": "you lose the thread of the work",
+   "moves": "longer after loud playing",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change that a listener notices",
+   "sweet": "1 to 2 dB on one part",
+   "range": "0.3 to 3 dB",
+   "below": "only a meter sees it",
+   "above": "everyone hears it as a move",
+   "moves": "smaller for the lead voice and wide tone changes, larger for a pad",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift that seems twice as loud",
+   "sweet": "about 10 dB",
+   "range": "6 to 10 dB",
+   "below": "heard as clearly louder, not double",
+   "above": "heard as another scale altogether",
+   "moves": "less in the deep bass: near 6 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length at which a tone reaches full loudness",
+   "sweet": "200 ms",
+   "range": "100 to 300 ms",
+   "below": "sounds quieter than its peak says",
+   "above": "no further gain",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The mix keeps its order of importance at three volumes: marked level, 20 dB lower, and briefly 6 to 10 dB louder.",
+  "Two versions matched within 0.5 dB on a loudness meter: you can say what is different in words other than \"better\" or \"fuller\".",
+  "A bass decision made in the evening still stands the next morning and against the reference.",
+  "At low volume the lead and the snare are clear and the bass is smaller but still followable."
+ ],
+ "faults": [
+  {
+   "hear": "fine loud, thin when quiet",
+   "cause": "bass and highs set at high volume",
+   "fix": "decide at the marked level, give the bass harmonics at 100 to 400 Hz, see harmonics-for-small-speakers"
+  },
+  {
+   "hear": "booming at normal volume",
+   "cause": "mixed very quietly and bass added to fill the gap",
+   "fix": "redo the low end at the marked level next to a reference"
+  },
+  {
+   "hear": "after cutting the sub it seems to have none",
+   "cause": "the ear is still set to the excess",
+   "fix": "rest, play a reference, look at the meter, then judge"
+  },
+  {
+   "hear": "each new plug-in seems to help",
+   "cause": "it adds 1 to 2 dB",
+   "fix": "match its output level, then switch it on and off"
+  },
+  {
+   "hear": "a sweeping narrow lead is unbearable at some moments",
+   "cause": "a resonance passes 1 to 5 kHz with unchanged level",
+   "fix": "lower the resonance or the level by 3 to 6 dB while it passes, by automation or dynamic-eq"
+  },
+  {
+   "hear": "the mix gets brighter from hour to hour",
+   "cause": "sensitivity to highs drops first",
+   "fix": "breaks, lower volume, set the highs in the first half hour of a session"
+  },
+  {
+   "hear": "the meter says loud enough, it seems quiet",
+   "cause": "much sub, little middle",
+   "fix": "less below 60 Hz, more at 500 Hz to 3 kHz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Reference curve",
+   "change": "Average a few finished pieces of the style on an analyser for a minute or more until the curve settles, and lay your mix beside it. Wins in untreated rooms and for beginners. It says where to look, not what is right."
+  },
+  {
+   "name": "Two fixed levels",
+   "change": "Mark a second, quiet position about 20 dB lower and use it only for balance of voice, snare and lead. Wins for songs and speech."
+  },
+  {
+   "name": "Someone else's ears",
+   "change": "Ask one person to press play and name what disturbs first. Wins after weeks on the same piece, when your taste has bent to it."
+  }
+ ],
+ "notes": [
+  "Curves called by older names from the 1930s have other shapes. The standard was renewed in 2023 and moved by no more than 0.6 dB from the edition of 2003, so either edition may be used.",
+  "The curves are for single steady tones. Do not apply them as an equalizer to a mix: the listener's ear already does that by itself.",
+  "Loudness meters weigh sound in two steps: a high shelf for the effect of the head, then a filter that discounts deep bass. The separate effects channel for bass in cinema formats is left out altogether. So a mix with too much sub reads quieter than its peaks suggest.",
+  "A missing fundamental is filled in by the ear when the harmonics above it are there. This is why a bass can be followed on a telephone, and why a short gap in the lowest range under a kick's tail goes unnoticed. It works only if something covers the gap or the harmonics are loud enough.",
+  "Phase shifts within one sound are said to be audible mainly below about 600 Hz. Between left and right or between two copies they matter everywhere, see phase-and-polarity.",
+  "A meter shows an error of 0.1 to 0.3 dB that no ear hears. Do not chase those.",
+  "Two reasons why ears alone are not enough: few people work in a good room, and the ear adapts. Two reasons why meters alone are not enough: they do not know what matters in the piece, and they do not feel boredom.",
+  "Speech hiss lies higher than the painful range: mostly 5 to 10 kHz. Treat the two separately.",
+  "If something hurts, it is too loud, whatever the meter says."
+ ],
+ "refs": [
+  {
+   "name": "ISO 226:2003, normal equal-loudness-level contours, table 1",
+   "url": "https://cdn.standards.iteh.ai/samples/34222/d93363dbdafa470aab734f04d091065b/ISO-226-2003.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Revision of the equal-loudness contours, Acoustical Science and Technology 45(1), 2024",
+   "url": "https://www.jstage.jst.go.jp/article/ast/45/1/45_e23.66/_article",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Rec. ITU-R BS.1770-6, loudness and true-peak measurement, ITU",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "monitoring-level",
+  "level-matched-comparison",
+  "breaks-and-ear-health",
+  "sub-level",
+  "harmonics-for-small-speakers",
+  "meters-and-analysers",
+  "translation",
+  "frequency-map"
+ ],
+ "terms": [
+  "equal loudness",
+  "ISO 226",
+  "phon",
+  "Fletcher Munson",
+  "loudness contour",
+  "ear fatigue",
+  "adaptation",
+  "psychoacoustics",
+  "missing fundamental",
+  "quiet listening"
+ ]
+}

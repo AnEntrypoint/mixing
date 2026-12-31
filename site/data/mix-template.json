@@ -1,0 +1,393 @@
+{
+ "slug": "mix-template",
+ "title": "Mix template",
+ "section": "prepare",
+ "summary": "A saved empty session in which names, groups, sends, triggers and meters already stand, so that every mix starts with music and not with wiring.",
+ "choose": "As soon as you have wired the same session three times. It wins for series: albums, episodes, weekly tracks, live sets. For a single unusual project, or sound from a stranger with its own order, take only the groups and the listening channel from it. A template never holds decisions about sounds that are not there yet.",
+ "why": "Routing is the same in most mixes, taste is not. Wiring by hand costs half an hour, invites mistakes that turn up at export, and spends fresh ears on clerical work. Fixed names and places also train the hand: the voice group is always at the same spot. The danger is the other half: settings that load by themselves are never questioned, and after ten mixes everything has the same chain whether it needs it or not.",
+ "steps": [
+  "Take the last mix that went well. Save it under a new name, delete all audio, notes and automation, and set every fader and pan to its start value. A template cut from real work fits better than one planned on paper.",
+  "Lay out the groups, five to eight of them, each on its own channel with the name of the file it will become at export, such as \"mix drums\", \"mix bass\", \"mix voices\". A group (or bus) is a channel that others feed. See routing-and-groups for the tree.",
+  "Put empty tracks under each group in a fixed order and colour: two for the kick, four for drums, four for percussion, three for bass, six for music, three for leads, six for voices, four for effects. Unused ones are hidden or deleted later. Point each to its group now.",
+  "Add the shared effects on returns: a short room, a long reverb, a tempo echo, all 100 % wet, with a low cut at 200 to 300 Hz behind each. Keep all sends at off. Name returns by length, such as \"room 0.6 s\".",
+  "Wire the ducking trigger (the signal that tells a compressor when to turn down) once: a silent copy of the kick, high-passed, taken before the fader. Name it \"trigger kick\". Point the ducker on the bass group to it and leave it bypassed.",
+  "Load tools bypassed. One EQ on each track, a compressor on drums, bass and voice groups, nothing on the output. Take the plain ones that came with your program first: they are clean, light, and open on every computer.",
+  "Build a listening channel after the output: loudness meter, analyser, correlation meter (it shows how alike left and right are), mono switch, a dim of 20 dB, room correction. It is heard and never exported. Lead a reference track straight into it. If you change between speakers and headphones make two of them, each with its own curve and output, both fed by the master at 0 dB. Then the wrong curve can't happen.",
+  "Store screen layouts, valid for all projects, under one key each: arranging, mixer with groups only, mixer with tracks, and one that shows kick, bass and their ducker together with an analyser.",
+  "Test it with an old song. Import, assign, play. Solo each group, export all groups at once, and check that together they give the mix, see exporting-the-mix. Fix what was missing in the template, not in the song.",
+  "After each mix ask what you did by hand for the third time and add only that. Once a year open the template and delete what you always switch off. Keep the date in its name."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "What goes in, what stays out",
+   "basis": "estimate",
+   "text": "The left side is the same in every mix. The right side depends on sounds you have not heard yet.",
+   "head": [
+    "Area",
+    "Save it",
+    "Leave it out"
+   ],
+   "rows": [
+    [
+     "Routing",
+     "groups, returns, triggers, names, colours",
+     "special groups for one song"
+    ],
+    [
+     "Levels",
+     "faders at 0 dB, anchor marks",
+     "a balance for sounds that are not there"
+    ],
+    [
+     "EQ",
+     "one open EQ per track, bypassed",
+     "cuts at fixed frequencies"
+    ],
+    [
+     "Compression",
+     "loaded on three groups, bypassed",
+     "thresholds: they depend on level"
+    ],
+    [
+     "Reverb and echo",
+     "three returns, sends at off",
+     "sends already open"
+    ],
+    [
+     "Output",
+     "empty",
+     "a limiter you forget"
+    ],
+    [
+     "Listening",
+     "meters, mono, dim, correction, reference",
+     "nothing: this part is always the same"
+    ],
+    [
+     "Tempo",
+     "echo times as note values",
+     "echo times in ms"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A silent trigger from the kick",
+   "basis": "estimate",
+   "text": "For duckers with no filter of their own. The way is taught, the figures are ours. The high-pass lets the click start the ducking at once and keeps the long tail from holding it.",
+   "blocks": [
+    {
+     "name": "Kick track",
+     "set": "final kick, before the fader",
+     "why": "the trigger does not change when you move the kick"
+    },
+    {
+     "name": "Parallel path",
+     "set": "its mix at 0 %",
+     "why": "never heard"
+    },
+    {
+     "name": "High-pass",
+     "set": "150 Hz, 24 dB an octave",
+     "why": "short, clear start"
+    },
+    {
+     "name": "Trigger output",
+     "set": "taken after this EQ, named \"trigger kick\"",
+     "why": "one place for all duckers"
+    },
+    {
+     "name": "Ducker on the bass",
+     "set": "listens to the trigger, 3 to 6 dB, bypassed until needed",
+     "why": "ready in one click"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Marks for the first minute",
+   "basis": "estimate",
+   "text": "Peaks to aim for when the first sounds are dropped in. Write them into the track names. The marks for kick and bass are taught in several places, the others are ours.",
+   "unit": "dBFS, peak on the group channel, loudest part",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": -12,
+     "note": "the anchor"
+    },
+    {
+     "name": "Bass",
+     "db": -13,
+     "note": "measured with the kick muted"
+    },
+    {
+     "name": "Kick and bass together",
+     "db": -12,
+     "note": "hardly higher than the kick alone"
+    },
+    {
+     "name": "Percussion group",
+     "db": -13,
+     "note": "raise from below"
+    },
+    {
+     "name": "Voices or leads",
+     "db": -14,
+     "note": "average 6 to 10 dB lower"
+    },
+    {
+     "name": "Music group",
+     "db": -15,
+     "note": "keys, guitars, pads"
+    },
+    {
+     "name": "Effects",
+     "db": -20,
+     "note": "rises and hits by ear"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Low cuts on the three returns",
+   "basis": "estimate",
+   "text": "The one place where a fixed EQ in a template is safe, since hardly any mix wants long lows in its reverb.",
+   "curves": [
+    {
+     "name": "Short room",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 9000,
+       "slope": 6
+      }
+     ]
+    },
+    {
+     "name": "Long reverb",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 300,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 7000,
+       "slope": 6
+      }
+     ]
+    },
+    {
+     "name": "Echo",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Groups at the output",
+   "sweet": "5 to 8",
+   "range": "2 to 12",
+   "below": "no hold on families",
+   "above": "you search again",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Empty tracks",
+   "sweet": "30 to 40",
+   "range": "8 to 100",
+   "below": "you add by hand each time",
+   "above": "scrolling, slow loading",
+   "moves": "film and pop with many voices: more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shared returns",
+   "sweet": "3: room, long reverb, echo",
+   "range": "1 to 6",
+   "below": "every track gets its own reverb",
+   "above": "many rooms at once, blurred",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tools switched on when it opens",
+   "sweet": "0 on tracks, meters only",
+   "range": "0 to 5",
+   "below": "cannot be lower",
+   "above": "you mix with habits, not ears",
+   "moves": "fixed series such as a weekly speech show: a whole working chain",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick mark, peak",
+   "sweet": "about -12 dBFS",
+   "range": "-20 to -6 dBFS",
+   "below": "small meters",
+   "above": "output runs over",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "High-pass on the silent trigger",
+   "sweet": "100 to 200 Hz",
+   "range": "60 to 1000 Hz",
+   "below": "a long tail holds the ducker down",
+   "above": "only the click is left, soft kicks fail to trigger",
+   "moves": "lower for soft or acoustic kicks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time to a playing mix from delivered files",
+   "sweet": "under 15 min",
+   "range": "5 to 45 min",
+   "below": "no fault",
+   "above": "the template does not fit your work",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Computer load with no audio",
+   "sweet": "under 10 %",
+   "range": "up to 20 %",
+   "below": "no fault",
+   "above": "nothing left for the mix",
+   "moves": "bypassed heavy tools may still add delay",
+   "basis": "estimate"
+  },
+  {
+   "name": "Review of the template",
+   "sweet": "after each mix, one change",
+   "range": "once a month to once a year",
+   "below": "it ages",
+   "above": "you build templates instead of mixing",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Empty template, one test tone on each track: every group meter moves, nothing reaches the output by a side way.",
+  "Mute all groups and it is silent, including returns.",
+  "A stranger can tell from the names where the snare belongs.",
+  "All groups exported in one pass and lined up in a new session give the mix again, with a difference below -60 dBFS.",
+  "The project delay with everything bypassed is under 10 ms, so that one can still play and record.",
+  "In the finished mix you can say of each active tool why it is on."
+ ],
+ "faults": [
+  {
+   "hear": "all your mixes sound alike",
+   "cause": "settings came with the template",
+   "fix": "save tools bypassed and at zero, bypass each once in every mix"
+  },
+  {
+   "hear": "the first minute clips",
+   "cause": "samples dropped in at full level",
+   "fix": "a -12 dB trim at the top of every empty track, or pull down at once, see gain-staging"
+  },
+  {
+   "hear": "a part is heard although its group is muted",
+   "cause": "the track or its return goes straight to the output",
+   "fix": "repair it in the template"
+  },
+  {
+   "hear": "the bass ducks to nothing",
+   "cause": "the trigger points to a track with old audio or no sound",
+   "fix": "name triggers clearly, test with one kick"
+  },
+  {
+   "hear": "playing feels late",
+   "cause": "a tool with long look-ahead is loaded somewhere",
+   "fix": "take it out of the template, see latency-and-alignment"
+  },
+  {
+   "hear": "the export is dull or coloured",
+   "cause": "room correction sits on the output",
+   "fix": "move it to the listening channel"
+  },
+  {
+   "hear": "you lose an hour in one large effect",
+   "cause": "too many possibilities open",
+   "fix": "make a small version with three knobs and save that"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Half mixed low end",
+   "change": "For one style with the same tempo and drums: kick, bass and percussion stand in the template almost finished. All attention goes to leads and voices, where most dense mixes fail. The finished bass and drum presets come from separate sessions for detail work. Changes of key and kick still need a new look at both."
+  },
+  {
+   "name": "Import instead of open",
+   "change": "Keep finished groups and chains as separate presets and pull them into any session. Wins for work with files from others."
+  },
+  {
+   "name": "Layout for peak trimming",
+   "change": "For very loud styles: extra percussion apart from main snare and main hat, side synths apart from main leads, each pair into one main group, because extras are cut harder than main parts. See clip-to-zero."
+  },
+  {
+   "name": "Everything rhythmic under one roof",
+   "change": "Kick, bass and all percussion feed one more group. One filter or fader there moves the whole rhythm in a transition while leads and atmospheres go on."
+  },
+  {
+   "name": "One rack per instrument",
+   "change": "A drum sampler with its own small mix, routing and colour, saved whole. Swap the samples, the mix inside stays."
+  },
+  {
+   "name": "Speech template",
+   "change": "One voice track with a full, active chain, a music track ducked by it, a loudness meter set to the target. Here fixed settings are right, since voice, room and microphone never change. See spoken-word."
+  },
+  {
+   "name": "Three templates",
+   "change": "Song with a voice, dance track, speech. Better than one that fits everything."
+  }
+ ],
+ "notes": [
+  "Small tools save more time than big templates: a gain with a width and a low cut, a ducker with one knob, a throw echo. Build each once, show only the knobs you use, and step through a few presets while the mix plays.",
+  "A ducker with one knob for the bass: two drawn shapes, one that removes the first bass note after the kick, one that leaves it whole, and the knob moves between them. In each song solo kick and bass and turn it until the first note sits (kick-and-bass-ducking). More on the knob should mean more ducking.",
+  "Note values for echo and ducking follow the tempo of the next song, times in ms do not.",
+  "Bypassed tools can still delay the sound or use the computer. Remove heavy ones, or keep them as presets.",
+  "Save the template in the format of an older version of your program too if you share it.",
+  "Clear group names also serve the stage: the same groups are the files for a live set, see live-electronic-set.",
+  "For a program that builds sessions: treat the template as data, a list of tracks with name, group, trim, sends and tools with a state on or off. Then test it as in the checks above before any audio is loaded."
+ ],
+ "related": [
+  "routing-and-groups",
+  "session-preparation",
+  "gain-staging",
+  "mixing-while-producing",
+  "exporting-the-mix",
+  "detector-filters",
+  "clip-to-zero",
+  "order-of-mixing"
+ ],
+ "terms": [
+  "session template",
+  "default project",
+  "start-up project",
+  "track layout",
+  "bus layout",
+  "preset",
+  "screen set",
+  "sidechain send",
+  "workflow"
+ ]
+}

@@ -1,0 +1,625 @@
+{
+ "slug": "modulation-for-width",
+ "title": "Modulation for width",
+ "section": "stereo",
+ "summary": "Width from movement: chorus, small pitch shifts, moving pans, filters and phasers whose left and right sides do different things. How slow, how deep, how loud, and how to keep the centre and the lows still.",
+ "choose": "For synths, pads, electric piano, clean guitars, backing voices and effect returns that sound narrow or lifeless and may swim a little. Movement also makes a held chord interesting for longer. Not for kick, sub, the root of a bass, or a dry lead that must stand still. If the width should be firm and motionless, take two takes or split partials (doubles-and-layers, stereo-width). If the sound already has many detuned voices, more modulation turns it to mush.",
+ "why": "A chorus is a short delay whose time swings. While the time changes the pitch bends slightly, like a tape that runs a touch faster and slower. If left swings up while right swings down, both ears always get a different pitch and a different delay, so the sound spreads. Movement has an advantage over a fixed delay: the holes it makes in mono wander, so no note is hollow for long. It has a cost: two copies of the same tones at slightly different pitch beat against each other, faster for higher tones. Rate and depth work together: twice the rate bends the pitch twice as far.",
+ "steps": [
+  "Get the sound right in mono and dry first. Only then add movement, else you tune a moving target.",
+  "Keep a dry path in the middle. Use the effect on a send (a copy to an effect channel, 100 % wet), or with the mix knob at 20 to 50 %.",
+  "Low cut the effect, not the sound: 150 to 300 Hz, 12 dB an octave. The lows then stay dry and still.",
+  "Chorus: base delay 10 to 30 ms, rate 0.3 to 0.8 Hz, feedback 0. Raise the depth until a held chord starts to sour, then go back by a third. The left and right movement must be opposite or at least a quarter turn (90 degrees) apart.",
+  "Or a pitch pair: one copy 5 to 15 cents up and hard left, one as much down and hard right (100 cents are a semitone), about 10 ms late, each side its own time.",
+  "Bring the effect up from silence with the song playing until the part opens. It usually ends 3 to 6 dB under the dry sound. Lower the part by 0.5 to 1 dB, since it is now louder.",
+  "Listen to a held note, then to a fast run. Held: no seasick up and down. Fast: the notes stay separate. Rate down for the first, mix down for the second.",
+  "Press mono. The part may move a little, it may not disappear in waves. If it does, more dry middle or less depth.",
+  "Leave some parts still. One or two moving parts at a time, with different rates, none of them an exact beat unless it should be heard as rhythm."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Left and right of a chorus",
+   "basis": "worked",
+   "text": "Delay time of each side at 0.5 Hz, swinging by 2 ms around 15 ms, in opposite directions. When one side falls behind the other catches up. This opposition is where the width comes from. With both in step the sound only wavers.",
+   "x": "ms",
+   "y": "delay, ms",
+   "low": 12,
+   "high": 18,
+   "lines": [
+    {
+     "name": "Left",
+     "points": [
+      [
+       0,
+       13.0
+      ],
+      [
+       500,
+       15.0
+      ],
+      [
+       1000,
+       17.0
+      ],
+      [
+       1500,
+       15.0
+      ],
+      [
+       2000,
+       13.0
+      ],
+      [
+       2500,
+       15.0
+      ],
+      [
+       3000,
+       17.0
+      ],
+      [
+       3500,
+       15.0
+      ],
+      [
+       4000,
+       13.0
+      ]
+     ],
+     "text": "13 to 17 ms"
+    },
+    {
+     "name": "Right",
+     "points": [
+      [
+       0,
+       17.0
+      ],
+      [
+       500,
+       15.0
+      ],
+      [
+       1000,
+       13.0
+      ],
+      [
+       1500,
+       15.0
+      ],
+      [
+       2000,
+       17.0
+      ],
+      [
+       2500,
+       15.0
+      ],
+      [
+       3000,
+       13.0
+      ],
+      [
+       3500,
+       15.0
+      ],
+      [
+       4000,
+       17.0
+      ]
+     ],
+     "text": "17 to 13 ms"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How far a chorus bends the pitch",
+   "basis": "worked",
+   "text": "Largest detune of a smooth (sine) swing. Under 5 cents it is a light shimmer, 5 to 15 is chorus, past about 20 tuned material sounds sour. At 1 Hz you may use only half the swing of 0.5 Hz.",
+   "x": "swing of the delay to each side, ms",
+   "y": "cents",
+   "low": 0,
+   "high": 45,
+   "lines": [
+    {
+     "name": "0.3 Hz",
+     "points": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       1.6
+      ],
+      [
+       1.0,
+       3.3
+      ],
+      [
+       1.5,
+       4.9
+      ],
+      [
+       2.0,
+       6.5
+      ],
+      [
+       2.5,
+       8.1
+      ],
+      [
+       3.0,
+       9.8
+      ],
+      [
+       3.5,
+       11.4
+      ],
+      [
+       4.0,
+       13.0
+      ]
+     ],
+     "text": "3 cents at 1 ms, 13 at 4 ms"
+    },
+    {
+     "name": "0.5 Hz",
+     "points": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       2.7
+      ],
+      [
+       1.0,
+       5.4
+      ],
+      [
+       1.5,
+       8.1
+      ],
+      [
+       2.0,
+       10.8
+      ],
+      [
+       2.5,
+       13.5
+      ],
+      [
+       3.0,
+       16.2
+      ],
+      [
+       3.5,
+       18.9
+      ],
+      [
+       4.0,
+       21.6
+      ]
+     ],
+     "text": "5 cents at 1 ms, 22 at 4 ms"
+    },
+    {
+     "name": "1 Hz",
+     "points": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       5.4
+      ],
+      [
+       1.0,
+       10.8
+      ],
+      [
+       1.5,
+       16.2
+      ],
+      [
+       2.0,
+       21.6
+      ],
+      [
+       2.5,
+       27.0
+      ],
+      [
+       3.0,
+       32.3
+      ],
+      [
+       3.5,
+       37.7
+      ],
+      [
+       4.0,
+       43.0
+      ]
+     ],
+     "text": "11 cents at 1 ms, 43 at 4 ms"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How fast two detuned copies beat",
+   "basis": "worked",
+   "text": "Beats a second between two tones that far apart. A pair at 5 cents up and 5 down is 10 apart. High tones shimmer, low ones throb: another reason to keep the lows out.",
+   "head": [
+    "Apart",
+    "At 100 Hz",
+    "At 440 Hz",
+    "At 1 kHz",
+    "At 3 kHz"
+   ],
+   "rows": [
+    [
+     "5 cents",
+     "0.3",
+     "1.3",
+     "2.9",
+     "8.7"
+    ],
+    [
+     "10 cents",
+     "0.6",
+     "2.5",
+     "5.8",
+     "17"
+    ],
+    [
+     "20 cents",
+     "1.2",
+     "5.1",
+     "12",
+     "35"
+    ],
+    [
+     "30 cents",
+     "1.7",
+     "7.7",
+     "17",
+     "52"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A hidden widener for a pad or electric piano",
+   "basis": "estimate",
+   "text": "On a send, so the dry sound stays whole. The kind of settings is taught, the exact values are ours.",
+   "blocks": [
+    {
+     "name": "Dry channel",
+     "set": "as it is, middle or its own stereo",
+     "why": "carries the part in mono"
+    },
+    {
+     "name": "Send",
+     "set": "0 dB, after the fader",
+     "why": "effect follows the level"
+    },
+    {
+     "name": "Low cut",
+     "set": "200 Hz, 12 dB an octave",
+     "why": "still lows"
+    },
+    {
+     "name": "Chorus",
+     "set": "15 ms, 0.4 Hz, 2 ms swing, sides opposite, 100 % wet",
+     "why": "about 9 cents at most"
+    },
+    {
+     "name": "High cut",
+     "set": "9 kHz",
+     "why": "no hiss, no swirl on top"
+    },
+    {
+     "name": "Return fader",
+     "set": "6 dB under the dry",
+     "why": "opened, not noticed as an effect"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What a rate does",
+   "basis": "estimate",
+   "text": "The same movement at another speed is another effect. Hz are turns a second.",
+   "head": [
+    "Rate",
+    "Heard as",
+    "Use"
+   ],
+   "rows": [
+    [
+     "0.02 to 0.1 Hz",
+     "slow drift, one turn in 10 to 50 seconds",
+     "pads, atmospheres, pans"
+    ],
+    [
+     "0.1 to 0.5 Hz",
+     "breathing width",
+     "hidden widening"
+    ],
+    [
+     "0.5 to 1 Hz",
+     "classic chorus",
+     "synths, clean guitar"
+    ],
+    [
+     "1 to 3 Hz",
+     "swirl",
+     "short effect, organ, dub"
+    ],
+    [
+     "4 to 7 Hz",
+     "vibrato, tremolo",
+     "a playing style, small depth"
+    ],
+    [
+     "about 20 Hz",
+     "rattle, fast tremolo",
+     "effect"
+    ],
+    [
+     "above 100 Hz",
+     "new, out-of-tune tones",
+     "sound design, no width"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Chorus base delay",
+   "sweet": "10 to 30 ms",
+   "range": "7 to 40 ms",
+   "below": "turns into flanging, a metallic sweep",
+   "above": "a second hit is heard",
+   "moves": "longer for voices, shorter for soft pads",
+   "basis": "once"
+  },
+  {
+   "name": "Chorus rate",
+   "sweet": "0.3 to 0.8 Hz",
+   "range": "0.05 to 2 Hz",
+   "below": "no movement heard, static detune",
+   "above": "seasick wobble",
+   "moves": "slower the longer the notes",
+   "basis": "once"
+  },
+  {
+   "name": "Largest detune by the chorus",
+   "sweet": "5 to 12 cents",
+   "range": "2 to 20 cents",
+   "below": "no width",
+   "above": "out of tune",
+   "moves": "rate times depth, see the chart",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch pair, up and down",
+   "sweet": "5 to 15 cents",
+   "range": "3 to 20 cents",
+   "below": "no width",
+   "above": "beats and sourness on held notes",
+   "moves": "under 10 for long notes",
+   "basis": "once"
+  },
+  {
+   "name": "Delay of the pitch pair",
+   "sweet": "about 10 ms, not equal on both sides",
+   "range": "5 to 40 ms",
+   "below": "fixed comb",
+   "above": "slap on consonants",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Pair or wet part under the dry middle",
+   "sweet": "-6 to -3 dB",
+   "range": "-15 to 0 dB",
+   "below": "not noticed",
+   "above": "the centre goes soft, weak in mono",
+   "moves": "lower on leads",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut of the wet part",
+   "sweet": "150 to 300 Hz",
+   "range": "100 to 600 Hz",
+   "below": "lows sway",
+   "above": "only the hiss moves",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Offset between left and right movement",
+   "sweet": "180 degrees",
+   "range": "60 to 180 degrees",
+   "below": "both sides move alike: waver, no width",
+   "above": "cannot be higher",
+   "moves": "90 degrees feels like turning, 180 like opening",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow auto-pan on a part",
+   "sweet": "20 to 40 % each way, 0.05 to 0.3 Hz",
+   "range": "5 to 100 %, up to 8 Hz as an effect",
+   "below": "not heard, or registers overlap",
+   "above": "tiring, holes at one side",
+   "moves": "needs a partner that moves opposite",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cutoff offset between left and right filter",
+   "sweet": "5 to 15 % of the frequency",
+   "range": "2 to 40 %",
+   "below": "mono",
+   "above": "leans to the brighter side",
+   "moves": "more on noise and pads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix of a widener on a unison sound",
+   "sweet": "about 50 %",
+   "range": "20 to 100 %",
+   "below": "nothing",
+   "above": "no longer the original sound",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Bypass at the same loudness: the part shrinks, the tuning stays the same.",
+  "You notice the width, and only by listening for it the movement.",
+  "In mono the part stays audible all the time. Its level moves by less than about 2 dB.",
+  "Notes under 150 Hz stand still on the scope.",
+  "After ten minutes it does not annoy."
+ ],
+ "faults": [
+  {
+   "hear": "seasick, out of tune",
+   "cause": "depth times rate too large",
+   "fix": "halve the depth, or rate below 0.5 Hz"
+  },
+  {
+   "hear": "the part swells and fades in mono",
+   "cause": "no dry middle, two wet sides only",
+   "fix": "bring the dry back, wet 3 to 6 dB under"
+  },
+  {
+   "hear": "washy, no contour",
+   "cause": "detuned voices plus chorus plus reverb",
+   "fix": "one of them. Single voice into the chorus is enough"
+  },
+  {
+   "hear": "mud and grit after distortion",
+   "cause": "many detuned voices beat inside the drive",
+   "fix": "one voice into the drive, widening behind it. Detune before drive only for a growl"
+  },
+  {
+   "hear": "percussion swims",
+   "cause": "whole band is panned",
+   "fix": "take the middle out of the moving part, blend with dry (middle-and-sides)"
+  },
+  {
+   "hear": "the bass sways",
+   "cause": "modulation reaches the lows",
+   "fix": "low cut on the wet part, see low-end-in-mono"
+  },
+  {
+   "hear": "pan movement cannot be heard",
+   "cause": "other parts lie in the same range",
+   "fix": "make room first, then small movements become plain"
+  },
+  {
+   "hear": "the picture tips to one side now and then",
+   "cause": "two free movements meet",
+   "fix": "one movement for both parts, with opposite sign"
+  },
+  {
+   "hear": "metallic ring",
+   "cause": "feedback or a delay under 7 ms",
+   "fix": "feedback 0, base delay 12 ms or more"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Chorus",
+   "change": "Soft and well known, the whole sound swims. The classic synth kind swings slowly, about 0.5 or 0.8 Hz, with opposite sides. Also a gentle tone control: delay time and depth change colour less drastically than EQ."
+  },
+  {
+   "name": "Pitch pair",
+   "change": "Constant detune without a wave. Steadier than chorus, good on voices, solos, basses above 150 Hz."
+  },
+  {
+   "name": "Detuned echo",
+   "change": "Delay of 3 to 15 ms swinging slowly, 15 to 30 cents lower: thick, near chorus. Or a few cents with 40 to 50 ms: near a slap. For voices see vocal-doubles."
+  },
+  {
+   "name": "Two filters",
+   "change": "One low-pass for the left, one for the right, moved by two related but unequal cycles, e.g. the two axes of a circle. A plain saw turns broad and seems to rotate. No detune at all."
+  },
+  {
+   "name": "Phaser with sides apart",
+   "change": "Moving notches, no pitch change. Rate 0.05 to 0.3 Hz, light feedback. For pads, guitar, noise."
+  },
+  {
+   "name": "Pairs on one movement",
+   "change": "Two parts of a group panned by one slow wave in opposite directions. Always balanced. Add a slow random movement to a filter so that not everything follows the same clock."
+  },
+  {
+   "name": "Auto-pan for a crowd",
+   "change": "A pan at 4 to 8 Hz, 20 to 40 % deep, gives one synth the feel of several players."
+  },
+  {
+   "name": "Frequency shift apart",
+   "change": "One side a few Hz up, the other as much down (1 to 3 Hz subtle, up to 10): width without a fixed interval. In mono it turns into a slow tremolo."
+  },
+  {
+   "name": "Fixed difference",
+   "change": "Two sides with another start phase, wave position or carrier phase. Width without movement: dial it back and it narrows a sound that is too wide."
+  },
+  {
+   "name": "Decorrelation filters",
+   "change": "Chains of all-pass filters or sparse noise of 15 to 30 ms give both sides the same spectrum with other fine timing. For pads, noise, returns. They smear hits."
+  },
+  {
+   "name": "Only some taps",
+   "change": "In an effect with several delays move two and leave the others still: the source stays readable, the edges live. Or the reverse."
+  },
+  {
+   "name": "Width for the room only",
+   "change": "Detune the feed of a reverb by 3 to 6 cents up on one side and down on the other. The dry part stays untouched, see reverb-sends."
+  }
+ ],
+ "notes": [
+  "Myth: chorus ruins mono. A chorus with a dry middle keeps it. One that has only two wet sides does not.",
+  "Order: drive, EQ, then chorus or pitch pair, then echo and reverb. Movement in front of drive or compression becomes level and grit.",
+  "Set slow rates in Hz, not in beats, so that they do not become part of the groove. Synced movement is a rhythm: then choose 1, 2 or 4 bars on purpose.",
+  "A synth can widen at the source: give each stacked voice another pan, octave, filter offset or slow random movement. Keep the lowest octave in the middle. No widener is needed afterwards.",
+  "One extra oscillator with a fixed small detune gives beating without width. Useful when a sound must stay central and be distorted, with width added behind.",
+  "Wideners from filter bands change the tone slightly, like a light phaser. On recorded audio that may please. Where you own the synth, split inside it.",
+  "If more movement is too much, lower the mix rather than the speed.",
+  "Automate the wet part: 2 to 4 dB more in the chorus or break, nearly dry in the verse. The change is heard as width.",
+  "Nearly every one of these effects is a short delay or a filter that moves. If a tool is missing, build it from those two."
+ ],
+ "related": [
+  "stereo-width",
+  "haas-and-micro-delay",
+  "mono-compatibility",
+  "pads-and-atmospheres",
+  "vocal-doubles",
+  "doubles-and-layers",
+  "middle-and-sides",
+  "panning"
+ ],
+ "terms": [
+  "chorus",
+  "micro pitch",
+  "micro-pitch shift",
+  "detune",
+  "flanger",
+  "phaser",
+  "auto-pan",
+  "ensemble effect",
+  "rotary",
+  "decorrelation",
+  "dimension effect",
+  "stereo LFO",
+  "widening with modulation"
+ ]
+}

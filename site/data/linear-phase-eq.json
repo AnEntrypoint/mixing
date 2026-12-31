@@ -1,0 +1,704 @@
+{
+ "slug": "linear-phase-eq",
+ "title": "Linear phase EQ",
+ "section": "eq",
+ "summary": "An equalizer changes either the timing of frequencies against each other or the quiet moment before each hit. Ordinary ones do the first, linear phase ones the second. When each is right, and why the ordinary kind is the normal choice.",
+ "choose": "Use linear phase when an equalized sound meets its own unequalized copy or a second microphone of the same source: parallel channels, a drum kit, a stereo pair treated differently in middle and sides, layers aligned by hand. Also for gentle, wide moves on a finished mix. Use the ordinary mode, called minimum phase, zero latency or analogue, for everything else, above all for steep cuts on kick, bass, drums and anything plucked, and always while someone plays or sings. For a single sound turned phase alone is hardly heard (phase-and-polarity).",
+ "why": "Any filter has to ring a little: the narrower and steeper it is, the longer. In minimum phase all ringing comes after the hit, where the hit hides it, and in exchange some frequencies arrive later than others. In linear phase everything arrives at the same moment, but half of the ringing lands before the hit, where nothing hides it. That is pre-ringing: a soft swell into the stroke. To play something before the hit the tool must hold everything back, hence its long delay. The deeper the frequency, the longer both last.",
+ "steps": [
+  "Start every equalizer in its ordinary mode. Change the mode only for a reason you can name.",
+  "Ask whether the result meets a relative: a dry copy, a parallel bus (a second channel fed by the same sound), another microphone, a layer placed by eye. If not, stay with the ordinary mode.",
+  "If yes, try linear phase with the lowest resolution that still draws your curve. Keep slopes at 6 to 12 dB per octave, Q (the narrowness) at 2 or less and gains within 3 to 4 dB.",
+  "Solo one hit with silence before it. Turn it up and listen just before the stroke for a swell, a soft \"wh\". Look at the wave too: the line before the hit must be flat. If you hear or see it, use a gentler curve, a lower resolution or go back.",
+  "On bass look at eight notes in a row on an oscilloscope (it draws the wave). A small ramp in front of each note lies on the end of the note before and makes the low end uneven.",
+  "For kick and bass do all tone changes first and align them last (kick-and-bass-phase). If you later want 1 dB more top on one of them, look at the alignment again after the move, because the ordinary mode shifts the wave a little.",
+  "Keep such a tool away from the place in front of a compressor. The compressor reacts to the swell and turns down before the hit.",
+  "Add up the delay the program reports. If playback starts late or the grid feels loose, render the part with the tool and switch it off.",
+  "Compare both modes at equal loudness in the mix. If you hear no difference, take the ordinary one."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "A kick through a steep low cut",
+   "basis": "worked",
+   "text": "A 55 Hz kick through 48 dB per octave at 30 Hz, a cut most would call harmless. Linear phase: the kick is already there 10 ms early, 16 dB under its peak. Ordinary: nothing comes early, but the front is 10 dB lower and the peak arrives 25 ms late. Neither is free. A gentle slope or no cut at all is the better answer. The bottom line is cut off at -48.",
+   "x": "ms, the hit is at 0",
+   "y": "level, dB",
+   "low": -48,
+   "high": 0,
+   "lines": [
+    {
+     "name": "No filter",
+     "points": [
+      [
+       -60,
+       -48
+      ],
+      [
+       -5,
+       -48
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -0.2
+      ],
+      [
+       20,
+       -2.5
+      ],
+      [
+       30,
+       -3.9
+      ],
+      [
+       40,
+       -5.3
+      ],
+      [
+       50,
+       -6.6
+      ],
+      [
+       60,
+       -7.9
+      ],
+      [
+       70,
+       -9.2
+      ],
+      [
+       80,
+       -10.5
+      ],
+      [
+       90,
+       -11.8
+      ],
+      [
+       100,
+       -13.2
+      ],
+      [
+       110,
+       -14.7
+      ],
+      [
+       120,
+       -17
+      ]
+     ],
+     "text": "starts at once"
+    },
+    {
+     "name": "Ordinary, minimum phase",
+     "points": [
+      [
+       -60,
+       -48
+      ],
+      [
+       -5,
+       -48
+      ],
+      [
+       0,
+       -9.8
+      ],
+      [
+       5,
+       -7.7
+      ],
+      [
+       10,
+       -3.7
+      ],
+      [
+       20,
+       -1.4
+      ],
+      [
+       30,
+       -1.1
+      ],
+      [
+       40,
+       -3.1
+      ],
+      [
+       50,
+       -6.2
+      ],
+      [
+       60,
+       -7.7
+      ],
+      [
+       70,
+       -7.6
+      ],
+      [
+       80,
+       -8.5
+      ],
+      [
+       90,
+       -10.7
+      ],
+      [
+       100,
+       -12.5
+      ],
+      [
+       110,
+       -13.3
+      ],
+      [
+       120,
+       -14.5
+      ]
+     ],
+     "text": "late and soft front"
+    },
+    {
+     "name": "Linear phase",
+     "points": [
+      [
+       -60,
+       -42.7
+      ],
+      [
+       -50,
+       -37.1
+      ],
+      [
+       -40,
+       -35.7
+      ],
+      [
+       -30,
+       -28.2
+      ],
+      [
+       -20,
+       -28
+      ],
+      [
+       -15,
+       -20.9
+      ],
+      [
+       -10,
+       -15.9
+      ],
+      [
+       -5,
+       -14.3
+      ],
+      [
+       0,
+       -1.7
+      ],
+      [
+       10,
+       -0.8
+      ],
+      [
+       20,
+       -2.2
+      ],
+      [
+       30,
+       -4.2
+      ],
+      [
+       40,
+       -5.5
+      ],
+      [
+       50,
+       -6.5
+      ],
+      [
+       60,
+       -7.7
+      ],
+      [
+       70,
+       -9.3
+      ],
+      [
+       80,
+       -10.6
+      ],
+      [
+       90,
+       -11.8
+      ],
+      [
+       100,
+       -13.1
+      ],
+      [
+       110,
+       -14.7
+      ],
+      [
+       120,
+       -17
+      ]
+     ],
+     "text": "swells in from 20 ms before the hit"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A low-cut copy added to its original",
+   "basis": "worked",
+   "text": "The copy has a high-pass of 24 dB per octave at 120 Hz and is as loud as the original. With the ordinary mode the two cancel around the corner, a hole of nearly 11 dB. In linear phase they only add. This is the case the tool is made for.",
+   "x": "Hz",
+   "y": "sum against the original, dB",
+   "low": -12,
+   "high": 7,
+   "lines": [
+    {
+     "name": "Copy in ordinary mode",
+     "points": [
+      [
+       20,
+       0.0
+      ],
+      [
+       60,
+       0.1
+      ],
+      [
+       70,
+       0.0
+      ],
+      [
+       80,
+       -0.4
+      ],
+      [
+       90,
+       -1.3
+      ],
+      [
+       100,
+       -3.1
+      ],
+      [
+       110,
+       -6.3
+      ],
+      [
+       120,
+       -10.7
+      ],
+      [
+       140,
+       -5.6
+      ],
+      [
+       160,
+       -0.9
+      ],
+      [
+       180,
+       1.3
+      ],
+      [
+       200,
+       2.5
+      ],
+      [
+       250,
+       4.0
+      ],
+      [
+       300,
+       4.7
+      ],
+      [
+       350,
+       5.1
+      ],
+      [
+       400,
+       5.3
+      ],
+      [
+       500,
+       5.6
+      ],
+      [
+       600,
+       5.7
+      ]
+     ],
+     "text": "-10.7 dB at 120 Hz"
+    },
+    {
+     "name": "Copy in linear phase",
+     "points": [
+      [
+       20,
+       0.0
+      ],
+      [
+       50,
+       0.3
+      ],
+      [
+       60,
+       0.5
+      ],
+      [
+       70,
+       0.9
+      ],
+      [
+       80,
+       1.5
+      ],
+      [
+       90,
+       2.3
+      ],
+      [
+       100,
+       3.1
+      ],
+      [
+       110,
+       4.0
+      ],
+      [
+       120,
+       4.6
+      ],
+      [
+       140,
+       5.5
+      ],
+      [
+       160,
+       5.8
+      ],
+      [
+       180,
+       5.9
+      ],
+      [
+       200,
+       6.0
+      ],
+      [
+       300,
+       6.0
+      ],
+      [
+       600,
+       6.0
+      ]
+     ],
+     "text": "+4.6 dB at 120 Hz"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How far an ordinary low cut moves the lows",
+   "basis": "worked",
+   "text": "Corner at 30 Hz. Degrees of a cycle by which the note is turned, and what that is in time. A 48 dB slope moves a 45 Hz kick by 13 ms against its own click.",
+   "head": [
+    "Slope",
+    "At 45 Hz",
+    "At 60 Hz",
+    "At 90 Hz",
+    "At 120 Hz"
+   ],
+   "rows": [
+    [
+     "12 dB an octave",
+     "59 degrees, 3.7 ms",
+     "43, 2.0 ms",
+     "28, 0.9 ms",
+     "21, 0.5 ms"
+    ],
+    [
+     "24 dB an octave",
+     "108 degrees, 6.7 ms",
+     "78, 3.6 ms",
+     "51, 1.6 ms",
+     "38, 0.9 ms"
+    ],
+    [
+     "48 dB an octave",
+     "209 degrees, 12.9 ms",
+     "152, 7.0 ms",
+     "99, 3.1 ms",
+     "74, 1.7 ms"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Delay of one well-known linear phase equalizer",
+   "basis": "published",
+   "text": "At 44.1 kHz, from its manual. Resolution buys exact curves in the bass and costs delay and longer ringing. With separate bands for left and right or middle and sides it is about double.",
+   "head": [
+    "Resolution",
+    "Samples",
+    "Delay",
+    "Take it for"
+   ],
+   "rows": [
+    [
+     "Low",
+     "3072",
+     "70 ms",
+     "curves above about 200 Hz"
+    ],
+    [
+     "Medium",
+     "5120",
+     "116 ms",
+     "most work"
+    ],
+    [
+     "High",
+     "9216",
+     "209 ms",
+     "exact lows, no drums"
+    ],
+    [
+     "Very high",
+     "17408",
+     "395 ms",
+     "rarely"
+    ],
+    [
+     "Highest",
+     "66560",
+     "1.5 s",
+     "never in a mix"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Mode for single sounds",
+   "sweet": "ordinary, minimum phase",
+   "range": "minimum phase to a mixed mode",
+   "below": "cannot be lower",
+   "above": "linear: soft attacks, swell before hits",
+   "moves": "some tools let each band choose",
+   "basis": "several"
+  },
+  {
+   "name": "Mode for a copy that is mixed with its original",
+   "sweet": "linear phase",
+   "range": "linear or mixed",
+   "below": "ordinary: a hole at the corner",
+   "above": "longer delay than the job needs",
+   "moves": "or put the same ordinary EQ on both",
+   "basis": "published"
+  },
+  {
+   "name": "Slope in linear phase",
+   "sweet": "6 to 12 dB an octave",
+   "range": "up to 24 dB",
+   "below": "rumble stays",
+   "above": "a swell in front of each hit",
+   "moves": "gentler on drums and bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Q of a bell in linear phase",
+   "sweet": "0.5 to 2",
+   "range": "up to 5",
+   "below": "no limit downwards",
+   "above": "rings before and after",
+   "moves": "lower below 200 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain of a band in linear phase",
+   "sweet": "up to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "no change",
+   "above": "ringing grows with the gain",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resolution",
+   "sweet": "lowest that draws the curve, 70 to 116 ms delay",
+   "range": "70 to 395 ms",
+   "below": "lows differ from the drawing",
+   "above": "longer ringing, project gets slow",
+   "moves": "more only for work below 100 Hz",
+   "basis": "published"
+  },
+  {
+   "name": "Fine cut of surplus sub on a bass in linear phase",
+   "sweet": "about 30 Hz",
+   "range": "20 to 35 Hz",
+   "below": "no change",
+   "above": "weak low notes",
+   "moves": "check the start of the notes, see notes",
+   "basis": "once"
+  },
+  {
+   "name": "Delay added on one path in total",
+   "sweet": "under 200 ms",
+   "range": "0 to 1 s",
+   "below": "no fault",
+   "above": "slow start, tracks drift when the program can no longer make up for it",
+   "moves": "one common program stops at 2 s",
+   "basis": "estimate"
+  },
+  {
+   "name": "Oversampling on top of linear phase",
+   "sweet": "off",
+   "range": "off to 2 times",
+   "below": "no fault",
+   "above": "attacks smear twice",
+   "moves": "for clean multiband work; clippers are another matter",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The wave is flat before the hit at full zoom.",
+  "Parallel paths: muting the copy never makes the sound fuller.",
+  "Attack of kick and snare is as hard with the equalizer as without it, at equal loudness.",
+  "In a null test (one path inverted, equalizer flat) nothing is left, so its delay is made up for.",
+  "You can say why this one is not in the ordinary mode."
+ ],
+ "faults": [
+  {
+   "hear": "a soft \"wh\" or a small thump before the kick",
+   "cause": "pre-ringing of a steep, narrow or deep cut",
+   "fix": "ordinary mode, or 6 to 12 dB per octave"
+  },
+  {
+   "hear": "snare and kick feel soft, late",
+   "cause": "front spread out in time",
+   "fix": "ordinary mode. Or a short volume envelope behind the filter gives the front back"
+  },
+  {
+   "hear": "bass notes run into each other",
+   "cause": "ringing before or after each note",
+   "fix": "no steep cut on the channel. Render, trim the start and the end of the note, see below"
+  },
+  {
+   "hear": "the compressor grabs early, or lifts the swell",
+   "cause": "two linear phase splits in a row before heavy compression can raise the swell almost to the level of the hit",
+   "fix": "compress first, or use ordinary splits"
+  },
+  {
+   "hear": "hollow body when the parallel copy comes in",
+   "cause": "the copy goes through an ordinary low cut",
+   "fix": "linear phase on the copy, or a 6 dB slope"
+  },
+  {
+   "hear": "low end lost its fit after a small shelf",
+   "cause": "the shelf turned the phase of an aligned part",
+   "fix": "align again, or do the shelf before"
+  },
+  {
+   "hear": "playback starts late, tracks drift",
+   "cause": "long delays add up: two tools of 743 ms are 1.5 s",
+   "fix": "render these parts"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Mixed mode",
+   "change": "Follows analogue-like phase with little delay and little ringing. A good standing choice for people who want one setting for all."
+  },
+  {
+   "name": "Mode for each band",
+   "change": "One band linear in the lows, where a layer must stay in line, the others ordinary. Little ringing, no hole."
+  },
+  {
+   "name": "Same EQ on both paths",
+   "change": "Put one ordinary equalizer behind the point where dry and wet meet, or the same one on each path. No mode question at all."
+  },
+  {
+   "name": "Take it out where it is made",
+   "change": "If you have the synth, take the partial out of the wave instead of filtering it. No ringing, no phase, and two notes stay twins. With a print you can only filter."
+  },
+  {
+   "name": "Render and trim",
+   "change": "Run the tone processing, render one long note, take one clean cycle as the new wave and let the volume envelope end the note. Everything that rang is gone and the bass stays clear of the kick. Match levels before you compare."
+  },
+  {
+   "name": "A tone tool that grows upward",
+   "change": "Some formant and spectral tools change the height of a range without moving the wave in time. For a bit more top on a layer that is already aligned. They may smear attacks, so listen."
+  },
+  {
+   "name": "Undo a turn",
+   "change": "After a multiband with splits at 88 Hz and 2.6 kHz an equalizer with free phase can hold two all-pass filters at the same points, turned in reverse. The wave gets its shape back, also with the compressor at work. It cost 743 ms in one case, so render it."
+  }
+ ],
+ "notes": [
+  "Views differ on bass. Some take linear phase for tiny sub trims, since the wave keeps its shape. Others found it cleanest in tone but the ramp before each note ruined the low end. Both are right: a gentle trim on long notes can take it, a steep cut on short notes cannot. Solo kick and bass first to see whose sub is too much: guesses are often wrong.",
+  "Some people put linear phase only on kick and bass, to keep them aligned. It works with wide shelves. With steep cuts it is the worst place for it.",
+  "Myth: linear phase is the better, more expensive mode. It moves the fault from after the hit to before it, where the ear forgives less. In a listening example with a snare and a steep resonant cut the ordinary version showed no fault, the linear one let the lows swell in.",
+  "Myth: ordinary equalizers ruin sound through phase. A bell of +6 dB turns phase by 19 degrees at most, one of +3 dB by 10. On one sound nobody hears that. It matters where copies meet and where steep low cuts work near the note.",
+  "Bells above 200 Hz do little harm in any mode. The trouble is steep and deep.",
+  "Wide low cuts on every bass are not needed when the low end is synthetic: you chose what is in it. A recorded bass or a sample may have rumble that a display does not show well (high-pass-filters).",
+  "Moving an equalizer while it plays sounds different in each mode. Some raw modes give a sweeping, flanging tone, good for growling basses, wrong for clean work.",
+  "On a whole mix or master, ordinary band splits turn many sounds at once, so linear phase splits are a sensible choice there. Check kick and snare fronts for the price.",
+  "Impulse response filters and several formant tools work in linear phase too. The same tests apply."
+ ],
+ "refs": [
+  {
+   "name": "Processing mode, equalizer manual",
+   "url": "https://www.fabfilter.com/help/pro-q/using/processingmode",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "When to use a linear phase EQ, maker of equalizers",
+   "url": "https://www.fabfilter.com/learn/equalization/linear-phase-eq/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Minimum phase and linear phase EQ on transient signals, article of 7 February 2018",
+   "url": "https://www.audiomasterclass.com/blog/the-difference-between-minimum-phase-and-linear-phase-eq-on-transient-signals-such-as-snare-drum",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "phase-and-polarity",
+  "eq-shapes",
+  "high-pass-filters",
+  "latency-and-alignment",
+  "kick-and-bass-phase",
+  "parallel-compression",
+  "multiband-compression",
+  "aliasing-and-oversampling"
+ ],
+ "terms": [
+  "minimum phase",
+  "zero latency",
+  "natural phase",
+  "pre-ringing",
+  "pre-ring",
+  "post-ringing",
+  "phase shift",
+  "FIR",
+  "all-pass",
+  "group delay",
+  "EQ mode",
+  "latency"
+ ]
+}

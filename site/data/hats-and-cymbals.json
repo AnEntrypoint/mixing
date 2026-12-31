@@ -1,0 +1,434 @@
+{
+ "slug": "hats-and-cymbals",
+ "title": "Hats and cymbals",
+ "section": "parts",
+ "summary": "Hats, rides, crashes and shakers give a mix its air and its speed. Keep only the part that does this: take the low end and the piercing tones out, set them lower than you think, and let small level changes make the groove.",
+ "choose": "For programmed hats and cymbals and for the close microphones of a kit. If the overheads already carry the cymbals, the close hat microphone is only a helper (overheads-and-rooms). If one hat is too loud, lower that hat: no compressor or EQ is needed.",
+ "why": "A cymbal is a sheet of metal with many resonances. Some ring almost like a sine between 2 and 10 kHz, and it also has a clang at 300 Hz to 1 kHz and more low end than one notices. Alone it sounds soft and full. Ten such parts together make a hiss in which these tones cover voices and synths. The ear is most sensitive at 2 to 5 kHz, so a hat with energy there tires quickly, one that starts higher gives the same speed with less level.",
+ "steps": [
+  "Look at each sound on an analyser before you mix. Soft rides and recorded cymbals often hold lows nobody hears. They meet the kick and the bass at once.",
+  "High-pass. Let the whole mix play and raise the corner until the hat gets smaller, then go back a little. Closed hat 300 to 600 Hz in open music, 2 to 5 kHz in dense electronic music. Open hat 24 dB an octave, 500 Hz up to 3.5 kHz. Crash as pure air 3 to 6 kHz.",
+  "Listen in three ways while you move the corner: alone, with the drums, with everything. A thin hat in solo is normal. The missing range is filled by parts that need it more.",
+  "Hunt for piercing tones. Boost a narrow bell, sweep 2 to 4 kHz for open hats, 3 to 10 kHz for rides and crashes. Where it hurts, cut 3 to 6 dB. If one narrow cut doesn't help, widen it: it may be a cluster.",
+  "Only now brighten, if at all: +1 to 3 dB as a wide bell at 10 to 12 kHz or a shelf from 12 kHz. Harsh and dull at the same time means: cut at 3 to 6 kHz first.",
+  "Set the level from silence, with the monitor low. The main hat peaks about 9 dB under the kick in dance music. Raise it until the groove moves, stop. Then go through other sections: hats that are right in the drop are often too loud in the break.",
+  "Give the repeated hits a shape: accents 2 to 4 dB apart by velocity, or a light duck of 2 to 4 dB in the rhythm of the kick on loops and shakers. A loop that breathes sounds played.",
+  "Hold the tips. A clipper takes up to 5 dB off a programmed main hat. On a loose percussion group a fast FET compressor catches single hats that jump out.",
+  "Place them: main hat in the middle or 10 to 20 % aside, a second one softer and shorter on the other side, shakers and rides 30 to 60 % out in pairs. Widen only the highest part.",
+  "Turn the monitor up for ten seconds at the end. If you reach for the volume, the hats, not the voice, are the first to come down by 2 dB."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "What stays of each",
+   "basis": "estimate",
+   "text": "Three starting curves. The open hat for dense music follows a taught recipe (steep cut near 3.5 kHz), depths and the others are ours.",
+   "curves": [
+    {
+     "name": "Recorded hi-hat, rock or pop",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 350,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 800,
+       "db": -2,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 4500,
+       "db": -2,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 11000,
+       "db": 2,
+       "q": 0.7
+      }
+     ]
+    },
+    {
+     "name": "Open hat in a dense dance mix",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 3200,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 3900,
+       "db": -4,
+       "q": 6
+      }
+     ]
+    },
+    {
+     "name": "Ride, only the shimmer",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 500,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 2600,
+       "db": -4,
+       "q": 6
+      },
+      {
+       "shape": "bell",
+       "hz": 5200,
+       "db": -3,
+       "q": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Regions of metal",
+   "basis": "several",
+   "text": "Cut in the harsh region before you add brilliance.",
+   "rows": [
+    {
+     "name": "Hidden lows",
+     "from": 20,
+     "to": 300,
+     "core": [
+      40,
+      200
+     ],
+     "note": "spill, stands, modelled circuits. Nothing useful"
+    },
+    {
+     "name": "Clang, body",
+     "from": 300,
+     "to": 1000,
+     "core": [
+      500,
+      1000
+     ],
+     "note": "gong-like, meets guitars and voices"
+    },
+    {
+     "name": "Stick, bite",
+     "from": 2000,
+     "to": 6000,
+     "core": [
+      3000,
+      6000
+     ],
+     "note": "the groove, and where it hurts"
+    },
+    {
+     "name": "Ring",
+     "from": 6000,
+     "to": 10000,
+     "core": [
+      7000,
+      10000
+     ],
+     "note": "whistles, single tones"
+    },
+    {
+     "name": "Brilliance, air",
+     "from": 10000,
+     "to": 18000,
+     "core": [
+      10000,
+      16000
+     ],
+     "note": "what you want from most cymbals"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Hat family in a club track",
+   "basis": "estimate",
+   "text": "Peaks against the kick. In a band let the overheads decide.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Main open hat, off-beat",
+     "db": -9,
+     "note": "clipped by up to 5 dB"
+    },
+    {
+     "name": "Closed hat",
+     "db": -13,
+     "note": "accents 2 to 4 dB over the rest"
+    },
+    {
+     "name": "Shaker loop",
+     "db": -15,
+     "note": "ducked 2 to 4 dB by the kick"
+    },
+    {
+     "name": "Second open hat",
+     "db": -16,
+     "note": "shorter, 10 to 20 % aside"
+    },
+    {
+     "name": "Ride",
+     "db": -16,
+     "note": "only shimmer. Enters in the second half"
+    },
+    {
+     "name": "Crash with its reverb",
+     "db": -14,
+     "note": "marks a section, not every bar"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Crash as air",
+   "basis": "estimate",
+   "text": "Order and idea are taught for psytrance, the values are ours. Works in any dense electronic mix. A band keeps its crash dry in the overheads.",
+   "blocks": [
+    {
+     "name": "Level",
+     "set": "down first by 6 to 10 dB",
+     "why": "samples come in loud"
+    },
+    {
+     "name": "Low cut",
+     "set": "3 to 6 kHz, 24 dB an octave",
+     "why": "no ring, no gong"
+    },
+    {
+     "name": "Reverb",
+     "set": "very large, 4 to 8 s, 50 to 100 % wet, modulation off",
+     "why": "the cymbal hides and only opens the top"
+    },
+    {
+     "name": "Volume",
+     "set": "fades over 2 to 4 bars",
+     "why": "gone before the texture gets crowded"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut, recorded hat",
+   "sweet": "200 to 400 Hz",
+   "range": "100 to 600 Hz",
+   "below": "snare and kick spill",
+   "above": "thin tick",
+   "moves": "550 Hz in dense metal",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut, open hat in dense electronic music",
+   "sweet": "2 to 3.5 kHz, 24 dB an octave",
+   "range": "500 Hz to 5 kHz",
+   "below": "hides synths and voices",
+   "above": "a hiss without a hit",
+   "moves": "lower when the track is sparse",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip on a piercing spot of an open hat",
+   "sweet": "3 to 6 dB, Q 4 to 8, at 2 to 4 kHz",
+   "range": "1 to 10 dB, 1.5 to 8 kHz",
+   "below": "it stings",
+   "above": "lisping, dull",
+   "moves": "find it by sweep, see harshness",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip on a scratchy shaker or tambourine",
+   "sweet": "3 to 4 dB near 6 kHz",
+   "range": "1 to 6 dB, 4 to 9 kHz",
+   "below": "sandpaper",
+   "above": "loses its rhythm",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Air lift",
+   "sweet": "+1 to +3 dB, wide, 10 to 12 kHz",
+   "range": "0 to +5 dB",
+   "below": "fine as it is",
+   "above": "hiss, brittle on earphones",
+   "moves": "air at 15 to 16 kHz only on clean sounds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Main hat peak under the kick",
+   "sweet": "8 to 12 dB",
+   "range": "5 to 20 dB",
+   "below": "hats lead the track",
+   "above": "no drive",
+   "moves": "less distance in minimal styles, more under a voice",
+   "basis": "estimate"
+  },
+  {
+   "name": "Accents of a pattern",
+   "sweet": "2 to 4 dB",
+   "range": "1 to 8 dB",
+   "below": "typewriter",
+   "above": "holes in the groove",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Duck on hat loops",
+   "sweet": "2 to 4 dB",
+   "range": "1 to 8 dB",
+   "below": "static loop",
+   "above": "plain pumping, missing hits",
+   "moves": "subtler than on the bass, and with another shape",
+   "basis": "estimate"
+  },
+  {
+   "name": "Off the tips of a programmed main hat",
+   "sweet": "up to 5 dB",
+   "range": "1 to 8 dB",
+   "below": "spikes use headroom",
+   "above": "duller, spitting",
+   "moves": "2 dB or none on recordings",
+   "basis": "once"
+  },
+  {
+   "name": "Main hat aside",
+   "sweet": "0 to 20 %",
+   "range": "0 to 50 %",
+   "below": "cannot be lower",
+   "above": "the groove leans to one side",
+   "moves": "recorded: where it sits in the overheads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lower limit of a widener",
+   "sweet": "5 to 8 kHz",
+   "range": "2 to 10 kHz",
+   "below": "the middle of the loop goes hollow",
+   "above": "no width to hear",
+   "moves": "raise it until the phasey sound is gone",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the hats muted the track loses speed. With them back you don't think: there are the hats.",
+  "At very low volume you still hear the pattern, at high volume it doesn't hurt.",
+  "Low-pass the whole hat group at 300 Hz: nothing remains.",
+  "The s sounds of a voice and the hats can be told apart.",
+  "After ten minutes you haven't turned the monitor down."
+ ],
+ "faults": [
+  {
+   "hear": "a sine-like whistle over everything",
+   "cause": "one resonance of a cymbal",
+   "fix": "narrow cut of 4 to 8 dB, then look for its neighbour an octave away"
+  },
+  {
+   "hear": "everything hisses",
+   "cause": "several parts all with full highs",
+   "fix": "one part owns the range above 10 kHz, shelf the others down by 2 to 4 dB"
+  },
+  {
+   "hear": "one hat jumps out",
+   "cause": "one hit with too much velocity",
+   "fix": "lower that hit, no compressor"
+  },
+  {
+   "hear": "sounds cheap and thin in the finished mix",
+   "cause": "low cut set in solo and too high for a sparse section",
+   "fix": "lower it there by automation"
+  },
+  {
+   "hear": "hats spit after every kick",
+   "cause": "a bus compressor or limiter lets go",
+   "fix": "slower release or a detector filter on the bus, tips off with a clipper"
+  },
+  {
+   "hear": "the loop turned hollow after widening",
+   "cause": "delay or all-pass width over the full range",
+   "fix": "widen only the highs, check mono"
+  },
+  {
+   "hear": "swirling crash",
+   "cause": "modulation in the reverb",
+   "fix": "switch it off or choose another program"
+  },
+  {
+   "hear": "the processed hat has no body left",
+   "cause": "too many effects",
+   "fix": "layer a plain hat on the same hits, about half and half"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Metal",
+   "change": "Close microphones on hat, ride and china, high-passed at 300 to 550 Hz, dip at 3 to 5 kHz, so that they stay readable against guitars."
+  },
+  {
+   "name": "Jazz",
+   "change": "The ride leads. Keep its body: low cut under 150 Hz, no gate, no clipper, at most 1 to 2 dB of slow compression above 5 kHz. The stick must be heard as a note."
+  },
+  {
+   "name": "Hip-hop and trap",
+   "change": "Hats are dry, close and in front. Low cut 500 Hz to 1 kHz, rolls with a rise or fall of 4 to 8 dB, some hits panned, tips clipped."
+  },
+  {
+   "name": "House and techno",
+   "change": "Clean off-beat hat, a shaker loop ducked in the shape of the bass with a high low cut. Few parts, so each may be louder."
+  },
+  {
+   "name": "Tambourine",
+   "change": "10:1, attack 10 ms, release 15 ms, 2 to 3 dB, then a limiter for 2 to 3 dB, then 2 to 3 dB of compression above 7 to 8 kHz only. Judge its level by ear, the peak is far over the average."
+  },
+  {
+   "name": "Bit reduction",
+   "change": "Sampler style with about 12 bits on closed hats flattens them. Take 3 dB off behind it. Not on crashes."
+  },
+  {
+   "name": "One low cut on the group",
+   "change": "The cheap way when the computer is short of power or time. Each sound really wants its own corner."
+  }
+ ],
+ "notes": [
+  "Who gives what in dense electronic music: air from cymbals, some resonance from claps and snares, tones from synths and bass. Tonal rides fight the harmony.",
+  "A kick's sweep starts below about 8 kHz. Sparkle above that meets it rarely and needs no ducking for clarity, only for groove.",
+  "Good hat samples are short, clean and close to white noise. Rattling or lo-fi ones resist EQ. Too much hiss can be cut.",
+  "A close hat microphone in a band is often 10 dB lower than expected or muted: the overheads and the snare microphone hold plenty.",
+  "Give open hats a stem of their own (stem-mixing), since they often need a late EQ change that would hurt the other percussion.",
+  "Overdriven, all-buttons FET compression on a percussion group gives a common, slightly aggressive front and still lets some peaks through.",
+  "Hearing at the very top fades with age and after loud hours. Compare hats with a reference track, not with memory."
+ ],
+ "related": [
+  "overheads-and-rooms",
+  "percussion",
+  "harshness",
+  "resonances",
+  "high-pass-filters",
+  "snare-and-clap",
+  "drum-group",
+  "air-and-brightness"
+ ],
+ "terms": [
+  "hi-hat",
+  "open hat",
+  "closed hat",
+  "ride",
+  "crash",
+  "cymbals",
+  "shaker",
+  "tambourine",
+  "splash",
+  "china",
+  "sizzle",
+  "sibilant hats"
+ ]
+}

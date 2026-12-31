@@ -1,0 +1,401 @@
+{
+ "slug": "air-and-brightness",
+ "title": "Air and brightness",
+ "section": "eq",
+ "summary": "How to make a part or a mix open and clear at the top without hiss and pain. Presence at 2 to 5 kHz makes things clear, air above 10 kHz makes them open, and the edge between the two is where it starts to hurt.",
+ "choose": "For a lead that should step forward, a dull recording, a group that sounds closed in, or a mix that is darker than finished tracks of its kind. First ask whether something else is too dark: a boomy low middle makes any top seem dull (mud-and-boxiness). If words and attacks are unclear, lift presence, not air. If the recording has nothing above 8 kHz, an equalizer lifts only hiss: make new overtones instead (last variant). Not on every part: if all shine, none does.",
+ "why": "Each range is heard against its neighbours, so too much of one can always be read as too little of the next, and a dip at 300 Hz brightens as surely as a lift at 10 kHz. Air carries little energy: it hardly moves a loudness meter but raises short peaks. Breath, sticks and room lie there, the sounds of something close by, and that is why a lift above 10 kHz brings a voice nearer. The ear tires quickest in this range and hearing worsens there after loud hours, so brightness is the setting most often got wrong late in the day.",
+ "steps": [
+  "Rest first. After an hour of loud work take ten minutes of quiet, after a club or a concert wait until the next day. Then play a finished track of the same kind for 20 seconds, at the same loudness as your mix (reference-tracks).",
+  "Name what is missing. Words and pick attack blurred: 2 to 5 kHz. Clear but closed, no breath: above 10 kHz. Bright but painful: too much at 5 to 9 kHz.",
+  "Before any lift, take a wide 1 to 3 dB out of the part at 200 to 400 Hz while the mix plays. If it opens up, you are done.",
+  "Tame what a lift would worsen. On a voice lower the esses (sharp s sounds) by 2 to 4 dB first, see de-essing. On hats find one ringing tone and take it down.",
+  "Put a high shelf (it lifts everything above a point) at 10 kHz on the lead. Raise it to +6 dB for a moment so that you hear what it brings, go back to 0, then up until the part steps forward: mostly +1 to +3 dB. Listen to the ends of the esses and to hiss in pauses.",
+  "Make room for it. Turn the same shelf down by 1 to 3 dB on backing voices, pads and second guitars, or give them a gentle low-pass at 8 to 12 kHz. Two small moves against each other do more than one large lift.",
+  "If hats or cymbals are too bright, take 1 to 3 dB out at about 7 kHz with a wide bell (a rounded cut), Q near 1 (Q is the narrowness), or turn them down 1 dB. The simple move wins.",
+  "Set the whole mix last. If everything is a little dark, use a very wide lift of 0.5 to 2 dB with its centre above the audible range, at 16 to 21 kHz. Only its lower slope is heard, so it is smooth. Check it in the loudest and in the thinnest section.",
+  "Bypass at equal loudness, then listen once loud and once very soft. Loud must not sting, soft must still have breath."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Three ways to brighter",
+   "basis": "estimate",
+   "text": "The shelf adds breath, the wide bell far up lifts the end smoothly, the presence curve makes words clear. The place of the shelf and the 2 dB at 21 kHz are taught, the rest is ours.",
+   "curves": [
+    {
+     "name": "Air on a lead",
+     "bands": [
+      {
+       "shape": "high-shelf",
+       "hz": 10000,
+       "db": 2.5
+      }
+     ]
+    },
+    {
+     "name": "Open the whole mix",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 21000,
+       "db": 2,
+       "q": 0.5
+      }
+     ]
+    },
+    {
+     "name": "Clear, not airy",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -2,
+       "q": 0.9
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": 1.5,
+       "q": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "What lies in the top",
+   "basis": "estimate",
+   "text": "Look up the word that fits, then act in that range only. The dark part is where it is strongest.",
+   "rows": [
+    {
+     "name": "Presence",
+     "from": 2000,
+     "to": 5000,
+     "core": [
+      2500,
+      4500
+     ],
+     "note": "words, pick, snare crack. Clear, soon too hard"
+    },
+    {
+     "name": "Edge",
+     "from": 5000,
+     "to": 9000,
+     "core": [
+      6000,
+      8000
+     ],
+     "note": "esses, hats, fizz of distortion. The first place to cut when it hurts"
+    },
+    {
+     "name": "Breath",
+     "from": 7000,
+     "to": 12000,
+     "core": [
+      9000,
+      12000
+     ],
+     "note": "breath of a voice, brushes, strings of an acoustic guitar"
+    },
+    {
+     "name": "Air",
+     "from": 10000,
+     "to": 18000,
+     "core": [
+      12000,
+      16000
+     ],
+     "note": "shimmer and room. Hiss lives here too"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "What 100 m of air take away",
+   "basis": "worked",
+   "text": "At 20 degrees and 50 % humidity. Across a room of 10 m only a tenth of it is lost, 1.6 dB at 10 kHz. But the end of a 2 second reverb has travelled nearly 700 m. So a dark tail sounds natural and a bright one sounds like a plate.",
+   "unit": "dB lost over 100 m",
+   "rows": [
+    {
+     "name": "1 kHz",
+     "db": -0.5,
+     "note": "nothing"
+    },
+    {
+     "name": "4 kHz",
+     "db": -3,
+     "note": "a little softer"
+    },
+    {
+     "name": "8 kHz",
+     "db": -10.5,
+     "note": "edge gone"
+    },
+    {
+     "name": "10 kHz",
+     "db": -16,
+     "note": "air gone"
+    },
+    {
+     "name": "16 kHz",
+     "db": -36,
+     "note": "silent"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Dull, and what to try first",
+   "basis": "estimate",
+   "text": "Go down the list and stop at the first row that works.",
+   "head": [
+    "Try",
+    "How much",
+    "Works when"
+   ],
+   "rows": [
+    [
+     "Turn a dark part down",
+     "1 to 2 dB",
+     "pads, bass overtones or room cover the top"
+    ],
+    [
+     "Thin the low middle",
+     "-3 to -1 dB at 200 to 400 Hz",
+     "it is warm but closed"
+    ],
+    [
+     "Hats, shaker, brushes up",
+     "0.5 to 1.5 dB",
+     "the top is missing, not dull"
+    ],
+    [
+     "Presence on the lead",
+     "+1 to +2 dB at 2 to 5 kHz",
+     "words or attack are unclear"
+    ],
+    [
+     "Air on the lead",
+     "+1 to +3 dB from 10 kHz",
+     "it is clear but not near"
+    ],
+    [
+     "Make overtones",
+     "quiet copy, 5 to 15 % of the part",
+     "there is nothing up there to lift"
+    ],
+    [
+     "Lift the whole mix",
+     "+0.5 to +2 dB, very wide",
+     "every part is right and the sum is still darker than its kind"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Start of the air shelf on a lead",
+   "sweet": "10 kHz",
+   "range": "7 to 16 kHz",
+   "below": "esses and hats come up with it",
+   "above": "only hiss",
+   "moves": "higher for small bright voices",
+   "basis": "once"
+  },
+  {
+   "name": "Amount of air on one part",
+   "sweet": "+1 to +3 dB",
+   "range": "0 to +6 dB",
+   "below": "no change",
+   "above": "lisping, hiss, thin",
+   "moves": "more on dull ribbon or tape recordings",
+   "basis": "estimate"
+  },
+  {
+   "name": "Very high wide lift on the whole mix",
+   "sweet": "+2 dB at 21 kHz",
+   "range": "0 to +4 dB, 16 to 24 kHz",
+   "below": "nothing to hear",
+   "above": "glassy, peaks grow",
+   "moves": "check the analyser for room first",
+   "basis": "once"
+  },
+  {
+   "name": "Lift of presence",
+   "sweet": "+1 to +2 dB at 2 to 5 kHz",
+   "range": "0 to +4 dB",
+   "below": "words stay blurred",
+   "above": "hard, tiring",
+   "moves": "less when guitars and snare are strong there",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place of a cut for hats that sting",
+   "sweet": "about 7 kHz",
+   "range": "5 to 9 kHz",
+   "below": "takes the stick away",
+   "above": "takes only air",
+   "moves": "lower for heavy cymbals. Depth 1 to 3 dB is our guess",
+   "basis": "once"
+  },
+  {
+   "name": "Start of the shelf that sends a part back",
+   "sweet": "10 kHz",
+   "range": "5 to 14 kHz",
+   "below": "sounds under a blanket",
+   "above": "no effect",
+   "moves": "1 to 3 dB down is our guess. For distance use level and reverb first",
+   "basis": "once"
+  },
+  {
+   "name": "Low-pass on parts that need no top",
+   "sweet": "8 to 12 kHz, 6 to 12 dB an octave",
+   "range": "5 to 16 kHz",
+   "below": "dull",
+   "above": "no gain",
+   "moves": "lower for bass and warm pads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drop of the esses before a lift",
+   "sweet": "2 to 4 dB",
+   "range": "0 to 6 dB",
+   "below": "the lift makes them sharp",
+   "above": "lisp",
+   "moves": "more for bright microphones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wait after very loud music before judging treble",
+   "sweet": "until the next day",
+   "range": "4 to 24 hours",
+   "below": "ears still dull: you add too much",
+   "above": "no harm",
+   "moves": "after 4 hours at 100 dB hearing at 4 kHz was 6 dB worse, mostly back 4 hours later",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "With the lift off the part steps back, but nobody would say with it on that it is bright.",
+  "Esses are no louder than the vowels beside them. Hiss cannot be heard in the pauses.",
+  "On an analyser with a tilt of 4.5 dB per octave the curve falls softly above 10 kHz and does not rise towards the end.",
+  "Loudness changes by less than 0.3 LU with the air lift in and out, so the comparison is fair. For the shelf from 8 kHz and +1 dB on test music it was 0.0 to 0.08 LU, with up to 0.25 dB more peak.",
+  "Next morning at low volume it is still right."
+ ],
+ "faults": [
+  {
+   "hear": "bright and still unclear",
+   "cause": "air was lifted, presence is missing or the low middle covers it",
+   "fix": "back to 0 above 8 kHz, cut 2 dB at 300 Hz, lift 1 dB at 3 kHz on the lead"
+  },
+  {
+   "hear": "every s cuts",
+   "cause": "lift placed before or without a de-esser",
+   "fix": "de-ess, or start the shelf at 12 kHz"
+  },
+  {
+   "hear": "hiss in quiet places",
+   "cause": "the recording has more noise than sound up there",
+   "fix": "gate or fade the pauses, less lift, see noise-and-hum"
+  },
+  {
+   "hear": "the mix grew brighter hour by hour",
+   "cause": "the ear has got tired and used to it",
+   "fix": "rest, reference, undo half of all lifts at once"
+  },
+  {
+   "hear": "always too bright on other systems",
+   "cause": "the tweeters are too low for you or the room swallows the top",
+   "fix": "raise the tweeter trim by 1 to 2 dB so that you add less, and treat hard walls, which no trim cures (speaker-placement)"
+  },
+  {
+   "hear": "the lift sounds narrow and hard",
+   "cause": "a simple digital equalizer is squeezed near half the sample rate: a bell of +6 dB at 12 kHz gives +0.8 instead of +3.5 dB at 18 kHz at 44.1 kHz",
+   "fix": "use a shelf from lower down, a corrected or oversampled equalizer, see sample-rate-and-bit-depth"
+  },
+  {
+   "hear": "cymbals wash over everything",
+   "cause": "the shelf sits on a group or microphone that holds them",
+   "fix": "lift only the voice or the snare track, or use a sample of the snare top"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Cut instead of lift",
+   "change": "A wide dip of 1 to 3 dB at 200 to 500 Hz, then the level up again. No hiss, no harder esses. Wins on warm recordings and full mixes."
+  },
+  {
+   "name": "Tilt",
+   "change": "One control that lowers everything below about 1 kHz and lifts everything above, 0.5 to 1.5 dB each way. Wins when the whole part is simply dark."
+  },
+  {
+   "name": "Air that opens in quiet notes",
+   "change": "A dynamic shelf that lifts 2 dB while the part is soft and closes when it gets loud, see dynamic-eq. Wins on voices that turn sharp when they are loud."
+  },
+  {
+   "name": "In the sides only",
+   "change": "+1 to +2 dB from 10 kHz in the side signal (what differs between left and right). Opens the picture and leaves the voice alone. Check in mono (middle-and-sides)."
+  },
+  {
+   "name": "New overtones",
+   "change": "An exciter: a copy with a high-pass at 3 to 6 kHz is driven, and mixed in at 5 to 15 %. It makes top that never was there, for old, muffled or heavily compressed files. More than that sounds like sand. See saturation."
+  }
+ ],
+ "notes": [
+  "For \"a step behind the lead\" treble is the wrong tool. Below about 15 m a loss of highs tells the ear little about distance. Level and the share of reverb do it. Rolled off highs say \"very far\": a stage, a field, another valley. A shelf of -2 to -1 dB stands for the far side of a hall, a cut of 6 dB per octave from 5 kHz for far outdoors.",
+  "A shelf begins to work below its number. Set at 10 kHz it already lifts 7 kHz a little. If esses react, move it up before you make it smaller.",
+  "Myth: lifts at 16 to 20 kHz are useless because hardly anyone hears there. A wide one reaches down to 8 kHz, and that part is heard. A narrow one up there is useless indeed.",
+  "Myth: more top gives more detail. Detail comes from less masking. Most mixes gain more from muting one bright layer.",
+  "Compression and saturation change the top. Fast compression dulls attacks, clipping and soft drive add edge and take a little air. Set brightness after them (eq-before-or-after).",
+  "If no reference is given, err on the dark side by half a decibel. A listener can turn treble up, and a sharp mix is switched off.",
+  "Styles differ by more than 10 dB at the top. Jazz and folk are much darker than electronic music, so take a reference of the same style (tonal-balance)."
+ ],
+ "refs": [
+  {
+   "name": "Temporary changes of hearing after digital music players, study of 2012",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480981",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Auditory distance perception in humans, review of 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744263",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Damping of air, calculation after ISO 9613-1",
+   "url": "https://sengpielaudio.com/AirdampingFormula.htm",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Parametric EQ filters, university course chapter",
+   "url": "https://www.ece.rutgers.edu/~orfanidi/ece345/EQfilt.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "harshness",
+  "de-essing",
+  "tonal-balance",
+  "dynamic-eq",
+  "vocal-eq",
+  "hats-and-cymbals",
+  "dull-mix",
+  "breaks-and-ear-health"
+ ],
+ "terms": [
+  "air",
+  "brightness",
+  "sheen",
+  "treble",
+  "high shelf",
+  "sparkle",
+  "exciter",
+  "top end",
+  "presence",
+  "dull",
+  "shimmer",
+  "10 kHz"
+ ]
+}

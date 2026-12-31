@@ -1,0 +1,371 @@
+{
+ "slug": "buried-vocal",
+ "title": "Buried vocal or lead",
+ "section": "faults",
+ "summary": "You have to strain for the words, or the melody sinks when the band comes in. Too low is only one of six causes, and turning up is the right cure for only that one.",
+ "choose": "Come here for a voice that is lost, and also for a synth, guitar or sax that should lead. If the words are loud but dull or lisping, vocal-eq and de-essing. If the voice stands in front like karaoke, vocal-level. In metal, club music and dream pop a lower voice can be the style.",
+ "why": "A lead is found by three things: its level, the range that carries words and picks (about 1 to 5 kHz), and the start of each note. Guitars, snares, pads and synths want the same range. When they hold it, 3 dB more voice hides the band and still does not read. When 2 dB of it are taken from them, the voice comes forward with its fader where it was. Quiet words sink first, so a voice with uneven words is buried in parts, whatever its average.",
+ "steps": [
+  "Play the fullest chorus at the level of quiet speech, in mono if you can. Raise the lead by 3 dB for a moment. If it is right now and the band does not shrink: it was only too low, keep 1 to 3 dB. If the band shrinks and the words are still not clear: put it back, it is covered.",
+  "Measure to be sure. The solo lead with its effects should read 1 to 4 LU under the whole mix over the same bars (3 LU means as loud as everything else together), 4 to 6 under in dense metal, 3 to 5 in club music.",
+  "Listen where it sinks. Only single words or notes: rides of 0.5 to 3 dB, or 2 to 4 dB more compression. Only in the chorus: the band grew and the voice did not, go to step 5. All the time: next.",
+  "Mute the reverb and echo of the lead. If the words step forward, it was too wet: 3 dB less, pre-delay 40 to 100 ms, return ducked by 3 to 6 dB.",
+  "Mute one part after another and listen only to the lead. The mute that brings it forward names the rival: often guitars or a wide pad, a bright snare, or plucks that start at the same moment. Give the rival 1 to 2 dB less, then a dip of 2 to 3 dB at 2 to 4 kHz, Q about 1, while the lead sounds.",
+  "If the rival has sharp fronts (plucks, stabs, percussion), tone will not help. Move or thin its notes, take 3 to 6 dB off its attack, or give the lead a clearer start: +2 to +4 dB of attack, or a very short click or noise layer at each note start, raised until you can follow the line, then a little back.",
+  "Look at the lead itself. Dull: +1 to +3 dB at 3 to 5 kHz, wide. Boxy: -2 to -4 dB at 200 to 500 Hz. Compressor attack of 1 ms eats consonants: 5 to 15 ms.",
+  "Still too many parts at the climax: duck them. 1 to 2 dB on the group of loud backing parts, keyed by the lead, attack 15 to 20 ms, release 200 to 400 ms in a song.",
+  "Switch the limiter on that your listeners will get. It turns the drums down and leaves the voice, so a lead often comes up by 0.5 to 1 dB. Set the final value with it on, then take it off. Next day, ask someone who does not know the words to repeat a line."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "Level first, since it takes five seconds. The words tell you which row is yours.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Lead up by 3 dB for a moment",
+     "it sits, the band stays large",
+     "too low",
+     "keep 1 to 3 dB"
+    ],
+    [
+     "The same",
+     "the band shrinks, words still unclear",
+     "covered",
+     "fader back, go on"
+    ],
+    [
+     "Only single words sink",
+     "the rest is fine",
+     "uneven",
+     "rides 0.5 to 3 dB, more compression"
+    ],
+    [
+     "Its reverb and echo muted",
+     "words step forward",
+     "too wet",
+     "-3 dB, pre-delay 40 to 100 ms, duck"
+    ],
+    [
+     "Mute part by part",
+     "it comes forward with one",
+     "that part holds 2 to 4 kHz",
+     "-1 to -2 dB, dip 2 to 3 dB there"
+    ],
+    [
+     "Mute the plucks or percussion",
+     "the line is there again",
+     "fronts at the same instant",
+     "move, soften, or sharpen the lead"
+    ],
+    [
+     "Mono",
+     "the lead falls behind",
+     "its body is only at the sides",
+     "a dry copy in the middle (mono-compatibility)"
+    ],
+    [
+     "Lead alone",
+     "words are dull or swallowed",
+     "tone, or attack too short",
+     "+1 to +3 dB at 3 to 5 kHz, attack 5 to 15 ms"
+    ],
+    [
+     "Limiter on for a test",
+     "the lead comes up",
+     "balance shifts in mastering",
+     "set the level with it on"
+    ]
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "A rock chorus before and after",
+   "basis": "worked",
+   "text": "An example. The voice went up by 1.5 dB, guitars down by 2.5, keys by 3, drums by 0.5, the bass stayed at -12. The levels against the sum follow by adding the energies: the voice gains 2 dB in the mix with a rise of only 1.5.",
+   "unit": "LU against the whole mix",
+   "rows": [
+    {
+     "name": "After: voice",
+     "db": -4.0,
+     "note": "words read"
+    },
+    {
+     "name": "Before: guitars",
+     "db": -5.0,
+     "note": "loudest part, wrong"
+    },
+    {
+     "name": "Before: voice",
+     "db": -6.0,
+     "note": "you strain"
+    },
+    {
+     "name": "Before: drums",
+     "db": -6.0,
+     "note": ""
+    },
+    {
+     "name": "After: drums",
+     "db": -6.0,
+     "note": ""
+    },
+    {
+     "name": "After: guitars",
+     "db": -7.0,
+     "note": "3 LU under the voice"
+    },
+    {
+     "name": "Before: keys, pads",
+     "db": -9.0,
+     "note": ""
+    },
+    {
+     "name": "After: keys, pads",
+     "db": -11.5,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "One place, two small moves",
+   "basis": "estimate",
+   "text": "The band gives way where the words live, the voice is lifted by less than that. The band dip works best as a moving band that acts only while the voice sounds.",
+   "curves": [
+    {
+     "name": "Voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 90,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -2,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": 1.5,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "Guitars and pads",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 120,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -2.5,
+       "q": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-4 to -1 LU",
+   "range": "-7 to -1 LU",
+   "below": "buried: here the fault begins",
+   "above": "the band sounds small",
+   "moves": "metal -6 to -4, sung club drops -5 to -3",
+   "basis": "published"
+  },
+  {
+   "name": "Lead voice against all other parts, A-weighted average",
+   "sweet": "0 to 3 dB higher",
+   "range": "-5 to +5 dB",
+   "below": "part of the band",
+   "above": "as on records of the 1940s",
+   "moves": "near 1 to 2 dB since 1975",
+   "basis": "published"
+  },
+  {
+   "name": "Test lift",
+   "sweet": "3 dB",
+   "range": "2 to 6 dB",
+   "below": "you learn nothing",
+   "above": "the lead hides others and seems right",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loud backing parts lower while the lead sounds",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "no gain",
+   "above": "the band pumps",
+   "moves": "over 3 dB with a release under 200 ms it breathes",
+   "basis": "several"
+  },
+  {
+   "name": "Release of that ducking",
+   "sweet": "200 to 400 ms in a dense song",
+   "range": "150 ms to 1 s",
+   "below": "flutter between words",
+   "above": "a hole after each line",
+   "moves": "600 ms and more for speech over a bed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip in the rivals",
+   "sweet": "-3 to -2 dB at 2 to 4 kHz, Q about 1",
+   "range": "-5 to -1 dB",
+   "below": "hollow in the gaps",
+   "above": "no clearance",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Single rides",
+   "sweet": "0.5 to 3 dB",
+   "range": "0.3 to 6 dB",
+   "below": "not heard",
+   "above": "a hand on the fader",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Added attack on a synth or guitar lead",
+   "sweet": "+2 to +4 dB",
+   "range": "+1 to +6 dB",
+   "below": "still lost",
+   "above": "ticks",
+   "moves": "not on plucky leads, off in open sections",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speech over a music bed",
+   "sweet": "10 to 15 LU apart",
+   "range": "4 to 20 LU",
+   "below": "words are lost for those who do not know the text",
+   "above": "empty",
+   "moves": "listeners want about 4 LU more than engineers",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "At a whisper you follow the text and still hear snare and bass line.",
+  "Someone who does not know the song repeats a line after one hearing.",
+  "Lower the lead by 2 dB: it can still be followed.",
+  "Solo lead reads 1 to 4 LU under the full mix in the chorus, lower only by style.",
+  "On one small speaker the lead keeps its place."
+ ],
+ "faults": [
+  {
+   "hear": "loud and still not in front",
+   "cause": "too dull, too wet, or its attack is late",
+   "fix": "3 to 5 kHz +1 to +2 dB, reverb -3 dB, slower compressor attack"
+  },
+  {
+   "hear": "clear in the verse, gone in the chorus",
+   "cause": "the band grows by 4 to 6 dB",
+   "fix": "voice +1 dB, guitars and pads -1 to -2 dB there"
+  },
+  {
+   "hear": "you raise it a little each day",
+   "cause": "ears adapt, or the others creep up",
+   "fix": "go by the meter, compare with a song you trust"
+  },
+  {
+   "hear": "words clear for you, not for others",
+   "cause": "you know the text",
+   "fix": "a fresh listener, or 1 dB more"
+  },
+  {
+   "hear": "a detuned synth lead has size and no line",
+   "cause": "unison starts soft",
+   "fix": "click or noise at the start of each note, one dry voice in the middle"
+  },
+  {
+   "hear": "the bass is hard to follow too",
+   "cause": "it has no start and no overtones",
+   "fix": "the same cure: a short click at each note, some drive"
+  },
+  {
+   "hear": "ducking makes the band swell after each word",
+   "cause": "release too short",
+   "fix": "300 ms or more, 1 to 2 dB of depth"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Arrange around it",
+   "change": "Guitars play open or an octave lower under the lines, fills only in the rests. Stronger than all processing."
+  },
+  {
+   "name": "Moving band instead of ducking",
+   "change": "Only 2 to 4 kHz of the backing falls by 2 to 3 dB while the lead sounds. The band keeps its weight. See dynamic-eq."
+  },
+  {
+   "name": "Parallel body",
+   "change": "A hard compressed copy 15 to 20 dB under the voice fills the quiet words (parallel-compression)."
+  },
+  {
+   "name": "Voice over a finished stereo beat",
+   "change": "There are no parts to mute. Dip the middle of the beat at 200 to 300 Hz and 2 to 5 kHz while the voice sounds: voice-over-a-finished-beat."
+  }
+ ],
+ "notes": [
+  "About 1 dB on one rival can decide whether a solo sits.",
+  "Measured over 300 hit songs the voice stood 5 dB above the rest in 1946, about 1 dB in 1975 and has stayed near 1 to 2 dB since. Those are A-weighted averages, not LUFS: do not mix the scales.",
+  "A click layer costs less headroom than raising the whole part.",
+  "Take the added attack of a lead out again where the track opens up: it is not needed there and pokes."
+ ],
+ "refs": [
+  {
+   "name": "Lead-vocal level in recordings of popular music 1946 to 2020, JASA Express Letters, April 2023",
+   "url": "https://www.geidai.ac.jp/~marui/course_enshu_2024/gerdes_siedenburg_202304.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "An analysis and evaluation of audio features for multitrack music mixtures, ISMIR 2014",
+   "url": "https://archives.ismir.net/ismir2014/paper/000293.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Preferred levels for background ducking, Journal of the Audio Engineering Society 67 (12), 2019",
+   "url": "https://salford-repository.worktribe.com/OutputFile/1488623",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "vocal-level",
+  "lead-and-backing",
+  "making-room-with-eq",
+  "level-rides",
+  "ducking",
+  "vocal-space",
+  "vocal-eq",
+  "masking"
+ ],
+ "terms": [
+  "buried vocal",
+  "vocal too quiet",
+  "lost lead",
+  "vocals do not cut through",
+  "voice behind the music",
+  "unclear words",
+  "lead disappears"
+ ]
+}

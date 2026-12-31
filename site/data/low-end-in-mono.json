@@ -1,0 +1,571 @@
+{
+ "slug": "low-end-in-mono",
+ "title": "Low end in mono",
+ "section": "stereo",
+ "summary": "Everything below about 120 to 150 Hz equal on both speakers: why it pays, how to find what breaks it, how to repair it at the source, and how to make a bass wide all the same.",
+ "choose": "For every song with a kick or bass that should carry on large systems, on one speaker or on vinyl: dance music, hip-hop, pop, rock. For chamber, folk, ambient and orchestral recordings a natural spread down to about 80 Hz is fine and part of the room: there check only that nothing cancels. A bass made of beating, spread voices (reese) may live wide in the low mids, but still wants a still sub under it. If the low end is mono and yet weak, the cause is another: kick-and-bass-phase, sub-level.",
+ "why": "Two speakers that push the same low wave together add up to 6 dB. If the low end sits in one side only, that speaker must swing twice as far for the same level, so headroom is gone. If both sides carry it at different moments, parts of it cancel, and they cancel differently at each note and at each place in the room. Large systems often feed all subwoofers with one mono signal, there the loss is complete. The ear needs little width down there: size comes from the harmonics above 150 Hz and from the contrast with wide parts around a still bass.",
+ "steps": [
+  "Look first. Put a display of stereo spread over frequency, or a correlation meter by band (+1 both sides equal, 0 unrelated, -1 opposite), on the mix bus. In sections with kick and bass everything under 120 Hz should be a line, +0.9 or more.",
+  "Listen: low-pass the mix at 120 Hz and switch between stereo and mono. If level or tone changes, something is stereo down there.",
+  "Find who it is. Mute kick and bass. What remains below 120 Hz comes from other parts, and these are the usual cause: atmospheres, pads, voices, effect returns, sampled hits. Solo them one by one.",
+  "Clean these at the source: low cut at 150 to 250 Hz on pads and atmospheres, 200 to 250 Hz on reverb and delay returns. If a pad needs its body, cut only its side signal at 150 Hz (middle-and-sides). Take back old low boosts before you add new cuts.",
+  "Make the bass foundation mono: one oscillator, one voice, no unison, no chorus, no delay, no reverb, in the middle. If its effects have separate left and right values, type the same into both.",
+  "If the bass should be wide, split it. Sub: up to 120 Hz, a sine or the low-passed bass, middle. Top: low cut at 120 to 150 Hz, two voices left and right with almost no detune, or any method from stereo-width. Set the top by ear while the notes change: the root must not walk.",
+  "For drums keep the kick mono below 150 Hz and let only its click or room be wide. Toms and claps with low rests: low cut or narrow below 150 Hz.",
+  "Only as a last step put a side low cut on the group or the mix bus, 100 to 120 Hz, 12 dB an octave. Switch it off and on. If you hear a difference, go back to step 3 and repair the part.",
+  "Repeat steps 1 and 2 in each section and after each new sound that brings an effect with it."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Low cut on the side signal",
+   "basis": "estimate",
+   "text": "Only the side is cut, the middle stays whole. 12 dB an octave is the everyday slope. The steep one is for a side full of low rumble, the soft one is the old vinyl kind and already narrows the low mids.",
+   "curves": [
+    {
+     "name": "Everyday",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 120,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Steep",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 120,
+       "slope": 24
+      }
+     ]
+    },
+    {
+     "name": "Soft, vinyl kind",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 150,
+       "slope": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "One side of the bass is late: what mono keeps",
+   "basis": "worked",
+   "text": "Level of a steady note when both sides are added, against no delay. 5 ms on one side, a common widening setting, costs 3 dB at 50 Hz and all of it at 100 Hz (cut off here at -24). Every note loses something else: that is an uneven bass.",
+   "x": "one side late by, ms",
+   "y": "dB",
+   "low": -24,
+   "high": 0,
+   "lines": [
+    {
+     "name": "50 Hz note",
+     "points": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       -0.0
+      ],
+      [
+       1.0,
+       -0.1
+      ],
+      [
+       1.5,
+       -0.2
+      ],
+      [
+       2.0,
+       -0.4
+      ],
+      [
+       2.5,
+       -0.7
+      ],
+      [
+       3.0,
+       -1.0
+      ],
+      [
+       3.5,
+       -1.4
+      ],
+      [
+       4.0,
+       -1.8
+      ],
+      [
+       4.5,
+       -2.4
+      ],
+      [
+       5.0,
+       -3.0
+      ],
+      [
+       5.5,
+       -3.7
+      ],
+      [
+       6.0,
+       -4.6
+      ],
+      [
+       6.5,
+       -5.6
+      ],
+      [
+       7.0,
+       -6.9
+      ],
+      [
+       7.5,
+       -8.3
+      ],
+      [
+       8.0,
+       -10.2
+      ],
+      [
+       8.5,
+       -12.6
+      ],
+      [
+       9.0,
+       -16.1
+      ],
+      [
+       9.5,
+       -22.1
+      ],
+      [
+       10.0,
+       -24
+      ]
+     ],
+     "text": "-3 dB at 5 ms, silence at 10 ms"
+    },
+    {
+     "name": "100 Hz note",
+     "points": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       -0.1
+      ],
+      [
+       1.0,
+       -0.4
+      ],
+      [
+       1.5,
+       -1.0
+      ],
+      [
+       2.0,
+       -1.8
+      ],
+      [
+       2.5,
+       -3.0
+      ],
+      [
+       3.0,
+       -4.6
+      ],
+      [
+       3.5,
+       -6.9
+      ],
+      [
+       4.0,
+       -10.2
+      ],
+      [
+       4.5,
+       -16.1
+      ],
+      [
+       5.0,
+       -24
+      ],
+      [
+       5.5,
+       -16.1
+      ],
+      [
+       6.0,
+       -10.2
+      ],
+      [
+       6.5,
+       -6.9
+      ],
+      [
+       7.0,
+       -4.6
+      ],
+      [
+       7.5,
+       -3.0
+      ],
+      [
+       8.0,
+       -1.8
+      ],
+      [
+       8.5,
+       -1.0
+      ],
+      [
+       9.0,
+       -0.4
+      ],
+      [
+       9.5,
+       -0.1
+      ],
+      [
+       10.0,
+       0.0
+      ]
+     ],
+     "text": "-3 dB at 2.5 ms, silence at 5 ms"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who may be wide from where",
+   "basis": "estimate",
+   "text": "Bars show the range in which side signal is welcome. That lows stay in the middle is taught by many, the limit for each part is ours.",
+   "rows": [
+    {
+     "name": "Sub, kick body",
+     "from": 20,
+     "to": 120,
+     "note": "middle only, no exception in dance music"
+    },
+    {
+     "name": "Bass harmonics",
+     "from": 130,
+     "to": 5000,
+     "note": "little below 300 Hz, more above"
+    },
+    {
+     "name": "Toms, low percussion",
+     "from": 150,
+     "to": 8000,
+     "note": "body near the middle, stick and room outside"
+    },
+    {
+     "name": "Pads, atmospheres",
+     "from": 200,
+     "to": 16000,
+     "note": "free above, cut or narrow below"
+    },
+    {
+     "name": "Guitars, keys",
+     "from": 150,
+     "to": 10000,
+     "note": "pairs may be hard left and right"
+    },
+    {
+     "name": "Reverb and delay returns",
+     "from": 250,
+     "to": 12000,
+     "note": "low cut on the return"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A wide bass on a still sub",
+   "basis": "estimate",
+   "text": "Split and widening above the sub are taught, the corner values partly ours.",
+   "blocks": [
+    {
+     "name": "Sub",
+     "set": "sine or bass low-passed at 120 Hz, 24 dB an octave, one voice, middle",
+     "why": "the same on each note and in each room"
+    },
+    {
+     "name": "Top",
+     "set": "low cut at 120 Hz, 24 dB an octave",
+     "why": "no fundamental reaches the sides"
+    },
+    {
+     "name": "Top: drive",
+     "set": "before the widening, to taste",
+     "why": "one voice into the drive stays clean"
+    },
+    {
+     "name": "Top: two voices",
+     "set": "detune 1 to 5 cents, 30 to 70 % left and right",
+     "why": "width without beating"
+    },
+    {
+     "name": "Both together",
+     "set": "one compressor or ducker, no more band splits",
+     "why": "moves as one instrument"
+    },
+    {
+     "name": "Check",
+     "set": "mono switch with notes changing",
+     "why": "level within 1 dB, root stands still"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Everything equal on both sides below",
+   "sweet": "120 to 150 Hz",
+   "range": "80 to 200 Hz",
+   "below": "rests of stereo reach clubs and vinyl cutting",
+   "above": "low mids lose their room",
+   "moves": "acoustic music at the low end, club music at the high end",
+   "basis": "several"
+  },
+  {
+   "name": "Slope of a side low cut",
+   "sweet": "12 dB an octave",
+   "range": "6 to 24 dB an octave",
+   "below": "narrows far above its corner",
+   "above": "turns phase near the corner, hard panned parts smear",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Corner of a side low cut on a group or mix",
+   "sweet": "100 to 120 Hz",
+   "range": "75 to 300 Hz",
+   "below": "does nothing",
+   "above": "guitars and pads lose their weight at the edges",
+   "moves": "vinyl cutting units offer 75, 150 or 300 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation below 120 Hz",
+   "sweet": "+0.9 to +1",
+   "range": "+0.5 to +1",
+   "below": "uneven and weak bass",
+   "above": "cannot be higher",
+   "moves": "read it where kick and bass play",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side against middle below 120 Hz",
+   "sweet": "-20 dB or lower",
+   "range": "-60 to -12 dB",
+   "below": "cannot be a fault",
+   "above": "loss and wander begin",
+   "moves": "-13 dB is a correlation of +0.9",
+   "basis": "worked"
+  },
+  {
+   "name": "Lower limit of a widener on a bass",
+   "sweet": "120 to 150 Hz",
+   "range": "100 to 600 Hz",
+   "below": "the line walks from note to note",
+   "above": "only fizz is wide",
+   "moves": "about 550 Hz for a left/right delay",
+   "basis": "several"
+  },
+  {
+   "name": "Detune of two spread bass voices",
+   "sweet": "1 to 5 cents",
+   "range": "0 to 10 cents",
+   "below": "no width unless phase or tone differ",
+   "above": "warble, notes differ in level",
+   "moves": "less for fast lines",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on pads and atmospheres",
+   "sweet": "150 to 250 Hz",
+   "range": "80 to 500 Hz",
+   "below": "they cover the punch of kick and bass",
+   "above": "thin",
+   "moves": "lower when the pad plays alone",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on reverb and delay returns",
+   "sweet": "200 to 250 Hz",
+   "range": "100 to 600 Hz",
+   "below": "side signal in the lows, mud",
+   "above": "room without warmth",
+   "moves": "higher in full mixes",
+   "basis": "several"
+  },
+  {
+   "name": "Limit under which moving effects do nothing",
+   "sweet": "about 250 Hz",
+   "range": "150 to 400 Hz",
+   "below": "the whole room sways, lows drop out",
+   "above": "movement only on top",
+   "moves": "auto-pan, chorus, rotation",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Low-passed at 120 Hz the mix sounds the same in stereo and in mono.",
+  "Walking around the room, the bass gets louder and softer slowly, the kick keeps its weight. Without wide lows the changes are those of the room only.",
+  "With a chromatic bass run the scope of left against right stays one line in the lows.",
+  "Switching the side low cut on the bus on and off changes nothing you can hear. Then you do not need it, or it does no harm.",
+  "The bass seems bigger after you made it mono, because the parts around it are wide."
+ ],
+ "faults": [
+  {
+   "hear": "bass loud here, gone two steps further",
+   "cause": "both sides carry different lows, or the speakers stand far apart",
+   "fix": "mono below 120 to 150 Hz, then judge the room (room-modes)"
+  },
+  {
+   "hear": "the kick lost its punch when an atmosphere came in",
+   "cause": "its stereo lows cover and blur the range of the kick",
+   "fix": "low cut or -6 dB shelf below 200 Hz on that layer. Test by muting it"
+  },
+  {
+   "hear": "the bass line wanders like a piano heard from its stool",
+   "cause": "a widener of all-pass filters reaches the lows, each note leans elsewhere",
+   "fix": "lower limit at 125 Hz or higher"
+  },
+  {
+   "hear": "fat alone, weak in the mix and in mono",
+   "cause": "two short delays left and right on the bass",
+   "fix": "take them off. Fatness from drive, compression or a higher second layer"
+  },
+  {
+   "hear": "one side has the root",
+   "cause": "partials were split left and right with the first one among them",
+   "fix": "remove the fundamental from both layers, one sine in the middle"
+  },
+  {
+   "hear": "bass notes differ in level",
+   "cause": "detuned or free running voices cancel in the lows",
+   "fix": "one voice for the sub, fixed start phase, see phase-and-polarity"
+  },
+  {
+   "hear": "low end blurred after adding a pretty new sound",
+   "cause": "its reverb or delay brings low side signal",
+   "fix": "low cut on that channel, look at the display at once"
+  },
+  {
+   "hear": "bass leans to one side after an effect",
+   "cause": "other values on left and right",
+   "fix": "link both sides or type equal values"
+  },
+  {
+   "hear": "thin toms and guitars since the bus was fixed",
+   "cause": "side low cut too high or too soft",
+   "fix": "corner to 100 Hz, 12 dB an octave, repair the parts instead"
+  }
+ ],
+ "variants": [
+  {
+   "name": "At the source",
+   "change": "No spread below the split, low cuts on what does not need lows. Clean, no phase turn, wins always when you have the tracks."
+  },
+  {
+   "name": "Side low cut",
+   "change": "One filter on the side signal, also called elliptical filter or mono maker. For groups, samples, loops and finished files. Costs nearly nothing when the lows are already central: on our own test pieces corners at 100, 150 and 250 Hz changed the loudness by 0 to 0.14 LU."
+  },
+  {
+   "name": "Low band folded to mono",
+   "change": "A band splitter with width 0 % on the low band. Same aim, but the splitter turns phase of all of it. Prefer the side filter, or linear phase."
+  },
+  {
+   "name": "Lower limit in the widener",
+   "change": "The widening simply begins above the set frequency. Better than splitting into bands first, because nothing else is touched."
+  },
+  {
+   "name": "Two voices above a sine",
+   "change": "A saw on two voices with a trace of detune moves out of the way of a central sine: fat without beating. Keep them clearly under the main tone and send them through the same filter, or they stick out. In mono they come back onto the sine, so check the level there."
+  },
+  {
+   "name": "Odd left, even right",
+   "change": "Bass harmonics divided between the sides, fundamental taken out and played by a sine in the middle. Open it only slightly. Exact in mono."
+  },
+  {
+   "name": "Wide lows on purpose",
+   "change": "In intros, breaks and ambient pieces without kick, wide lows do little harm. Close them before the beat returns."
+  }
+ ],
+ "notes": [
+  "Myth: below 80 Hz nobody hears a direction. The figure is a cinema convention. In studies listeners could place pure tones from about 63 Hz up when no room was in the way, and in a hall-sized test 40 Hz as well. In small rooms standing waves hide it. Keep lows central for headroom, clubs, vinyl and single speakers, not because the ear is deaf there.",
+  "Songs that reached number one keep what lies under about 200 Hz in the centre.",
+  "One speaker alone needs 6 dB more signal for the low level that two reach together. That is the headroom a one-sided bass costs.",
+  "Vinyl: large opposite lows lift the cutting head and make the needle jump. Cutting engineers mono the lows if you do not.",
+  "Two subwoofers apart give holes across the floor even with a mono signal: 3.7 m apart near 70 and 100 Hz, side by side none. Stereo bass adds more holes on top. If you can choose, put the subs together.",
+  "A soft side filter reaches far: a 6 dB one at 150 Hz leaves only about 20 dB of separation at 1 kHz, a 12 dB one with matched phase about 35 dB.",
+  "Safe on a bass, because both sides stay the same: saturation, compression, EQ. Risky: delay, chorus, reverb, unison, wideners.",
+  "Panning a whole stereo mix around the head empties its low end. Move only what lies above about 250 Hz (immersive-and-binaural).",
+  "A width display catches the one forgotten channel in seconds. An overall correlation figure hides it."
+ ],
+ "refs": [
+  {
+   "name": "Elliptic equalizer bass-to-mono, maker's page",
+   "url": "https://www.ka-electronics.com/kaelectronics/Elliptic_EQ/Elliptic_EQ.htm",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Intelligent Audio Production Strategies Informed by Best Practices, AES 53rd Conference, 2014",
+   "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Subjective evaluation of an emerging theory of low-frequency sound source localization, Proceedings of the Institute of Acoustics 36(2), 2014",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/aj_hill_moj_hawksford_subjective_evaluation_of_an_emerging_theory_of_low-frequency_sound_source_localization_in_clos.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Subwoofer location sensitivity for music soundstage reproduction, 11 September 2025",
+   "url": "https://www.theabsolutesound.com/articles/subwoofer-location-sensitivity-for-music-soundstage-reproduction/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Bass in its place",
+   "url": "https://www.soundonsound.com/techniques/bass-place",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "mono-compatibility",
+  "kick-and-bass",
+  "kick-and-bass-phase",
+  "sub-level",
+  "synth-bass",
+  "middle-and-sides",
+  "stereo-width",
+  "mixes-for-club-and-stream"
+ ],
+ "terms": [
+  "mono bass",
+  "bass mono",
+  "mono maker",
+  "elliptical filter",
+  "elliptic EQ",
+  "side high-pass",
+  "sub in the middle",
+  "wide bass",
+  "club mono",
+  "vinyl lows",
+  "stereo bass",
+  "low-end width"
+ ]
+}

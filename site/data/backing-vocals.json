@@ -1,0 +1,454 @@
+{
+ "slug": "backing-vocals",
+ "title": "Backing voices",
+ "section": "voice",
+ "summary": "Harmonies, stacks, answers and choirs around a lead: how many takes, how clean, how thin, how wide and how far under the lead, so that they carry it and never compete.",
+ "choose": "When other notes or other people sing with or against the lead. If the same singer sings the same notes to thicken the lead, that is a double, see vocal-doubles. If the chorus already bursts with guitars and synths, two well placed harmony voices do more than a stack of twelve. If the harmony is out of tune with the chords, no mix hides it: mute it.",
+ "why": "A stack of voices holds the same ranges as the lead several times over. Chest tones add to mud, consonants that land a few ms apart add to hiss, and brightness pulls it forward. Take these three away and what is left is chord and width, which is all a support needs to give. Small differences of pitch and timing between the takes are what makes it wide: without them it turns into one processed voice.",
+ "steps": [
+  "Sort the voices into groups by job: harmony with the lead, long held chords (ooh, aah), answers in the gaps, gang shouts. Give each group a bus (one channel through which all of them run).",
+  "Clean and line up. Mute everything between phrases. Cut the final s, t and k on all but one voice, take breaths out of most. Line starts up with the lead to within 10 to 30 ms, no closer: singing is never exact.",
+  "Tune with a light hand. Speed of an automatic corrector in the slow half of its range, a different speed for each take, and takes of the same singer set 3 to 5 cents apart. Held chords must be purer than fast words.",
+  "Low cut each group at 150 to 200 Hz, higher than on the lead, 12 dB an octave. Then play it with the lead: raise the corner until the lead gets clearer, stop when the chord turns thin.",
+  "Tone: a shelf of -2 to -4 dB from 10 kHz, a wide dip of 2 dB at 3 kHz. De-ess hard, 8 to 12 dB, or low-pass at 8 to 10 kHz. In solo this sounds dull. That is right.",
+  "Compress the bus so that no single voice sticks out: 2:1 to 3:1, attack 5 to 15 ms, release 100 to 250 ms, 2 to 5 dB. Single takes before that at up to 8:1 if they are wild.",
+  "Pan in pairs. Two takes of the same part opposite each other, 50 to 100 % out, high parts further out than low ones. A single harmony voice: 20 to 40 % to one side, answered by something on the other.",
+  "Room: more than the lead and with less pre-delay (0 to 20 ms), wide, dry over wet about 8 to 12 dB. They step back and the lead stays.",
+  "Level: bring the whole bus up from silence under the lead until the chord is felt, and stop. Together they mostly end 6 to 10 LU under the lead. Then mute the lead for a moment: the backing should sound like an accompaniment.",
+  "If they should be large in the gaps and small under words, let the lead duck them by about 3 dB, attack 10 to 20 ms, release 200 to 300 ms."
+ ],
+ "charts": [
+  {
+   "kind": "field",
+   "name": "A chorus with four parts",
+   "basis": "estimate",
+   "text": "Seen from above. The lead alone in the middle, pairs at both sides, the higher the part the further out. Four takes for a wide part, two for a plain one, are taught, the places are ours.",
+   "items": [
+    {
+     "name": "Lead",
+     "pan": 0,
+     "width": 5,
+     "depth": 5,
+     "note": "dry, bright"
+    },
+    {
+     "name": "Double",
+     "pan": 0,
+     "width": 35,
+     "depth": 18,
+     "note": "30 % left and right, own page"
+    },
+    {
+     "name": "Low harmony, left",
+     "pan": -50,
+     "width": 8,
+     "depth": 42,
+     "note": "low cut 180 Hz"
+    },
+    {
+     "name": "Low harmony, right",
+     "pan": 50,
+     "width": 8,
+     "depth": 42,
+     "note": "second take"
+    },
+    {
+     "name": "High harmony, left",
+     "pan": -85,
+     "width": 8,
+     "depth": 60,
+     "note": "two takes, more room"
+    },
+    {
+     "name": "High harmony, right",
+     "pan": 85,
+     "width": 8,
+     "depth": 60,
+     "note": "two takes, more room"
+    },
+    {
+     "name": "Low octave",
+     "pan": 0,
+     "width": 8,
+     "depth": 30,
+     "note": "dry, 12 to 15 dB under the lead"
+    },
+    {
+     "name": "Held chord",
+     "pan": 0,
+     "width": 95,
+     "depth": 86,
+     "note": "low cut 250 Hz, long room"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Thinner and duller than the lead",
+   "basis": "estimate",
+   "text": "The lead for comparison. The low cut at 150 to 200 Hz and less above 10 kHz are taught, the depths are ours.",
+   "curves": [
+    {
+     "name": "Harmony voices",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 180,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 350,
+       "db": -2,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -2,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 10000,
+       "db": -3
+      }
+     ]
+    },
+    {
+     "name": "Held chords behind",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 2500,
+       "db": -3,
+       "q": 0.7
+      },
+      {
+       "shape": "low-pass",
+       "hz": 9000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Lead",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 90,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": 1.5,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 11000,
+       "db": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "How far under the lead",
+   "basis": "estimate",
+   "text": "Each group measured alone in the chorus, on its loudness meter, against the lead.",
+   "unit": "LU against the lead voice, short-term loudness of each group alone",
+   "rows": [
+    {
+     "name": "Second voice of a duet, equal rank",
+     "db": -1,
+     "note": "takes turns or sings in thirds"
+    },
+    {
+     "name": "Gang shout, answer in a gap",
+     "db": -3,
+     "note": "the lead is silent then"
+    },
+    {
+     "name": "Close harmony, two parts",
+     "db": -7,
+     "note": "words together with the lead"
+    },
+    {
+     "name": "Wide stack, 8 takes or more",
+     "db": -8,
+     "note": "one wall, ducked by the lead"
+    },
+    {
+     "name": "Held chords",
+     "db": -12,
+     "note": "a pad made of voices"
+    },
+    {
+     "name": "Low octave",
+     "db": -13,
+     "note": "felt as weight"
+    },
+    {
+     "name": "High octave or falsetto",
+     "db": -14,
+     "note": "air, more reverb"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "One voice in a stack",
+   "basis": "worked",
+   "text": "Takes that differ add like unrelated sounds: 3 dB for each doubling of their number. If the whole stack is to lie 8 dB under the lead, each take lies as far under it as the last column says. That is why single faders look absurdly low.",
+   "head": [
+    "Takes",
+    "Louder than one",
+    "Each take under the lead"
+   ],
+   "rows": [
+    [
+     "1",
+     "0 dB",
+     "8 dB"
+    ],
+    [
+     "2",
+     "3.0 dB",
+     "11 dB"
+    ],
+    [
+     "4",
+     "6.0 dB",
+     "14 dB"
+    ],
+    [
+     "8",
+     "9.0 dB",
+     "17 dB"
+    ],
+    [
+     "16",
+     "12.0 dB",
+     "20 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "All backing voices together, under the lead",
+   "sweet": "6 to 10 LU",
+   "range": "3 to 16 LU",
+   "below": "the lead loses its place",
+   "above": "nobody misses them when muted",
+   "moves": "choirs and gang parts nearer, answers in gaps up to equal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Takes per part",
+   "sweet": "1 or 2 for a plain harmony, 4 for a wide one",
+   "range": "1 to 8",
+   "below": "narrow, a single voice is heard",
+   "above": "blurred words, more work than gain",
+   "moves": "two hard left and two hard right for the wide one",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "150 to 200 Hz",
+   "range": "100 to 350 Hz",
+   "below": "chests add up to mud",
+   "above": "like a radio in the next room",
+   "moves": "held chords higher",
+   "basis": "once"
+  },
+  {
+   "name": "Shelf above 10 kHz",
+   "sweet": "-2 to -4 dB",
+   "range": "-8 to 0 dB",
+   "below": "breath and esses pull it forward",
+   "above": "a blanket over it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "De-essing",
+   "sweet": "8 to 12 dB, or a low-pass at 8 to 10 kHz",
+   "range": "4 to 20 dB",
+   "below": "hiss of many esses",
+   "above": "a lisp in solo only, the lead brings the consonants",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Start against the lead",
+   "sweet": "within 10 to 30 ms",
+   "range": "0 to 50 ms",
+   "below": "one processed voice, no width",
+   "above": "words smear, late singers",
+   "moves": "tighter for short words, wider for long vowels",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression of the group",
+   "sweet": "2 to 5 dB at 2:1 to 3:1",
+   "range": "0 to 10 dB",
+   "below": "single voices stick out",
+   "above": "lifeless pad",
+   "moves": "single takes in dense pop up to 8:1",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ducking by the lead",
+   "sweet": "about 3 dB",
+   "range": "1 to 6 dB",
+   "below": "the stack leans on the words",
+   "above": "the chord hops",
+   "moves": "release 200 to 300 ms",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb send against your usual level",
+   "sweet": "near ambience -3 dB, far one -6 dB",
+   "range": "-12 to 0 dB",
+   "below": "stands beside the lead",
+   "above": "a cloud",
+   "moves": "the lead goes only into the far one",
+   "basis": "once"
+  },
+  {
+   "name": "Pan of pairs",
+   "sweet": "50 to 100 % left and right",
+   "range": "30 to 100 %",
+   "below": "crowds the lead",
+   "above": "falls apart on headphones when only two takes sing",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the backing muted, the chorus shrinks and the lead sounds alone. With it on, you still follow only the lead.",
+  "You can name the chord, not the single singers.",
+  "The low mids of the mix (200 to 400 Hz) rise by no more than 1 to 2 dB when the stack comes in.",
+  "In mono the stack gets 1 to 3 dB quieter, not hollow.",
+  "No s or t is heard twice at the end of a line."
+ ],
+ "faults": [
+  {
+   "hear": "the lead disappears in the chorus",
+   "cause": "stack too bright or too near the middle",
+   "fix": "shelf down 3 dB, pairs further out, 3 dB of ducking, before you touch the faders"
+  },
+  {
+   "hear": "mud as soon as they enter",
+   "cause": "chest of 4 to 12 takes",
+   "fix": "low cut to 200 to 250 Hz, 2 dB off at 300 to 400 Hz"
+  },
+  {
+   "hear": "spitting and hissing",
+   "cause": "esses a few ms apart",
+   "fix": "cut the last consonants on all takes but one, de-ess harder"
+  },
+  {
+   "hear": "sounds like one voice with an effect",
+   "cause": "all takes tuned alike at the same speed, or copies",
+   "fix": "slower tuning, different speed for each, sing it again"
+  },
+  {
+   "hear": "a hollow, moving tone",
+   "cause": "the same take twice, or copies tuned to the same pitch",
+   "fix": "set tuners 3 to 5 cents apart, or use real takes (phase-and-polarity)"
+  },
+  {
+   "hear": "level jumps on one note",
+   "cause": "two parts cross and meet on the same note",
+   "fix": "rewrite the crossing or lower one of them there"
+  },
+  {
+   "hear": "it drags",
+   "cause": "takes late, or a slow attack of soft singing",
+   "fix": "move the group 10 to 20 ms earlier"
+  },
+  {
+   "hear": "sounds stuck on",
+   "cause": "other room and another tone than the lead",
+   "fix": "common reverb at a low level, softer consonants"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wall of pop voices",
+   "change": "Each of three or four parts sung four times, two hard left and two hard right, cut at 200 Hz, compressed, low-passed. With the lead ducking it. One singer is enough."
+  },
+  {
+   "name": "Two or three people at one microphone",
+   "change": "Real blend, hardly any editing, no width of its own. Record twice and pan. Wins in folk, soul and gospel."
+  },
+  {
+   "name": "Answers",
+   "change": "They sing when the lead rests: may be nearly as loud, brighter and to one side, and carry their own echo."
+  },
+  {
+   "name": "Gang vocals",
+   "change": "Five or more people shout, 2 to 4 m from a microphone. Low cut 200 Hz, 5 to 10 dB of compression, wide, 3 to 6 LU under the lead. For rock, punk, metal and drops."
+  },
+  {
+   "name": "Octaves",
+   "change": "A low octave stays dry, close and in the middle, a high one takes more reverb."
+  },
+  {
+   "name": "Built from the lead",
+   "change": "Pitch-shifted copies for a harmony that was never sung. Keep them within a third or fourth, move the formants less than the pitch, 12 dB under or lower, and cover them with room. A sketch turned part, not a wall."
+  },
+  {
+   "name": "Voices as a pad",
+   "change": "Long vowels in a sampler or loop, slow attack, low-pass 6 kHz, hall. Treat them as on pads-and-atmospheres."
+  }
+ ],
+ "notes": [
+  "Good ensembles are not exact. Between the players of string quartets a spread of 24 to 73 ms was measured on older recordings, and 24 to 28 ms in fast playing. In a listening test extra spread was noticed from about 8 ms (standard deviation) on average, with large differences between people. So tidy, but don't line up to zero.",
+  "Tune the lead first, then the harmonies against it, not against the grid alone.",
+  "Try brightness and width before the fader. A stack that is 3 dB duller sounds further away at the same level.",
+  "Low harmonies get in the way of the lead more than high ones. If one part must go, let it be the one just under the lead.",
+  "In verses single harmonies on the last word of a line do more than a full stack.",
+  "Stacks add up in the headroom and in the reverb: check the returns after they come in.",
+  "Myth: backing voices need the same EQ as the lead so that they fit. The same EQ puts them in the same place.",
+  "For a program: sum the group, measure it against the lead per section, warn above -3 LU. Check that energy at 200 to 400 Hz of the group lies at least 6 dB under that of the lead."
+ ],
+ "refs": [
+  {
+   "name": "Perception of string quartet synchronization, Frontiers in Psychology 5:1115, 2014",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4196478/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "lead-and-backing",
+  "vocal-doubles",
+  "doubles-and-layers",
+  "timing-and-tuning",
+  "ducking",
+  "front-to-back",
+  "de-essing",
+  "panning"
+ ],
+ "terms": [
+  "harmonies",
+  "harmony vocals",
+  "BVs",
+  "background vocals",
+  "vocal stack",
+  "choir",
+  "gang vocals",
+  "oohs and aahs",
+  "call and response"
+ ]
+}

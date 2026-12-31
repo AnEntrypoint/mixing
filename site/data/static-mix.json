@@ -1,0 +1,509 @@
+{
+ "slug": "static-mix",
+ "title": "Static mix",
+ "section": "balance",
+ "summary": "The first balance: every part at one fixed level and one fixed place, with faders and panning only. It is the largest single step of a mix and shows which parts need any work at all.",
+ "choose": "At the start of every mix, after gain-staging and before any EQ or compression, and again whenever you are lost: pull everything down and build it anew in ten minutes. It is not enough for parts that change a lot in level (level-rides), and not for the course of the song (level-automation). If no fader position suits a part anywhere, the cause is masking, dynamics or the arrangement, not the fader.",
+ "why": "A listener hears relations. Raise the voice by 2 dB and drums, guitars and room all step back, without a tool in any of them. A fader changes nothing in tone, timing or phase, so it is the only move with no side effect. And levels hide other faults: what seems muddy is often only one part that is too loud. Every EQ or compressor chosen before the balance treats a problem that the next fader move may remove.",
+ "steps": [
+  "Loop the fullest part, 16 to 32 bars in which everything plays. Set the monitor to your usual level and don't touch it again. Bypass all effects that are not part of a sound. Pull all faders down.",
+  "Choose the anchor, the part the piece can't do without. Dance, hip-hop: kick. Song with a singer: the voice, or drums and bass if they carry it. Folk, jazz: the main instrument. Bring it to a peak of about -12 dBFS on its channel (dBFS counts down from full scale) and leave it there for good.",
+  "Add the partner. For kick and bass: set the bass with the kick muted, peaks 1 to 2 dB lower, then play both. The sum should peak hardly higher than the kick alone. If it jumps by 3 dB or more, look at timing, length and phase first, see kick-and-bass.",
+  "Add the rest by importance: the part that leads, the backbeat, the main chords, then percussion, second parts, pads, effects. Raise each fader from the bottom until the part does its job, and stop. Never come down from too loud: the ear then feels a loss and stops too early.",
+  "If you are unsure, bracket it. Raise the part until it is plainly too loud, lower it until it is plainly missed, and halve the way between a few times. Close your eyes and don't look at the number.",
+  "Pan while you balance. Middle: kick, bass, snare, lead. Others in pairs of like weight and like brightness, left against right, at 30 to 70 %, a few at the very edge. A part moved to the side is heard at a lower level, so check its fader again.",
+  "Set distance with the fader before you reach for reverb. To put a part twice as far away take the dry sound down by about 6 dB and leave its reverb where it is.",
+  "Go round once more. Mute one part at a time for 4 bars. If you miss nothing, it is too quiet or not needed. If the song breathes, it was too loud. Moves are 1 to 2 dB now.",
+  "Turn the monitor down until you barely hear anything. Voice or lead, backbeat and the line of the bass should go under last. Fix what vanishes and what sticks out. Then listen in mono, once.",
+  "Write down what no fader could solve: a word that sinks, a ringing note, a bass that covers the kick. That list is your work for EQ and dynamics. Stop after 20 to 40 minutes, save it as its own version, and take a break."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "A first balance for a dance track",
+   "basis": "estimate",
+   "text": "Each part measured alone over the full section with a loudness meter, against the kick. Bass and kick read lower on such a meter than their peaks suggest, since it counts lows less. A first balance for a song with a singer stands on what-a-mix-does.",
+   "unit": "LU against the kick, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "middle, the loudest peak"
+    },
+    {
+     "name": "Bass",
+     "db": -2,
+     "note": "middle"
+    },
+    {
+     "name": "Lead",
+     "db": -4,
+     "note": "middle, a little width"
+    },
+    {
+     "name": "Snare or clap",
+     "db": -5,
+     "note": "middle"
+    },
+    {
+     "name": "Main hat",
+     "db": -9,
+     "note": "10 to 20 % aside"
+    },
+    {
+     "name": "Second lead or arp",
+     "db": -9,
+     "note": "one side"
+    },
+    {
+     "name": "Percussion, loops",
+     "db": -11,
+     "note": "pairs left and right"
+    },
+    {
+     "name": "Pad",
+     "db": -14,
+     "note": "wide"
+    },
+    {
+     "name": "Reverbs and echoes together",
+     "db": -15,
+     "note": "heard in gaps"
+    },
+    {
+     "name": "Effects, atmosphere",
+     "db": -17,
+     "note": "missed when muted"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Bracketing a fader",
+   "basis": "estimate",
+   "text": "How to find a level when you are unsure. Each step halves the doubt. After six moves you are within about 1 dB, which is all a first balance needs.",
+   "x": "move",
+   "y": "fader, dB",
+   "lines": [
+    {
+     "name": "Fader of the part",
+     "points": [
+      [
+       1,
+       -20
+      ],
+      [
+       2,
+       -6
+      ],
+      [
+       3,
+       -15
+      ],
+      [
+       4,
+       -9
+      ],
+      [
+       5,
+       -12.5
+      ],
+      [
+       6,
+       -11
+      ]
+     ],
+     "text": "missed, too loud, thin, a bit loud, nearly, right"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Who is the anchor",
+   "basis": "estimate",
+   "text": "Where to start in different music, and what must be right before the third part comes in.",
+   "head": [
+    "Music",
+    "Anchor",
+    "Second",
+    "Watch"
+   ],
+   "rows": [
+    [
+     "House, techno, trance",
+     "kick",
+     "bass",
+     "sum of the two peaks near the kick alone"
+    ],
+    [
+     "Hip-hop, trap",
+     "kick and long bass",
+     "voice",
+     "voice above the beat, beat not smaller"
+    ],
+    [
+     "Pop",
+     "voice",
+     "drums, then bass",
+     "snare and voice share the front"
+    ],
+    [
+     "Rock",
+     "drums",
+     "bass, then guitars",
+     "guitars take over within an hour if you let them"
+    ],
+    [
+     "Metal",
+     "kick and snare",
+     "rhythm guitars",
+     "bass fills between kick and guitars"
+    ],
+    [
+     "Folk, singer with guitar",
+     "voice",
+     "guitar",
+     "one performer, not two tracks"
+    ],
+    [
+     "Jazz",
+     "pair of overheads or room microphones",
+     "bass",
+     "balance of the players in the room, close microphones only help"
+    ],
+    [
+     "Orchestral",
+     "main microphones",
+     "spot microphones 6 to 12 dB lower",
+     "the picture must not jump to a spot"
+    ],
+    [
+     "Ambient",
+     "the widest pad",
+     "the moving part",
+     "no single thing sticks out"
+    ],
+    [
+     "Film, speech",
+     "speech",
+     "music 12 to 20 LU under it",
+     "every word at low volume"
+    ]
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places in a first balance",
+   "basis": "estimate",
+   "text": "Seen from above, the listener in front. Only pan and level are used here, depth comes from the fader alone.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 10,
+     "note": "0 dB"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 18,
+     "note": "-2 dB"
+    },
+    {
+     "name": "Lead",
+     "pan": 0,
+     "width": 10,
+     "depth": 15,
+     "note": "-4 dB"
+    },
+    {
+     "name": "Snare",
+     "pan": 0,
+     "width": 10,
+     "depth": 25,
+     "note": "-5 dB"
+    },
+    {
+     "name": "Hat",
+     "pan": 18,
+     "width": 0,
+     "depth": 40,
+     "note": "-9 dB"
+    },
+    {
+     "name": "Shaker",
+     "pan": -30,
+     "width": 5,
+     "depth": 48,
+     "note": "against the hat"
+    },
+    {
+     "name": "Arp",
+     "pan": -55,
+     "width": 15,
+     "depth": 42,
+     "note": "against the chords"
+    },
+    {
+     "name": "Chords",
+     "pan": 55,
+     "width": 20,
+     "depth": 42,
+     "note": "like weight as the arp"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 90,
+     "depth": 75,
+     "note": "-14 dB, wide"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Peak of the anchor at the start",
+   "sweet": "about -12 dBFS",
+   "range": "-20 to -6 dBFS",
+   "below": "small meters",
+   "above": "all others run out of room",
+   "moves": "any figure works in floating point, the distances count",
+   "basis": "several"
+  },
+  {
+   "name": "Bass peak under kick peak",
+   "sweet": "1 to 2 dB",
+   "range": "-1 to 4 dB, up to 10 with a kick of mostly click",
+   "below": "bass leads, kick pushes less",
+   "above": "thin, all thump",
+   "moves": "fuller bass in house and dub",
+   "basis": "several"
+  },
+  {
+   "name": "Kick and bass together, over the kick alone",
+   "sweet": "0 to 1 dB",
+   "range": "up to 2 dB",
+   "below": "no fault",
+   "above": "they add up: phase, length or ducking not solved",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Percussion group, peak",
+   "sweet": "under -12 dBFS with the kick at -12",
+   "range": "-18 to -11 dBFS",
+   "below": "groove loses its drive",
+   "above": "nervous, kick seems small",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Kick, bass and percussion together, peak",
+   "sweet": "about -10 dBFS",
+   "range": "-14 to -8 dBFS",
+   "below": "later parts drown it",
+   "above": "no room for leads",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-4 to -1 LU",
+   "range": "-7 to -1 LU",
+   "below": "words are lost",
+   "above": "a voice with something behind it",
+   "moves": "rock and club lower, folk and speech higher",
+   "basis": "published"
+  },
+  {
+   "name": "One step back in depth",
+   "sweet": "-6 dB dry, reverb unchanged",
+   "range": "-4 to -6 dB for twice the distance",
+   "below": "still in the same row",
+   "above": "two or three steps back at once",
+   "moves": "4 dB holds in a reverberant hall, 6 dB in the open",
+   "basis": "published"
+  },
+  {
+   "name": "Size of moves",
+   "sweet": "3 to 6 dB in the first round, 1 to 2 in the second",
+   "range": "0.5 to 12 dB",
+   "below": "you polish before it stands",
+   "above": "you overshoot",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time",
+   "sweet": "20 to 40 min",
+   "range": "10 to 60 min",
+   "below": "parts left out",
+   "above": "you repeat yourself",
+   "moves": "number of tracks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Output peak when done",
+   "sweet": "-10 to -6 dBFS",
+   "range": "-18 to -3 dBFS",
+   "below": "no fault",
+   "above": "no room for what comes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pan of supporting parts",
+   "sweet": "30 to 70 %",
+   "range": "0 to 100 %",
+   "below": "crowded middle",
+   "above": "holes, a part missing on one speaker",
+   "moves": "at the edge for doubled guitars and pairs",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With faders and pan alone it already is the song. Someone would listen to it.",
+  "Mute any part: you miss it. Unmute it: it does not jump at you.",
+  "At a whisper you hear the lead, the backbeat and the bass line.",
+  "A finished record at the same loudness has other tone and polish, but voice, drums and bass stand in like order.",
+  "In mono no part disappears and none moves by more than about 1 to 2 dB.",
+  "Next day the first correction is under 2 dB."
+ ],
+ "faults": [
+  {
+   "hear": "everything is loud and nothing leads",
+   "cause": "each part was set in turn to be clear",
+   "fix": "name the three most important, take all others down by 3 dB, see lead-and-backing"
+  },
+  {
+   "hear": "faders creep up, the output clips",
+   "cause": "parts were raised against each other",
+   "fix": "leave the anchor, lower the others. Or link all and take them down by 6 dB"
+  },
+  {
+   "hear": "the kick reads right and sounds weak",
+   "cause": "its click stands 6 to 10 dB above its body, so the peak meter reads the click",
+   "fix": "tame the click, then set the level, see electronic-kick"
+  },
+  {
+   "hear": "a part is always too loud or too soft",
+   "cause": "its level changes more than the mix allows",
+   "fix": "set it for the middle, note it for rides or compression"
+  },
+  {
+   "hear": "good in the loop, wrong in the verse",
+   "cause": "balanced where little plays",
+   "fix": "balance in the fullest part, then work backwards, see levels-across-sections"
+  },
+  {
+   "hear": "muddy as soon as all is in",
+   "cause": "many small low mids add up, often from layered one-shot samples",
+   "fix": "low cut on those layers near 250 Hz, then set levels again"
+  },
+  {
+   "hear": "too much sub on the analyser",
+   "cause": "kick and bass group too loud",
+   "fix": "lower the group before you touch an EQ. If only part of the range is too much, EQ"
+  },
+  {
+   "hear": "bass vanishes when you turn down",
+   "cause": "normal: the ear loses lows at low level",
+   "fix": "judge the bass at your working level, see hearing-and-loudness"
+  },
+  {
+   "hear": "one side seems louder though meters are equal",
+   "cause": "a bright part on one side, dull ones on the other",
+   "fix": "pair by brightness, not only by level"
+  }
+ ],
+ "variants": [
+  {
+   "name": "All faders up",
+   "change": "Start with everything at 0 dB and repair what disturbs most. Fast, wins with sessions that were nearly balanced while recording or writing."
+  },
+  {
+   "name": "Most important first",
+   "change": "Voice or lead first, then fit all others under it. Wins for songs with a singer: the drums can't grow over it."
+  },
+  {
+   "name": "Ground up",
+   "change": "Kick, bass, drums, music, lead. Wins in dance music. Bring the lead in for a moment early, or no room will be left."
+  },
+  {
+   "name": "With pink noise",
+   "change": "Each part is raised until it is just heard above steady noise. A neutral start in five minutes, see balance-with-pink-noise."
+  },
+  {
+   "name": "Groups only",
+   "change": "Balance inside each family first, then show only the group faders and set the families against each other in the last hour. Change the group, not all its tracks. Then lift the single part that got lost."
+  },
+  {
+   "name": "From the rough mix",
+   "change": "Copy the levels of the rough mix as a start. Wins when everyone loves the rough. Match the loudness and beat it."
+  },
+  {
+   "name": "From memory, as practice",
+   "change": "Listen to a finished mix of which you own the tracks, pull the faders down, rebuild it from memory, compare. Judge the relations and the overall loudness as two separate things. Habit fills the gaps: soft drums are the hardest to set right. See ear-training."
+  }
+ ],
+ "notes": [
+  "A study of eight trained engineers mixing eight songs found the lead voice at -2.7 LU against the whole mix on average, with a spread of 1.6, clearly louder than any other track. It also found less low energy on every instrument after mixing, most of all on the snare, and wider panning the higher the sound, up to about 400 Hz.",
+  "Start numbers fail when a sound's peak and its body are far apart. That is why kick peaks 10 dB over the bass are taught as well as 1 to 2 dB: the first belongs to a kick with a hard click. Look at the wave before you trust either.",
+  "A ghost layer, for example a second stab that only fills a gap, is right when the groove works without it and is poorer without it.",
+  "Several quieter kick layers add up to one loud kick. One published techno beat uses -7, -9 and -12 dB, the clap at -5 and the open hat at -14.",
+  "A manual for dance music sets the leading low part to -10 dBFS and builds the rest around it, which leaves the sum several dB free. The figure is a convenience. What counts is that it is set first and stays the loudest peak.",
+  "After EQ and after any resampling check kick and bass once more: the cuts took level away, or the new file has another level.",
+  "If a bass exists in several versions, select all and move them together, or their balance is lost.",
+  "Before you add a new part to a full section, ask which running part can go or step back by 3 dB.",
+  "When a drum doesn't speak, first lower the loudest lead by 2 dB. It is most often only that.",
+  "Chasing 0.1 to 0.3 dB in single ranges makes sense only when everything else is right. Nobody hears it.",
+  "For a program: measure each part alone in LUFS over the fullest section, set the offsets of the chart, render, then correct by the mute test. Peaks alone don't predict balance."
+ ],
+ "refs": [
+  {
+   "name": "An analysis and evaluation of audio features for multitrack music mixtures, De Man, Leonard, King, Reiss, ISMIR 2014",
+   "url": "https://archives.ismir.net/ismir2014/paper/000293.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Auditory distance perception in humans, Kolarik and others, Attention, Perception and Psychophysics 78, 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744263",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "How to mix electronic music, Waves",
+   "url": "https://www.waves.com/how-to-mix-electronic-music",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Beat dissected: hard techno, Attack Magazine",
+   "url": "https://www.attackmagazine.com/technique/beat-dissected/dana-montana-inspired-techno/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "gain-staging",
+  "order-of-mixing",
+  "what-a-mix-does",
+  "lead-and-backing",
+  "balance-with-pink-noise",
+  "level-rides",
+  "panning",
+  "kick-and-bass"
+ ],
+ "terms": [
+  "balance",
+  "fader mix",
+  "rough mix",
+  "volume balance",
+  "levels",
+  "starting levels",
+  "leveling",
+  "anchor",
+  "faders only",
+  "mixing levels"
+ ]
+}

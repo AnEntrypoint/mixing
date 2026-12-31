@@ -1,0 +1,636 @@
+{
+ "slug": "synthwave",
+ "title": "Synthwave",
+ "section": "styles",
+ "summary": "A complete mix plan at 100 beats a minute: steady dry kick, a snare with a huge short room, a pulsing bass that carries the drive, wide chords at the sides and a singing lead in the middle.",
+ "choose": "For music with the colours of machines from the 1980s at 80 to 118 beats a minute, instrumental or sung, and for its fast relatives up to 140. If the kick must rule a club floor, take house-and-garage or techno and borrow only the snare. If there are no drums, take ambient. For a song in which the voice matters more than the colours, start from pop and take snare, chords and space from here.",
+ "why": "Four things make the era: hits that are large and stop at once, chords that shimmer because left and right are detuned against each other, a middle left to kick, snare, bass and tune, and a tone with less sub and more upper middle than today. Large and short is the trick behind it. The tail of the snare is as loud as a room can be and gone before the next eighth, so the beat stays open although it sounds like a hall. The bass repeats one note in even eighths, so it needs no space of its own beyond a small dip under each kick.",
+ "steps": [
+  "Note the times. At 100: beat 600 ms, dotted eighth 450, eighth 300, dotted sixteenth 225, sixteenth 150. No swing. Groups: drums, bass, chords and arps, leads (or voice), effects, and three returns: gated room, hall, echo.",
+  "Kick and bass: kick with its weight at 60 to 80 Hz, 120 to 200 ms long, peak -12 dBFS. Bass peak 1 to 2 dB lower, start phase of the oscillators fixed, or each note begins with another level and another attack. If kick and bass sit on the same beat, a compressor on the bass keyed by the kick at 4:1 takes 3 to 4 dB and is back after an eighth.",
+  "Bass in two lanes: sub alone below about 110 Hz, mono. Above it the layer with the tone, low cut at 112 Hz, some drive, a little chorus only from 250 Hz up. Shorten each note until you hear a small gap before the next. With only one kick on beats 1 and 3 the bass carries the drive: then it may be as loud as the kick.",
+  "Snare: dry hit in the middle, low cut 120 to 150 Hz, body near 200 Hz. Send it to a dense room of 2 s, 100 % wet, and put a gate behind that room, keyed by the dry snare (it opens when the snare sounds, not when the room does): attack at once, hold about 250 ms, fitted to 225 or 300 at this tempo, release 10 to 30 ms. Raise it until it is 3 to 6 dB under the dry snare. Add the clap to the same send, the toms too, a trace of the kick at -15 dB.",
+  "Hats: small and dull. Low cut 300 Hz, 2 dB out at 3.5 kHz, 10 to 15 dB under the kick at the peaks. They keep time, nothing more.",
+  "Chords: up to four sounds share one chord, one low and dark, one high and airy, two in the middle range. Chorus on the middle ones: base delay 10 to 30 ms, 0.5 to 0.8 Hz, left and right in opposite directions, its wet part cut below 150 to 300 Hz. Low cut 200 Hz on the group, 300 to 400 Hz in the middle, a wide dip of 2 dB at 1 to 3 kHz for the lead. Fader up until the picture gets wide, then stop: wide sounds seem louder than they are.",
+  "Lead or voice in the middle, near mono and in front. Echo at a dotted eighth (450 ms), two or three repeats, low cut 300 Hz, high cut 5 kHz. Hall of 2 to 3 s with a gap of 25 to 40 ms in front, 15 dB under the dry lead. Shorten the gap and the tail if words or fast notes blur.",
+  "Arp on one side at 40 to 60 %, its echo on the other. If it fills every sixteenth, thin it: low cut 400 Hz, 2 to 3 dB lower when the lead plays.",
+  "One layer of age over all, small: tape on groups with peaks 1 dB lower, a gentle high cut from 14 to 16 kHz, hiss 60 dB under the music. On the bus 2:1, attack 30 ms, 1 to 2 dB.",
+  "Check: mute the gated return, and the drums should shrink to a small box. Mute the chords, and the picture should fold to the middle. Then mono: chords lose 2 to 4 dB, the tune stays. Then measure the lows against a modern dance track: 2 to 4 dB less below 60 Hz is right here."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the fullest section",
+   "basis": "estimate",
+   "text": "Each part alone on a loudness meter, against the kick. In a song the voice takes the place of the lead and stands about 3 LU over the kick: that is near -4 LU against the whole mix. Go up from there if words get lost.",
+   "unit": "LU against the kick, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "-12 dBFS peak on the channel"
+    },
+    {
+     "name": "Snare with its gated tail",
+     "db": -1,
+     "note": "the biggest single sound"
+    },
+    {
+     "name": "Tom fill",
+     "db": -2,
+     "note": "only at phrase ends"
+    },
+    {
+     "name": "Pulsing bass",
+     "db": -2,
+     "note": "peaks 1 to 2 dB under the kick"
+    },
+    {
+     "name": "Lead synth",
+     "db": -2,
+     "note": "one at a time"
+    },
+    {
+     "name": "Big chords, four sounds together",
+     "db": -5,
+     "note": "8 to 10 LU under the kick in verses"
+    },
+    {
+     "name": "Clap",
+     "db": -6,
+     "note": "on top of the snare"
+    },
+    {
+     "name": "Counter line",
+     "db": -7,
+     "note": "rests while the lead speaks"
+    },
+    {
+     "name": "Running arp",
+     "db": -8,
+     "note": "to one side, echo on the other"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -9,
+     "note": "without the gated tail"
+    },
+    {
+     "name": "Hats",
+     "db": -11,
+     "note": "dull, steady"
+    },
+    {
+     "name": "Crash",
+     "db": -13,
+     "note": "starts of sections"
+    },
+    {
+     "name": "Riser, noise, tape hiss",
+     "db": -17,
+     "note": "hiss far lower still"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above. Kick, snare, bass and lead in the middle, chords and arps carry the width: that split is taught. The room of the drums is wide and stays off the middle.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 8,
+     "note": "dry, or a trace of the gated room"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 5,
+     "depth": 14,
+     "note": "mono below 120 Hz"
+    },
+    {
+     "name": "Lead or voice",
+     "pan": 0,
+     "width": 12,
+     "depth": 10,
+     "note": "echo makes it large"
+    },
+    {
+     "name": "Snare, dry",
+     "pan": 0,
+     "width": 8,
+     "depth": 20,
+     "note": "body and crack"
+    },
+    {
+     "name": "Gated room",
+     "pan": 0,
+     "width": 90,
+     "depth": 34,
+     "note": "loud, wide, 250 ms"
+    },
+    {
+     "name": "Hat",
+     "pan": 12,
+     "width": 5,
+     "depth": 38,
+     "note": "dull"
+    },
+    {
+     "name": "Toms, high to low",
+     "pan": 30,
+     "width": 20,
+     "depth": 32,
+     "note": "run from -40 to 40"
+    },
+    {
+     "name": "Arp",
+     "pan": -50,
+     "width": 15,
+     "depth": 48,
+     "note": "echo of it at 50"
+    },
+    {
+     "name": "Counter line",
+     "pan": 45,
+     "width": 20,
+     "depth": 44,
+     "note": "against the arp"
+    },
+    {
+     "name": "Chords, middle pair",
+     "pan": 0,
+     "width": 85,
+     "depth": 60,
+     "note": "chorus, little in the centre"
+    },
+    {
+     "name": "Airy chord layer",
+     "pan": 0,
+     "width": 100,
+     "depth": 76,
+     "note": "one octave up"
+    },
+    {
+     "name": "Hall",
+     "pan": 0,
+     "width": 100,
+     "depth": 92,
+     "note": "starts 25 ms late"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The large snare",
+   "basis": "estimate",
+   "text": "The first three blocks are the dry channel, the others its own return. Gated room on snare and claps, instant times and about 250 ms of hold are taught, amounts are ours.",
+   "blocks": [
+    {
+     "name": "EQ",
+     "set": "low cut 130 Hz, +2 dB at 200 Hz, +2 dB at 4 kHz",
+     "why": "body and crack of a drum machine"
+    },
+    {
+     "name": "Clipper",
+     "set": "3 to 5 dB off the tips",
+     "why": "the tail can come nearer to the hit"
+    },
+    {
+     "name": "Fader",
+     "set": "peak 0 to 2 dB under the kick",
+     "why": "the main event"
+    },
+    {
+     "name": "Send",
+     "set": "snare, clap, toms at 0 dB, kick at -15 dB",
+     "why": "one room for the kit"
+    },
+    {
+     "name": "Room",
+     "set": "dense, 2 s, pre-delay 0 to 10 ms, 100 % wet",
+     "why": "size"
+    },
+    {
+     "name": "Compressor",
+     "set": "4:1, attack 1 ms, 6 to 10 dB",
+     "why": "holds the piece before the stop"
+    },
+    {
+     "name": "Gate",
+     "set": "key: dry snare; attack 0.1 ms, hold 225 to 300 ms, release 20 ms",
+     "why": "the famous stop"
+    },
+    {
+     "name": "EQ",
+     "set": "low cut 200 Hz, -3 dB at 400 Hz, high cut 9 kHz",
+     "why": "no box"
+    },
+    {
+     "name": "Return",
+     "set": "3 to 6 dB under the dry snare",
+     "why": "behind the hit, still huge"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "One snare hit at 100 beats a minute",
+   "basis": "estimate",
+   "text": "The next beat falls at 600 ms. The gated room holds its level for an eighth and is gone. A hall as loud as that would still cover the bass and the next kick. So the hall is set far lower and only colours. Shapes are computed from the times given on this page.",
+   "low": -60,
+   "high": 2,
+   "lines": [
+    {
+     "name": "Dry snare",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       -4
+      ],
+      [
+       90,
+       -14
+      ],
+      [
+       160,
+       -34
+      ],
+      [
+       230,
+       -60
+      ]
+     ],
+     "text": "over after 230 ms"
+    },
+    {
+     "name": "Gated room",
+     "points": [
+      [
+       0,
+       -60
+      ],
+      [
+       5,
+       -4
+      ],
+      [
+       300,
+       -7
+      ],
+      [
+       320,
+       -60
+      ]
+     ],
+     "text": "hold 300 ms, one eighth"
+    },
+    {
+     "name": "Hall, 2 s",
+     "points": [
+      [
+       24,
+       -60
+      ],
+      [
+       26,
+       -18
+      ],
+      [
+       600,
+       -35
+      ]
+     ],
+     "text": "low, 25 ms late"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "Less sub and more upper middle than a present club track. The study of hits by decade shows the same shift: 1990 had least bass and most upper middle.",
+   "rows": [
+    {
+     "name": "Sub of the bass",
+     "from": 41,
+     "to": 110,
+     "core": [
+      50,
+      90
+     ],
+     "note": "2 to 4 dB less below 60 Hz than in club music"
+    },
+    {
+     "name": "Kick",
+     "from": 55,
+     "to": 120,
+     "core": [
+      60,
+      80
+     ],
+     "note": "click at 2 to 4 kHz, soft"
+    },
+    {
+     "name": "Bass, tone",
+     "from": 112,
+     "to": 1500,
+     "core": [
+      150,
+      600
+     ],
+     "note": "low cut 112 Hz, drive"
+    },
+    {
+     "name": "Snare and gated room",
+     "from": 150,
+     "to": 9000,
+     "core": [
+      180,
+      400
+     ],
+     "note": "and crack at 3 to 5 kHz"
+    },
+    {
+     "name": "Chords",
+     "from": 200,
+     "to": 6000,
+     "core": [
+      400,
+      2000
+     ],
+     "note": "sides more than middle"
+    },
+    {
+     "name": "Lead or voice",
+     "from": 300,
+     "to": 8000,
+     "core": [
+      800,
+      4000
+     ],
+     "note": "chords dip here by 2 dB"
+    },
+    {
+     "name": "Arp",
+     "from": 400,
+     "to": 8000,
+     "core": [
+      1000,
+      5000
+     ],
+     "note": "one side"
+    },
+    {
+     "name": "Hats, air of chords",
+     "from": 5000,
+     "to": 14000,
+     "core": [
+      7000,
+      11000
+     ],
+     "note": "soft top, nothing glassy"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "90 to 115 beats a minute",
+   "range": "80 to 140",
+   "below": "ballad",
+   "above": "dance music in costume: shorten all tails",
+   "basis": "several"
+  },
+  {
+   "name": "Hold of the gated room",
+   "sweet": "about 250 ms, set to 225 or 300 at 100 beats a minute",
+   "range": "100 to 400 ms",
+   "below": "a click of room, no size",
+   "above": "sounds like a hall with a fault",
+   "moves": "a dotted sixteenth or an eighth of your tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Gated room under the dry snare",
+   "sweet": "3 to 6 dB",
+   "range": "0 to 12 dB",
+   "below": "the hit loses its front",
+   "above": "plain drum machine",
+   "moves": "nearer in slow, sparse pieces",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass peak under the kick",
+   "sweet": "1 to 2 dB",
+   "range": "-1 to 4 dB",
+   "below": "the drums become small",
+   "above": "no drive",
+   "moves": "equal when the kick plays only on 1 and 3",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut of the upper bass layer over a sub",
+   "sweet": "about 112 Hz",
+   "range": "90 to 160 Hz",
+   "below": "two layers beat below, notes uneven",
+   "above": "hole between sub and tone",
+   "basis": "once"
+  },
+  {
+   "name": "Duck of the bass by the kick",
+   "sweet": "3 to 4 dB at 4:1, back within an eighth",
+   "range": "0 to 8 dB",
+   "below": "beat turns soft",
+   "above": "modern pump. Wanted in the newer club version",
+   "moves": "the ratio is taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release of long bass notes",
+   "sweet": "up to a quarter note, about 470 ms at 128",
+   "range": "60 to 600 ms",
+   "below": "chopped",
+   "above": "notes run into the next kick",
+   "moves": "even eighths need far less: 40 to 80 ms",
+   "basis": "once"
+  },
+  {
+   "name": "Chorus on chords",
+   "sweet": "10 to 30 ms, 0.5 to 0.8 Hz, sides opposed",
+   "range": "0.2 to 1 Hz, slow; up to 40 ms",
+   "below": "under 10 ms it becomes a flanger",
+   "above": "seasick pitch",
+   "moves": "wet part low-cut at 150 to 300 Hz",
+   "basis": "several"
+  },
+  {
+   "name": "Gap in front of the hall",
+   "sweet": "25 to 40 ms",
+   "range": "0 to 80 ms",
+   "below": "tune sinks into the room",
+   "above": "echo of its own",
+   "moves": "the halls of the era could not start before 24 ms, plates began at 0 to 5",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay",
+   "sweet": "drum room other than gated up to 1 s, synths 2 to 3 s",
+   "range": "0.4 to 5 s",
+   "below": "small and modern",
+   "above": "chord change blurs",
+   "moves": "the 1 s for drums is taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-4 to -2.5 LU",
+   "range": "-6 to -1.5 LU",
+   "below": "words lost in the chords",
+   "above": "the synths become a backing tape",
+   "moves": "cooler, wetter singing sits lower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, full part",
+   "sweet": "-11 to -9 LUFS short-term",
+   "range": "-14 to -7 LUFS",
+   "below": "weak beside newer tracks",
+   "above": "snare loses its jump over the tail, chords turn grey",
+   "moves": "no figure for the style was found. Hits of 1990 stood at -12.5 LUFS with 12.6 dB between peak and loudness",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The snare makes you think of a hall, and the eighth after it is silent.",
+  "Kick, bass and lead alone already sound like the piece. The chords add its width and colour, not its drive.",
+  "Sides measure 6 to 9 LU under the middle over the whole piece, more in the chorus than in the verse.",
+  "On a small speaker you hear each bass eighth, because its tone lies above 150 Hz.",
+  "The peak of the mix stands 11 to 14 dB over its loudness before mastering.",
+  "In mono the chorus effect turns into a mild wobble, and no chord disappears."
+ ],
+ "faults": [
+  {
+   "hear": "the snare is big and everything after it is fog",
+   "cause": "tail too long, or the hall is fed by the snare as well",
+   "fix": "hold to a dotted sixteenth, take the snare out of the hall"
+  },
+  {
+   "hear": "the gated tail stutters or ends at random",
+   "cause": "the gate listens to the room",
+   "fix": "key it from the dry hit (gated-and-reverse-reverb)"
+  },
+  {
+   "hear": "bass notes come out uneven",
+   "cause": "free oscillator phase, or chorus on the lows",
+   "fix": "fix the phase, chorus only above 250 Hz"
+  },
+  {
+   "hear": "wide and hollow, the tune floats",
+   "cause": "all is wide: lead, bass and snare too",
+   "fix": "take these three back to the middle, chords stay outside"
+  },
+  {
+   "hear": "dull in place of warm",
+   "cause": "tape, dark hall and high cut on each channel",
+   "fix": "one layer of age for the whole, top cut only from 14 kHz"
+  },
+  {
+   "hear": "sounds like a modern dance track with old presets",
+   "cause": "too much sub, hard limiter, long kick",
+   "fix": "-2 to -4 dB below 60 Hz, kick under 200 ms, let the peaks live"
+  },
+  {
+   "hear": "lead is loud and still behind the chords",
+   "cause": "the chords are full at 1 to 3 kHz and brighter",
+   "fix": "wide dip of 2 to 3 dB there, shelf of -2 dB from 8 kHz on the chords"
+  },
+  {
+   "hear": "the chorus arrives and nothing opens",
+   "cause": "verse chords are as wide as chorus chords",
+   "fix": "verse at 40 to 60 % width and 4 dB lower"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sung, close to pop",
+   "change": "Voice first, chords 2 dB lower, snare tail 8 dB under the hit. Voice with a double at 30 % left and right, plate 1.5 to 2 s, echo a quarter. See vocal-space."
+  },
+  {
+   "name": "Dreamy, slow, 80 to 90",
+   "change": "Gate released softly (range 12 to 20 dB in place of silence), hall 3 to 4 s, cassette wobble on chords and keys, loudness -14 to -11 LUFS."
+  },
+  {
+   "name": "Dark and driving, 110 to 140",
+   "change": "Bass is the lead: drive on all above 110 Hz, equal to the kick. Kick on each beat, snare hold one eighth (214 ms at 140), hall under 1.5 s, peaks clipped, -9 to -7 LUFS. Chords 4 LU lower than in the chart."
+  },
+  {
+   "name": "Room at the sides only",
+   "change": "Take the drum room fully wet, keep only the side signal, cut its lows. Kick and snare stay dry in the middle and the hall stands around them. No gate needed when it is about 1 s or shorter. It is gone in mono."
+  },
+  {
+   "name": "Non-linear program",
+   "change": "A reverb whose level holds and then stops by itself. Same sound, no threshold to set, equal on each hit."
+  },
+  {
+   "name": "Two basses",
+   "change": "Even eighths low and dry, a second line an octave up on the off-beats with chorus, 6 dB under it, at 20 % aside. Suits long stretches without a lead."
+  },
+  {
+   "name": "Modern hybrid",
+   "change": "Era colours over a club low end: kick at 50 Hz, bass ducked by 6 to 8 dB, master near -8 LUFS. Keep the gated snare, or nothing is left of the style."
+  }
+ ],
+ "notes": [
+  "Tone of the time: in a study of year-end hits 1990 had the least bass and most upper middle of four decades, 2020 the most low and low middle and the least treble. So an old tone is not a dull one.",
+  "The halls of early digital units had a gap in front because the machine could not do otherwise. Low diffusion was meant for voices, strings and horns: clear and a little grainy. High diffusion was for percussion.",
+  "The width of the classic synth chorus comes from left and right moving in opposite directions, by a triangle wave of about 0.5 or 0.8 Hz. One effect of this kind on the chord group is enough.",
+  "Toms belong here. Pan them from one side to the other, send them to the gated room, and lower chords by 1 dB during the fill.",
+  "An open break without drums can take the hall at twice the length. Cut it in the last eighth before the drums return.",
+  "Myth: age means crackle and hiss. The records of the time were as clean as the machines allowed. Size, chorus and tone tell the decade, noise only tells of a worn tape.",
+  "Left for mastering: overall tone within 1 dB, 1 to 3 dB of limiting, the ceiling. The jump of the snare must be in the mix."
+ ],
+ "refs": [
+  {
+   "name": "From Data to Hits, Transilvania University of Brasov, 2025",
+   "url": "https://webbut.unitbv.ro/index.php/Series_VIII/article/download/11335/6760/20717",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Lexicon 224 Digital Reverb Manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/4419497193492-Lexicon-224-Digital-Reverb-Manual",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "gated-and-reverse-reverb",
+  "snare-and-clap",
+  "synth-bass",
+  "modulation-for-width",
+  "pads-and-atmospheres",
+  "synth-leads",
+  "tape-and-console-colour",
+  "pop"
+ ],
+ "terms": [
+  "synthwave",
+  "retrowave",
+  "outrun",
+  "80s",
+  "eighties",
+  "darksynth",
+  "dreamwave",
+  "gated snare",
+  "analog synth mix",
+  "chillwave"
+ ]
+}

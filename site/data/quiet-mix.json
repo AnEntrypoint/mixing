@@ -1,0 +1,363 @@
+{
+ "slug": "quiet-mix",
+ "title": "Quiet mix",
+ "section": "faults",
+ "summary": "Your mix is quieter than other tracks although the peak meter is full. A mix without a limiter is supposed to be 6 to 12 dB quieter than a finished record. The rest comes from single high tips, too much sub, overlaps and empty regions.",
+ "choose": "Come here when the output has no room left and it still sounds small beside others. First make sure it is a fault at all (steps 1 and 2). If you only want the last decibels for release, that is mastering. If it is loud enough and dead, flat-mix.",
+ "why": "A peak meter reads the highest instant, the ear averages over a third of a second and more and hardly counts the lows. So a click of 2 ms or a 45 Hz tone can fill the meter without adding loudness. Everything that lowers such peaks, or moves energy to where the ear is keen, lets the whole mix go up. What makes parts cover each other makes them add up in peaks as well, so a clear mix is always a louder one.",
+ "steps": [
+  "Compare fairly. Is the other track mastered? Then turn it down by 6 to 12 dB until both read the same short-term loudness and listen again. If yours holds up, nothing is wrong: turn the speakers up, not the mix. Streams of others are loud too because gain and limiting sit behind their mix.",
+  "Read two numbers in the fullest section with the output empty: true peak and short-term loudness (3 seconds). Peak minus loudness of 10 to 14 dB is normal. Over 16: tips, step 3. In the normal range and still weak at equal loudness: balance, step 6.",
+  "Mute one group after another and watch the peak. The group whose mute lowers it by more than 2 dB makes the peaks, mostly kick or snare. Zoom into one hit: if the click stands more than 4 dB over the body, clip it down to the body, then raise the part by what you won. 4 to 5 dB for one kick are not rare.",
+  "Play kick alone, then kick with bass. If the pair peaks 2 dB or more higher, the tail of the kick meets the first note. Shorten, line up or duck. This can give the whole mix 2 to 4 dB.",
+  "High-pass the whole mix at 40 Hz for a test. If the peak falls by 2 dB or more and you miss nothing on good headphones, you carry sub that costs room. Take it out at its source: shorter sub notes, 1 to 3 dB less below 60 Hz, low cuts on parts that need none. Take the test filter off.",
+  "Look for the empty region. Compare the spectrum with a reference at equal loudness. A mix without 300 Hz to 3 kHz is quiet whatever the meter says, since the ear lives there. Raise what plays there, or give the bass overtones.",
+  "Crush test: limiter on the output, 6 to 10 dB too much, monitor down by as much. Which sound chokes the rest? Snare on kick, two leads, a dense pad. Mend it in the channel, take the limiter off.",
+  "Put a clipper on each group for the tips only: 0 to 2 dB on kick and bass, about 5 on main snare and hat, more on side percussion. Then the sum rises by 2 to 4 dB with nothing on the bus (clip-to-zero).",
+  "Make a listening copy with a limiter, about 3 dB at the loudest hits, ceiling -1 dBTP, and compare that one with finished tracks. The mix itself you hand over without."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "The first two rows end the search in most cases.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Finished track 6 to 12 dB down",
+     "yours holds up",
+     "nothing, it was mastering",
+     "turn up the speakers"
+    ],
+    [
+     "Peak minus short-term loudness",
+     "over 16 dB",
+     "single high tips",
+     "clip or shorten those hits"
+    ],
+    [
+     "Mute group by group",
+     "peak falls over 2 dB with one",
+     "that group makes the peaks",
+     "look at its wave, click against body"
+    ],
+    [
+     "Kick with bass against kick alone",
+     "2 dB or more higher",
+     "overlap",
+     "shorten, align, duck"
+    ],
+    [
+     "High-pass 40 Hz on the sum",
+     "peak falls 2 dB, nothing missed",
+     "sub nobody hears",
+     "shorten and lower the sub"
+    ],
+    [
+     "Spectrum against a reference at equal loudness",
+     "300 Hz to 3 kHz low",
+     "region left empty",
+     "raise parts there, overtones for the bass"
+    ],
+    [
+     "Limiter, 6 to 10 dB too much",
+     "one sound chokes the rest",
+     "it owns the peaks",
+     "clip, duck or lower it"
+    ],
+    [
+     "Each part muted",
+     "peak hardly moves with any",
+     "many parts at once",
+     "stagger them, fewer overlaps"
+    ],
+    [
+     "Upload plays quieter than others",
+     "it lies under the playback level",
+     "some services turn down only",
+     "see loudness-while-mixing"
+    ]
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "One kick, before and after clipping the click",
+   "basis": "once",
+   "text": "The peak falls by 5 dB while the body, which carries the loudness, stays. Then the whole kick goes up by 4.5 dB: louder, with about the peak it had before. The 5 and 4.5 dB are taught, the other rows are an example.",
+   "unit": "dBFS peak",
+   "rows": [
+    {
+     "name": "Before: click",
+     "db": -3,
+     "note": "2 ms long"
+    },
+    {
+     "name": "Before: body",
+     "db": -9,
+     "note": "what you hear as weight"
+    },
+    {
+     "name": "Clipped: click",
+     "db": -8,
+     "note": "5 dB lower"
+    },
+    {
+     "name": "Clipped: body",
+     "db": -9,
+     "note": "unchanged"
+    },
+    {
+     "name": "Raised by 4.5 dB: click",
+     "db": -3.5,
+     "note": "the old peak"
+    },
+    {
+     "name": "Raised by 4.5 dB: body",
+     "db": -4.5,
+     "note": "4.5 dB more kick"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What a tone counts on a loudness meter",
+   "basis": "measured",
+   "text": "Tones of equal peak, reading against 1 kHz on a standard loudness meter. A sub at 40 Hz fills the peak meter like any other tone and counts 6 dB less.",
+   "head": [
+    "Tone",
+    "Reads against 1 kHz"
+   ],
+   "rows": [
+    [
+     "30 Hz",
+     "-9.0 LU"
+    ],
+    [
+     "40 Hz",
+     "-6.3 LU"
+    ],
+    [
+     "50 Hz",
+     "-4.6 LU"
+    ],
+    [
+     "60 Hz",
+     "-3.6 LU"
+    ],
+    [
+     "80 Hz",
+     "-2.4 LU"
+    ],
+    [
+     "100 Hz",
+     "-1.8 LU"
+    ],
+    [
+     "200 Hz",
+     "-1.0 LU"
+    ],
+    [
+     "500 Hz",
+     "-0.7 LU"
+    ],
+    [
+     "2 kHz",
+     "+2.4 LU"
+    ],
+    [
+     "3 kHz",
+     "+3.1 LU"
+    ],
+    [
+     "5 kHz and up",
+     "+3.3 LU"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Finished track against your mix, for a fair comparison",
+   "sweet": "6 to 12 dB down",
+   "range": "5 to 16 dB down",
+   "below": "it wins by loudness",
+   "above": "it seems weak and you stop trusting it",
+   "moves": "more against club masters",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudest passage of an unlimited mix, short-term",
+   "sweet": "-18 to -16 LUFS",
+   "range": "-24 to -12 LUFS",
+   "below": "single tips, or open music",
+   "above": "the tips may be gone already",
+   "moves": "with clipped groups 2 to 4 dB higher",
+   "basis": "once"
+  },
+  {
+   "name": "Peak minus short-term loudness",
+   "sweet": "10 to 14 dB",
+   "range": "8 to 18 dB",
+   "below": "flattened",
+   "above": "over 16 dB the fault begins: loose hits",
+   "moves": "acoustic music 14 to 18",
+   "basis": "estimate"
+  },
+  {
+   "name": "Click of a kick over its body",
+   "sweet": "0 to 4 dB",
+   "range": "equal to 6 dB higher",
+   "below": "lost on small speakers",
+   "above": "at 10 dB the headroom goes to a click",
+   "moves": "snare and toms alike",
+   "basis": "once"
+  },
+  {
+   "name": "Kick with bass over the kick alone",
+   "sweet": "0 to 1 dB",
+   "range": "up to 2 dB",
+   "below": "cannot be much lower",
+   "above": "room lost for the whole mix",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Off the tips, by part",
+   "sweet": "kick and bass 0 to 2 dB, main snare and hat about 5",
+   "range": "0 to 8 dB",
+   "below": "no gain",
+   "above": "dull slap, no front",
+   "moves": "recorded drums 2 to 3 dB",
+   "basis": "once"
+  },
+  {
+   "name": "Overdrive for the crush test",
+   "sweet": "6 to 10 dB, level matched",
+   "range": "4 to 15 dB",
+   "below": "nothing shows",
+   "above": "all is broken",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of a listening copy, loud styles",
+   "sweet": "-9 to -7 LUFS",
+   "range": "-14 to -6 LUFS",
+   "below": "seems weak beside records",
+   "above": "kick and snare sink",
+   "moves": "jazz, folk, orchestra -16 to -12",
+   "basis": "several"
+  },
+  {
+   "name": "Playback level of music streaming",
+   "sweet": "-14 LUFS",
+   "range": "-19 to -11 LUFS",
+   "below": "softer files are raised only while peak room lasts",
+   "above": "louder files are turned down",
+   "moves": "the choice of the listener",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "At equal loudness your mix stands beside the finished track without shame.",
+  "No group lowers the peak by more than 2 dB when muted, except the kick.",
+  "The limiter in the crush test moves evenly with the kick.",
+  "Peak minus loudness is 10 to 14 dB with nothing on the output.",
+  "The parts are louder than last week and the output peak is the same."
+ ],
+ "faults": [
+  {
+   "hear": "meter full, mix small",
+   "cause": "clicks or sub",
+   "fix": "steps 3 and 5"
+  },
+  {
+   "hear": "a limiter made it loud and the kick is gone",
+   "cause": "it worked for the tips of others",
+   "fix": "clip those in their channels, see lost-kick"
+  },
+  {
+   "hear": "each part was raised and now everything clips",
+   "cause": "faders crept up",
+   "fix": "all group faders down by 6 to 10 dB, monitor up"
+  },
+  {
+   "hear": "louder on the meter, not to the ear",
+   "cause": "the gain went into the lows",
+   "fix": "less below 60 Hz, more at 300 Hz to 3 kHz"
+  },
+  {
+   "hear": "loud at home, quiet on the service",
+   "cause": "masters are played at one level there",
+   "fix": "stop chasing it, density and balance decide at equal level"
+  },
+  {
+   "hear": "a file at -20 LUFS with peaks at -5 stays quiet online",
+   "cause": "it is raised only until the peaks reach the limit, here to -16",
+   "fix": "tame the tips so that the average can rise"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Fewer overlaps",
+   "change": "Sounds that do not play together do not add up. Let parts alternate, end the kick before the bass. Costs no punch at all."
+  },
+  {
+   "name": "Spread the phase of a bass",
+   "change": "A saw whose overtones do not all peak at one instant reads lower at the same loudness. A gentle phase turn on a bass can win 1 to 3 dB. Judge the tone at equal peak and equal loudness."
+  },
+  {
+   "name": "Parallel body",
+   "change": "A compressed copy 12 to 15 dB under the drums raises the average, not the tips. Then lower the group."
+  },
+  {
+   "name": "Quiet by style",
+   "change": "Acoustic jazz masters lie near -14 dB on an average meter, a tenth or more of acoustic albums under -16 LUFS, classical ones near -20 or lower. If the music is of that kind, leave the peaks alone."
+  }
+ ],
+ "notes": [
+  "Finished club music reads -11 to -6 LUFS over the whole song, ten charting tracks averaged -8.3. A long quiet break lowers that number without making the drop weaker, so compare the loudest parts.",
+  "Think of the spectrum as a tank: each region may rise until just before it distorts, and a region left empty is loudness given away. How high each one goes, a reference tells.",
+  "One large video service turns louder uploads down and leaves quieter ones as they are.",
+  "Podcasts are a case of their own: see spoken-word.",
+  "For a mix that goes to mastering no loudness is too low. Peaks at -6 dBFS and a good balance are worth more than 3 dB."
+ ],
+ "refs": [
+  {
+   "name": "Loudness normalization, Spotify for Artists",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Audio loudness in production, mastering and distribution, AES loudness project",
+   "url": "https://aes.org/resources/audio-topics/loudness-project/audio-loudness-in-production-mastering-and-distribution-insights-from-professionals/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "peaks-and-average-level",
+  "clipping",
+  "clip-to-zero",
+  "loudness-while-mixing",
+  "limiting",
+  "kick-and-bass",
+  "level-matched-comparison",
+  "what-mastering-can-fix"
+ ],
+ "terms": [
+  "quiet",
+  "not loud enough",
+  "low volume",
+  "headroom",
+  "weak",
+  "quieter than other tracks",
+  "loudness",
+  "LUFS"
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "slug": "clean-up-and-editing",
+ "title": "Clean-up and editing",
+ "section": "prepare",
+ "summary": "Cutting, fading, choosing takes and trimming single notes before any processing. Small faults that nobody heard while writing become plain once compression and EQ bring them up.",
+ "choose": "On every track that was recorded, sampled, sliced or printed, before EQ and dynamics. Also whenever a processor would only hide a fault: one loud hi-hat is a job for its own level, not for a compressor. Stop when a fault can no longer be heard in the full mix at a normal level. For steady noise and hum see noise-and-hum, for late or sour notes timing-and-tuning, for a sung voice in detail vocal-clean-up.",
+ "why": "A cut in the middle of a wave makes a jump, and a jump is a click with energy at all frequencies. A fade of a few milliseconds turns the jump into a slope too slow to click and too short to notice. Compression raises everything quiet, so gaps, breaths, clicks and ugly fade-outs come up by as much as the loud parts go down. That is why the edit comes first.",
+ "steps": [
+  "Solo each track once from start to end on headphones, not to judge its sound but to list faults: clicks, bumps, chair noise, count-ins, cut tails. Mark each place. Then work through the marks with the mix playing whenever you can, so that you don't repair what nobody will hear.",
+  "Choose the takes. Listen to 4 to 8 full passes, take the best whole pass of each section as the base and patch only its weak places. Joining many single words breaks the phrasing. Hide joins in silences, stops, breaths and noisy consonants.",
+  "Cut what is not music: before the first note, after the last tail has truly ended, long rests. On toms cut or fade between the hits by hand and let each hit ring out. A tail cut short is more obvious than a little spill.",
+  "Place cuts just before the attack, on a zero crossing (where the wave passes the middle line), and give every edge a fade: under 1 ms in, 2 to 5 ms out. One sample of fade still clicks, about 10 samples (0.2 ms) don't, and nobody hears them. If one copy of a sample clicks, repair all copies. Zoom in until you see single waves. In a rest use longer fades of 20 to 100 ms so that the room noise doesn't switch off.",
+  "Join two pieces with a crossfade, the length by what sounds there: about 2 ms in the gap before a hard consonant, 30 to 100 ms inside a breath, one or two waves in a held note, with the waves lined up first. Choose the curve by the chart below. Listen to the join three times with eyes closed.",
+  "Even out single notes with clip gain (the level of the piece of audio itself, before the effects). Lower a stray hit or loud word by 2 to 6 dB, lower breaths by 3 to 7 dB but keep them. The channel fader stays free for the mix.",
+  "Treat bumps where they are. A high-pass near 100 Hz only on the piece with the popped \"p\" removes the thump and leaves the body of all other words. A filter strong enough for the worst pop would thin the whole performance.",
+  "Look at a spectrum of every track for lows you don't hear. A soft ride cymbal or a shaker can carry a lot below 100 Hz from the microphone or the circuit. Cut it, see high-pass-filters.",
+  "Play the edited group once without the drums: they hide small timing errors of the pieces. Then play the track in the mix with a compressor taking 6 dB. Clicks, holes and breath jumps that appear now would have appeared later. Repair, take the compressor off, print the clean version and keep the raw one."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Which fade for which join",
+   "basis": "worked",
+   "text": "Level of the sum during a crossfade, in percent of its length. An equal-power fade across the same wave swells by 3 dB in the middle, an equal-gain fade across different sounds sinks by 3 dB. Each used in the other's place stays level.",
+   "x": "percent of the fade",
+   "y": "dB",
+   "lines": [
+    {
+     "name": "Equal power on the same wave",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       5,
+       0.63
+      ],
+      [
+       10,
+       1.17
+      ],
+      [
+       15,
+       1.63
+      ],
+      [
+       20,
+       2.01
+      ],
+      [
+       25,
+       2.32
+      ],
+      [
+       30,
+       2.57
+      ],
+      [
+       35,
+       2.77
+      ],
+      [
+       40,
+       2.9
+      ],
+      [
+       45,
+       2.98
+      ],
+      [
+       50,
+       3.01
+      ],
+      [
+       55,
+       2.98
+      ],
+      [
+       60,
+       2.9
+      ],
+      [
+       65,
+       2.77
+      ],
+      [
+       70,
+       2.57
+      ],
+      [
+       75,
+       2.32
+      ],
+      [
+       80,
+       2.01
+      ],
+      [
+       85,
+       1.63
+      ],
+      [
+       90,
+       1.17
+      ],
+      [
+       95,
+       0.63
+      ],
+      [
+       100,
+       0.0
+      ]
+     ],
+     "text": "swells by 3 dB: wrong"
+    },
+    {
+     "name": "Equal gain on unrelated sounds",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       5,
+       -0.43
+      ],
+      [
+       10,
+       -0.86
+      ],
+      [
+       15,
+       -1.28
+      ],
+      [
+       20,
+       -1.67
+      ],
+      [
+       25,
+       -2.04
+      ],
+      [
+       30,
+       -2.37
+      ],
+      [
+       35,
+       -2.64
+      ],
+      [
+       40,
+       -2.84
+      ],
+      [
+       45,
+       -2.97
+      ],
+      [
+       50,
+       -3.01
+      ],
+      [
+       55,
+       -2.97
+      ],
+      [
+       60,
+       -2.84
+      ],
+      [
+       65,
+       -2.64
+      ],
+      [
+       70,
+       -2.37
+      ],
+      [
+       75,
+       -2.04
+      ],
+      [
+       80,
+       -1.67
+      ],
+      [
+       85,
+       -1.28
+      ],
+      [
+       90,
+       -0.86
+      ],
+      [
+       95,
+       -0.43
+      ],
+      [
+       100,
+       0.0
+      ]
+     ],
+     "text": "sinks by 3 dB: wrong"
+    },
+    {
+     "name": "The right pair",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "text": "equal gain on the same wave, equal power on unrelated sounds"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Fade lengths by place",
+   "basis": "estimate",
+   "text": "The joins of a voice are taught values, the rest are ours. Short where something loud hides the join, long where it lies open.",
+   "head": [
+    "Where",
+    "Length",
+    "Curve",
+    "Listen for"
+   ],
+   "rows": [
+    [
+     "Start of a hit",
+     "0.2 to 1 ms",
+     "any",
+     "the attack stays sharp"
+    ],
+    [
+     "End of a slice, no rest after it",
+     "2 to 5 ms",
+     "any",
+     "no tick"
+    ],
+    [
+     "Gap before a hard consonant",
+     "2 ms",
+     "any",
+     "no double click"
+    ],
+    [
+     "Held note, same pitch",
+     "1 to 2 waves: 5 to 10 ms at 200 Hz",
+     "equal gain, waves in line",
+     "no bump, no wobble"
+    ],
+    [
+     "Inside a breath or noise",
+     "30 to 100 ms",
+     "equal power",
+     "no change of tone"
+    ],
+    [
+     "Room noise into silence",
+     "50 to 500 ms",
+     "smooth",
+     "the room doesn't switch off"
+    ],
+    [
+     "Two different chords or pads",
+     "half a beat to 2 bars",
+     "equal power",
+     "no hole in the middle"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "The filter on a popped consonant",
+   "basis": "estimate",
+   "text": "Used on the few hundred milliseconds of the pop only. The gentle one is what the rest of the voice may keep.",
+   "curves": [
+    {
+     "name": "On the pop",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 110,
+       "slope": 24
+      }
+     ]
+    },
+    {
+     "name": "On the whole voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 70,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Fade at the end of a slice",
+   "sweet": "2 to 5 ms",
+   "range": "0.5 to 20 ms",
+   "below": "a tick at the cut",
+   "above": "the note's end is audibly swallowed",
+   "moves": "longer on bass: one wave at 50 Hz lasts 20 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crossfade in a held note",
+   "sweet": "1 to 2 waves, 5 to 10 ms at 200 Hz",
+   "range": "1 to 4 waves",
+   "below": "click",
+   "above": "both takes sound at once, a short chorus",
+   "moves": "longer for lower notes",
+   "basis": "once"
+  },
+  {
+   "name": "Crossfade inside a breath",
+   "sweet": "30 to 100 ms",
+   "range": "15 to 200 ms",
+   "below": "the noise changes tone in a step",
+   "above": "two breaths at once",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Breath level",
+   "sweet": "-7 to -3 dB from where it was",
+   "range": "-12 to 0 dB",
+   "below": "the voice sounds unreal, phrases lose their run-up",
+   "above": "breaths jump out after compression",
+   "moves": "more reduction when the voice is heavily compressed",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass on a pop, that piece only",
+   "sweet": "about 100 Hz",
+   "range": "70 to 180 Hz",
+   "below": "the thump stays",
+   "above": "the word turns thin against its neighbours",
+   "moves": "higher for high voices",
+   "basis": "once"
+  },
+  {
+   "name": "Full takes to choose from",
+   "sweet": "4 to 8",
+   "range": "2 to 12",
+   "below": "weak places have no spare",
+   "above": "you no longer hear differences, the singer tires",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Clip gain on a single note or word",
+   "sweet": "-6 to +3 dB",
+   "range": "-12 to +6 dB",
+   "below": "no fault: leave it",
+   "above": "noise around it rises with it, tone doesn't match",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut under the lowest note",
+   "sweet": "just below the lowest partial",
+   "range": "half its frequency to that frequency itself",
+   "below": "handling noise and room rumble stay",
+   "above": "body goes",
+   "moves": "find the lowest bright line in a spectrogram",
+   "basis": "once"
+  },
+  {
+   "name": "Common peak for sliced hits",
+   "sweet": "all at one value, about -6 dBFS, then trimmed by ear",
+   "range": "-12 to -1 dBFS",
+   "below": "only quiet",
+   "above": "no room for layers: two equal hits add up to 6 dB",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With eyes closed and the mix playing you can't point at an edit.",
+  "In solo at high level there is no click at any cut, and rests fade into quiet instead of switching off.",
+  "With 10 dB of gain reduction on the track for a test, no breath, click or hole sticks out.",
+  "Muting a cleaned percussion track makes no change below 80 Hz on the meter.",
+  "The channel faders are still where they were: all repairs live in the clips."
+ ],
+ "faults": [
+  {
+   "hear": "a tick at each repeat of a loop",
+   "cause": "the loop's end and start don't meet at the same height",
+   "fix": "cut exactly on the beat, fade out over a few samples up to 5 ms"
+  },
+  {
+   "hear": "the end of each chopped note is suddenly very clear",
+   "cause": "compression brought the short fade up",
+   "fix": "an edit, not a setting: lengthen the notes into the gap, put every second one on a copy of the channel so they may overlap"
+  },
+  {
+   "hear": "a bump or a swell in the middle of a join",
+   "cause": "equal-power fade across the same wave",
+   "fix": "equal gain, waves in line"
+  },
+  {
+   "hear": "a short hollow or chorus-like spot",
+   "cause": "crossfade too long over two takes of the same note",
+   "fix": "one or two waves only"
+  },
+  {
+   "hear": "two clicks close together before a snare",
+   "cause": "a reversed hit that kept its own attack",
+   "fix": "cut the reversed hit just before its attack, fade it in, turn it down"
+  },
+  {
+   "hear": "holes between tom hits or words",
+   "cause": "gate or cuts took the room away as well",
+   "fix": "leave 50 to 100 ms of tail and lower the gap by 10 to 20 dB instead of silence"
+  },
+  {
+   "hear": "one hit still too loud after compression",
+   "cause": "wrong tool",
+   "fix": "lower that hit or its velocity (how hard the note is played), take the compressor off"
+  },
+  {
+   "hear": "layers of field recordings turn to mush",
+   "cause": "each one brings its own noise and handling thud",
+   "fix": "clean each layer: steep cut just under its lowest partial, a softer dip just above it"
+  },
+  {
+   "hear": "a hit is late after gating or cutting, though it sits on the grid",
+   "cause": "the start was taken away and silence stands before the sound",
+   "fix": "print it, cut the empty start, slide the sound to the grid, fade in over 1 ms"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sample the note",
+   "change": "Notes that overlap but should end cleanly, such as a rolling bass: print one full note at a healthy level, load it in a sampler, set the start at the zero crossing just before the first rise and shape decay and release there. Long body, clean end. It has to be done for each pitch, so it pays for sounds you use again."
+  },
+  {
+   "name": "Print, then cut",
+   "change": "A part with echo or reverb can be cut to dead silence only as audio. Live, the tail goes on over the gap. Print also when you want to reverse or slice it. The order decides: echo, reverb or retuning printed before the cut stop with it, put on after the cut every piece rings out. So for chopping print dry and long enough, with one or two bars after the last note."
+  },
+  {
+   "name": "Gate instead of hand",
+   "change": "For long tracks with many clear hits. Filter the detector (the signal the gate listens to) so that the kick doesn't open the toms' gate, and link the two sides of a stereo pair. See gates-and-expanders."
+  },
+  {
+   "name": "Limiter before slicing",
+   "change": "A played take with wild levels: noise reduction first, then a limiter whose ceiling lies between the softest and the loudest peaks, then light compression. Print and slice. All pieces then start near one level."
+  },
+  {
+   "name": "Leave it",
+   "change": "For folk, jazz, live and lo-fi recordings breaths, fingers and chair belong to the picture. Remove only what a listener would take for a fault."
+  }
+ ],
+ "notes": [
+  "Draw level moves, fades and tail cuts on the clip and leave the fader alone. It is also the way to soften the first milliseconds of a sample that would land on the kick.",
+  "A found sound (a door, a film, a pan) becomes a drum with three acts: cut the start exactly at the attack, cut the tail, bring all hits to one peak so that you can compare them. To see where the object ends and the room begins, raise the display gain: large round waves are the object, small spiky ones the room.",
+  "Repeated ghost notes and rolls sound less like a machine with small differences in pitch, start point or level. Don't edit them all equal.",
+  "One noisy recording may have charm. Three on top of each other are three times the noise power, about 5 dB more.",
+  "Bass: the same rule for the fade as in a held note, over about one wave. At 50 Hz that is 20 ms.",
+  "Kits recorded with several microphones: cut all tracks of the kit at the same place, or the picture jumps. Group them for editing.",
+  "A constant offset of the wave from the middle line makes clicks at each cut and costs headroom. A high-pass at 5 to 20 Hz or the program's offset removal cures it.",
+  "Keep a dry state of every synth sound: with the effect knob at zero nothing may be left of echo and reverb.",
+  "One sound can serve in two versions on two tracks: with a softened start where it falls on the kick, untouched where it stands alone.",
+  "Bringing a very quiet print up, by 18 dB in one case, raises its noise by as much. Print hotter instead."
+ ],
+ "related": [
+  "noise-and-hum",
+  "timing-and-tuning",
+  "vocal-clean-up",
+  "gates-and-expanders",
+  "clicks-and-distortion",
+  "high-pass-filters",
+  "session-preparation",
+  "toms"
+ ],
+ "terms": [
+  "comping",
+  "crossfade",
+  "zero crossing",
+  "fade",
+  "clip gain",
+  "plosive",
+  "pop",
+  "breath",
+  "slicing",
+  "take",
+  "strip silence",
+  "splice",
+  "equal power",
+  "equal gain"
+ ]
+}

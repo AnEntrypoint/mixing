@@ -1,0 +1,376 @@
+{
+ "slug": "level-matched-comparison",
+ "title": "Comparing at matched level",
+ "section": "listening",
+ "summary": "Make before and after equally loud, then switch between them. Only then do you hear what a process does. Otherwise the louder one wins, nearly every time.",
+ "choose": "For every process that changes level: compressors, saturation, EQ boosts, limiters, wideners, amp models, automatic tools. For references and for versions of a mix as well. Don't match when level itself is the question, for instance how loud the voice should be. Don't match loudness when two kicks compete for the same headroom: compare those at equal peak.",
+ "why": "A little louder is not heard as louder but as better: fuller, clearer, wider. The ear also hears more bass and top as level rises. By the equal-loudness curves 3 dB more level gives the lows around 50 Hz about 1 dB extra against the middle. So an unmatched test has a winner before it starts. Two dB of drive, make-up gain or shelf are enough.",
+ "steps": [
+  "Choose 8 to 15 seconds with everything that matters: kick, bass, voice, the loudest hit. Loop it.",
+  "Switch off automatic make-up gain. It guesses, and it moves with the music. On a distortion you may leave it on while you turn drive and filter, so that you hear tone and not level. Then check by bypass at matched loudness.",
+  "Measure short-term loudness (3 seconds, LUFS) before the process and after it. Set the output trim of the process so that both agree within 0.2 dB. Example: -12.2 before, -8.9 after, trim -3.3 dB.",
+  "Check the match by ear: switch quickly with eyes closed. If one still jumps forward as louder, trust the ear and correct by half a dB. For changes in the lows the meter reads too little, since it discounts bass.",
+  "Put one question into words: Is the attack still there? Is the voice clearer? Is the bass steadier? Listen only for that.",
+  "Switch without knowing which is on. Press the bypass many times fast with eyes shut, stop, choose the better one, then look. Do it ten times. Nine of ten right means that you do hear it.",
+  "Do it alone first to learn what the process does, then with the whole mix playing. The mix decides. To hear what a control does, overdo it once, then go back well below the point where you noticed it.",
+  "Keep a way back. Hold the good setting as A, copy it to B, change B, compare. The winner becomes the new A. Turning knobs back by hand rarely finds the old sound. Two methods for one job: put one in A, the other in B, take the better and add a little of the other. If B is a bit too strong, a blend of both finds the middle.",
+  "If you can't tell them apart, or can't say what got better, take it out. Fewer processes, fewer faults.",
+  "At the end bypass everything on a group at once, matched, and see whether the many small moves together did good."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "What to match by",
+   "basis": "estimate",
+   "text": "Loudness is the rule. The other rows are the exceptions.",
+   "head": [
+    "You compare",
+    "Match by",
+    "Watch out for"
+   ],
+   "rows": [
+    [
+     "EQ, saturation, tape, exciter",
+     "short-term loudness, within 0.2 dB",
+     "drive depends on input: raise the input and lower the output by the same amount"
+    ],
+    [
+     "Compressor",
+     "short-term loudness of the loop",
+     "peaks may differ, that is the effect"
+    ],
+    [
+     "Several limiters",
+     "same gain reduction, then same loudness",
+     "boxy tone, softer kick"
+    ],
+    [
+     "Multiband compressor",
+     "each band by its own reduction, then the whole",
+     "one make-up for all bands lifts the lows"
+    ],
+    [
+     "Two kicks",
+     "equal peak, for instance -6 dB",
+     "for tone alone match loudness"
+    ],
+    [
+     "Widening",
+     "short-term loudness, then again in mono",
+     "wide is louder in stereo, softer in mono"
+    ],
+    [
+     "Mix against master or reference",
+     "short-term loudness in the same section",
+     "lower the master, don't push the mix into a limiter"
+    ],
+    [
+     "Raw samples",
+     "gain before any processing, light EQ towards your bass",
+     "the loudest sample is not the best one"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What common moves do to loudness",
+   "basis": "measured",
+   "text": "Measured on made-up test music (a dance track, a song, a quiet piece). It shows how unfair an unmatched test is. Your own material will give other decimals.",
+   "head": [
+    "Move",
+    "Loudness changes by"
+   ],
+   "rows": [
+    [
+     "+1 dB low shelf at 100 Hz",
+     "+0.2 to +0.3 LU"
+    ],
+    [
+     "-2 dB wide bell at 250 Hz",
+     "-0.5 to -0.7 LU"
+    ],
+    [
+     "+1 dB wide bell at 3 kHz",
+     "+0.1 to +0.2 LU"
+    ],
+    [
+     "+1 dB shelf from 8 kHz",
+     "0 to +0.1 LU"
+    ],
+    [
+     "Limiter, highest peak pushed 4 dB over",
+     "+2.9 to +3.4 LU"
+    ],
+    [
+     "Limiter, highest peak pushed 8 dB over",
+     "+4.5 to +5.7 LU"
+    ],
+    [
+     "Sides +4 dB, on a wide quiet piece",
+     "+1.0 LU"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A fair before and after",
+   "basis": "estimate",
+   "text": "The trim belongs to the process, so that bypass takes both away together.",
+   "blocks": [
+    {
+     "name": "Meter",
+     "set": "short-term, reads -12.2 LUFS",
+     "why": "before"
+    },
+    {
+     "name": "Process",
+     "set": "any",
+     "why": "what you test"
+    },
+    {
+     "name": "Trim, inside the same bypass",
+     "set": "-3.3 dB",
+     "why": "brings -8.9 back to -12.2"
+    },
+    {
+     "name": "Meter",
+     "set": "short-term, reads -12.2 LUFS",
+     "why": "after, equal within 0.2 dB"
+    },
+    {
+     "name": "Safety limiter on the listening path",
+     "set": "-1 dBFS, normally idle",
+     "why": "large boosts can't hurt"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Are you hearing it or guessing?",
+   "basis": "worked",
+   "text": "Blind trials with two choices. The last column is the chance of doing as well by pure guessing.",
+   "head": [
+    "Trials",
+    "Right",
+    "Chance by guessing"
+   ],
+   "rows": [
+    [
+     "5",
+     "5",
+     "3 %"
+    ],
+    [
+     "10",
+     "8",
+     "5.5 %"
+    ],
+    [
+     "10",
+     "9",
+     "1.1 %"
+    ],
+    [
+     "16",
+     "12",
+     "3.8 %"
+    ],
+    [
+     "16",
+     "14",
+     "0.2 %"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Difference in loudness",
+   "sweet": "within 0.2 dB",
+   "range": "0 to 0.5 dB",
+   "below": "no fault",
+   "above": "the louder one seems better, fuller, wider",
+   "moves": "0.1 dB for tiny EQ moves",
+   "basis": "estimate"
+  },
+  {
+   "name": "Meter window",
+   "sweet": "short-term, 3 s, over the loop",
+   "range": "0.4 s to whole song",
+   "below": "single hits rule the number",
+   "above": "sections with other content spoil it",
+   "moves": "whole song only for finished files",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop",
+   "sweet": "8 to 15 seconds",
+   "range": "2 to 30 seconds",
+   "below": "you judge one hit",
+   "above": "you forget the start",
+   "moves": "longer for reverb and movement",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gap while switching",
+   "sweet": "under 0.1 s, no click",
+   "range": "0 to 1 s",
+   "below": "no fault",
+   "above": "tone memory fades, only big changes show",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Blind trials",
+   "sweet": "10, with 9 right",
+   "range": "5 to 20",
+   "below": "luck decides",
+   "above": "tired ears",
+   "moves": "skip it when the change is obvious",
+   "basis": "worked"
+  },
+  {
+   "name": "Trim of a lane when a sound is split in two and summed",
+   "sweet": "-3 dB",
+   "range": "-6 to 0 dB",
+   "below": "too soft, bypass jumps",
+   "above": "sum is louder, wins unfairly",
+   "moves": "0 for a mid/side split, -6 for two identical copies",
+   "basis": "once"
+  },
+  {
+   "name": "Peak when two kicks are compared",
+   "sweet": "-6 dBFS both",
+   "range": "-12 to -3 dBFS",
+   "below": "too soft to judge",
+   "above": "converter or limiter interferes",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Monitor level",
+   "sweet": "your fixed working level",
+   "range": "-10 to +3 dB from it",
+   "below": "bass and top seem to be missing",
+   "above": "everything pleases",
+   "moves": "also try once softly",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Bypass causes no jump in level, only a change in character that you can name.",
+  "With eyes closed you choose the processed version nine times out of ten.",
+  "The result of a repair is modest: the sound is more controlled, not different. A big change usually means that more than the fault was cut.",
+  "The next day you still prefer it."
+ ],
+ "faults": [
+  {
+   "hear": "every plugin improves the sound",
+   "cause": "outputs are louder than inputs",
+   "fix": "trim each one, then decide again. Some will turn out to do nothing useful"
+  },
+  {
+   "hear": "after compression the lows suddenly swell",
+   "cause": "one make-up gain lifts bands that were hardly reduced",
+   "fix": "make-up for each band by its own reduction"
+  },
+  {
+   "hear": "processed version is softer now, yet meters agree",
+   "cause": "change in the lows, or peaks lost",
+   "fix": "match by ear, then check in the mix"
+  },
+  {
+   "hear": "can't hear any difference",
+   "cause": "the process does nothing, is bypassed, its mix is at zero, or ears are tired",
+   "fix": "check the switches, exaggerate once, pause"
+  },
+  {
+   "hear": "the mix goes flat over an evening",
+   "cause": "many small compressions, each judged too loud",
+   "fix": "bypass all of a group at once, matched, and rebuild with fewer"
+  },
+  {
+   "hear": "a wide version always wins",
+   "cause": "widening raised the loudness",
+   "fix": "match, then compare in mono too"
+  },
+  {
+   "hear": "loud streams make my project seem weak",
+   "cause": "6 dB and more of gain and a limiter sit behind such a stream",
+   "fix": "compare only with references at matched level"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Difference signal",
+   "change": "Invert one version and add it to the other. What you hear is what the process changed. Good for finding out what a de-esser or limiter takes. It says nothing about whether that is good."
+  },
+  {
+   "name": "Rendered files",
+   "change": "Render before and after, line them up on two tracks, match by the loudness of the whole clip, switch by solo. Wins for heavy chains and for old against new mix versions."
+  },
+  {
+   "name": "Automatic gain match",
+   "change": "A tool that measures and trims by itself. Convenient. Check it once with your own meter, since some are off by more than a dB."
+  },
+  {
+   "name": "Bar with, bar without",
+   "change": "Loop two bars, process on in one and off in the other, on all channels. You hear what a whole layer of effects gives."
+  },
+  {
+   "name": "Untouched copy",
+   "change": "Duplicate the raw group before you start, mute it, name it. One click shows the way you came (stem-mixing)."
+  },
+  {
+   "name": "Limiter against its input",
+   "change": "Let the output follow the input level, and raise the drive until you just hear a difference. Then switch the matching off. The mastering guide covers the rest."
+  },
+  {
+   "name": "Input and output on one knob",
+   "change": "Gain in front and the same gain negative behind, linked, for clippers and drive with a fixed threshold. You hear the effect without a jump in level. When it works hard the equal amount no longer fits: bend the output curve until the loudness stays even."
+  },
+  {
+   "name": "A chain that doesn't get louder",
+   "change": "If you write into an output chain, end it with a trim that takes off what the chain adds, 10 dB in one case. Switched on and off you should hear only a slightly rounder, more joined sound. A clearly different track means that it does too much. Set the trim again as the song grows (mixing-into-a-chain)."
+  }
+ ],
+ "notes": [
+  "Two copies of the same sound add 6 dB, unrelated sounds of equal level add 3 dB, the lanes of a split lie between.",
+  "A transient shaper that softens attacks loses level, one that sharpens them gains. Distortion stages each add several dB. Put a plain gain tool behind each stage and trim there, not only at the end, because the next one reacts to level.",
+  "Shaping one band is a level change too. Match that band's output to its old reading, otherwise the bass leaves its place against the kick.",
+  "Splitting one sound into two layers shifts the balance of lows and mids. Bring it back to its old level before you compare.",
+  "Analysing assistants mostly make things louder and tidier. Turn them down, then ask whether they are better.",
+  "Better sounding is not the same as more accurate. Both can be what you want, but they are different claims.",
+  "You get used to a tone after some minutes of looping, and bypass then sounds wrong whatever it is. Compare early and after a pause (breaks-and-ear-health).",
+  "After heavy boosts while searching, put a limiter behind for safety. Look at its gain reduction after each boost: if it works, what you hear is partly the limiter.",
+  "Compare tools with equal helpers. A plain reverb loses against one that has a filter, a gate and movement built in. Give it the same filter behind it, then judge."
+ ],
+ "refs": [
+  {
+   "name": "ISO 226:2003, equal-loudness-level contours, publisher's preview",
+   "url": "https://cdn.standards.iteh.ai/samples/34222/d93363dbdafa470aab734f04d091065b/ISO-226-2003.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "reference-tracks",
+  "hearing-compression",
+  "monitoring-level",
+  "meters-and-analysers",
+  "limiting",
+  "hearing-and-loudness",
+  "breaks-and-ear-health",
+  "revisions-and-recall"
+ ],
+ "terms": [
+  "A/B test",
+  "gain matching",
+  "level matching",
+  "make-up gain",
+  "blind test",
+  "null test",
+  "bypass",
+  "delta",
+  "louder is better"
+ ]
+}

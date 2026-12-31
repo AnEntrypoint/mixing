@@ -1,0 +1,581 @@
+{
+ "slug": "ambient",
+ "title": "Ambient",
+ "section": "styles",
+ "summary": "A complete mix plan for music without a beat: one wide pad as the anchor, one voice at a time in front of it, long tails kept clean below, and changes so slow that they are noticed only afterwards.",
+ "choose": "For beatless music, drones, calm film beds and long rests, counted at 60 to 80 beats a minute or not at all. With a bass groove and echoes as the main thing take psydub-and-dub. For a pad inside a song or a dance track take pads-and-atmospheres. Under a speaker the voice leads, see spoken-word. If the piece is dull because nothing in it changes, no mix will save it: that is work for the arrangement.",
+ "why": "Drums hide a lot. They mask hiss, clicks, rumble and long tails, and they tell the ear where to look. Without them everything is audible, and the ear turns to colour, distance and slow change. Long sounds also add up: five held notes and their tails overlap for many seconds, and the overlap is largest in the lows, where notes are long and nothing clears the air. So the mixer's main work here is not punch but tidiness below, quiet above, and movement by hand.",
+ "steps": [
+  "Clean first, since nothing will hide it. Listen to each recording alone at 6 to 10 dB more than usual: room noise, clicks at edits, mains hum, clipped notes. Take out what isn't meant (noise-and-hum) and give each start and end a fade of 20 ms to several seconds. Print long beds without reverb. The room can be added later in any amount, but never taken off again.",
+  "Choose the anchor, mostly the widest pad. Bring it to about -20 LUFS short-term (loudness over 3 seconds) and leave it there. Set all others against it, in the fullest minute of the piece, not at the start.",
+  "Give the lowest octave to one sound. Solo everything below 120 Hz: you should hear one note at a time. All other drones and pads get a low cut at 80 to 150 Hz, 12 dB an octave. Leave this until the end of each chain, behind the effects, because layered sine notes and tails build their lows there.",
+  "Set the room. One long hall of 5 to 10 s on a send (a tap that feeds a copy to a shared effect), 100 % wet, low cut 300 to 400 Hz, high cut near 6 kHz. Raise it until the pad has no edge any more. If the lows turn muddy, raise that low cut or lower the send before you touch the pad itself.",
+  "Add one far echo, 600 to 1200 Hz only, a second or more between repeats, feeding the hall. It should stay behind everything. Listen for a trace of the last note, not for a repeat.",
+  "Place the front. One voice, piano or ping with less room than the rest: dry sound 6 to 10 dB over its reverb, where the pad has 0 to 4 dB. That one near thing makes the rest look far (front-to-back).",
+  "Move what is there instead of adding a layer. Pan each voice slowly and apart from the others, by 20 to 40 %, one cycle in 20 to 60 s. Open and close a filter over a minute. Keep the lowest sound still and in the middle.",
+  "Ride by hand, long: fades of 20 to 60 s, moves of 3 to 10 dB. Keep the quiet parts quiet. The slow growth from the first minute to the fullest one is the form of the piece, and it is the first thing a compressor destroys.",
+  "Only if soft layers sink: a compressor at 1.5:1, soft knee (it begins gradually), attack 30 ms or slower, 1 to 3 dB of gain reduction, or a parallel copy (parallel-compression). Watch the sub: a swelling drone must not pull the pad down.",
+  "Listen once from start to end without touching anything, at low volume, then on headphones. Note clicks, whistles, places where the low end has crept up, and the moment when you began to think of something else."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the fullest minute",
+   "basis": "estimate",
+   "text": "Each part alone on a loudness meter, against the main pad. Not all of them play at once: four or five are enough. The mix as a whole lies about 4 dB over the pad.",
+   "unit": "LU against the main pad, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Main pad",
+     "db": 0,
+     "note": "the anchor, held or slowly turning"
+    },
+    {
+     "name": "Second voice, slow tune",
+     "db": -3,
+     "note": "one at a time, nearer than the pad"
+    },
+    {
+     "name": "Low drone or root note",
+     "db": -5,
+     "note": "reads low on the meter, felt all the same"
+    },
+    {
+     "name": "Reverbs, all together",
+     "db": -6,
+     "note": "far more than in other music"
+    },
+    {
+     "name": "Pings: single bell or pluck notes",
+     "db": -8,
+     "note": "their peaks stand above the pad for an instant"
+    },
+    {
+     "name": "Bowed or choir texture",
+     "db": -9,
+     "note": "comes and goes over a minute"
+    },
+    {
+     "name": "Echoes, all together",
+     "db": -12,
+     "note": "only 600 to 1200 Hz"
+    },
+    {
+     "name": "Grains and small noises",
+     "db": -14,
+     "note": "far left, far right"
+    },
+    {
+     "name": "Field recording",
+     "db": -16,
+     "note": "more in the intro and the end"
+    },
+    {
+     "name": "High shimmer",
+     "db": -17,
+     "note": "one or two octaves above the pad"
+    },
+    {
+     "name": "Bed of hiss or motor noise",
+     "db": -24,
+     "note": "up to -12 when it plays alone"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above, listener in front. The front is almost empty, and that is what makes the back look deep. Separate slow pan of each voice is taught, the positions are ours.",
+   "items": [
+    {
+     "name": "Low drone",
+     "pan": 0,
+     "width": 5,
+     "depth": 40,
+     "note": "mono below 100 to 120 Hz, never moves"
+    },
+    {
+     "name": "Second voice",
+     "pan": -15,
+     "width": 20,
+     "depth": 22,
+     "note": "the nearest thing, wanders slowly to 15"
+    },
+    {
+     "name": "Ping",
+     "pan": 35,
+     "width": 5,
+     "depth": 28,
+     "note": "on the first beat of a long bar"
+    },
+    {
+     "name": "Answering ping",
+     "pan": -45,
+     "width": 8,
+     "depth": 55,
+     "note": "same sound, more room"
+    },
+    {
+     "name": "Bowed texture",
+     "pan": 45,
+     "width": 35,
+     "depth": 60,
+     "note": "drifts within 40 s"
+    },
+    {
+     "name": "Main pad",
+     "pan": 0,
+     "width": 90,
+     "depth": 72,
+     "note": "dry and reverb about equal"
+    },
+    {
+     "name": "Grains left",
+     "pan": -85,
+     "width": 12,
+     "depth": 66,
+     "note": "dry, tiny"
+    },
+    {
+     "name": "Grains right",
+     "pan": 85,
+     "width": 12,
+     "depth": 66,
+     "note": "another piece of the same"
+    },
+    {
+     "name": "Echo",
+     "pan": 0,
+     "width": 70,
+     "depth": 82,
+     "note": "narrow band, no edge"
+    },
+    {
+     "name": "Shimmer",
+     "pan": 0,
+     "width": 85,
+     "depth": 90,
+     "note": "treble may be the widest part"
+    },
+    {
+     "name": "Field recording, hall",
+     "pan": 0,
+     "width": 100,
+     "depth": 97,
+     "note": "the walls"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The long pad and its hall",
+   "basis": "estimate",
+   "text": "The sound that defines the style. The low cut of the hall, the narrow echo and light compression are taught, the rest is ours.",
+   "blocks": [
+    {
+     "name": "Source",
+     "set": "held chord, printed dry",
+     "why": "the room is decided in context"
+    },
+    {
+     "name": "EQ",
+     "set": "low cut 80 to 120 Hz if a drone plays below; -2 dB at 250 to 350 Hz, Q 0.8",
+     "why": "many layers meet here"
+    },
+    {
+     "name": "Movement",
+     "set": "low-pass drifting between 1.5 and 5 kHz over 40 to 90 s",
+     "why": "the change that replaces a new part"
+    },
+    {
+     "name": "Tape colour",
+     "set": "light, output matched, wobble up to 5 cents if wanted",
+     "why": "takes the plastic off clean synths"
+    },
+    {
+     "name": "Send: echo",
+     "set": "1 to 2 s, band 600 to 1200 Hz, 40 to 60 % feedback, on into the hall",
+     "why": "a trace, always behind"
+    },
+    {
+     "name": "Send: hall",
+     "set": "5 to 10 s, pre-delay 0 to 30 ms, 100 % wet",
+     "why": "size"
+    },
+    {
+     "name": "EQ behind the hall",
+     "set": "low cut 350 Hz, 6 or 12 dB an octave, high cut 6 kHz",
+     "why": "lets several tails overlap"
+    },
+    {
+     "name": "Compressor",
+     "set": "1.5:1, soft knee, attack 50 ms, release 500 ms, 1 to 3 dB, or none",
+     "why": "soft ends come nearer"
+    },
+    {
+     "name": "Fader",
+     "set": "rides of 3 to 10 dB over 20 to 60 s",
+     "why": "the form"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "One owner for the bottom, and a gap in the room's sound between 200 and 350 Hz so that the pad itself can be warm there. No kick clears the lows for you.",
+   "rows": [
+    {
+     "name": "Low drone",
+     "from": 30,
+     "to": 120,
+     "core": [
+      40,
+      80
+     ],
+     "note": "one note at a time"
+    },
+    {
+     "name": "Pad, body",
+     "from": 100,
+     "to": 600,
+     "core": [
+      150,
+      400
+     ],
+     "note": "keeps its warmth, the hall does not"
+    },
+    {
+     "name": "Second voice, piano",
+     "from": 200,
+     "to": 3000,
+     "core": [
+      300,
+      1200
+     ],
+     "note": "the only near thing"
+    },
+    {
+     "name": "Hall",
+     "from": 350,
+     "to": 6000,
+     "core": [
+      500,
+      3000
+     ],
+     "note": "low cut 300 to 400 Hz"
+    },
+    {
+     "name": "Echo",
+     "from": 600,
+     "to": 1200,
+     "note": "narrow on purpose"
+    },
+    {
+     "name": "Pings",
+     "from": 600,
+     "to": 8000,
+     "core": [
+      1000,
+      4000
+     ],
+     "note": "soft attack, no needle at 3 kHz"
+    },
+    {
+     "name": "Grains, shimmer",
+     "from": 2000,
+     "to": 14000,
+     "core": [
+      4000,
+      9000
+     ],
+     "note": "wide, quiet"
+    },
+    {
+     "name": "Hiss, air, wind",
+     "from": 200,
+     "to": 16000,
+     "core": [
+      1000,
+      8000
+     ],
+     "note": "steady, low, hides the digital silence"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "The old chord under the new one",
+   "basis": "worked",
+   "text": "A new chord starts at 0. The tail of the old one falls by 60 dB in one decay time. With 4 s it is 30 dB down after 2 s, with 16 s only 7.5 dB. If the two chords don't share notes, choose a decay no longer than the chord, or cut the tail's lows higher.",
+   "x": "seconds after the change",
+   "y": "dB, tail of the old chord",
+   "low": -60,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Decay 4 s",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       -60
+      ]
+     ],
+     "text": "clean change"
+    },
+    {
+     "name": "Decay 8 s",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       -60
+      ]
+     ],
+     "text": "chords melt"
+    },
+    {
+     "name": "Decay 16 s",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       -30
+      ]
+     ],
+     "text": "both chords sound for seconds"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut on the long reverb",
+   "sweet": "300 to 400 Hz, 6 or 12 dB an octave",
+   "range": "200 to 600 Hz",
+   "below": "tails pile up to a fog of low mids",
+   "above": "the room hisses and has no size",
+   "moves": "raise it when more layers overlap",
+   "basis": "once"
+  },
+  {
+   "name": "Decay of the main hall",
+   "sweet": "5 to 10 s",
+   "range": "3 to 30 s",
+   "below": "a room, no longer a space",
+   "above": "chords mix into each other, no change is heard",
+   "moves": "about one chord length, longer when chords share notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "All returns against the whole mix",
+   "sweet": "8 to 12 LU under it",
+   "range": "0 to 18 LU under it",
+   "below": "nearer: a cloud without objects",
+   "above": "further: bare layers side by side",
+   "moves": "the 14 LU that listeners prefer in songs (reverb-sends) does not bind a style in which the room is the instrument",
+   "basis": "estimate"
+  },
+  {
+   "name": "Band of the far echo",
+   "sweet": "600 to 1200 Hz",
+   "range": "400 Hz to 2.5 kHz",
+   "below": "woolly",
+   "above": "steps forward, is heard as a repeat",
+   "basis": "once"
+  },
+  {
+   "name": "Parts with energy below 100 Hz",
+   "sweet": "1",
+   "range": "0 to 2",
+   "below": "fine: thin air is a colour",
+   "above": "slow beating, swells that nobody played",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression on layers or bus",
+   "sweet": "1.5:1 to 2:1, soft knee, attack 30 ms or more, 1 to 3 dB",
+   "range": "none to 5 dB",
+   "below": "none is no fault",
+   "above": "the long rise is gone, noise breathes",
+   "moves": "low ratio, a few dB and a slow attack are taught, the exact figures are ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bed of hiss under the pad",
+   "sweet": "20 to 26 LU",
+   "range": "10 to 40 LU",
+   "below": "weather in the foreground",
+   "above": "dead digital silence between notes",
+   "moves": "alone in an intro it may stand 12 dB higher",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow pan of a voice",
+   "sweet": "20 to 40 % each way, one cycle in 20 to 60 s",
+   "range": "5 to 80 %, 8 s to several minutes",
+   "below": "a still picture",
+   "above": "a ship in heavy sea",
+   "moves": "each voice its own time",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lows equal on both sides up to",
+   "sweet": "100 to 120 Hz",
+   "range": "60 to 200 Hz",
+   "below": "lows wander, weak in mono",
+   "above": "warmth of the pad turns narrow",
+   "moves": "bass near the middle and treble wider is taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness range of the piece",
+   "sweet": "8 to 15 LU",
+   "range": "4 to 25 LU",
+   "below": "wallpaper",
+   "above": "quiet parts vanish in a living room",
+   "moves": "sleep and background music lower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak over loudness of the mix",
+   "sweet": "13 to 18 dB",
+   "range": "10 to 24 dB",
+   "below": "flattened, no breath",
+   "above": "single pings carry all peaks: soften them by 3 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master",
+   "sweet": "about -16 LUFS integrated, ceiling -2 dB",
+   "range": "-24 to -12 LUFS",
+   "below": "noise of the player and the room gets louder than the music",
+   "above": "tails and noise come forward, the rise is flat",
+   "moves": "one worked piece. Mastering engineers of the style give no figure on purpose",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "With eyes closed you can tell a near thing, a middle and a far one.",
+  "Everything below 120 Hz, played alone, is one calm line. Its meter moves slowly and never creeps up from minute to minute.",
+  "Loud on headphones there is no click, no hum and no cut-off tail in 10 minutes.",
+  "Skip from minute 2 to minute 6: the piece is clearly elsewhere. Play it through: you couldn't say when it changed.",
+  "The quiet start reads 8 LU or more under the fullest minute.",
+  "In mono the pad loses 1 to 3 dB and no voice disappears. The whole mix loses up to about 1 LU."
+ ],
+ "faults": [
+  {
+   "hear": "a swelling boom that nobody played",
+   "cause": "several drones and tails share 50 to 150 Hz and beat slowly",
+   "fix": "one owner below 100 Hz, low cut on the rest behind their effects, narrow dynamic cut on the note that swells"
+  },
+  {
+   "hear": "mud, although each layer is beautiful",
+   "cause": "the hall carries 150 to 350 Hz of all layers",
+   "fix": "low cut of the return to 400 Hz, send 3 dB lower, only then EQ on the pad"
+  },
+  {
+   "hear": "clean, clear, and cold",
+   "cause": "too much was filtered away, no body and no depth left",
+   "fix": "give back 200 to 400 Hz on one pad, bed of noise, darker reverb"
+  },
+  {
+   "hear": "a whistle that comes with certain notes",
+   "cause": "resonance of a shimmer or filter, fed again by the echo",
+   "fix": "dynamic cut 4 to 8 dB, Q 6 to 10, in front of the reverb (resonances)"
+  },
+  {
+   "hear": "beautiful for a minute, then boring",
+   "cause": "nothing moves, or a loop is heard",
+   "fix": "lengthen loops to unequal lengths, slow filter and pan, or remove the pad for 30 s"
+  },
+  {
+   "hear": "noise breathes in and out",
+   "cause": "a compressor or limiter lifts the gaps",
+   "fix": "less reduction, release over 500 ms, noise bed on its own channel past the compressor"
+  },
+  {
+   "hear": "pings hurt in the calm",
+   "cause": "peaks 15 dB over the pad at 2 to 4 kHz",
+   "fix": "attack 10 to 30 ms longer, dip 3 dB at 3 kHz, more room instead of less level"
+  },
+  {
+   "hear": "the picture sways, the ear gets tired",
+   "cause": "low sounds are panned or differ left and right",
+   "fix": "lows to the middle below 120 Hz, move only what lies above"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Drone",
+   "change": "One or two sounds for the whole piece. No tune in front: movement of filter and overtones is the front. Low cut 25 to 30 Hz, look at the lowest octave every few minutes. Loudness range may be as small as 4 LU."
+  },
+  {
+   "name": "Dark, industrial",
+   "change": "Noise and rumble are parts, not faults. Room at 2 to 5 s with a dark top (high cut 3 kHz), distortion behind the reverb, single metal hits 6 dB over the bed. The low cut on returns goes down to 150 Hz, but only one sound may use it."
+  },
+  {
+   "name": "Felt piano or guitar with haze",
+   "change": "A played instrument leads and stands 4 to 6 LU over the pad. Leave keys and fingers in, high cut near 5 kHz, tail of the instrument itself as the pad (100 % wet, 8 s)."
+  },
+  {
+   "name": "With a soft pulse",
+   "change": "A plucked line or a dull kick at 60 to 90 beats a minute. The pulse 6 LU under the pad, dry sound 8 to 12 dB over its reverb. Duck the pad by no more than 2 dB, or it becomes dance music."
+  },
+  {
+   "name": "Made by chance",
+   "change": "Notes and movement come from random sources. Set limits first: no more than 3 voices at once, no two in the low octave, random level within 6 dB. Then record 30 minutes and mix the best 10."
+  },
+  {
+   "name": "Bed under speech or for sleep",
+   "change": "No pings, nothing that starts sharply, range of 4 to 6 LU, dip of 3 dB at 1 to 4 kHz under a voice, which stands 12 to 15 LU higher."
+  },
+  {
+   "name": "Minimal on purpose",
+   "change": "Three sounds and one ping at the start of each long bar. Use effects and movement on what is there. Wins whenever you notice that you add layers out of habit from other styles."
+  }
+ ],
+ "notes": [
+  "A small amount of steady noise pleases, because nature is never silent. Hiss, wind or a motor, with some reverb, also makes an intro by itself and joins clean synths into one place.",
+  "A common mistake after dance music is to build upwards with layer on layer. Here an empty middle is a quality, not a gap.",
+  "Echo times need no grid. Take 1.1 to 2.3 s and give two echoes unrelated times, so that the pattern never closes.",
+  "Reverb decides distance, so set it after the arrangement is final. The same dry bed can be a background, a riser or an instrument, depending on it.",
+  "Mono test: wide tails lose more than in other styles. That is acceptable for the hall, not for the voice in front.",
+  "Myth: quiet music needs a low cut on everything. The body of the pads is the warmth of the piece. Cut the tails and all layers but one.",
+  "Left for mastering: small tone moves of 1 dB, level of the whole, removal of the last clicks, fades. No limiter work beyond 1 to 3 dB on single peaks. Hand over the piece with its real start and end, without fades cut short.",
+  "For a program: measure short-term loudness every second. It should have no step above 1 LU a second outside wanted events, a slow rise to one summit, and below 100 Hz never more than one steady partial series at a time."
+ ],
+ "related": [
+  "pads-and-atmospheres",
+  "reverb-eq-and-ducking",
+  "delay-as-space",
+  "front-to-back",
+  "level-automation",
+  "noise-and-hum",
+  "psydub-and-dub",
+  "orchestral-and-score"
+ ],
+ "terms": [
+  "ambient",
+  "drone",
+  "beatless",
+  "dark ambient",
+  "space music",
+  "soundscape",
+  "new age",
+  "generative music",
+  "sleep music",
+  "ambient mix"
+ ]
+}

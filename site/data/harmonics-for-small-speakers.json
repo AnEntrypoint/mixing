@@ -1,0 +1,467 @@
+{
+ "slug": "harmonics-for-small-speakers",
+ "title": "Harmonics for small speakers",
+ "section": "colour",
+ "summary": "A phone can't play the low notes of a bass, but the ear builds the note from its overtones. Give the bass some between 100 and 1000 Hz and the line can be followed everywhere, with the sub left as it is.",
+ "choose": "When a sub, a sine bass, a long low drum or the lowest notes of a line vanish on phones, laptops and in a busy mix. Not when the bass already has a rich middle: then it is covered or too quiet, see making-room-with-eq and masking. Don't answer with more level below 60 Hz. It costs headroom and the phone still plays nothing. In club music keep the added part modest, since a large system plays both.",
+ "why": "A note of 50 Hz with overtones at 100, 150 and 200 Hz repeats 50 times a second, with or without the 50 itself. The ear reads that repetition as the pitch. A small speaker plays 200, 250, 300 Hz and up, and you hear a bass line. A pure sine has no overtones, so nothing is left. Distortion makes them, and they follow every glide and every level change by themselves.",
+ "steps": [
+  "Listen first. High-pass the listening path at 200 Hz (laptop), then at 400 Hz (phone), in mono, softly (small-speaker-check). Can you sing the bass line? If yes, stop.",
+  "Make a copy: a send, a second track, or a tool with a mix knob and filters on the wet part. Leave the original clean.",
+  "If the bass is a pure sine or nearly, distort the copy first and filter behind. If you cut the lows first, nothing is left to distort. If the bass is rich, high-pass at 100 to 150 Hz first, then drive it: less mud.",
+  "Drive the copy hard. For a sine take a lopsided, tube-like curve, 9 to 12 dB over the end of the curve (the level where it stops rising). It gives the 2nd, 3rd, 4th and 5th overtones in a row, and the ear needs neighbours to name the pitch.",
+  "Filter the copy: high-pass at 100 to 150 Hz with 24 dB an octave, low-pass at 1.5 to 3 kHz. For fuzz with an edge let it up to 6 kHz. The copy alone now sounds like a thin buzz with the right notes.",
+  "Flip its polarity while original and copy play at like level. Keep the position with more low end. The filter turns the phase around the crossing.",
+  "Pull the copy down, put the 400 Hz filter back on the listening path, play the whole mix and raise the copy until you can just follow the line.",
+  "Take the filter off. On full speakers the bass should seem a little closer, not louder and not distorted. If it does, lower the copy by 2 dB, or lower its low-pass.",
+  "Check the lowest and the highest note of the line. If one note jumps out, compress the copy by 3 to 6 dB. Keep the copy in the middle."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "What drive makes out of a 50 Hz sine",
+   "basis": "worked",
+   "text": "Each point is one overtone, lines only connect them. A soft curve gives odd ones only and dies out fast: at 350 Hz nothing useful is left. The lopsided curve, driven 12 dB over, gives each multiple and still has -21 dB at 200 and 250 Hz and about -30 at 350 to 400. A phone needs that much.",
+   "x": "Hz",
+   "y": "dB against the 50 Hz tone",
+   "low": -60,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Soft, 6 dB over",
+     "points": [
+      [
+       50,
+       0
+      ],
+      [
+       150,
+       -15.5
+      ],
+      [
+       250,
+       -28.3
+      ],
+      [
+       350,
+       -40.9
+      ],
+      [
+       450,
+       -53.5
+      ]
+     ],
+     "text": "150 Hz -15.5, 250 Hz -28 dB"
+    },
+    {
+     "name": "Soft, 12 dB over",
+     "points": [
+      [
+       50,
+       0
+      ],
+      [
+       150,
+       -11.3
+      ],
+      [
+       250,
+       -18.9
+      ],
+      [
+       350,
+       -25.8
+      ],
+      [
+       450,
+       -32.5
+      ],
+      [
+       550,
+       -39.2
+      ]
+     ],
+     "text": "150 Hz -11, 250 Hz -19, 350 Hz -26 dB"
+    },
+    {
+     "name": "Lopsided, 12 dB over",
+     "points": [
+      [
+       50,
+       0
+      ],
+      [
+       100,
+       -18.6
+      ],
+      [
+       150,
+       -11.9
+      ],
+      [
+       200,
+       -21.6
+      ],
+      [
+       250,
+       -20.7
+      ],
+      [
+       300,
+       -25.8
+      ],
+      [
+       350,
+       -29.5
+      ],
+      [
+       400,
+       -30.8
+      ],
+      [
+       450,
+       -39.4
+      ]
+     ],
+     "text": "every multiple, 200 Hz -22, 400 Hz -31 dB"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Filters on the copy",
+   "basis": "estimate",
+   "text": "Both start after the drive. The narrow one is felt and hardly heard, the open one has an audible edge for trap and rock. That the low-pass may stand near 6.5 kHz and a lift near 3 kHz gives fuzz is taught.",
+   "curves": [
+    {
+     "name": "Hidden",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 120,
+       "slope": 24
+      },
+      {
+       "shape": "low-pass",
+       "hz": 1500,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "With fuzz",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 100,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": 4,
+       "q": 0.8
+      },
+      {
+       "shape": "low-pass",
+       "hz": 6500,
+       "slope": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Which overtones a player can give",
+   "basis": "worked",
+   "text": "Multiples of low notes. A laptop starts near 200 Hz, a phone nearer 400. On the lowest notes the phone needs the 8th to 10th overtone, so a part an octave higher often does more than drive.",
+   "head": [
+    "Note",
+    "1st",
+    "2nd",
+    "3rd",
+    "First on a laptop (200 Hz)",
+    "First on a phone (400 Hz)"
+   ],
+   "rows": [
+    [
+     "E, 41 Hz",
+     "41",
+     "82",
+     "124",
+     "5th, 206 Hz",
+     "10th, 412 Hz"
+    ],
+    [
+     "G, 49 Hz",
+     "49",
+     "98",
+     "147",
+     "5th, 245 Hz",
+     "9th, 441 Hz"
+    ],
+    [
+     "A, 55 Hz",
+     "55",
+     "110",
+     "165",
+     "4th, 220 Hz",
+     "8th, 440 Hz"
+    ],
+    [
+     "C, 65 Hz",
+     "65",
+     "131",
+     "196",
+     "4th, 262 Hz",
+     "7th, 458 Hz"
+    ],
+    [
+     "E, 82 Hz",
+     "82",
+     "165",
+     "247",
+     "3rd, 247 Hz",
+     "5th, 412 Hz"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A sine bass with a copy",
+   "basis": "estimate",
+   "text": "The original runs beside it, untouched. Order and idea are taught, values are ours.",
+   "blocks": [
+    {
+     "name": "Copy",
+     "set": "taken before the fader, or from the same notes",
+     "why": "follows each glide"
+    },
+    {
+     "name": "Drive",
+     "set": "lopsided, 12 dB over the end of the curve, output down by 12",
+     "why": "a row of overtones"
+    },
+    {
+     "name": "High-pass",
+     "set": "120 Hz, 24 dB an octave",
+     "why": "the sub stays one clean wave"
+    },
+    {
+     "name": "Low-pass",
+     "set": "1.5 kHz, 12 dB an octave",
+     "why": "no hiss, room for the voice"
+    },
+    {
+     "name": "Compressor",
+     "set": "4:1, 10 ms, 100 ms, 3 to 6 dB",
+     "why": "all notes equally clear"
+    },
+    {
+     "name": "Level",
+     "set": "8 to 14 dB under the sub, measured after the filters",
+     "why": "just enough to follow the line"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Range to fill",
+   "sweet": "100 to 1000 Hz",
+   "range": "80 Hz to 3 kHz",
+   "below": "weight, not clarity",
+   "above": "buzz beside the bass",
+   "moves": "the lower the notes, the more it takes above 200 Hz",
+   "basis": "several"
+  },
+  {
+   "name": "High-pass on the copy, after the drive",
+   "sweet": "100 to 150 Hz, 24 dB an octave",
+   "range": "80 to 250 Hz",
+   "below": "beats and holes with the sub",
+   "above": "gap between sub and copy",
+   "moves": "about an octave over the lowest notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass on the copy, hidden",
+   "sweet": "1.5 to 3 kHz",
+   "range": "800 Hz to 6.5 kHz",
+   "below": "phones get little",
+   "above": "hiss, covers the voice",
+   "moves": "6.5 kHz steep for open fuzz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass for audible fuzz",
+   "sweet": "6.5 kHz, steep",
+   "range": "4 to 8 kHz",
+   "below": "no edge",
+   "above": "it hisses",
+   "moves": "lift near 3 kHz in front",
+   "basis": "once"
+  },
+  {
+   "name": "Drive on a sine",
+   "sweet": "9 to 12 dB over the end of the curve, on the copy",
+   "range": "6 to 18 dB",
+   "below": "only the 3rd appears",
+   "above": "square wave, noise comes up",
+   "moves": "3 to 6 dB on a bass that is rich already",
+   "basis": "estimate"
+  },
+  {
+   "name": "Copy after its filters against the bass, peak meter",
+   "sweet": "-14 to -8 dB",
+   "range": "-20 to -3 dB",
+   "below": "nobody can follow the line",
+   "above": "a second instrument, small and buzzing",
+   "moves": "higher for lines under 50 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift of the attack on a bass that is rich already",
+   "sweet": "+1 dB from 1.2 kHz up",
+   "range": "+0.5 to +3 dB",
+   "below": "lost in a full mix",
+   "above": "it becomes an effect",
+   "moves": "choose it in the mix, alone it is hardly heard",
+   "basis": "once"
+  },
+  {
+   "name": "Second overtone of a saw bass with a steep low-pass",
+   "sweet": "nearly as high as the first",
+   "range": "-6 to 0 dB",
+   "below": "weight without pitch",
+   "above": "hollow, an octave up",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Where to judge",
+   "sweet": "400 Hz high-pass, mono, softly",
+   "range": "200 to 800 Hz",
+   "below": "you hear too much",
+   "above": "nothing passes",
+   "moves": "then again on full speakers",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With a 400 Hz high-pass on the listening path you can sing the bass line, though it is thin.",
+  "Mute the copy on full speakers: the bass steps back a little, its weight stays.",
+  "The peak meter of the bass rises by less than 2 dB with the copy on.",
+  "The spectrum shows a clean first peak and a row of smaller ones up to about 1 kHz.",
+  "No note of the line suddenly buzzes or drops out."
+ ],
+ "faults": [
+  {
+   "hear": "nothing changes on the phone",
+   "cause": "the added overtones end below 300 Hz",
+   "fix": "more drive, a lopsided or harder curve, copy up 3 dB"
+  },
+  {
+   "hear": "the copy is silent",
+   "cause": "a sine was high-passed before the drive",
+   "fix": "drive first, filter behind it"
+  },
+  {
+   "hear": "less weight than before",
+   "cause": "phase between sub and copy",
+   "fix": "flip the polarity, or move the high-pass up or down by 30 Hz"
+  },
+  {
+   "hear": "buzzing like an insect",
+   "cause": "too much above 2 kHz",
+   "fix": "low-pass at 1 to 1.5 kHz, copy down"
+  },
+  {
+   "hear": "the voice sounds rough on each bass note",
+   "cause": "the copy fills 1 to 3 kHz",
+   "fix": "dip there, or low-pass it, or duck the copy by the voice"
+  },
+  {
+   "hear": "mud",
+   "cause": "the lows were driven as well, or 150 to 300 Hz piles up",
+   "fix": "split first, 2 dB out at 200 Hz"
+  },
+  {
+   "hear": "one phone note is loud, the next is gone",
+   "cause": "a resonance, or overtones that miss the small speaker",
+   "fix": "compress the copy, play the line an octave higher there"
+  }
+ ],
+ "variants": [
+  {
+   "name": "An octave copy",
+   "change": "A second oscillator or a track one octave up, low in level, dull. Cleanest and strongest for lines under 45 Hz. Needs the notes."
+  },
+  {
+   "name": "In the synth",
+   "change": "Raise the second and third overtone of the wave itself, or drive only these two with a soft clip while the first stays a sine. No filters, so no phase trouble."
+  },
+  {
+   "name": "Tied noise",
+   "change": "A quiet noise layer with the envelope of the bass, band 200 to 1000 Hz. It shows rhythm, not pitch. Good under a steady sub."
+  },
+  {
+   "name": "A click",
+   "change": "For a kick or a plucked bass: 1 to 3 dB from 1.2 kHz up, or a short click at 2 to 4 kHz. The start of the note tells where it is."
+  },
+  {
+   "name": "Low end tools with a virtual bass",
+   "change": "They cut the lows and put computed overtones in their place. Fine for a file only for phones. In a normal mix keep the original lows."
+  },
+  {
+   "name": "Long low drum in trap",
+   "change": "Double it, distort or compress the copy until it has content from 100 Hz up, blend it under the clean one. Set this sound and the kick before all else, because it fills the bus (hip-hop-and-trap)."
+  },
+  {
+   "name": "On the whole bass",
+   "change": "With no copy: soft drive, 1 to 3 dB off the peaks. Quick, and it changes the sub too. See saturation."
+  }
+ ],
+ "notes": [
+  "Devices differ by an octave or more. One guide puts phones at 800 Hz, tablets at 400, laptops at 200, another says that phones give little under 200. The safe rule: the line is readable from what it has above 200 Hz, better also above 400.",
+  "After you strengthen the low end the ear hears more of the low mids too. Listen to them again before you correct them.",
+  "Not each low sound needs this. If the sub only doubles a bass an octave higher, the phone plays the upper one and all is well.",
+  "If your speakers don't show the sub, put strong distortion on kick and sub for a minute. Gaps and timing faults become plain. Take it off again.",
+  "Percussion and kicks profit too: a pitch-swept sine that vanishes gets a trace of drive, and the overtones sweep with it."
+ ],
+ "refs": [
+  {
+   "name": "8 tips for mixes on small speakers",
+   "url": "https://www.waves.com/tips-for-great-mixes-on-small-speakers",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Make bass audible on phone speakers",
+   "url": "https://blog.landr.com/make-bass-audible-phone-speakers",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "small-speaker-check",
+  "saturation",
+  "parallel-distortion",
+  "sub-level",
+  "bass-bands",
+  "synth-bass",
+  "hip-hop-and-trap",
+  "translation"
+ ],
+ "terms": [
+  "missing fundamental",
+  "overtones",
+  "phone",
+  "laptop",
+  "psychoacoustic bass",
+  "808",
+  "sub audibility",
+  "bass on small speakers",
+  "virtual bass",
+  "distorted copy"
+ ]
+}

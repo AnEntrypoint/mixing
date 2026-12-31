@@ -1,0 +1,420 @@
+{
+ "slug": "flat-mix",
+ "title": "Flat mix",
+ "section": "faults",
+ "summary": "Everything is audible and nothing happens. A flat mix lacks one or more of four things: hits that move, distance from front to back, change over time, or space between the sides.",
+ "choose": "Come here when the mix is clean and bores you. If it is only quiet, quiet-mix. If only the sides are missing, narrow-mix. If the song itself does not change from part to part, no mix will hide it: the arrangement guide covers sections and tension.",
+ "why": "The ear reports differences. A hit is loud against the moment before it, a voice is near against a pad that is far, a chorus is big against a small verse. Compression, limiting, the same reverb on every part and a loop that never changes each remove differences. Then every single sound can be good and the sum is a surface.",
+ "steps": [
+  "Bypass everything on the mix bus at matched loudness, then the compressors on the groups. If life comes back, that is the cause: half the reduction, attack 10 to 30 ms, release so that the needle is back before the next hit. On the bus 1 to 2 dB, 3 at the loudest hits. Past 4 dB kick and snare sink.",
+  "Play only the drums, then the full mix. If the drums are alive alone and dead in the mix, others cover their fronts: step 3. If they are dead alone, look at their wave. A flat row of blocks: less clipping and compression, or other samples. True peak minus short-term loudness of the full part under 8 dB says the same.",
+  "Count what clicks. If every part has a sharp front, none stands out. Leave the front to two or three parts, for instance kick, snare and lead, and take 3 to 6 dB of attack off the others (transient-shaping).",
+  "Close your eyes and point at the nearest and the farthest sound. If you cannot, there is no depth. Take the reverb off everything. Lead, kick, snare and bass stay dry. Give the back row 6 dB less level, a low-pass at 6 to 8 kHz and long reverb nearly as loud as the dry sound.",
+  "Press mono. If almost nothing changes, all stands in the middle: narrow-mix. If everything is wide, take half of it back to the middle.",
+  "Loop one bar in the middle of a section for a minute. Does anything move inside it? If not: a slow filter or pan drift on one long part over 1 to 4 bars, velocity differences of 2 to 4 dB on hats, level rides of 0.5 to 2 dB on the lead.",
+  "Read the short-term loudness of verse, chorus, break and drop and write it down. Less than 2 LU between the quietest and the loudest section is flat. Lower the small sections instead of raising the big ones: 3 to 6 LU for a song, 6 to 12 for a break in dance music.",
+  "Take nearly everything away for one beat to one bar before the main part. Let one tail or atmosphere stand. The next hit seems louder though no fader moved.",
+  "Match the loudness with your first version and compare after a break. Alive is not the same as louder."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "Each test removes one suspect. More than one may be true.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Mix bus and group compressors off, level matched",
+     "life returns",
+     "too much or too fast compression",
+     "half of it, attack 10 to 30 ms"
+    ],
+    [
+     "Peak minus loudness of the full part",
+     "under 8 dB",
+     "clipped or limited flat",
+     "undo the last stages, tips only"
+    ],
+    [
+     "Drums alone, then with all",
+     "alive alone, dead together",
+     "fronts covered",
+     "soften the fronts of others, duck side parts 2 to 4 dB"
+    ],
+    [
+     "Point at the nearest and farthest sound",
+     "you cannot",
+     "one common distance",
+     "dry front, 6 to 8 dB steps in dry to reverb"
+    ],
+    [
+     "Mono",
+     "no change",
+     "all in the middle",
+     "pan and widen a few parts (narrow-mix)"
+    ],
+    [
+     "Loop one bar for a minute",
+     "nothing moves",
+     "static sounds and levels",
+     "slow drift, velocities, rides"
+    ],
+    [
+     "Loudness of each section",
+     "under 2 LU apart",
+     "no contrast",
+     "lower the small parts by 2 to 6 dB"
+    ],
+    [
+     "The bar before the drop",
+     "as full as the drop",
+     "no breath",
+     "one beat to one bar nearly empty"
+    ],
+    [
+     "Low monitor level",
+     "it is flat only when quiet",
+     "normal hearing",
+     "judge punch at 70 to 76 dB"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Loudness over a dance track, flat and shaped",
+   "basis": "estimate",
+   "text": "Short-term loudness against bars. The loudest part is the same in both. In the shaped one the break is 9 LU lower and there is one nearly empty bar at 64, so the return is an event.",
+   "x": "bar",
+   "y": "LUFS short-term",
+   "low": -32,
+   "high": -8,
+   "lines": [
+    {
+     "name": "Flat",
+     "points": [
+      [
+       0,
+       -13
+      ],
+      [
+       16,
+       -12
+      ],
+      [
+       32,
+       -11
+      ],
+      [
+       48,
+       -12
+      ],
+      [
+       63,
+       -12
+      ],
+      [
+       64,
+       -11.5
+      ],
+      [
+       65,
+       -11
+      ],
+      [
+       96,
+       -11
+      ]
+     ],
+     "text": "2 LU in all"
+    },
+    {
+     "name": "Shaped",
+     "points": [
+      [
+       0,
+       -18
+      ],
+      [
+       16,
+       -14
+      ],
+      [
+       32,
+       -11
+      ],
+      [
+       47,
+       -11
+      ],
+      [
+       48,
+       -20
+      ],
+      [
+       56,
+       -18
+      ],
+      [
+       63,
+       -14
+      ],
+      [
+       64,
+       -30
+      ],
+      [
+       65,
+       -11
+      ],
+      [
+       96,
+       -11
+      ]
+     ],
+     "text": "same peak, a real break"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "The depth that was missing",
+   "basis": "estimate",
+   "text": "The same six parts after step 4. Three rows are enough. In the flat version all of them stood in the front row with the same reverb.",
+   "items": [
+    {
+     "name": "Kick and bass",
+     "pan": 0,
+     "width": 5,
+     "depth": 4,
+     "note": "dry"
+    },
+    {
+     "name": "Lead or voice",
+     "pan": 0,
+     "width": 15,
+     "depth": 14,
+     "note": "echo in place of reverb, pre-delay 40 ms or more"
+    },
+    {
+     "name": "Snare",
+     "pan": 0,
+     "width": 20,
+     "depth": 26,
+     "note": "short room, 0.5 to 0.9 s"
+    },
+    {
+     "name": "Guitar or keys",
+     "pan": -50,
+     "width": 15,
+     "depth": 45,
+     "note": "reverb 8 to 12 dB under the dry sound"
+    },
+    {
+     "name": "Arpeggio",
+     "pan": 50,
+     "width": 15,
+     "depth": 50,
+     "note": "the same room"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 90,
+     "depth": 85,
+     "note": "low-pass 7 kHz, reverb 0 to 4 dB under the dry sound"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Reduction on the mix bus",
+   "sweet": "1 to 2 dB, 3 at the loudest hits",
+   "range": "0 to 4 dB",
+   "below": "no fault",
+   "above": "kick and snare sink",
+   "moves": "jazz and score 0 to 1, rock and metal up to 4",
+   "basis": "several"
+  },
+  {
+   "name": "Attack of bus and group compressors",
+   "sweet": "10 to 30 ms",
+   "range": "3 to 100 ms",
+   "below": "fronts are flattened",
+   "above": "little happens",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Peak minus short-term loudness, full part, unlimited mix",
+   "sweet": "10 to 14 dB",
+   "range": "8 to 18 dB",
+   "below": "flat: here the fault begins",
+   "above": "loose hits",
+   "moves": "9 to 11 in dance music, 14 to 18 in acoustic music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts with a sharp front at once",
+   "sweet": "2 to 3",
+   "range": "1 to 5",
+   "below": "soft, sleepy",
+   "above": "nothing stands out",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness range (LRA) of a pop song",
+   "sweet": "4 to 7 LU",
+   "range": "3 to 15 LU",
+   "below": "no difference between sections",
+   "above": "quiet parts are lost in a car",
+   "moves": "score and classical over 15, club tracks often under 7",
+   "basis": "published"
+  },
+  {
+   "name": "Break under the drop, dance music",
+   "sweet": "6 to 12 LU",
+   "range": "3 to 20 LU",
+   "below": "the drop does not land",
+   "above": "the break is lost in a club",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rows of depth",
+   "sweet": "3",
+   "range": "2 to 4",
+   "below": "one wall",
+   "above": "a blur",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Empty moment before the main part",
+   "sweet": "1 beat to 1 bar",
+   "range": "an eighth to 2 bars",
+   "below": "not noticed",
+   "above": "the energy is gone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Movement inside a bar, long parts",
+   "sweet": "filter or pan drift of 5 to 20 %",
+   "range": "2 to 50 %",
+   "below": "static",
+   "above": "seasick",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With closed eyes you can point at three distances.",
+  "The snare makes you blink a little at normal level, at matched loudness with the reference.",
+  "Short-term loudness of the loudest and the quietest section differ by 3 LU or more, unless the style is a steady groove.",
+  "Loop any bar four times: you notice something new in the second round.",
+  "Bypassing the mix bus makes the mix looser, not livelier."
+ ],
+ "faults": [
+  {
+   "hear": "more punch on every track and it is flatter than before",
+   "cause": "no contrast between sharp and soft",
+   "fix": "give the fronts to two or three parts"
+  },
+  {
+   "hear": "loud and dead",
+   "cause": "limiter or clipper takes the tips of everything",
+   "fix": "back to the version before, then clip only drums (clip-to-zero)"
+  },
+  {
+   "hear": "drums far away though loud",
+   "cause": "attack of 1 ms on the drum group",
+   "fix": "10 to 30 ms, or less reduction"
+  },
+  {
+   "hear": "reverb was added for life, now it is grey",
+   "cause": "all parts moved back together",
+   "fix": "dry front, reverb only for the back row"
+  },
+  {
+   "hear": "the drop is a loop with one more layer",
+   "cause": "level grows by steps of nothing",
+   "fix": "take things away before it, bring the lead some bars later"
+  },
+  {
+   "hear": "right EQ, right dynamics, still flat",
+   "cause": "everything is mono",
+   "fix": "spread some leads and effects a little, see stereo-width"
+  },
+  {
+   "hear": "the groove is stiff",
+   "cause": "all hits equal in level and time",
+   "fix": "velocities 2 to 4 dB apart, a few ms of play (timing-and-tuning)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Punch below, calm above",
+   "change": "In a dense mix let the low band keep its hits (slower attack there) and use the bands above only to even out. The low hits then stand against something steady (multiband-compression)."
+  },
+  {
+   "name": "Parallel instead of insert",
+   "change": "Undo the squash and put a compressed copy 12 to 15 dB under the drums: body without losing the front."
+  },
+  {
+   "name": "Automation as the only cure",
+   "change": "No processing, only rides: verse -2 dB, chorus 0, pads -3 dB while the lead plays, last chorus with everything. Takes an hour and beats most tools (level-automation)."
+  },
+  {
+   "name": "Quiet music",
+   "change": "For beatless and acoustic pieces leave the long rise and the soft parts as they are. If density is needed, a gentle parallel copy with soft knee and an attack of 30 ms or more. Take out clicks and room noise first, since nothing hides them."
+  }
+ ],
+ "notes": [
+  "LRA measures how far sections differ, not how strong the drums are. A mix with great punch and one level all the way reads low.",
+  "Crest factor (peak minus average) of a single drum recording is 16 to 18 dB, of soft strings 6 to 8, of a full mix without limiter 10 to 13.",
+  "Meters built to one old standard read average levels 3 dB higher. Check the convention before you compare crest figures.",
+  "A live synth rings into the next bar. Print an atmosphere and cut it on the bar line if you want a clean edge before the drop.",
+  "Too clear can be flat as well: when all body and depth has been cleaned away, put some back."
+ ],
+ "refs": [
+  {
+   "name": "EBU Tech 3342, loudness range",
+   "url": "https://tech.ebu.ch/docs/tech/tech3342.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Mastering trends in 2024, study of 54 hit songs, July 2024",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "front-to-back",
+  "attack-and-release",
+  "levels-across-sections",
+  "level-automation",
+  "transient-shaping",
+  "mix-bus-chain",
+  "narrow-mix",
+  "level-matched-comparison"
+ ],
+ "terms": [
+  "flat",
+  "lifeless",
+  "no punch",
+  "no depth",
+  "two-dimensional",
+  "boring mix",
+  "squashed",
+  "static",
+  "over-compressed"
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "slug": "balance-with-pink-noise",
+ "title": "Balance with pink noise",
+ "section": "balance",
+ "summary": "A way to a first balance: play steady pink noise and raise each part alone until it is just heard above it. It takes minutes and gives a neutral start, not a finished mix.",
+ "choose": "When you have lost your judgement, sit in a strange room or on headphones, have forty tracks and no idea where to begin, or want a check on habits. A person with a clear picture of the piece is as fast with faders alone, see static-mix. Don't use it for the last balance, for music with large changes of level, or to decide who leads: noise has no taste.",
+ "why": "Pink noise has the same energy in each octave, so it falls by 3 dB per octave on an analyser without tilt. It hides every part in the same way (masking), whatever range the part lives in. If each part just rises above it, all parts are about equally easy to hear. That is a fair start for many sounds of one rank. But records are darker than pink noise and have an order of rank. So the result is always too bright, too light in the bass and without a leader, and it must be corrected in a known direction.",
+ "steps": [
+  "Prepare the parts: repairs done, rough low cuts, levels sane, no effects on the output. Loop the fullest section. If the parts jump in level, even them roughly first by hand.",
+  "Make a track with full-range pink noise, mono, at about -20 dBFS RMS (average level, not peak). Send it straight to the output. Set the monitor so that the noise is comfortable, as loud as quiet speech. Don't change either again.",
+  "Pull all faders down, solo noise and first part. Raise the kick from the bottom until you just make it out through the noise, and stop at the first point where you can follow it. If you hear it clearly, you are 3 dB too high.",
+  "Mute the kick and do the same with the next part, always alone against the noise, never with other parts. Go on through all. Ten seconds each. For groups that work as one instrument, such as a drum kit or stacked voices, balance them inside first and set the group.",
+  "For short sounds such as hats and claps wait for the hit you follow easily, not the loudest click. For long sounds listen to the body. For a voice you should notice that someone sings, without catching each word.",
+  "Switch the noise off and play everything. Turn the monitor up, since the parts are low. The first impression should be: orderly, flat, somewhat bright, nobody in front.",
+  "Correct in the known directions. Raise the lead or voice by 3 to 6 dB. Raise kick and bass together by 3 to 6 dB. Lower hats, shakers and bright noise by 2 to 5 dB. Lower pads and effects by 3 to 6 dB, as they should be missed, not noticed.",
+  "Pull all groups together so that the output peaks at -10 to -6 dBFS. Then delete the noise and go on by ear with the mute test and the quiet test of static-mix. Compare with a reference at the same loudness."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Pink noise against records",
+   "basis": "published",
+   "text": "Level on an analyser without tilt, both set to 0 at 100 Hz. Pink noise falls 3 dB per octave. The average of 772 number-one singles falls about 5 dB per octave from 100 Hz to 4 kHz. So a mix balanced to pink noise gets about 2 dB per octave brighter than a typical record: 10 dB over these five octaves.",
+   "x": "octaves above 100 Hz (5 = 3.2 kHz)",
+   "y": "dB",
+   "lines": [
+    {
+     "name": "Pink noise",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       -3
+      ],
+      [
+       2,
+       -6
+      ],
+      [
+       3,
+       -9
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       5,
+       -15
+      ]
+     ],
+     "text": "-3 dB per octave"
+    },
+    {
+     "name": "Average record",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       -5
+      ],
+      [
+       2,
+       -10
+      ],
+      [
+       3,
+       -15
+      ],
+      [
+       4,
+       -20
+      ],
+      [
+       5,
+       -25
+      ]
+     ],
+     "text": "-5 dB per octave"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Corrections after the noise is off",
+   "basis": "estimate",
+   "text": "How far to move each family from the point where it was just heard. Take half first, then listen.",
+   "unit": "dB, change of the fader after the noise pass",
+   "rows": [
+    {
+     "name": "Lead or voice",
+     "db": 5,
+     "note": "someone must lead"
+    },
+    {
+     "name": "Kick and bass",
+     "db": 4,
+     "note": "records carry more low end than pink noise"
+    },
+    {
+     "name": "Snare or clap",
+     "db": 2,
+     "note": "the backbeat"
+    },
+    {
+     "name": "Main chords",
+     "db": 0,
+     "note": "stay"
+    },
+    {
+     "name": "Second parts, arps",
+     "db": -1,
+     "note": ""
+    },
+    {
+     "name": "Hats, shakers",
+     "db": -3,
+     "note": "too bright by nature of the method"
+    },
+    {
+     "name": "Pads",
+     "db": -4,
+     "note": "steady sounds are heard early, so check by ear"
+    },
+    {
+     "name": "Effects, atmospheres",
+     "db": -5,
+     "note": "missed when muted, not noticed"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Setting it up",
+   "basis": "estimate",
+   "text": "The noise goes past all groups, so that no compressor reacts to it.",
+   "blocks": [
+    {
+     "name": "Noise track",
+     "set": "pink, mono, 20 Hz to 20 kHz, -20 dBFS RMS",
+     "why": "the yardstick"
+    },
+    {
+     "name": "Part, soloed",
+     "set": "fader up from the bottom, effects as they are",
+     "why": "one at a time"
+    },
+    {
+     "name": "Output",
+     "set": "empty",
+     "why": "a limiter would react to the noise"
+    },
+    {
+     "name": "Monitor",
+     "set": "noise at about 60 to 65 dBC, then fixed",
+     "why": "quiet noise tires less and hides enough"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Level of the noise",
+   "sweet": "-20 dBFS RMS",
+   "range": "-30 to -12 dBFS RMS",
+   "below": "faders end near the bottom, moves get coarse",
+   "above": "sum of the parts may clip, your ears tire",
+   "moves": "only shifts all parts together",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness in the room",
+   "sweet": "60 to 65 dBC",
+   "range": "50 to 75 dBC",
+   "below": "lows are lost before they are masked",
+   "above": "tiring within minutes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Where to stop",
+   "sweet": "first point at which you can follow the part",
+   "range": "3 dB either way",
+   "below": "part lost in the mix",
+   "above": "every part too loud, no order",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for a part",
+   "sweet": "10 s",
+   "range": "5 to 30 s",
+   "below": "you guess",
+   "above": "the ear learns the part and hears it ever lower",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole pass",
+   "sweet": "5 to 10 min for 30 tracks",
+   "range": "up to 20 min",
+   "below": "no fault",
+   "above": "noise fatigue, results drift",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lead after the pass",
+   "sweet": "+3 to +6 dB",
+   "range": "+1 to +9 dB",
+   "below": "flat, no front",
+   "above": "the rest falls off",
+   "moves": "more for a voice, less for instrumental layers",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick and bass after the pass",
+   "sweet": "+3 to +6 dB",
+   "range": "0 to +9 dB",
+   "below": "light, small",
+   "above": "boomy, eats headroom",
+   "moves": "club styles at the upper end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hats and bright percussion after the pass",
+   "sweet": "-5 to -2 dB",
+   "range": "-8 to 0 dB",
+   "below": "dull groove",
+   "above": "hiss, tired ears",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slope of the noise",
+   "sweet": "-3 dB per octave",
+   "range": "-3 to -5 dB per octave",
+   "below": "white noise is flat, 0 dB: highs come out far too loud",
+   "above": "lows are masked too strongly and end too loud",
+   "moves": "with 4.5 dB per octave fewer corrections are needed",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "With the noise back on, no part jumps out of it and none vanishes, before you make the corrections.",
+  "With the noise off you can point to every part at once. Afterwards, once corrected, one part leads.",
+  "On an analyser tilted by 4.5 dB per octave the corrected mix lies roughly level from 100 Hz to 4 kHz, see meters-and-analysers.",
+  "Repeat it on another day with four parts: the faders land within about 2 dB. If not, you listened too long.",
+  "Against a reference at the same loudness the lead and the low end stand in like proportion."
+ ],
+ "faults": [
+  {
+   "hear": "bright and thin all over",
+   "cause": "the method itself: pink noise is brighter than records",
+   "fix": "the corrections of step 7, or noise with a steeper slope"
+  },
+  {
+   "hear": "nobody leads",
+   "cause": "all parts were made equally audible",
+   "fix": "raise the lead, lower what shares its range"
+  },
+  {
+   "hear": "drums far too loud or too soft",
+   "cause": "you followed the click, or waited for the body to appear",
+   "fix": "set the kit as one group, then check it against the bass by ear"
+  },
+  {
+   "hear": "a pad fills everything",
+   "cause": "it was raised in small steps until it was clear",
+   "fix": "pads at the first trace of them, then 3 to 5 dB lower"
+  },
+  {
+   "hear": "all faders at the very bottom",
+   "cause": "noise too quiet or tracks too hot",
+   "fix": "trim the tracks by 10 dB, or noise at -20 dBFS"
+  },
+  {
+   "hear": "the voice comes and goes",
+   "cause": "it was set by its loudest words",
+   "fix": "set it by a middle phrase, then level-rides"
+  },
+  {
+   "hear": "bass comes out much too loud or missing in one room",
+   "cause": "a room mode hides or lifts it together with the noise",
+   "fix": "do the bass on headphones, see room-modes"
+  },
+  {
+   "hear": "it sounds worse than before",
+   "cause": "you had a good balance and threw it away",
+   "fix": "save a version first, use the method only on doubtful parts"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Only the doubtful parts",
+   "change": "Keep your balance and test two or three parts against noise. If one sits 6 dB away from the others, ask why."
+  },
+  {
+   "name": "Steeper noise",
+   "change": "Put a tilt on the noise so that it falls 4.5 to 5 dB per octave, close to the average of records. Fewer corrections, but the bass must be watched."
+  },
+  {
+   "name": "A finished track in place of noise",
+   "change": "Raise each part until it is just heard through a loop of a reference in the same style and key range. Gives a balance nearer to the style, but its rhythm hides some parts more than others."
+  },
+  {
+   "name": "Band-limited noise for the monitor",
+   "change": "Noise from 500 Hz to 2 kHz serves to set the monitor level, not to balance parts, because lows and highs would have no yardstick. See monitoring-level."
+  },
+  {
+   "name": "By measurement",
+   "change": "A program can do the same: measure the part and the noise in third-octave bands and raise the part until its strongest band stands about 0 to 3 dB over the noise in that band. Then apply the corrections by role."
+  },
+  {
+   "name": "Reference curve",
+   "change": "Shape the noise by the curve of a reference and compare the whole mix with it on an analyser. That is tone, not balance, see tonal-balance."
+  }
+ ],
+ "notes": [
+  "Common belief: pink noise gives the correct balance. It can't. It knows neither the song nor the style, and hit records are not pink. Its worth lies in removing habit for ten minutes.",
+  "Compare pictures only with one tilt. On a display without tilt pink noise slopes down, at 3 dB per octave it lies flat, at 4.5 dB it rises.",
+  "The average of the number-one singles covers 1950 to 2010, mostly pop and rock. Records after 2000 reach deeper and carry more lows, and all of them drop sharply below about 60 Hz. A sanity check, not a curve to match.",
+  "It also trains the ear. Skill with faders is separate from skill with EQ, and even experienced people can be weak at it. Rebuild balances often, see ear-training.",
+  "The ear gets used to steady noise. Take a break of a minute after every ten parts.",
+  "Headphones suit the method better than most rooms, because the lows of the noise reach you evenly.",
+  "White noise is the wrong noise: it has equal energy per hertz, so it rises by 3 dB per octave where pink noise is even, and hides the highs most."
+ ],
+ "refs": [
+  {
+   "name": "Spectral characteristics of popular commercial recordings 1950 to 2010, Pestana and others, AES 135th Convention, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "ATSC A/85, techniques for establishing and maintaining audio loudness, July 2026",
+   "url": "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Pro-Q help: spectrum analyzer, FabFilter",
+   "url": "https://fabfilter.com/help/pro-q/using/analyzer",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "static-mix",
+  "lead-and-backing",
+  "masking",
+  "tonal-balance",
+  "meters-and-analysers",
+  "ear-training",
+  "monitoring-level",
+  "reference-tracks"
+ ],
+ "terms": [
+  "pink noise mixing",
+  "noise mixing",
+  "masking threshold",
+  "quick balance",
+  "slope",
+  "tilt",
+  "3 dB per octave",
+  "calibration"
+ ]
+}

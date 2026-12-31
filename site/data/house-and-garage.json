@@ -1,0 +1,721 @@
+{
+ "slug": "house-and-garage",
+ "title": "House and garage",
+ "section": "styles",
+ "summary": "A complete mix plan at 124 beats a minute, with the values for garage at 130: kick and bass share the groove, warm chords breathe with the kick, a voice or a stab gives the tune, and the drums stay dry enough to swing.",
+ "choose": "For club music at 115 to 134 beats a minute with a kick on every beat, or a broken, swung kick in garage, in which the bass line and the chords carry feeling: deep, classic, tech, disco, piano, afro and pop house, UK garage. If the line hardly moves and the tone of the room leads take techno, if a wall of saws and a hook lead uplifting-trance, for a song with verses where the voice stands far in front pop.",
+ "why": "At 124 a beat lasts 484 ms and there are few parts, often a loop, a bass, a kick, a chord and a voice. So nothing can hide, and what counts is how the parts lean on each other in time. The kick owns the bottom, the bass sits an octave above it and answers on the off-beat, the chords step back at each kick and return. That small push and pull is the groove. Swing is part of it, and any long tail, slow compressor or echo that lies across it takes it away.",
+ "steps": [
+  "Note the times at 124: sixteenth 121 ms, eighth 242, dotted eighth 363, beat 484, bar 1935. At 130: 115, 231, 346, 462, 1846. Groups: kick, bass, main drums, tops and percussion, music (chords, stabs, samples), voices, returns (channels that hold only reverb or echo). If you start from loud stems, take them all down by 10 dB first.",
+  "Kick: weight 45 to 60 Hz, 150 to 230 ms long, soft to medium click. Channel peak -12 dBFS. One low lift is enough, 1 to 1.5 dB at its root, and light saturation for thickness. In garage cut under 30 Hz and dip a little near 2.5 and 5 kHz so that the swung hats have the top.",
+  "Bass: main weight at 65 to 120 Hz, notes between the kicks, each one ended before the next kick. Peak 1 dB under the kick, fuller than in other club styles. Lift it by 1 to 2 dB near 700 Hz until you can follow the line on a phone. A sub layer stays in mono, a middle layer an octave higher is cut under 100 Hz.",
+  "Duck the bass by 4 to 6 dB, fastest attack that doesn't click (2 to 5 ms if it does), back by the off-beat. A compressor release of about 80 ms does that, a sixth of the beat. You should not hear it. If the pump is meant to be heard, decide so now: 10 to 20 dB, and let bass and chords go down together.",
+  "Main drums: clap low cut about 250 Hz, off-beat open hat, closed hats 12 dB under the kick. Tops up to 700 Hz can go when a warm chord plays below. Set the swing before the levels: late hits seem softer. Then the drum group: 2:1, 20 ms attack, no more than 2 to 3 dB, and a crushed parallel copy 12 to 15 dB under the dry drums.",
+  "Chords and stabs: low cut 100 to 150 Hz, higher for bright stabs. Keep one warm part at 200 to 500 Hz, not three. Split keys at about 140 Hz and duck only the lower part to the kick, 4 to 6 dB, so that the hands of the player are not heard to pump. If the pump is the style, duck all of it.",
+  "Voice: in the drop 5 to 3 LU under the whole mix, in the break -2 LU. Low cut 100 to 120 Hz. Let the chords give way by 2 dB at 1 to 4 kHz while the voice sings (making-room-with-eq). In the drop echo and reverb at 5 to 10 % with a pre-delay of 60 to 100 ms: big hooks work nearly dry. More in the break.",
+  "Space: dry drums and one echo do more than a hall. Mono echo at an eighth, about 40 % feedback, fed by hats a little, chords more, a bell most. Add one short room (0.6 s) for the clap and one plate (1.2 to 1.8 s) for voice and keys. Low cut 250 Hz on the returns.",
+  "Make the drop large by what comes before: cut everything under about 240 Hz from intro or break and give it back on beat one. The first kick then feels far bigger at the same level.",
+  "Check: kick and bass alone for 16 bars, then add the chord, then the voice. If the groove gets stiffer with a part, that part is too long or too early, and seldom too loud. Then mono, small speaker, low volume."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the drop",
+   "basis": "estimate",
+   "text": "Peak of each part alone after its own processing. Bass, clap and percussion follow what is taught for club music, the rest are starting points of ours. In an instrumental the stab or the organ takes the place of the voice.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "-12 dBFS on the channel"
+    },
+    {
+     "name": "Bass",
+     "db": -1,
+     "note": "0 when the bass is the hook"
+    },
+    {
+     "name": "Lead voice",
+     "db": -4,
+     "note": "5 to 3 LU under the whole mix"
+    },
+    {
+     "name": "Clap or snare",
+     "db": -5,
+     "note": "tips clipped by up to 5 dB"
+    },
+    {
+     "name": "Piano, organ or chord stab",
+     "db": -6,
+     "note": "-9 while the voice sings"
+    },
+    {
+     "name": "Open hat, off-beat",
+     "db": -8,
+     "note": ""
+    },
+    {
+     "name": "Second hook, sample, bell",
+     "db": -9,
+     "note": "in the gaps of the voice"
+    },
+    {
+     "name": "Riser, at its end",
+     "db": -9,
+     "note": ""
+    },
+    {
+     "name": "Backing voices",
+     "db": -10,
+     "note": "wide, more room"
+    },
+    {
+     "name": "Shaker, congas, loop",
+     "db": -11,
+     "note": "-8 in afro and Latin kinds"
+    },
+    {
+     "name": "Closed hat",
+     "db": -12,
+     "note": "swing and accents 2 to 4 dB"
+    },
+    {
+     "name": "Pad or strings",
+     "db": -14,
+     "note": "-9 in the break"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -16,
+     "note": "13 to 16 LU under the whole mix"
+    },
+    {
+     "name": "Vinyl noise, room",
+     "db": -22,
+     "note": "low cut 200 Hz"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above, listener in front. Middle for beat, bass and voice. Keys and percussion spread to both sides in pairs of like weight.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 6,
+     "note": "mono, dry"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 12,
+     "note": "width only above 150 Hz"
+    },
+    {
+     "name": "Lead voice",
+     "pan": 0,
+     "width": 10,
+     "depth": 10,
+     "note": "dry in the drop"
+    },
+    {
+     "name": "Clap",
+     "pan": 0,
+     "width": 25,
+     "depth": 24,
+     "note": "room of 0.5 s"
+    },
+    {
+     "name": "Closed hat",
+     "pan": -15,
+     "width": 5,
+     "depth": 30,
+     "note": "nearly dry"
+    },
+    {
+     "name": "Open hat",
+     "pan": 12,
+     "width": 10,
+     "depth": 32,
+     "note": ""
+    },
+    {
+     "name": "Shaker",
+     "pan": 45,
+     "width": 10,
+     "depth": 40,
+     "note": "against the congas"
+    },
+    {
+     "name": "Congas, loop",
+     "pan": -45,
+     "width": 20,
+     "depth": 42,
+     "note": ""
+    },
+    {
+     "name": "Piano or organ",
+     "pan": 0,
+     "width": 65,
+     "depth": 40,
+     "note": "stereo, middle a little open"
+    },
+    {
+     "name": "Bell or sample",
+     "pan": 35,
+     "width": 20,
+     "depth": 45,
+     "note": "most echo"
+    },
+    {
+     "name": "Backing voices",
+     "pan": 0,
+     "width": 80,
+     "depth": 50,
+     "note": "pairs at 60 and more"
+    },
+    {
+     "name": "Echo",
+     "pan": 0,
+     "width": 20,
+     "depth": 60,
+     "note": "mono, behind the drums"
+    },
+    {
+     "name": "Strings, pad",
+     "pan": 0,
+     "width": 95,
+     "depth": 78,
+     "note": "low cut 250 Hz"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The bass",
+   "basis": "estimate",
+   "text": "The group that defines the style. Duck, low cut of the middle layer and the lift near 700 Hz are taught, the other amounts are ours.",
+   "blocks": [
+    {
+     "name": "Notes",
+     "set": "off-beats and gaps, each silent 10 to 30 ms before the next kick",
+     "why": "the best duck is a rest"
+    },
+    {
+     "name": "Sub layer",
+     "set": "sine, mono, low-pass 80 to 90 Hz, 2 to 4 dB under the middle layer",
+     "why": "weight only"
+    },
+    {
+     "name": "Middle layer",
+     "set": "low cut 100 Hz, slight drive: 1 to 3 dB off the peaks",
+     "why": "the line one sings"
+    },
+    {
+     "name": "Compressor, for played or lively lines",
+     "set": "3:1, attack 20 ms, release 100 ms, 2 to 4 dB",
+     "why": "notes of one size"
+    },
+    {
+     "name": "EQ on the group",
+     "set": "low cut 30 Hz, -2 dB near 250 Hz, +1 to +2 dB near 700 Hz",
+     "why": "clear on small speakers, room for chords"
+    },
+    {
+     "name": "Duck from the kick",
+     "set": "4 to 6 dB, attack 1 to 3 ms, release 80 ms",
+     "why": "back by the off-beat"
+    },
+    {
+     "name": "Fader",
+     "set": "1 dB under the kick, slow meter about equal",
+     "why": "warm, but the kick still leads"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "For a bass on A1 to E2 (55 to 82 Hz) over a kick at 48 Hz. The weak spot is 100 to 130 Hz, where the thump of the kick and the bass meet: only one of them is strong there.",
+   "rows": [
+    {
+     "name": "Kick, weight",
+     "from": 42,
+     "to": 70,
+     "core": [
+      45,
+      58
+     ],
+     "note": "alone at the bottom"
+    },
+    {
+     "name": "Bass, roots",
+     "from": 55,
+     "to": 120,
+     "core": [
+      65,
+      100
+     ],
+     "note": "mostly between the kicks"
+    },
+    {
+     "name": "Kick, thump",
+     "from": 95,
+     "to": 140,
+     "core": [
+      105,
+      125
+     ],
+     "note": "dip here if the bass is full"
+    },
+    {
+     "name": "Bass, line",
+     "from": 120,
+     "to": 900,
+     "core": [
+      150,
+      700
+     ],
+     "note": "lift near 700"
+    },
+    {
+     "name": "Chords, keys",
+     "from": 130,
+     "to": 6000,
+     "core": [
+      250,
+      2000
+     ],
+     "note": "one warm part at a time"
+    },
+    {
+     "name": "Voice",
+     "from": 120,
+     "to": 12000,
+     "core": [
+      400,
+      4000
+     ],
+     "note": "clear at 1 to 4 kHz"
+    },
+    {
+     "name": "Clap",
+     "from": 250,
+     "to": 9000,
+     "core": [
+      1000,
+      3500
+     ],
+     "note": ""
+    },
+    {
+     "name": "Rims, congas",
+     "from": 170,
+     "to": 6000,
+     "core": [
+      300,
+      2000
+     ],
+     "note": ""
+    },
+    {
+     "name": "Bells, stabs",
+     "from": 500,
+     "to": 8000,
+     "core": [
+      1200,
+      4000
+     ],
+     "note": ""
+    },
+    {
+     "name": "Hats, shaker",
+     "from": 750,
+     "to": 16000,
+     "core": [
+      6000,
+      12000
+     ],
+     "note": "soft, not sharp"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What goes down on each kick",
+   "basis": "estimate",
+   "text": "124 BPM, gain over one beat, kick at 0. The first two are not noticed as movement. The third is the pump that is meant to be heard: it comes back only just before the next kick. Depth of the bass duck is taught, the curves are ours.",
+   "low": -16,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Bass",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       -5
+      ],
+      [
+       50,
+       -5
+      ],
+      [
+       90,
+       -3.1
+      ],
+      [
+       130,
+       -1.9
+      ],
+      [
+       170,
+       -1.1
+      ],
+      [
+       242,
+       -0.5
+      ],
+      [
+       330,
+       -0.2
+      ],
+      [
+       484,
+       0
+      ]
+     ],
+     "text": "5 dB, whole again by the off-beat"
+    },
+    {
+     "name": "Low part of the chords",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       -4
+      ],
+      [
+       40,
+       -4
+      ],
+      [
+       100,
+       -2
+      ],
+      [
+       160,
+       -1
+      ],
+      [
+       242,
+       -0.4
+      ],
+      [
+       484,
+       0
+      ]
+     ],
+     "text": "4 dB, only under 140 Hz"
+    },
+    {
+     "name": "Bass and pads as a pump",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       -14
+      ],
+      [
+       80,
+       -14
+      ],
+      [
+       160,
+       -10
+      ],
+      [
+       242,
+       -6.5
+      ],
+      [
+       320,
+       -3.8
+      ],
+      [
+       400,
+       -1.6
+      ],
+      [
+       484,
+       0
+      ]
+     ],
+     "text": "14 dB, a slow swell"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Bass peak under the kick",
+   "sweet": "1 dB",
+   "range": "-1 to 4 dB",
+   "below": "bass leads and the floor loses the pulse, fine in bass-led kinds",
+   "above": "thin, all thump",
+   "basis": "estimate",
+   "moves": "fuller than in trance and techno"
+  },
+  {
+   "name": "Duck of the bass, not to be noticed",
+   "sweet": "4 to 6 dB, back within 242 ms",
+   "range": "2 to 8 dB",
+   "below": "kick and bass blur",
+   "above": "limps",
+   "basis": "several",
+   "moves": "garage 4 to 5 dB on the sub, fastest attack"
+  },
+  {
+   "name": "Pump that is meant to be heard",
+   "sweet": "10 to 20 dB, back over an eighth to a beat",
+   "range": "6 dB to silence",
+   "below": "sounds like a mistake",
+   "above": "holes, chords lose their body",
+   "basis": "estimate",
+   "moves": "set it with bass and chords together"
+  },
+  {
+   "name": "Low cut on all but kick and bass",
+   "sweet": "100 to 120 Hz",
+   "range": "80 to 250 Hz",
+   "below": "the low end wanders with the chords",
+   "above": "cold, thin",
+   "basis": "published",
+   "moves": "samples with their own bass need more"
+  },
+  {
+   "name": "Drum group, gain reduction",
+   "sweet": "2 to 3 dB at most",
+   "range": "0 to 4 dB",
+   "below": "loose, which can be right",
+   "above": "swing gets flat",
+   "basis": "once"
+  },
+  {
+   "name": "Crushed copy under the dry drums",
+   "sweet": "-15 to -12 dB",
+   "range": "-24 to -8 dB",
+   "below": "no body",
+   "above": "noisy, hats swell",
+   "basis": "several"
+  },
+  {
+   "name": "Swing of the sixteenths",
+   "sweet": "54 to 60 % in house, about 68 % in garage",
+   "range": "50 to 70 %",
+   "below": "straight",
+   "above": "limps like a triplet",
+   "basis": "estimate",
+   "moves": "at 68 % every second sixteenth comes 42 ms late at 130"
+  },
+  {
+   "name": "Echo in place of a reverb",
+   "sweet": "an eighth, mono, about 40 % feedback",
+   "range": "eighth to quarter, 20 to 60 %",
+   "below": "dry",
+   "above": "covers the swing",
+   "basis": "once",
+   "moves": "sends in one worked beat: hats -25 dB, chords -15, bell -10"
+  },
+  {
+   "name": "Lead voice in the drop against the whole mix",
+   "sweet": "-5 to -3 LU",
+   "range": "-7 to -2 LU",
+   "below": "words get lost",
+   "above": "beat becomes a backing",
+   "basis": "estimate",
+   "moves": "about -2 in the break"
+  },
+  {
+   "name": "All returns against the whole mix",
+   "sweet": "-16 to -13 LU",
+   "range": "-22 to -9 LU",
+   "below": "bare",
+   "above": "groove in fog",
+   "basis": "estimate",
+   "moves": "deep kinds -13 to -11"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter, drop",
+   "sweet": "10 to 12 dB",
+   "range": "8 to 15 dB",
+   "below": "flat already",
+   "above": "kick alone steers the limiter",
+   "basis": "estimate",
+   "moves": "deep and classic kinds 12 to 14"
+  },
+  {
+   "name": "Loudness of the finished master, drop",
+   "sweet": "-8 to -6 LUFS short-term",
+   "range": "-11 to -5 LUFS",
+   "below": "quieter than its neighbours",
+   "above": "swing and voice get flat",
+   "basis": "estimate",
+   "moves": "deep, soulful and garage kinds -10 to -8"
+  }
+ ],
+ "right": [
+  "Kick, bass and clap for two minutes: you nod with the bass, not with the kick alone.",
+  "Pull the chords out: the low end does not change. If it gets clearer, their low cut is too low.",
+  "On a phone you can sing the bass line.",
+  "The peak of kick and bass together stays within 1 dB of the kick alone.",
+  "Bypass the drum compressor at matched level: if the beat swings more without it, take it out.",
+  "At a whisper you hear voice or hook, clap and bass."
+ ],
+ "faults": [
+  {
+   "hear": "the beat runs, but it doesn't bounce",
+   "cause": "bass notes or tails lie across the kick",
+   "fix": "shorten notes, then set the duck so that it is back at the off-beat"
+  },
+  {
+   "hear": "one hears the bass breathe where nobody wanted it",
+   "cause": "duck deeper than 6 dB or release too long",
+   "fix": "half the depth, or duck only what lies under 120 Hz"
+  },
+  {
+   "hear": "swung hits get blurred",
+   "cause": "an echo at a sixteenth or dotted eighth lands on the straight grid beside the swung hits",
+   "fix": "echo at an eighth or a quarter, those keep the swing"
+  },
+  {
+   "hear": "low end is thick and still has no punch",
+   "cause": "kick and bass both strong at 100 to 130 Hz",
+   "fix": "dip one of them there by 2 to 4 dB, shorten the kick"
+  },
+  {
+   "hear": "warm chords turn to mud in the drop",
+   "cause": "piano, pad, sample and bass at 200 to 400 Hz",
+   "fix": "one warm part, others low cut at 300 Hz"
+  },
+  {
+   "hear": "layers of kicks or snares sound smaller together",
+   "cause": "their bottoms cancel",
+   "fix": "one job for each layer: low, body, click. Only one of them keeps its lows"
+  },
+  {
+   "hear": "a sampled loop brings its own kick and boom",
+   "cause": "low part of the sample still there",
+   "fix": "low cut 150 to 250 Hz, duck it 2 to 4 dB (loops-and-breaks)"
+  },
+  {
+   "hear": "the voice sits on top and doesn't belong",
+   "cause": "dry voice, wet band, or no give in the chords",
+   "fix": "short plate shared with the keys, dip in the chords while it sings"
+  }
+ ],
+ "variants": [
+  {
+   "name": "UK garage, 124 to 132",
+   "change": "Kick pattern broken, swing near 68 %. Rims only from 170 Hz to 6 kHz, hats cut under 750 Hz, other tops up to 700. Sub ducked 4 to 5 dB, bass stabs cut under 100 Hz, dry drums with the eighth echo. The bass line leads: 0 dB peak against the kick, and the snare on 2 and 4 at -3 dB."
+  },
+  {
+   "name": "Deep house, 118 to 124",
+   "change": "The one low lift goes to the root of the kick, 44 to 48 Hz. Keys split near 137 Hz, only their lower part ducks. Crushed drum copy at -15 dB. Longer rooms (1.5 to 2.5 s), softer top, 2 dB less master level."
+  },
+  {
+   "name": "Micro and tech house",
+   "change": "Kick with a crushed parallel copy cut under 50 Hz, 12 dB lower. Stabs cut only under about 55 Hz, since they carry body here. Sub ducked very fast. One percussion, one pluck: the work lies in lengths and in levels of 0.5 to 1 dB."
+  },
+  {
+   "name": "Pump from the mix bus",
+   "change": "No ducker anywhere: the kick drives a bus compressor on the whole mix, 4:1, release to the beat, 3 to 6 dB, no filter in its detector. Works only if the kick is clearly the loudest thing in the lows. Hold a layered bass by a moving cut near 70 Hz ahead of it. Shape sections by rides of up to 1 dB in front of the compressor. See mix-bus-chain."
+  },
+  {
+   "name": "Disco and sample house",
+   "change": "The sample is the band. Low cut it at 100 to 150 Hz, new kick and bass below, 3 dB of slow multiband compression to keep it level, piano and guitars ducked by the kick."
+  },
+  {
+   "name": "Festival and pop house",
+   "change": "Kick in up to five layers, snare in up to eight, but one distorted kick carries all the lows. Snare body at 200 to 250 Hz. Tips 6 to 12 dB over the ceiling are clipped before the last limiter adds a little, since a limiter alone eats attacks. Voice almost dry in the hook."
+  },
+  {
+   "name": "Afro and Latin kinds",
+   "change": "Percussion rises to -8 or -6 dB and becomes the lead. Pan players 30 to 70 % out, low cut the drums at 80 to 120 Hz, kick softer and rounder, 2 to 3 dB less duck."
+  }
+ ],
+ "notes": [
+  "Few parts is normal here. A track that seems full is often a loop, a bass, a kick and one voice, and the work lies in groove and balance.",
+  "With swing an echo at an even number of sixteenths keeps the feel, one at an odd number breaks it: late hits are repeated on early places and the reverse.",
+  "A chord that is too busy for the voice needs fewer notes or a longer gap, not a deeper dip.",
+  "A sampled kick rarely needs compression. One maker's recipe is 4:1, 3 to 4 ms attack, 150 to 200 ms release, 3 to 4 dB.",
+  "In one measured set of ten charting dance songs the loudest passages averaged -6.1 LUFS short-term (from -8.6 to -4.5), the whole files -8.3. Finished house masters in two worked mixes stood at -7 to -5 dB RMS, but the mixes they began with at no more than -15. Loudness comes last.",
+  "The leading low part at -10 or -12 dBFS is only a start. Whichever leads, kick or bass, is set first and stays the loudest peak.",
+  "Leave an intro and an outro of 16 to 32 bars with drums, and keep the bass out of them, so that two tracks never sound two bass lines at once.",
+  "Left for mastering: loudness, ceiling, 1 dB of tone. The bounce between kick and bass, muddy chords and the level of the voice are settled here (preparing-for-mastering)."
+ ],
+ "refs": [
+  {
+   "name": "Tempo and genre, Learning Music, Ableton",
+   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Tempo in music, Native Instruments",
+   "url": "https://blog.native-instruments.com/tempo-in-music/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "How to mix low end in dance music, Audient",
+   "url": "https://audient.com/hi/tutorial/how-to-mix-low-end-in-dance-music/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "How to mix electronic music, Waves",
+   "url": "https://www.waves.com/how-to-mix-electronic-music",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "kick-and-bass",
+  "kick-and-bass-ducking",
+  "piano-and-keys",
+  "loops-and-breaks",
+  "vocal-level",
+  "parallel-compression",
+  "mix-bus-chain",
+  "drum-group"
+ ],
+ "terms": [
+  "house",
+  "deep house",
+  "tech house",
+  "UK garage",
+  "2-step",
+  "speed garage",
+  "disco house",
+  "piano house",
+  "afro house",
+  "microhouse",
+  "pumping",
+  "sidechain",
+  "swing",
+  "124 BPM"
+ ]
+}

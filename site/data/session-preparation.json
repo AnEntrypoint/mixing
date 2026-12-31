@@ -1,0 +1,338 @@
+{
+ "slug": "session-preparation",
+ "title": "Session preparation",
+ "section": "prepare",
+ "summary": "Everything done before the first mixing decision: a safe copy, tidy tracks, true routing, matched levels, printed effects. It takes under an hour and saves many.",
+ "choose": "Before every mix, your own project or files from someone else. Do it in one go, as a job of its own, and decide nothing about the sound while doing it. Skip most of it only when a mix-template already gave the project its order. If parts are missing, out of tune or badly played, go back to the arrangement first: preparation makes a mix possible, not a weak song good.",
+ "why": "Mixing is a long row of small comparisons, and each one is remembered for a few seconds only. If you must first look for a track, wonder where it is routed or wait for the computer, the comparison is gone. Order also shows faults that were hidden: a channel that runs past its group, a sound doubled by accident, a boost set weeks ago and forgotten.",
+ "steps": [
+  "Save a copy under a new name with a number or date, and leave the writing version alone. Copy all audio into the project's own folder, so that nothing hangs on a drive that may be missing.",
+  "Export or import the rough mix, the version everyone has been hearing, and put it on its own track straight to the output. Listen to it once from start to end and write down what must not be lost. That is the first thing your mix has to beat.",
+  "Check the basics: tempo, start point, sample rate, pan law (how far a sound is turned down in the middle). Files from others must all begin at the same moment. Play them together once and listen for flams, missing parts and wrong lengths. Mark verse, chorus, drop and break on the timeline.",
+  "Name every track by what one hears (\"snare top\", \"pad high\", not \"audio 27\"). Colour by family and sort from left to right: drums, bass, music, leads, voices, effects. Switch off and hide what is not used. Delete nothing in this copy that exists nowhere else.",
+  "Read the mixer from left to right and look at the output of each channel. Send each to its group (a channel that collects several others). Tracks slip past their groups in the rush of writing. Before you move a channel into a group, read that group's fader and effects: at -6 dB on the group the part drops by 6 dB.",
+  "Open every EQ, compressor and widener left from writing. Look for large boosts and raised faders set in a hurry. Bypass each one with the whole track playing. If you don't miss it, take it off. Removing an old boost comes before any new cut elsewhere.",
+  "Print (render to audio) parts that are heavy on the computer or change on every pass. Add 8 bars of tail for echo and reverb, 16 for very long sounds, none for short dry ones. If the effect matters to the part, print it with a dry copy beside it. A part with chance in it (random modulation) gets several prints: choose one, or the balance of today won't fit tomorrow. Check that the print holds the effect. Keep the editable original, off and hidden, in a group of its own.",
+  "Play the loudest part and bring all channels to a sane level, see gain-staging. Then do the repairs: clean-up-and-editing, noise-and-hum, timing-and-tuning. Gate or expand noisy sources at the start of their chain: each later compressor with make-up lifts what is left (noise-and-hum).",
+  "Turn the buffer up, switch delay compensation on, load two or three reference-tracks on a track that bypasses the output chain, save, and take a break. The next thing you touch is a fader. Set the clips of the references to raw, without fitting to the tempo of the project, or they sound slower, lower and duller than they are."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "From raw project to ready session",
+   "basis": "estimate",
+   "text": "The order of the work with a time for a song of 40 to 60 tracks. Each step makes the next one quicker.",
+   "blocks": [
+    {
+     "name": "Copy and collect",
+     "set": "new name, all audio inside, 5 min",
+     "why": "nothing can be lost"
+    },
+    {
+     "name": "Listen and note",
+     "set": "rough mix once through, 5 min",
+     "why": "what must stay, what bothers"
+    },
+    {
+     "name": "Name, colour, sort",
+     "set": "6 to 8 families, 10 min",
+     "why": "you find a track in one second"
+    },
+    {
+     "name": "Route",
+     "set": "every channel to a group, 5 min",
+     "why": "one fader for each family"
+    },
+    {
+     "name": "Clear old settings",
+     "set": "bypass each leftover effect, 10 min",
+     "why": "forgotten boosts are the first cause of mud"
+    },
+    {
+     "name": "Print",
+     "set": "tail 8 bars, dry copy beside, 10 min",
+     "why": "steady playback, free computer"
+    },
+    {
+     "name": "Level and repair",
+     "set": "peaks near -12 dBFS, clicks, noise, tuning, 10 min and more",
+     "why": "faults don't interrupt the mix"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What the pan law changes",
+   "basis": "worked",
+   "text": "A sound in the middle against the same sound hard on one side. The middle column is what the ear gets from two speakers, the right one is left and right added into one channel.",
+   "head": [
+    "Law",
+    "From two speakers",
+    "Summed to mono",
+    "Use"
+   ],
+   "rows": [
+    [
+     "-3 dB",
+     "0 dB, even",
+     "+3 dB",
+     "moves between the speakers, music heard in stereo"
+    ],
+    [
+     "-4.5 dB",
+     "-1.5 dB",
+     "+1.5 dB",
+     "in doubt: small errors both ways"
+    ],
+    [
+     "-6 dB",
+     "-3 dB",
+     "0 dB, even",
+     "when mono decides"
+    ],
+    [
+     "0 dB",
+     "+3 dB",
+     "+6 dB",
+     "old projects made that way, else avoid"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "A track layout that works",
+   "basis": "estimate",
+   "text": "Left to right in the mixer. The same order in every project lets the hand find a part without reading.",
+   "head": [
+    "Family",
+    "Holds",
+    "Prepare"
+   ],
+   "rows": [
+    [
+     "Drums",
+     "kick, snare, hats, toms, room",
+     "check polarity between microphones"
+    ],
+    [
+     "Percussion",
+     "loops, shakers, fills",
+     "name each loop by its role"
+    ],
+    [
+     "Bass",
+     "sub, main, distorted copy",
+     "one mono track for the lowest octave"
+    ],
+    [
+     "Music",
+     "guitars, keys, pads, strings",
+     "print slow effects"
+    ],
+    [
+     "Leads",
+     "main line, answers",
+     "mark the bars where each one leads"
+    ],
+    [
+     "Voices",
+     "lead, doubles, backing",
+     "finished takes only, breaths left in"
+    ],
+    [
+     "Effects",
+     "rises, hits, atmospheres",
+     "print with full tail"
+    ],
+    [
+     "Shared spaces",
+     "reverbs, echoes",
+     "named by length, such as room 0.8 s"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Time for the whole preparation",
+   "sweet": "30 to 60 min",
+   "range": "10 min to half a day",
+   "below": "you hunt for tracks all through the mix",
+   "above": "you are mixing without having decided to",
+   "moves": "number of tracks, how many people made the files",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail on printed parts",
+   "sweet": "8 bars, long sounds 16, short dry ones 0",
+   "range": "1 to 32 bars",
+   "below": "echo and reverb are chopped",
+   "above": "only wasted space",
+   "moves": "longer at high tempo: 8 bars at 140 beats a minute are 13.7 s",
+   "basis": "once"
+  },
+  {
+   "name": "Pan law",
+   "sweet": "-4.5 dB if unsure",
+   "range": "-6 to -3 dB",
+   "below": "hard-panned parts jump forward against the middle",
+   "above": "the middle gets loud in mono",
+   "moves": "keep the law the project was written with",
+   "basis": "once"
+  },
+  {
+   "name": "Audio buffer while mixing",
+   "sweet": "512 to 1024 samples",
+   "range": "256 to 2048 samples",
+   "below": "crackles that sound like clipping",
+   "above": "faders and knobs answer late: 2048 samples at 48 kHz are 43 ms",
+   "moves": "lower while recording",
+   "basis": "estimate"
+  },
+  {
+   "name": "Computer load",
+   "sweet": "under 60 %",
+   "range": "up to 80 %",
+   "below": "no fault",
+   "above": "drop-outs, a playback you can't trust",
+   "moves": "print heavy parts first",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sample rate",
+   "sweet": "that of the recordings, 44.1 or 48 kHz",
+   "range": "44.1 to 96 kHz",
+   "below": "lost top octave, aliasing",
+   "above": "load without audible gain",
+   "moves": "48 kHz when film or video will use it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Saved versions",
+   "sweet": "one per day and one before each drastic step",
+   "range": "one per week to one per hour",
+   "below": "no way back when yesterday was better",
+   "above": "nobody knows which one was good",
+   "moves": "write one line on what changed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Faders in view for the last balance",
+   "sweet": "6 to 10 groups",
+   "range": "4 to 16",
+   "below": "too coarse: you must open groups again",
+   "above": "you fiddle with single sounds",
+   "moves": "dense productions need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Start offset between files",
+   "sweet": "0 samples",
+   "range": "0 to 1 ms",
+   "below": "cannot be lower",
+   "above": "hollow sound between tracks that share a source, later a flam",
+   "moves": "",
+   "basis": "worked"
+  }
+ ],
+ "right": [
+  "Every channel ends in a group, and with all groups muted there is silence. Anything still heard is routed past them.",
+  "Every track plays when you solo its group, once, and none plays twice.",
+  "With all faders as they were, the prepared session sounds the same as the rough mix, or you know why not.",
+  "You can name what each track does without soloing it.",
+  "The project plays from start to end twice with no crackle, and both passes sound the same."
+ ],
+ "faults": [
+  {
+   "hear": "one part ignores the group's ducking or EQ",
+   "cause": "its output goes straight to the main output",
+   "fix": "read the mixer left to right and look at every output"
+  },
+  {
+   "hear": "the balance changed after tidying",
+   "cause": "the new group's fader was not at 0 dB, or its effects now act on the part",
+   "fix": "set the group to 0 dB and bypassed first, or raise the part by what the group takes"
+  },
+  {
+   "hear": "centre and sides stand differently than in the other program",
+   "cause": "different pan law",
+   "fix": "set the old law, or move hard-panned parts by up to 3 dB"
+  },
+  {
+   "hear": "reverb stops dead at the end of a printed part",
+   "cause": "rendered without tail",
+   "fix": "print again with 8 to 16 bars"
+  },
+  {
+   "hear": "a thin or hollow drum or guitar",
+   "cause": "two copies of the same sound a few samples apart, or one inverted",
+   "fix": "line them up or delete one, see phase-and-polarity"
+  },
+  {
+   "hear": "mud that no cut cures",
+   "cause": "a forgotten low boost on some pad or atmosphere",
+   "fix": "open each EQ in the low mids and take old boosts off first"
+  },
+  {
+   "hear": "crackles at random places",
+   "cause": "buffer too small or load too high",
+   "fix": "1024 samples, print heavy parts"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Your own project, just written",
+   "change": "The sounds carry their processing already. Keep what makes the sound, clear what was only a quick balance: faders, low boosts, limiters on the output. Then print most of it, so that you stop designing."
+  },
+  {
+   "name": "Files from someone else",
+   "change": "Ask for the rough mix, tempo and key, all files from bar 1 at the same rate, 24 bit or 32-bit float, dry versions of anything with heavy reverb, and no processing on the output. Check mono parts that come as two-channel files: turn them back into one channel."
+  },
+  {
+   "name": "Work inside one group",
+   "change": "Show only the family you are working on, as if it were the whole project, while you still hear the full mix. Keeps a session of 150 tracks manageable."
+  },
+  {
+   "name": "Second screen, saved layouts",
+   "change": "Mixer and meters on a screen of their own, timeline on the other. Level and spectrum stay in view and no window is opened in the middle of a decision. On one screen, save layouts under keys: kick, bass and their ducker; mixer and meters; the timeline alone."
+  },
+  {
+   "name": "Render and start clean",
+   "change": "If the project is at its limit, print groups or single tracks and mix in an empty project. See stem-mixing for what you give up by it."
+  }
+ ],
+ "notes": [
+  "Preparation and mixing want different heads. If a decision about the sound comes up while tidying, write it down and go on.",
+  "Mono sounds as mono tracks: a two-channel file with the same sound on both sides costs load and invites wideners that have nothing to work with.",
+  "Save the finished order as an empty project. After two or three songs that is your mix-template.",
+  "Versions are what makes it safe to tick a step off and not go back: if the result displeases the next day, open the earlier file. See revisions-and-recall.",
+  "Turn off the output limiter that was used while writing, but note its setting. If the song was written into it, see mixing-into-a-chain.",
+  "Two takes that share a source (microphone and direct line, top and bottom of a snare) belong side by side, so that you can check them against each other.",
+  "Kick and bass printed together in blocks keep their phase in every section. Leave fills on the sampler. A second snare with more room is a copy on its own channel, no automation needed.",
+  "Work with the tools that came with the program wherever they do the job. They are light, you know them, and the mix opens complete in a year or on another computer."
+ ],
+ "related": [
+  "gain-staging",
+  "routing-and-groups",
+  "clean-up-and-editing",
+  "mix-template",
+  "order-of-mixing",
+  "revisions-and-recall",
+  "reference-tracks",
+  "latency-and-alignment"
+ ],
+ "terms": [
+  "mix prep",
+  "session setup",
+  "track naming",
+  "colour coding",
+  "printing",
+  "freezing",
+  "bounce",
+  "pan law",
+  "buffer size",
+  "rough mix",
+  "importing multitracks",
+  "tail"
+ ]
+}

@@ -1,0 +1,565 @@
+{
+ "slug": "mono-compatibility",
+ "title": "Mono compatibility",
+ "section": "stereo",
+ "summary": "Making sure that the song still works when left and right are added to one: phones, kitchen speakers, many clubs, shops, and listeners standing beside one speaker. What may get lost, what never may, how to find the cause and repair it.",
+ "choose": "Check every mix, first after panning and widening, then before you hand over. Mixing in mono for a while also helps to hear masking and levels, whatever the song is for. It is not a reason to make the song narrow: the stereo version is the one most people judge, mono must only survive. For music made only for headphones or for immersive playback the check is softer, but a fold-down happens there too (immersive-and-binaural).",
+ "why": "One speaker plays half of left plus right. What is equal on both sides stays at its level. What sits hard at one side loses 3 dB against the middle, on average, and so does anything whose sides are unrelated, such as a wide reverb. That is normal and harmless. What is opposite on both sides cancels. A copy that comes late cancels at some frequencies and doubles at others. So the danger is not width as such, but width made from a shifted or inverted copy of one sound.",
+ "steps": [
+  "Put a mono switch at the very end of the monitoring path, not in the mix: half of left plus right to both speakers, or better to one. A width control at 0 % does the same. Name it clearly, so that it is never left on in an export.",
+  "Play the fullest section and switch every 5 to 10 seconds. The size may shrink. The order may not change: what was loudest stays loudest, the lead stays in front, the bass stays as heavy.",
+  "Go through all sections, intro and breaks too, once in stereo and once in mono. Write down each part that gets hollow, thin or vanishes.",
+  "Take these parts one at a time, solo, stereo against mono. Down by 0 to 3 dB with the same tone: leave it. More than 3 dB, or another tone: it has copies working against each other.",
+  "Find the cause. Switch off its wideners, choruses, short delays and unison spread one by one while mono is on. The one whose removal brings the part back is the cause. If none is, flip the polarity of one side: if the part comes back, the recording or a cable is inverted.",
+  "Repair in this order: less of the effect, a higher lower limit for it, another way to make the width (stereo-width has the table), a dry copy in the middle 6 to 10 dB under the wide sound, or the better one of the two sides on both.",
+  "Check the lows apart: low-pass the whole mix at 120 Hz and switch. Nothing at all may change (low-end-in-mono).",
+  "Read a correlation meter by band and by group, not only for the mix: a strong kick in the middle hides a pad that is out of phase.",
+  "Listen for 3 minutes on one small speaker at low volume. If you can name the hook, the words, the beat and the bass line, stop."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Correlation and what mono costs",
+   "basis": "worked",
+   "text": "For a sound that is equally strong on both sides. Unrelated sides (0) lose 3 dB, which is normal. Below 0 the loss grows quickly. At -0.5 it is 6 dB, at -1 silence.",
+   "x": "correlation",
+   "y": "dB lost or kept",
+   "low": -14,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Level in mono",
+     "points": [
+      [
+       -0.9,
+       -13.0
+      ],
+      [
+       -0.85,
+       -11.2
+      ],
+      [
+       -0.8,
+       -10.0
+      ],
+      [
+       -0.75,
+       -9.0
+      ],
+      [
+       -0.7,
+       -8.2
+      ],
+      [
+       -0.65,
+       -7.6
+      ],
+      [
+       -0.6,
+       -7.0
+      ],
+      [
+       -0.55,
+       -6.5
+      ],
+      [
+       -0.5,
+       -6.0
+      ],
+      [
+       -0.45,
+       -5.6
+      ],
+      [
+       -0.4,
+       -5.2
+      ],
+      [
+       -0.35,
+       -4.9
+      ],
+      [
+       -0.3,
+       -4.6
+      ],
+      [
+       -0.25,
+       -4.3
+      ],
+      [
+       -0.2,
+       -4.0
+      ],
+      [
+       -0.15,
+       -3.7
+      ],
+      [
+       -0.1,
+       -3.5
+      ],
+      [
+       -0.05,
+       -3.2
+      ],
+      [
+       0.0,
+       -3.0
+      ],
+      [
+       0.05,
+       -2.8
+      ],
+      [
+       0.1,
+       -2.6
+      ],
+      [
+       0.15,
+       -2.4
+      ],
+      [
+       0.2,
+       -2.2
+      ],
+      [
+       0.25,
+       -2.0
+      ],
+      [
+       0.3,
+       -1.9
+      ],
+      [
+       0.35,
+       -1.7
+      ],
+      [
+       0.4,
+       -1.5
+      ],
+      [
+       0.45,
+       -1.4
+      ],
+      [
+       0.5,
+       -1.2
+      ],
+      [
+       0.55,
+       -1.1
+      ],
+      [
+       0.6,
+       -1.0
+      ],
+      [
+       0.65,
+       -0.8
+      ],
+      [
+       0.7,
+       -0.7
+      ],
+      [
+       0.75,
+       -0.6
+      ],
+      [
+       0.8,
+       -0.5
+      ],
+      [
+       0.85,
+       -0.3
+      ],
+      [
+       0.9,
+       -0.2
+      ],
+      [
+       0.95,
+       -0.1
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "text": "0 dB at +1, -1.2 at +0.5, -3 at 0, -6 at -0.5"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What each kind of width leaves in mono",
+   "basis": "worked",
+   "text": "Levels against a part in the middle. Two takes and rooms vary a little around these figures.",
+   "head": [
+    "Width made by",
+    "Level",
+    "Tone",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Nothing, middle",
+     "0 dB",
+     "same",
+     "safe"
+    ],
+    [
+     "Hard panned mono part",
+     "-3 dB",
+     "same",
+     "safe, raise 1 dB if it matters"
+    ],
+    [
+     "Two different takes left and right",
+     "about -3 dB",
+     "same",
+     "safe"
+    ],
+    [
+     "Wide reverb",
+     "about -3 dB",
+     "same, a bit drier",
+     "safe"
+    ],
+    [
+     "Effect in the side only",
+     "dry 0 dB, effect gone",
+     "dry",
+     "safe"
+    ],
+    [
+     "Odd partials left, even partials right",
+     "-3 dB",
+     "the original wave",
+     "safe"
+    ],
+    [
+     "Mirrored EQ, 3 dB",
+     "0 to +0.5 dB",
+     "nearly same",
+     "safe"
+    ],
+    [
+     "Chorus, detuned pair without dry middle",
+     "about -3 dB, moving",
+     "swirls, beats",
+     "with a dry middle only"
+    ],
+    [
+     "One side late by 5 to 35 ms",
+     "-3 to -4 dB",
+     "fixed comb",
+     "only parts you can lose"
+    ],
+    [
+     "One side late by under 1 ms",
+     "up to 0 dB in the lows, holes on top",
+     "dull or nasal",
+     "avoid"
+    ],
+    [
+     "One side inverted",
+     "silence",
+     "none",
+     "never"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Reading the meters",
+   "basis": "worked",
+   "text": "Side against middle and correlation say the same thing in two ways when both sides are equally strong.",
+   "head": [
+    "Side under middle",
+    "Correlation",
+    "Lost in mono"
+   ],
+   "rows": [
+    [
+     "-20 dB",
+     "+0.98",
+     "0.0 dB"
+    ],
+    [
+     "-11 dB",
+     "+0.85",
+     "0.3 dB"
+    ],
+    [
+     "-8.5 dB, a typical song",
+     "+0.75",
+     "0.6 dB"
+    ],
+    [
+     "-6 dB",
+     "+0.60",
+     "1.0 dB"
+    ],
+    [
+     "-3 dB",
+     "+0.33",
+     "1.8 dB"
+    ],
+    [
+     "0 dB",
+     "0",
+     "3.0 dB"
+    ],
+    [
+     "+3 dB",
+     "-0.33",
+     "4.8 dB"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The mono check path",
+   "basis": "estimate",
+   "text": "Sits on the monitor output only, never in the mix or in an export.",
+   "blocks": [
+    {
+     "name": "Loudness trim",
+     "set": "stereo turned down by 0 to 1 dB, as much as mono loses",
+     "why": "mono seems smaller, don't let level decide"
+    },
+    {
+     "name": "Mono fold",
+     "set": "half of left plus right",
+     "why": "what one speaker gets"
+    },
+    {
+     "name": "One speaker",
+     "set": "left only, the right one muted",
+     "why": "two speakers playing mono comb in the room"
+    },
+    {
+     "name": "Low-pass, on a switch",
+     "set": "120 Hz, 24 dB an octave",
+     "why": "only for the test of the lows"
+    },
+    {
+     "name": "High-pass, on a switch",
+     "set": "400 Hz, 12 dB an octave",
+     "why": "what a small phone leaves"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Lead, bass, kick, snare: lost in mono",
+   "sweet": "0 to 0.5 dB",
+   "range": "0 to 1.5 dB",
+   "below": "cannot be lower",
+   "above": "the song loses its core on phones and in clubs",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Supporting wide part: lost in mono",
+   "sweet": "0 to 3 dB",
+   "range": "0 to 4 dB",
+   "below": "cannot be lower",
+   "above": "it drops out of the song",
+   "moves": "3 dB is what unrelated sides lose by arithmetic",
+   "basis": "worked"
+  },
+  {
+   "name": "Whole mix: loudness lost in mono",
+   "sweet": "0.1 to 1 LU",
+   "range": "0 to 2 LU",
+   "below": "nearly mono already",
+   "above": "the song shrinks, parts are missing",
+   "moves": "wide quiet music more than dance music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation of the whole mix",
+   "sweet": "+0.3 to +0.9",
+   "range": "0 to +1",
+   "below": "parts cancel",
+   "above": "nearly mono",
+   "moves": "in some club scenes a low but positive value near +0.1 is a habit",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation under 120 Hz",
+   "sweet": "+0.9 to +1",
+   "range": "+0.5 to +1",
+   "below": "weak or uneven bass",
+   "above": "cannot be higher",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation of the highs",
+   "sweet": "0 to +0.8",
+   "range": "-0.2 to +1",
+   "below": "cymbals and air sink in mono",
+   "above": "narrow top",
+   "moves": "short dips under 0 are harmless",
+   "basis": "estimate"
+  },
+  {
+   "name": "Late copy in the same part",
+   "sweet": "10 dB or more under",
+   "range": "6 to 20 dB under",
+   "below": "holes of more than 6 dB",
+   "above": "no effect",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Dry copy in the middle under a wide part",
+   "sweet": "-10 to -6 dB",
+   "range": "-15 to 0 dB",
+   "below": "the part still sinks",
+   "above": "the part is no longer wide",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Second reverb in the middle for mono",
+   "sweet": "6 to 10 dB under the wide one",
+   "range": "3 to 15 dB under",
+   "below": "no room left in mono",
+   "above": "front of the mix gets wet",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time spent in mono",
+   "sweet": "2 to 10 minutes at a time, several times a day",
+   "range": "1 to 60 minutes",
+   "below": "faults found too late",
+   "above": "you start to compensate for mono: wide parts too loud",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Someone who only hears mono can name every part that matters.",
+  "Switching changes size and place, not the balance. No part gets hollow.",
+  "Integrated loudness of the song in mono is at most 1 LU under stereo.",
+  "Low-passed at 120 Hz, stereo and mono are the same.",
+  "Difference test: play left minus right. No lead voice, kick or bass can be made out in it, only rooms, doubles and wide synths."
+ ],
+ "faults": [
+  {
+   "hear": "the lead or hook gets thin or vanishes on a phone",
+   "cause": "width from unison, chorus or a widener without a dry middle",
+   "fix": "a dry voice in the middle, effects outside, unison spread to half"
+  },
+  {
+   "hear": "hollow or nasal",
+   "cause": "a late or phase shifted copy on one side",
+   "fix": "late copy into the side signal only, or 10 dB lower (haas-and-micro-delay)"
+  },
+  {
+   "hear": "a pad is gone, the meter looks fine",
+   "cause": "the meter averages, the kick dominates it",
+   "fix": "meter on the group and by band, bring back the middle of the pad"
+  },
+  {
+   "hear": "bass weaker in mono",
+   "cause": "two sides of the bass disagree",
+   "fix": "one voice, same settings left and right, width only above 120 to 150 Hz"
+  },
+  {
+   "hear": "the piano turns hollow",
+   "cause": "close pair, too wide and out of time",
+   "fix": "75 % width, lows in mono, shift one microphone by up to 1.5 ms, or use one side"
+  },
+  {
+   "hear": "the space disappears",
+   "cause": "all of the reverb is wide or side only",
+   "fix": "a little of a second reverb in the middle, pre-delay a few ms shorter"
+  },
+  {
+   "hear": "the echoes get busy",
+   "cause": "a ping-pong becomes one delay at half the spacing",
+   "fix": "longer time or less feedback"
+  },
+  {
+   "hear": "guitars sink behind the voice",
+   "cause": "hard panned pairs lose 3 dB",
+   "fix": "raise them 1 dB, or bring them in to 80 %. Different tones left and right help"
+  },
+  {
+   "hear": "everything sounds louder and duller in mono",
+   "cause": "the fold adds without halving, the converter or a limiter clips",
+   "fix": "fold with 6 dB less, or compare at equal loudness"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Mix in mono first",
+   "change": "Levels, EQ and low end in mono, then open the pans and add width at the end. Faults of masking show at once. Wins for beginners and for full arrangements. Pan decisions still need stereo."
+  },
+  {
+   "name": "One side for both",
+   "change": "A field recording or stereo sample with two different sides: listen to each alone, take the more direct one and put it on both. Drier and cleaner than the sum."
+  },
+  {
+   "name": "Proof for a widener",
+   "change": "Widen the part, fold to mono, switch against bypass at equal level. If both sound alike, the tool adds its effect with opposite signs and is safe at any amount."
+  },
+  {
+   "name": "Width from the source",
+   "change": "Different partials, filters, wave positions or start phases for the two voices, at the same pitch. No late copy, so nothing to cancel. See stereo-width."
+  },
+  {
+   "name": "Mono in the club",
+   "change": "Some systems sum everything, others rebuild a false stereo so that both sides of the floor hear the same. Hard panned hooks are then missing for half of the crowd. Keep hooks in the middle or on both sides."
+  },
+  {
+   "name": "Automatic check",
+   "change": "For a program: for each part and each octave band compute the level of half of left plus right, and the power average of left and right. Report bands where the first is more than 3.5 dB lower."
+  }
+ ],
+ "notes": [
+  "Myth: nobody listens in mono. Single small speakers, many phones and shop systems play mono or nearly so, DJ mixers can send mono to the room from their menu, and at 2 metres beside one speaker you hear mostly that one.",
+  "Myth: a correlation of 0 is a fault. It only says that the sides are unrelated. Time spent below 0 is the warning.",
+  "Fold with halving. Plain adding makes the middle 6 dB louder and may clip.",
+  "The pan law decides how centre and sides stand against each other in mono: with -6 dB they stay equal, with -3 dB the middle gains 3 dB. That is one reason to take -4.5 dB if unsure (panning).",
+  "Separation made only by panning is lost in mono. Parts must also differ in register, rhythm or level.",
+  "Build moving stereo sounds in mono first. Two sides moving against each other hide wrong tuning and tone.",
+  "A wide sound seems louder and livelier than the same one in the middle. Match levels before you prefer it.",
+  "Fast hard panning of whole syllables is a style. In mono the rhythm of the pan is gone, so check that the line still makes sense.",
+  "In games a mono switch is an accessibility option: no cue may exist only as a difference between left and right. See game-audio.",
+  "Bass or level that drops when the mono button on a mixer is pressed points to a track or a cable with inverted polarity."
+ ],
+ "refs": [],
+ "related": [
+  "stereo-width",
+  "low-end-in-mono",
+  "haas-and-micro-delay",
+  "phase-and-polarity",
+  "small-speaker-check",
+  "meters-and-analysers",
+  "panning",
+  "translation"
+ ],
+ "terms": [
+  "mono check",
+  "mono fold",
+  "fold-down",
+  "sum to mono",
+  "phase correlation",
+  "correlation meter",
+  "phase cancellation",
+  "mono button",
+  "single speaker",
+  "mono safe",
+  "phone speaker",
+  "club mono"
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "slug": "final-checks",
+ "title": "Final checks",
+ "section": "bus",
+ "summary": "The last pass over a mix that is nearly done: hear it like a stranger, write down what is wrong, test it with a few hard tricks, work off the list, and stop.",
+ "choose": "When the balance stands and you have begun to change things back and forth. Not earlier: these tests find faults, they don't build a mix. If the list grows past about 20 points, the mix is not at this stage. Go back to static-mix and order-of-mixing. If you can't name a fault but something bothers you, compare with others first (reference-tracks).",
+ "why": "After days with a track the ear fills in what it expects. A fault that a stranger hears in ten seconds has become normal. Three things bring the distance back: time, another place, and no way to touch anything while you listen. A list matters because the first fault you mend makes you forget the others. The hard tests work by exaggeration: driven far too high, a limiter shows at once which sound uses up the room of all the rest.",
+ "steps": [
+  "Export the mix as a file and leave it for a night.",
+  "Play the file where the project isn't open: an empty session, a phone, a walk. Cover the arrangement if it is on the screen. Play it once from start to end on speakers and once on headphones, without stopping. Write down only what is wrong, with the time.",
+  "Second list, in the project: play through with the groove, eyes off the screen. When a sound pokes out, look at which frequency it happens, set a marker there with the number as its name, and go on. The same number in two places is mostly the same sound twice, so one cure clears both.",
+  "Crush test. Put a limiter on the output, with its level matched to the input, and push it 6 to 10 dB too far. Whatever makes the rest duck is too loud in its peaks. In dance music kick and bass should move it most, not the snare or a sharp lead. In a song it is usually kick and snare together, never one word of the voice.",
+  "Low-end test. Put a low-pass of 120 Hz, 24 dB an octave, on the output for a minute. You should hear kick and bass and nothing else. Mute the other groups one by one. If the rumble gets less, that group needs a low cut (high-pass-filters).",
+  "Hunt for your own leftovers. Open every EQ and look for large boosts and low lifts that you made while writing. Taking an old boost out is better than adding a new cut elsewhere. Look also for muted tracks, solo buttons and devices that are switched off.",
+  "Mono, small and soft. Fold to mono: nothing that carries the song may vanish. Play it through a phone, then very quietly: voice or lead, snare and bass line must still be there. See small-speaker-check.",
+  "Compare the averaged curve of the fullest part with two or three finished tracks of the style. Where yours lies more than 3 dB off over a third of an octave, find the channel that causes it. Then look whether the picture pulls to one side.",
+  "Listen to the edges: the first second, every section change, the last echo. Listen for clicks at cuts, a reverb that ends too soon, a first hit after the break that is too loud.",
+  "Work off the list from top to bottom, tick each point, 0.5 to 1 dB a move. What isn't on the list isn't touched. Take limiter and filter off the output. Play it once more. When the list is empty the mix is done: export (exporting-the-mix)."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "The hour of checks",
+   "basis": "estimate",
+   "text": "One round in order. The first two and the crush test are taught, the pass marks are ours.",
+   "head": [
+    "Check",
+    "How",
+    "It passes when"
+   ],
+   "rows": [
+    [
+     "Away from the project",
+     "speakers once, headphones once, no stopping",
+     "the list has 10 points or fewer"
+    ],
+    [
+     "Crush",
+     "limiter 6 to 10 dB too far, matched level",
+     "it moves evenly with the kick"
+    ],
+    [
+     "Readiness",
+     "limiter with 6 to 7 dB of gain",
+     "it takes off only a little, at single tips"
+    ],
+    [
+     "Lows alone",
+     "low-pass 120 Hz on the output",
+     "kick and bass, no rumble"
+    ],
+    [
+     "Mono",
+     "both sides summed",
+     "whole mix 0.1 to 1 LU quieter, no part gone"
+    ],
+    [
+     "Phone",
+     "small speaker or its filter",
+     "beat, bass line, voice or hook are there"
+    ],
+    [
+     "Whisper level",
+     "as soft as you can still follow",
+     "lead and snare remain, nothing else jumps out"
+    ],
+    [
+     "Curve",
+     "fullest part against references",
+     "within 2 to 3 dB"
+    ],
+    [
+     "Left and right",
+     "meter over the fullest 30 seconds",
+     "within 0.5 dB"
+    ],
+    [
+     "Peaks",
+     "peak meter, no limiter",
+     "loudest at -6 to -3 dBFS, never over 0"
+    ],
+    [
+     "Edges",
+     "start, joins, last tail",
+     "no click, nothing cut off"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What the crush test shows",
+   "basis": "estimate",
+   "text": "Gain of an overdriven limiter over two beats at 125 BPM, 480 ms each, drawn as an example. Good: the same dip on each kick. Bad: the snare on the second beat digs 5 dB deeper and pulls kick and bass down with it. Shorten or clip that snare, then test again.",
+   "low": -14,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Kick leads",
+     "points": [
+      [
+       0,
+       -1
+      ],
+      [
+       4,
+       -7
+      ],
+      [
+       60,
+       -5
+      ],
+      [
+       160,
+       -2.5
+      ],
+      [
+       320,
+       -1.2
+      ],
+      [
+       479,
+       -1
+      ],
+      [
+       484,
+       -7
+      ],
+      [
+       540,
+       -5
+      ],
+      [
+       640,
+       -2.5
+      ],
+      [
+       800,
+       -1.2
+      ],
+      [
+       960,
+       -1
+      ]
+     ],
+     "text": "-7 dB on every beat"
+    },
+    {
+     "name": "Snare chokes the rest",
+     "points": [
+      [
+       0,
+       -1
+      ],
+      [
+       4,
+       -7
+      ],
+      [
+       60,
+       -5
+      ],
+      [
+       160,
+       -2.5
+      ],
+      [
+       320,
+       -1.2
+      ],
+      [
+       479,
+       -1
+      ],
+      [
+       484,
+       -12
+      ],
+      [
+       540,
+       -9.5
+      ],
+      [
+       640,
+       -6
+      ],
+      [
+       800,
+       -3
+      ],
+      [
+       960,
+       -1.8
+      ]
+     ],
+     "text": "-12 dB on the second beat"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Listening filters for the output",
+   "basis": "estimate",
+   "text": "Three filters for a minute each, for listening only. They must be off for the export. The phone filter follows small-speaker-check.",
+   "curves": [
+    {
+     "name": "Lows alone",
+     "bands": [
+      {
+       "shape": "low-pass",
+       "hz": 120,
+       "slope": 24
+      }
+     ]
+    },
+    {
+     "name": "Middle alone",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 24
+      },
+      {
+       "shape": "low-pass",
+       "hz": 2500,
+       "slope": 24
+      }
+     ]
+    },
+    {
+     "name": "Phone",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 800,
+       "slope": 6
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Pause before the last listening",
+   "sweet": "one night",
+   "range": "an hour to a week",
+   "below": "you hear what you expect",
+   "above": "you lose the thread and start anew",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Full plays before you touch anything",
+   "sweet": "2: speakers, then headphones",
+   "range": "1 to 4",
+   "below": "half the faults stay hidden",
+   "above": "you get used to the faults",
+   "moves": "one more in the car or on the phone",
+   "basis": "once"
+  },
+  {
+   "name": "Points on the first list",
+   "sweet": "about 10",
+   "range": "3 to 20",
+   "below": "you did not listen closely",
+   "above": "the mix is not at this stage",
+   "moves": "3 to 5 on the last day",
+   "basis": "once"
+  },
+  {
+   "name": "Overdrive in the crush test",
+   "sweet": "6 to 10 dB, level matched",
+   "range": "4 to 15 dB",
+   "below": "nothing shows",
+   "above": "everything breaks at once",
+   "moves": "sparse music needs less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain a ready mix takes from a limiter with little reduction",
+   "sweet": "6 to 7 dB or more",
+   "range": "3 to 10 dB",
+   "below": "single peaks are in the way: mend them",
+   "above": "the mix may be too dense already",
+   "moves": "for loud electronic music; an acoustic mix may pass with 3",
+   "basis": "once"
+  },
+  {
+   "name": "Low-pass for the low-end test",
+   "sweet": "120 Hz, 24 dB an octave",
+   "range": "80 to 200 Hz",
+   "below": "only the kick's thump is left",
+   "above": "voices and guitars get in",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Size of a last move",
+   "sweet": "0.5 to 1 dB",
+   "range": "0.3 to 2 dB",
+   "below": "not heard",
+   "above": "opens the balance again",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Balance of left and right in the fullest part",
+   "sweet": "within 0.5 dB",
+   "range": "within 1.5 dB",
+   "below": "cannot be lower",
+   "above": "the picture pulls to one side",
+   "moves": "one-sided guitars in a sparse verse are fine",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness lost in mono, whole mix",
+   "sweet": "0.1 to 1 LU",
+   "range": "up to 1.5 LU",
+   "below": "no width at all",
+   "above": "wide parts vanish in mono",
+   "moves": "single wide supporting part up to 3 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance to the reference curve",
+   "sweet": "2 to 3 dB over a third of an octave",
+   "range": "up to 5 dB",
+   "below": "no fault",
+   "above": "a region is empty or crowded",
+   "moves": "more freedom above 10 kHz and below 40 Hz",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The list is empty and nothing new was added to it.",
+  "The limiter in the test moves with the beat and with no single sound.",
+  "You can turn it down to a whisper and still follow the lead and the beat.",
+  "A second person who doesn't know the track mentions the music, not a sound.",
+  "The next morning you want to play it to someone and not to change it."
+ ],
+ "faults": [
+  {
+   "hear": "the kick loses power at every snare",
+   "cause": "the snare has more peak than the kick, or both fall together",
+   "fix": "clip or shorten the snare, or duck it slightly from the kick (lost-kick)"
+  },
+  {
+   "hear": "two leads fight when it is crushed",
+   "cause": "both live in the same range at the same level",
+   "fix": "tame the peaks of one, or lower it by 1 dB"
+  },
+  {
+   "hear": "a soft rumble under kick and bass",
+   "cause": "noise, pads and effects reach down to the lows. One is harmless, twenty add up",
+   "fix": "high-pass each at its source"
+  },
+  {
+   "hear": "low end too thick, nobody knows from where",
+   "cause": "a forgotten boost in an atmosphere or synth",
+   "fix": "open every EQ, remove the boost"
+  },
+  {
+   "hear": "the picture leans to the left",
+   "cause": "a wide part is louder on one side, or outside gear has drifted",
+   "fix": "meter each group, then correct the group"
+  },
+  {
+   "hear": "you change the same thing for the third time",
+   "cause": "you are guessing",
+   "fix": "store both versions, decide at matched level, or leave it as it was"
+  },
+  {
+   "hear": "a change is heard that isn't there",
+   "cause": "the ear expects it, or the device is bypassed",
+   "fix": "switch blind, see level-matched-comparison"
+  },
+  {
+   "hear": "the list never ends",
+   "cause": "new wishes are added while you repair",
+   "fix": "write wishes on another sheet for the next track"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Crush with a clipper",
+   "change": "Same idea with a clipper on the output, driven far beyond use. The sound breaks up, the music stays readable, and you hear which part eats the others. Quicker in music that is built from clipped groups, see clip-to-zero."
+  },
+  {
+   "name": "Second pair of ears",
+   "change": "Someone who has never heard the track finds in minutes what you no longer notice. Ask one question: what disturbs you first? Don't explain anything beforehand."
+  },
+  {
+   "name": "Another spot in the room",
+   "change": "Listen from the door or the next room. Too much of one band and a leaning picture show up more easily there than in the chair."
+  },
+  {
+   "name": "As if it were another's",
+   "change": "Put your mix in a playlist of three finished tracks of the style, equal loudness, and note what you would tell its maker. You are stricter with others."
+  },
+  {
+   "name": "On repeat",
+   "change": "Let it loop for a long time while you do something else. Note only what pulls you out of what you are doing. Good for finding dull stretches and a sound that grates."
+  },
+  {
+   "name": "Only the groups",
+   "change": "Hide all single tracks and judge the balance between six to eight groups. It stops you from digging in details."
+  }
+ ],
+ "notes": [
+  "A high-pass a little higher on one hat can't be heard by itself. Fifty such details together are what people call quality. So small things count, but only those that you can tell from bypass.",
+  "Myth: faults can be covered with a chain on the output. A chain there moves everything else too. Name the fault, mend it in its channel. What may be left for later is in what-mastering-can-fix.",
+  "If a loud version of an old mix and the new one are compared, match loudness first. The older one often had higher peaks and still sounded quieter.",
+  "For the lows trust headphones and a meter more than small speakers in an untreated room (room-modes).",
+  "Odd things to look for on the way: a tempo or key change that an effect did not follow, doubled notes, a voice track with room noise that stays on between lines, a send that was left at full.",
+  "Check a long piece also for its line: the last chorus or drop should be the fullest short-term reading, see levels-across-sections."
+ ],
+ "related": [
+  "small-speaker-check",
+  "reference-tracks",
+  "clip-to-zero",
+  "limiting",
+  "breaks-and-ear-health",
+  "revisions-and-recall",
+  "what-mastering-can-fix",
+  "translation"
+ ],
+ "terms": [
+  "checklist",
+  "last pass",
+  "quality control",
+  "mix list",
+  "crush test",
+  "car test",
+  "is my mix finished",
+  "mix check",
+  "sign off"
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "slug": "delay-as-space",
+ "title": "Delay as space",
+ "section": "space",
+ "summary": "Echo in place of reverb, or in front of it: how loud, how dark and how wide the repeats should be so that a part gets room and size while the dry sound stays close.",
+ "choose": "For parts that need depth or width but must stay near and readable: leads, voices, plucked lines, resonant synth lines, guitars. In a full mix it is often the better first choice than reverb, because the gaps between repeats stay empty. Take reverb for sounds that should stand in a real room, for drums that need body, and for long held tones, where an echo cannot be heard as such. For which note value to take see delay-times.",
+ "why": "A reverb is thousands of reflections and fills every gap. A delay is a handful, so the mix breathes between them. The first sound arrives dry, and the ear reads its place from that, so the part stays in front. The later, darker and quieter copies tell how large the surroundings are. Air and distance take away treble and small spaces take away bass, so filtered repeats sound further off, bright full ones sound like a second player.",
+ "steps": [
+  "Decide on the job in one word: thicker (one short slap), wider (one or two repeats at the sides), deeper (dark repeats behind the part) or longer (a tail that fills gaps). Each has other settings, and mixing them up gives mush.",
+  "Put the delay on a send with the return at 100 % wet. Everything placed after it now treats only the echoes. As an insert, the same is done with a dry and a wet path side by side.",
+  "Low cut the feed or the first filter at 200 to 300 Hz, for a voice up to 400 Hz. Play the return with kick and bass: if the low end changes when you mute the return, cut higher.",
+  "Set a high cut inside the feedback loop near 5 kHz. Each round passes the filter again, so every repeat is darker than the one before and seems to walk away. Listen for esses and pick clicks: they should be gone by the second repeat.",
+  "Raise the return until the single repeats are plain, then turn it down until you no longer count them but the part shrinks when you mute it. For a slap that is roughly 10 to 15 dB under the dry sound, for a dark tail 15 to 20.",
+  "Duck the return with the dry part: a compressor on the return that listens to the dry sound (sidechain), 2:1 to 4:1, fastest attack, release about 150 ms, 4 to 10 dB of reduction while the part plays. The echo rises only in the gaps.",
+  "Decide the order with the reverb. Delay into reverb puts the repeats into the room, they turn into a soft cloud. Reverb into delay repeats a blurred copy. For a lead begin with delay first and a low send from the delay into the reverb.",
+  "Listen to the whole track, at the fullest place and at the emptiest. The return that suits one will be wrong for the other, so automate it by 2 to 4 dB between the sections.",
+  "Look at the lows again when all effects are on. Echo and reverb build up 100 to 400 Hz even when the dry part had little there. Cut the return, not the part."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "A return for depth behind a voice or lead",
+   "basis": "estimate",
+   "text": "Filter corners, ducking and the order with the reverb are taught, the level and the saturation amount are ours.",
+   "blocks": [
+    {
+     "name": "Send",
+     "set": "after the part's own EQ, compression and de-essing",
+     "why": "even repeats, no splashing esses"
+    },
+    {
+     "name": "Low cut",
+     "set": "250 Hz, 12 dB an octave",
+     "why": "no echo in the low end"
+    },
+    {
+     "name": "Delay",
+     "set": "eighth or dotted eighth, 100 % wet, ping-pong, 30 to 40 % feedback",
+     "why": "two or three repeats at the sides"
+    },
+    {
+     "name": "In the loop",
+     "set": "low-pass 5 kHz, light saturation",
+     "why": "each repeat darker and softer"
+    },
+    {
+     "name": "Ducker",
+     "set": "2:1, attack 0 to 1 ms, release 150 ms, 6 dB, keyed by the dry part",
+     "why": "the words stay clear"
+    },
+    {
+     "name": "Send into the reverb",
+     "set": "-10 dB",
+     "why": "melts the ends of the repeats"
+    },
+    {
+     "name": "Return fader",
+     "set": "15 dB under the dry part",
+     "why": "missed when muted, not noticed when on"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "What the filter in the loop does",
+   "basis": "worked",
+   "text": "Low cut 200 Hz and high cut 5 kHz, both 12 dB an octave, passed once, twice and three times. The first repeat is nearly whole, the third has mainly 300 Hz to 3.5 kHz left. A filter after the delay would give all repeats the first curve.",
+   "curves": [
+    {
+     "name": "First repeat",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Second repeat",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Third repeat",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "The return ducked by a phrase",
+   "basis": "worked",
+   "text": "A voice sings from 0 to 900 ms. The return is held 8 dB down and comes back with a release of 150 ms: after 150 ms it is 3 dB under full, after 300 ms 1 dB. Repeats inside the phrase stay hidden, those after it are heard.",
+   "low": -10,
+   "high": 1,
+   "lines": [
+    {
+     "name": "Gain of the return",
+     "points": [
+      [
+       -100,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       -8
+      ],
+      [
+       900,
+       -8.0
+      ],
+      [
+       950,
+       -5.7
+      ],
+      [
+       1000,
+       -4.1
+      ],
+      [
+       1050,
+       -2.9
+      ],
+      [
+       1125,
+       -1.8
+      ],
+      [
+       1200,
+       -1.1
+      ],
+      [
+       1350,
+       -0.4
+      ],
+      [
+       1500,
+       -0.1
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "text": "0 dB in the gap, -8 dB under the voice"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Where echo puts things",
+   "basis": "estimate",
+   "text": "Dry part near and in the middle, repeats further back and to the sides.",
+   "items": [
+    {
+     "name": "Dry lead",
+     "pan": 0,
+     "width": 8,
+     "depth": 10,
+     "note": "no reverb on it"
+    },
+    {
+     "name": "Slap",
+     "pan": 0,
+     "width": 12,
+     "depth": 25,
+     "note": "110 ms, mono, one repeat"
+    },
+    {
+     "name": "Ping-pong left",
+     "pan": -75,
+     "width": 15,
+     "depth": 50,
+     "note": "odd repeats, high cut 5 kHz"
+    },
+    {
+     "name": "Ping-pong right",
+     "pan": 75,
+     "width": 15,
+     "depth": 50,
+     "note": "even repeats"
+    },
+    {
+     "name": "Delay into reverb",
+     "pan": 0,
+     "width": 85,
+     "depth": 82,
+     "note": "last repeats dissolve"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What a mix knob means",
+   "basis": "worked",
+   "text": "Level of the echo against the dry sound, for a knob that turns one up while it turns the other down in a straight line. Many keep the dry at full up to the middle, then the echo is louder than the table says.",
+   "head": [
+    "Mix",
+    "First repeat against dry"
+   ],
+   "rows": [
+    [
+     "5 %",
+     "-25.6 dB"
+    ],
+    [
+     "10 %",
+     "-19.1 dB"
+    ],
+    [
+     "15 %",
+     "-15.1 dB"
+    ],
+    [
+     "20 %",
+     "-12.0 dB"
+    ],
+    [
+     "30 %",
+     "-7.4 dB"
+    ],
+    [
+     "40 %",
+     "-3.5 dB"
+    ],
+    [
+     "50 %",
+     "0 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Return under the dry part",
+   "sweet": "-20 to -10 dB",
+   "range": "-30 to -3 dB",
+   "below": "no difference when muted",
+   "above": "echo louder than the message",
+   "moves": "lower on dense lines, higher on narrow or sparse sounds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix on an insert, over a full track",
+   "sweet": "10 to 25 %",
+   "range": "5 to 50 %",
+   "below": "nothing",
+   "above": "pattern and groove are covered",
+   "moves": "the taught upper limits are 40 and 50 %",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "200 to 300 Hz",
+   "range": "100 to 600 Hz",
+   "below": "echoes stack in the mud range",
+   "above": "the repeats become thin and tinny",
+   "moves": "about 400 Hz for a voice",
+   "basis": "several"
+  },
+  {
+   "name": "High cut in the loop",
+   "sweet": "about 5 kHz",
+   "range": "1.2 to 10 kHz",
+   "below": "felt but not recognised as an echo",
+   "above": "repeats compete with the dry sound",
+   "moves": "darker the denser the line",
+   "basis": "once"
+  },
+  {
+   "name": "Ducking while the part plays",
+   "sweet": "4 to 10 dB",
+   "range": "2 to 15 dB",
+   "below": "words and echoes overlap",
+   "above": "the echo pops up like a second singer",
+   "moves": "deeper for slow songs with long tails",
+   "basis": "several"
+  },
+  {
+   "name": "Release of the ducker",
+   "sweet": "about 150 ms",
+   "range": "80 to 400 ms",
+   "below": "echo flutters between syllables",
+   "above": "the gap is over before the echo returns",
+   "moves": "about an eighth note is a good second try",
+   "basis": "once"
+  },
+  {
+   "name": "Feedback",
+   "sweet": "2 or 3 audible repeats, 30 to 40 %",
+   "range": "0 to 70 %",
+   "below": "a single slap",
+   "above": "a tail that covers the next phrase",
+   "moves": "up when the part leaves gaps",
+   "basis": "several"
+  },
+  {
+   "name": "Placement of the repeats",
+   "sweet": "60 to 100 % out to both sides, dry in the middle",
+   "range": "mono to full width",
+   "below": "echo sits on top of the dry sound",
+   "above": "at full width in earphones restless",
+   "moves": "keep a slap mono",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo as a far haze",
+   "sweet": "600 Hz to 1.2 kHz only",
+   "range": "400 Hz to 2.5 kHz",
+   "below": "muffled",
+   "above": "comes forward again",
+   "moves": "for ambient and slow styles",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb fed only by the echo",
+   "sweet": "echo time about 150 ms",
+   "range": "80 to 250 ms",
+   "below": "reverb sits on the word",
+   "above": "reverb and word fall apart",
+   "moves": "long pre-delay by another way (pre-delay-and-decay)",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The part does not move back when the return comes in. It gets surroundings.",
+  "Mute the return with the full mix playing: the part shrinks and gets nearer. Unmuted, no listener would point at repeats, unless they are meant as rhythm.",
+  "The return alone, on an analyser, falls away clearly under 200 Hz and above 6 kHz.",
+  "In a full section words and notes can be followed at low volume as well as without the delay.",
+  "With the return on, the level of the low band on the group meter does not rise by more than 0.5 dB."
+ ],
+ "faults": [
+  {
+   "hear": "echoes compete with the dry line",
+   "cause": "repeats as clean and bright as the source",
+   "fix": "raise the low cut, lower the high cut, add saturation or slight tape wobble, then turn the return down"
+  },
+  {
+   "hear": "muddy after adding echo",
+   "cause": "lows and low mids repeat",
+   "fix": "low cut at 250 to 400 Hz on the feed, a second one at the end of the effects"
+  },
+  {
+   "hear": "everything sounds the same",
+   "cause": "the same dotted eighth on every track",
+   "fix": "keep it for one or two parts. Write repeats as quieter notes, use a short room, or leave the part dry"
+  },
+  {
+   "hear": "single loud notes ring on out of proportion",
+   "cause": "resonance or filter peaks feed the delay",
+   "fix": "compress or limit before the delay, so that all repeats start at the same level"
+  },
+  {
+   "hear": "the tail pumps and sounds squashed",
+   "cause": "compressor after the delay lifts the repeats",
+   "fix": "order: distort, compress, then delay"
+  },
+  {
+   "hear": "it was big alone and is gone in the mix",
+   "cause": "level set in solo",
+   "fix": "set it with everything playing"
+  },
+  {
+   "hear": "esses spit from left and right",
+   "cause": "the feed is bright",
+   "fix": "de-ess the feed hard, much harder than the lead itself (de-essing)"
+  },
+  {
+   "hear": "a hole between loud attack and faint echo",
+   "cause": "large difference between note and tail",
+   "fix": "limit lightly after the delay until both are closer, 2 to 4 dB"
+  },
+  {
+   "hear": "wobbly pitch in a rhythmic part",
+   "cause": "modulation inside the delay",
+   "fix": "modulation depth to zero, keep it for slow pads"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Size without distance",
+   "change": "Mono, a quarter note, three or four dark repeats with the lows cut. Raise it until heard, take it back a little. The voice gets large and stays in front."
+  },
+  {
+   "name": "Width only",
+   "change": "Ping-pong with one or two repeats, turned down until nothing repeats audibly. What is left is spread and glitter. Wins on busy leads."
+  },
+  {
+   "name": "Dirty echo, clean source",
+   "change": "Saturation, narrow band and unstable pitch on the repeats only. Wins when the lead is dense and already cuts. With wide gaps between notes little contrast is needed: less dirt, more feedback."
+  },
+  {
+   "name": "The delay is the sound",
+   "change": "For a background part: mix over 50 %, feedback until the repeats just reach the next phrase, gaps written into the melody for that, and 2 to 3 dB less at 2 to 3 kHz so that it stays behind."
+  },
+  {
+   "name": "Mono echo instead of drum reverb",
+   "change": "Garage and dub techno: dry drums, one eighth or dotted eighth echo at about 40 % feedback. In one worked beat hats were sent at -25 dB, chords at -15, a bell at -10. Leave the long full-range reverb out."
+  },
+  {
+   "name": "Effects inside the loop",
+   "change": "Reverb, phaser or chorus placed in the feedback path change only the repeats, and more each time. Start very small, it adds up with every round."
+  },
+  {
+   "name": "From echo to reverb",
+   "change": "Push the taps off the even grid, then smear each one. In between lie clouds that are neither. For ambient and psychedelic parts."
+  },
+  {
+   "name": "Separate treatment left and right",
+   "change": "Full wet delay, then one lane for the left echoes and one for the right, each with its own filter or effect. Slow random drift of time and offset turns it into a grainy cloud."
+  },
+  {
+   "name": "Print dry and wet",
+   "change": "One file dry, one file wet for a large delay lead. Later the echo can still get its own cut, level and fade (throws-and-tails)."
+  }
+ ],
+ "notes": [
+  "A narrow sound can take more echo, a full-range sound less. If you thin a part with a band-pass, raise its delay a little, and the reverse.",
+  "Fewer notes, more delay. When a part drops notes at random or thins out, longer times and more feedback glue the holes. With a dense line the same setting is mush.",
+  "A filter before the delay lets the bright echoes ring on while the dry part closes. A filter after it closes both.",
+  "If the feedback is raised by automation, let the return fall by a few dB at the same time, or the tail takes over.",
+  "A slow swell of the return, for example over two bars, keeps a dense line from being wet all the time.",
+  "Loops repeat already: use taps with feedback near zero. Single hits can take feedback.",
+  "Slicing or chopping effects before the delay leave small clicks at each cut: low-pass the feed a little or fade the cuts, or the clicks repeat.",
+  "Resonant acid lines like echo better than reverb: reverb smears the peaks into a wash, a synced echo adds rhythm and leaves the line dry (acid-and-resonant-lines).",
+  "In much dense pop and rock, eighth and quarter delays do the work that listeners take for reverb.",
+  "For a dry-sounding driven lead put the compressor after delay and reverb, with an attack slow enough (10 to 30 ms) to let each note start through: the starts step in front of the quiet tails. That is the opposite aim to even repeats, so choose one.",
+  "With two leads give each its own space, for instance echo and reverb on the melodic one and plain short reverb on the other.",
+  "A dynamic EQ on the return can duck only the range of the voice, for example 10 dB at 1 kHz and 2 dB at 2 kHz, and leave the rest of the tail unbroken."
+ ],
+ "related": [
+  "delay-times",
+  "throws-and-tails",
+  "reverb-eq-and-ducking",
+  "front-to-back",
+  "space-in-a-dense-mix",
+  "reverb-sends",
+  "vocal-space",
+  "psydub-and-dub"
+ ],
+ "terms": [
+  "echo instead of reverb",
+  "delay return",
+  "ping-pong",
+  "slap",
+  "ducked delay",
+  "filtered delay",
+  "tape echo",
+  "wet and dry",
+  "feedback filter",
+  "ambience",
+  "dub delay",
+  "delay into reverb"
+ ]
+}

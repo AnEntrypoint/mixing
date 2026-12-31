@@ -1,0 +1,810 @@
+{
+ "slug": "attack-and-release",
+ "title": "Attack and release",
+ "section": "dynamics",
+ "summary": "Attack is how fast a compressor turns down, release how fast it comes back. Together they decide the shape of each hit and the groove. Threshold and ratio only decide how much of it you get.",
+ "choose": "Set these two with care on everything with hits: drums, plucks, picked strings, bass, words. On an even pad they matter little. On a dense, finished group that already moves well, choose calm times once and then leave them alone, since small changes there disturb the feel of the whole track. If you only want more or less click, transient-shaping gets there faster and needs no threshold.",
+ "why": "The gain falls along a curve, not in a step. While it is still falling, the start of the sound passes. So a longer attack leaves more of the hit standing and carves out what follows: the hit grows compared with the body. That is the reverse of a synth envelope, where more attack softens the start. Release then decides how fast the tail comes back up. If it is done before the next hit, each hit is treated alike and the level moves in time. If not, the second hit starts already turned down.",
+ "steps": [
+  "Loop 2 to 4 bars with hits. Set ratio 10:1 and lower the threshold until 10 to 15 dB are taken off. Knee hard, automatic make-up off. At this amount small changes of time are plain to hear, at 2 dB they are guesswork.",
+  "Start attack at 50 ms and shorten it slowly: 30, 20, 10, 5, 1 ms. The hit first rings free, then gets rounder, then sinks into the sound. Stop one step before you miss it. Dull means go back up, too clicky means go further down.",
+  "Work out the gap between hits: 60,000 divided by the tempo gives a quarter note in ms, half of that an eighth, a quarter of that a sixteenth. Set release to about a third of the gap that matters: 120 BPM and eighth notes make 250 ms, so about 80 ms.",
+  "Correct by ear. Too long: the first hit is loud, the following ones are small, the level wanders. Too short: a bump or flutter behind the hit, crackle on low notes. Right: the needle dances with the part.",
+  "For a pump that belongs to the groove, let the release last longer, until the level comes back just before the next beat. For control that nobody should hear, use the automatic release or a calm 150 to 300 ms.",
+  "On anything with a strong low end listen to one long bass note alone. If it buzzes, lengthen release to 100 ms or more, or add hold (the gain waits before it returns) of 10 to 20 ms.",
+  "Now take the amount back with threshold and ratio, times untouched, to the 2 to 6 dB you need. Match the level and compare with bypass. Do not stop while it is still overdone: the ear gets used to it within minutes."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "How much of the reduction has arrived",
+   "basis": "worked",
+   "text": "After a sudden loud hit, for a compressor whose attack number means 63 %. A kick's click lasts about 2 to 5 ms, a snare's crack 5 to 15 ms. At 30 ms only 15 % of the reduction is there after 5 ms, so the crack stands.",
+   "x": "ms after the hit",
+   "y": "% of the reduction",
+   "high": 100,
+   "low": 0,
+   "lines": [
+    {
+     "name": "Attack 1 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       63
+      ],
+      [
+       2,
+       86
+      ],
+      [
+       3,
+       95
+      ],
+      [
+       5,
+       99
+      ],
+      [
+       7,
+       100
+      ],
+      [
+       10,
+       100
+      ],
+      [
+       15,
+       100
+      ],
+      [
+       20,
+       100
+      ],
+      [
+       30,
+       100
+      ],
+      [
+       40,
+       100
+      ],
+      [
+       50,
+       100
+      ]
+     ],
+     "text": "holds the click itself"
+    },
+    {
+     "name": "Attack 10 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       10
+      ],
+      [
+       2,
+       18
+      ],
+      [
+       3,
+       26
+      ],
+      [
+       5,
+       39
+      ],
+      [
+       7,
+       50
+      ],
+      [
+       10,
+       63
+      ],
+      [
+       15,
+       78
+      ],
+      [
+       20,
+       86
+      ],
+      [
+       30,
+       95
+      ],
+      [
+       40,
+       98
+      ],
+      [
+       50,
+       99
+      ]
+     ],
+     "text": "spares the click of a kick"
+    },
+    {
+     "name": "Attack 30 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       5,
+       15
+      ],
+      [
+       7,
+       21
+      ],
+      [
+       10,
+       28
+      ],
+      [
+       15,
+       39
+      ],
+      [
+       20,
+       49
+      ],
+      [
+       30,
+       63
+      ],
+      [
+       40,
+       74
+      ],
+      [
+       50,
+       81
+      ]
+     ],
+     "text": "spares the whole crack of a snare"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Release against the beat",
+   "basis": "worked",
+   "text": "Gain of a compressor at 4:1 with 5 ms attack while two short hits come 500 ms apart (quarter notes at 120 BPM). The long release has not finished when the second hit arrives, so that hit starts 3 dB lower.",
+   "lines": [
+    {
+     "name": "Release 60 ms",
+     "points": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       10,
+       -7.3
+      ],
+      [
+       20,
+       -7.6
+      ],
+      [
+       30,
+       -7.5
+      ],
+      [
+       50,
+       -6.9
+      ],
+      [
+       100,
+       -4.1
+      ],
+      [
+       150,
+       -1.8
+      ],
+      [
+       200,
+       -0.8
+      ],
+      [
+       250,
+       -0.3
+      ],
+      [
+       300,
+       -0.1
+      ],
+      [
+       400,
+       -0.0
+      ],
+      [
+       499,
+       -0.0
+      ],
+      [
+       510,
+       -7.3
+      ],
+      [
+       520,
+       -7.6
+      ],
+      [
+       530,
+       -7.5
+      ],
+      [
+       550,
+       -6.9
+      ],
+      [
+       600,
+       -4.1
+      ],
+      [
+       650,
+       -1.8
+      ],
+      [
+       700,
+       -0.8
+      ],
+      [
+       800,
+       -0.1
+      ],
+      [
+       900,
+       -0.0
+      ],
+      [
+       999,
+       -0.0
+      ]
+     ],
+     "text": "back at zero before the middle of the gap"
+    },
+    {
+     "name": "Release 150 ms",
+     "points": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       10,
+       -7.3
+      ],
+      [
+       20,
+       -7.6
+      ],
+      [
+       30,
+       -7.6
+      ],
+      [
+       50,
+       -7.3
+      ],
+      [
+       100,
+       -5.8
+      ],
+      [
+       150,
+       -4.2
+      ],
+      [
+       200,
+       -3.0
+      ],
+      [
+       250,
+       -2.1
+      ],
+      [
+       300,
+       -1.5
+      ],
+      [
+       400,
+       -0.8
+      ],
+      [
+       499,
+       -0.4
+      ],
+      [
+       510,
+       -7.3
+      ],
+      [
+       520,
+       -7.6
+      ],
+      [
+       530,
+       -7.6
+      ],
+      [
+       550,
+       -7.3
+      ],
+      [
+       600,
+       -5.8
+      ],
+      [
+       650,
+       -4.2
+      ],
+      [
+       700,
+       -3.0
+      ],
+      [
+       800,
+       -1.5
+      ],
+      [
+       900,
+       -0.8
+      ],
+      [
+       999,
+       -0.4
+      ]
+     ],
+     "text": "nearly back, the needle breathes with the beat"
+    },
+    {
+     "name": "Release 500 ms",
+     "points": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       10,
+       -7.3
+      ],
+      [
+       20,
+       -7.6
+      ],
+      [
+       30,
+       -7.6
+      ],
+      [
+       50,
+       -7.5
+      ],
+      [
+       100,
+       -7.0
+      ],
+      [
+       150,
+       -6.4
+      ],
+      [
+       200,
+       -5.7
+      ],
+      [
+       250,
+       -5.2
+      ],
+      [
+       300,
+       -4.7
+      ],
+      [
+       400,
+       -3.9
+      ],
+      [
+       499,
+       -3.2
+      ],
+      [
+       510,
+       -7.7
+      ],
+      [
+       520,
+       -7.8
+      ],
+      [
+       530,
+       -7.8
+      ],
+      [
+       550,
+       -7.7
+      ],
+      [
+       600,
+       -7.2
+      ],
+      [
+       650,
+       -6.5
+      ],
+      [
+       700,
+       -5.9
+      ],
+      [
+       800,
+       -4.8
+      ],
+      [
+       900,
+       -3.9
+      ],
+      [
+       999,
+       -3.2
+      ]
+     ],
+     "text": "3 dB are still off when the next hit comes"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Release by tempo",
+   "basis": "worked",
+   "text": "Gap between hits, and in brackets a third of it. A gain that returns for the whole gap is 95 % back with a release of a third of it, 86 % with half of it.",
+   "head": [
+    "Tempo",
+    "16th notes",
+    "8th notes",
+    "Quarter notes"
+   ],
+   "rows": [
+    [
+     "70 BPM",
+     "214 ms (71)",
+     "429 ms (143)",
+     "857 ms (286)"
+    ],
+    [
+     "90 BPM",
+     "167 ms (56)",
+     "333 ms (111)",
+     "667 ms (222)"
+    ],
+    [
+     "120 BPM",
+     "125 ms (42)",
+     "250 ms (83)",
+     "500 ms (167)"
+    ],
+    [
+     "140 BPM",
+     "107 ms (36)",
+     "214 ms (71)",
+     "429 ms (143)"
+    ],
+    [
+     "174 BPM",
+     "86 ms (29)",
+     "172 ms (57)",
+     "345 ms (115)"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Fast release distorts low notes",
+   "basis": "worked",
+   "text": "Distortion of a pure 50 Hz tone at 4:1, 12 dB over the threshold, attack 0.1 ms and 10 ms. The gain follows each half wave and bends it. At 100 Hz it is about half as much. A hold of half a wave (10 ms at 50 Hz, 25 ms at 20 Hz) removes it.",
+   "x": "release, ms",
+   "y": "% distortion",
+   "low": 0,
+   "lines": [
+    {
+     "name": "Attack 0.1 ms",
+     "points": [
+      [
+       10,
+       7.9
+      ],
+      [
+       20,
+       5.0
+      ],
+      [
+       50,
+       2.4
+      ],
+      [
+       100,
+       1.3
+      ],
+      [
+       200,
+       0.7
+      ],
+      [
+       300,
+       0.5
+      ]
+     ],
+     "text": "8 % at 10 ms release, 1.3 % at 100 ms"
+    },
+    {
+     "name": "Attack 10 ms",
+     "points": [
+      [
+       10,
+       3.5
+      ],
+      [
+       20,
+       2.5
+      ],
+      [
+       50,
+       1.4
+      ],
+      [
+       100,
+       0.9
+      ],
+      [
+       200,
+       0.5
+      ],
+      [
+       300,
+       0.4
+      ]
+     ],
+     "text": "3.5 % at 10 ms release, 0.9 % at 100 ms"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Attack that lets the hit through",
+   "sweet": "10 to 30 ms",
+   "range": "5 to 80 ms",
+   "below": "the click goes down with the rest",
+   "above": "a short hit is hardly reduced at all, only its tail",
+   "moves": "30 ms spares a whole snare crack, 10 ms the click of a kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack that holds the hit",
+   "sweet": "0.5 to 3 ms",
+   "range": "0.05 to 5 ms",
+   "below": "crackle, dull hits",
+   "above": "the peak slips past",
+   "moves": "fast percussion about 1 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack on recorded kick and snare",
+   "sweet": "5 to 10 ms",
+   "range": "1 to 30 ms",
+   "below": "the click is shaved off",
+   "above": "hits stay as uneven as they were",
+   "moves": "longer when a second stage catches the peaks",
+   "basis": "several"
+  },
+  {
+   "name": "Attack on bass",
+   "sweet": "10 to 20 ms",
+   "range": "1 to 30 ms",
+   "below": "the wave is bent, it buzzes",
+   "above": "the thump of the note is missed",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Attack on soft-starting sounds (strings, pads)",
+   "sweet": "40 to 70 ms",
+   "range": "20 to 150 ms",
+   "below": "bows and swells are flattened",
+   "above": "works on phrases only, like a slow fader",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Release on recorded drums",
+   "sweet": "kick 50 to 100 ms, snare 100 to 200 ms",
+   "range": "30 to 400 ms",
+   "below": "cymbals swell up after each hit",
+   "above": "the second hit is weaker",
+   "moves": "shorter at high tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Release from the gap between hits",
+   "sweet": "a third of the gap",
+   "range": "a tenth to the whole gap",
+   "below": "flutter, a bump after the hit",
+   "above": "the level never recovers, hits come out uneven",
+   "moves": "the whole gap on purpose for a pump",
+   "basis": "worked"
+  },
+  {
+   "name": "Release when there is sub",
+   "sweet": "100 ms or more",
+   "range": "50 to 400 ms",
+   "below": "low notes distort",
+   "above": "the part stays low after one loud note",
+   "moves": "hold of 10 to 25 ms allows shorter ones",
+   "basis": "worked"
+  },
+  {
+   "name": "Release on a voice",
+   "sweet": "50 to 350 ms, or automatic",
+   "range": "40 to 500 ms",
+   "below": "each breath leaps up",
+   "above": "the word after a shout is swallowed",
+   "moves": "short for rap, long for ballads",
+   "basis": "several"
+  },
+  {
+   "name": "Look-ahead",
+   "sweet": "about 2 ms",
+   "range": "0 to 5 ms",
+   "below": "very sharp peaks pass",
+   "above": "the hit is announced by a dip and gets dull",
+   "moves": "leave it at 0 when you play live through it",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can sing the needle: it falls and returns in the rhythm of the part, the same way for the same hit.",
+  "On the gain display each beat draws the same picture. A dip at an odd moment points to a resonance or a rumble that sets the compressor off.",
+  "First and fourth hit of a bar are equally strong if they were played so.",
+  "A held bass note is as clean as in bypass.",
+  "The hit is the one you chose: compare the first 20 ms in bypass at equal loudness."
+ ],
+ "faults": [
+  {
+   "hear": "drums lost their punch",
+   "cause": "attack too short",
+   "fix": "lengthen it to 10 to 30 ms, or use less reduction"
+  },
+  {
+   "hear": "all click and no body",
+   "cause": "attack long, reduction deep: the body is carved away",
+   "fix": "attack 5 ms, or half the reduction; to lower a peak take a clipper"
+  },
+  {
+   "hear": "fast percussion sounds unsteady",
+   "cause": "release is longer than the gap between hits",
+   "fix": "shorten it below the gap, 40 to 80 ms at club tempo"
+  },
+  {
+   "hear": "hiss, spill or cymbals leap up after each hit",
+   "cause": "release too short for this much reduction",
+   "fix": "release 150 to 300 ms, or 3 dB less reduction"
+  },
+  {
+   "hear": "buzz on bass or sub",
+   "cause": "gain moves within one wave",
+   "fix": "release 100 ms or more, attack over 5 ms, or hold"
+  },
+  {
+   "hear": "one loud hit makes a hole behind it",
+   "cause": "long release after a single peak",
+   "fix": "automatic release, or a fast stage for the peaks before the slow one"
+  },
+  {
+   "hear": "the first kick after a break leaps out",
+   "cause": "a long attack, or a curve bent to let attacks through, with nothing holding the gain down before it",
+   "fix": "fine on a single drum, avoid it on groups and the mix: shorter attack there"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Scoop on a pluck or a big drum",
+   "change": "Input driven hard, attack at its longest, 10 dB or more. The front escapes, the body right behind it is cut out, the tail returns. A dip shows on the meter. Overdo it to learn it, then back off until only the shape remains."
+  },
+  {
+   "name": "Two layers, two attacks",
+   "change": "On a layered kick use a long attack on the low layer, which brings out body and ring, and a short one on the punch layer, which holds the whole hit."
+  },
+  {
+   "name": "Two microphones, two jobs",
+   "change": "Inside a kick drum: slow attack, fast release, for the beater. Outside: fast attack, medium release, 6 dB or more, which raises the low tail and saves a low boost. Check polarity first."
+  },
+  {
+   "name": "Automatic release",
+   "change": "Comes back fast after a short peak and slowly after a long loud stretch. Good on voices and mixed groups. Turn it off when the level should breathe in tempo, since its time changes from hit to hit."
+  },
+  {
+   "name": "Different times by range",
+   "change": "In a multiband tool make release longer in the lows and shorter in the highs: highs are over quickly, a low note needs time before its pitch is even heard. If the whole is right but takes too much at one end, tilt it a little and do not start again (multiband-compression)."
+  },
+  {
+   "name": "Release that never recovers",
+   "change": "On quick strumming a release of 500 ms and more acts as plain level control, with no pumping at all."
+  }
+ ],
+ "notes": [
+  "Look-ahead delays the sound a little so that the gain can start falling early. With it the clicks still come through a heavily pressed mix, cleaner than without. Not every compressor has it, and the program must make up for the delay (latency-and-alignment).",
+  "What attack did in our own measurement, on a test mix at 2:1 and at most 2 dB of reduction: the front of the kick stood out more against its body by 0 dB at 0.3 ms, 0.25 at 1 ms, 0.45 at 3 ms, 0.7 at 10 ms and 0.85 dB at 30 ms. Beyond that nothing was gained. So on a gentle group compressor the choice between 10 and 60 ms is a small one.",
+  "On the same mix a release of 30 to 150 ms moved everything else by about 1.5 dB between loud and quiet moments, 300 ms by 1.2 and 800 ms by 0.8 dB, while the average reduction rose from 0.4 to 1.5 dB. Long release is calmer, and it costs level all the time.",
+  "The number on the panel is not comparable: 5 ms on one unit may act like 25 ms on another.",
+  "Some fast units run backwards: a higher number is faster.",
+  "Very short times on a high ratio make high harmonics that fold back as rough tones. There 2 or 4 times oversampling helps. A slow group compressor needs none (aliasing-and-oversampling).",
+  "Piano: 17 to 20 ms and 75 to 150 ms for firm rhythm, 30 to 60 ms and 200 to 350 ms for a ballad. A table for more parts stands in compressor-controls.",
+  "Brass kept level in a pop section: an old table goes to 6:1 to 15:1, 1 to 5 ms, 300 ms. That is a lot. Ride the level first, since a trumpet covers over 30 dB."
+ ],
+ "refs": [
+  {
+   "name": "1176 Classic FET Compressor Manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/34530260482324-1176-Classic-FET-Compressor-Manual",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Oversampling, compressor manual, FabFilter",
+   "url": "https://www.fabfilter.com/help/pro-c/using/oversampling",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Mix Drums Like a Pro, Eventide, 14 June 2024",
+   "url": "https://www.eventideaudio.com/blog/mix-drums-like-a-pro-10-steps/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "compressor-controls",
+  "hearing-compression",
+  "transient-shaping",
+  "pumping-and-breathing",
+  "group-compression",
+  "detector-filters",
+  "clicks-and-distortion",
+  "ducking"
+ ],
+ "terms": [
+  "attack time",
+  "release time",
+  "hold",
+  "auto release",
+  "programme-dependent release",
+  "groove",
+  "punch",
+  "transient",
+  "time constant",
+  "breathing in tempo",
+  "click"
+ ]
+}

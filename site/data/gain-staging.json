@@ -1,0 +1,428 @@
+{
+ "slug": "gain-staging",
+ "title": "Gain staging",
+ "section": "prepare",
+ "summary": "Setting a sensible level at each point of the chain, from the recording to the mix output, so that nothing clips, tools behave as built, and every comparison is fair.",
+ "choose": "At the start of every mix, once, and again after each processor that changes the level. It takes ten minutes. Don't expect better sound from it by itself: inside a modern program (32-bit float, which can hold levels far over full scale) a channel at +6 dB loses nothing if a later fader takes it down. It matters at converters, in fixed-point files, in tools modelled on hardware, before any threshold, and for your own judgement.",
+ "why": "Three things react to level: converters and 16 or 24-bit files, which cut off everything over 0 dBFS (full scale); compressors, gates and saturators, whose threshold sits at a fixed number; and your ear, which takes louder for better. Hold the level steady at each stage and only the change you meant is heard. The rest is headroom: 40 tracks add up, and room left early saves you from pulling every fader down later.",
+ "steps": [
+  "Record, or check the recording: 24 bit, loudest peaks at -18 to -10 dBFS. That leaves room for a shout. Louder brings no quality, since the noise comes from the room and the microphone, not from the converter. Take synthesizers from balanced outputs: unbalanced ones pick up noise on the way.",
+  "Play the loudest part of the song. Pull all channel faders down, and use clip gain or the trim (the gain at the top of the channel, before the effects) to bring each track to a like level: steady sounds to an average of about -18 dBFS, drums by their peaks at -12 to -10 dBFS. Within 1 dB is close enough.",
+  "Set the anchor. Bring the kick up until it peaks at about -12 dBFS on its channel, then the bass with the kick muted, 1 to 2 dB lower. Then let both run into one group, so that later only the group moves. Look at both together: if the sum peaks hardly higher than the kick alone, their timing and lengths fit. Without drums, take the lead or the voice as anchor.",
+  "Bring in everything else from below. Start each fader low and raise it until the part does its job. Coming down from too loud feels like losing something, so one stops too early.",
+  "In each channel match the output of every effect to its input. Switch the effect on and off: the loudness must stay, only the character may change. After a filter or a cut that took much low end, add back what the level lost, often 1 to 2 dB. In a long chain put a plain gain tool behind each effect. Then any of them can be switched off for a fair comparison and the next keeps the level it was set for.",
+  "With drive, keep two controls apart: gain in front of it sets the colour, gain behind it sets the loudness. Turn the output down by about what you turned the input up. Do it directly behind the drive when filters follow, or these are overdriven too.",
+  "Watch groups and output. If two layers run into one distortion or compressor, turn them down first, since together they are up to 6 dB louder. If the balance is right but the output peaks over -6 dBFS, link all group faders and lower them together. Check that nothing runs past the groups, and read the meter before any limiter on the output.",
+  "Check the output with no limiter on it. Peaks at about -6 dBFS in the loudest part are a comfortable place to end. Now set your monitor volume once, and leave it, see monitoring-level."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Starting levels on the channels",
+   "basis": "estimate",
+   "text": "Peaks in the loudest part, before any balancing by ear. The figures for kick and bass are taught in several places, the rest is ours. Only the distances matter: 6 dB higher or lower for all is the same mix.",
+   "unit": "dBFS, channel peak meter",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": -12,
+     "note": "the anchor"
+    },
+    {
+     "name": "Bass",
+     "db": -13,
+     "note": "measured with the kick muted"
+    },
+    {
+     "name": "Snare or clap",
+     "db": -13,
+     "note": "short, so it may peak high and sound modest"
+    },
+    {
+     "name": "Lead or voice",
+     "db": -14,
+     "note": "average about 6 to 10 dB lower"
+    },
+    {
+     "name": "Second leads, guitars, keys",
+     "db": -19,
+     "note": ""
+    },
+    {
+     "name": "Percussion, hats",
+     "db": -21,
+     "note": "sounds louder than it reads"
+    },
+    {
+     "name": "Pads, backing voices",
+     "db": -22,
+     "note": ""
+    },
+    {
+     "name": "Effects, atmospheres",
+     "db": -24,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How tracks add up",
+   "basis": "worked",
+   "text": "Rise of the sum when equally loud tracks are added. Unrelated sounds rise by 3 dB for each doubling, identical waves by 6 dB. Real mixes lie near the lower line, except where parts hit at the same moment.",
+   "x": "number of tracks",
+   "y": "dB over one track",
+   "lines": [
+    {
+     "name": "Unrelated sounds",
+     "points": [
+      [
+       1,
+       0.0
+      ],
+      [
+       2,
+       3.0
+      ],
+      [
+       3,
+       4.8
+      ],
+      [
+       4,
+       6.0
+      ],
+      [
+       6,
+       7.8
+      ],
+      [
+       8,
+       9.0
+      ],
+      [
+       12,
+       10.8
+      ],
+      [
+       16,
+       12.0
+      ],
+      [
+       24,
+       13.8
+      ],
+      [
+       32,
+       15.1
+      ]
+     ],
+     "text": "32 tracks: +15 dB"
+    },
+    {
+     "name": "The same wave",
+     "points": [
+      [
+       1,
+       0.0
+      ],
+      [
+       2,
+       6.0
+      ],
+      [
+       3,
+       9.5
+      ],
+      [
+       4,
+       12.0
+      ],
+      [
+       6,
+       15.6
+      ],
+      [
+       8,
+       18.1
+      ],
+      [
+       12,
+       21.6
+      ],
+      [
+       16,
+       24.1
+      ]
+     ],
+     "text": "16 copies: +24 dB"
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "The same saturator at two input levels",
+   "basis": "estimate",
+   "text": "A soft curve as many hardware models have it. A sound that lives at -18 dBFS passes unchanged, peaks at -6 dBFS lose nearly 3 dB and gain harmonics. So the level you send in is a tone control.",
+   "from": -36,
+   "lines": [
+    {
+     "name": "Soft saturation",
+     "kind": "clip",
+     "threshold": -8,
+     "knee": 12
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where too much level does harm",
+   "basis": "estimate",
+   "text": "Between the channels of a floating-point mixer nothing is lost. Converters, fixed-point files and tools that react to level are the dangerous places.",
+   "head": [
+    "Place",
+    "Over 0 dBFS",
+    "Cure"
+   ],
+   "rows": [
+    [
+     "Input converter",
+     "clipped for ever",
+     "less preamp gain, record at -18 to -10 dBFS"
+    ],
+    [
+     "Channel and group in 32-bit float",
+     "no damage, about 1,500 dB of range",
+     "turn down later"
+    ],
+    [
+     "Tool modelled on hardware",
+     "distorts from about -10 dBFS up, by design",
+     "feed it -18 dBFS on average"
+    ],
+    [
+     "Compressor, gate, clipper",
+     "no damage, but the threshold no longer fits",
+     "trim before it"
+    ],
+    [
+     "Export to 16 or 24 bit",
+     "clipped for ever",
+     "lower the output, or export 32-bit float"
+    ],
+    [
+     "Output converter, your speakers",
+     "clipped while you listen",
+     "lower the output fader, the file is safe"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Average level into tools modelled on hardware",
+   "sweet": "about -18 dBFS, which is 0 on a VU meter set that way",
+   "range": "-24 to -12 dBFS",
+   "below": "no colour, compressors don't react",
+   "above": "thick, dull, thresholds at the end of the knob",
+   "moves": "lower for drums: read peaks there",
+   "basis": "several"
+  },
+  {
+   "name": "Channel peaks at the start",
+   "sweet": "about -12 dBFS",
+   "range": "-20 to -6 dBFS",
+   "below": "small meters, noise in old gear",
+   "above": "the output runs over once all tracks play",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Kick and bass together, peak",
+   "sweet": "about -12 dBFS",
+   "range": "-20 to -6 dBFS",
+   "below": "everything must be mixed very low",
+   "above": "no room for the rest",
+   "moves": "higher at the end if few parts play",
+   "basis": "several"
+  },
+  {
+   "name": "Peak of the mix output before mastering",
+   "sweet": "about -6 dBFS",
+   "range": "-20 to -1 dBFS",
+   "below": "no harm in 24 bit or float",
+   "above": "overs between samples, no room for the next move",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Recording peaks, 24 bit",
+   "sweet": "-18 to -10 dBFS",
+   "range": "-30 to -6 dBFS",
+   "below": "room noise comes up later",
+   "above": "one shout ruins the take",
+   "moves": "lower for wild singers and live",
+   "basis": "several"
+  },
+  {
+   "name": "Level match through one effect",
+   "sweet": "within 0.5 dB",
+   "range": "within 1 dB",
+   "below": "cannot be lower",
+   "above": "you choose the louder one, not the better one",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Two equal layers into one effect",
+   "sweet": "each 3 to 6 dB lower than alone",
+   "range": "-8 to 0 dB",
+   "below": "the effect does less than before",
+   "above": "distorts more than you set",
+   "moves": "6 dB when both are the same wave",
+   "basis": "worked"
+  },
+  {
+   "name": "Fader positions at the first balance",
+   "sweet": "between -15 and 0 dB",
+   "range": "-30 to +6 dB",
+   "below": "tiny moves jump by several dB",
+   "above": "no way up",
+   "moves": "use the trim to bring faders back into this zone",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ready samples and loops dropped into a session",
+   "sweet": "10 to 15 dB down",
+   "range": "6 to 20 dB down",
+   "below": "they drown the rest and spoil the ear",
+   "above": "only quiet",
+   "moves": "hotter for loops from finished records",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "No meter shows red anywhere, and with the output limiter off the peaks stay under 0 dBFS in the loudest part.",
+  "Bypass any effect: the loudness of the part stays the same.",
+  "Most faders stand in the upper half of their travel, where 1 mm is a fraction of a dB.",
+  "A compressor reacts with its threshold somewhere near the middle, not at its lowest end.",
+  "You can add one more part without lowering all others."
+ ],
+ "faults": [
+  {
+   "hear": "everything got louder during the work, now it clips",
+   "cause": "each new part was set over the last",
+   "fix": "link all group faders, take them down by 6 to 10 dB, set the monitor volume higher"
+  },
+  {
+   "hear": "dull, thick, tired sound from many small effects",
+   "cause": "hardware models driven too hot",
+   "fix": "trim to -18 dBFS on average before each"
+  },
+  {
+   "hear": "a compressor does nothing at any threshold",
+   "cause": "the track is far too quiet",
+   "fix": "raise it before the compressor, not after"
+  },
+  {
+   "hear": "the effect sounds better but not when you match the level",
+   "cause": "it was louder",
+   "fix": "take it out or set it by matched level, see level-matched-comparison"
+  },
+  {
+   "hear": "kick reads right but sounds too quiet",
+   "cause": "its click is far above its body, so the peak meter reads the click",
+   "fix": "look at the wave, tame the click, then set the level, see electronic-kick"
+  },
+  {
+   "hear": "a limiter still works although the meter shows -12 dB",
+   "cause": "very short peaks between two readings of the meter",
+   "fix": "trust a display that draws the peaks over time"
+  },
+  {
+   "hear": "thin and hissy, or crushed, from outside gear",
+   "cause": "consumer level (-10 dBV) into a studio input (+4 dBu) or the other way",
+   "fix": "switch or 12 dB of gain; line sources into line inputs, never through a microphone preamp"
+  },
+  {
+   "hear": "a colour that comes and goes with the part",
+   "cause": "level before a saturator changes with automation",
+   "fix": "automate after it"
+  },
+  {
+   "hear": "a jump in loudness when a filter effect comes in",
+   "cause": "a resonant or narrow filter changes the level",
+   "fix": "tie a gain to the same knob and set it until filtered and open sound equally loud: less for a resonant sweep, more for a thin one"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Anchor at -12, -10 or -2 dB",
+   "change": "All three are taught for the kick. In floating point it is the same mix at another monitor level. Take -12 dBFS if you use hardware models and want room, -10 for sparse music. At -2 the output needs pulling down before any file is written."
+  },
+  {
+   "name": "Clip the groups at a ceiling",
+   "change": "For very loud electronic music the ceiling of the mix is fixed first, at 0 or -6 dBFS, and the peaks of each group are cut to it. See clip-to-zero."
+  },
+  {
+   "name": "Normalise the clips",
+   "change": "Synths are loud, their prints soft, bought samples very loud. Bringing all clips to one peak near the top before the fader makes faders comparable. It is order, not quality: in floating point a gain before the fader sounds the same as one after it. Then every fader starts at -12 to -15 dB."
+  },
+  {
+   "name": "Mix from finished groups",
+   "change": "Files of whole groups come hot. Turn all down by about 10 dB together before anything else, see stem-mixing."
+  },
+  {
+   "name": "Set by average, not by peak",
+   "change": "A VU needle takes about 300 ms to follow, so it shows body and ignores hits. Good for bass, pads, voices. On a snare it may read low while the peak is near full scale, so use peaks there."
+  }
+ ],
+ "notes": [
+  "Studio line level is +4 dBu, 1.23 V. Home gear uses -10 dBV, 0.32 V. The gap is 11.8 dB, not 14, because the two units start from different voltages.",
+  "How volts meet full scale: European broadcast practice puts 0 dBu at -18 dBFS, so full scale is +18 dBu. American practice puts +4 dBu at -20 dBFS, full scale +24 dBu. The interface's own sheet, its maximum output, settles it for yours.",
+  "24 bit has 144 dB in theory, real converters stop near 112 to 120 dB. So a take that peaks at -18 dBFS gives nothing away.",
+  "Save level and low cut inside a synth patch, so that it comes back tame next time.",
+  "With several versions of a bass in different sections, select all and move them together, or their balance is lost.",
+  "In a real chain of hardware the rule is stricter: every box has a floor and a ceiling, so each should work near its nominal level. Speakers go on last and off first.",
+  "The gain structure for a stage, a live set or a club mixer has its own limits: see live-sound-basics, live-electronic-set, dj-levels.",
+  "If you give every mix the same output level, the gain that a final limiter needs falls near the same figure each time. A figure far away from it says that something in the mix is different. The mastering guide covers that stage."
+ ],
+ "refs": [
+  {
+   "name": "dB and volt calculator, Sengpiel Audio",
+   "url": "https://sengpielaudio.com/calculator-db-volt.htm",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Recommendation ITU-R BS.1726, alignment of digital levels, 2005",
+   "url": "https://itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1726-0-200504-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "static-mix",
+  "decibels",
+  "meters-and-analysers",
+  "level-matched-comparison",
+  "peaks-and-average-level",
+  "sample-rate-and-bit-depth",
+  "clip-to-zero",
+  "preparing-for-mastering"
+ ],
+ "terms": [
+  "headroom",
+  "trim",
+  "input gain",
+  "0 VU",
+  "-18 dBFS",
+  "unity gain",
+  "clip gain",
+  "calibration",
+  "line level",
+  "dBu",
+  "floating point",
+  "clipping",
+  "normalise",
+  "starting levels"
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "slug": "snare-and-clap",
+ "title": "Snare and clap",
+ "section": "parts",
+ "summary": "The backbeat: body near 200 Hz, one or two ringing tones, a crack at 3 to 5 kHz and noise on top. Work depends on one question: does it stand alone, or does it land on a kick?",
+ "choose": "For recorded snares, samples, drum-machine snares, claps and rims. If the snare is weak only in the full mix, mute others first: often it is fine and merely covered (masking). If it is too big for the groove, take a smaller sound. A hat or a rim can carry the backbeat too.",
+ "why": "A snare is a short tone (the shell, 150 to 250 Hz) with a burst of noise (the wires, 3 to 12 kHz). The tone gives weight, the noise gives the punch and the place in time. Between them lie the partials of head and rim, a few narrow lines that ring longer than the rest. In dance music it mostly lands together with a kick: two fronts add up, a loud limiter dips deeper on every second beat, and the kick's tone wobbles there. In a band it stands alone and may keep its whole front.",
+ "steps": [
+  "Find its role. Loop the fullest part and mute one other part at a time. If the snare suddenly stands, that part covers it, so make room there and leave the snare alone.",
+  "Put layers or microphones together. Top and bottom microphone: flip the bottom one, keep the position with more body, set it 6 to 12 dB under the top. Samples: line up the first stroke, then add each layer from silence until it changes the sound. One job for each: front, body, tail.",
+  "Low cut. Recorded: 80 to 100 Hz, 12 to 24 dB an octave. In club music with a full kick and bass: about 250 Hz, lower if the snare is meant to carry weight. Cut every layer, since a hidden low in one of them can cover the bass.",
+  "Clear the lump. Often a dull hump sits just under or beside the body. Cut next to it, 3 to 5 dB with moderate width, not the body itself, or the life goes.",
+  "Look for the ring, one or two narrow tones between 300 Hz and 2.5 kHz. Boost a narrow bell, sweep, find it, cut 3 to 6 dB. The ear often names the wrong octave, so if the tone is still there with the cut on, look an octave above and below.",
+  "Shape it to the track while everything plays: +2 to 4 dB wide at 3 to 5 kHz for crack or a shelf from 6 to 8 kHz for air, and a small dip just above the body, about 400 to 800 Hz, where synths and guitars come through.",
+  "Hold the level. Recorded: compressor 4:1 to 6:1, attack 5 to 10 ms, release 100 to 200 ms, 3 to 5 dB. Samples need no compressor, a clipper takes up to 5 dB off the tips.",
+  "If it lands on a kick: fade in its first 1 to 3 ms, or take 3 to 6 dB of attack off with a transient shaper, and let the kick supply the front. Go as far as the snare keeps its punch. Hits between the kicks keep their full front, so use two versions on two tracks.",
+  "Give it a space: plate or room, 0.5 to 0.9 s, pre-delay 7 to 15 ms, low cut 200 Hz. The tail should be gone before the next backbeat. Raise it until you notice it, then 3 dB back.",
+  "Main snare in the middle, ghost notes and fills 10 to 20 % aside and softer. At the end put a limiter on the output for a minute and overdrive it: its meter should dip no deeper on the backbeat than on other beats. Take it off again."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Where to look",
+   "basis": "several",
+   "text": "A recorded snare. Drum-machine snares have the same regions with fewer ringing tones, claps nothing useful below 400 Hz to 1 kHz.",
+   "rows": [
+    {
+     "name": "Body",
+     "from": 120,
+     "to": 400,
+     "core": [
+      150,
+      250
+     ],
+     "note": "weight, fatness"
+    },
+    {
+     "name": "Box, ring",
+     "from": 250,
+     "to": 1500,
+     "core": [
+      350,
+      800
+     ],
+     "note": "one to three narrow tones, often 300 to 900 Hz"
+    },
+    {
+     "name": "Crack",
+     "from": 2000,
+     "to": 5000,
+     "core": [
+      3000,
+      5000
+     ],
+     "note": "cuts through guitars, tires the ear"
+    },
+    {
+     "name": "Crisp, wires",
+     "from": 4000,
+     "to": 12000,
+     "core": [
+      8000,
+      12000
+     ],
+     "note": "noise, air, also the spill of the hats"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "A snare in a band, a snare on a kick",
+   "basis": "estimate",
+   "text": "Regions are taught, amounts are ours. The club snare leaves lows to kick and bass, keeps its hump and makes room above it.",
+   "curves": [
+    {
+     "name": "Recorded, rock",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 90,
+       "slope": 18
+      },
+      {
+       "shape": "bell",
+       "hz": 200,
+       "db": 2,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 420,
+       "db": -4,
+       "q": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 800,
+       "db": -3,
+       "q": 5
+      },
+      {
+       "shape": "bell",
+       "hz": 4000,
+       "db": 3,
+       "q": 0.9
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 8000,
+       "db": 2
+      }
+     ]
+    },
+    {
+     "name": "Club snare over a kick",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 230,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 600,
+       "db": -3,
+       "q": 1.5
+      },
+      {
+       "shape": "bell",
+       "hz": 2100,
+       "db": -3,
+       "q": 6
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 6000,
+       "db": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Recorded snare",
+   "basis": "estimate",
+   "text": "Times and ratio are taught in several places, the rest is ours.",
+   "blocks": [
+    {
+     "name": "Top and bottom together",
+     "set": "bottom flipped, 8 dB under",
+     "why": "body and wires add"
+    },
+    {
+     "name": "Gate or expander",
+     "set": "detector low-passed at 3 kHz, 10 dB range, release 150 ms",
+     "why": "hats stay out, some life stays"
+    },
+    {
+     "name": "EQ, repair",
+     "set": "high-pass 90 Hz, two narrow cuts of 3 to 4 dB",
+     "why": "the ring no longer covers the crack"
+    },
+    {
+     "name": "Compressor",
+     "set": "5:1, attack 7 ms, release 150 ms, 3 to 5 dB",
+     "why": "steady backbeat"
+    },
+    {
+     "name": "EQ, tone",
+     "set": "+3 dB at 4 kHz, +2 dB from 8 kHz",
+     "why": "front and air"
+    },
+    {
+     "name": "Clipper",
+     "set": "2 to 3 dB off the loudest tips",
+     "why": "room for the drum group"
+    },
+    {
+     "name": "Send to a plate",
+     "set": "0.7 s, 10 ms pre-delay, low cut 200 Hz, 12 to 15 dB under",
+     "why": "size without distance"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Main snare that lands on a kick",
+   "basis": "estimate",
+   "text": "For house, techno, trance. The moves are taught, for psytrance above all.",
+   "blocks": [
+    {
+     "name": "Noisy, short sample",
+     "set": "two copies: one for hits on the kick, one for hits between them",
+     "why": "the second keeps its front"
+    },
+    {
+     "name": "EQ",
+     "set": "low cut 230 Hz, cut beside the lump, ring out",
+     "why": "no lows on top of the bass"
+    },
+    {
+     "name": "Fade-in",
+     "set": "1 to 3 ms, curved",
+     "why": "the click comes from the kick"
+    },
+    {
+     "name": "Clipper",
+     "set": "about 5 dB off the tips",
+     "why": "same loudness, lower peak"
+    },
+    {
+     "name": "Volume shape",
+     "set": "half-note cycle, dip of 3 dB on the hit",
+     "why": "catches the rest that still pokes out"
+    },
+    {
+     "name": "Reverb",
+     "set": "a hint, short, low cut 250 Hz",
+     "why": "life"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut, recorded snare",
+   "sweet": "80 to 100 Hz",
+   "range": "60 to 170 Hz",
+   "below": "kick spill adds up",
+   "above": "no weight",
+   "moves": "110 to 170 Hz in metal",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut, club snare on a kick",
+   "sweet": "about 250 Hz",
+   "range": "120 to 400 Hz",
+   "below": "gritty low middle together with the bass",
+   "above": "tick without a hit",
+   "moves": "120 to 180 Hz when the snare is the biggest sound, as in half-time bass music",
+   "basis": "once"
+  },
+  {
+   "name": "Cuts on ringing tones",
+   "sweet": "3 to 6 dB, Q 4 to 10, one or two",
+   "range": "1 to 12 dB, up to three",
+   "below": "a pitch that nags and covers others",
+   "above": "dead, papery",
+   "moves": "leave some ring in funk and jazz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crack",
+   "sweet": "+2 to +4 dB at 3 to 5 kHz",
+   "range": "0 to +8 dB",
+   "below": "sits behind the guitars",
+   "above": "hurts, meets the voice",
+   "moves": "take it from the wires (8 kHz up) if a voice needs 3 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor on a recording",
+   "sweet": "4:1 to 6:1, attack 5 to 10 ms, release 100 to 200 ms",
+   "range": "2:1 to 10:1, 1 to 30 ms, 50 to 300 ms",
+   "below": "uneven hits",
+   "above": "no front, or a second hit when it lets go",
+   "moves": "15 to 30 ms attack for more crack",
+   "basis": "several"
+  },
+  {
+   "name": "Reduction in one stage",
+   "sweet": "3 to 5 dB",
+   "range": "1 to 10 dB",
+   "below": "the player's swings stay",
+   "above": "cymbal spill swells after each hit",
+   "moves": "share the rest with group and bus",
+   "basis": "once"
+  },
+  {
+   "name": "Off the tips with a clipper",
+   "sweet": "about 5 dB on a sample, 2 to 3 dB on a real drum",
+   "range": "1 to 8 dB",
+   "below": "spikes eat the headroom",
+   "above": "a dull slap",
+   "moves": "clipping",
+   "basis": "once"
+  },
+  {
+   "name": "Fade-in when it lands on a kick",
+   "sweet": "1 to 3 ms",
+   "range": "0.2 to 8 ms",
+   "below": "peaks add up, the limiter dips",
+   "above": "half of the snare is gone",
+   "moves": "longer with noisy, long snares. None when it stands alone",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bottom microphone under the top",
+   "sweet": "6 to 12 dB",
+   "range": "0 to 20 dB",
+   "below": "sandy, all wires",
+   "above": "no wires, a tom",
+   "moves": "more for ghost notes and brushes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Plate or room",
+   "sweet": "0.5 to 0.9 s, pre-delay 7 to 15 ms",
+   "range": "0.3 to 1.5 s, 0 to 40 ms",
+   "below": "dry, pasted on",
+   "above": "runs into the next hit",
+   "moves": "1.2 s in slow and open songs. Shorter with tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Ghost and extra snares aside",
+   "sweet": "10 to 20 %",
+   "range": "5 to 35 %",
+   "below": "they stand on the main hit",
+   "above": "they pull the picture apart",
+   "moves": "several channels in turn for variety",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak against the kick",
+   "sweet": "-6 to -3 dB in club music, -2 to +2 dB in a band",
+   "range": "-10 to +4 dB",
+   "below": "no backbeat",
+   "above": "small kick, tiring",
+   "moves": "higher when it is the main event",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The backbeat can be tapped along at a level where the rest is only a murmur.",
+  "Switch the snare's EQ off and on in the full mix: the tone should be a little poorer without it, not a different instrument.",
+  "With an overdriven limiter on the output the reduction on the backbeat is within about 1 dB of that on the other kicks.",
+  "The kick sounds the same on beats with and without snare.",
+  "The reverb is gone when the next snare comes, or no more than a breath of it is left."
+ ],
+ "faults": [
+  {
+   "hear": "a low donk or ping stays after the cut",
+   "cause": "you cut a relative of the tone, not the tone",
+   "fix": "search an octave higher and lower. A heard low tone can sit at 2 kHz"
+  },
+  {
+   "hear": "the snare vanished after cleaning",
+   "cause": "the lump was the body",
+   "fix": "give half back, cut beside it"
+  },
+  {
+   "hear": "the drop falls apart when percussion enters",
+   "cause": "low middle in one snare layer sits on the bass's 2nd or 3rd partial",
+   "fix": "low-cut each layer, dip the guilty one there, judge all cuts by switching them together"
+  },
+  {
+   "hear": "the kick wobbles on 2 and 4 in the loud version",
+   "cause": "two fronts at once drive the limiter",
+   "fix": "fade-in or less attack on the snare, then a clipper"
+  },
+  {
+   "hear": "it sounds late after gating or fading",
+   "cause": "the file now begins with silence",
+   "fix": "trim the start, slide it back to the grid, 1 ms fade-in"
+  },
+  {
+   "hear": "hats swell after each snare",
+   "cause": "spill in the snare microphone rises when the compressor lets go",
+   "fix": "less reduction, filtered gate, or a sample for the loud part"
+  },
+  {
+   "hear": "crunchy in the upper middle",
+   "cause": "2 to 5 kHz too dense, often from drive",
+   "fix": "a moving cut there softens the hit, a clipper behind it brings density back: lower on the meter, louder to the ear"
+  },
+  {
+   "hear": "rolls like a machine gun",
+   "cause": "equal hits",
+   "fix": "a rise or fall in velocity, two or three samples in turn, reverb only at the end. When a roll speeds up, lower its level along with it"
+  },
+  {
+   "hear": "the snare has shrunk and the kick only clicks",
+   "cause": "a limiter takes the kick's body and leaves its click",
+   "fix": "less limiting there before you touch the snare"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clap",
+   "change": "Low cut 300 to 600 Hz, dip at 1 to 1.5 kHz if it honks, a hair of delay on one side or two different claps left and right for width, short room. Layered with a snare it takes the noise part. Check mono (haas-and-micro-delay). For techno: a natural clap through echo and reverb, printed, then reversed or cut as you like."
+  },
+  {
+   "name": "Taking the front off with a gate",
+   "change": "For noisy snares: raise the threshold until only the click is left, lengthen the gate's attack until that is gone, lower the threshold again. The body returns without its click. Then trim and move it back to the grid."
+  },
+  {
+   "name": "Front, body and tail from three samples",
+   "change": "One after another with crossfades. A tail that comes slightly late makes a two-part hit."
+  },
+  {
+   "name": "Layers for big electronic music",
+   "change": "Up to eight layers, body at 200 to 250 Hz in one of them only, every other cut to its own range. Their bottoms cancel otherwise."
+  },
+  {
+   "name": "Dirt with the hit kept",
+   "change": "Strong attack from a transient shaper, a clipper that cuts it, an expander that lifts the hit again, a last clipper as guard. Or: clip hard, lay a short dry click on top, clip again to the old peak. Layering the click is safer than replacing the front, which leaves a dip you can hear."
+  },
+  {
+   "name": "Same click on kick and snare",
+   "change": "One short click under both, on separate channels, ties the kit together without a group compressor. Vary its level or tone, or the drums become too alike."
+  },
+  {
+   "name": "Gated or non-linear room",
+   "change": "Rock ballads, synthwave: a big dense tail that stops after about an eighth note (gated-and-reverse-reverb)."
+  },
+  {
+   "name": "Sample under a real drum",
+   "change": "Follow the player's strength in about five steps. Or let the sample feed only the reverb: a tail without hats."
+  },
+  {
+   "name": "Sampler-style bit reduction",
+   "change": "12 bits on snare and closed hat flatten the level and hardly change the tone. It gets about 3 dB louder, so turn it down. Not on the whole group."
+  },
+  {
+   "name": "Brushes",
+   "change": "No gate, 1 to 3 dB of slow compression, lift at 6 to 10 kHz of 1 to 2 dB. The overheads carry it."
+  }
+ ],
+ "notes": [
+  "Order for a sample: faults first, then lows that disturb kick and bass, taste last with the track running.",
+  "Good samples are short, plain and dry. Space can be added, a baked-in room or crunch cannot be removed.",
+  "In a busy mix with a kick on each beat a plain drum-machine snare or a burst of noise is often better than a big modern one. Its slightly slow start leaves the first moment to the kick.",
+  "A snare that leads in backwards: cut it just before its own hit, fade it, turn it down. Else two clicks sit side by side.",
+  "EQ in front of a distortion picks what gets louder: take some low middle out, lift the middle, and it slaps harder.",
+  "With one drive over several layers, the louder layer distorts more. Turn the body down going in and it stays clean.",
+  "Rendered reverb samples start late. Trim them until tail and click sound together.",
+  "Too much of the shell tone in the first moment makes a tom of it. Hold the tone back there and let the noise speak first.",
+  "A compressor at the end of a synthetic snare may simply soften it: shave the peak, no make-up gain, level by hand.",
+  "Quiet extra hits around the main one make the groove. If you notice them in the full mix, they are too loud.",
+  "A resonator mixed in quietly gives a noise snare a note. Low mix: a drum with pitch. High mix: a synth.",
+  "Give main snares a stem of their own (stem-mixing). They nearly always need another EQ than the percussion.",
+  "After every larger cut elsewhere listen to the snare again. It may jump out."
+ ],
+ "related": [
+  "electronic-kick",
+  "drum-group",
+  "transient-shaping",
+  "clipping",
+  "resonances",
+  "reverb-types",
+  "percussion",
+  "overheads-and-rooms"
+ ],
+ "terms": [
+  "snare",
+  "clap",
+  "backbeat",
+  "rimshot",
+  "rim",
+  "ghost note",
+  "snare ring",
+  "909 snare",
+  "snare wires",
+  "snare bottom",
+  "drum roll",
+  "brushes",
+  "snare layering"
+ ]
+}

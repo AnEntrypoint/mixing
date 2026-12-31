@@ -1,0 +1,482 @@
+{
+ "slug": "meters-and-analysers",
+ "title": "Meters and analysers",
+ "section": "listening",
+ "summary": "What each display measures, how to set it, and which question it can answer. Meters point to a place, the ear decides whether anything is wrong there.",
+ "choose": "For what ears are bad at: sub level in a small room, true peaks, small level steps, phase in the lows, drift over hours. Not for deciding whether a sound is good. If a display shows a bump that you can't hear in the mix on any system, leave it. If you hear a fault that no meter shows, trust the ear and look with another meter.",
+ "why": "Every meter averages in its own way: over a sample, 300 ms, 3 seconds or the whole song, with or without a filter for the ear. So two meters give different numbers for the same music and both are right. The gain is constancy. The ear adapts from hour to hour, a display doesn't. After looking at the same few displays in every project you know what normal looks like.",
+ "steps": [
+  "Choose one set and keep it in every project: peak and true peak, loudness, spectrum, correlation by band, oscilloscope. Put it on the listening path or last on the master, and if you can on a screen of its own. Order there: analyser and meters first, then the correction, a limiter for safety last.",
+  "Check the loudness meter once. A 997 Hz sine at -18 dBFS peak in both channels must read about -18 LUFS. The same sine in one channel only reads 3 lower.",
+  "Set the spectrum: tilt 4.5 dB per octave, block size 8192 or 16384 points, slow average, range about 60 to 80 dB. Now a balanced mix looks roughly level. Never change the tilt, or old pictures no longer compare.",
+  "Play a finished track of the style and store its averaged curve (reference-tracks). That is your scale. A curve without a comparison says little.",
+  "Look at the lows: height of the kick's lowest peak against the bass's. In club music the lowest bass tone is the highest point of the curve. If something else stands above it, it covers the rest. Read it on the group of kick and bass, not on each channel: the pile or the hole is only in the sum.",
+  "Compare groups. Send drums, bass, synths and voice to four curves in four colours in one display. Where two stand high in the same third of an octave, listen for masking there.",
+  "Watch correlation in three bands. Lows near +1, middle and highs mostly between 0 and +1. A display of width over frequency shows the same at a glance: the lows a straight line in the middle wherever kick and bass play, more spread toward the top (low-end-in-mono). Look again while you equalize middle and sides: a range that lost much middle falls under 0 alone. Find the channel that takes the needle under 0 for long.",
+  "Read short-term loudness in each section, note it, compare the sections (levels-across-sections). Read the peak meter on each group: whose peak makes the sum's peak?",
+  "Put kick and bass on two oscilloscope lines over each other, one beat wide. Look for a clean start of the kick, a bass that ends before it, and a sum that isn't taller than the kick (kick-and-bass-phase). For the first look mute the upper layers of the bass. Don't low-pass it instead: the filter turns its phase and spoils the picture. A dent where the kick's tail meets the first note, in place of an even wave, means they disturb each other.",
+  "When a display shows something odd, close your eyes and listen to that range. Decide, act, look again."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Which meter for which question",
+   "basis": "published",
+   "text": "Time windows and scales as the standards and manuals give them. The last column is our advice.",
+   "head": [
+    "Meter",
+    "Averages over",
+    "Answers",
+    "Doesn't tell"
+   ],
+   "rows": [
+    [
+     "Sample peak, dBFS",
+     "one sample",
+     "is a channel near full scale inside the project",
+     "how loud it is"
+    ],
+    [
+     "True peak, dBTP",
+     "one sample, 4 times oversampled",
+     "will the converter or encoder go over",
+     "anything about tone"
+    ],
+    [
+     "Momentary, LUFS",
+     "0.4 s",
+     "one hit, one word",
+     "the section"
+    ],
+    [
+     "Short-term, LUFS",
+     "3 s",
+     "verse against chorus, drop against drop, reference against mix",
+     "the whole song"
+    ],
+    [
+     "Integrated, LUFS",
+     "start to stop, with gates",
+     "the finished file",
+     "how loud the drop is"
+    ],
+    [
+     "Loudness range, LU",
+     "3 s values, 10 to 95 %",
+     "how far sections differ",
+     "punch of the drums"
+    ],
+    [
+     "VU",
+     "about 300 ms",
+     "body of steady parts",
+     "drum peaks"
+    ],
+    [
+     "Broadcast peak meter",
+     "5 to 10 ms",
+     "old broadcast habits",
+     "true peaks, it reads 4 to 6 dB low"
+    ],
+    [
+     "Correlation, -1 to +1",
+     "differs by meter",
+     "does it survive in mono",
+     "which channel is guilty"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "The ear filter in a loudness meter",
+   "basis": "published",
+   "text": "Two filters come before the averaging: a shelf for the head, a low cut for the ear's weak bass. 40 Hz counts about 6 dB less than 1 kHz, so sub fills the peak meter and hardly moves the loudness.",
+   "curves": [
+    {
+     "name": "K weighting",
+     "bands": [
+      {
+       "shape": "high-shelf",
+       "hz": 1682,
+       "db": 4,
+       "q": 0.707
+      },
+      {
+       "shape": "high-pass",
+       "hz": 38,
+       "slope": 6
+      },
+      {
+       "shape": "high-pass",
+       "hz": 38,
+       "slope": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Block size and what it can part",
+   "basis": "worked",
+   "text": "At 44.1 kHz. Width of one step on the frequency axis, and the time one picture covers. Below 100 Hz a semitone is only 3 to 6 Hz wide.",
+   "head": [
+    "Points",
+    "Step",
+    "Time covered",
+    "Good for"
+   ],
+   "rows": [
+    [
+     "1024",
+     "43 Hz",
+     "23 ms",
+     "hats, attacks"
+    ],
+    [
+     "4096",
+     "10.8 Hz",
+     "93 ms",
+     "voice, middle"
+    ],
+    [
+     "8192",
+     "5.4 Hz",
+     "186 ms",
+     "whole mix"
+    ],
+    [
+     "16384",
+     "2.7 Hz",
+     "372 ms",
+     "kick against bass, tuning"
+    ],
+    [
+     "32768",
+     "1.3 Hz",
+     "743 ms",
+     "still tones, hum"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Correlation and what mono costs",
+   "basis": "measured",
+   "text": "Measured on made-up test music. A low overall figure can be harmless, a delay between the sides is not.",
+   "head": [
+    "Material",
+    "Correlation",
+    "Loudness lost in mono"
+   ],
+   "rows": [
+    [
+     "Song, voice and drums in the middle",
+     "0.97",
+     "0.1 LU"
+    ],
+    [
+     "Dance track",
+     "0.93",
+     "0.2 LU"
+    ],
+    [
+     "The same, sides +6 dB",
+     "0.74",
+     "0.9 LU"
+    ],
+    [
+     "Quiet piece with wide pads",
+     "0.74",
+     "0.85 LU"
+    ],
+    [
+     "The same, sides +6 dB",
+     "0.25",
+     "2.7 LU"
+    ],
+    [
+     "One side delayed by 12 ms",
+     "below -0.2",
+     "3.3 to 3.8 LU"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Tilt of the spectrum",
+   "sweet": "4.5 dB per octave",
+   "range": "3 to 5 dB per octave",
+   "below": "good mixes look like a downhill slope",
+   "above": "good mixes look bright at rest",
+   "moves": "at 3 dB pink noise is level, at 4.5 dB a mix",
+   "basis": "published"
+  },
+  {
+   "name": "Block size for the lows",
+   "sweet": "8192 to 16384 points",
+   "range": "4096 to 32768",
+   "below": "can't tell 45 from 55 Hz",
+   "above": "slow, smears hits",
+   "moves": "double it at 96 kHz",
+   "basis": "worked"
+  },
+  {
+   "name": "Average for judging tone",
+   "sweet": "3 to 10 seconds",
+   "range": "1 second to endless",
+   "below": "restless curve",
+   "above": "short parts vanish",
+   "moves": "shorter for snapshots of short clips",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation below 120 Hz",
+   "sweet": "+0.9 to +1",
+   "range": "+0.5 to +1",
+   "below": "weak or uneven bass in mono and in clubs",
+   "above": "no fault",
+   "moves": "wide lows are fine in a break without kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation of the whole mix",
+   "sweet": "+0.3 to +0.9",
+   "range": "0 to +1",
+   "below": "parts vanish in mono",
+   "above": "narrow",
+   "moves": "low but positive, near 0.1, was found typical for tracks played by DJs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Window for comparing sections",
+   "sweet": "short-term, 3 s",
+   "range": "0.4 to 10 s",
+   "below": "jumps with every hit",
+   "above": "sections blur",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "True peak oversampling",
+   "sweet": "8 times",
+   "range": "4 to 16 times",
+   "below": "at 4 times up to 0.7 dB may be missed on very high tones",
+   "above": "only costs power",
+   "moves": "matters for dense treble",
+   "basis": "once"
+  },
+  {
+   "name": "Margin for the error of true peak meters",
+   "sweet": "0.3 to 0.5 dB",
+   "range": "0.2 to 1 dB",
+   "below": "another meter shows an over",
+   "above": "a little loudness given away",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "0 VU set to",
+   "sweet": "-18 dBFS",
+   "range": "-20 to -14 dBFS",
+   "below": "needle rests at the bottom",
+   "above": "needle pinned",
+   "moves": "drums far under 0, steady parts near 0",
+   "basis": "several"
+  },
+  {
+   "name": "Loudness range of a song",
+   "sweet": "4 to 10 LU",
+   "range": "3 to 15 LU",
+   "below": "flat, tiring",
+   "above": "quiet parts are lost in a car",
+   "moves": "classical and film more, club tracks count their breaks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Scope window for kick and bass",
+   "sweet": "one beat, 60000 / tempo ms",
+   "range": "half a beat to one bar",
+   "below": "tail not seen",
+   "above": "details too small",
+   "moves": "120 beats a minute: 500 ms, 145: 414 ms",
+   "basis": "worked"
+  }
+ ],
+ "right": [
+  "The test sine reads what it should, within 0.1.",
+  "You could draw the curve of your usual reference from memory.",
+  "You look at a display to answer a question, get the answer, and look away again.",
+  "The three loudness readings make sense together: integrated lies at or under the short-term value of the fullest part.",
+  "Two different analysers point to the same trouble spot."
+ ],
+ "faults": [
+  {
+   "hear": "mix sounds good, curve has a bump",
+   "cause": "maybe the style, maybe your room hides it",
+   "fix": "compare with three references, play it on another system, only then act"
+  },
+  {
+   "hear": "mix is quiet though the peak meter is full",
+   "cause": "sub and sharp hits fill the headroom, loudness hardly counts them",
+   "fix": "lower sub or shorten the kick (quiet-mix)"
+  },
+  {
+   "hear": "correlation looks fine, a pad is gone in mono",
+   "cause": "strong mono drums hide it in the average",
+   "fix": "meter each group and each band"
+  },
+  {
+   "hear": "kick and bass each at -12 dB, together -8 dB",
+   "cause": "the kick's tail and the first bass note add up",
+   "fix": "shorten the tail, shift or duck the bass until the pair peaks like the kick alone"
+  },
+  {
+   "hear": "sound seems to live everywhere on the analyser",
+   "cause": "resonant filters and overtones",
+   "fix": "judge its place by the lowest tone, which is the written note"
+  },
+  {
+   "hear": "channel meter shows no peak, the limiter works",
+   "cause": "very short peaks fall between the meter's updates",
+   "fix": "peak hold, or a limiter with a peak display"
+  },
+  {
+   "hear": "scope shows a bent or tilted wave after recording",
+   "cause": "the input blocks very low frequencies and bends the shape",
+   "fix": "compare a direct signal through the same path before you blame the source"
+  },
+  {
+   "hear": "correlation of the lows drops after a new effect",
+   "cause": "its delay or reverb puts side signal into the lows",
+   "fix": "high-pass that channel or its return at 150 to 250 Hz"
+  },
+  {
+   "hear": "meters read some dB off",
+   "cause": "they sit behind a room correction (one changed the level by 6.5 dB) or a turned-down fader",
+   "fix": "move them before it (room-correction)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Magnify the end of a note",
+   "change": "Put +30 dB of gain before the oscilloscope and -30 dB after it. The last cycles of a bass note become visible, the sound stays. Shorten notes until they reach zero before the next kick, then lengthen the fade slightly if it clicks."
+  },
+  {
+   "name": "See the ducking",
+   "change": "White noise on the channel that is ducked, oscilloscope beside the kick: the gap shows depth, length and slope. Then back to the music (ducking)."
+  },
+  {
+   "name": "Measure a device",
+   "change": "A test generator before it, a frequency and phase display after it. Shows what an unknown processor does (an all-pass effect looks flat in level and turns only phase, so read both curves), also when its knobs stand at zero. Knob labels can be wrong by 5 % and more, so copy curves, not numbers."
+  },
+  {
+   "name": "One band at a time",
+   "change": "A linear phase band splitter on the listening path, no processing, used only for its solo buttons. Balance kick and bass inside the sub band, then the low mids, and compare the same band of a reference."
+  },
+  {
+   "name": "Silent side channel",
+   "change": "An analyser on a parallel channel with its output turned down. Nothing it does can touch the sound."
+  },
+  {
+   "name": "Waterfall",
+   "change": "Level over time and frequency. Shows resonances that ring on and tails that cover the next hit."
+  },
+  {
+   "name": "Reduction display",
+   "change": "The movement of a compressor shows rhythm. Jumps at odd moments mean that a resonance or a low note triggers it (detector-filters)."
+  },
+  {
+   "name": "Corridor from finished tracks",
+   "change": "Set the average to endless with peaks held. Play the kick and bass passage of a finished track, store the curve, then its fullest part, store that. Repeat with three to five tracks. The band between the lowest and highest curve is the room you may move in (tonal-balance)."
+  },
+  {
+   "name": "Read a good kick",
+   "change": "Reference kick and yours in one oscilloscope, same pattern. Match the outer shape first, then the fall of the pitch (electronic-kick)."
+  }
+ ],
+ "notes": [
+  "The gate of integrated loudness drops everything under -70 LUFS and then everything more than 10 LU under the average. A long soft intro hardly lowers the figure, a middling verse does. In a test, 27 seconds of music 25 dB softer in front changed nothing.",
+  "On a loudness meter, against 1 kHz at the same peak: 30 Hz counts -9 dB, 40 Hz -6.3, 60 Hz -3.6, 100 Hz -1.8, 3 kHz +3.1 (measured). That is also why loudness is a poor guide for bass level.",
+  "1 LU is 1 dB of gain. LKFS and LUFS are the same unit.",
+  "Never trust a single loudness number. Read LUFS, plain average and the distance from peak to loudness together, and learn what each says about your music.",
+  "After each new sound with a reverb or echo on it look once at the width display below 150 Hz. The ear gets used to the blur in a minute, the display shows it at once.",
+  "A zoomed oscilloscope makes every overlap look important. A kick tail 20 dB under the bass does nothing, leave it.",
+  "In a new room, or after new panels, trust displays and references you know until the ear has learned the place.",
+  "In surround, side channels count about 1.5 dB more and the low-frequency effects channel isn't counted at all.",
+  "European broadcast normalises to -23 LUFS with true peaks up to -1 dBTP. That is a delivery level for programmes, no target for a music mix (loudness-while-mixing).",
+  "Loudness range needs a minute or more of music. Under 3 LU is typical of crushed records, 5 of narrow commercial material, 15 of drama.",
+  "A meter system from mastering ties 0 on the meter to a fixed speaker level: 0 stands 20, 14 or 12 dB under full scale, by kind of music. See monitoring-level.",
+  "A kick that starts with a pointed peak on the oscilloscope mostly has two layers adding up. A good one starts rounded. Shift a layer or soften its attack instead of using EQ.",
+  "A compressor that draws its threshold over the moving wave saves reading levels elsewhere: put the line under the peaks you want to catch, then check by ear.",
+  "Some wave displays add left and right and hide the true peak. Look at one channel at a time.",
+  "A wave with flat tops is clipped, one with slightly rounded tips is lightly limited. The more the shape changes, the more you should listen.",
+  "Mix with your eyes closed as often as possible. A nice picture is no reason, and an ugly one no fault. The opposite myth, only ears count, fails in small rooms and after long hours.",
+  "A game or an installation has no end: record at least 30 minutes of mixed activity before you read a figure (game-audio).",
+  "Save the set of displays in the start project (mix-template), with one layout each for making sounds, mixing and mastering."
+ ],
+ "refs": [
+  {
+   "name": "Recommendation ITU-R BS.1770-6, ITU, December 2026",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU Tech 3341, version 4, EBU, November 2023",
+   "url": "https://tech.ebu.ch/docs/tech/tech3341.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU Tech 3342, loudness range, EBU",
+   "url": "https://tech.ebu.ch/docs/tech/tech3342.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU R 128, version 5.0, EBU, November 2023",
+   "url": "https://tech-qual.ebu.ch/files/live/sites/tech/files/shared/r/r128v5_0.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Recommendation ITU-R BS.1726, ITU, 2005",
+   "url": "https://itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1726-0-200504-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Analyzer settings, equalizer manual of the maker",
+   "url": "https://fabfilter.com/help/pro-q/using/analyzer",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Novel recording studio features for music information retrieval, Ziemer and others, 2021",
+   "url": "https://ar5iv.arxiv.org/html/2101.10201",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "peaks-and-average-level",
+  "tonal-balance",
+  "reference-tracks",
+  "loudness-while-mixing",
+  "mono-compatibility",
+  "kick-and-bass-phase",
+  "decibels",
+  "masking"
+ ],
+ "terms": [
+  "LUFS",
+  "dBTP",
+  "true peak",
+  "spectrum analyser",
+  "FFT",
+  "oscilloscope",
+  "correlation meter",
+  "VU meter",
+  "PPM",
+  "K weighting",
+  "loudness range",
+  "LRA",
+  "goniometer",
+  "phase meter"
+ ]
+}

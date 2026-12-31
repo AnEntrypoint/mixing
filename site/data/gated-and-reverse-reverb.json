@@ -1,0 +1,453 @@
+{
+ "slug": "gated-and-reverse-reverb",
+ "title": "Gated and reverse reverb",
+ "section": "space",
+ "summary": "Reverb with its tail cut off, for hits that are huge but short, and reverb that swells backwards into a note or word.",
+ "choose": "Gated: for snares, claps, toms, wide chords and stabs that should sound large in a mix with no room for tails, and for the drum sound of the eighties. Reverse: for one entrance, a word, a drop, a snare, a few times in a song. Take neither on acoustic music that should sound like a real room. If the hit only lacks body, a short room of 0.3 to 0.6 s is less of a statement (reverb-types).",
+ "why": "The ear reads size from the first 50 to 250 ms of a reverb, from its density and level. The rest of the tail tells of distance and covers what follows. Cut there, and the size stays while the clutter goes. A reverse tail turns the natural order round: energy grows towards the note, the ear expects the arrival, and the dry hit lands harder after it.",
+ "steps": [
+  "Gated: put a dense reverb on a return at 100 % wet. Medium room or plate, decay 1.5 to 3 s, pre-delay 0 to 10 ms, low cut 150 to 250 Hz. It must be longer than you need, since the gate decides the end. Listen for a thick, even wall with no single echoes.",
+  "Put a gate behind the reverb and let it listen to the dry hit, not to the reverb (sidechain, also called key). Attack as short as it goes, release 10 to 30 ms, hold 250 ms, range (how far it closes) at full silence.",
+  "Set the threshold so that every wanted hit opens the gate and nothing else does. Look at the gate's light: one clean open and close for each hit, no flutter.",
+  "Fit the hold to the song. Start with an eighth note and listen to where the silence begins: the stop is a rhythmic event, as audible as a hit. Shorten until it no longer steps on the next beat.",
+  "Raise the return until the hit is clearly bigger, often only 3 to 6 dB under the dry snare. A gated tail can be that loud, because it is gone in time.",
+  "If the hard stop calls too much attention, reduce the range from full silence to 12 to 20 dB. The room then sinks instead of vanishing.",
+  "Reverse: copy the note or the first syllable, reverse the copy, put a reverb at 100 % wet on it and print, tail included. Reverse the print. You have a swell that rises into the original.",
+  "Shift the swell so that its loudest point meets the start of the dry note. Trim its beginning to an eighth, a quarter or a half note before, with a fade-in, and end it with a fade of 5 to 20 ms.",
+  "Set its level so that the swell peaks 3 to 8 dB under the note. Listen to the note: if its first consonant or click gets soft, end the swell 10 to 20 ms earlier."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Three shapes of the same space",
+   "basis": "worked",
+   "text": "A natural tail of 2 s decay falls in a straight line of 30 dB a second. The gated one follows it for 250 ms and drops. The non-linear one (a reverb program whose level holds or rises and then stops) stays nearly flat until the end. Hold 250 ms and release 20 ms as in the text.",
+   "low": -60,
+   "high": 2,
+   "lines": [
+    {
+     "name": "Natural, 2 s",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       -30
+      ],
+      [
+       1200,
+       -36
+      ]
+     ],
+     "text": "still 30 dB under after a second"
+    },
+    {
+     "name": "Gated after 250 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -7.5
+      ],
+      [
+       270,
+       -60
+      ],
+      [
+       1200,
+       -60
+      ]
+     ],
+     "text": "full size, then nothing"
+    },
+    {
+     "name": "Non-linear, 250 ms",
+     "points": [
+      [
+       0,
+       -3
+      ],
+      [
+       230,
+       -2
+      ],
+      [
+       245,
+       -60
+      ],
+      [
+       1200,
+       -60
+      ]
+     ],
+     "text": "flat, then nothing"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How far a reverse swell rises",
+   "basis": "worked",
+   "text": "Rise in dB = 60 x length / decay. A swell of 500 ms (a quarter at 120) from a reverb of 0.8 s climbs 38 dB, out of silence. From one of 3 s it climbs only 10 dB and enters as a sudden wall: fade it in by hand.",
+   "x": "ms before the note",
+   "low": -60,
+   "high": 2,
+   "lines": [
+    {
+     "name": "Decay 0.8 s",
+     "points": [
+      [
+       -500,
+       -37.5
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "text": "rises 38 dB"
+    },
+    {
+     "name": "Decay 1.5 s",
+     "points": [
+      [
+       -500,
+       -20
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "text": "rises 20 dB"
+    },
+    {
+     "name": "Decay 3 s",
+     "points": [
+      [
+       -500,
+       -10
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "text": "rises 10 dB"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Gated snare on a return",
+   "basis": "estimate",
+   "text": "Reverb into a keyed gate with instant times and about 250 ms of hold is taught, the other figures are ours.",
+   "blocks": [
+    {
+     "name": "Send",
+     "set": "snare only, after its EQ",
+     "why": "the hats don't get into the wall"
+    },
+    {
+     "name": "Reverb",
+     "set": "dense room or plate, 2 s, pre-delay 5 ms, 100 % wet",
+     "why": "the size"
+    },
+    {
+     "name": "Compressor",
+     "set": "4:1, attack 1 ms, release 100 ms, 6 to 10 dB",
+     "why": "makes the piece before the stop even and loud"
+    },
+    {
+     "name": "Gate",
+     "set": "keyed by the dry snare, attack 0.1 ms, hold 250 ms, release 20 ms, full range",
+     "why": "the stop"
+    },
+    {
+     "name": "EQ",
+     "set": "low cut 200 Hz, -3 dB at 400 Hz, high cut 9 kHz",
+     "why": "no box, no fizz"
+    },
+    {
+     "name": "Return fader",
+     "set": "3 to 6 dB under the dry snare",
+     "why": "big, still behind the hit"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Hold and swell by tempo, in ms",
+   "basis": "worked",
+   "text": "An eighth or a dotted sixteenth for the hold on a backbeat. A quarter to a whole bar for the swell.",
+   "head": [
+    "Tempo",
+    "Dotted sixteenth",
+    "Eighth",
+    "Quarter",
+    "Half note",
+    "Whole bar of four"
+   ],
+   "rows": [
+    [
+     "80",
+     "281",
+     "375",
+     "750",
+     "1500",
+     "3000"
+    ],
+    [
+     "100",
+     "225",
+     "300",
+     "600",
+     "1200",
+     "2400"
+    ],
+    [
+     "120",
+     "188",
+     "250",
+     "500",
+     "1000",
+     "2000"
+    ],
+    [
+     "128",
+     "176",
+     "234",
+     "469",
+     "938",
+     "1875"
+    ],
+    [
+     "145",
+     "155",
+     "207",
+     "414",
+     "828",
+     "1655"
+    ],
+    [
+     "174",
+     "129",
+     "172",
+     "345",
+     "690",
+     "1379"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Hold of the gate",
+   "sweet": "about 250 ms, trimmed to a note value",
+   "range": "80 to 500 ms",
+   "below": "a click of room, no size",
+   "above": "reads as a normal reverb with a mistake",
+   "moves": "an eighth: 300 ms at 100, 250 at 120, 207 at 145 beats a minute",
+   "basis": "once"
+  },
+  {
+   "name": "Release of the gate",
+   "sweet": "10 to 30 ms",
+   "range": "0 to 150 ms",
+   "below": "clicks at the end",
+   "above": "the stop turns into a fade",
+   "moves": "longer for a softer look at the same size",
+   "basis": "estimate"
+  },
+  {
+   "name": "Range of the gate",
+   "sweet": "full silence in a full mix, 12 to 20 dB when bare",
+   "range": "6 dB to full",
+   "below": "no effect",
+   "above": "dead holes in an open arrangement",
+   "moves": "some room left sounds more natural or gives a sucking end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the gated reverb",
+   "sweet": "1.5 to 3 s",
+   "range": "0.8 to 6 s",
+   "below": "level already falls before the stop",
+   "above": "nothing more to gain, the gate ends it",
+   "moves": "flat programs don't need it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Early part of a reverb used alone",
+   "sweet": "above 100 ms for a gated effect, 50 to 100 ms for a tight loud drum room",
+   "range": "10 to 250 ms",
+   "below": "only width or a small space",
+   "above": "clear stop, separate from the hit",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Return under the dry hit",
+   "sweet": "3 to 6 dB",
+   "range": "0 to 15 dB",
+   "below": "an ordinary room",
+   "above": "the hit loses its front",
+   "moves": "lower in fast songs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a reverse swell",
+   "sweet": "a quarter to a half note (4 to 8 sixteenths)",
+   "range": "an eighth to one bar",
+   "below": "a hiccup",
+   "above": "covers the line before",
+   "moves": "a whole bar only into a new section",
+   "basis": "once"
+  },
+  {
+   "name": "Decay of the reverb you reverse",
+   "sweet": "1 to 2 times the length of the swell",
+   "range": "0.7 to 4 times",
+   "below": "too short to be heard early",
+   "above": "flat wall with a hard start",
+   "moves": "with a fade-in longer is fine",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak of the swell under the note",
+   "sweet": "3 to 8 dB",
+   "range": "0 to 15 dB",
+   "below": "no pull",
+   "above": "the arrival is an anticlimax",
+   "moves": "louder before a drop",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Between two hits there is true silence on the gated return. The meter shows it.",
+  "With the return on, the snare seems closer and larger and the hats after it are as clear as before.",
+  "The stop falls in the groove: mute the dry snare and the return alone still plays in time.",
+  "The gate opens on the quietest wanted hit and stays shut on the kick and the hats.",
+  "The reverse swell is noticed when it is taken away. The word or hit after it starts as sharp as without it."
+ ],
+ "faults": [
+  {
+   "hear": "the end stutters",
+   "cause": "threshold too low, or the gate listens to the uneven tail",
+   "fix": "key it from the dry hit, longer hold, hysteresis (different levels for opening and closing) of 4 to 6 dB"
+  },
+  {
+   "hear": "a click where it stops",
+   "cause": "release too short, lows in the tail",
+   "fix": "release 10 to 30 ms, low cut 150 to 250 Hz before the gate"
+  },
+  {
+   "hear": "some hits have no tail",
+   "cause": "quiet hits stay under the threshold",
+   "fix": "lower it, or key the gate from a printed trigger track with equal levels"
+  },
+  {
+   "hear": "the effect changes when a filter moves",
+   "cause": "a filter before the gate changes the level that reaches the threshold",
+   "fix": "put the filter after the gate"
+  },
+  {
+   "hear": "a washed-out rhythm in spite of the gate",
+   "cause": "there is another reverb behind it",
+   "fix": "most of the space before the gate, only a touch after"
+  },
+  {
+   "hear": "a sampled hit with printed reverb comes late or doubles",
+   "cause": "the sample has a pre-delay or a slow build in front",
+   "fix": "move its start until it sounds together with the dry hit, then a small attack of 2 to 10 ms, since a cut start makes a second click"
+  },
+  {
+   "hear": "the swell and the note don't meet",
+   "cause": "the reverb added its pre-delay, or the tail was trimmed before turning",
+   "fix": "pre-delay to 0, line up the peak by eye, then by ear"
+  },
+  {
+   "hear": "the reverse swell smears the line before",
+   "cause": "too long or too dark",
+   "fix": "a quarter note, low cut 300 to 500 Hz, duck it with the line"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Non-linear program",
+   "change": "A reverb whose envelope holds and stops by itself. No gate, no threshold, the same on every hit. Best for drum machines and programmed drums."
+  },
+  {
+   "name": "Crushed room",
+   "change": "For recorded drums: a room microphone, strongly compressed, then gated from the snare. That is where the sound came from. More life and dirt than a program."
+  },
+  {
+   "name": "Gated chord",
+   "change": "A wide detuned chord into a huge reverb as an insert, gate behind it. It sounds enormous and leaves the gaps open. Full range in dense places, 12 to 20 dB where the arrangement is bare."
+  },
+  {
+   "name": "Rhythm gate on a wash",
+   "change": "A step gate at the very end, behind delay and reverb, chops a shapeless texture into the groove. Before the reverb it would leave the tails to fill the gaps. For trance gates put the main reverb before, a touch after."
+  },
+  {
+   "name": "Space opened by another part",
+   "change": "The gate or an envelope on the tail is keyed by a second rhythm, for example a hat pattern. The room of one sound then plays the rhythm of the other."
+  },
+  {
+   "name": "Duck instead of gate",
+   "change": "A compressor or a drawn volume shape on the return. Softer than a gate, and it can open late: the space blooms after the hit (drawn-volume-shapes)."
+  },
+  {
+   "name": "Reverse without printing",
+   "change": "Some reverbs have a reverse mode set in note values. It needs the input early: at 16 sixteenths the swell takes a full bar, so the note must be fed a bar before it is heard, or the dry part delayed. Printing is easier to place."
+  },
+  {
+   "name": "Reverse of the sound itself",
+   "change": "Reverse a crash or the last chord without reverb. Shorter, brighter, more of an effect than of a space."
+  }
+ ],
+ "notes": [
+  "The sound was found around 1980 by chance: a heavily compressed talkback microphone above a drum kit, closed by a gate. Soon digital units offered it as a program.",
+  "For synthwave it goes on snare and claps, sometimes a trace on the kick. Another way in that style is the drum room fully wet, on the sides only, lows removed, so that kick and snare stay dry in the middle.",
+  "A gated tail that is wide with a dry hit in the middle gives width without any loss in the centre. Check it in mono: it gets quieter there, so don't rely on it for the body of the snare.",
+  "In fast music an eighth is short. At 174 beats a minute it is 172 ms, just enough for size.",
+  "One gated sound at a time. Snare and toms may share it, snare and chords rarely.",
+  "A de-esser or a high cut before reversing a voice avoids a hiss that rises into the word.",
+  "In ambient and film the swell may be several bars long with the note itself missing: then it is a riser (risers-and-impacts)."
+ ],
+ "refs": [
+  {
+   "name": "ValhallaRoom: The Early Controls, Valhalla DSP, 18 May 2011 (changed 2025)",
+   "url": "https://valhalladsp.com/?p=773",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "reverb-types",
+  "gates-and-expanders",
+  "snare-and-clap",
+  "toms",
+  "throws-and-tails",
+  "synthwave",
+  "drawn-volume-shapes",
+  "risers-and-impacts"
+ ],
+ "terms": [
+  "gated reverb",
+  "non-linear reverb",
+  "nonlin",
+  "reverse reverb",
+  "preverb",
+  "backwards reverb",
+  "eighties snare",
+  "gated snare",
+  "reverb swell",
+  "trance gate",
+  "keyed gate"
+ ]
+}

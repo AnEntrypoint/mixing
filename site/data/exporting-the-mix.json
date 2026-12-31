@@ -1,0 +1,475 @@
+{
+ "slug": "exporting-the-mix",
+ "title": "Exporting the mix",
+ "section": "handover",
+ "summary": "Turning the project into a file without changing it: range, format, sample rate, what must be off, which extra files to make, and how to check the result.",
+ "choose": "Each time something leaves the project: a file for mastering, a listening copy, stems, a print of a single part. The rule is one lossless file at the project's own settings, everything else is made from that. Don't upload a mix straight from here as a release: that file is made in mastering, and the mastering guide covers dither, ceilings and release formats. Groups as separate files are in stem-mixing.",
+ "why": "The program writes exactly what passes the output, also what was meant only for your ears. So listening tools have to stand somewhere else. Inside, the program calculates in 32-bit float, which can hold levels far over full scale. A 32-bit float file keeps them, and a file with 16 or 24 bits cuts everything over 0 dBFS for good. Each conversion of rate, word length or codec changes the wave a little and can raise its peaks, so do it once, at the end, and never back and forth.",
+ "steps": [
+  "Listen to the last 10 seconds before the range ends and to the first bar. Set the range from 2 seconds before the first sound to 1 or 2 seconds after the last echo is silent. Eight bars of tail are enough for most reverbs.",
+  "Clear the output: room correction, analysers that change the level, reference tracks, test filters, loudness limiter. If you have a separate listening path behind the output, they already sit there and can't be printed.",
+  "Look for solo and mute buttons that were left on, and for tracks that are switched off. Many wrong files come from here.",
+  "Choose the format: WAV or AIFF, stereo in one file, sample rate of the project, 32-bit float. Take 24-bit when the receiver can't read float. Normalise off, dither off for float.",
+  "Read the peak once more. Between -6 and -3 dBFS is comfortable. For a 24-bit file it must be under 0.",
+  "Name the file so that it explains itself: title_mix07_142bpm_48k_32f. No spaces at the ends, no word final.",
+  "Mute your speakers, or lower the listening path, and export. Faster than real time is right for work inside the computer. With outside gear or tools that need it, take real time.",
+  "Load the file into an empty session. Hear all of it once. Compare length, rate and peak. If you want proof, turn over its polarity against the project: only random modulation may remain.",
+  "Make the other files from the same state, in one run: reference with limiter, version without voice, voice alone, stems. Set up a queue with a name for each job.",
+  "Listening copies in a coded format (MP3 320 or AAC 256 kbit/s) come from the lossless file, with peaks at -1 dBTP or lower. Never make a new file out of a coded one."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Which file for which purpose",
+   "basis": "estimate",
+   "text": "Sizes are worked out for stereo, in millions of bytes. The formats follow the pages listed below.",
+   "head": [
+    "Purpose",
+    "Format",
+    "A minute takes",
+    "Care"
+   ],
+   "rows": [
+    [
+     "Mastering",
+     "WAV, rate of the project, 32-bit float",
+     "23 MB at 48 kHz",
+     "no limiter, no dither"
+    ],
+    [
+     "Receiver without float, archive",
+     "WAV or AIFF, 24-bit",
+     "17 MB at 48 kHz",
+     "peaks under 0 dBFS"
+    ],
+    [
+     "Listening copy",
+     "MP3 320 or AAC 256 kbit/s",
+     "2.4 or 1.9 MB",
+     "peak -1 dBTP, marked as a mix"
+    ],
+    [
+     "Video",
+     "WAV, 48 kHz, 24-bit",
+     "17 MB",
+     "same start as the picture"
+    ],
+    [
+     "Test on a DJ player",
+     "AIFF or WAV, 44.1 or 48 kHz, 16 or 24-bit",
+     "11 to 17 MB",
+     "older players refuse float, 96 kHz and FLAC"
+    ],
+    [
+     "Remix, live set, film",
+     "stems, same start and length",
+     "per stem",
+     "see stem-mixing"
+    ],
+    [
+     "Own sample library",
+     "WAV, 24-bit, dry",
+     "small",
+     "all at one peak, such as -3 dBFS"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "What stands before and behind the print",
+   "basis": "several",
+   "text": "The file is taken at the output. Everything for your ears comes after it. That order is taught by several, the level is ours.",
+   "blocks": [
+    {
+     "name": "Groups",
+     "set": "clippers and compressors that belong to the sound",
+     "why": "printed"
+    },
+    {
+     "name": "Output channel",
+     "set": "light chain or nothing, peak -6 to -3 dBFS",
+     "why": "printed"
+    },
+    {
+     "name": "File",
+     "set": "32-bit float, rate of the project",
+     "why": "taken here"
+    },
+    {
+     "name": "Listening path",
+     "set": "room or headphone correction, analysers",
+     "why": "for your room only, never printed"
+    },
+    {
+     "name": "Guard limiter",
+     "set": "ceiling -6 dBFS or lower, last in the path",
+     "why": "a fast render can send loud garbage to the speakers"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How much a coded copy raises the true peak",
+   "basis": "measured",
+   "text": "dB over a master at -1.0 dBTP, two test pieces at three loudness values, common free encoders. What passes 1 dB ends over full scale. Coded copies of loud mixes therefore want -2 dBTP.",
+   "head": [
+    "Encoder, kbit/s",
+    "-14 LUFS",
+    "-11 LUFS",
+    "-8 LUFS"
+   ],
+   "rows": [
+    [
+     "AAC 256",
+     "-0.2 to 1.0",
+     "0.5 to 1.2",
+     "1.0"
+    ],
+    [
+     "AAC 128",
+     "0.3 to 0.5",
+     "0.6 to 1.1",
+     "1.4 to 1.5"
+    ],
+    [
+     "MP3 320",
+     "0.3 to 0.6",
+     "0.5 to 0.6",
+     "0.4 to 0.6"
+    ],
+    [
+     "MP3 128",
+     "0.4 to 0.6",
+     "0.7",
+     "0.8 to 1.2"
+    ],
+    [
+     "Vorbis 160",
+     "0.7 to 0.9",
+     "0.8 to 1.4",
+     "0.6 to 0.9"
+    ],
+    [
+     "Opus 128",
+     "0.3 to 0.6",
+     "0.6 to 0.9",
+     "1.1 to 1.4"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What the places ask for",
+   "basis": "published",
+   "text": "Read on 31 December 2026. These concern the finished master. They are here so that the mix is made at a rate and depth that serves them.",
+   "head": [
+    "Place",
+    "Takes",
+    "Remark"
+   ],
+   "rows": [
+    [
+     "Spotify",
+     "FLAC preferred, or WAV, 44.1 kHz or more, 24-bit if that is the original",
+     "plays up to 44.1 kHz, 24-bit"
+    ],
+    [
+     "Apple",
+     "24-bit at the native rate",
+     "no upsampling, no 16-bit padded to 24, 1 dB of peak room"
+    ],
+    [
+     "Largest video site",
+     "FLAC or PCM, 48 kHz, 24-bit",
+     "if coded: AAC or Opus, 320 kbit/s or more"
+    ],
+    [
+     "Open upload site for music",
+     "lossless, advises 16-bit, 48 kHz",
+     "0.5 to 1 dB of peak room, streams AAC up to 256"
+    ],
+    [
+     "Bandcamp",
+     "16 or 24-bit lossless, no 32-bit",
+     "at high rates 0.5 dB of peak room"
+    ],
+    [
+     "Amazon, TIDAL",
+     "24-bit for the top tier, up to 192 kHz",
+     "deliver what the session really was"
+    ],
+    [
+     "Podcast at Apple",
+     "AAC or MP3, stereo 128 to 256 kbit/s, 44.1 or 48 kHz",
+     "level before coding"
+    ],
+    [
+     "Audiobook at ACX",
+     "MP3 192 kbit/s or more, constant, 44.1 kHz",
+     "-23 to -18 dB RMS, peak -3 dB, noise under -60 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Word length of the mix file",
+   "sweet": "32-bit float",
+   "range": "24-bit to 32-bit float",
+   "below": "16-bit: noise comes up in mastering",
+   "above": "no gain",
+   "moves": "24-bit where float can't be read",
+   "basis": "several"
+  },
+  {
+   "name": "Sample rate",
+   "sweet": "that of the project",
+   "range": "44.1 to 96 kHz",
+   "below": "dull above half the rate",
+   "above": "larger, nothing new in it",
+   "moves": "48 kHz suits video, 44.1 kHz suits disc and DJ files",
+   "basis": "published"
+  },
+  {
+   "name": "Peak of the mix file",
+   "sweet": "-6 to -3 dBFS",
+   "range": "-18 to -0.1 dBFS",
+   "below": "no harm",
+   "above": "clipped in 24-bit",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Peak of a coded copy",
+   "sweet": "-1 dBTP, -2 when louder than -14 LUFS",
+   "range": "-3 to -1 dBTP",
+   "below": "quieter, no harm",
+   "above": "crackle after coding",
+   "moves": "low bit rates and bright mixes need more",
+   "basis": "published"
+  },
+  {
+   "name": "Dither",
+   "sweet": "none for float and before coding, once for a 16-bit file",
+   "range": "none to once",
+   "below": "grit in the last fade of a 16-bit file",
+   "above": "needless hiss",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Tail after the last note",
+   "sweet": "8 bars",
+   "range": "0 for dry parts to 16 bars for long sounds",
+   "below": "echo cut off",
+   "above": "only silence",
+   "moves": "slow tempo needs fewer bars",
+   "basis": "once"
+  },
+  {
+   "name": "Start before the first sound",
+   "sweet": "2 seconds",
+   "range": "0.2 to 5 seconds",
+   "below": "first hit softened or cut",
+   "above": "no harm",
+   "moves": "a loop starts exactly on the beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of sounds printed for reuse",
+   "sweet": "-3 dBFS peak, the same for all",
+   "range": "-6 to -0.3 dBFS",
+   "below": "no harm",
+   "above": "no room for one more effect",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bit rate of a listening copy",
+   "sweet": "MP3 320 or AAC 256 kbit/s",
+   "range": "192 to 320 kbit/s",
+   "below": "swirling cymbals, people judge the codec",
+   "above": "use lossless instead",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "File and project cancel when subtracted, apart from random modulation.",
+  "The properties of the file show the rate and depth you meant.",
+  "Length is right to the sample in every file of the set.",
+  "The last echo is over before the file ends, and the first hit is whole.",
+  "The file sounds the same on a player outside the program."
+ ],
+ "faults": [
+  {
+   "hear": "the file sounds different from the project",
+   "cause": "a listening tool or correction was printed, or you heard the project through one",
+   "fix": "put them on a listening path (room-correction)"
+  },
+  {
+   "hear": "a part is missing or alone",
+   "cause": "solo or mute was left on",
+   "fix": "clear all, export again, always hear the whole file"
+  },
+  {
+   "hear": "crackle on loud hits",
+   "cause": "over 0 dBFS in a 24-bit file, or a tool on the way clips",
+   "fix": "lower the output or write float (clicks-and-distortion)"
+  },
+  {
+   "hear": "wrong pitch and length",
+   "cause": "the rate was changed without conversion",
+   "fix": "read the rate, export at that of the project"
+  },
+  {
+   "hear": "echo or reverb stops dead",
+   "cause": "range too short",
+   "fix": "add bars at the end"
+  },
+  {
+   "hear": "two exports of the same mix don't cancel",
+   "cause": "free-running modulation and random notes",
+   "fix": "normal. Keep one as the valid one"
+  },
+  {
+   "hear": "modulation is out of place in the file",
+   "cause": "an effect depends on real time, or outside gear is late",
+   "fix": "export in real time, measure the delay (latency-and-alignment)"
+  },
+  {
+   "hear": "the bass doesn't duck in its own file",
+   "cause": "the trigger was muted by solo",
+   "fix": "export all parts in one run"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Dry and wet apart",
+   "change": "For long delays on a lead print one file dry and one with the effect only. Then you can low-cut, fade and balance the echo after printing."
+  },
+  {
+   "name": "Printing parts inside the project",
+   "change": "Freeze with the tail: 8 bars, 16 for long sounds, none for dry short ones. If the sound will be cut into pieces, print it with reverb and delay at zero and add the space again in the mix."
+  },
+  {
+   "name": "Through outside gear",
+   "change": "Play the mix out, record it back at 24-bit or more, in real time. Leave 10 dB of room, record a few seconds of silence too, and compare with the untouched file at equal level."
+  },
+  {
+   "name": "Kick and bass as two files",
+   "change": "A compressor shared by kick and bass comes off before you print them apart, and goes back on both together afterwards (stem-mixing)."
+  }
+ ],
+ "notes": [
+  "Build the project for this moment from the first day: each group is a stem with a clear name, each return lies inside its group. Then the export is one step (mix-template, routing-and-groups).",
+  "Is 32-bit float audibly better than 24? Not if nothing clips. Its worth is that a mistake in level can be put right later. It costs a third more space.",
+  "Dither at 16-bit: triangular, two steps wide, noise near -93 dBFS. If the program adds it at the export, leave the one in the limiter off. Shaped dither pushes the hiss above 6 to 10 kHz and must be the very last step.",
+  "A wave that sits above or below the zero line (DC offset) costs peak room. A DC filter on the part puts it right. On the whole mix it is rarely needed.",
+  "A correction tool on the output can also shift the level: one lowered it by 6.5 dB, and every meter behind it read wrong. Some warn you at the export. Don't rely on it.",
+  "A plain peak meter doesn't see what lies between the samples. For a file that goes straight to listeners set the ceiling by true peak, see limiting.",
+  "For a track that DJs play, leave an ending they can use: a simple rhythm or arpeggio without the bass, not bare silence. See mixes-for-club-and-stream.",
+  "A service only plays its best stream from a good file. A source under 256 kbit/s never gets the top one at one upload site, under 160 only the lowest."
+ ],
+ "refs": [
+  {
+   "name": "Audio file formats for Spotify, Spotify for Artists",
+   "url": "https://support.spotify.com/artists/article/audio-file-formats/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Loudness normalization on Spotify, Spotify for Artists (peak advice)",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Apple Digital Masters, Apple, April 2021",
+   "url": "https://apple.com/itunes/docs/apple-digital-masters.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Encoding specifications for music videos, YouTube Help",
+   "url": "https://support.google.com/youtube/answer/6039860?hl=en",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Uploading requirements, SoundCloud Help",
+   "url": "https://help.soundcloud.com/hc/en-us/articles/46020588217499-Uploading-Requirements",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Audio streaming formats, SoundCloud Help",
+   "url": "https://help.soundcloud.com/hc/en-us/articles/53385714099611-Audio-Streaming-Formats",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Can I upload higher resolution audio?, Bandcamp Help",
+   "url": "https://get.bandcamp.help/en/articles/15263308-can-i-upload-higher-resolution-audio",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Audio formats, Amazon Music Developer",
+   "url": "https://developer.amazon.com/docs/music/audio-formats.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "HiRes FLAC audio, TIDAL Support",
+   "url": "https://support.tidal.com/hc/en-us/articles/17412130162961-HiRes-FLAC-audio",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Audio requirements, Apple Podcasts for Creators",
+   "url": "https://podcasters.apple.com/support/audio-requirements",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Mastering audiobooks, ACX, October 2015",
+   "url": "https://www.acx.com/mp/blog/mastering-audiobooks-with-alex-the-audio-scientist",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "AES5-2018, preferred sampling frequencies, preview",
+   "url": "https://aes.org/publications/standards/preview.cfm?ID=14",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Dithering and noise shaping, limiter manual",
+   "url": "https://www.fabfilter.com/help/pro-l/using/dithering",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Quantization and dither: a theoretical survey, JAES 1992",
+   "url": "https://hajim.rochester.edu/ece/sites/zduan/teaching/ece472/reading/Lipshitz_1992.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "File formats of DJ players, compiled from manuals",
+   "url": "https://github.com/joeselway/Pioneer-DJ-File-Formats",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "preparing-for-mastering",
+  "stem-mixing",
+  "sample-rate-and-bit-depth",
+  "room-correction",
+  "routing-and-groups",
+  "mix-template",
+  "mixes-for-club-and-stream",
+  "revisions-and-recall"
+ ],
+ "terms": [
+  "bounce",
+  "render",
+  "print",
+  "mixdown",
+  "WAV",
+  "AIFF",
+  "32-bit float",
+  "dither",
+  "MP3",
+  "stems export",
+  "freeze",
+  "offline export"
+ ]
+}

@@ -1,0 +1,528 @@
+{
+ "slug": "reverb-types",
+ "title": "Kinds of reverb",
+ "section": "space",
+ "summary": "Plate, spring, chamber, room, hall, sampled space, shimmer and grain cloud: what each one is, how it sounds in a mix and which part it fits.",
+ "choose": "Choose the type before you touch a knob: it decides whether a part gets a tail or a place. Plate for a tail that stays near. Room when parts must seem to stand together. Hall for size and distance. Spring for character. A sampled space when the place must be believed, a calculated one when the tail has to follow the tempo. Leave all of them out when a short echo does the job with less clutter (delay-as-space), or when the recording already holds a good room.",
+ "why": "The types differ in their first 50 ms. A hall or room begins with separate echoes from the walls, and the ear reads size and distance from them. A plate, a sheet of steel shaken by a driver, is dense from the first moment and has no walls, so it names no place and pushes nothing back. A spring sends each hit along a wire as a chirp. A sampled space (convolution: the sound is multiplied with a recorded impulse response, the answer of the room to a click) repeats one real place exactly, but frozen. A calculated one builds taps and loops, so every part of it can be moved.",
+ "steps": [
+  "Say in one word what the part needs: tail, place, size, character. That word picks the type in the table below.",
+  "Load one plate and one room or hall on two sends, both 100 % wet, both at 1.2 s. Send the same part to each in turn at the same loudness. Listen where the part goes: the plate leaves it in front, the hall takes it back.",
+  "For a voice or lead that should bloom without moving: plate, 1.2 to 1.8 s, pre-delay 60 to 80 ms, low cut at 200 Hz, high cut at 5 to 8 kHz.",
+  "For drums that should become one kit: room of 0.5 to 1.0 s, high diffusion, fed by snare, toms and overheads, not by the kick's lows.",
+  "For strings, choir, pads: hall of 1.8 to 2.4 s with a gap of 20 to 30 ms in front. If the recording already has a hall in it, take a tail without early reflections. Two rooms on top of each other blur the seats.",
+  "If a reverb sounds metallic, first bring its top down from 8 to 4 kHz, then raise diffusion, and only then try another one.",
+  "Compare candidates with the return at the same level and the mix running. Take the one that you notice least for glue, the one you would miss most for character.",
+  "Stop at two or three types in one mix. One short and bright for rhythm, one longer and warmer for voices and leads is enough for most."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Which kind for what",
+   "basis": "estimate",
+   "text": "The character of plate, spring and room and most uses are taught. The start values are partly ours.",
+   "head": [
+    "Kind",
+    "Sounds like",
+    "Start",
+    "Takes",
+    "Keep away from"
+   ],
+   "rows": [
+    [
+     "Plate",
+     "dense at once, bright, no place",
+     "1.2 s, pre-delay 0 to 80 ms",
+     "voice, snare, leads in front",
+     "making a real place"
+    ],
+    [
+     "Room",
+     "short, near walls, body",
+     "0.4 to 1 s",
+     "drums, guitars, whole bands",
+     "parts that must float"
+    ],
+    [
+     "Chamber",
+     "dense and warm, a tiled room with a loudspeaker",
+     "1 to 2.5 s",
+     "voices, strings, brass",
+     "very fast rhythm"
+    ],
+    [
+     "Hall",
+     "gap, then a broad tail",
+     "1.8 to 2.4 s",
+     "orchestra, pads, choir, big ballads",
+     "busy drums, leads in front"
+    ],
+    [
+     "Spring",
+     "twang, much midrange",
+     "low cut 250 Hz, 1.5 to 3 s",
+     "guitar, organ, dub chops",
+     "full drums, dense leads"
+    ],
+    [
+     "Ambience",
+     "no tail, only gloss",
+     "under 0.1 to 0.3 s",
+     "voice in a full mix, dry samples",
+     "sharp esses"
+    ],
+    [
+     "Sampled space",
+     "a real place",
+     "as recorded, shortened to taste",
+     "film, acoustic music, sampled bands",
+     "moving the size while it plays"
+    ],
+    [
+     "Gated",
+     "full, then cut",
+     "see gated-and-reverse-reverb",
+     "snare, toms",
+     "ballads"
+    ],
+    [
+     "Shimmer",
+     "octaves above in the tail",
+     "12 semitones up, 24 much lower",
+     "pads, sparse guitar, breaks",
+     "dense chords"
+    ],
+    [
+     "Grain cloud",
+     "broken, floating",
+     "3 to 8 s, low",
+     "plain single sounds",
+     "sounds already made of grains"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "The first 300 ms",
+   "basis": "estimate",
+   "text": "Outline of the level after one click. The plate starts at once. The hall leaves a gap of about 24 ms, holds and then falls slowly. The gated one holds and stops. The gap is from a manual, the shapes are simplified.",
+   "low": -40,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Plate, 1.2 s",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       1,
+       -6
+      ],
+      [
+       50,
+       -8.5
+      ],
+      [
+       100,
+       -11
+      ],
+      [
+       200,
+       -16
+      ],
+      [
+       300,
+       -21
+      ]
+     ],
+     "text": "starts at once"
+    },
+    {
+     "name": "Hall, 2.2 s",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       24,
+       -40
+      ],
+      [
+       25,
+       -14
+      ],
+      [
+       60,
+       -11
+      ],
+      [
+       110,
+       -11
+      ],
+      [
+       200,
+       -13.5
+      ],
+      [
+       300,
+       -16.2
+      ]
+     ],
+     "text": "gap, hold, slow fall"
+    },
+    {
+     "name": "Gated",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       8,
+       -8
+      ],
+      [
+       60,
+       -7
+      ],
+      [
+       160,
+       -7
+      ],
+      [
+       185,
+       -40
+      ],
+      [
+       300,
+       -40
+      ]
+     ],
+     "text": "holds, then stops"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Tone of the return by kind",
+   "basis": "estimate",
+   "text": "Shapes to put behind a neutral reverb so that it goes in the direction of the kind.",
+   "curves": [
+    {
+     "name": "Plate for a voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": 1.5,
+       "q": 0.7
+      },
+      {
+       "shape": "low-pass",
+       "hz": 7000,
+       "slope": 6
+      }
+     ]
+    },
+    {
+     "name": "Spring",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 18
+      },
+      {
+       "shape": "bell",
+       "hz": 1200,
+       "db": 4,
+       "q": 0.8
+      },
+      {
+       "shape": "low-pass",
+       "hz": 4000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Hall",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 150,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 6
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Plate decay, voice",
+   "sweet": "about 1.2 s with 60 to 80 ms of pre-delay",
+   "range": "0.8 to 3 s",
+   "below": "a short slap of colour",
+   "above": "covers the next line",
+   "moves": "longer in ballads",
+   "basis": "once"
+  },
+  {
+   "name": "Plate decay, snare",
+   "sweet": "0.5 to 0.9 s, 7 to 11 ms of pre-delay",
+   "range": "0.3 to 1.5 s",
+   "below": "a noise on the hit",
+   "above": "still there at the next snare",
+   "moves": "1.2 s in slower, open music",
+   "basis": "several"
+  },
+  {
+   "name": "Plate, start of the tail",
+   "sweet": "0 to 5 ms",
+   "range": "0 to 10 ms without extra pre-delay",
+   "below": "cannot be lower",
+   "above": "no longer a plate",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Hall, gap before the tail",
+   "sweet": "20 to 25 ms",
+   "range": "10 to 50 ms",
+   "below": "a big room heard from far back",
+   "above": "echo in front of a cloud",
+   "moves": "older digital halls could not start before 24 ms, great real halls have under 20 ms to the first reflection",
+   "basis": "published"
+  },
+  {
+   "name": "Hall decay",
+   "sweet": "1.7 to 2.0 s",
+   "range": "1.5 to 3 s",
+   "below": "a studio",
+   "above": "film score size",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Room for a band or a kit",
+   "sweet": "0.5 to 1.2 s",
+   "range": "0.3 to 1.5 s",
+   "below": "ambience, no room",
+   "above": "a gym",
+   "moves": "shorter with tempo",
+   "basis": "published"
+  },
+  {
+   "name": "Bright short ambience on a voice",
+   "sweet": "under 0.1 s, low cut, pre-delay 0 to 5 ms",
+   "range": "0.05 to 0.3 s",
+   "below": "a comb-like colour",
+   "above": "an audible small room",
+   "moves": "the send needs a firm de-esser",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut into a spring",
+   "sweet": "200 to 300 Hz",
+   "range": "150 to 500 Hz",
+   "below": "it booms and jumps",
+   "above": "only the twang is left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High cut on a plate that rings",
+   "sweet": "bring it down from 8 to 4 kHz",
+   "range": "3 to 10 kHz",
+   "below": "a dull cushion",
+   "above": "metal and hiss",
+   "moves": "many admired plates had little above 5 kHz",
+   "basis": "published"
+  },
+  {
+   "name": "Shimmer, pitch voices",
+   "sweet": "+12 semitones, +24 about 6 dB under it",
+   "range": "+5, +7 or +12 alone, to both",
+   "below": "plain reverb",
+   "above": "an organ over the song",
+   "moves": "lower in minor chords with added notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kinds of reverb in one mix",
+   "sweet": "2 to 3",
+   "range": "1 to 5",
+   "below": "all parts in one row",
+   "above": "many buildings",
+   "moves": "",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "A click into the return tells you the kind with closed eyes, the whole mix does not.",
+  "The lead stays in the same row when you mute its reverb. If it jumps forward, the kind is wrong for a lead.",
+  "Cymbals and esses do not light the tail up.",
+  "No single note rings longer than its neighbours. Test with a slow scale.",
+  "Instruments recorded in many places seem to be in one room when their shared reverb is on."
+ ],
+ "faults": [
+  {
+   "hear": "the lead has gone back though it is loud",
+   "cause": "hall or room with strong early echoes",
+   "fix": "plate, smaller size, both ends cut"
+  },
+  {
+   "hear": "every drum hit twangs",
+   "cause": "a spring was fed with sharp hits",
+   "fix": "limit the feed or take its top down by 6 dB at 3 kHz, or use a plate"
+  },
+  {
+   "hear": "a spring crowds the lead",
+   "cause": "its midrange sits where the lead lives",
+   "fix": "plate, or -4 dB at 1 to 2 kHz on the return"
+  },
+  {
+   "hear": "a sampled space sounds flat and narrow",
+   "cause": "the impulse was made with a mono sweep or is a mono file",
+   "fix": "a true stereo impulse, checked with a click left and right"
+  },
+  {
+   "hear": "a sampled space plays in the wrong pitch or length",
+   "cause": "sample rate of the file differs from the session",
+   "fix": "convert the file to the rate of the session"
+  },
+  {
+   "hear": "one instrument sounds glued on",
+   "cause": "it has its own bright reverb while the others share a room",
+   "fix": "same room for all, 2 dB less at 4 to 5 kHz so cymbals do not light it up"
+  },
+  {
+   "hear": "a cloud without outline",
+   "cause": "a grain reverb on a sound that is made of grains",
+   "fix": "ordinary reverb, and only a sparkle of the other"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sampled walls, calculated tail",
+   "change": "Early reflections from an impulse response, tail from an algorithm. Believable at the start, free in length, and it can move with the tempo. A good default for film and for sampled bands."
+  },
+  {
+   "name": "Odd first, clean second",
+   "change": "A grainy, ringing or frozen effect is part of the sound. A natural, larger reverb behind it makes it belong. Alone the first is too harsh, the second too plain."
+  },
+  {
+   "name": "Reverb before distortion",
+   "change": "Turns a plain wave into a dirty atmosphere. Then lower its mix and put a second, clean reverb last for the actual room, see saturation."
+  },
+  {
+   "name": "A better plain reverb",
+   "change": "Put the missing parts around a simple one: filter in front, reverb at 100 % wet, then drive, EQ, widening, a gate or compression, slow modulation. Blend that lane with the dry sound. Judge a reverb in its chain, not alone."
+  },
+  {
+   "name": "Make your own impulse",
+   "change": "Turn the monitors down. Play a sine sweep through the room or box, record it with its tail, let an impulse tool divide it by exactly the same sweep, load the result. Any audio file can serve as an impulse, also a noise burst with a drawn fade, which is a smooth tail of any length."
+  },
+  {
+   "name": "One room for a jazz trio",
+   "change": "A single sampled club of up to 3 s, raised pre-delay, everything sent lightly, lows cut below 200 Hz, -2 dB near 4.8 kHz."
+  },
+  {
+   "name": "Dub spring",
+   "change": "Drums through a spring with its lows rolled off, mixed under the dry drums for a metallic edge. Chops through spring, phaser and tape echo in a row, returned to the desk and fed back by hand."
+  },
+  {
+   "name": "Growl to rise",
+   "change": "Cut a growling bass until only its crunchy top is left, add a huge reverb, slow its movement: a background rise that never meets the real bass, see risers-and-impacts."
+  }
+ ],
+ "notes": [
+  "A plate damped at its longest rings 5.5 s, at its shortest 0.5 s. The original had only that damper and a fixed low cut in front of -4, -10 or -16 dB near 80 Hz. So a low cut before the reverb is no modern trick.",
+  "Makers fought the twang of springs with oil, several springs, limiting and EQ. You can do the same in front of any spring model.",
+  "Low diffusion on older digital halls was meant for voice, strings and horns, high for percussion.",
+  "Sampled spaces hold no movement: chorus inside a hardware reverb and tape wobble are lost. You can stretch or shorten the impulse without changing its tone as much as a size knob does.",
+  "Test a unit by turning its size while a sound plays. A poor one crackles or adds ringing, a good one stays smooth. That matters if you want to automate it.",
+  "Sparse, twinkling pads suit shimmer, spectral and pitch-shifting reverbs, which need clear partials to multiply. Broad saw pads get only denser.",
+  "Folk and other intimate voices: one real-sounding plate, and less of it than you think. Glossy digital rooms make them sound pasted.",
+  "History explains preset names: chambers from 1947, plates from 1957, digital units from 1976, sampled spaces in real time from 1999.",
+  "An echo with high density, two echoes with a long decay, repeats that grow into a tail: build a reverb from an echo once, and the types stop being magic.",
+  "Myth: expensive units are needed. A plain algorithm with a filter on both sides, the right decay and the right amount beats an expensive one left at its preset."
+ ],
+ "refs": [
+  {
+   "name": "224 digital reverb manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/4419497193492-Lexicon-224-Digital-Reverb-Manual",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "140 plate reverb manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/33030978351892-EMT-140-Plate-Reverb-Manual",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The basics of reverb, Universal Audio",
+   "url": "https://www.uaudio.com/blogs/ua/the-basics-of-reverb",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Concert hall acoustics: 25 years of experience, Proceedings of the Institute of Acoustics 10(2), 1988",
+   "url": "https://www.ioa.org.uk/system/files/publications/LL%20BERANEK%20CONCERT%20HALL%20ACOUSTICS%2025%20YEARS%20OF%20EXPERIENCE.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Concert hall design: new findings, Proceedings of the Institute of Acoustics 36(3), 2014",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/ll_beranek_concert_hall_design_new_findings.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Abbey Road recording studios, Proceedings of the Institute of Acoustics, about 1983",
+   "url": "https://www.ioa.org.uk/system/files/publications/PC%20DIX%20ABBEY%20ROAD%20RECORDING%20STUDIOS.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Intelligent audio production strategies informed by best practices, AES 53rd Conference, 2014",
+   "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "reverb-controls",
+  "front-to-back",
+  "early-reflections",
+  "gated-and-reverse-reverb",
+  "vocal-space",
+  "reverb-sends",
+  "snare-and-clap",
+  "psydub-and-dub"
+ ],
+ "terms": [
+  "plate",
+  "spring",
+  "hall",
+  "chamber",
+  "room",
+  "convolution",
+  "impulse response",
+  "algorithmic reverb",
+  "shimmer",
+  "ambience",
+  "granular reverb",
+  "cathedral",
+  "echo chamber",
+  "digital reverb"
+ ]
+}

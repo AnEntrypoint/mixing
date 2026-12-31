@@ -1,0 +1,440 @@
+{
+ "slug": "crowded-mix",
+ "title": "Crowded mix",
+ "section": "faults",
+ "summary": "Too much happens at once. Each part is good, but none can shine, and every fader you raise hides another part. The cure is mostly fewer parts, other octaves and shorter notes, and only then an equalizer.",
+ "choose": "Come here when you hear many things and follow none. If it is a grey veil and not a crowd, take muddy-mix. If one single part is lost, buried-vocal or lost-kick. In an intentional wall of sound (shoegaze, some metal, orchestral climaxes) the parts should melt: then only keep one line in front.",
+ "why": "The ear follows about two or three lines at a time. More than that turns into texture. Parts that share an octave and a rhythm also hide each other physically, and their attacks compete for the same instant. A part that plays when others rest needs no room cut for it, does not add to the peaks, and can be louder. That is why most of the work is done with the mute button and in the notes.",
+ "steps": [
+  "Loop the fullest 8 bars. Mute one part after another for a full round each, starting with the ones added last. Ask one question: did I miss it? No: leave it muted. A little: turn it down by 3 to 6 dB instead, or let it play every second time. Percussion loops, ghost layers and doubled melodies go first. This often solves half.",
+  "Name one main part for this section. If you hesitate between two, that is the fault: let them alternate, call and answer, or give each its own section. A second musical part may stand far back.",
+  "Write for each part that is left its main octave and its rhythm. Parts that share both are one too many, or one of them moves: an octave up or down, half as often, into the gaps. Test for each: does the mix get fuller when it enters? If not, change its octave before you turn it up.",
+  "Listen to the first 20 ms of each beat. What strikes together with the kick or lead? Take the front off the less important one, start it a few ms later, or give it another place in the bar. A lead that sank when sharp plucks came in gets a clearer start of its own (+2 to +4 dB of attack), or the plucks give way.",
+  "Shorten. Envelopes of percussion and stabs tight, one voice for lead lines instead of overlapping notes, unison voices off where many parts play. Halve the number of notes before you turn down the delay: the echo fills the time between.",
+  "Mute all returns. If the crowd thins out, tails fill the gaps. One part may carry an audible echo, the others get a short room or nothing.",
+  "Now the equalizer, small and on many: low cut on everything but kick and bass, also on each layer of snare and clap, then 1 to 3 dB at the main range of the leading part out of the others. Switch all of these on and off together in the full section. That sum is what counts, not the single cut.",
+  "Listen to the middle alone (left plus right). Kick, bass, snare and lead stand there. Any other part in the middle moves to 30 to 70 % aside, or loses 2 to 3 dB in its middle. On a wide part with clicks, take 3 to 6 dB of attack off its sides only.",
+  "Last, movement: side parts duck 2 to 4 dB from the kick, for no longer than the kick needs. Then play the whole song. If a new layer comes in, decide what leaves or drops back."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "The mute button is the first tool. An equalizer appears only in the sixth row.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Mute each part for a round",
+     "nobody misses it",
+     "a filler",
+     "leave it out, or let it come every second time"
+    ],
+    [
+     "Name the main part",
+     "you name two",
+     "two leads at once",
+     "alternate, or one far back"
+    ],
+    [
+     "Move a part up an octave",
+     "at once it is heard",
+     "it sat in a full octave",
+     "keep it there"
+    ],
+    [
+     "Fade a new layer in",
+     "no fuller, only denser",
+     "the spectrum was full",
+     "other octave, other rhythm, or none"
+    ],
+    [
+     "Plucks or percussion muted",
+     "the lead comes forward",
+     "attacks at the same instant",
+     "move, soften or thin them"
+    ],
+    [
+     "All percussion EQs on and off together",
+     "the drop falls apart without them",
+     "small lows in many layers",
+     "low cut on each layer, 2 to 4 dB at the harmonics of the bass"
+    ],
+    [
+     "Returns muted",
+     "the crowd thins out",
+     "tails and echoes in the gaps",
+     "one part keeps its echo"
+    ],
+    [
+     "Middle channel alone",
+     "five parts or more there",
+     "everybody in the centre",
+     "move side parts 30 to 70 %"
+    ],
+    [
+     "Few tracks, sounds like many",
+     "parts share middle and top at the same time",
+     "doubles of one idea",
+     "drop the duplicate, echo out the other"
+    ]
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "The same six parts, crowded and sorted",
+   "basis": "estimate",
+   "text": "Main weight of each part. First all of the music lies between 130 and 600 Hz. After moving two parts by an octave, thinning one chord and cutting lows, each has a stretch where it leads. No sound was changed.",
+   "rows": [
+    {
+     "name": "Before: bass",
+     "from": 40,
+     "to": 400,
+     "core": [
+      50,
+      200
+     ],
+     "note": ""
+    },
+    {
+     "name": "Before: pad",
+     "from": 90,
+     "to": 2500,
+     "core": [
+      130,
+      500
+     ],
+     "note": "close chord from C3"
+    },
+    {
+     "name": "Before: chord stab",
+     "from": 100,
+     "to": 4000,
+     "core": [
+      150,
+      600
+     ],
+     "note": ""
+    },
+    {
+     "name": "Before: arpeggio",
+     "from": 130,
+     "to": 5000,
+     "core": [
+      150,
+      600
+     ],
+     "note": ""
+    },
+    {
+     "name": "Before: lead",
+     "from": 200,
+     "to": 6000,
+     "core": [
+      260,
+      700
+     ],
+     "note": ""
+    },
+    {
+     "name": "After: bass",
+     "from": 40,
+     "to": 400,
+     "core": [
+      50,
+      200
+     ],
+     "note": "alone below 150 Hz"
+    },
+    {
+     "name": "After: pad",
+     "from": 200,
+     "to": 2500,
+     "core": [
+      250,
+      500
+     ],
+     "note": "two notes, at the sides"
+    },
+    {
+     "name": "After: chord stab",
+     "from": 250,
+     "to": 2500,
+     "core": [
+      400,
+      900
+     ],
+     "note": "plays in the rests of the lead"
+    },
+    {
+     "name": "After: lead",
+     "from": 400,
+     "to": 8000,
+     "core": [
+      520,
+      1400
+     ],
+     "note": "an octave up, in the middle"
+    },
+    {
+     "name": "After: arpeggio",
+     "from": 900,
+     "to": 10000,
+     "core": [
+      1200,
+      3000
+     ],
+     "note": "an octave up, 50 % aside, 6 dB lower"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places for a full section",
+   "basis": "estimate",
+   "text": "The middle belongs to four parts. All others stand aside or behind.",
+   "items": [
+    {
+     "name": "Kick, bass",
+     "pan": 0,
+     "width": 5,
+     "depth": 4,
+     "note": "dry"
+    },
+    {
+     "name": "Lead",
+     "pan": 0,
+     "width": 20,
+     "depth": 14,
+     "note": "the one main part"
+    },
+    {
+     "name": "Snare or clap",
+     "pan": 0,
+     "width": 20,
+     "depth": 24,
+     "note": "low cut on each layer"
+    },
+    {
+     "name": "Arpeggio",
+     "pan": 50,
+     "width": 15,
+     "depth": 46,
+     "note": "attack softened on the sides"
+    },
+    {
+     "name": "Stab",
+     "pan": -50,
+     "width": 15,
+     "depth": 40,
+     "note": "only in the gaps"
+    },
+    {
+     "name": "Hats",
+     "pan": 15,
+     "width": 20,
+     "depth": 34,
+     "note": "come and go"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 90,
+     "depth": 80,
+     "note": "little middle"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Parts you can follow at once",
+   "sweet": "1 main part, 1 answer",
+   "range": "1 to 3",
+   "below": "no fault if it carries",
+   "above": "a crowd: here the fault begins",
+   "moves": "drums and bass counted apart",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts heard at once in a full section",
+   "sweet": "4 to 7",
+   "range": "2 to 12",
+   "below": "thin unless each is large",
+   "above": "texture only",
+   "moves": "orchestra and wall of guitars more, played as one",
+   "basis": "estimate"
+  },
+  {
+   "name": "Main layers of a dense track",
+   "sweet": "20 to 30 channels in the whole track",
+   "range": "4 to 60",
+   "below": "minimal styles live there",
+   "above": "each track harder to finish",
+   "moves": "a dense club track that seems to hold 200 parts gets there with echo and variation",
+   "basis": "once"
+  },
+  {
+   "name": "Octave move that parts two sounds",
+   "sweet": "1 octave",
+   "range": "1 to 2 octaves",
+   "below": "a fifth is often too little",
+   "above": "another instrument",
+   "moves": "before any EQ",
+   "basis": "several"
+  },
+  {
+   "name": "Level of a filler you keep",
+   "sweet": "15 to 20 LU under the lead",
+   "range": "10 to 25 LU",
+   "below": "gone, so mute it",
+   "above": "it becomes a part",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Softer attack on side parts",
+   "sweet": "-6 to -3 dB",
+   "range": "-12 to -1 dB",
+   "below": "sinks, seems late",
+   "above": "still pokes",
+   "moves": "only its sides if the middle should keep the rhythm",
+   "basis": "estimate"
+  },
+  {
+   "name": "Added attack on a lead that loses to plucks",
+   "sweet": "+2 to +4 dB",
+   "range": "+1 to +6 dB",
+   "below": "still lost",
+   "above": "clicks, peaks",
+   "moves": "off in sparse sections, never on a lead that already plucks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip on helpers at the range of the lead",
+   "sweet": "-3 to -1 dB, Q 0.8 to 1.5",
+   "range": "-6 to 0 dB",
+   "below": "hollow helpers",
+   "above": "no gain",
+   "moves": "many small ones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Unison voices per part",
+   "sweet": "1 to 2 in full sections",
+   "range": "1 to 7",
+   "below": "small when alone",
+   "above": "stereo picture and middle fill up",
+   "moves": "up where little else plays",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can say in one word what each part is for.",
+  "Muting any part leaves a gap you can name.",
+  "With the lead 2 dB lower it can still be followed.",
+  "The output meter peaks lower than before although parts were turned up.",
+  "A slow small pan of one part can be heard. In a crowd it cannot."
+ ],
+ "faults": [
+  {
+   "hear": "after all the EQ it is still a crowd",
+   "cause": "same notes, same octave, same rhythm",
+   "fix": "go back to the notes"
+  },
+  {
+   "hear": "sorted, and now it is empty",
+   "cause": "too much was muted in one go",
+   "fix": "bring back the part you missed most, 3 dB lower"
+  },
+  {
+   "hear": "percussion takes the punch from kick and bass",
+   "cause": "lows and small ringing tones in many samples add up",
+   "fix": "low cut on each, narrow dips of 3 to 6 dB on what rings"
+  },
+  {
+   "hear": "a driven lead turns rough on overlapping notes",
+   "cause": "drive makes sums and differences of all notes that sound together",
+   "fix": "one voice, short glide, or drive before the notes meet"
+  },
+  {
+   "hear": "music vanishes for half a bar at each kick",
+   "cause": "the ducker follows the whole long kick",
+   "fix": "key it from the click, release a sixth of the beat (ducking)"
+  },
+  {
+   "hear": "a filtered lead rumbles over the bass while its filter is closed",
+   "cause": "a band-pass at rest still lets its lowest part through",
+   "fix": "low cut behind it, or no filter at the rest position"
+  },
+  {
+   "hear": "everything has the same echo",
+   "cause": "one tempo delay on every track",
+   "fix": "choose the one part that carries it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two axes",
+   "change": "If two leads still clash after normal EQ, use the stereo field as well: main lead in the middle, ornaments aside. Take 1 to 3 dB of the shared range out of the sides of the lead and out of the middle of the ornaments. In mono they meet again, so check there."
+  },
+  {
+   "name": "One big instrument",
+   "change": "Let bass, pad and texture come from one source, with the same gate pattern and the same duck. They read as one wide sound, and with a beat that is a track."
+  },
+  {
+   "name": "Lighter backbeat",
+   "change": "A hat, a plain noise snare or a tambourine in place of a big modern snare keeps the clock and frees the middle range for leads."
+  },
+  {
+   "name": "Later entry",
+   "change": "Start the drop with kick and bass alone and bring the lead some bars later. The most important moment then needs the least room."
+  },
+  {
+   "name": "Sums on purpose",
+   "change": "Many parts that play the same line in different octaves count as one. That is how an orchestra gets big without a crowd."
+  }
+ ],
+ "notes": [
+  "Copies of one pattern on other sounds are not layers. If you want several, each needs its own rhythm.",
+  "After kick, bass, snare and one or two sounds look at the analyser. If the spectrum is already full, what comes on top only smears it.",
+  "A source can be too big: a fat analogue bass that fills a sparse track will not fit into a dense one. If you must carve it hard, choose another.",
+  "If parts have their own ranges from the start, you do not have to decide in the mix who wins which band.",
+  "Masking goes upward, so 2 dB off a booming bass may free more than 2 dB of lift on the hidden part.",
+  "Distort chords only lightly in a full mix. Two notes a major third apart make sour tones between them in a saturator, a fifth makes tones that fit.",
+  "Shorter percussion makes a loop feel faster at the same tempo, and leaves gaps.",
+  "Before you add a melody to a groove you like, check whether one layer can go or drop back. Often a fade is enough."
+ ],
+ "refs": [
+  {
+   "name": "Masking and frequency selectivity, University of Washington",
+   "url": "https://faculty.washington.edu/akclee/PDF/Masking_Fequency_Selectivity.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "sounds-that-fit",
+  "masking",
+  "making-room-with-eq",
+  "lead-and-backing",
+  "space-in-a-dense-mix",
+  "muddy-mix",
+  "middle-and-sides",
+  "percussion"
+ ],
+ "terms": [
+  "crowded",
+  "cluttered",
+  "busy mix",
+  "too many layers",
+  "everything fights",
+  "dense arrangement",
+  "overloaded mix",
+  "no separation"
+ ]
+}

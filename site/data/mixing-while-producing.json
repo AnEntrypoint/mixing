@@ -1,0 +1,357 @@
+{
+ "slug": "mixing-while-producing",
+ "title": "Mixing while producing",
+ "section": "prepare",
+ "summary": "What to mix while the piece is still being written, and what to leave. Choosing sounds that fit, rough levels and a rough low end come early, precise work comes when the parts are there.",
+ "choose": "For everyone who writes and mixes in one session, which is normal in electronic music, hip-hop and home recording. When all parts are recorded and the song stands, stop reading here and follow order-of-mixing. If you always end with an eight bar loop that is mixed to perfection and no song, you mix too much while writing.",
+ "why": "Each sound is judged against its neighbours. While neighbours still change, fine EQ is aimed at something that will be gone tomorrow. But a loop that sounds bad leads to bad writing: you add parts to hide what a fader or another octave would solve. So make the few moves that keep judgement fair, quickly, and choose parts that need no rescue. Writing asks \"what else could it be\", mixing asks \"what is wrong\". Doing both at once does both badly.",
+ "steps": [
+  "Say which mode you are in before you start: writing or judging. While writing, no analysis and no fine tuning. While mixing, no new ideas: note them on a list. Set a clock if you slip, for example 45 minutes of writing, then 10 minutes of tidying. Comparing with a finished track belongs to the judging half.",
+  "Set the anchor and leave it. For beat music the kick peaks at about -12 dBFS (dBFS counts down from full scale) and the bass 1 to 2 dB lower. For songs the voice or main instrument is the anchor. Every new part is set against it, so the session does not creep louder.",
+  "Get the foundation right before you add to it. In dance music let kick and bass play alone until they already make you move, and look at their timing, length and tuning now. In a song do the same with rhythm part and voice. A weak base is not cured by a tenth layer. Right means timing, length and level, not hours of polish: a ready kick and a plain bass do as stand-ins until the rest is there to fit them to (order-of-mixing).",
+  "Add each new sound by three questions while everything plays. Is its octave free? Is its place from left to right free? Does it play in the gaps of the others? Go upwards: low end, one sound for the middle, pads, then percussion for the very top. A good sound on an occupied place is the wrong sound for now, see sounds-that-fit.",
+  "When a new sound comes in, pull it down at once and raise it until it does its job. Samples and presets usually arrive far too loud. Take no more than ten seconds, and go on.",
+  "Allow yourself three quick repairs per part: another octave, a low cut, one wide cut of 2 to 4 dB where it plainly covers something. Nothing narrow, no chains of effects. If that is not enough, change the sound or the notes.",
+  "Hear parts in a rough space. Keep one short room and one tempo echo on sends (a send feeds a copy of the sound to a shared effect), so that the writing is not misled by a bone dry sound. Record and print the parts dry all the same.",
+  "If loudness is part of the style, switch on a simple limiter on the output from time to time. Push 2 to 4 dB into it and lower the monitor by as much. Listen for the kick losing its hit and the bass growling. Then switch it off.",
+  "Print what is finished (render it to audio), at the level at which it sits in the mix. Switch off and hide the source, keep it for repairs. Cut out one good kick and use that same hit everywhere. The decision is closed and the computer breathes. Sounds with random movement get several prints. Keep the best, use the others as variations.",
+  "When the last section stands, stop. Save, sleep, open a new copy, take the output chain off, and begin the mix with session-preparation. What was rough may now be judged again."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Now or later",
+   "basis": "estimate",
+   "text": "What pays off at once while writing, and what is wasted before the parts are fixed. The split into rough and exact is taught, the lines are drawn by us.",
+   "head": [
+    "Question",
+    "While writing",
+    "Leave for the mix"
+   ],
+   "rows": [
+    [
+     "Level",
+     "within 2 dB, ten seconds each",
+     "0.5 dB moves, rides"
+    ],
+    [
+     "Two parts in one octave",
+     "move one by an octave",
+     "small cuts to separate them"
+    ],
+    [
+     "Low cut",
+     "where a part plainly rumbles",
+     "exact frequency and slope"
+    ],
+    [
+     "Kick and bass",
+     "timing, length, tuning, rough ducking",
+     "band balance to 1 dB"
+    ],
+    [
+     "Compression",
+     "where it makes the sound",
+     "evening out, glue on groups"
+    ],
+    [
+     "Reverb and echo",
+     "one shared room, one echo",
+     "lengths, EQ, ducking of returns"
+    ],
+    [
+     "Width",
+     "left, middle or right",
+     "widening, check of the sides"
+    ],
+    [
+     "Loudness",
+     "a limiter for a minute",
+     "everything else, in mastering"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A preview chain for the output",
+   "basis": "estimate",
+   "text": "Only for looking, switched off again after a minute and removed before the mix. All values are for a mix that peaks near -6 dBFS.",
+   "blocks": [
+    {
+     "name": "Trim",
+     "set": "+8 dB",
+     "why": "brings peaks to 2 dB over full scale"
+    },
+    {
+     "name": "Limiter",
+     "set": "ceiling -1 dBFS, one ready setting, about 3 dB of gain reduction at the kick",
+     "why": "shows what loudness will do to the hits"
+    },
+    {
+     "name": "Match",
+     "set": "monitor or listening channel down by 8 dB",
+     "why": "you judge the change, not the loudness"
+    },
+    {
+     "name": "Off again",
+     "set": "bypass all, monitor back",
+     "why": "writing goes on without colour"
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "What the preview does",
+   "basis": "worked",
+   "text": "Output against input for that chain, trim included. Quiet parts rise by 8 dB, and only what came in above -9 dBFS is held at -1 dBFS.",
+   "from": -40,
+   "lines": [
+    {
+     "name": "Preview on",
+     "kind": "limit",
+     "threshold": -9,
+     "ratio": 100,
+     "knee": 0,
+     "makeup": 8
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What to print with a sound and what not",
+   "basis": "estimate",
+   "text": "A printed effect cannot be taken off. Dry audio can still be cut, moved and used for something else.",
+   "head": [
+    "Part of the sound",
+    "Print it",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Distortion, filter movement, compression that makes the tone",
+     "yes",
+     "it is the sound"
+    ],
+    [
+     "Low cut under the lowest note",
+     "yes, gentle",
+     "rumble helps nobody"
+    ],
+    [
+     "Large EQ to fit the mix",
+     "no",
+     "the neighbours will change"
+    ],
+    [
+     "Reverb and echo",
+     "no, or as a second file",
+     "a dry part can be chopped, and the room depends on the arrangement"
+    ],
+    [
+     "A long wash that is the part itself",
+     "yes, with 8 bars of tail",
+     "heavy and different on each pass"
+    ],
+    [
+     "Widening",
+     "no",
+     "mono has not been checked yet"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Kick and bass together, peak",
+   "sweet": "about -12 dBFS",
+   "range": "-20 to -6 dBFS",
+   "below": "parts must all be very low, noisy old tools",
+   "above": "no room for later parts",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Work that goes into the foundation",
+   "sweet": "about half of the production in dance music",
+   "range": "20 to 60 %",
+   "below": "layers pile up on a weak base",
+   "above": "the song never gets written",
+   "moves": "songs with a voice: less for the beat, more for the voice",
+   "basis": "several"
+  },
+  {
+   "name": "EQ bands per part while writing",
+   "sweet": "0 to 2, wide",
+   "range": "0 to 4",
+   "below": "rumble and cover stay and mislead you",
+   "above": "you polish what will be thrown out",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Largest quick cut",
+   "sweet": "2 to 4 dB",
+   "range": "up to 6 dB, low cut apart",
+   "below": "nothing changes",
+   "above": "wrong sound or wrong octave",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for levelling a new part",
+   "sweet": "10 to 30 seconds",
+   "range": "up to 2 minutes",
+   "below": "it stays too loud",
+   "above": "you have changed over to mixing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain reduction in the loudness preview",
+   "sweet": "2 to 4 dB on the loudest hits",
+   "range": "0 to 6 dB",
+   "below": "it shows nothing",
+   "above": "you write for a crushed sound and miss the clean one",
+   "moves": "more in hard club styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time in one loop before the next section",
+   "sweet": "up to 1 hour",
+   "range": "15 minutes to one evening",
+   "below": "ideas stay unproven",
+   "above": "the ear is used to it and hears neither faults nor merit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sends in use while writing",
+   "sweet": "2: a short room, an echo",
+   "range": "0 to 4",
+   "below": "dry parts seem thin, you layer too much",
+   "above": "washes hide bad notes",
+   "moves": "ambient and dub: more, they are the writing",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of a printed part",
+   "sweet": "where it sits in the mix, fader then at 0 dB",
+   "range": "peaks -24 to -3 dBFS",
+   "below": "fine in 24 bit",
+   "above": "jumps out when loaded elsewhere",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "With all faders as they are, the loop can be shown to someone and they talk about the music.",
+  "Take any part away and something is missed. If nothing is, it was added to cover a fault.",
+  "The fader of a new part needs one move and the part is heard, with no EQ at first.",
+  "The output still peaks under -6 dBFS with the preview chain off.",
+  "After a night you change notes or parts, not decibels.",
+  "When the real mix begins, most faders move by less than 3 dB."
+ ],
+ "faults": [
+  {
+   "hear": "a perfect loop and no song",
+   "cause": "writing and judging at the same time",
+   "fix": "set a mode and a clock, copy the loop to full length and take parts away, polish later"
+  },
+  {
+   "hear": "muddy although every sound is good",
+   "cause": "four or five parts written near the same low note",
+   "fix": "move whole parts by an octave before any EQ, see muddy-mix"
+  },
+  {
+   "hear": "each new part makes the rest seem weak",
+   "cause": "every addition is set louder than the last",
+   "fix": "anchor back to -12 dBFS, all others down, raise from below"
+  },
+  {
+   "hear": "it only sounds good with the limiter on",
+   "cause": "the preview has become part of the sound",
+   "fix": "bypass it for a day, rebuild the balance, then decide"
+  },
+  {
+   "hear": "the mix has other problems than the ones you fixed weeks ago",
+   "cause": "fine EQ against neighbours that have changed",
+   "fix": "bypass old EQ bands one by one with everything playing"
+  },
+  {
+   "hear": "the kick changes from pass to pass",
+   "cause": "loaded computer, or a synth that starts its wave at random",
+   "fix": "print one hit and use it everywhere"
+  },
+  {
+   "hear": "a part cannot be cut or moved without broken echoes",
+   "cause": "printed with its echo",
+   "fix": "print again dry, put the echo on a send"
+  },
+  {
+   "hear": "you worry about phase or some setting for days",
+   "cause": "a fault you read about",
+   "fix": "go on, look for the cure when you hear something wrong"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Output limiter always on",
+   "change": "Common in loud electronic styles, where the push of bass and beat into the limiter is part of the writing. Wins if you know what it does and check without it once a day. See mixing-into-a-chain."
+  },
+  {
+   "name": "Output empty until the end",
+   "change": "The older rule from recording bands: take every element in as clean as possible. Wins for acoustic music, rock and pop with recorded players, and for anyone who still learns to balance."
+  },
+  {
+   "name": "Limiter loaded but off",
+   "change": "Switched on for a minute now and then. The safest middle way, and our choice."
+  },
+  {
+   "name": "Reference curve beside the work",
+   "change": "Keep an analyser on the output and the curve of two finished pieces behind it. Choose sounds that fill its holes. A loose guide, never a curve to copy, see tonal-balance."
+  },
+  {
+   "name": "Print everything as you go",
+   "change": "Each finished part becomes audio. Wins when cutting, reversing and chopping is the style, and on weak computers. Keep sources in the same group, off and hidden."
+  },
+  {
+   "name": "Separate sessions",
+   "change": "Write in one project, export dry parts, mix in an empty one. The strictest split. Wins when you never stop tweaking. A softer form: one session for detail, in which you tune bass and drums and save them as presets, another for ideas, in which you only load them."
+  }
+ ],
+ "notes": [
+  "For a chopped or glitchy lead: echo and reverb off, print, cut, then put the effects back behind the audio. Keep a second version without the cuts for calmer sections.",
+  "Singers and players may hear echo and reverb in their headphones while the raw signal is recorded. That is not a contradiction: monitor wet, record dry.",
+  "A bed of texture printed dry can later serve as background, as a rise or as an instrument. Printed wet it can only be a background.",
+  "A plain wave becomes a percussive or biting sound by the blend of drive, compression and filter. Spend the time on that blend and keep echo and reverb outside the patch.",
+  "Keep found and made sounds as clips on the channel they are meant for, not in a folder. A try then passes that channel's EQ and effects at once.",
+  "If something sounds too loud and too full, take out the surplus lows first and leave the fader. Often the cut has solved both.",
+  "There is no setting that every piece must have. Fast tools, set to taste, next sound.",
+  "How to build the sounds belongs to the sound design guide, which part comes when to the arrangement guide.",
+  "For a program that writes music: keep level, pan, octave and one low cut as fields of each part, and refuse finer processing until all parts of a section exist.",
+  "One distortion doesn't suit every hit of a kit. Send all through it, leave those that gain, move the rest to a second lane with another chain, a limiter at the end of each. Then print the lanes."
+ ],
+ "related": [
+  "order-of-mixing",
+  "sounds-that-fit",
+  "session-preparation",
+  "mix-template",
+  "mixing-into-a-chain",
+  "gain-staging",
+  "clean-up-and-editing",
+  "muddy-mix"
+ ],
+ "terms": [
+  "producing and mixing",
+  "mix as you go",
+  "writing",
+  "bounce",
+  "render",
+  "commit",
+  "print",
+  "freeze",
+  "rough mix",
+  "limiter on the master",
+  "production mix"
+ ]
+}

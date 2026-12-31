@@ -1,0 +1,707 @@
+{
+ "slug": "techno",
+ "title": "Techno",
+ "section": "styles",
+ "summary": "A complete mix plan at 135 beats a minute: one dark, heavy kick, one thing that fills the gap behind it, and a few parts that change tone slowly. Few sounds, each large, placed in one room.",
+ "choose": "For music at 125 to 150 beats a minute in which the kick leads and the groove itself is the hook: warehouse, dark, minimal, hypnotic, hard and dub techno. With a bass line that sings and a voice in front take house-and-garage, with a rolling bass in even sixteenths full-on-psytrance, with a slow swelling bass and leads progressive-psytrance, with echoes as the main part and a slow beat psydub-and-dub.",
+ "why": "At 135 the gap between two kicks lasts 444 ms, and little else plays in it. So whatever sits there decides the track: a held sub, a rolling low line, or the room of the kick itself, called rumble. Two of them at full weight blur, one alone sounds huge. The same goes above. With six to ten parts each may be big, rough and long, more than a dense style could bear. The mixer's work is to keep the kick free at the moment it strikes and to let one constant space hold the rest together.",
+ "steps": [
+  "Note the times at 135: sixteenth 111 ms, eighth 222, dotted eighth 333, beat 444, bar 1778. Groups: kick with its rumble, bass layers, main drums (clap, open hat, ride), percussion, lines and stabs, textures, returns (channels that hold only reverb or echo).",
+  "Kick first. Weight at 45 to 60 Hz, 120 to 250 ms long, darker than in other dance styles: a gentle low-pass or shelf from about 5 kHz. Channel peak -12 dBFS. If a sample won't sit after two or three moves, replace it. Try its pitch on the root and on the fifth of the key and keep the one with more weight.",
+  "Choose what fills the gap, and give only that one the range under 80 Hz. A held sub: drone and weight. A rolling line at 65 to 350 Hz: drive. Rumble: size and darkness. The second one, if you want it, loses its lows and stays at least 6 dB lower.",
+  "Held sub: a sine on one note, start phase fixed, attack 30 to 80 ms so that each note seems to fade in behind the kick. It bounces before any ducking. Then duck the bass group by a drawn shape in the rhythm of the kick, 10 dB to silence, back after one to two sixteenths. Peak 1 to 3 dB under the kick.",
+  "Rumble: build it on a lane of its own as in the chain below, never as a reverb on the kick's own channel. Switch the off-beat hat on and move the delay in ms until whoosh and hat land together. Mute the dry kick for a moment: no second, soft kick may be heard in the lane.",
+  "Middle bass layer: lows out of it and highs out of the sub right after you copy the track, before you write patterns. Swing, filter and pluck happen in this layer, the sub stays still. Route both to one group with one duck, so their balance holds. This relation is the backbone of the track.",
+  "Drums: clap low cut 150 to 250 Hz, off-beat open hat, closed hat or ride. Shorten the tail of every sample, above all of the rumble, until none runs over the clap. Toms and low percussion: steep low cut at 150 to 175 Hz when kick and bass live under 150. The figure follows the reach of the bass.",
+  "One line, stab or acid part in front, 5 to 7 dB under the kick. If there is no middle bass, its low cut may go down to 100 Hz and it can be deep and gritty. With a full bass stay near 250 Hz. Then look for hard spots at 2 to 4 kHz on the lines, not on the mix.",
+  "One room for all: copy the shaker or a soft hat, put a reverb at 100 % on the copy and let it run quietly through the whole track. Echo on stabs at a dotted eighth. Low cut 250 Hz on every return. Duck returns and textures by 3 to 6 dB from the kick.",
+  "Set all this in the fullest section, then build the thinner ones by taking parts away. Before a drop leave two beats to a bar without kick and bass. Check in mono, very quietly, and with everything under 200 Hz cut as a DJ would: the groove must survive."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the full part",
+   "basis": "estimate",
+   "text": "Peak of each part alone after its own processing. Open hat 7 to 9 dB under kick and clap agrees with one published worked beat, the rest are starting points of ours. Choose sub or rumble as the leader, not both.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "-12 dBFS on the channel"
+    },
+    {
+     "name": "Held sub or low line",
+     "db": -2,
+     "note": "slow meter: kick 1 to 2 dB higher"
+    },
+    {
+     "name": "Clap",
+     "db": -5,
+     "note": "tips clipped by up to 5 dB"
+    },
+    {
+     "name": "Main line or stab",
+     "db": -6,
+     "note": "one at a time"
+    },
+    {
+     "name": "Middle bass layer",
+     "db": -7,
+     "note": "no lows"
+    },
+    {
+     "name": "Open hat, off-beat",
+     "db": -8,
+     "note": "dry, or in the room only"
+    },
+    {
+     "name": "Acid line",
+     "db": -8,
+     "note": "-5 when it leads"
+    },
+    {
+     "name": "Rumble",
+     "db": -9,
+     "note": "-5 when it is the only bass"
+    },
+    {
+     "name": "Voice phrase",
+     "db": -9,
+     "note": "short, half in the room"
+    },
+    {
+     "name": "Ride",
+     "db": -10,
+     "note": "last to enter"
+    },
+    {
+     "name": "Toms, percussion",
+     "db": -11,
+     "note": "clipped 4 to 8 dB"
+    },
+    {
+     "name": "Closed hat",
+     "db": -12,
+     "note": "accents 2 to 4 dB"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -16,
+     "note": "14 to 17 LU under the whole mix"
+    },
+    {
+     "name": "Drone, noise, texture",
+     "db": -17,
+     "note": "missed when muted"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above, listener in front. The middle is almost bare and dry, the room lies wide and dark behind it. On a meter the sides never pass the middle.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 4,
+     "note": "mono, no reverb in its lane"
+    },
+    {
+     "name": "Held sub",
+     "pan": 0,
+     "width": 0,
+     "depth": 10,
+     "note": "one voice, mono"
+    },
+    {
+     "name": "Rumble",
+     "pan": 0,
+     "width": 20,
+     "depth": 55,
+     "note": "mono under 150 Hz"
+    },
+    {
+     "name": "Middle bass",
+     "pan": 0,
+     "width": 25,
+     "depth": 20,
+     "note": "widener low, above 200 Hz only"
+    },
+    {
+     "name": "Clap",
+     "pan": 0,
+     "width": 20,
+     "depth": 25,
+     "note": "room of 0.5 s"
+    },
+    {
+     "name": "Main line",
+     "pan": 0,
+     "width": 30,
+     "depth": 22,
+     "note": "echo at the sides"
+    },
+    {
+     "name": "Open hat",
+     "pan": 10,
+     "width": 10,
+     "depth": 30,
+     "note": ""
+    },
+    {
+     "name": "Ride",
+     "pan": 25,
+     "width": 20,
+     "depth": 42,
+     "note": ""
+    },
+    {
+     "name": "Toms",
+     "pan": -40,
+     "width": 20,
+     "depth": 45,
+     "note": "answered at 40"
+    },
+    {
+     "name": "Acid line",
+     "pan": 30,
+     "width": 20,
+     "depth": 35,
+     "note": ""
+    },
+    {
+     "name": "Constant room",
+     "pan": 0,
+     "width": 90,
+     "depth": 75,
+     "note": "wet copy of the shaker"
+    },
+    {
+     "name": "Texture",
+     "pan": 0,
+     "width": 100,
+     "depth": 90,
+     "note": "low cut 250 Hz, dark top"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Rumble from the kick",
+   "basis": "estimate",
+   "text": "The group that defines the style. The order is taught, most amounts are ours. The dry kick runs beside it untouched, so nothing done to the room can hurt the punch.",
+   "blocks": [
+    {
+     "name": "Send",
+     "set": "a copy of the kick, 100 %",
+     "why": "dry kick stays in its own lane"
+    },
+    {
+     "name": "Reverb",
+     "set": "100 % wet, dark hall or plate, 1 to 2 s",
+     "why": "the warehouse"
+    },
+    {
+     "name": "Gain, opened by an envelope",
+     "set": "closed for the first 60 to 100 ms, then up in 50 to 100 ms; two stages in series if one does not reach silence",
+     "why": "the first hit must not pass"
+    },
+    {
+     "name": "Delay",
+     "set": "two sixteenths (222 ms), feedback 0, 100 %, then 5 to 30 ms shorter by ear",
+     "why": "moves the whoosh to the off-beat"
+    },
+    {
+     "name": "Filter",
+     "set": "low cut 40 to 60 Hz, or 80 Hz with a sub beside it; low-pass 120 to 250 Hz for rumble, open to 1 kHz for whoosh",
+     "why": "no second bass by accident"
+    },
+    {
+     "name": "Second reverb",
+     "set": "0.6 s, mixed in at 5 to 15 %",
+     "why": "smears the copy so it isn't a second kick"
+    },
+    {
+     "name": "Mono",
+     "set": "everything under 150 Hz",
+     "why": "steady on a club system"
+    },
+    {
+     "name": "Compressor keyed by the dry kick",
+     "set": "4:1 or more, 10 to 20 dB, release about 75 ms",
+     "why": "the hit stays free even if the time is not exact"
+    },
+    {
+     "name": "Kick group",
+     "set": "1 to 2 dB of compression, then a transient shaper: attack up for punch, sustain for the amount of room",
+     "why": "one knob for body and room of the finished kick"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "For a track in F (sub on F1, 44 Hz) with a held sub. With a rolling line in place of the sub the kick alone holds everything under 65 Hz.",
+   "rows": [
+    {
+     "name": "Kick, weight",
+     "from": 42,
+     "to": 75,
+     "core": [
+      45,
+      60
+     ],
+     "note": "alone at the strike"
+    },
+    {
+     "name": "Held sub",
+     "from": 40,
+     "to": 80,
+     "core": [
+      43,
+      60
+     ],
+     "note": "only between the kicks"
+    },
+    {
+     "name": "Rumble",
+     "from": 50,
+     "to": 250,
+     "core": [
+      60,
+      130
+     ],
+     "note": "from 80 Hz beside a sub"
+    },
+    {
+     "name": "Rolling line, instead of the sub",
+     "from": 65,
+     "to": 350,
+     "core": [
+      80,
+      200
+     ],
+     "note": "a little less at 100 Hz, a little more at 330"
+    },
+    {
+     "name": "Middle bass",
+     "from": 100,
+     "to": 900,
+     "core": [
+      150,
+      500
+     ],
+     "note": "movement and swing"
+    },
+    {
+     "name": "Toms, low percussion",
+     "from": 150,
+     "to": 2000,
+     "core": [
+      180,
+      600
+     ],
+     "note": "steep low cut"
+    },
+    {
+     "name": "Clap",
+     "from": 250,
+     "to": 8000,
+     "core": [
+      900,
+      3000
+     ],
+     "note": ""
+    },
+    {
+     "name": "Lines, stabs, acid",
+     "from": 120,
+     "to": 7000,
+     "core": [
+      400,
+      2500
+     ],
+     "note": "check 2 to 4 kHz for hard spots"
+    },
+    {
+     "name": "Kick, click",
+     "from": 800,
+     "to": 5000,
+     "core": [
+      1500,
+      3000
+     ],
+     "note": "darker than in trance"
+    },
+    {
+     "name": "Hats, ride",
+     "from": 2000,
+     "to": 15000,
+     "core": [
+      6000,
+      10000
+     ],
+     "note": "soft top is right here"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "One beat, under 120 Hz",
+   "basis": "estimate",
+   "text": "135 BPM, loudest moment = 0. The kick strikes alone. The sub fades in behind it, the rumble is delayed to the off-beat at 222 ms and is pushed down again by the next kick. -40 stands for silence. The forms are taught, the numbers ours.",
+   "low": -40,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Dry kick",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -1
+      ],
+      [
+       60,
+       -3
+      ],
+      [
+       110,
+       -7
+      ],
+      [
+       160,
+       -15
+      ],
+      [
+       210,
+       -30
+      ],
+      [
+       230,
+       -40
+      ]
+     ],
+     "text": "tail ends before the off-beat"
+    },
+    {
+     "name": "Held sub",
+     "points": [
+      [
+       0,
+       -2.5
+      ],
+      [
+       4,
+       -40
+      ],
+      [
+       95,
+       -40
+      ],
+      [
+       120,
+       -18
+      ],
+      [
+       160,
+       -8
+      ],
+      [
+       210,
+       -3.5
+      ],
+      [
+       250,
+       -2
+      ],
+      [
+       444,
+       -2.5
+      ]
+     ],
+     "text": "fades in, drone until the next kick"
+    },
+    {
+     "name": "Rumble",
+     "points": [
+      [
+       0,
+       -15
+      ],
+      [
+       4,
+       -40
+      ],
+      [
+       100,
+       -40
+      ],
+      [
+       150,
+       -18
+      ],
+      [
+       200,
+       -10
+      ],
+      [
+       225,
+       -9
+      ],
+      [
+       320,
+       -11
+      ],
+      [
+       444,
+       -15
+      ]
+     ],
+     "text": "whoosh on the off-beat"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Weight of the kick",
+   "sweet": "45 to 60 Hz",
+   "range": "40 to 80 Hz",
+   "below": "felt only on the largest systems",
+   "above": "a knock without depth",
+   "basis": "several",
+   "moves": "the bass gets the other place: a kick at 45 to 50 leaves 80 Hz to the line"
+  },
+  {
+   "name": "Held sub under the kick",
+   "sweet": "10 dB to silence, back after 111 to 222 ms",
+   "range": "6 dB to silence, 80 to 300 ms",
+   "below": "kick and drone blur",
+   "above": "holes, the drone starts to hop",
+   "basis": "estimate",
+   "moves": "longer with long kicks"
+  },
+  {
+   "name": "Attack of each held sub note",
+   "sweet": "30 to 80 ms",
+   "range": "5 to 120 ms",
+   "below": "lands on the kick",
+   "above": "the note comes late, the bounce turns lazy",
+   "basis": "estimate",
+   "moves": "shorter at high tempo"
+  },
+  {
+   "name": "Delay of the rumble",
+   "sweet": "two sixteenths (222 ms) less 5 to 30 ms",
+   "range": "one to three sixteenths",
+   "below": "lies under the kick",
+   "above": "runs into the next kick",
+   "basis": "once",
+   "moves": "set in ms against the off-beat hat"
+  },
+  {
+   "name": "Rumble under the kick, peaks",
+   "sweet": "-11 to -7 dB",
+   "range": "-18 to -4 dB",
+   "below": "a dry kick, which can be right",
+   "above": "the hit sinks, all beats run together",
+   "basis": "estimate",
+   "moves": "-7 to -5 dB when there is no other bass"
+  },
+  {
+   "name": "Low cut on lines and synths",
+   "sweet": "100 Hz without a middle bass, 250 Hz with one",
+   "range": "80 to 350 Hz",
+   "below": "fights bass and rumble",
+   "above": "thin, clean, no menace",
+   "basis": "once",
+   "moves": "cut again on every printed version of a growl"
+  },
+  {
+   "name": "Low cut on toms",
+   "sweet": "150 to 175 Hz, 24 dB an octave",
+   "range": "80 to 250 Hz",
+   "below": "hidden tone near 60 Hz under the bass",
+   "above": "clicks without wood",
+   "basis": "once",
+   "moves": "only as high as the bass reaches; 12 to 18 dB an octave let too much through"
+  },
+  {
+   "name": "Everything equal on both sides below",
+   "sweet": "120 to 150 Hz",
+   "range": "80 to 200 Hz",
+   "below": "lows wander on the floor",
+   "above": "rumble and bass turn narrow, no harm",
+   "basis": "several"
+  },
+  {
+   "name": "All returns against the whole mix",
+   "sweet": "-17 to -14 LU",
+   "range": "-24 to -9 LU",
+   "below": "dry and near, right for hard kinds",
+   "above": "fog, the kick loses its edge",
+   "basis": "estimate",
+   "moves": "dub and atmospheric techno -12 to -10"
+  },
+  {
+   "name": "Peak of the mix",
+   "sweet": "about -6 dBFS",
+   "range": "-12 to -3 dBFS",
+   "below": "no fault",
+   "above": "no room for a last correction",
+   "basis": "several"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter, full part",
+   "sweet": "9 to 12 dB",
+   "range": "8 to 14 dB",
+   "below": "already flat, more loudness turns it to noise",
+   "above": "single spikes will steer the limiter",
+   "basis": "estimate",
+   "moves": "hard kinds 8 to 10"
+  },
+  {
+   "name": "Loudness of the finished master, full part",
+   "sweet": "-8 to -6 LUFS short-term",
+   "range": "-12 to -5 LUFS",
+   "below": "quieter than its neighbours in a set",
+   "above": "kick turns square, the big system limits it again",
+   "basis": "several",
+   "moves": "minimal and dub kinds -11 to -8"
+  }
+ ],
+ "right": [
+  "Kick and bass group alone: it moves you for two minutes, and the pair peaks no more than 1 dB over the kick alone.",
+  "Mute the rumble: the room collapses and the kick stays exactly the same.",
+  "Watch the reduction meter on the rumble lane: it moves on each dry kick and never on the whoosh.",
+  "The last note of the bar, slides included, is as clear against the kick as the first.",
+  "With all under 200 Hz cut the track still has a pulse.",
+  "At a whisper: kick click, clap, hat and the main line. Nothing at 2 to 4 kHz hurts after ten minutes at club level."
+ ],
+ "faults": [
+  {
+   "hear": "the kick is big but soft",
+   "cause": "reverb or rumble starts together with it",
+   "fix": "close the wet lane for the first 60 to 100 ms, duck it from the dry kick, delay it"
+  },
+  {
+   "hear": "a second, false kick on the off-beat",
+   "cause": "part of the dry hit gets into the delay",
+   "fix": "two gain stages in series, slower opening, a little more of the second reverb"
+  },
+  {
+   "hear": "the rumble feels late although it is on the grid",
+   "cause": "a reverb needs time to swell",
+   "fix": "shorten the delay by 5 to 30 ms against the off-beat hat"
+  },
+  {
+   "hear": "the beat drags, the clap has no edge",
+   "cause": "tails run across it",
+   "fix": "shorten samples and rumble until the moment before the clap is empty"
+  },
+  {
+   "hear": "the low end is fine except at the end of the bar",
+   "cause": "the bass slides up into the kick's upper punch, near 160 Hz",
+   "fix": "small dip in the bass at that frequency, or a shorter slide. Check moving notes, not the static ones"
+  },
+  {
+   "hear": "a jump in the line from kick to sub",
+   "cause": "the kick's tail and the sub stand at different points of the wave, or on two notes",
+   "fix": "same note at the join and line up the phase (kick-and-bass-phase)"
+  },
+  {
+   "hear": "everything is separate, like a list of samples",
+   "cause": "no shared space",
+   "fix": "the constant wet copy of the shaker, or a short common room"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Minimal, 122 to 130",
+   "change": "Kick and bass are mostly sub, active under 150 Hz. Let the tail of the kick run into the sub: kick about a sixteenth long, its last two pitch points resting on the root, sub starting on the same note at the same point of the wave. Seen on a scope it is one endless sine. Sub notes away from the kick play a little lower. The middle belongs to toms and one acid line."
+  },
+  {
+   "name": "Warehouse with a rolling line",
+   "change": "No held sub. Kick keeps the bottom but gives up 4 to 5 dB with a narrow bell at its overtone (98 Hz for a kick at 49). Line at 65 to 350 Hz, a touch out at 100 and in at 330. A sub under 80 Hz, if any, only between the kicks."
+  },
+  {
+   "name": "Dark, 128 to 135",
+   "change": "Kick cut under 50 Hz and 3 dB down at 500 Hz, the bottom comes from its own reverb, low-passed and ducked. The rumble is the bass, so mix it 5 to 7 dB under the kick and leave the sub out."
+  },
+  {
+   "name": "Hard, 140 to 155",
+   "change": "Several quieter kick layers that add up to one: for example faders at -7, -9 and -12 dB, clap at -5, open hat at -14. Drive on the kick group. A bus compressor at 4:1 with 0.3 ms attack, blended at about a third under the dry mix, then a limiter. Almost no reverb."
+  },
+  {
+   "name": "Dub techno",
+   "change": "Chords through a band-pass near 450 Hz (12 dB an octave), dotted eighth echo on chords and percussion, five sixteenths on the upper chord layer. Short reverb only, since the echo makes the space. Clap low cut 150 Hz. Weight of the drum near 37 Hz, and the sub reduced under that point. Noise as a bed. A long full-range reverb on top of the echo is the usual mistake."
+  },
+  {
+   "name": "Melodic, 120 to 126",
+   "change": "Lead and pads come up to -4 and -10 dB, reverbs to 2 or 3 s, ducks 4 to 6 dB. Kick shorter, rumble low or none."
+  },
+  {
+   "name": "Middle bass from a thin sound",
+   "change": "Pluck with a short filter envelope, lows out, light compression, small short reverb, widener set low, low-pass at part mix, then the bass group. All in small amounts: it fills a bare layer without a new part."
+  }
+ ],
+ "notes": [
+  "A sound too big for a crowded style can be right here. A fat bass that never fits into psytrance may carry a techno track by itself (sounds-that-fit).",
+  "Harmony hardly moves, so listeners notice tone. Ride filters, drive and sends over 16 to 32 bars by 2 to 4 dB or half an octave (level-automation).",
+  "Two compressors that take 1 to 2 dB each harm less than one pushed hard. The same goes for width: pan and short echoes before phase tricks, which go hollow in mono.",
+  "The rumble rack is a tool for any kick: copy it, swap the kick, then set delay and duck again. If you compress the sum strongly the whoosh rises and the kick moves back.",
+  "In a study over 65 % of techno excerpts gave listeners one clear tempo. Count echo and pump times from the written beat.",
+  "The kick may as well start at -10 dBFS as at -12. It must be set first and stay the loudest peak. Drums out of tune with the bass are tuned or replaced, not repaired.",
+  "Left for mastering: the ceiling, the last 3 to 5 dB of loudness and small moves of tone. Hand over with the clippers on drums in place and without a limiter on the sum (preparing-for-mastering)."
+ ],
+ "refs": [
+  {
+   "name": "Tempo and genre, Learning Music, Ableton",
+   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "How to mix electronic music, Waves",
+   "url": "https://www.waves.com/how-to-mix-electronic-music",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "A Crowdsourced Experiment for Tempo Estimation of Electronic Dance Music, Schreiber and Mueller, ISMIR 2018",
+   "url": "https://ismir2018.ismir.net/doc/pdfs/220_Paper.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "electronic-kick",
+  "kick-and-bass-phase",
+  "kick-and-bass-ducking",
+  "reverb-eq-and-ducking",
+  "bass-bands",
+  "acid-and-resonant-lines",
+  "toms",
+  "mixes-for-club-and-stream"
+ ],
+ "terms": [
+  "techno",
+  "rumble kick",
+  "kick rumble",
+  "warehouse",
+  "minimal techno",
+  "dark techno",
+  "hard techno",
+  "dub techno",
+  "hypnotic techno",
+  "melodic techno",
+  "kickback",
+  "135 BPM"
+ ]
+}

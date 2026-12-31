@@ -1,0 +1,4909 @@
+{
+ "basis": {
+  "several": "taught in several lessons",
+  "once": "taught in one lesson or article",
+  "published": "stated by a standard, a service, a manual or a study",
+  "worked": "follows from arithmetic",
+  "measured": "measured on our own test audio",
+  "estimate": "our estimate"
+ },
+ "pages": [
+  {
+   "slug": "what-a-mix-does",
+   "title": "What a mix does",
+   "section": "basics",
+   "page": "basics/what-a-mix-does.html",
+   "data": "data/what-a-mix-does.json",
+   "summary": "A mix turns separate tracks into one piece that a listener can follow. It decides at every moment what leads, what supports, where each part sits and how much of it is heard.",
+   "charts": [
+    "table",
+    "levels",
+    "field",
+    "chain"
+   ],
+   "terms": [
+    "mixing basics",
+    "what is mixing",
+    "first mix",
+    "beginner",
+    "balance",
+    "order of work",
+    "priority of parts",
+    "rank"
+   ]
+  },
+  {
+   "slug": "frequency-map",
+   "title": "Map of the frequencies",
+   "section": "basics",
+   "page": "basics/frequency-map.html",
+   "data": "data/frequency-map.json",
+   "summary": "Which range does what, where each instrument and voice has its weight, its trouble and its bite, and which note lies at which frequency. Use it to know where to look before you turn an equalizer.",
+   "charts": [
+    "bands",
+    "bands",
+    "table",
+    "eq"
+   ],
+   "terms": [
+    "frequency chart",
+    "EQ cheat sheet",
+    "Hz",
+    "note to frequency",
+    "instrument ranges",
+    "sub bass",
+    "mids",
+    "presence",
+    "air",
+    "formant",
+    "boxy",
+    "nasal",
+    "boomy"
+   ]
+  },
+  {
+   "slug": "hearing-and-loudness",
+   "title": "How the ear hears level and tone",
+   "section": "basics",
+   "page": "basics/hearing-and-loudness.html",
+   "data": "data/hearing-and-loudness.json",
+   "summary": "The ear is not a flat meter. It hears middle ranges best, loses bass when the volume drops, prefers whatever is louder and gets used to every fault within minutes. Mixing means working around these four facts.",
+   "charts": [
+    "table",
+    "eq",
+    "levels",
+    "time"
+   ],
+   "terms": [
+    "equal loudness",
+    "ISO 226",
+    "phon",
+    "Fletcher Munson",
+    "loudness contour",
+    "ear fatigue",
+    "adaptation",
+    "psychoacoustics",
+    "missing fundamental",
+    "quiet listening"
+   ]
+  },
+  {
+   "slug": "masking",
+   "title": "Masking: why parts hide each other",
+   "section": "basics",
+   "page": "basics/masking.html",
+   "data": "data/masking.json",
+   "summary": "A loud sound makes quieter sounds near it in frequency and time impossible to hear, although they are still there. Most mixing is the art of finding which part covers which, and changing the one that matters less.",
+   "charts": [
+    "table",
+    "time",
+    "time",
+    "eq"
+   ],
+   "terms": [
+    "frequency masking",
+    "clash",
+    "separation",
+    "clarity",
+    "critical band",
+    "ERB",
+    "hidden parts",
+    "complementary EQ",
+    "unmasking",
+    "carving"
+   ]
+  },
+  {
+   "slug": "decibels",
+   "title": "Decibels and what they count",
+   "section": "basics",
+   "page": "basics/decibels.html",
+   "data": "data/decibels.json",
+   "summary": "A decibel is a ratio, not an amount. What a figure means depends on what stands after dB and on what kind of meter gave it. With six numbers in your head you can predict most sums and level changes in a mix.",
+   "charts": [
+    "table",
+    "time",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "dB",
+    "dBFS",
+    "dBu",
+    "dBV",
+    "LUFS",
+    "LU",
+    "dB SPL",
+    "RMS",
+    "headroom",
+    "sum of levels",
+    "line level",
+    "calibration"
+   ]
+  },
+  {
+   "slug": "phase-and-polarity",
+   "title": "Phase and polarity",
+   "section": "basics",
+   "page": "basics/phase-and-polarity.html",
+   "data": "data/phase-and-polarity.json",
+   "summary": "When the same sound arrives twice, the copies help or cancel each other depending on how they line up. Polarity turns a wave upside down, delay moves it, filters turn some frequencies more than others. All three decide how layers, microphones, kick and bass add up.",
+   "charts": [
+    "time",
+    "time",
+    "table",
+    "time"
+   ],
+   "terms": [
+    "polarity",
+    "invert",
+    "phase cancellation",
+    "comb filter",
+    "all-pass",
+    "crossover",
+    "out of phase",
+    "time alignment",
+    "null test",
+    "correlation",
+    "phase rotation",
+    "disperser",
+    "3 to 1 rule"
+   ]
+  },
+  {
+   "slug": "peaks-and-average-level",
+   "title": "Peaks and average level",
+   "section": "basics",
+   "page": "basics/peaks-and-average-level.html",
+   "data": "data/peaks-and-average-level.json",
+   "summary": "Peaks decide when a file is full, the average decides how loud it seems. The gap between the two, the crest factor, says how punchy or how dense a sound is and how loud it can become before it breaks.",
+   "charts": [
+    "levels",
+    "time",
+    "level",
+    "table"
+   ],
+   "terms": [
+    "crest factor",
+    "RMS",
+    "peak",
+    "true peak",
+    "headroom",
+    "PLR",
+    "dynamic range",
+    "LUFS",
+    "VU",
+    "loudness range",
+    "inter-sample peak",
+    "transient",
+    "punch"
+   ]
+  },
+  {
+   "slug": "sample-rate-and-bit-depth",
+   "title": "Sample rate and bit depth",
+   "section": "basics",
+   "page": "basics/sample-rate-and-bit-depth.html",
+   "data": "data/sample-rate-and-bit-depth.json",
+   "summary": "Sample rate says how often a second the wave is measured and sets the highest frequency a file can hold. Bit depth says how finely each measurement is written and sets how far down the noise lies.",
+   "charts": [
+    "levels",
+    "table",
+    "time"
+   ],
+   "terms": [
+    "44.1 kHz",
+    "48 kHz",
+    "96 kHz",
+    "24-bit",
+    "32-bit float",
+    "dither",
+    "TPDF",
+    "noise shaping",
+    "quantization",
+    "word length",
+    "Nyquist",
+    "sample rate conversion",
+    "DC offset",
+    "high resolution audio"
+   ]
+  },
+  {
+   "slug": "aliasing-and-oversampling",
+   "title": "Aliasing and oversampling",
+   "section": "basics",
+   "page": "basics/aliasing-and-oversampling.html",
+   "data": "data/aliasing-and-oversampling.json",
+   "summary": "Distortion makes overtones. Those above half the sample rate cannot be stored and come back as false tones that don't belong to the note. Oversampling lets a tool work at a multiple of the rate, so that they can be filtered off first.",
+   "charts": [
+    "time",
+    "levels",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "aliasing",
+    "foldback",
+    "oversampling",
+    "2x",
+    "4x",
+    "8x",
+    "Nyquist",
+    "antialiasing",
+    "inharmonic",
+    "digital harshness",
+    "bitcrusher",
+    "sample rate reduction",
+    "upsampling"
+   ]
+  },
+  {
+   "slug": "latency-and-alignment",
+   "title": "Latency and alignment",
+   "section": "basics",
+   "page": "basics/latency-and-alignment.html",
+   "data": "data/latency-and-alignment.json",
+   "summary": "Every tool and every trip through a converter costs time. Programs hide most of it, but where two versions of one sound meet, or kick and bass meet, even a fraction of a millisecond changes the tone.",
+   "charts": [
+    "time",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "delay compensation",
+    "PDC",
+    "buffer size",
+    "look-ahead",
+    "sample delay",
+    "track delay",
+    "time alignment",
+    "null test",
+    "comb filter",
+    "group delay",
+    "round trip latency",
+    "phase alignment",
+    "reamp"
+   ]
+  },
+  {
+   "slug": "monitoring-level",
+   "title": "Monitoring level",
+   "section": "listening",
+   "page": "listening/monitoring-level.html",
+   "data": "data/monitoring-level.json",
+   "summary": "How loud you listen decides how much bass, treble and compression you put in. Fix one moderate level, mark it on the knob, and leave it for short looks at quiet and loud only.",
+   "charts": [
+    "levels",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "monitor calibration",
+    "SPL",
+    "dBC",
+    "dBA",
+    "pink noise",
+    "K-System",
+    "equal loudness",
+    "Fletcher Munson",
+    "phon",
+    "listening level",
+    "reference level",
+    "dim",
+    "volume knob"
+   ]
+  },
+  {
+   "slug": "speaker-placement",
+   "title": "Speaker placement",
+   "section": "listening",
+   "page": "listening/speaker-placement.html",
+   "data": "data/speaker-placement.json",
+   "summary": "Two speakers and the head form an even triangle, the same on both sides, away from the bad spots of the room. It costs nothing and does more than a dearer pair of speakers.",
+   "charts": [
+    "time",
+    "table",
+    "eq"
+   ],
+   "terms": [
+    "studio monitors",
+    "sweet spot",
+    "equilateral triangle",
+    "toe-in",
+    "nearfield",
+    "speaker boundary interference",
+    "SBIR",
+    "quarter wavelength",
+    "subwoofer",
+    "crossover",
+    "speaker stands",
+    "38 percent",
+    "desk reflection"
+   ]
+  },
+  {
+   "slug": "room-modes",
+   "title": "Room modes and bass in a small room",
+   "section": "listening",
+   "page": "listening/room-modes.html",
+   "data": "data/room-modes.json",
+   "summary": "Between two walls some bass notes ring and pile up, and at other places in the room the same notes are missing. Below about 200 Hz a small room decides what you hear, not the speakers.",
+   "charts": [
+    "time",
+    "table",
+    "eq"
+   ],
+   "terms": [
+    "standing waves",
+    "modes",
+    "room resonance",
+    "bass null",
+    "boominess",
+    "Schroeder frequency",
+    "waterfall",
+    "subwoofer crawl",
+    "38 percent rule",
+    "room ratio",
+    "bass trap"
+   ]
+  },
+  {
+   "slug": "room-treatment",
+   "title": "Room treatment",
+   "section": "listening",
+   "page": "listening/room-treatment.html",
+   "data": "data/room-treatment.json",
+   "summary": "Thick, soft material in the right places takes out the late copies of the sound and the ringing bass, so that you hear the speakers and not the room.",
+   "charts": [
+    "table",
+    "bands",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "acoustic treatment",
+    "absorber",
+    "bass trap",
+    "first reflections",
+    "acoustic panels",
+    "mineral wool",
+    "rockwool",
+    "foam",
+    "diffuser",
+    "reverberation time",
+    "RT60",
+    "flutter echo",
+    "cloud",
+    "soundproofing",
+    "mirror trick",
+    "air gap"
+   ]
+  },
+  {
+   "slug": "headphone-mixing",
+   "title": "Mixing on headphones",
+   "section": "listening",
+   "page": "listening/headphone-mixing.html",
+   "data": "data/headphone-mixing.json",
+   "summary": "Headphones take the room out of the picture. They show noise, edits and deep bass clearly, and show width, reverb and bass level wrongly. With one known pair, a fixed level and short speaker checks, a mix made on them holds up.",
+   "charts": [
+    "table",
+    "eq",
+    "chain",
+    "field"
+   ],
+   "terms": [
+    "headphones",
+    "open back",
+    "closed back",
+    "crossfeed",
+    "headphone correction",
+    "Harman target",
+    "in-head localisation",
+    "impedance",
+    "binaural room"
+   ]
+  },
+  {
+   "slug": "room-correction",
+   "title": "Room and speaker correction",
+   "section": "listening",
+   "page": "listening/room-correction.html",
+   "data": "data/room-correction.json",
+   "summary": "Measure what the speakers do at your seat, then turn down what is too loud there with an EQ on the listening path. It evens out the last few dB in the lows and makes left and right alike. It cannot remove echoes, ringing or deep holes.",
+   "charts": [
+    "eq",
+    "eq",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "room EQ",
+    "speaker calibration",
+    "calibration microphone",
+    "target curve",
+    "house curve",
+    "null",
+    "monitor path",
+    "listening channel",
+    "linear phase"
+   ]
+  },
+  {
+   "slug": "small-speaker-check",
+   "title": "Small speaker check",
+   "section": "listening",
+   "page": "listening/small-speaker-check.html",
+   "data": "data/small-speaker-check.json",
+   "summary": "Play the mix in mono through something small, softly, for a minute. Whatever carries the track must still be there: the beat, the bass line, the voice, the hook.",
+   "charts": [
+    "eq",
+    "bands",
+    "levels",
+    "table"
+   ],
+   "terms": [
+    "phone check",
+    "mono speaker",
+    "grot box",
+    "laptop speakers",
+    "Bluetooth box",
+    "band-pass monitoring",
+    "missing fundamental",
+    "mix cube"
+   ]
+  },
+  {
+   "slug": "reference-tracks",
+   "title": "Reference tracks",
+   "section": "listening",
+   "page": "listening/reference-tracks.html",
+   "data": "data/reference-tracks.json",
+   "summary": "Finished tracks you know, played at the same loudness beside your mix. They reset an ear that has got used to its own work, and show what your room and your habits hide.",
+   "charts": [
+    "eq",
+    "table",
+    "levels",
+    "chain"
+   ],
+   "terms": [
+    "reference track",
+    "A/B",
+    "commercial reference",
+    "target curve",
+    "reference curve",
+    "match EQ",
+    "spectrum snapshot",
+    "ear reset"
+   ]
+  },
+  {
+   "slug": "level-matched-comparison",
+   "title": "Comparing at matched level",
+   "section": "listening",
+   "page": "listening/level-matched-comparison.html",
+   "data": "data/level-matched-comparison.json",
+   "summary": "Make before and after equally loud, then switch between them. Only then do you hear what a process does. Otherwise the louder one wins, nearly every time.",
+   "charts": [
+    "table",
+    "table",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "A/B test",
+    "gain matching",
+    "level matching",
+    "make-up gain",
+    "blind test",
+    "null test",
+    "bypass",
+    "delta",
+    "louder is better"
+   ]
+  },
+  {
+   "slug": "meters-and-analysers",
+   "title": "Meters and analysers",
+   "section": "listening",
+   "page": "listening/meters-and-analysers.html",
+   "data": "data/meters-and-analysers.json",
+   "summary": "What each display measures, how to set it, and which question it can answer. Meters point to a place, the ear decides whether anything is wrong there.",
+   "charts": [
+    "table",
+    "eq",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "LUFS",
+    "dBTP",
+    "true peak",
+    "spectrum analyser",
+    "FFT",
+    "oscilloscope",
+    "correlation meter",
+    "VU meter",
+    "PPM",
+    "K weighting",
+    "loudness range",
+    "LRA",
+    "goniometer",
+    "phase meter"
+   ]
+  },
+  {
+   "slug": "ear-training",
+   "title": "Ear training for mixing",
+   "section": "listening",
+   "page": "listening/ear-training.html",
+   "data": "data/ear-training.json",
+   "summary": "Short daily drills that turn a vague feeling into a name: which range, how many dB, too fast or too slow, too near or too far. Ten minutes a day do more than an hour on Sunday.",
+   "charts": [
+    "eq",
+    "table",
+    "level",
+    "table"
+   ],
+   "terms": [
+    "critical listening",
+    "frequency recognition",
+    "ear training",
+    "technical ear training",
+    "golden ears",
+    "octave bands",
+    "blind test",
+    "listening drills"
+   ]
+  },
+  {
+   "slug": "breaks-and-ear-health",
+   "title": "Breaks and ear health",
+   "section": "listening",
+   "page": "listening/breaks-and-ear-health.html",
+   "data": "data/breaks-and-ear-health.json",
+   "summary": "Moderate level, short pauses and a night's distance keep the ear honest today and working in twenty years. Most late mistakes in a mix are tired ears, not lack of skill.",
+   "charts": [
+    "table",
+    "table",
+    "time"
+   ],
+   "terms": [
+    "ear fatigue",
+    "listening fatigue",
+    "hearing protection",
+    "threshold shift",
+    "tinnitus",
+    "ear plugs",
+    "safe listening",
+    "fresh ears",
+    "breaks"
+   ]
+  },
+  {
+   "slug": "translation",
+   "title": "Translation: sounding right everywhere",
+   "section": "listening",
+   "page": "listening/translation.html",
+   "data": "data/translation.json",
+   "summary": "A mix translates when its balance survives other rooms, speakers and levels. You get there by knowing the errors of your own place and by checking on a few systems that fail in different ways.",
+   "charts": [
+    "table",
+    "levels",
+    "eq",
+    "bands"
+   ],
+   "terms": [
+    "translation",
+    "car test",
+    "club system",
+    "consumer speakers",
+    "mix check",
+    "equal loudness",
+    "listening round",
+    "outside the club"
+   ]
+  },
+  {
+   "slug": "session-preparation",
+   "title": "Session preparation",
+   "section": "prepare",
+   "page": "prepare/session-preparation.html",
+   "data": "data/session-preparation.json",
+   "summary": "Everything done before the first mixing decision: a safe copy, tidy tracks, true routing, matched levels, printed effects. It takes under an hour and saves many.",
+   "charts": [
+    "chain",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "mix prep",
+    "session setup",
+    "track naming",
+    "colour coding",
+    "printing",
+    "freezing",
+    "bounce",
+    "pan law",
+    "buffer size",
+    "rough mix",
+    "importing multitracks",
+    "tail"
+   ]
+  },
+  {
+   "slug": "clean-up-and-editing",
+   "title": "Clean-up and editing",
+   "section": "prepare",
+   "page": "prepare/clean-up-and-editing.html",
+   "data": "data/clean-up-and-editing.json",
+   "summary": "Cutting, fading, choosing takes and trimming single notes before any processing. Small faults that nobody heard while writing become plain once compression and EQ bring them up.",
+   "charts": [
+    "time",
+    "table",
+    "eq"
+   ],
+   "terms": [
+    "comping",
+    "crossfade",
+    "zero crossing",
+    "fade",
+    "clip gain",
+    "plosive",
+    "pop",
+    "breath",
+    "slicing",
+    "take",
+    "strip silence",
+    "splice",
+    "equal power",
+    "equal gain"
+   ]
+  },
+  {
+   "slug": "noise-and-hum",
+   "title": "Noise and hum",
+   "section": "prepare",
+   "page": "prepare/noise-and-hum.html",
+   "data": "data/noise-and-hum.json",
+   "summary": "How to find and lower hiss, mains hum, buzz and room noise without hurting the music, and when to leave them in.",
+   "charts": [
+    "table",
+    "eq",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "hiss",
+    "mains hum",
+    "buzz",
+    "ground loop",
+    "denoise",
+    "de-hum",
+    "notch",
+    "noise floor",
+    "room tone",
+    "rumble",
+    "noise gate",
+    "noise print",
+    "crackle"
+   ]
+  },
+  {
+   "slug": "timing-and-tuning",
+   "title": "Timing and tuning",
+   "section": "prepare",
+   "page": "prepare/timing-and-tuning.html",
+   "data": "data/timing-and-tuning.json",
+   "summary": "Bringing notes to the pitch and the moment where they serve the song, by hand and by tool, and knowing how much error is worth keeping.",
+   "charts": [
+    "time",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "pitch correction",
+    "retune speed",
+    "cents",
+    "quantize",
+    "groove",
+    "flam",
+    "vibrato",
+    "formant",
+    "time stretch",
+    "elastic audio",
+    "out of tune",
+    "key",
+    "root note",
+    "layback"
+   ]
+  },
+  {
+   "slug": "gain-staging",
+   "title": "Gain staging",
+   "section": "prepare",
+   "page": "prepare/gain-staging.html",
+   "data": "data/gain-staging.json",
+   "summary": "Setting a sensible level at each point of the chain, from the recording to the mix output, so that nothing clips, tools behave as built, and every comparison is fair.",
+   "charts": [
+    "levels",
+    "time",
+    "level",
+    "table"
+   ],
+   "terms": [
+    "headroom",
+    "trim",
+    "input gain",
+    "0 VU",
+    "-18 dBFS",
+    "unity gain",
+    "clip gain",
+    "calibration",
+    "line level",
+    "dBu",
+    "floating point",
+    "clipping",
+    "normalise",
+    "starting levels"
+   ]
+  },
+  {
+   "slug": "routing-and-groups",
+   "title": "Routing and groups",
+   "section": "prepare",
+   "page": "prepare/routing-and-groups.html",
+   "data": "data/routing-and-groups.json",
+   "summary": "Which channel feeds which: groups that move whole families with one fader, sends for shared rooms, and triggers for ducking that survive every change.",
+   "charts": [
+    "table",
+    "eq",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "bus",
+    "group",
+    "submix",
+    "aux",
+    "send and return",
+    "pre-fader",
+    "post-fader",
+    "VCA",
+    "sidechain routing",
+    "stem",
+    "folder track",
+    "parallel",
+    "master bus",
+    "listening channel"
+   ]
+  },
+  {
+   "slug": "sounds-that-fit",
+   "title": "Sounds that fit",
+   "section": "prepare",
+   "page": "prepare/sounds-that-fit.html",
+   "data": "data/sounds-that-fit.json",
+   "summary": "Choosing register, tone and density so that parts leave room for each other. A mix of well chosen sounds needs small moves only.",
+   "charts": [
+    "bands",
+    "bands",
+    "field",
+    "table"
+   ],
+   "terms": [
+    "sound selection",
+    "register",
+    "octave",
+    "arrangement",
+    "layering",
+    "voicing",
+    "sample choice",
+    "hocket",
+    "call and response",
+    "frequency slot",
+    "density",
+    "clashing parts"
+   ]
+  },
+  {
+   "slug": "order-of-mixing",
+   "title": "Order of mixing",
+   "section": "prepare",
+   "page": "prepare/order-of-mixing.html",
+   "data": "data/order-of-mixing.json",
+   "summary": "What to do first, what next and when to stop. An order that keeps each decision from being undone by the following one.",
+   "charts": [
+    "chain",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "workflow",
+    "mix order",
+    "where to start",
+    "static mix",
+    "top-down",
+    "bottom-up",
+    "finishing",
+    "mixing steps",
+    "checklist",
+    "getting stuck"
+   ]
+  },
+  {
+   "slug": "mixing-while-producing",
+   "title": "Mixing while producing",
+   "section": "prepare",
+   "page": "prepare/mixing-while-producing.html",
+   "data": "data/mixing-while-producing.json",
+   "summary": "What to mix while the piece is still being written, and what to leave. Choosing sounds that fit, rough levels and a rough low end come early, precise work comes when the parts are there.",
+   "charts": [
+    "table",
+    "chain",
+    "level",
+    "table"
+   ],
+   "terms": [
+    "producing and mixing",
+    "mix as you go",
+    "writing",
+    "bounce",
+    "render",
+    "commit",
+    "print",
+    "freeze",
+    "rough mix",
+    "limiter on the master",
+    "production mix"
+   ]
+  },
+  {
+   "slug": "mix-template",
+   "title": "Mix template",
+   "section": "prepare",
+   "page": "prepare/mix-template.html",
+   "data": "data/mix-template.json",
+   "summary": "A saved empty session in which names, groups, sends, triggers and meters already stand, so that every mix starts with music and not with wiring.",
+   "charts": [
+    "table",
+    "chain",
+    "levels",
+    "eq"
+   ],
+   "terms": [
+    "session template",
+    "default project",
+    "start-up project",
+    "track layout",
+    "bus layout",
+    "preset",
+    "screen set",
+    "sidechain send",
+    "workflow"
+   ]
+  },
+  {
+   "slug": "static-mix",
+   "title": "Static mix",
+   "section": "balance",
+   "page": "balance/static-mix.html",
+   "data": "data/static-mix.json",
+   "summary": "The first balance: every part at one fixed level and one fixed place, with faders and panning only. It is the largest single step of a mix and shows which parts need any work at all.",
+   "charts": [
+    "levels",
+    "time",
+    "table",
+    "field"
+   ],
+   "terms": [
+    "balance",
+    "fader mix",
+    "rough mix",
+    "volume balance",
+    "levels",
+    "starting levels",
+    "leveling",
+    "anchor",
+    "faders only",
+    "mixing levels"
+   ]
+  },
+  {
+   "slug": "balance-with-pink-noise",
+   "title": "Balance with pink noise",
+   "section": "balance",
+   "page": "balance/balance-with-pink-noise.html",
+   "data": "data/balance-with-pink-noise.json",
+   "summary": "A way to a first balance: play steady pink noise and raise each part alone until it is just heard above it. It takes minutes and gives a neutral start, not a finished mix.",
+   "charts": [
+    "time",
+    "levels",
+    "chain"
+   ],
+   "terms": [
+    "pink noise mixing",
+    "noise mixing",
+    "masking threshold",
+    "quick balance",
+    "slope",
+    "tilt",
+    "3 dB per octave",
+    "calibration"
+   ]
+  },
+  {
+   "slug": "lead-and-backing",
+   "title": "Lead and backing",
+   "section": "balance",
+   "page": "balance/lead-and-backing.html",
+   "data": "data/lead-and-backing.json",
+   "summary": "Making one part lead and the rest support it. Done by level first, then by brightness, attack, width, room and by what the others leave out.",
+   "charts": [
+    "table",
+    "eq",
+    "field",
+    "time"
+   ],
+   "terms": [
+    "foreground and background",
+    "focus",
+    "hierarchy",
+    "lead vocal level",
+    "support",
+    "call and response",
+    "ghost note",
+    "in front",
+    "presence",
+    "vocal to backing ratio"
+   ]
+  },
+  {
+   "slug": "level-rides",
+   "title": "Level rides",
+   "section": "balance",
+   "page": "balance/level-rides.html",
+   "data": "data/level-rides.json",
+   "summary": "Moving a level by hand, word by word, note by note or hit by hit, so that a part stays in its place. Before the compressor it evens out, after it it gives expression.",
+   "charts": [
+    "time",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "gain riding",
+    "fader riding",
+    "vocal riding",
+    "clip gain",
+    "volume automation",
+    "rider",
+    "word by word",
+    "leveling",
+    "touch",
+    "latch"
+   ]
+  },
+  {
+   "slug": "level-automation",
+   "title": "Level automation",
+   "section": "balance",
+   "page": "balance/level-automation.html",
+   "data": "data/level-automation.json",
+   "summary": "Drawn or recorded changes of level, filter, effect amount and width over the length of the piece. It turns a balanced loop into something that moves.",
+   "charts": [
+    "time",
+    "time",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "automation",
+    "volume automation",
+    "envelope",
+    "swell",
+    "fade",
+    "filter sweep",
+    "build-up",
+    "macro",
+    "touch",
+    "write mode",
+    "movement",
+    "transition"
+   ]
+  },
+  {
+   "slug": "levels-across-sections",
+   "title": "Levels across sections",
+   "section": "balance",
+   "page": "balance/levels-across-sections.html",
+   "data": "data/levels-across-sections.json",
+   "summary": "How loud, how full and how wide each section of a piece is against the others, so that a chorus lifts, a drop arrives and a break rests.",
+   "charts": [
+    "time",
+    "table",
+    "table",
+    "eq"
+   ],
+   "terms": [
+    "dynamics between sections",
+    "macro dynamics",
+    "loudness range",
+    "LRA",
+    "drop",
+    "chorus lift",
+    "contrast",
+    "verse and chorus",
+    "break",
+    "build",
+    "short-term loudness",
+    "energy"
+   ]
+  },
+  {
+   "slug": "eq-shapes",
+   "title": "EQ shapes: bell, shelf, filter, notch",
+   "section": "eq",
+   "page": "eq/eq-shapes.html",
+   "data": "data/eq-shapes.json",
+   "summary": "An equalizer changes the level of chosen frequencies. It has only a handful of shapes, and each does one kind of job: remove an end, tilt an end, raise or lower a region, or take out one tone.",
+   "charts": [
+    "eq",
+    "eq",
+    "eq",
+    "table"
+   ],
+   "terms": [
+    "equalizer",
+    "parametric EQ",
+    "graphic EQ",
+    "bell",
+    "peaking filter",
+    "shelf",
+    "shelving",
+    "notch",
+    "band-pass",
+    "Q factor",
+    "bandwidth",
+    "slope",
+    "dB per octave",
+    "minimum phase",
+    "cramping",
+    "tilt EQ",
+    "passive EQ"
+   ]
+  },
+  {
+   "slug": "eq-by-ear",
+   "title": "Equalizing by ear",
+   "section": "eq",
+   "page": "eq/eq-by-ear.html",
+   "data": "data/eq-by-ear.json",
+   "summary": "A repeatable way to find what a sound needs, set it, and know that it got better and not just different.",
+   "charts": [
+    "table",
+    "eq",
+    "eq",
+    "eq"
+   ],
+   "terms": [
+    "sweep",
+    "boost and sweep",
+    "find frequencies",
+    "surgical EQ",
+    "corrective EQ",
+    "tonal EQ",
+    "solo",
+    "bypass",
+    "A/B",
+    "subtractive EQ",
+    "additive EQ"
+   ]
+  },
+  {
+   "slug": "high-pass-filters",
+   "title": "High-pass filters (low cuts)",
+   "section": "eq",
+   "page": "eq/high-pass-filters.html",
+   "data": "data/high-pass-filters.json",
+   "summary": "A high-pass removes everything below a corner frequency. Set part by part, it keeps the bottom free for kick and bass. Set by habit or in solo, it makes a mix thin and a kick soft.",
+   "charts": [
+    "bands",
+    "eq",
+    "time",
+    "eq"
+   ],
+   "terms": [
+    "low cut",
+    "HPF",
+    "rumble filter",
+    "subsonic filter",
+    "roll-off",
+    "corner frequency",
+    "cutoff",
+    "slope",
+    "Butterworth",
+    "DC offset"
+   ]
+  },
+  {
+   "slug": "resonances",
+   "title": "Resonances and ringing tones",
+   "section": "eq",
+   "page": "eq/resonances.html",
+   "data": "data/resonances.json",
+   "summary": "A resonance is a narrow range that sounds longer or louder than its neighbours: a ring in a snare, a whistle in a cymbal, a note of the bass that booms. Found and lowered by the right amount, everything near it becomes audible again.",
+   "charts": [
+    "eq",
+    "table",
+    "bands",
+    "chain"
+   ],
+   "terms": [
+    "ringing",
+    "ring",
+    "whistle",
+    "notch",
+    "resonance suppressor",
+    "sweep",
+    "formant",
+    "room mode",
+    "spectral dynamics",
+    "honk",
+    "partial",
+    "overtone"
+   ]
+  },
+  {
+   "slug": "making-room-with-eq",
+   "title": "Making room with EQ",
+   "section": "eq",
+   "page": "eq/making-room-with-eq.html",
+   "data": "data/making-room-with-eq.json",
+   "summary": "Two parts that are strongest in the same range hide each other. Give each a place where it leads and take that place out of the others, in small cuts, so that all can be heard at ordinary levels.",
+   "charts": [
+    "eq",
+    "eq",
+    "eq",
+    "bands"
+   ],
+   "terms": [
+    "complementary EQ",
+    "mirrored EQ",
+    "carving",
+    "pocket",
+    "slotting",
+    "separation",
+    "unmasking",
+    "frequency split",
+    "EQ clash",
+    "space for the vocal"
+   ]
+  },
+  {
+   "slug": "mud-and-boxiness",
+   "title": "Mud and boxiness",
+   "section": "eq",
+   "page": "eq/mud-and-boxiness.html",
+   "data": "data/mud-and-boxiness.json",
+   "summary": "Too much between about 150 and 600 Hz makes a mix sound veiled, thick or like a cardboard box. It is nearly always a sum of many parts, so it is cured by many small decisions and not by one big cut.",
+   "charts": [
+    "levels",
+    "bands",
+    "eq",
+    "table"
+   ],
+   "terms": [
+    "muddy",
+    "boxy",
+    "low mids",
+    "low middle",
+    "cardboard",
+    "woolly",
+    "thick",
+    "congested",
+    "warmth",
+    "250 Hz",
+    "300 Hz",
+    "400 Hz"
+   ]
+  },
+  {
+   "slug": "harshness",
+   "title": "Harshness",
+   "section": "eq",
+   "page": "eq/harshness.html",
+   "data": "data/harshness.json",
+   "summary": "Harsh sound has too much between about 2 and 6 kHz, too suddenly or for too long. Find out which part does it and when, then use the mildest tool that fits: wide dip, moving band, or a change before the distortion.",
+   "charts": [
+    "bands",
+    "eq",
+    "level",
+    "table"
+   ],
+   "terms": [
+    "harsh",
+    "shrill",
+    "piercing",
+    "brittle",
+    "strident",
+    "fizz",
+    "upper mids",
+    "presence",
+    "ear fatigue",
+    "edge",
+    "2 kHz",
+    "3 kHz",
+    "4 kHz"
+   ]
+  },
+  {
+   "slug": "air-and-brightness",
+   "title": "Air and brightness",
+   "section": "eq",
+   "page": "eq/air-and-brightness.html",
+   "data": "data/air-and-brightness.json",
+   "summary": "How to make a part or a mix open and clear at the top without hiss and pain. Presence at 2 to 5 kHz makes things clear, air above 10 kHz makes them open, and the edge between the two is where it starts to hurt.",
+   "charts": [
+    "eq",
+    "bands",
+    "levels",
+    "table"
+   ],
+   "terms": [
+    "air",
+    "brightness",
+    "sheen",
+    "treble",
+    "high shelf",
+    "sparkle",
+    "exciter",
+    "top end",
+    "presence",
+    "dull",
+    "shimmer",
+    "10 kHz"
+   ]
+  },
+  {
+   "slug": "dynamic-eq",
+   "title": "Dynamic EQ",
+   "section": "eq",
+   "page": "eq/dynamic-eq.html",
+   "data": "data/dynamic-eq.json",
+   "summary": "An equalizer whose bands move only when the sound in that range gets too loud, or too soft, or when another sound calls. It removes a fault that comes and goes without thinning the rest.",
+   "charts": [
+    "level",
+    "time",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "dynamic equalizer",
+    "active EQ",
+    "sidechain EQ",
+    "resonance suppressor",
+    "spectral dynamics",
+    "envelope follower",
+    "frequency-dependent ducking",
+    "threshold per band",
+    "delta"
+   ]
+  },
+  {
+   "slug": "linear-phase-eq",
+   "title": "Linear phase EQ",
+   "section": "eq",
+   "page": "eq/linear-phase-eq.html",
+   "data": "data/linear-phase-eq.json",
+   "summary": "An equalizer changes either the timing of frequencies against each other or the quiet moment before each hit. Ordinary ones do the first, linear phase ones the second. When each is right, and why the ordinary kind is the normal choice.",
+   "charts": [
+    "time",
+    "time",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "minimum phase",
+    "zero latency",
+    "natural phase",
+    "pre-ringing",
+    "pre-ring",
+    "post-ringing",
+    "phase shift",
+    "FIR",
+    "all-pass",
+    "group delay",
+    "EQ mode",
+    "latency"
+   ]
+  },
+  {
+   "slug": "eq-before-or-after",
+   "title": "EQ before or after",
+   "section": "eq",
+   "page": "eq/eq-before-or-after.html",
+   "data": "data/eq-before-or-after.json",
+   "summary": "Where an equalizer stands decides what it does. In front of a compressor, a distortion or a reverb it chooses what they react to. Behind them it only sets the tone. Repairs go in front, seating goes behind.",
+   "charts": [
+    "chain",
+    "eq",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "order of effects",
+    "signal chain",
+    "pre EQ",
+    "post EQ",
+    "corrective EQ",
+    "insert order",
+    "pre-emphasis",
+    "de-emphasis",
+    "EQ into compression",
+    "plugin order"
+   ]
+  },
+  {
+   "slug": "tonal-balance",
+   "title": "Tonal balance",
+   "section": "eq",
+   "page": "eq/tonal-balance.html",
+   "data": "data/tonal-balance.json",
+   "summary": "How much low end, middle and top the whole mix has against each other. What finished music looks like on an analyser, how far styles differ, and how to repair a tilt in the parts and not on the sum.",
+   "charts": [
+    "table",
+    "time",
+    "eq",
+    "table"
+   ],
+   "terms": [
+    "frequency balance",
+    "spectral balance",
+    "slope",
+    "tilt",
+    "pink noise",
+    "spectrum",
+    "reference curve",
+    "smile curve",
+    "dark mix",
+    "bright mix",
+    "target curve",
+    "4.5 dB per octave"
+   ]
+  },
+  {
+   "slug": "matching-and-automatic-eq",
+   "title": "Matching and automatic EQ",
+   "section": "eq",
+   "page": "eq/matching-and-automatic-eq.html",
+   "data": "data/matching-and-automatic-eq.json",
+   "summary": "Tools that compare your sound with a target curve and offer, or carry out, an equalizer setting. They are good at pointing to a place and bad at deciding. Read them, repair in the parts, switch them off.",
+   "charts": [
+    "eq",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "match EQ",
+    "EQ matching",
+    "auto EQ",
+    "assistant",
+    "intelligent EQ",
+    "spectral balancer",
+    "target curve",
+    "learn",
+    "AI EQ",
+    "reference curve"
+   ]
+  },
+  {
+   "slug": "compressor-controls",
+   "title": "Compressor controls",
+   "section": "dynamics",
+   "page": "dynamics/compressor-controls.html",
+   "data": "data/compressor-controls.json",
+   "summary": "A compressor turns the level down by itself when a sound gets loud. Threshold, ratio, knee, attack, release and make-up gain say when, how much, how fast, and how loud the result is.",
+   "charts": [
+    "level",
+    "level",
+    "table"
+   ],
+   "terms": [
+    "threshold",
+    "ratio",
+    "knee",
+    "make-up gain",
+    "gain reduction",
+    "look-ahead",
+    "RMS",
+    "peak detector",
+    "dynamic range compression",
+    "compressor settings",
+    "downward compression",
+    "stereo link",
+    "range"
+   ]
+  },
+  {
+   "slug": "attack-and-release",
+   "title": "Attack and release",
+   "section": "dynamics",
+   "page": "dynamics/attack-and-release.html",
+   "data": "data/attack-and-release.json",
+   "summary": "Attack is how fast a compressor turns down, release how fast it comes back. Together they decide the shape of each hit and the groove. Threshold and ratio only decide how much of it you get.",
+   "charts": [
+    "time",
+    "time",
+    "table",
+    "time"
+   ],
+   "terms": [
+    "attack time",
+    "release time",
+    "hold",
+    "auto release",
+    "programme-dependent release",
+    "groove",
+    "punch",
+    "transient",
+    "time constant",
+    "breathing in tempo",
+    "click"
+   ]
+  },
+  {
+   "slug": "hearing-compression",
+   "title": "Hearing compression",
+   "section": "dynamics",
+   "page": "dynamics/hearing-compression.html",
+   "data": "data/hearing-compression.json",
+   "summary": "A way to learn what a compressor does: crush the sound on purpose, set the times while everything is plain to hear, then take it back to the amount you need, and judge it at equal loudness.",
+   "charts": [
+    "time",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "overcompress",
+    "squash",
+    "delta",
+    "difference signal",
+    "hear compression",
+    "compression ear training",
+    "back off",
+    "pumping",
+    "crushed"
+   ]
+  },
+  {
+   "slug": "compressor-types",
+   "title": "Compressor types",
+   "section": "dynamics",
+   "page": "dynamics/compressor-types.html",
+   "data": "data/compressor-types.json",
+   "summary": "Clean digital, VCA, FET, tube and optical compressors differ in how fast they react, how softly they begin and what they add. Pick one by what it must do to the hit, not by its name.",
+   "charts": [
+    "table",
+    "time",
+    "level"
+   ],
+   "terms": [
+    "VCA",
+    "FET",
+    "vari-mu",
+    "optical compressor",
+    "opto",
+    "tube compressor",
+    "bus compressor",
+    "feedback",
+    "feed-forward",
+    "all buttons",
+    "stock compressor",
+    "character",
+    "vintage compressor"
+   ]
+  },
+  {
+   "slug": "serial-compression",
+   "title": "Serial compression",
+   "section": "dynamics",
+   "page": "dynamics/serial-compression.html",
+   "data": "data/serial-compression.json",
+   "summary": "Two or more compressors in a row, each doing a small share. The slow one levels phrases, the fast one catches single peaks, and neither is heard working.",
+   "charts": [
+    "chain",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "two compressors in a row",
+    "compression in stages",
+    "leveller",
+    "peak catcher",
+    "double compression",
+    "series compression",
+    "cascade"
+   ]
+  },
+  {
+   "slug": "parallel-compression",
+   "title": "Parallel compression",
+   "section": "dynamics",
+   "page": "dynamics/parallel-compression.html",
+   "data": "data/parallel-compression.json",
+   "summary": "A heavily compressed copy is mixed under the untouched sound. Quiet detail and body come up, the attacks stay as they were.",
+   "charts": [
+    "level",
+    "time",
+    "chain",
+    "eq"
+   ],
+   "terms": [
+    "New York compression",
+    "upward compression",
+    "crushed copy",
+    "drum smash",
+    "mix knob",
+    "dry wet",
+    "New York drums",
+    "blend",
+    "wet dry mix"
+   ]
+  },
+  {
+   "slug": "detector-filters",
+   "title": "Detector filters",
+   "section": "dynamics",
+   "page": "dynamics/detector-filters.html",
+   "data": "data/detector-filters.json",
+   "summary": "A compressor listens to one signal and turns down another. Filter only what it listens to, and the kick or sub stays in the sound but no longer decides when everything else gets quieter.",
+   "charts": [
+    "eq",
+    "time",
+    "chain"
+   ],
+   "terms": [
+    "sidechain filter",
+    "side-chain high-pass",
+    "sidechain EQ",
+    "key filter",
+    "external sidechain",
+    "detector high-pass",
+    "tilt",
+    "key input",
+    "trigger",
+    "sub hit pumping"
+   ]
+  },
+  {
+   "slug": "multiband-compression",
+   "title": "Multiband compression",
+   "section": "dynamics",
+   "page": "dynamics/multiband-compression.html",
+   "data": "data/multiband-compression.json",
+   "summary": "A crossover splits the sound into two to six ranges and each gets its own compressor. It evens out one range without moving the others, and it changes the sound a little even when it does nothing.",
+   "charts": [
+    "bands",
+    "table",
+    "time",
+    "time"
+   ],
+   "terms": [
+    "multiband compressor",
+    "crossover",
+    "band split",
+    "frequency split",
+    "Linkwitz-Riley",
+    "dynamic phase",
+    "spectral compression",
+    "upward and downward compression",
+    "split-band compression",
+    "phase dispersion",
+    "make-up gain per band"
+   ]
+  },
+  {
+   "slug": "upward-compression",
+   "title": "Upward compression",
+   "section": "dynamics",
+   "page": "dynamics/upward-compression.html",
+   "data": "data/upward-compression.json",
+   "summary": "Turns quiet moments up and leaves loud ones alone. Tails, ghost notes, room and breath come forward, while the hits keep their peaks.",
+   "charts": [
+    "level",
+    "time",
+    "chain"
+   ],
+   "terms": [
+    "upward compressor",
+    "low-level lift",
+    "up and down compression",
+    "over the top",
+    "multiband upward",
+    "bring up tails",
+    "ghost notes",
+    "lift quiet detail",
+    "noise floor"
+   ]
+  },
+  {
+   "slug": "gates-and-expanders",
+   "title": "Gates and expanders",
+   "section": "dynamics",
+   "page": "dynamics/gates-and-expanders.html",
+   "data": "data/gates-and-expanders.json",
+   "summary": "Both turn down what lies below a threshold. An expander makes the quiet part quieter by a ratio, a gate shuts it nearly off. They clean the gaps between wanted sounds, and they can cut rhythm into a held one.",
+   "charts": [
+    "level",
+    "time",
+    "bands",
+    "table"
+   ],
+   "terms": [
+    "noise gate",
+    "gate",
+    "expander",
+    "downward expansion",
+    "range",
+    "hold",
+    "hysteresis",
+    "key input",
+    "chatter",
+    "trance gate",
+    "spill",
+    "bleed",
+    "rhythmic gate"
+   ]
+  },
+  {
+   "slug": "transient-shaping",
+   "title": "Transient shaping",
+   "section": "dynamics",
+   "page": "dynamics/transient-shaping.html",
+   "data": "data/transient-shaping.json",
+   "summary": "A transient is the short burst at the start of a sound. A transient shaper turns that start, and separately the tail, up or down, with no threshold: soft and loud hits change alike.",
+   "charts": [
+    "time",
+    "table",
+    "bands",
+    "chain"
+   ],
+   "terms": [
+    "transient shaper",
+    "transient designer",
+    "attack and sustain",
+    "punch",
+    "click",
+    "crack",
+    "envelope shaper",
+    "multiband transient shaper",
+    "snap",
+    "tail",
+    "upward expander"
+   ]
+  },
+  {
+   "slug": "de-essing",
+   "title": "De-essing",
+   "section": "dynamics",
+   "page": "dynamics/de-essing.html",
+   "data": "data/de-essing.json",
+   "summary": "Turning down the sharp s, sh, z and t sounds of a voice for just the moment they last. A de-esser is a compressor that listens to the ess range only.",
+   "charts": [
+    "eq",
+    "time",
+    "bands",
+    "table"
+   ],
+   "terms": [
+    "de-esser",
+    "sibilance",
+    "esses",
+    "s sounds",
+    "split band",
+    "wideband",
+    "lisp",
+    "spitting",
+    "sharp consonants",
+    "ess",
+    "pick noise"
+   ]
+  },
+  {
+   "slug": "ducking",
+   "title": "Ducking",
+   "section": "dynamics",
+   "page": "dynamics/ducking.html",
+   "data": "data/ducking.json",
+   "summary": "One sound turns another one down while it plays: the voice lowers the music, the kick lowers the pads. A compressor or expander does it, listening to the first sound (the key, or sidechain input) and acting on the second.",
+   "charts": [
+    "time",
+    "time",
+    "levels",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "sidechain",
+    "side-chain compression",
+    "key input",
+    "external sidechain",
+    "pumping",
+    "ducker",
+    "trigger",
+    "voice over music",
+    "background music level",
+    "look-ahead",
+    "ghost kick",
+    "dummy kick"
+   ]
+  },
+  {
+   "slug": "drawn-volume-shapes",
+   "title": "Drawn volume shapes",
+   "section": "dynamics",
+   "page": "dynamics/drawn-volume-shapes.html",
+   "data": "data/drawn-volume-shapes.json",
+   "summary": "A volume curve you draw once and that repeats in tempo: a dip on each kick, an envelope for each note, a gate for a held sound. It does what a keyed compressor does, but exactly the shape you draw, every time.",
+   "charts": [
+    "time",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "volume shaper",
+    "LFO volume",
+    "sidechain curve",
+    "envelope tool",
+    "trance gate",
+    "step gate",
+    "volume LFO",
+    "gain automation in tempo",
+    "ducking curve",
+    "rhythmic volume",
+    "pump curve"
+   ]
+  },
+  {
+   "slug": "group-compression",
+   "title": "Group compression",
+   "section": "dynamics",
+   "page": "dynamics/group-compression.html",
+   "data": "data/group-compression.json",
+   "summary": "One compressor over several channels that belong together. Each hit moves all of them by the same amount, so they feel like one instrument. Often called glue.",
+   "charts": [
+    "level",
+    "time",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "glue compression",
+    "bus compression",
+    "glue",
+    "drum bus",
+    "subgroup",
+    "bus compressor",
+    "VCA compressor",
+    "stereo link",
+    "pump",
+    "cohesion",
+    "group bus"
+   ]
+  },
+  {
+   "slug": "clipping",
+   "title": "Clipping",
+   "section": "dynamics",
+   "page": "dynamics/clipping.html",
+   "data": "data/clipping.json",
+   "summary": "A clipper cuts everything over a set level flat, at once, and touches nothing below it. On short hits that removes useless tips and wins room. On long or low sounds it is plain distortion.",
+   "charts": [
+    "level",
+    "time",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "clipper",
+    "hard clip",
+    "soft clip",
+    "ceiling",
+    "peak shaving",
+    "flat top",
+    "overs",
+    "inter-sample peaks",
+    "knee",
+    "headroom",
+    "tips"
+   ]
+  },
+  {
+   "slug": "clip-to-zero",
+   "title": "Clip to zero",
+   "section": "dynamics",
+   "page": "dynamics/clip-to-zero.html",
+   "data": "data/clip-to-zero.json",
+   "summary": "A way to build very loud mixes: many small clippers on groups instead of one hard-working limiter at the end. Each group loses its own useless tips, the sum arrives as an even block, and one control decides how loud it gets.",
+   "charts": [
+    "chain",
+    "levels",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "CTZ",
+    "loud mix",
+    "clipper on groups",
+    "staged clipping",
+    "VCA fader",
+    "loudness",
+    "LUFS",
+    "peak control",
+    "cascaded clipping",
+    "pre-clip gain"
+   ]
+  },
+  {
+   "slug": "limiting",
+   "title": "Limiting",
+   "section": "dynamics",
+   "page": "dynamics/limiting.html",
+   "data": "data/limiting.json",
+   "summary": "A limiter is a ceiling: whatever would go over it is turned down in time, so that nothing passes. In a mix it catches stray peaks on parts, guards against accidents, and shows what a loud master will do to your kick.",
+   "charts": [
+    "time",
+    "time",
+    "level",
+    "table"
+   ],
+   "terms": [
+    "limiter",
+    "brickwall",
+    "ceiling",
+    "look-ahead",
+    "true peak",
+    "dBTP",
+    "maximizer",
+    "safety limiter",
+    "inter-sample peaks",
+    "peak limiting",
+    "release",
+    "gain reduction"
+   ]
+  },
+  {
+   "slug": "saturation",
+   "title": "Saturation",
+   "section": "colour",
+   "page": "colour/saturation.html",
+   "data": "data/saturation.json",
+   "summary": "Gentle bending of the wave. It adds overtones that were not there, rounds peaks and makes a sound denser and closer at the same peak level. How much, where in the chain, and on what it goes wrong.",
+   "charts": [
+    "time",
+    "time",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "distortion",
+    "overdrive",
+    "harmonics",
+    "overtones",
+    "warmth",
+    "drive",
+    "tube",
+    "waveshaper",
+    "soft clip",
+    "intermodulation",
+    "THD",
+    "exciter",
+    "bitcrusher",
+    "even and odd harmonics"
+   ]
+  },
+  {
+   "slug": "harmonics-for-small-speakers",
+   "title": "Harmonics for small speakers",
+   "section": "colour",
+   "page": "colour/harmonics-for-small-speakers.html",
+   "data": "data/harmonics-for-small-speakers.json",
+   "summary": "A phone can't play the low notes of a bass, but the ear builds the note from its overtones. Give the bass some between 100 and 1000 Hz and the line can be followed everywhere, with the sub left as it is.",
+   "charts": [
+    "time",
+    "eq",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "missing fundamental",
+    "overtones",
+    "phone",
+    "laptop",
+    "psychoacoustic bass",
+    "808",
+    "sub audibility",
+    "bass on small speakers",
+    "virtual bass",
+    "distorted copy"
+   ]
+  },
+  {
+   "slug": "tape-and-console-colour",
+   "title": "Tape and console colour",
+   "section": "colour",
+   "page": "colour/tape-and-console-colour.html",
+   "data": "data/tape-and-console-colour.json",
+   "summary": "What tape machines, transformers, tubes and mixing desks really add: a little distortion that starts in the loud lows, a bump at the bottom, a soft top, hiss and tiny pitch wobble. When that helps a mix, and how to get it on purpose.",
+   "charts": [
+    "time",
+    "eq",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "tape",
+    "analogue warmth",
+    "transformer",
+    "tube",
+    "console",
+    "desk",
+    "head bump",
+    "wow and flutter",
+    "hiss",
+    "VU",
+    "third harmonic",
+    "summing",
+    "tape saturation",
+    "vintage"
+   ]
+  },
+  {
+   "slug": "parallel-distortion",
+   "title": "Parallel distortion",
+   "section": "colour",
+   "page": "colour/parallel-distortion.html",
+   "data": "data/parallel-distortion.json",
+   "summary": "A clean sound and a filthy copy of it, side by side. The clean one keeps hit, pitch and weight, the copy adds grit, density and overtones, filtered to the range where you want them.",
+   "charts": [
+    "chain",
+    "time",
+    "eq",
+    "table"
+   ],
+   "terms": [
+    "parallel saturation",
+    "distortion send",
+    "dirt bus",
+    "drum smash",
+    "fuzz blend",
+    "multiband distortion",
+    "amp simulation",
+    "dry wet",
+    "bitcrusher",
+    "bass split"
+   ]
+  },
+  {
+   "slug": "front-to-back",
+   "title": "Front to back",
+   "section": "space",
+   "page": "space/front-to-back.html",
+   "data": "data/front-to-back.json",
+   "summary": "Depth is the line from the listener to the farthest sound. Four things set it: level, the share of reverb, the top end and the sharpness of the attack.",
+   "charts": [
+    "field",
+    "table",
+    "time",
+    "eq"
+   ],
+   "terms": [
+    "depth",
+    "distance",
+    "near and far",
+    "foreground",
+    "background",
+    "upfront",
+    "push back",
+    "three-dimensional",
+    "planes",
+    "wet dry ratio",
+    "direct to reverberant ratio"
+   ]
+  },
+  {
+   "slug": "reverb-controls",
+   "title": "Reverb controls",
+   "section": "space",
+   "page": "space/reverb-controls.html",
+   "data": "data/reverb-controls.json",
+   "summary": "What each knob of a reverb does, in which order to set them, and where each one is safe. Size and decay make the room, diffusion and damping its walls, the rest are trims.",
+   "charts": [
+    "time",
+    "time",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "RT60",
+    "decay time",
+    "size",
+    "diffusion",
+    "density",
+    "damping",
+    "modulation",
+    "shape",
+    "spread",
+    "wet",
+    "mix knob",
+    "low multiplier",
+    "bass multiply",
+    "tail",
+    "algorithm"
+   ]
+  },
+  {
+   "slug": "reverb-types",
+   "title": "Kinds of reverb",
+   "section": "space",
+   "page": "space/reverb-types.html",
+   "data": "data/reverb-types.json",
+   "summary": "Plate, spring, chamber, room, hall, sampled space, shimmer and grain cloud: what each one is, how it sounds in a mix and which part it fits.",
+   "charts": [
+    "table",
+    "time",
+    "eq"
+   ],
+   "terms": [
+    "plate",
+    "spring",
+    "hall",
+    "chamber",
+    "room",
+    "convolution",
+    "impulse response",
+    "algorithmic reverb",
+    "shimmer",
+    "ambience",
+    "granular reverb",
+    "cathedral",
+    "echo chamber",
+    "digital reverb"
+   ]
+  },
+  {
+   "slug": "pre-delay-and-decay",
+   "title": "Pre-delay and decay against the tempo",
+   "section": "space",
+   "page": "space/pre-delay-and-decay.html",
+   "data": "data/pre-delay-and-decay.json",
+   "summary": "Two times decide whether a reverb leaves the music clear: the pause before it starts and the time until it is gone. Both can be worked out from the tempo and then corrected by ear.",
+   "charts": [
+    "time",
+    "table",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "pre-delay",
+    "predelay",
+    "RT60",
+    "reverb time",
+    "tempo",
+    "BPM",
+    "sixteenth",
+    "tail length",
+    "tempo sync",
+    "milliseconds",
+    "gap",
+    "smear"
+   ]
+  },
+  {
+   "slug": "reverb-sends",
+   "title": "Reverb on sends",
+   "section": "space",
+   "page": "space/reverb-sends.html",
+   "data": "data/reverb-sends.json",
+   "summary": "One or two shared reverbs on channels of their own, fed by every part in its own amount. It puts sounds from many places into one room and keeps the wet part under control.",
+   "charts": [
+    "chain",
+    "levels",
+    "table"
+   ],
+   "terms": [
+    "send",
+    "return",
+    "aux",
+    "bus reverb",
+    "post-fader",
+    "pre-fader",
+    "insert",
+    "wet",
+    "shared reverb",
+    "glue reverb",
+    "effects channel",
+    "FX track",
+    "one room"
+   ]
+  },
+  {
+   "slug": "reverb-eq-and-ducking",
+   "title": "Filtering and ducking the reverb",
+   "section": "space",
+   "page": "space/reverb-eq-and-ducking.html",
+   "data": "data/reverb-eq-and-ducking.json",
+   "summary": "Two treatments make a reverb fit a full mix: cut its lows and part of its top, and hold it down while the dry sound or the kick plays. Both let you use more room without losing clarity.",
+   "charts": [
+    "eq",
+    "time",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "reverb EQ",
+    "return filter",
+    "sidechain reverb",
+    "ducked delay",
+    "ducking",
+    "pumping",
+    "low cut on reverb",
+    "high cut",
+    "600 Hz 10 kHz curve",
+    "wet signal",
+    "follower",
+    "tail EQ",
+    "kick sidechain"
+   ]
+  },
+  {
+   "slug": "early-reflections",
+   "title": "Early reflections",
+   "section": "space",
+   "page": "space/early-reflections.html",
+   "data": "data/early-reflections.json",
+   "summary": "The first echoes of a room, within about 80 ms. They give a dry sound a place, a body and some distance, without a tail that fills the gaps.",
+   "charts": [
+    "time",
+    "table",
+    "table",
+    "eq"
+   ],
+   "terms": [
+    "first reflections",
+    "ambience",
+    "room sound",
+    "ER",
+    "early late mix",
+    "comb filter",
+    "taps",
+    "small room",
+    "body",
+    "placement",
+    "pasted on",
+    "dry samples"
+   ]
+  },
+  {
+   "slug": "delay-times",
+   "title": "Delay times",
+   "section": "space",
+   "page": "space/delay-times.html",
+   "data": "data/delay-times.json",
+   "summary": "Which echo time to choose for which part, in milliseconds or note values, how many repeats to let through, and how to set left and right against each other.",
+   "charts": [
+    "table",
+    "table",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "echo",
+    "ping-pong delay",
+    "dotted eighth",
+    "slapback",
+    "slap delay",
+    "tempo-synced delay",
+    "feedback",
+    "note value",
+    "multi-tap",
+    "tape echo",
+    "delay calculator",
+    "ms per beat",
+    "triplet delay"
+   ]
+  },
+  {
+   "slug": "delay-as-space",
+   "title": "Delay as space",
+   "section": "space",
+   "page": "space/delay-as-space.html",
+   "data": "data/delay-as-space.json",
+   "summary": "Echo in place of reverb, or in front of it: how loud, how dark and how wide the repeats should be so that a part gets room and size while the dry sound stays close.",
+   "charts": [
+    "chain",
+    "eq",
+    "time",
+    "field",
+    "table"
+   ],
+   "terms": [
+    "echo instead of reverb",
+    "delay return",
+    "ping-pong",
+    "slap",
+    "ducked delay",
+    "filtered delay",
+    "tape echo",
+    "wet and dry",
+    "feedback filter",
+    "ambience",
+    "dub delay",
+    "delay into reverb"
+   ]
+  },
+  {
+   "slug": "throws-and-tails",
+   "title": "Throws and tails",
+   "section": "space",
+   "page": "space/throws-and-tails.html",
+   "data": "data/throws-and-tails.json",
+   "summary": "Sending one word, hit or last note into a long echo or reverb, letting it ring over the gap, and ending the tail exactly when you want.",
+   "charts": [
+    "time",
+    "time",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "delay throw",
+    "reverb throw",
+    "echo throw",
+    "dub send",
+    "feedback ride",
+    "tail",
+    "wash",
+    "transition",
+    "send automation",
+    "runaway feedback",
+    "freeze",
+    "ring out"
+   ]
+  },
+  {
+   "slug": "gated-and-reverse-reverb",
+   "title": "Gated and reverse reverb",
+   "section": "space",
+   "page": "space/gated-and-reverse-reverb.html",
+   "data": "data/gated-and-reverse-reverb.json",
+   "summary": "Reverb with its tail cut off, for hits that are huge but short, and reverb that swells backwards into a note or word.",
+   "charts": [
+    "time",
+    "time",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "gated reverb",
+    "non-linear reverb",
+    "nonlin",
+    "reverse reverb",
+    "preverb",
+    "backwards reverb",
+    "eighties snare",
+    "gated snare",
+    "reverb swell",
+    "trance gate",
+    "keyed gate"
+   ]
+  },
+  {
+   "slug": "space-in-a-dense-mix",
+   "title": "Space in a dense mix",
+   "section": "space",
+   "page": "space/space-in-a-dense-mix.html",
+   "data": "data/space-in-a-dense-mix.json",
+   "summary": "How to keep depth and size when many parts play at once: few shared spaces, short or ducked tails, clear planes, and a total level you can measure.",
+   "charts": [
+    "field",
+    "levels",
+    "table",
+    "eq"
+   ],
+   "terms": [
+    "too much reverb",
+    "depth planes",
+    "reverb level",
+    "clean reverb",
+    "wet to dry ratio",
+    "shared reverb",
+    "reverb in a busy mix",
+    "front middle back",
+    "space in the drop"
+   ]
+  },
+  {
+   "slug": "panning",
+   "title": "Panning",
+   "section": "stereo",
+   "page": "stereo/panning.html",
+   "data": "data/panning.json",
+   "summary": "Placing parts between left and right by level: what stays in the middle, what goes out and how far, how both sides stay equal in weight, and what a listener outside the sweet spot or with one speaker still gets.",
+   "charts": [
+    "field",
+    "time",
+    "table",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "pan pot",
+    "pan law",
+    "LCR",
+    "hard panning",
+    "stereo field",
+    "phantom centre",
+    "auto-pan",
+    "stereo placement",
+    "balance control",
+    "seating plan",
+    "left and right"
+   ]
+  },
+  {
+   "slug": "stereo-width",
+   "title": "Stereo width",
+   "section": "stereo",
+   "page": "stereo/stereo-width.html",
+   "data": "data/stereo-width.json",
+   "summary": "Making a sound or a whole mix broader: which parts deserve it, from which frequency up, by which method, how much, and how to be sure that it survives in mono.",
+   "charts": [
+    "bands",
+    "table",
+    "eq",
+    "time",
+    "chain"
+   ],
+   "terms": [
+    "widening",
+    "stereo widener",
+    "side signal",
+    "correlation meter",
+    "unison spread",
+    "stereo image",
+    "decorrelation",
+    "mono-safe width",
+    "wide bass",
+    "stereo spread",
+    "imager",
+    "mid side width"
+   ]
+  },
+  {
+   "slug": "haas-and-micro-delay",
+   "title": "Haas and micro delay",
+   "section": "stereo",
+   "page": "stereo/haas-and-micro-delay.html",
+   "data": "data/haas-and-micro-delay.json",
+   "summary": "Making a narrow sound wide by letting one side arrive 1 to 35 ms later than the other. Fast, cheap and strong, and the method that suffers most in mono. This page gives the times, the safe ways to do it, and the parts it fits.",
+   "charts": [
+    "time",
+    "table",
+    "time",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "Haas effect",
+    "precedence effect",
+    "micro delay",
+    "short delay",
+    "stereo delay widening",
+    "comb filter",
+    "fake stereo",
+    "mono to stereo",
+    "echo threshold",
+    "fake double",
+    "widener"
+   ]
+  },
+  {
+   "slug": "middle-and-sides",
+   "title": "Middle and sides",
+   "section": "stereo",
+   "page": "stereo/middle-and-sides.html",
+   "data": "data/middle-and-sides.json",
+   "summary": "Treating what both speakers share apart from what makes them differ: with EQ, compression, transients, drive or effects. Solves clashes in the stereo picture and corrects width in one range, in small moves.",
+   "charts": [
+    "eq",
+    "eq",
+    "table",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "mid side",
+    "M/S",
+    "mid-side EQ",
+    "side signal",
+    "mid channel",
+    "M/S compression",
+    "matrix",
+    "encode decode",
+    "side low cut",
+    "stereo EQ",
+    "mono and stereo content"
+   ]
+  },
+  {
+   "slug": "mono-compatibility",
+   "title": "Mono compatibility",
+   "section": "stereo",
+   "page": "stereo/mono-compatibility.html",
+   "data": "data/mono-compatibility.json",
+   "summary": "Making sure that the song still works when left and right are added to one: phones, kitchen speakers, many clubs, shops, and listeners standing beside one speaker. What may get lost, what never may, how to find the cause and repair it.",
+   "charts": [
+    "time",
+    "table",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "mono check",
+    "mono fold",
+    "fold-down",
+    "sum to mono",
+    "phase correlation",
+    "correlation meter",
+    "phase cancellation",
+    "mono button",
+    "single speaker",
+    "mono safe",
+    "phone speaker",
+    "club mono"
+   ]
+  },
+  {
+   "slug": "low-end-in-mono",
+   "title": "Low end in mono",
+   "section": "stereo",
+   "page": "stereo/low-end-in-mono.html",
+   "data": "data/low-end-in-mono.json",
+   "summary": "Everything below about 120 to 150 Hz equal on both speakers: why it pays, how to find what breaks it, how to repair it at the source, and how to make a bass wide all the same.",
+   "charts": [
+    "eq",
+    "time",
+    "bands",
+    "chain"
+   ],
+   "terms": [
+    "mono bass",
+    "bass mono",
+    "mono maker",
+    "elliptical filter",
+    "elliptic EQ",
+    "side high-pass",
+    "sub in the middle",
+    "wide bass",
+    "club mono",
+    "vinyl lows",
+    "stereo bass",
+    "low-end width"
+   ]
+  },
+  {
+   "slug": "doubles-and-layers",
+   "title": "Doubles and layers",
+   "section": "stereo",
+   "page": "stereo/doubles-and-layers.html",
+   "data": "data/doubles-and-layers.json",
+   "summary": "Several recordings or sounds playing the same notes, heard as one: two takes for width, stacked sounds for body and detail. How to give each one a job by range, place, depth and time, at which level, and how to fuse them.",
+   "charts": [
+    "bands",
+    "eq",
+    "field",
+    "table"
+   ],
+   "terms": [
+    "double tracking",
+    "doubling",
+    "layering",
+    "stacking",
+    "unison takes",
+    "quad tracking",
+    "overdub",
+    "sound layering",
+    "drum layering",
+    "thicken",
+    "layered lead",
+    "ADT"
+   ]
+  },
+  {
+   "slug": "modulation-for-width",
+   "title": "Modulation for width",
+   "section": "stereo",
+   "page": "stereo/modulation-for-width.html",
+   "data": "data/modulation-for-width.json",
+   "summary": "Width from movement: chorus, small pitch shifts, moving pans, filters and phasers whose left and right sides do different things. How slow, how deep, how loud, and how to keep the centre and the lows still.",
+   "charts": [
+    "time",
+    "time",
+    "table",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "chorus",
+    "micro pitch",
+    "micro-pitch shift",
+    "detune",
+    "flanger",
+    "phaser",
+    "auto-pan",
+    "ensemble effect",
+    "rotary",
+    "decorrelation",
+    "dimension effect",
+    "stereo LFO",
+    "widening with modulation"
+   ]
+  },
+  {
+   "slug": "immersive-and-binaural",
+   "title": "Immersive and binaural",
+   "section": "stereo",
+   "page": "stereo/immersive-and-binaural.html",
+   "data": "data/immersive-and-binaural.json",
+   "summary": "Mixing around and above the listener: speaker layouts, beds and objects, what goes where, headphone rendering, loudness and delivery. And the small brother: moving or three-dimensional sound inside an ordinary stereo file.",
+   "charts": [
+    "table",
+    "field",
+    "time",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "Dolby Atmos",
+    "spatial audio",
+    "binaural",
+    "7.1.4",
+    "5.1",
+    "surround",
+    "objects and beds",
+    "LFE",
+    "head tracking",
+    "HRTF",
+    "8D audio",
+    "ADM BWF",
+    "3D audio",
+    "height channels",
+    "renderer"
+   ]
+  },
+  {
+   "slug": "kick-and-bass",
+   "title": "Kick and bass",
+   "section": "lowend",
+   "page": "lowend/kick-and-bass.html",
+   "data": "data/kick-and-bass.json",
+   "summary": "The two loudest parts of most mixes want the same octave and the same moment. This page gets them to work as one: who owns the bottom, how long each lasts, how loud each is, and what to cut.",
+   "charts": [
+    "table",
+    "time",
+    "eq",
+    "levels"
+   ],
+   "terms": [
+    "low end",
+    "bottom",
+    "bassline",
+    "808",
+    "kick bass clash",
+    "masking in the bass",
+    "headroom",
+    "rolling bass",
+    "off-beat bass",
+    "kick and bass balance",
+    "low-end mix"
+   ]
+  },
+  {
+   "slug": "kick-and-bass-phase",
+   "title": "Lining up kick and bass",
+   "section": "lowend",
+   "page": "lowend/kick-and-bass-phase.html",
+   "data": "data/kick-and-bass-phase.json",
+   "summary": "Where the tail of the kick meets a bass note, their slow waves add or cancel. Moving one of them by a few milliseconds, or turning its phase, decides whether the low end is firm or full of holes.",
+   "charts": [
+    "time",
+    "time",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "phase alignment",
+    "polarity",
+    "start phase",
+    "sub phase",
+    "sample delay",
+    "phase rotation",
+    "oscilloscope",
+    "low-end cancellation",
+    "time alignment",
+    "808 phase",
+    "hollow bass"
+   ]
+  },
+  {
+   "slug": "kick-and-bass-ducking",
+   "title": "Ducking the bass under the kick",
+   "section": "lowend",
+   "page": "lowend/kick-and-bass-ducking.html",
+   "data": "data/kick-and-bass-ducking.json",
+   "summary": "The bass goes down while the kick sounds and comes back in time. It ends the fight for the same octave, frees peak room and, if you want, becomes part of the groove.",
+   "charts": [
+    "time",
+    "table",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "sidechain",
+    "side-chain compression",
+    "volume shaper",
+    "LFO ducking",
+    "pump",
+    "bass ducking",
+    "ghost kick",
+    "multiband sidechain",
+    "sub ducking",
+    "gallop",
+    "808 sidechain",
+    "rolling bass"
+   ]
+  },
+  {
+   "slug": "sub-level",
+   "title": "How much sub",
+   "section": "lowend",
+   "page": "lowend/sub-level.html",
+   "data": "data/sub-level.json",
+   "summary": "The lowest octave and a half, about 30 to 80 Hz, is felt more than heard, eats most of the headroom, and is wrong in more home mixes than anything else. Here is how to set its amount without trusting your room.",
+   "charts": [
+    "levels",
+    "levels",
+    "eq",
+    "table"
+   ],
+   "terms": [
+    "sub bass",
+    "subwoofer",
+    "808",
+    "low end amount",
+    "bass level",
+    "rumble",
+    "LFE",
+    "headroom",
+    "infrasonic",
+    "too much bass",
+    "not enough bass",
+    "sine bass"
+   ]
+  },
+  {
+   "slug": "bass-bands",
+   "title": "The bass in bands",
+   "section": "lowend",
+   "page": "lowend/bass-bands.html",
+   "data": "data/bass-bands.json",
+   "summary": "Sub, body and top of a bass need different treatment. Split it into two or three layers and each gets its own level, length, drive and width, while the lowest octave stays clean, steady and in the middle.",
+   "charts": [
+    "bands",
+    "eq",
+    "time",
+    "chain"
+   ],
+   "terms": [
+    "split bass",
+    "multiband bass",
+    "sub layer",
+    "mid bass",
+    "bass layers",
+    "crossover",
+    "Linkwitz-Riley",
+    "fundamental",
+    "partials",
+    "reese",
+    "bass harmonics",
+    "frequency splitting"
+   ]
+  },
+  {
+   "slug": "tuning-the-low-end",
+   "title": "Tuning the low end",
+   "section": "lowend",
+   "page": "lowend/tuning-the-low-end.html",
+   "data": "data/tuning-the-low-end.json",
+   "summary": "Which note the bass sits on decides how much sub a piece can have, and the pitch of a kick's tail decides whether it blends with the bass or beats against it. What to tune, how exactly, and when it does not matter.",
+   "charts": [
+    "table",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "kick tuning",
+    "tune the 808",
+    "key of the kick",
+    "root note",
+    "bass note frequencies",
+    "note to Hz",
+    "beating",
+    "detune",
+    "semitone",
+    "cents",
+    "best key for sub bass",
+    "pitch envelope"
+   ]
+  },
+  {
+   "slug": "electronic-kick",
+   "title": "Electronic kick",
+   "section": "parts",
+   "page": "parts/electronic-kick.html",
+   "data": "data/electronic-kick.json",
+   "summary": "A kick from a synth, a drum machine or a sample: one low tone that falls fast in pitch, with a click in front. How to choose it, shape it by time instead of by EQ, balance click and thump, and set it in the mix.",
+   "charts": [
+    "bands",
+    "time",
+    "time",
+    "eq",
+    "table"
+   ],
+   "terms": [
+    "kick drum",
+    "bass drum",
+    "808 kick",
+    "909",
+    "kick sample",
+    "click",
+    "punch",
+    "thump",
+    "kick EQ",
+    "kick layering",
+    "four on the floor",
+    "kick transient",
+    "kick tail"
+   ]
+  },
+  {
+   "slug": "acoustic-kick",
+   "title": "Recorded kick drum",
+   "section": "parts",
+   "page": "parts/acoustic-kick.html",
+   "data": "data/acoustic-kick.json",
+   "summary": "A kick from a real drum has weight, a boxy middle and a beater click, spread over one to three microphones and full of spill. Line the microphones up, clear the box, hold the level, and make its length fit the tempo.",
+   "charts": [
+    "eq",
+    "chain",
+    "levels",
+    "table"
+   ],
+   "terms": [
+    "bass drum",
+    "kick in",
+    "kick out",
+    "beater",
+    "sub kick",
+    "kick mic",
+    "drum replacement",
+    "trigger",
+    "double kick",
+    "sample layer"
+   ]
+  },
+  {
+   "slug": "snare-and-clap",
+   "title": "Snare and clap",
+   "section": "parts",
+   "page": "parts/snare-and-clap.html",
+   "data": "data/snare-and-clap.json",
+   "summary": "The backbeat: body near 200 Hz, one or two ringing tones, a crack at 3 to 5 kHz and noise on top. Work depends on one question: does it stand alone, or does it land on a kick?",
+   "charts": [
+    "bands",
+    "eq",
+    "chain",
+    "chain"
+   ],
+   "terms": [
+    "snare",
+    "clap",
+    "backbeat",
+    "rimshot",
+    "rim",
+    "ghost note",
+    "snare ring",
+    "909 snare",
+    "snare wires",
+    "snare bottom",
+    "drum roll",
+    "brushes",
+    "snare layering"
+   ]
+  },
+  {
+   "slug": "hats-and-cymbals",
+   "title": "Hats and cymbals",
+   "section": "parts",
+   "page": "parts/hats-and-cymbals.html",
+   "data": "data/hats-and-cymbals.json",
+   "summary": "Hats, rides, crashes and shakers give a mix its air and its speed. Keep only the part that does this: take the low end and the piercing tones out, set them lower than you think, and let small level changes make the groove.",
+   "charts": [
+    "eq",
+    "bands",
+    "levels",
+    "chain"
+   ],
+   "terms": [
+    "hi-hat",
+    "open hat",
+    "closed hat",
+    "ride",
+    "crash",
+    "cymbals",
+    "shaker",
+    "tambourine",
+    "splash",
+    "china",
+    "sizzle",
+    "sibilant hats"
+   ]
+  },
+  {
+   "slug": "toms",
+   "title": "Toms",
+   "section": "parts",
+   "page": "parts/toms.html",
+   "data": "data/toms.json",
+   "summary": "Toms play seldom and ring always. Clean the gaps, take out the box, shorten the ring to fit the tempo, and give each its place, so that a fill is big without leaving a hum behind.",
+   "charts": [
+    "eq",
+    "time",
+    "field",
+    "chain"
+   ],
+   "terms": [
+    "floor tom",
+    "rack tom",
+    "drum fill",
+    "tom gate",
+    "909 tom",
+    "roto tom",
+    "tom ring",
+    "drum resonance"
+   ]
+  },
+  {
+   "slug": "overheads-and-rooms",
+   "title": "Overheads and rooms",
+   "section": "parts",
+   "page": "parts/overheads-and-rooms.html",
+   "data": "data/overheads-and-rooms.json",
+   "summary": "Two microphones above the kit and one or more in the room hold the drums as one instrument, with cymbals, width and air. Decide whether they are the picture of the kit or only cymbals and size, then fit the close tracks to them in polarity and time.",
+   "charts": [
+    "table",
+    "eq",
+    "field",
+    "chain"
+   ],
+   "terms": [
+    "overhead microphones",
+    "room mics",
+    "drum room",
+    "crushed room",
+    "spaced pair",
+    "drum phase",
+    "three to one rule",
+    "mono room",
+    "ambience mics"
+   ]
+  },
+  {
+   "slug": "drum-group",
+   "title": "The drum group",
+   "section": "parts",
+   "page": "parts/drum-group.html",
+   "data": "data/drum-group.json",
+   "summary": "All drums on one channel: how to balance them inside, what to put on the sum, and how to split them into two or three groups so that the main hits stay in front.",
+   "charts": [
+    "chain",
+    "eq",
+    "table",
+    "field"
+   ],
+   "terms": [
+    "drum bus",
+    "drum buss",
+    "drum glue",
+    "kit",
+    "drum stem",
+    "main and secondary percussion",
+    "drum submix"
+   ]
+  },
+  {
+   "slug": "percussion",
+   "title": "Percussion",
+   "section": "parts",
+   "page": "parts/percussion.html",
+   "data": "data/percussion.json",
+   "summary": "Shakers, tambourines, congas, djembes, claves, clicks and all the small hits around the main drums: how loud, in which range, on which side and how near, so that they move the track without covering it.",
+   "charts": [
+    "bands",
+    "eq",
+    "chain",
+    "field"
+   ],
+   "terms": [
+    "shaker",
+    "tambourine",
+    "conga",
+    "djembe",
+    "bongo",
+    "tops",
+    "ghost notes",
+    "hand drums",
+    "foley",
+    "world percussion"
+   ]
+  },
+  {
+   "slug": "loops-and-breaks",
+   "title": "Loops and drum breaks",
+   "section": "parts",
+   "page": "parts/loops-and-breaks.html",
+   "data": "data/loops-and-breaks.json",
+   "summary": "A loop is a finished small mix that you can only move as a whole. Decide what it is for, cut the rest, control its loudest hit and set its accents against your own kick and snare.",
+   "charts": [
+    "table",
+    "eq",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "breakbeat",
+    "break",
+    "sample loop",
+    "top loop",
+    "chops",
+    "slices",
+    "time-stretch",
+    "warp",
+    "drum loop"
+   ]
+  },
+  {
+   "slug": "synth-bass",
+   "title": "Synthesized bass",
+   "section": "parts",
+   "page": "parts/synth-bass.html",
+   "data": "data/synth-bass.json",
+   "summary": "A bass from an oscillator can be made the same on every note, so most of its mix is settled before the first equalizer: start phase, length, layers. The channel then needs little more than a level, a small EQ fit to the kick and a duck.",
+   "charts": [
+    "chain",
+    "bands",
+    "eq",
+    "time"
+   ],
+   "terms": [
+    "bassline",
+    "rolling bass",
+    "saw bass",
+    "Reese",
+    "mid bass",
+    "sub layer",
+    "phase reset",
+    "random phase",
+    "resampling",
+    "disperser",
+    "synth bass",
+    "wavetable bass",
+    "pluck bass",
+    "one-note bass"
+   ]
+  },
+  {
+   "slug": "electric-bass",
+   "title": "Electric bass",
+   "section": "parts",
+   "page": "parts/electric-bass.html",
+   "data": "data/electric-bass.json",
+   "summary": "A played bass guitar is uneven by nature. Steady its level, line up the pickup signal with the amplifier, decide whether bass or kick owns the lowest octave, and give the line enough middle to be followed.",
+   "charts": [
+    "chain",
+    "eq",
+    "bands",
+    "level"
+   ],
+   "terms": [
+    "bass guitar",
+    "DI",
+    "direct signal",
+    "reamp",
+    "slap bass",
+    "double bass",
+    "upright bass",
+    "bass amp",
+    "bass cabinet",
+    "five-string",
+    "fretless"
+   ]
+  },
+  {
+   "slug": "electric-guitars",
+   "title": "Electric guitars",
+   "section": "parts",
+   "page": "parts/electric-guitars.html",
+   "data": "data/electric-guitars.json",
+   "summary": "Guitars fill the same middle as voice, snare and keys, and distorted ones fill it all the time. The work is to trim both ends, give each part its own side and register, and leave the weight to the bass.",
+   "charts": [
+    "eq",
+    "bands",
+    "field",
+    "chain"
+   ],
+   "terms": [
+    "rhythm guitar",
+    "lead guitar",
+    "distorted guitar",
+    "double tracking",
+    "palm mute",
+    "fizz",
+    "DI",
+    "reamp",
+    "cabinet",
+    "amp simulation",
+    "power chords",
+    "wall of guitars"
+   ]
+  },
+  {
+   "slug": "acoustic-guitar",
+   "title": "Acoustic guitar",
+   "section": "parts",
+   "page": "parts/acoustic-guitar.html",
+   "data": "data/acoustic-guitar.json",
+   "summary": "An acoustic guitar can be the whole band under a voice, or a rhythm part that is almost only picks and strings. Decide which first: it settles low cut, compression, place and space.",
+   "charts": [
+    "eq",
+    "time",
+    "field",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "steel string",
+    "nylon string",
+    "strumming",
+    "fingerpicking",
+    "finger squeak",
+    "pick noise",
+    "boom",
+    "piezo",
+    "pickup",
+    "Nashville tuning",
+    "high-strung",
+    "ukulele",
+    "mandolin",
+    "banjo"
+   ]
+  },
+  {
+   "slug": "piano-and-keys",
+   "title": "Piano, organ and electric piano",
+   "section": "parts",
+   "page": "parts/piano-and-keys.html",
+   "data": "data/piano-and-keys.json",
+   "summary": "Keys span the whole range of a mix and can fill all of it. Thin the lows as soon as a bass plays, tame the hammer width, choose compression by tempo, and keep the chords out of the voice's way.",
+   "charts": [
+    "eq",
+    "time",
+    "field",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "grand piano",
+    "upright",
+    "electric piano",
+    "organ",
+    "keys",
+    "keyboard",
+    "tine piano",
+    "rotary speaker",
+    "hammer noise",
+    "pedal noise",
+    "house piano",
+    "sampled piano"
+   ]
+  },
+  {
+   "slug": "synth-leads",
+   "title": "Synth leads",
+   "section": "parts",
+   "page": "parts/synth-leads.html",
+   "data": "data/synth-leads.json",
+   "summary": "Making a synthesizer melody carry over kick, bass and drums: low cut, harsh zone, attack, even level while its filter moves, layers that share one place, and an echo that widens without pushing it back.",
+   "charts": [
+    "chain",
+    "eq",
+    "time",
+    "field"
+   ],
+   "terms": [
+    "lead synth",
+    "supersaw",
+    "FM lead",
+    "melody",
+    "hook",
+    "topline synth",
+    "filter lead",
+    "unison",
+    "noise layer"
+   ]
+  },
+  {
+   "slug": "acid-and-resonant-lines",
+   "title": "Acid and resonant lines",
+   "section": "parts",
+   "page": "parts/acid-and-resonant-lines.html",
+   "data": "data/acid-and-resonant-lines.json",
+   "summary": "Lines whose filter whistles while it moves: acid basslines, squelches, screaming band-pass leads. The peak travels, so level, harshness and low end change with every step and need tools that can follow.",
+   "charts": [
+    "eq",
+    "time",
+    "chain",
+    "field"
+   ],
+   "terms": [
+    "acid",
+    "303",
+    "squelch",
+    "squelchy",
+    "resonance",
+    "filter sweep",
+    "band-pass lead",
+    "self-oscillation",
+    "scream"
+   ]
+  },
+  {
+   "slug": "plucks-and-arps",
+   "title": "Plucks, stabs and arpeggios",
+   "section": "parts",
+   "page": "parts/plucks-and-arps.html",
+   "data": "data/plucks-and-arps.json",
+   "summary": "Short notes that repeat: how to keep their fronts clear beside the drums, their lows away from the bass, their level even, and their echoes between the notes instead of on top of them.",
+   "charts": [
+    "time",
+    "eq",
+    "chain",
+    "field"
+   ],
+   "terms": [
+    "arpeggio",
+    "sequence",
+    "stab",
+    "chord stab",
+    "pluck",
+    "mallet",
+    "sequencer line",
+    "ostinato",
+    "rave stab"
+   ]
+  },
+  {
+   "slug": "pads-and-atmospheres",
+   "title": "Pads and atmospheres",
+   "section": "parts",
+   "page": "parts/pads-and-atmospheres.html",
+   "data": "data/pads-and-atmospheres.json",
+   "summary": "Long sounds fill every gap of a mix. How to keep their size while kick, bass, voice and lead stay clear: low cut in middle and sides, movement with the drums, a place at the back and the edges.",
+   "charts": [
+    "eq",
+    "time",
+    "field",
+    "chain"
+   ],
+   "terms": [
+    "pad",
+    "drone",
+    "atmosphere",
+    "texture",
+    "background",
+    "soundscape",
+    "wash",
+    "string pad",
+    "shimmer"
+   ]
+  },
+  {
+   "slug": "strings-and-orchestra",
+   "title": "Strings and orchestra",
+   "section": "parts",
+   "page": "parts/strings-and-orchestra.html",
+   "data": "data/strings-and-orchestra.json",
+   "summary": "An orchestra is a finished balance made by composer, players and hall. Mix it from the distance inwards: places first, then microphones, then room, and only small EQ. In a pop song strings are one more layer and may be shaped much harder.",
+   "charts": [
+    "field",
+    "bands",
+    "eq",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "violin",
+    "viola",
+    "cello",
+    "double bass",
+    "string section",
+    "quartet",
+    "orchestra",
+    "seating",
+    "spot microphone",
+    "main array",
+    "sample library",
+    "pizzicato",
+    "legato",
+    "ensemble"
+   ]
+  },
+  {
+   "slug": "brass-and-woodwind",
+   "title": "Brass, saxophone and woodwind",
+   "section": "parts",
+   "page": "parts/brass-and-woodwind.html",
+   "data": "data/brass-and-woodwind.json",
+   "summary": "Winds change their tone with force: soft is dark, loud is bright and hard. Level them by hand first, then use bands that move with the playing, and give a section one place and one room.",
+   "charts": [
+    "bands",
+    "eq",
+    "level",
+    "chain",
+    "field"
+   ],
+   "terms": [
+    "horn section",
+    "horns",
+    "trumpet",
+    "trombone",
+    "saxophone",
+    "sax",
+    "flute",
+    "clarinet",
+    "oboe",
+    "bassoon",
+    "tuba",
+    "French horn",
+    "brass stabs",
+    "big band",
+    "synth brass",
+    "wind instruments"
+   ]
+  },
+  {
+   "slug": "risers-and-impacts",
+   "title": "Risers, impacts and other transition effects",
+   "section": "parts",
+   "page": "parts/risers-and-impacts.html",
+   "data": "data/risers-and-impacts.json",
+   "summary": "Sounds that lead into a section and mark its first beat. How loud they grow, what must be cut from them, where they have to stop, and how to keep them from weakening the hit they announce.",
+   "charts": [
+    "time",
+    "time",
+    "chain",
+    "eq",
+    "levels"
+   ],
+   "terms": [
+    "riser",
+    "uplifter",
+    "downlifter",
+    "impact",
+    "boom",
+    "sub drop",
+    "whoosh",
+    "sweep",
+    "crash",
+    "reverse",
+    "build-up",
+    "transition",
+    "splash"
+   ]
+  },
+  {
+   "slug": "vocal-chain",
+   "title": "The vocal chain, from raw take to finished lead",
+   "section": "voice",
+   "page": "voice/vocal-chain.html",
+   "data": "data/vocal-chain.json",
+   "summary": "Which tools a lead voice passes, in which order, how much each may do, and why the order matters. Each stage does a little, and each makes the work of the next one easier.",
+   "charts": [
+    "chain",
+    "levels",
+    "eq",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "vocal processing",
+    "signal chain",
+    "plug-in order",
+    "lead vocal chain",
+    "vocal bus",
+    "vocal preset",
+    "autotune",
+    "pitch correction",
+    "retune speed",
+    "ad-lib",
+    "order of effects"
+   ]
+  },
+  {
+   "slug": "vocal-clean-up",
+   "title": "Cleaning up a voice",
+   "section": "voice",
+   "page": "voice/vocal-clean-up.html",
+   "data": "data/vocal-clean-up.json",
+   "summary": "Choosing takes, joining them unheard, and removing noise, pops, clicks and loud breaths before any EQ or compression. What stays in comes up later by as much as the voice is compressed.",
+   "charts": [
+    "time",
+    "eq",
+    "level",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "comping",
+    "plosive",
+    "pop",
+    "popping p",
+    "breath",
+    "mouth noise",
+    "lip smack",
+    "denoise",
+    "de-click",
+    "de-reverb",
+    "spill",
+    "bleed",
+    "strip silence",
+    "vocal editing",
+    "crossfade"
+   ]
+  },
+  {
+   "slug": "vocal-level",
+   "title": "How loud the voice should be",
+   "section": "voice",
+   "page": "voice/vocal-level.html",
+   "data": "data/vocal-level.json",
+   "summary": "Finding the level of a lead voice against everything else, keeping it there word by word, and shifting it a little between sections. The most noticed fader in any song.",
+   "charts": [
+    "levels",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "vocal balance",
+    "vocal up",
+    "vocal down",
+    "vocal ride",
+    "voice too loud",
+    "voice too quiet",
+    "karaoke effect",
+    "lead vocal level",
+    "LU against the mix"
+   ]
+  },
+  {
+   "slug": "vocal-eq",
+   "title": "EQ on a voice",
+   "section": "voice",
+   "page": "voice/vocal-eq.html",
+   "data": "data/vocal-eq.json",
+   "summary": "Cutting rumble, box and ringing notes from a voice, giving it presence and air, and letting the harsh range move only when the singer gets loud.",
+   "charts": [
+    "eq",
+    "bands",
+    "eq",
+    "table"
+   ],
+   "terms": [
+    "vocal EQ",
+    "presence",
+    "air",
+    "boxy voice",
+    "nasal voice",
+    "muddy vocal",
+    "harsh vocal",
+    "formant",
+    "proximity effect",
+    "telephone sound"
+   ]
+  },
+  {
+   "slug": "vocal-compression",
+   "title": "Compression of a voice",
+   "section": "voice",
+   "page": "voice/vocal-compression.html",
+   "data": "data/vocal-compression.json",
+   "summary": "Holding a sung, spoken or rapped voice at one distance from the listener: how much gain reduction, how fast, in how many stages, and how to set it by ear.",
+   "charts": [
+    "level",
+    "time",
+    "chain",
+    "table"
+   ],
+   "terms": [
+    "vocal compressor",
+    "levelling",
+    "leveling amplifier",
+    "two-stage compression",
+    "optical compressor",
+    "FET compressor",
+    "squashed vocal",
+    "breaths too loud",
+    "make-up gain"
+   ]
+  },
+  {
+   "slug": "vocal-space",
+   "title": "Reverb and delay on a voice",
+   "section": "voice",
+   "page": "voice/vocal-space.html",
+   "data": "data/vocal-space.json",
+   "summary": "Giving a voice a room without sending it to the back: short ambience, slap, echo in time and plate, each with its times, tone and level, and how to keep words clear of them.",
+   "charts": [
+    "levels",
+    "time",
+    "eq",
+    "table"
+   ],
+   "terms": [
+    "vocal reverb",
+    "vocal delay",
+    "slapback",
+    "slap",
+    "plate on vocals",
+    "pre-delay",
+    "ducked delay",
+    "wet vocal",
+    "dry vocal",
+    "vocal ambience"
+   ]
+  },
+  {
+   "slug": "backing-vocals",
+   "title": "Backing voices",
+   "section": "voice",
+   "page": "voice/backing-vocals.html",
+   "data": "data/backing-vocals.json",
+   "summary": "Harmonies, stacks, answers and choirs around a lead: how many takes, how clean, how thin, how wide and how far under the lead, so that they carry it and never compete.",
+   "charts": [
+    "field",
+    "eq",
+    "levels",
+    "table"
+   ],
+   "terms": [
+    "harmonies",
+    "harmony vocals",
+    "BVs",
+    "background vocals",
+    "vocal stack",
+    "choir",
+    "gang vocals",
+    "oohs and aahs",
+    "call and response"
+   ]
+  },
+  {
+   "slug": "vocal-doubles",
+   "title": "Doubling a voice",
+   "section": "voice",
+   "page": "voice/vocal-doubles.html",
+   "data": "data/vocal-doubles.json",
+   "summary": "A second performance, or an artificial copy, of the same line under the lead: for thickness in the middle or width at the sides, and what each kind costs in mono.",
+   "charts": [
+    "time",
+    "field",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "double tracking",
+    "ADT",
+    "artificial double tracking",
+    "vocal doubler",
+    "detune",
+    "micro pitch",
+    "widened vocal",
+    "stacked lead",
+    "whisper track"
+   ]
+  },
+  {
+   "slug": "rap-vocals",
+   "title": "Rap vocals",
+   "section": "voice",
+   "page": "voice/rap-vocals.html",
+   "data": "data/rap-vocals.json",
+   "summary": "A rapped voice in front of a heavy beat: close, dry, even and sharp in its rhythm, with doubles on the key words and ad-libs beside it.",
+   "charts": [
+    "chain",
+    "eq",
+    "field",
+    "table"
+   ],
+   "terms": [
+    "rap mixing",
+    "MC",
+    "ad-libs",
+    "adlibs",
+    "punch-ins",
+    "808 and vocal",
+    "trap vocals",
+    "drill vocals",
+    "hook",
+    "telephone effect"
+   ]
+  },
+  {
+   "slug": "voice-over-a-finished-beat",
+   "title": "A voice over a finished stereo beat",
+   "section": "voice",
+   "page": "voice/voice-over-a-finished-beat.html",
+   "data": "data/voice-over-a-finished-beat.json",
+   "summary": "Fitting a voice into an instrumental that exists only as one stereo file: turning it down, opening a place for the voice where and when it sings, and tying the two together.",
+   "charts": [
+    "eq",
+    "chain",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "two track beat",
+    "2-track",
+    "type beat",
+    "karaoke track",
+    "instrumental mix",
+    "beat lease",
+    "vocal over instrumental",
+    "MP3 beat",
+    "stem separation"
+   ]
+  },
+  {
+   "slug": "spoken-word",
+   "title": "Speech: podcasts, films, audiobooks and samples",
+   "section": "voice",
+   "page": "voice/spoken-word.html",
+   "data": "data/spoken-word.json",
+   "summary": "Making speech clear, even and pleasant to hear for a long time, setting music and noise under it, and delivering it at the loudness each place asks for. Also spoken samples inside music.",
+   "charts": [
+    "table",
+    "time",
+    "chain",
+    "bands"
+   ],
+   "terms": [
+    "podcast",
+    "voice-over",
+    "narration",
+    "dialogue",
+    "audiobook",
+    "commentary",
+    "music bed",
+    "background music",
+    "speech sample",
+    "LUFS podcast",
+    "ACX",
+    "dialog",
+    "film sample"
+   ]
+  },
+  {
+   "slug": "mix-bus-chain",
+   "title": "The mix bus chain",
+   "section": "bus",
+   "page": "bus/mix-bus-chain.html",
+   "data": "data/mix-bus-chain.json",
+   "summary": "What may stand on the stereo output while you mix: usually nothing or very little, one light compressor, one wide EQ, a trace of colour. What each can do, how much, in which order, and what has to be mended in the channels instead.",
+   "charts": [
+    "chain",
+    "level",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "master bus",
+    "2-bus",
+    "stereo output",
+    "glue",
+    "bus compressor",
+    "mix buss",
+    "master chain",
+    "output processing",
+    "sidechain high-pass"
+   ]
+  },
+  {
+   "slug": "mixing-into-a-chain",
+   "title": "Mixing into a chain",
+   "section": "bus",
+   "page": "bus/mixing-into-a-chain.html",
+   "data": "data/mixing-into-a-chain.json",
+   "summary": "Compressor, EQ or limiter are on the output from early on, and every fader move is made through them. What that changes, how to set it up so that it helps, and how to leave it again without the balance falling over.",
+   "charts": [
+    "table",
+    "table",
+    "time",
+    "chain"
+   ],
+   "terms": [
+    "top-down mixing",
+    "mixing into a compressor",
+    "mixing into a limiter",
+    "master chain while mixing",
+    "bus compression",
+    "two-bus",
+    "rough master",
+    "listening copy"
+   ]
+  },
+  {
+   "slug": "stem-mixing",
+   "title": "Mixing from stems",
+   "section": "bus",
+   "page": "bus/stem-mixing.html",
+   "data": "data/stem-mixing.json",
+   "summary": "A stem is one audio file that holds a whole group of the mix, for instance all percussion. Print the project to seven or eight of them, open an empty session, and finish the mix there with few faders.",
+   "charts": [
+    "table",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "stems",
+    "submix",
+    "group files",
+    "print",
+    "bounce groups",
+    "null test",
+    "stem mixdown",
+    "remix pack",
+    "multitrack export"
+   ]
+  },
+  {
+   "slug": "final-checks",
+   "title": "Final checks",
+   "section": "bus",
+   "page": "bus/final-checks.html",
+   "data": "data/final-checks.json",
+   "summary": "The last pass over a mix that is nearly done: hear it like a stranger, write down what is wrong, test it with a few hard tricks, work off the list, and stop.",
+   "charts": [
+    "table",
+    "time",
+    "eq"
+   ],
+   "terms": [
+    "checklist",
+    "last pass",
+    "quality control",
+    "mix list",
+    "crush test",
+    "car test",
+    "is my mix finished",
+    "mix check",
+    "sign off"
+   ]
+  },
+  {
+   "slug": "revisions-and-recall",
+   "title": "Revisions and recall",
+   "section": "bus",
+   "page": "bus/revisions-and-recall.html",
+   "data": "data/revisions-and-recall.json",
+   "summary": "How to change a mix after it was called done, for yourself or a client, without losing what was good: versions, one clear list, small changes proved against the old file, and a project that still opens in two years.",
+   "charts": [
+    "table",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "mix revisions",
+    "recall",
+    "versions",
+    "client feedback",
+    "mix notes",
+    "archive",
+    "snapshot",
+    "A/B",
+    "undo",
+    "backup"
+   ]
+  },
+  {
+   "slug": "what-mastering-can-fix",
+   "title": "What mastering can fix",
+   "section": "handover",
+   "page": "handover/what-mastering-can-fix.html",
+   "data": "data/what-mastering-can-fix.json",
+   "summary": "Where the line runs between the mix and the master. Mastering works on all sounds at once: it can tilt, tighten and raise the whole. It can't move one part without the others.",
+   "charts": [
+    "table",
+    "eq"
+   ],
+   "terms": [
+    "fix it in the master",
+    "mastering or mixing",
+    "mix problems",
+    "glue",
+    "polish",
+    "automatic mastering",
+    "back to the mix"
+   ]
+  },
+  {
+   "slug": "preparing-for-mastering",
+   "title": "Preparing the mix for mastering",
+   "section": "handover",
+   "page": "handover/preparing-for-mastering.html",
+   "data": "data/preparing-for-mastering.json",
+   "summary": "What the file for the mastering engineer looks like: 24-bit or 32-bit float at the rate of the project, no loudness limiter on it, nothing cut off at the ends, and a short note that says what is meant.",
+   "charts": [
+    "chain",
+    "level",
+    "table"
+   ],
+   "terms": [
+    "premaster",
+    "pre-master",
+    "headroom",
+    "mix down for mastering",
+    "-6 dB",
+    "hand over",
+    "delivery",
+    "mastering notes",
+    "limiter off"
+   ]
+  },
+  {
+   "slug": "loudness-while-mixing",
+   "title": "Loudness while mixing",
+   "section": "handover",
+   "page": "handover/loudness-while-mixing.html",
+   "data": "data/loudness-while-mixing.json",
+   "summary": "How loud a mix should read while you work, what the numbers mean, how to check early whether it can become loud, and why the published targets of services are no aim for a mix.",
+   "charts": [
+    "levels",
+    "time",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "LUFS",
+    "loudness target",
+    "-14 LUFS",
+    "loudness war",
+    "PLR",
+    "peak to loudness ratio",
+    "normalisation",
+    "listening copy",
+    "how loud should my mix be",
+    "LKFS",
+    "RMS"
+   ]
+  },
+  {
+   "slug": "exporting-the-mix",
+   "title": "Exporting the mix",
+   "section": "handover",
+   "page": "handover/exporting-the-mix.html",
+   "data": "data/exporting-the-mix.json",
+   "summary": "Turning the project into a file without changing it: range, format, sample rate, what must be off, which extra files to make, and how to check the result.",
+   "charts": [
+    "table",
+    "chain",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "bounce",
+    "render",
+    "print",
+    "mixdown",
+    "WAV",
+    "AIFF",
+    "32-bit float",
+    "dither",
+    "MP3",
+    "stems export",
+    "freeze",
+    "offline export"
+   ]
+  },
+  {
+   "slug": "mixes-for-club-and-stream",
+   "title": "Mixes for club and stream",
+   "section": "handover",
+   "page": "handover/mixes-for-club-and-stream.html",
+   "data": "data/mixes-for-club-and-stream.json",
+   "summary": "One mix has to work on a wall of subwoofers in mono and on a phone at whisper level. What each place does to your sound, what to check for it, and where two versions are worth the trouble.",
+   "charts": [
+    "bands",
+    "eq",
+    "table",
+    "table"
+   ],
+   "terms": [
+    "club mix",
+    "festival system",
+    "phone speaker",
+    "streaming",
+    "extended mix",
+    "DJ friendly",
+    "PA",
+    "mono club",
+    "big system",
+    "normalisation"
+   ]
+  },
+  {
+   "slug": "full-on-psytrance",
+   "title": "Full-on psytrance",
+   "section": "styles",
+   "page": "styles/full-on-psytrance.html",
+   "data": "data/full-on-psytrance.json",
+   "summary": "A complete mix plan at 145 beats a minute: a tight kick and a rolling bass that take strict turns form the front, everything else is thin, short and sorted around them.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "psytrance",
+    "psy trance",
+    "full on",
+    "rolling bass",
+    "KBBB",
+    "145 BPM",
+    "morning full-on",
+    "psychedelic trance mix",
+    "triplet bass"
+   ]
+  },
+  {
+   "slug": "progressive-psytrance",
+   "title": "Progressive psytrance",
+   "section": "styles",
+   "page": "styles/progressive-psytrance.html",
+   "data": "data/progressive-psytrance.json",
+   "summary": "A mix plan at 138 beats a minute with a long kick, one long bass note between the beats, few parts and much air. Depth and slow movement do what density does in faster styles.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "progressive psy",
+    "prog psy",
+    "off-beat bass",
+    "138 BPM",
+    "morning psytrance",
+    "psyprog",
+    "long bass note",
+    "deep psytrance",
+    "minimal psytrance"
+   ]
+  },
+  {
+   "slug": "forest-and-dark-psytrance",
+   "title": "Forest and dark psytrance",
+   "section": "styles",
+   "page": "styles/forest-and-dark-psytrance.html",
+   "data": "data/forest-and-dark-psytrance.json",
+   "summary": "A mix plan at 150 beats a minute for music made of moving texture: a short punchy kick and a plain bass hold the floor, and a crowd of strange sounds is kept apart by turns, distance and firm low cuts.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "eq",
+    "bands"
+   ],
+   "terms": [
+    "forest psytrance",
+    "dark psy",
+    "darkpsy",
+    "night psytrance",
+    "night full-on",
+    "hi-tech psytrance",
+    "twilight psytrance",
+    "150 BPM",
+    "texture",
+    "squelch",
+    "croak"
+   ]
+  },
+  {
+   "slug": "goa-trance",
+   "title": "Goa trance",
+   "section": "styles",
+   "page": "styles/goa-trance.html",
+   "data": "data/goa-trance.json",
+   "summary": "A mix plan at 142 beats a minute in the manner of the 1990s: melodies in front, a boomy kick and a droning bass further back than today's habit, few voices and loud, short echoes.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "goa",
+    "goa trance",
+    "old school psytrance",
+    "1990s trance",
+    "droning bass",
+    "melodic psytrance",
+    "acid line",
+    "142 BPM",
+    "neo goa"
+   ]
+  },
+  {
+   "slug": "uplifting-trance",
+   "title": "Uplifting trance",
+   "section": "styles",
+   "page": "styles/uplifting-trance.html",
+   "data": "data/uplifting-trance.json",
+   "summary": "A mix plan at 138 beats a minute for chords, a great break and an anthem: a sub that moves with the harmony, several bass layers with their own ducks, and a wide saw lead that must stay clear.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "trance",
+    "uplifting",
+    "anthem",
+    "supersaw",
+    "breakdown",
+    "trance gate",
+    "138 BPM",
+    "epic trance",
+    "vocal trance",
+    "chord bass"
+   ]
+  },
+  {
+   "slug": "techno",
+   "title": "Techno",
+   "section": "styles",
+   "page": "styles/techno.html",
+   "data": "data/techno.json",
+   "summary": "A complete mix plan at 135 beats a minute: one dark, heavy kick, one thing that fills the gap behind it, and a few parts that change tone slowly. Few sounds, each large, placed in one room.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "techno",
+    "rumble kick",
+    "kick rumble",
+    "warehouse",
+    "minimal techno",
+    "dark techno",
+    "hard techno",
+    "dub techno",
+    "hypnotic techno",
+    "melodic techno",
+    "kickback",
+    "135 BPM"
+   ]
+  },
+  {
+   "slug": "house-and-garage",
+   "title": "House and garage",
+   "section": "styles",
+   "page": "styles/house-and-garage.html",
+   "data": "data/house-and-garage.json",
+   "summary": "A complete mix plan at 124 beats a minute, with the values for garage at 130: kick and bass share the groove, warm chords breathe with the kick, a voice or a stab gives the tune, and the drums stay dry enough to swing.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "house",
+    "deep house",
+    "tech house",
+    "UK garage",
+    "2-step",
+    "speed garage",
+    "disco house",
+    "piano house",
+    "afro house",
+    "microhouse",
+    "pumping",
+    "sidechain",
+    "swing",
+    "124 BPM"
+   ]
+  },
+  {
+   "slug": "drum-and-bass",
+   "title": "Drum and bass",
+   "section": "styles",
+   "page": "styles/drum-and-bass.html",
+   "data": "data/drum-and-bass.json",
+   "summary": "A complete mix plan at 174 beats a minute: the sub owns the bottom, a short kick and a large snare stand above it, a break or fast top runs between, and a moving middle bass takes the place of a lead.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "drum and bass",
+    "dnb",
+    "drum'n'bass",
+    "jungle",
+    "liquid",
+    "neurofunk",
+    "jump-up",
+    "reese",
+    "breakbeat",
+    "174 BPM",
+    "rollers"
+   ]
+  },
+  {
+   "slug": "dubstep-and-bass-music",
+   "title": "Dubstep and bass music",
+   "section": "styles",
+   "page": "styles/dubstep-and-bass-music.html",
+   "data": "data/dubstep-and-bass-music.json",
+   "summary": "A complete mix plan at 140 beats a minute with the snare on 3: a sine sub owns the bottom, one huge snare marks the bar, and one bass voice at a time speaks in the middle.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "dubstep",
+    "bass music",
+    "riddim",
+    "brostep",
+    "future bass",
+    "half-time",
+    "glitch hop",
+    "growl",
+    "wobble bass",
+    "reese",
+    "midtempo",
+    "140 BPM"
+   ]
+  },
+  {
+   "slug": "psydub-and-dub",
+   "title": "Psydub and dub",
+   "section": "styles",
+   "page": "styles/psydub-and-dub.html",
+   "data": "data/psydub-and-dub.json",
+   "summary": "A complete mix plan at 90 beats a minute: a round bass leads, drums are dry and few, and the echo is an instrument that you play with sends, filters and mutes.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "dub",
+    "psydub",
+    "psybient",
+    "dub reggae",
+    "reggae",
+    "downtempo",
+    "tape echo",
+    "spring reverb",
+    "skank",
+    "dub siren",
+    "dub delay",
+    "send into itself",
+    "90 BPM"
+   ]
+  },
+  {
+   "slug": "ambient",
+   "title": "Ambient",
+   "section": "styles",
+   "page": "styles/ambient.html",
+   "data": "data/ambient.json",
+   "summary": "A complete mix plan for music without a beat: one wide pad as the anchor, one voice at a time in front of it, long tails kept clean below, and changes so slow that they are noticed only afterwards.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "ambient",
+    "drone",
+    "beatless",
+    "dark ambient",
+    "space music",
+    "soundscape",
+    "new age",
+    "generative music",
+    "sleep music",
+    "ambient mix"
+   ]
+  },
+  {
+   "slug": "synthwave",
+   "title": "Synthwave",
+   "section": "styles",
+   "page": "styles/synthwave.html",
+   "data": "data/synthwave.json",
+   "summary": "A complete mix plan at 100 beats a minute: steady dry kick, a snare with a huge short room, a pulsing bass that carries the drive, wide chords at the sides and a singing lead in the middle.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "time",
+    "bands"
+   ],
+   "terms": [
+    "synthwave",
+    "retrowave",
+    "outrun",
+    "80s",
+    "eighties",
+    "darksynth",
+    "dreamwave",
+    "gated snare",
+    "analog synth mix",
+    "chillwave"
+   ]
+  },
+  {
+   "slug": "lo-fi",
+   "title": "Lo-fi",
+   "section": "styles",
+   "page": "styles/lo-fi.html",
+   "data": "data/lo-fi.json",
+   "summary": "A complete mix plan at 80 beats a minute for soft, worn beats: chords or a sample in front, dull drums that lean on them, a round bass, a narrow top, and dirt that is placed part by part.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "eq",
+    "bands"
+   ],
+   "terms": [
+    "lofi",
+    "lo fi",
+    "chillhop",
+    "study beats",
+    "low fidelity",
+    "vinyl crackle",
+    "jazzhop",
+    "bedroom pop",
+    "dusty drums"
+   ]
+  },
+  {
+   "slug": "hip-hop-and-trap",
+   "title": "Hip-hop and trap",
+   "section": "styles",
+   "page": "styles/hip-hop-and-trap.html",
+   "data": "data/hip-hop-and-trap.json",
+   "summary": "A complete mix plan for rapped music: one owner for the lowest octave, a dry voice in front of everything, hard short drums, and a narrow picture. With the differences between trap, drill, older sample-based beats and slow R&B.",
+   "charts": [
+    "levels",
+    "table",
+    "field",
+    "chain",
+    "bands"
+   ],
+   "terms": [
+    "hip hop",
+    "trap",
+    "808",
+    "drill",
+    "boom bap",
+    "rap beat",
+    "R&B",
+    "RnB",
+    "grime",
+    "half-time",
+    "phonk"
+   ]
+  },
+  {
+   "slug": "pop",
+   "title": "Pop",
+   "section": "styles",
+   "page": "styles/pop.html",
+   "data": "data/pop.json",
+   "summary": "A complete mix plan for a sung song with modern drums: the voice first and loudest, a kick and bass that move, wide support that dips under the words, and a chorus that opens.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "pop music",
+    "pop vocal",
+    "chart pop",
+    "dance pop",
+    "singer-songwriter pop",
+    "electropop",
+    "top 40",
+    "radio mix",
+    "indie pop"
+   ]
+  },
+  {
+   "slug": "rock",
+   "title": "Rock",
+   "section": "styles",
+   "page": "styles/rock.html",
+   "data": "data/rock.json",
+   "summary": "A complete mix plan for a band with drums, bass, guitars and a singer: kit, bass and voice hold the middle, guitars hold the sides, and the chorus grows by rides of rooms and guitars.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "rock mix",
+    "indie",
+    "alternative",
+    "punk",
+    "hard rock",
+    "guitar band",
+    "band mix",
+    "classic rock",
+    "shoegaze"
+   ]
+  },
+  {
+   "slug": "metal",
+   "title": "Metal",
+   "section": "styles",
+   "page": "styles/metal.html",
+   "data": "data/metal.json",
+   "summary": "A complete mix plan for heavy, fast bands: a wall of two to four distorted guitars, a kick that owns the lowest octave, a bass that starts above it, and a voice that stands inside the wall.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "table"
+   ],
+   "terms": [
+    "metal mix",
+    "death metal",
+    "thrash",
+    "metalcore",
+    "djent",
+    "black metal",
+    "doom",
+    "double kick",
+    "blast beat",
+    "heavy metal"
+   ]
+  },
+  {
+   "slug": "acoustic-and-folk",
+   "title": "Acoustic and folk",
+   "section": "styles",
+   "page": "styles/acoustic-and-folk.html",
+   "data": "data/acoustic-and-folk.json",
+   "summary": "A complete mix plan for a singer with a guitar and for small acoustic groups: one voice in front, a few instruments close around it in one believable room, and as little processing as the recording allows.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "folk mix",
+    "singer-songwriter",
+    "acoustic mix",
+    "unplugged",
+    "bluegrass",
+    "Celtic",
+    "voice and guitar",
+    "country",
+    "Americana"
+   ]
+  },
+  {
+   "slug": "jazz",
+   "title": "Jazz",
+   "section": "styles",
+   "page": "styles/jazz.html",
+   "data": "data/jazz.json",
+   "summary": "A complete mix plan for small jazz groups and singers with a trio: the drum overheads or a main pair set the picture, everybody stands on one small stage in one room, and solos come forward by the fader.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "level",
+    "bands"
+   ],
+   "terms": [
+    "jazz mix",
+    "jazz trio",
+    "swing",
+    "bebop",
+    "big band",
+    "jazz vocal",
+    "walking bass",
+    "brushes",
+    "fusion",
+    "Latin jazz"
+   ]
+  },
+  {
+   "slug": "orchestral-and-score",
+   "title": "Orchestral music and score",
+   "section": "styles",
+   "page": "styles/orchestral-and-score.html",
+   "data": "data/orchestral-and-score.json",
+   "summary": "A complete mix plan for orchestral pieces and for film, television and game score, played or built from samples: distance first, one hall, full dynamics, and a version that leaves room for speech.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "bands",
+    "time"
+   ],
+   "terms": [
+    "film score",
+    "soundtrack",
+    "orchestral mix",
+    "classical",
+    "hybrid score",
+    "trailer music",
+    "sample library orchestra",
+    "cinematic",
+    "dialogue and music",
+    "scoring stage"
+   ]
+  },
+  {
+   "slug": "game-audio",
+   "title": "Game audio",
+   "section": "styles",
+   "page": "styles/game-audio.html",
+   "data": "data/game-audio.json",
+   "summary": "A mix that makes itself while somebody plays: fixed loudness for speech, effects, music and ambience, a list of who wins, rules that turn the others down in time, and one loudness figure for the whole.",
+   "charts": [
+    "levels",
+    "field",
+    "chain",
+    "time",
+    "table"
+   ],
+   "terms": [
+    "game sound",
+    "video game mix",
+    "interactive audio",
+    "adaptive music",
+    "HDR audio",
+    "dynamic mixing",
+    "audio middleware",
+    "game engine",
+    "esports",
+    "sound effects"
+   ]
+  },
+  {
+   "slug": "muddy-mix",
+   "title": "Muddy mix",
+   "section": "faults",
+   "page": "faults/muddy-mix.html",
+   "data": "data/muddy-mix.json",
+   "summary": "A grey veil lies over everything, voices and bass lines have no edges, and more treble does not help. Too much sounds at once between about 150 and 500 Hz, mostly from several good parts that all have their warmth there.",
+   "charts": [
+    "table",
+    "eq",
+    "eq"
+   ],
+   "terms": [
+    "mud",
+    "muddy",
+    "woolly",
+    "unclear",
+    "low mids",
+    "veiled",
+    "thick",
+    "boxy mix",
+    "cloudy"
+   ]
+  },
+  {
+   "slug": "boomy-mix",
+   "title": "Boomy mix",
+   "section": "faults",
+   "page": "faults/boomy-mix.html",
+   "data": "data/boomy-mix.json",
+   "summary": "The low end hums, swells or hangs on after the hit. There are three different faults behind one word: too long, too loud, or one single note that rings. Find out which before you touch an equalizer.",
+   "charts": [
+    "table",
+    "time",
+    "eq"
+   ],
+   "terms": [
+    "boom",
+    "boomy",
+    "too much bass",
+    "rumble",
+    "hum in the lows",
+    "one note bass",
+    "woofy",
+    "tubby",
+    "long kick"
+   ]
+  },
+  {
+   "slug": "thin-mix",
+   "title": "Thin mix",
+   "section": "faults",
+   "page": "faults/thin-mix.html",
+   "data": "data/thin-mix.json",
+   "summary": "The mix is clear but small and cold, with no body behind the edges. Either the range from about 100 to 400 Hz was cut away, or it cancels itself, or nothing in the music plays there.",
+   "charts": [
+    "table",
+    "table",
+    "eq"
+   ],
+   "terms": [
+    "thin",
+    "cold",
+    "no body",
+    "no warmth",
+    "hollow",
+    "weak",
+    "lean",
+    "tinny",
+    "small sounding"
+   ]
+  },
+  {
+   "slug": "harsh-mix",
+   "title": "Harsh mix",
+   "section": "faults",
+   "page": "faults/harsh-mix.html",
+   "data": "data/harsh-mix.json",
+   "summary": "The mix bites, tires and makes you turn down. Mostly too much between 2 and 5 kHz at certain moments, sometimes grit from clipping, and quite often only tired ears.",
+   "charts": [
+    "table",
+    "eq",
+    "bands"
+   ],
+   "terms": [
+    "harsh",
+    "shrill",
+    "piercing",
+    "tiring",
+    "ear fatigue",
+    "too bright",
+    "strident",
+    "aggressive",
+    "sharp"
+   ]
+  },
+  {
+   "slug": "dull-mix",
+   "title": "Dull mix",
+   "section": "faults",
+   "page": "faults/dull-mix.html",
+   "data": "data/dull-mix.json",
+   "summary": "The mix sounds as if behind a curtain. Either nothing plays in the top, or something in the low middle or a loud bright moment makes it seem dark, or it was taken away by low-passes and drive.",
+   "charts": [
+    "table",
+    "eq",
+    "levels"
+   ],
+   "terms": [
+    "dull",
+    "dark",
+    "no air",
+    "closed",
+    "muffled",
+    "lifeless top",
+    "blanket",
+    "no sparkle"
+   ]
+  },
+  {
+   "slug": "flat-mix",
+   "title": "Flat mix",
+   "section": "faults",
+   "page": "faults/flat-mix.html",
+   "data": "data/flat-mix.json",
+   "summary": "Everything is audible and nothing happens. A flat mix lacks one or more of four things: hits that move, distance from front to back, change over time, or space between the sides.",
+   "charts": [
+    "table",
+    "time",
+    "field"
+   ],
+   "terms": [
+    "flat",
+    "lifeless",
+    "no punch",
+    "no depth",
+    "two-dimensional",
+    "boring mix",
+    "squashed",
+    "static",
+    "over-compressed"
+   ]
+  },
+  {
+   "slug": "crowded-mix",
+   "title": "Crowded mix",
+   "section": "faults",
+   "page": "faults/crowded-mix.html",
+   "data": "data/crowded-mix.json",
+   "summary": "Too much happens at once. Each part is good, but none can shine, and every fader you raise hides another part. The cure is mostly fewer parts, other octaves and shorter notes, and only then an equalizer.",
+   "charts": [
+    "table",
+    "bands",
+    "field"
+   ],
+   "terms": [
+    "crowded",
+    "cluttered",
+    "busy mix",
+    "too many layers",
+    "everything fights",
+    "dense arrangement",
+    "overloaded mix",
+    "no separation"
+   ]
+  },
+  {
+   "slug": "narrow-mix",
+   "title": "Narrow mix",
+   "section": "faults",
+   "page": "faults/narrow-mix.html",
+   "data": "data/narrow-mix.json",
+   "summary": "The mix sits in a small spot between the speakers. Too many parts are panned to the middle, wide sounds are only two equal copies, or everything is a little wide so that nothing is.",
+   "charts": [
+    "table",
+    "field",
+    "field"
+   ],
+   "terms": [
+    "narrow",
+    "mono sounding",
+    "no width",
+    "small stereo image",
+    "LCR",
+    "everything in the middle",
+    "not wide enough"
+   ]
+  },
+  {
+   "slug": "quiet-mix",
+   "title": "Quiet mix",
+   "section": "faults",
+   "page": "faults/quiet-mix.html",
+   "data": "data/quiet-mix.json",
+   "summary": "Your mix is quieter than other tracks although the peak meter is full. A mix without a limiter is supposed to be 6 to 12 dB quieter than a finished record. The rest comes from single high tips, too much sub, overlaps and empty regions.",
+   "charts": [
+    "table",
+    "levels",
+    "table"
+   ],
+   "terms": [
+    "quiet",
+    "not loud enough",
+    "low volume",
+    "headroom",
+    "weak",
+    "quieter than other tracks",
+    "loudness",
+    "LUFS"
+   ]
+  },
+  {
+   "slug": "washed-out-mix",
+   "title": "Washed-out mix",
+   "section": "faults",
+   "page": "faults/washed-out-mix.html",
+   "data": "data/washed-out-mix.json",
+   "summary": "Everything swims. Attacks are soft, words run into each other and the front of the mix has moved back. Too much reverb or echo, too long, in the wrong range, or on the wrong parts.",
+   "charts": [
+    "table",
+    "time",
+    "levels"
+   ],
+   "terms": [
+    "washed out",
+    "too much reverb",
+    "too wet",
+    "blurry",
+    "drowned",
+    "distant",
+    "swimming",
+    "no attack",
+    "smeared"
+   ]
+  },
+  {
+   "slug": "buried-vocal",
+   "title": "Buried vocal or lead",
+   "section": "faults",
+   "page": "faults/buried-vocal.html",
+   "data": "data/buried-vocal.json",
+   "summary": "You have to strain for the words, or the melody sinks when the band comes in. Too low is only one of six causes, and turning up is the right cure for only that one.",
+   "charts": [
+    "table",
+    "levels",
+    "eq"
+   ],
+   "terms": [
+    "buried vocal",
+    "vocal too quiet",
+    "lost lead",
+    "vocals do not cut through",
+    "voice behind the music",
+    "unclear words",
+    "lead disappears"
+   ]
+  },
+  {
+   "slug": "lost-kick",
+   "title": "Lost kick",
+   "section": "faults",
+   "page": "faults/lost-kick.html",
+   "data": "data/lost-kick.json",
+   "summary": "The kick meters loud and is not felt, or it disappears when bass, snare or limiter join. Find out who takes it: its own shape, the bass, something on the same beat, or the limiter.",
+   "charts": [
+    "table",
+    "time",
+    "time"
+   ],
+   "terms": [
+    "weak kick",
+    "kick disappears",
+    "no punch",
+    "kick gets lost",
+    "kick does not cut through",
+    "thin kick",
+    "kick and snare together"
+   ]
+  },
+  {
+   "slug": "clicks-and-distortion",
+   "title": "Clicks and distortion",
+   "section": "faults",
+   "page": "faults/clicks-and-distortion.html",
+   "data": "data/clicks-and-distortion.json",
+   "summary": "Ticks, crackle, buzz, sand or a rough edge that nobody wanted. Each kind has its own cause: a cut in the wave, an overload, gain that moves too fast, false tones, or a computer that cannot keep up. When it comes tells you which.",
+   "charts": [
+    "table",
+    "time",
+    "time"
+   ],
+   "terms": [
+    "click",
+    "pop",
+    "crackle",
+    "clipping",
+    "distorted",
+    "buzz",
+    "glitch noise",
+    "tick",
+    "dropouts",
+    "overload",
+    "digital noise"
+   ]
+  },
+  {
+   "slug": "pumping-and-breathing",
+   "title": "Pumping and breathing",
+   "section": "faults",
+   "page": "faults/pumping-and-breathing.html",
+   "data": "data/pumping-and-breathing.json",
+   "summary": "The level of the whole mix, or of the noise behind a voice, moves with something that should not move it. Find the compressor that does it, what drives it, and whether the fault is its amount, its release or its trigger.",
+   "charts": [
+    "table",
+    "time",
+    "levels"
+   ],
+   "terms": [
+    "pumping",
+    "breathing",
+    "sucking",
+    "level swings",
+    "mix ducks with the kick",
+    "swelling noise",
+    "unstable level",
+    "compression artefacts"
+   ]
+  },
+  {
+   "slug": "live-sound-basics",
+   "title": "Live sound basics",
+   "section": "stage",
+   "page": "stage/live-sound-basics.html",
+   "data": "data/live-sound-basics.json",
+   "summary": "Mixing a band or speaker through a PA (the loudspeaker system for the audience): place first, gain second, voice third, then everything the room does not already give you. With starting levels, low cuts, delay times and safe loudness.",
+   "charts": [
+    "levels",
+    "table",
+    "time",
+    "eq"
+   ],
+   "terms": [
+    "PA",
+    "front of house",
+    "FOH",
+    "soundcheck",
+    "line check",
+    "subwoofer",
+    "delay tower",
+    "dBA",
+    "LAeq",
+    "sound limit",
+    "concert",
+    "gig",
+    "mixing desk",
+    "public address",
+    "band mix"
+   ]
+  },
+  {
+   "slug": "feedback-and-monitors",
+   "title": "Feedback and monitors",
+   "section": "stage",
+   "page": "stage/feedback-and-monitors.html",
+   "data": "data/feedback-and-monitors.json",
+   "summary": "Feedback is a microphone hearing its own loudspeaker. How to get enough level before it rings, how to find and cut the ringing tones, and how to give players a monitor mix (what they hear on stage) they can work with.",
+   "charts": [
+    "time",
+    "table",
+    "eq",
+    "levels"
+   ],
+   "terms": [
+    "howling",
+    "ringing",
+    "ring out",
+    "wedge",
+    "stage monitor",
+    "in-ear monitor",
+    "IEM",
+    "gain before feedback",
+    "graphic EQ",
+    "notch filter",
+    "foldback",
+    "side fill",
+    "cardioid",
+    "microphone technique",
+    "squeal"
+   ]
+  },
+  {
+   "slug": "live-electronic-set",
+   "title": "Live electronic set",
+   "section": "stage",
+   "page": "stage/live-electronic-set.html",
+   "data": "data/live-electronic-set.json",
+   "summary": "Levels, parts and controls for a set played with a computer, machines or both: few well-prepared parts, headroom for the hardware, knobs that cannot get too loud, and a limiter that only catches accidents.",
+   "charts": [
+    "chain",
+    "levels",
+    "eq",
+    "table"
+   ],
+   "terms": [
+    "live set",
+    "live act",
+    "live PA",
+    "stems on stage",
+    "hardware set",
+    "modular live",
+    "controller mapping",
+    "macro knob",
+    "safety limiter",
+    "backing track",
+    "clip launching",
+    "jam",
+    "headroom live"
+   ]
+  },
+  {
+   "slug": "dj-levels",
+   "title": "DJ levels",
+   "section": "stage",
+   "page": "stage/dj-levels.html",
+   "data": "data/dj-levels.json",
+   "summary": "How to set gain, blend two finished tracks and leave the output clean on a club mixer or in software: meter marks, the order of a blend, what the EQ knobs really take away, headroom for several decks, files that play everywhere.",
+   "charts": [
+    "time",
+    "eq",
+    "table",
+    "chain"
+   ],
+   "terms": [
+    "DJ mixer",
+    "trim",
+    "gain",
+    "transition",
+    "beatmatching",
+    "bass swap",
+    "EQ kill",
+    "isolator",
+    "cue",
+    "booth monitor",
+    "crossfader",
+    "headroom DJ",
+    "club mixer",
+    "DJ set recording",
+    "autogain",
+    "key lock"
+   ]
+  }
+ ]
+}

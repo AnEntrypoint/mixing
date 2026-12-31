@@ -1,0 +1,442 @@
+{
+ "slug": "vocal-eq",
+ "title": "EQ on a voice",
+ "section": "voice",
+ "summary": "Cutting rumble, box and ringing notes from a voice, giving it presence and air, and letting the harsh range move only when the singer gets loud.",
+ "choose": "On nearly every sung, rapped or spoken lead, first small cuts, later small lifts. If only the esses hurt, use a de-esser (de-essing). If the voice is hidden behind guitars or synths, cut those first (making-room-with-eq). If it is dull because the singer stood to one side or the room is boomy, EQ helps by half: a new take is better. If a voice sounds right in the mix, leave the EQ off.",
+ "why": "A voice is a tone rich in overtones, shaped by the mouth. The mouth makes peaks that move with each vowel (formants), so a fixed cut changes some vowels more than others. The microphone adds its own part: close to it the lows swell (proximity effect), off its axis the highs fade. That is why wide, small moves sound natural, and why narrow or deep cuts should act only on the notes that need them.",
+ "steps": [
+  "Loop a passage with loud and soft words and the band running. Match the output of the EQ to its input, so that you never judge by loudness.",
+  "Low cut: 12 or 18 dB an octave. Start at 80 Hz for a deep voice, 100 Hz for others, and raise it slowly until the voice gets thinner. Go back by a tenth to a fifth. Listen for the chest of the voice, not for the rumble: that you find out by eye on the meter of the compressor, which should no longer jump at a p or b.",
+  "Search the box. A bell with +6 dB, Q 2 (Q is the narrowness, 2 is about two thirds of an octave), swept from 150 to 600 Hz at low volume. Where the voice sounds as if from a carton, turn it to -2 to -4 dB and widen it to Q 1 to 1.4. Do the same for a nasal tone between 800 Hz and 1.5 kHz, with -1 to -3 dB.",
+  "Put your compressor behind these cuts. Then go on with the lifts behind the compressor, or it would fight them (eq-before-or-after).",
+  "Presence: a wide bell, Q 0.7 to 1, +1 to +3 dB at 3 to 5 kHz. Turn it up until the words step out of the band, then back by 1 dB. If it gets hard first, take the same range down in guitars and synths by 2 dB instead.",
+  "Air: a shelf from 10 to 12 kHz, +1 to +3 dB. Listen for breath and closeness. If the esses jump, begin the shelf higher or de-ess behind it.",
+  "Harsh only when loud? Then no fixed cut. One moving band at 2 to 5 kHz: 4:1, attack 10 to 20 ms, release 50 to 100 ms, 4 to 6 dB on the shouted words and nothing on the soft ones.",
+  "Ringing notes: find the note that jumps out, mostly between 3 and 8 kHz, sweep with a narrow bell until it screams, and cut it by 3 to 6 dB with Q 6 to 10, only while that note sounds (dynamic-eq). More than three such cuts mean another problem.",
+  "Compare with bypass at equal loudness in the full mix, not alone. Then take every move back by a quarter and compare again. Often that is better."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Two starting curves for a sung lead",
+   "basis": "estimate",
+   "text": "Not presets: shapes to begin with. The regions are taught, the amounts are ours. The cut left of 500 Hz clears, the wide lift around 4 kHz brings words, the shelf brings breath.",
+   "curves": [
+    {
+     "name": "Deep or close voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 80,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 250,
+       "db": -3,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": 2,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 11000,
+       "db": 2
+      }
+     ]
+    },
+    {
+     "name": "High or thin voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 110,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 450,
+       "db": -1.5,
+       "q": 1.2
+      },
+      {
+       "shape": "low-shelf",
+       "hz": 220,
+       "db": 1.5
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -1.5,
+       "q": 1.4
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 12000,
+       "db": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Where things lie in a sung voice",
+   "basis": "several",
+   "text": "Places to look, not settings. They move with the singer and with the note. Opinions differ on the nasal tone: 800 Hz to 1.5 kHz, or 1 to 3 kHz.",
+   "rows": [
+    {
+     "name": "Rumble, stand knocks, pops",
+     "from": 20,
+     "to": 100,
+     "note": "low cut"
+    },
+    {
+     "name": "Chest",
+     "from": 100,
+     "to": 300,
+     "core": [
+      120,
+      250
+     ],
+     "note": "body of a lead in a quiet verse"
+    },
+    {
+     "name": "Box",
+     "from": 180,
+     "to": 600,
+     "core": [
+      200,
+      400
+     ],
+     "note": "cut 2 to 4 dB"
+    },
+    {
+     "name": "Nose",
+     "from": 800,
+     "to": 3000,
+     "core": [
+      800,
+      1500
+     ],
+     "note": "cut 1 to 3 dB"
+    },
+    {
+     "name": "Words, bite",
+     "from": 2000,
+     "to": 5000,
+     "core": [
+      2500,
+      4500
+     ],
+     "note": "lift or moving cut"
+    },
+    {
+     "name": "Esses, breath",
+     "from": 4000,
+     "to": 12000,
+     "core": [
+      5000,
+      10000
+     ],
+     "note": "de-esser, no fixed cut"
+    },
+    {
+     "name": "Crisp detail, air",
+     "from": 10000,
+     "to": 18000,
+     "core": [
+      11000,
+      16000
+     ],
+     "note": "shelf, 1 to 3 dB"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "One moving band for loud words",
+   "basis": "once",
+   "text": "The band rests at 0 dB on soft words and dips on shouted ones. Centre region, ratio and times are taught. A fixed cut as deep would make the soft words dull.",
+   "curves": [
+    {
+     "name": "Loud word",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3200,
+       "db": -5,
+       "q": 1.1
+      }
+     ]
+    },
+    {
+     "name": "Middling word",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3200,
+       "db": -2,
+       "q": 1.1
+      }
+     ]
+    },
+    {
+     "name": "Soft word",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3200,
+       "db": 0,
+       "q": 1.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What the mouth does: peaks of four vowels",
+   "basis": "published",
+   "text": "First and second formant of adult men. A cut at 300 Hz hits beet and boot, one at 700 Hz hits bat and father. Women and children lie higher. The third peak is near 2.2 to 3 kHz.",
+   "head": [
+    "Vowel as in",
+    "First peak",
+    "Second peak"
+   ],
+   "rows": [
+    [
+     "beet",
+     "270 Hz",
+     "2290 Hz"
+    ],
+    [
+     "bat",
+     "660 Hz",
+     "1720 Hz"
+    ],
+    [
+     "father",
+     "730 Hz",
+     "1090 Hz"
+    ],
+    [
+     "boot",
+     "300 Hz",
+     "870 Hz"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut",
+   "sweet": "80 to 110 Hz, 12 to 18 dB an octave",
+   "range": "50 to 180 Hz",
+   "below": "pops and knocks push the compressor",
+   "above": "a low voice loses its chest, the voice floats",
+   "moves": "under the lowest sung note; dense metal about 160 Hz, rap 130 Hz and more",
+   "basis": "several"
+  },
+  {
+   "name": "Cut of box",
+   "sweet": "-2 to -4 dB at 200 to 500 Hz, Q 1 to 1.4",
+   "range": "0 to -8 dB, 180 to 600 Hz",
+   "below": "cloudy, as if from another room",
+   "above": "hollow and cold",
+   "moves": "deeper on close microphones and in small rooms",
+   "basis": "several"
+  },
+  {
+   "name": "Cut of nasal tone",
+   "sweet": "-1 to -3 dB at 800 Hz to 1.5 kHz, Q 1.5 to 2",
+   "range": "0 to -5 dB, up to 3 kHz",
+   "below": "sounds as with a cold",
+   "above": "the voice loses its middle on small speakers",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Presence lift",
+   "sweet": "+1 to +3 dB at 3 to 5 kHz, Q 0.7 to 1",
+   "range": "0 to +5 dB, 2 to 6 kHz",
+   "below": "the words stay behind the band",
+   "above": "hard, tiring, esses rise",
+   "moves": "less when guitars and snare are bright there",
+   "basis": "estimate"
+  },
+  {
+   "name": "Air shelf",
+   "sweet": "+1 to +3 dB from 10 to 12 kHz",
+   "range": "0 to +8 dB, 8 to 16 kHz",
+   "below": "covered",
+   "above": "hiss, headphone spill, sharp esses",
+   "moves": "high values only on dark microphones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Moving band on harsh words",
+   "sweet": "4:1, 10 to 20 ms, 50 to 100 ms, 4 to 6 dB at 2 to 5 kHz",
+   "range": "1 to 8 dB",
+   "below": "words still hurt",
+   "above": "loud words get dull and small",
+   "moves": "if it works all the time the threshold is too low",
+   "basis": "once"
+  },
+  {
+   "name": "Cut of a ringing note",
+   "sweet": "-3 to -6 dB, Q 6 to 10, only while it sounds",
+   "range": "-1 to -12 dB, Q 4 to 20",
+   "below": "the note pierces",
+   "above": "phasey, lisping",
+   "moves": "3 to 8 kHz mostly, lower with trained classical singers",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift for breathy phrases, by automation",
+   "sweet": "+2 dB near 1 kHz",
+   "range": "+1 to +4 dB",
+   "below": "the phrase falls back",
+   "above": "the tone jumps between lines",
+   "moves": "only those phrases",
+   "basis": "once"
+  },
+  {
+   "name": "Matching move, voice up and band down at one place",
+   "sweet": "2 to 3 dB each at 3 to 4 kHz",
+   "range": "1 to 5 dB each",
+   "below": "no clearance",
+   "above": "the guitars sound hollow in the gaps",
+   "moves": "dense rock and metal",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "In the mix, with the EQ switched off at matched loudness, words get harder to follow. If nothing changes, leave it off.",
+  "Soft and loud words have the same tone colour. The loud ones do not turn hard.",
+  "The voice still sounds like the same person as on the raw track.",
+  "On a small speaker each word is there, on large ones the voice does not boom at low notes.",
+  "An analyser shows nothing of weight below the low cut and no single narrow peak that stands more than about 6 dB over its neighbours in the 3 to 8 kHz range on many notes."
+ ],
+ "faults": [
+  {
+   "hear": "thin, as on a telephone",
+   "cause": "low cut too high or box cut too deep",
+   "fix": "low cut back to 80 to 100 Hz, half of the cut at 300 Hz"
+  },
+  {
+   "hear": "hard and tiring in the chorus",
+   "cause": "fixed lift at 3 kHz meets loud singing",
+   "fix": "take the lift out, use the moving band, lower guitars at 3 to 6 kHz"
+  },
+  {
+   "hear": "the voice booms on some words only",
+   "cause": "the singer came close, lows below 300 Hz swell",
+   "fix": "a moving band on the lows, 10 ms and 40 ms (vocal-compression), no fixed cut"
+  },
+  {
+   "hear": "clear alone, lost in the song",
+   "cause": "competing parts in the same range",
+   "fix": "cut 2 to 3 dB at 2 to 5 kHz in chords and guitars, not another lift"
+  },
+  {
+   "hear": "esses spit after the air shelf",
+   "cause": "the shelf starts in the ess range",
+   "fix": "start at 12 kHz or higher, de-esser behind the shelf"
+  },
+  {
+   "hear": "one vowel sounds hollow, the rest is fine",
+   "cause": "a fixed cut sits on the first formant of that vowel",
+   "fix": "wider and shallower, or move it by a third"
+  },
+  {
+   "hear": "lisping and dull after a resonance tool",
+   "cause": "too many narrow cuts at once",
+   "fix": "halve its depth, limit it to 2 to 8 kHz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Cuts only",
+   "change": "Three cuts and no lift, then raise the fader. The voice keeps its nature. Wins in folk, jazz and classical recordings."
+  },
+  {
+   "name": "Two stages",
+   "change": "Corrective cuts before the compressor, colour behind it. The normal way."
+  },
+  {
+   "name": "Mirror with the guitars",
+   "change": "Choose one place, for instance near 3.8 kHz, lift the voice there and lower the guitar group at the same place. Two moderate moves clear as much as one large one. Wins in dense music."
+  },
+  {
+   "name": "Dip in the band instead of a lift",
+   "change": "Take 2 to 3 kHz down in the accompaniment. Trained opera voices carry over an orchestra because they have a peak of their own there where the orchestra is weak. A pop voice gets the same gap from a dip in the band, with less hardness."
+  },
+  {
+   "name": "Air on the lead, less on the others",
+   "change": "Lift the lead above 10 kHz and cut backing voices there. The lead comes nearer without any fader (lead-and-backing)."
+  },
+  {
+   "name": "Bright transformer or tube colour",
+   "change": "Light saturation, 0.5 to 2 dB, in place of the presence lift. Adds overtones where there were none. Wins on dull recordings (saturation)."
+  },
+  {
+   "name": "Tone tool with many bands",
+   "change": "A spectral tool that follows a target. For voices a high resolution usually works better, for lows a coarse one. Limit it to 20 to 40 % (matching-and-automatic-eq)."
+  }
+ ],
+ "notes": [
+  "High notes of women, from about A4 (440 Hz), carry nearly all their energy in one overtone, since singers tune the mouth to the note. They jump out and vowels sound alike. A fixed notch misses the next note: ride the level or use a cut that follows the pitch.",
+  "The first formant lies between about 300 and 1000 Hz, so there is no \"bad\" number in the low mids that holds for a whole song.",
+  "Many home mixes have too much from 3 to 6 kHz. The cause is usually ten parts that were each made clear alone.",
+  "EQ in the section, not the song: a verse with voice and one guitar can keep 3 dB more at 150 to 250 Hz than the chorus. Automate the low shelf.",
+  "Set the low cut to the lowest note the singer reaches: E2 is 82 Hz, A2 110 Hz, E3 165 Hz, A3 220 Hz. A corner at two thirds of it takes only about 1 dB from that note.",
+  "Myth: always cut everything under 200 Hz. That removes the fundamental of most men and many women, and the voice turns small.",
+  "Myth: cutting is clean and lifting is not. A wide lift and a wide cut of the same size are equally clean. Lifts are only easier to overdo, because they are louder.",
+  "Doubles and backing voices get other curves: thinner below and duller above, see backing-vocals."
+ ],
+ "refs": [
+  {
+   "name": "Vowel formant table after Peterson and Barney (JASA, 1952), Princeton University",
+   "url": "https://www.cs.princeton.edu/courses/archive/spr99/cs325/formants.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The singing formant, HyperPhysics, Georgia State University",
+   "url": "https://hyperphysics.gsu.edu/hbase/Music/singfor.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Vocal resonance tuning and vowel changes, University of New South Wales",
+   "url": "https://www.phys.unsw.edu.au/jw/soprane.html",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "vocal-chain",
+  "de-essing",
+  "harshness",
+  "dynamic-eq",
+  "making-room-with-eq",
+  "high-pass-filters",
+  "air-and-brightness",
+  "eq-before-or-after"
+ ],
+ "terms": [
+  "vocal EQ",
+  "presence",
+  "air",
+  "boxy voice",
+  "nasal voice",
+  "muddy vocal",
+  "harsh vocal",
+  "formant",
+  "proximity effect",
+  "telephone sound"
+ ]
+}

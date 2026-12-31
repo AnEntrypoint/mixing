@@ -1,0 +1,382 @@
+{
+ "slug": "monitoring-level",
+ "title": "Monitoring level",
+ "section": "listening",
+ "summary": "How loud you listen decides how much bass, treble and compression you put in. Fix one moderate level, mark it on the knob, and leave it for short looks at quiet and loud only.",
+ "choose": "Do this before any other listening decision, on speakers and on headphones, for every kind of music. A calibrated level with noise and a meter is worth ten minutes once per room. Without a meter, a marked knob position that lets you talk over the music in a slightly raised voice does most of the job. It doesn't cure a bad room (room-modes) and doesn't replace a reference (reference-tracks).",
+ "why": "The ear is not flat, and its curve changes with level. Turned down by 20 dB, the lows lose more loudness than the middle: 50 Hz would need about 8 dB of boost to keep its place, 100 Hz about 6. So a mix balanced loud turns thin when played quietly, and one balanced very quietly gets too much bass. Loud also sounds better than quiet, whatever you did, so a moving knob makes each comparison worthless. With the knob fixed, the ear itself becomes the level meter.",
+ "steps": [
+  "Bring the kick and the bass to the same meter level in every project before you touch the monitor knob, for example kick peaks at -10 dBFS on the mix bus. Then the knob means the same thing in each song, and later parts don't creep upwards (gain-staging).",
+  "Load pink noise (noise with equal energy in each octave) limited to 500 Hz to 2 kHz, at -20 dBFS RMS (average level). Send it to the left speaker alone.",
+  "Hold a sound level meter where your head goes, at ear height, arm stretched, body out of the way. Set it to C-weighting and slow. A phone with a measuring app will do, but may be 3 to 5 dB off.",
+  "Turn the monitor knob until it reads 76 dB in a room under 42 cubic metres (a normal bedroom), 78 dB up to 140. If that feels loud, take 74. Do the same for the right speaker with its own trim, not with the main knob: the two must agree within 0.5 dB.",
+  "Mark this knob position with tape or note the number. It is your reference. Turn any already loud finished track down in its channel, not with the knob, by 8 to 15 dB until it sits as loud as your mix.",
+  "Work at the mark or up to 6 dB under it. You should be able to talk to someone beside you without shouting. Decide low end, voice level and compression only here.",
+  "Go down about 20 dB every half hour for a minute. Voice, snare and melody must still be followed, the bass line still guessed. What vanishes is too low, what sticks out is too loud.",
+  "Go up to about 85 dB for one or two minutes at the end of a stage. Listen for harsh highs at 2 to 5 kHz and for a low end that swells. Change nothing up there except what hurts. Go back to the mark.",
+  "Set the headphones by ear to the same loudness as the speakers at the mark, voice against voice, and mark that too (headphone-mixing)."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "What the lows lose when you turn down by 20 dB",
+   "basis": "worked",
+   "text": "Boost each frequency would need to keep its place against 1 kHz when the level goes from 80 to 60 phon (loudness of a 1 kHz tone of 80 and 60 dB). Calculated from the equal-loudness standard. From 1 to 6 kHz the balance moves by less than 1 dB.",
+   "unit": "dB of boost needed",
+   "rows": [
+    {
+     "name": "20 Hz",
+     "db": 10.5,
+     "note": "sub rumble is gone first"
+    },
+    {
+     "name": "40 Hz",
+     "db": 8.8,
+     "note": "sub bass"
+    },
+    {
+     "name": "50 Hz",
+     "db": 8.2,
+     "note": "kick in electronic music"
+    },
+    {
+     "name": "63 Hz",
+     "db": 7.6,
+     "note": ""
+    },
+    {
+     "name": "100 Hz",
+     "db": 6.2,
+     "note": "body of bass and kick"
+    },
+    {
+     "name": "250 Hz",
+     "db": 3.2,
+     "note": "warmth"
+    },
+    {
+     "name": "500 Hz",
+     "db": 1.2,
+     "note": ""
+    },
+    {
+     "name": "1 kHz",
+     "db": 0,
+     "note": "the yardstick"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Reference level by room size",
+   "basis": "published",
+   "text": "One speaker at a time, pink noise from 500 Hz to 2 kHz at -20 dBFS RMS, C-weighted, slow. The first column of figures is a broadcast standard, the second a table for project studios, 2 dB lower in each row.",
+   "head": [
+    "Room",
+    "Standard",
+    "Project studio",
+    "Example"
+   ],
+   "rows": [
+    [
+     "under 42 m3",
+     "76 dB",
+     "74 dB",
+     "bedroom, small studio"
+    ],
+    [
+     "42 to 142 m3",
+     "78 dB",
+     "76 dB",
+     "large living room, control room"
+    ],
+    [
+     "142 to 283 m3",
+     "80 dB",
+     "78 dB",
+     "big control room"
+    ],
+    [
+     "283 to 566 m3",
+     "82 dB",
+     "80 dB",
+     "small cinema"
+    ],
+    [
+     "over 566 m3",
+     "85 dB",
+     "83 dB",
+     "cinema"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Which level for which question",
+   "basis": "estimate",
+   "text": "Levels at the seat with both speakers and the mix playing, on a C-weighted slow meter. Times are per hour of work.",
+   "head": [
+    "Level",
+    "How long",
+    "Judge here",
+    "Don't judge here"
+   ],
+   "rows": [
+    [
+     "50 to 60 dB",
+     "2 to 5 minutes",
+     "voice level, snare and lead against the rest, what carries the song",
+     "bass amount, reverb tails"
+    ],
+    [
+     "70 to 76 dB",
+     "most of the time",
+     "everything: balance, low end, equalizing, compression",
+     "whether it is exciting in a club"
+    ],
+    [
+     "82 to 85 dB",
+     "1 to 2 minutes",
+     "harshness, sub swells, how kick and bass push",
+     "balance, brightness, fine detail"
+    ],
+    [
+     "over 90 dB",
+     "not at all",
+     "nothing",
+     "all of it: the ear compresses and tires"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Noise level per speaker, room under 42 m3",
+   "sweet": "74 to 76 dBC",
+   "range": "70 to 80 dBC",
+   "below": "bass gets mixed too heavy, noise of the room covers detail",
+   "above": "ears tire, mixes come out thin and flat",
+   "moves": "quieter when neighbours or a bare room demand it",
+   "basis": "published"
+  },
+  {
+   "name": "Noise level per speaker, 42 to 142 m3",
+   "sweet": "76 to 78 dBC",
+   "range": "73 to 82 dBC",
+   "below": "as above",
+   "above": "as above",
+   "moves": "speakers farther away, softer surfaces",
+   "basis": "published"
+  },
+  {
+   "name": "Mix at the seat, everyday work",
+   "sweet": "70 to 76 dBC",
+   "range": "62 to 80 dBC",
+   "below": "too much bass and treble get added",
+   "above": "too little bass, dull highs, and compression seems to do nothing",
+   "moves": "a noisy room needs the upper half",
+   "basis": "estimate"
+  },
+  {
+   "name": "Quiet check",
+   "sweet": "50 to 60 dBC, about 20 dB down",
+   "range": "40 to 65 dBC",
+   "below": "only the room's noise is left",
+   "above": "no news against the work level",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loud check",
+   "sweet": "82 to 85 dBC, 1 to 2 minutes",
+   "range": "80 to 90 dBC",
+   "below": "sub and harshness hide",
+   "above": "hearing dulls for the next hour",
+   "moves": "club music needs it more than folk",
+   "basis": "estimate"
+  },
+  {
+   "name": "Left against right",
+   "sweet": "within 0.5 dB",
+   "range": "up to 1 dB",
+   "below": "cannot be too equal",
+   "above": "middle leans to one side and pans get set wrong",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Test noise",
+   "sweet": "500 Hz to 2 kHz, -20 dBFS RMS",
+   "range": "400 Hz to 4 kHz",
+   "below": "standing waves decide the reading",
+   "above": "highs beam, the meter's aim decides",
+   "moves": "full-range noise only in a treated room",
+   "basis": "published"
+  },
+  {
+   "name": "Finished loud track against your mix",
+   "sweet": "8 to 15 dB down in its channel",
+   "range": "5 to 16 dB down",
+   "below": "it wins by loudness alone",
+   "above": "it seems weak and you stop trusting it",
+   "moves": "the louder its master the more, see level-matched-comparison",
+   "basis": "estimate"
+  },
+  {
+   "name": "Noise of the room",
+   "sweet": "NR 10, about 20 dBA",
+   "range": "up to NR 15, at home up to 30 dBA",
+   "below": "no fault",
+   "above": "hiss, tails and fades are misjudged",
+   "moves": "check those on closed headphones",
+   "basis": "published"
+  },
+  {
+   "name": "Average over a working day",
+   "sweet": "under 80 dBA",
+   "range": "up to 85 dBA over 8 hours, the workplace limit",
+   "below": "no fault",
+   "above": "lasting damage, sooner by half for each 3 dB more",
+   "moves": "88 dBA 4 h, 94 dBA 1 h, 100 dBA 15 min",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You start in the morning at the mark, without touching the knob, and yesterday's mix sounds neither loud nor soft.",
+  "A reference, turned down in its channel, has as much bass as your mix at the mark and at the quiet level alike.",
+  "After two hours your ears don't ring and the highs don't seem duller than at the start.",
+  "A mono voice in both speakers stands exactly in the middle. Swap left and right: it stays there.",
+  "The meters land where they always land. With a fixed knob your mixes come out within 2 to 3 dB of each other without looking."
+ ],
+ "faults": [
+  {
+   "hear": "mixes are thin on other systems",
+   "cause": "you worked too loud, so the lows seemed strong",
+   "fix": "lower the mark by 6 dB, check the bass against a reference"
+  },
+  {
+   "hear": "mixes are boomy elsewhere",
+   "cause": "you worked very quietly, or you sit in a bass hole",
+   "fix": "work at 70 to 76 dB; if it stays, look at room-modes"
+  },
+  {
+   "hear": "the level creeps up over the day",
+   "cause": "tired ears, or each new part put in louder than the last",
+   "fix": "fix kick and bass on the meter first, take a break, go back to the mark"
+  },
+  {
+   "hear": "no compression ever seems enough",
+   "cause": "too loud: the ear itself compresses above 85 dB",
+   "fix": "judge compression at the work level or below (hearing-compression)"
+  },
+  {
+   "hear": "the reading jumps when you move the meter a hand's width",
+   "cause": "full-range noise in an untreated room",
+   "fix": "noise limited to 500 Hz to 2 kHz"
+  },
+  {
+   "hear": "the calibrated level is painfully loud with finished music",
+   "cause": "modern masters are 12 to 15 dB hotter than the test noise assumes",
+   "fix": "normal. Turn the track down, keep the mark"
+  },
+  {
+   "hear": "hiss in the finished file that you never noticed",
+   "cause": "room noise covered it",
+   "fix": "fades and tails on closed headphones (noise-and-hum)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "No meter at all",
+   "change": "Play speech you know at the loudness of a person talking one metre away. That is about 60 to 65 dB. Mark the knob, then make a second mark one step of 10 dB higher for work."
+  },
+  {
+   "name": "Three marks",
+   "change": "Quiet, work and loud on one knob, or a monitor controller with a dim button set to 20 dB. Fast, and the same each time."
+  },
+  {
+   "name": "Meter tied to the knob",
+   "change": "Zero on an average meter stands for 83 dBC per speaker, at 20, 14 or 12 dB under full scale. The first for wide-range music, the second for most pop and rock with the knob 6 to 8 dB lower, the third for broadcast. Headroom then follows from mixing by ear. In a small room take 7 to 9 dB off the 83."
+  },
+  {
+   "name": "Film, games, immersive",
+   "change": "Cinema 85 dB, games and home entertainment 79 in large rooms and 76 in small ones, immersive about 77 per speaker in small rooms and 85 in large. A game mixed at cinema level ends with speech too quiet on a television (game-audio)."
+  },
+  {
+   "name": "European broadcast",
+   "change": "73 dBC per speaker with the same noise at -23 LUFS, for rooms of 125 to 250 m3."
+  }
+ ],
+ "notes": [
+  "A figure in dB says nothing without the noise level, the weighting and \"per speaker\". 83 dB with noise at -20 and 85 dB with noise at -18 are the same knob position.",
+  "Two speakers with different noise give 3 dB more than one, with the same noise up to 6 dB, in practice 4 to 6.",
+  "78 dBA per speaker with noise 18 dB under full scale is a setting for formal listening tests, made to find small faults. It is no level to work at all day.",
+  "A subwoofer that only extends stereo speakers must be as loud as they are in its range. The 10 dB of extra level that people quote belong to the separate effects channel of surround systems (sub-level).",
+  "Myth: 85 dB is the right level for mixing because the ear is flattest there. The figure comes from cinemas of more than 500 cubic metres. In a bedroom it is felt as far louder, because the speakers are near and the reflections come at once.",
+  "Very detailed speakers show every fault but tire you in two hours. Softer sounding ones let you work longer and hide more. For daily work take the middle and check on the other kind.",
+  "If you must work quietly at night, do edits, timing and routing then. Leave the bass level for the day, or compare it with a reference at the same low level: both lose the same amount.",
+  "Raising your voice to be heard at arm's length means it is probably over 85 dBA. The daily limits are made for workplaces. Treat them as a ceiling, not as a goal (breaks-and-ear-health)."
+ ],
+ "refs": [
+  {
+   "name": "ATSC A/85, July 2026, table 10.2",
+   "url": "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Establishing project studio reference monitoring levels",
+   "url": "https://www.soundonsound.com/techniques/establishing-project-studio-reference-monitoring-levels?page=3",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU Tech 3343 v4, November 2023",
+   "url": "https://tech.ebu.ch/docs/tech/tech3343.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Rec. ITU-R BS.1116-3, February 2015",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "ISO 226:2003, preview",
+   "url": "https://cdn.standards.iteh.ai/samples/34222/d93363dbdafa470aab734f04d091065b/ISO-226-2003.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Understand noise exposure, NIOSH",
+   "url": "https://www.cdc.gov/niosh/noise/prevent/understand.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Mix reference levels for games v03.02, 2015",
+   "url": "https://www.audiogang.org/wp-content/uploads/2015/04/IESD-Mix-Ref-Levels-v03.02.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "hearing-and-loudness",
+  "level-matched-comparison",
+  "breaks-and-ear-health",
+  "reference-tracks",
+  "headphone-mixing",
+  "gain-staging",
+  "translation",
+  "room-modes"
+ ],
+ "terms": [
+  "monitor calibration",
+  "SPL",
+  "dBC",
+  "dBA",
+  "pink noise",
+  "K-System",
+  "equal loudness",
+  "Fletcher Munson",
+  "phon",
+  "listening level",
+  "reference level",
+  "dim",
+  "volume knob"
+ ]
+}

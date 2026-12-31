@@ -1,0 +1,359 @@
+{
+ "slug": "matching-and-automatic-eq",
+ "title": "Matching and automatic EQ",
+ "section": "eq",
+ "summary": "Tools that compare your sound with a target curve and offer, or carry out, an equalizer setting. They are good at pointing to a place and bad at deciding. Read them, repair in the parts, switch them off.",
+ "choose": "When your room or your experience does not let you trust your ears yet, when a mix has lost its measure after long work, for a series of recordings that should sound alike (podcast episodes, takes from different days), and as a last look before mastering. Not to turn a weak mix into another record: the difference lies in notes, sounds and levels, not in a curve. Not on kick and bass. If you can hear what is wrong, use a plain equalizer (eq-by-ear).",
+ "why": "A matching equalizer takes the average spectrum of two sounds and draws their difference as a filter. That is right only if both have the same parts in the same places. They never have, so the raw curve is full of teeth and far too strong: a missing hat becomes +10 dB at 9 kHz, another key becomes a dent in the bass. Automatic ones pull towards a stored average of many tracks. They know nothing of intent, so they fill an intro that should be thin and give lows to a percussion group that has none on purpose.",
+ "steps": [
+  "Get the levels right first and finish the obvious work. Such a tool is for the last third of the way.",
+  "Choose the target. Best is the average of three finished tracks of the same style and density. Take kick and bass parts for one curve and full parts for another. Second best is a built-in style curve, third the general one.",
+  "Put the tool last on the mix bus. Play the fullest section for 10 to 30 seconds and let it learn. Compare full part with full part, never an intro with a drop.",
+  "Smooth the curve to about a third of an octave, or turn the detail down, and read it. Note the two or three widest wishes, for example \"less at 300 to 800 Hz, more above 8 kHz\". Ignore narrow teeth.",
+  "Switch the tool off. Find the channels that cause each wish and repair them there: fader first, then a wide EQ of 1 to 3 dB. A bright vocal effect at 1.5 to 2 kHz, for example, is one channel, not a fault of the mix.",
+  "Do the same with groups. Set the low and the high limit of the tool to the range in which the group lives, such as 250 Hz to 16 kHz for percussion. Otherwise it asks for lows that belong to kick and bass.",
+  "Let it learn again. If the repairs were right, it now wants much less. That smaller wish is the measure of success.",
+  "If you do want to leave it on: 20 to 40 % strength, nothing below 100 Hz, little above 6 to 8 kHz, no band over 2 dB.",
+  "Bypass it at equal loudness. Most of these tools make things louder and win for that reason only."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "What a match asks for, and what you may take",
+   "basis": "estimate",
+   "text": "The raw curve bends the mix by up to 6 dB, in the lows too. The usable one has a third of the strength and leaves the lows alone. That the middle is the useful field and the lows below 100 Hz are off limits is taught, the figures are ours.",
+   "curves": [
+    {
+     "name": "Raw match",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 140,
+       "db": 5,
+       "q": 0.9
+      },
+      {
+       "shape": "bell",
+       "hz": 420,
+       "db": -6,
+       "q": 0.8
+      },
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": 3,
+       "q": 2.5
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": -6,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "A third, middle only",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 420,
+       "db": -2,
+       "q": 0.8
+      },
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": 1,
+       "q": 2.5
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": -2,
+       "q": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The tool as an adviser",
+   "basis": "estimate",
+   "text": "The round itself is taught, times and values are ours. It takes about ten minutes. At the end the tool is off.",
+   "blocks": [
+    {
+     "name": "Listen",
+     "set": "full section, finished track at equal loudness",
+     "why": "your own word for the fault comes first"
+    },
+    {
+     "name": "Learn",
+     "set": "10 to 30 s on the mix bus",
+     "why": "average of a full part"
+    },
+    {
+     "name": "Read",
+     "set": "two or three widest wishes",
+     "why": "the rest is chance"
+    },
+    {
+     "name": "Repair",
+     "set": "in the channels: fader, then wide EQ of 1 to 3 dB",
+     "why": "only what needs it moves"
+    },
+    {
+     "name": "Learn again",
+     "set": "same section",
+     "why": "little left to do means it worked"
+    },
+    {
+     "name": "Off",
+     "set": "bypass or remove",
+     "why": "nothing breathes, nothing copies"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "When its advice is wrong",
+   "basis": "estimate",
+   "text": "The cases are taught except for the last two rows, the answers are partly ours.",
+   "head": [
+    "It says",
+    "What is going on",
+    "You do"
+   ],
+   "rows": [
+    [
+     "More lows on the percussion",
+     "they were cut on purpose",
+     "limit its range to the group"
+    ],
+    [
+     "More top in the intro",
+     "the arrangement is thin there",
+     "ignore, read it in the full part"
+    ],
+    [
+     "Nothing about the weak sub",
+     "its curve comes from music with less sub",
+     "compare with a club track of the same style"
+    ],
+    [
+     "More mids in an instrumental track",
+     "its curve comes from songs with a voice",
+     "make your own target"
+    ],
+    [
+     "Much less bass",
+     "the style is heavy by choice",
+     "refuse most of it"
+    ],
+    [
+     "Large dent at 180 Hz",
+     "the other track is in another key",
+     "ignore narrow wishes"
+    ],
+    [
+     "A lift where only noise is",
+     "the part has nothing up there",
+     "make overtones or leave it, see air-and-brightness"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "State at the end",
+   "sweet": "off",
+   "range": "off to 40 % strength",
+   "below": "cannot be lower",
+   "above": "copied, lifeless, breathing",
+   "moves": "leave it on only for series of recordings that must match",
+   "basis": "several"
+  },
+  {
+   "name": "Strength, if it stays on",
+   "sweet": "20 to 40 %",
+   "range": "10 to 60 %",
+   "below": "no help",
+   "above": "exaggerated, thin or boomy",
+   "moves": "lower on the mix bus than on one voice",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lowest frequency it may touch",
+   "sweet": "100 Hz",
+   "range": "60 to 250 Hz",
+   "below": "the weight of the track changes",
+   "above": "box stays",
+   "moves": "on groups: where the group begins",
+   "basis": "once"
+  },
+  {
+   "name": "Highest frequency it may touch",
+   "sweet": "6 to 8 kHz",
+   "range": "4 to 16 kHz",
+   "below": "harshness stays",
+   "above": "its work is heard as sand or lisp",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Largest move after scaling",
+   "sweet": "2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "nothing to hear",
+   "above": "another mix",
+   "moves": "up to 6 dB for matching two takes of one speaker",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detail of the curve",
+   "sweet": "a third of an octave",
+   "range": "a sixth to a full octave",
+   "below": "teeth, ringing",
+   "above": "misses a hump",
+   "moves": "finer for voices of one series",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of learning",
+   "sweet": "10 to 30 s of the full part",
+   "range": "5 s to a whole section",
+   "below": "one chord decides",
+   "above": "sections blur",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tracks behind a target",
+   "sweet": "3",
+   "range": "1 to 10",
+   "below": "you copy one track",
+   "above": "a grey average",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Speed of moving bands in a fast track",
+   "sweet": "slow, slowest in the highs",
+   "range": "100 ms to several seconds",
+   "below": "pumping",
+   "above": "acts like a fixed EQ",
+   "moves": "more bands sound more natural",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "After the repairs in the parts a new reading asks for less than half as much as the first.",
+  "Bypass at equal loudness: with the tool off the mix is as good or better.",
+  "You can say which channel was the cause of each wish.",
+  "Intro, break and drop still differ in tone as much as before.",
+  "If it stays on: no band moves more than 2 dB, and hats and reverb tails do not breathe."
+ ],
+ "faults": [
+  {
+   "hear": "sounds like a bad copy of the reference",
+   "cause": "full strength, one single track",
+   "fix": "off, or a third of the strength and three tracks"
+  },
+  {
+   "hear": "light pumping in time with the kick",
+   "cause": "moving bands with fast release",
+   "fix": "slower, above all in the highs, or a fixed curve"
+  },
+  {
+   "hear": "the bass has changed though it was right",
+   "cause": "another key and kick in the target",
+   "fix": "lower limit to 100 Hz or higher"
+  },
+  {
+   "hear": "sections sound alike",
+   "cause": "moving bands level the contrast",
+   "fix": "fixed setting learned in the full part only"
+  },
+  {
+   "hear": "better at once, worse after a while",
+   "cause": "it was louder",
+   "fix": "match the loudness, see level-matched-comparison"
+  },
+  {
+   "hear": "hats sand, voice lisps",
+   "cause": "many moves in the top",
+   "fix": "upper limit to 6 kHz"
+  },
+  {
+   "hear": "a second instance works against the first",
+   "cause": "several tools in a row chase the same curve",
+   "fix": "one at most, on the group with the fault"
+  },
+  {
+   "hear": "the drums rise when it wants mids for the synths",
+   "cause": "it acts on the sum",
+   "fix": "do it on the synth group"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Make your own curve with noise",
+   "change": "Play pink noise (equal energy in each octave) and tilt the analyser by 3 dB per octave, so that the noise looks flat. Put an equalizer behind it and shape the noise until it follows the stored curve of a finished track, few bands, wide Q. Save that setting and use it at part strength. You learn what the curve is made of. It holds for one style only: a shallow dip in the low middle and one in the high middle with a small bump at 1 kHz for one kind of trance."
+  },
+  {
+   "name": "Look only",
+   "change": "Use the learned curves of a matching equalizer as pictures and never press apply. The surest way, and enough for most."
+  },
+  {
+   "name": "One light tool on each group",
+   "change": "One on kick, bass, percussion, synths and mix, each at low strength with its range set, bypassed together for comparison. A quick way for a sketch. On bass keep only a little added top. For a final mix the single channels do better."
+  },
+  {
+   "name": "Moving bands",
+   "change": "Each band acts only when its range sticks out, like a dynamic EQ with a target. Takes boxiness from a full sum, see dynamic-eq. In moderation."
+  },
+  {
+   "name": "Two takes of one voice",
+   "change": "The best case for real matching: same speaker, other day. Learn 20 s of each, 50 to 70 % strength, 100 Hz to 10 kHz, up to 6 dB. Match level and room sound as well (spoken-word)."
+  }
+ ],
+ "notes": [
+  "Resonance suppressors mostly cut, spectral balancers both cut and lift towards a curve. You nearly always want the cutting. What they lift is often noise and room.",
+  "The input level matters for tools with moving bands. Raise it for quiet mixes, lower it for loud ones, until the display sits in its middle.",
+  "An assistant that sets a whole vocal chain is a start: it usually makes the voice louder, tidies esses and mud. Bring the level back, then set threshold and ratio yourself and decide what stays.",
+  "Settings do not carry over by number. Frequency and gain agree between equalizers, Q does not: makers measure the width in different ways, some differently for cuts. To compare two, set 1 kHz, +12 dB and one octave on both and read the gain at 707 Hz.",
+  "The ear likes what it has heard for hours. A display can catch a ringing vocal effect that had seemed great. Take it as a hint to listen again after a break.",
+  "Myth: the right curve makes a mix professional. An average hit curve fits thousands of bad mixes. Balance between parts, attack and space do not show in it.",
+  "A different key moves the bass peaks only a little. For the broad picture it does not matter, for the lowest octave it does."
+ ],
+ "refs": [
+  {
+   "name": "Why DSP Boxes Set the Same Way Differ, application note",
+   "url": "https://ranecommercial.com/legacy/note167.html",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "tonal-balance",
+  "reference-tracks",
+  "eq-by-ear",
+  "dynamic-eq",
+  "meters-and-analysers",
+  "level-matched-comparison",
+  "ear-training",
+  "what-mastering-can-fix"
+ ],
+ "terms": [
+  "match EQ",
+  "EQ matching",
+  "auto EQ",
+  "assistant",
+  "intelligent EQ",
+  "spectral balancer",
+  "target curve",
+  "learn",
+  "AI EQ",
+  "reference curve"
+ ]
+}

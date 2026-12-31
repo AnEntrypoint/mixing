@@ -1,0 +1,504 @@
+{
+ "slug": "reverb-eq-and-ducking",
+ "title": "Filtering and ducking the reverb",
+ "section": "space",
+ "summary": "Two treatments make a reverb fit a full mix: cut its lows and part of its top, and hold it down while the dry sound or the kick plays. Both let you use more room without losing clarity.",
+ "choose": "Filter every reverb and long delay, always. Duck (turn down automatically while another sound plays) when a tail covers words, attacks or the kick although length and amount are right. If the tail is simply too long shorten it (pre-delay-and-decay), if it is too loud lower it. Do not duck a reverb that plays the part of a natural room, in jazz, folk, classical music or film scenes: a room that pumps sounds unreal. For echoes the same moves apply, with values of their own here and in delay-as-space.",
+ "why": "A tail holds each note longer than it was played. In the lows that is fatal, since kick and bass need the silence between their notes, and the low mids of many tails add up to a fog. The top of a tail turns esses and cymbals into hiss. Without both ends the reverb still tells its story, because size and distance are read from the middle. Ducking uses time instead of frequency: the ear needs the start of a sound clean, and accepts the room in the gaps, where nothing else needs the space.",
+ "steps": [
+  "Put the reverb on a send with nothing but reverb in the return. Add an EQ on the return, and one in front if you like.",
+  "Low cut first: 12 dB an octave at 200 Hz. Play the whole mix and move it up until the room seems to lose its warmth, then a little back. In a full mix that is 250 to 400 Hz, for guitars and keys in dense pop up to 600 Hz.",
+  "High cut next: start at 10 kHz and come down until cymbals and esses no longer light the tail up. 5 to 8 kHz fits most, 4 kHz and less hides the room behind the sound.",
+  "If consonants or picks still spit take 2 to 3 dB out near 2 kHz, wide.",
+  "For a voice stop the esses before the reverb: a hard de-esser on the send, or a gate turned round that pulls the feed down by 20 dB while there is energy above 7 kHz.",
+  "Now raise the return by 2 to 3 dB. If the mix stays clear the filter has paid for more room. If not, go to ducking.",
+  "Duck for the voice or lead: a compressor on the return, its detector fed by the dry part (sidechain), ratio 2:1, fastest attack, release 150 to 300 ms. Lower the threshold until the return falls 3 to 6 dB while the part sounds. Listen to the word ends: the room should come up softly, like a breath.",
+  "Duck for the kick: a drawn volume curve in tempo or a compressor fed by the kick, 3 to 6 dB down, back within half a beat. Round the corners of the curve, a sharp edge clicks.",
+  "Listen to the return alone for ticks. Then play everything at low volume, mute the ducker for a moment, and keep it only if words or kick really get clearer with it."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Three curves for a return",
+   "basis": "several",
+   "text": "For a voice, for instruments in a dense mix, and for a room that must stay hidden, as on drums. The voice curve and the dense curve are well known. For the third 6, 4 and even 2 kHz are taught, 4 kHz is drawn.",
+   "curves": [
+    {
+     "name": "Voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 2000,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "low-pass",
+       "hz": 10000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Dense instruments",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 600,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 2000,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "low-pass",
+       "hz": 10000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Hidden room",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 4000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "The return while it is ducked",
+   "basis": "estimate",
+   "text": "Two beats at 125 BPM, 480 ms each. The kick curve dips 5 dB and is back after half a beat. The voice line stays down for a word from 0 to 500 ms and returns after it.",
+   "low": -8,
+   "high": 1,
+   "lines": [
+    {
+     "name": "From the kick",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       -5
+      ],
+      [
+       70,
+       -5
+      ],
+      [
+       130,
+       -3.5
+      ],
+      [
+       190,
+       -1.3
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       488,
+       -5
+      ],
+      [
+       550,
+       -5
+      ],
+      [
+       610,
+       -3.5
+      ],
+      [
+       670,
+       -1.3
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       960,
+       0
+      ]
+     ],
+     "text": "5 dB, back after 240 ms"
+    },
+    {
+     "name": "From the voice",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -4
+      ],
+      [
+       60,
+       -6
+      ],
+      [
+       500,
+       -6
+      ],
+      [
+       600,
+       -3.1
+      ],
+      [
+       700,
+       -1.6
+      ],
+      [
+       800,
+       -0.8
+      ],
+      [
+       960,
+       -0.3
+      ]
+     ],
+     "text": "6 dB, release 150 ms"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Return for a lead voice",
+   "basis": "estimate",
+   "text": "The steps are taught, some values are ours.",
+   "blocks": [
+    {
+     "name": "Low cut in front",
+     "set": "200 Hz, 12 dB an octave",
+     "why": "first, so the next stage hears no lows"
+    },
+    {
+     "name": "Ess gate or de-esser",
+     "set": "detector above 7 kHz, 10 to 20 dB",
+     "why": "the dry voice keeps its esses"
+    },
+    {
+     "name": "Reverb",
+     "set": "plate 1.5 s, 100 % wet, pre-delay 60 ms",
+     "why": "tail behind the word"
+    },
+    {
+     "name": "EQ behind",
+     "set": "-3 dB at 2 kHz, high cut 7 kHz",
+     "why": "below the words"
+    },
+    {
+     "name": "Compressor, fed by the dry voice",
+     "set": "2:1, attack 0 ms, release 200 ms, 3 to 5 dB",
+     "why": "room in the gaps"
+    },
+    {
+     "name": "Return fader",
+     "set": "by ear, near 14 LU under the mix with all returns",
+     "why": "amount last"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Who ducks what",
+   "basis": "estimate",
+   "text": "Depth and time by purpose. For delays two values are taught, 4 to 6 dB in one mix and 8 to 10 dB in another.",
+   "head": [
+    "Return",
+    "Held down by",
+    "Depth",
+    "Back within"
+   ],
+   "rows": [
+    [
+     "Reverb of the lead voice",
+     "the dry voice",
+     "3 to 6 dB",
+     "200 to 300 ms"
+    ],
+    [
+     "Delay of the lead voice",
+     "the dry voice",
+     "4 to 10 dB",
+     "150 ms"
+    ],
+    [
+     "Large reverb in club music",
+     "the kick",
+     "3 to 6 dB",
+     "half a beat"
+    ],
+    [
+     "Pad with its own reverb",
+     "the kick, behind the reverb",
+     "3 to 8 dB",
+     "half a beat to a beat"
+    ],
+    [
+     "Big reverb on an arp or loop",
+     "its own input",
+     "4 to 10 dB",
+     "one sixteenth to one eighth"
+    ],
+    [
+     "Natural room of a band",
+     "nothing",
+     "0 dB",
+     "not ducked"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut on the return",
+   "sweet": "200 Hz, 12 dB an octave",
+   "range": "100 to 600 Hz",
+   "below": "boom and fog",
+   "above": "a thin hiss of a room",
+   "moves": "250 to 400 Hz in full mixes and with long tails, 100 to 150 Hz for a solo piano or strings",
+   "basis": "several"
+  },
+  {
+   "name": "High cut on the return",
+   "sweet": "5 to 8 kHz",
+   "range": "2 to 12 kHz",
+   "below": "a cushion behind the sound",
+   "above": "spray and hiss",
+   "moves": "voice 3 to 4 kHz for a dark one, 10 kHz for an airy one",
+   "basis": "several"
+  },
+  {
+   "name": "Dip in the return",
+   "sweet": "-3 dB near 2 kHz, Q about 1",
+   "range": "0 to -6 dB at 1.5 to 3 kHz",
+   "below": "consonants spit",
+   "above": "hollow room",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut for long pads and ambient",
+   "sweet": "300 to 400 Hz, 6 to 12 dB an octave",
+   "range": "200 to 600 Hz",
+   "below": "several tails turn to mud",
+   "above": "cold",
+   "moves": "raise it before you touch the pad itself",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb ducked by its dry part",
+   "sweet": "3 to 6 dB",
+   "range": "2 to 12 dB",
+   "below": "no change",
+   "above": "the room jumps up after each word",
+   "moves": "more with loud, long reverbs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay ducked by the voice",
+   "sweet": "4 to 10 dB",
+   "range": "2 to 15 dB",
+   "below": "repeats on the words",
+   "above": "echo pops out in each breath",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Ratio, attack, release when a voice drives it",
+   "sweet": "2:1, fastest, about 150 ms",
+   "range": "2:1 to 4:1, 0 to 10 ms, 80 to 500 ms",
+   "below": "flutter between syllables",
+   "above": "the room comes too late for the gap",
+   "moves": "release longer for reverb, shorter for delay",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb ducked by the kick",
+   "sweet": "3 to 6 dB, back within half a beat",
+   "range": "2 dB to full mute",
+   "below": "the kick is veiled",
+   "above": "the room is chopped, an effect",
+   "moves": "deeper in club music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Corners of a drawn curve",
+   "sweet": "5 to 15 ms",
+   "range": "2 to 30 ms",
+   "below": "ticks",
+   "above": "the kick front is covered",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ess gate in front of the reverb",
+   "sweet": "detector above 7 kHz, 20 dB down, attack and release 1 ms, hold 50 ms",
+   "range": "5 to 9 kHz, 10 to 40 dB",
+   "below": "spray remains",
+   "above": "the reverb stutters on bright words",
+   "moves": "lower start for deep voices",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Words, picks and kick are as clear with the return on as with it muted.",
+  "Solo the return: no thump of the kick, no bass note you could sing, no hiss after an ess.",
+  "You can raise the return by 3 dB before the mix clouds. Then put it back.",
+  "On the analyser the return falls away under 200 Hz and above 8 kHz, see meters-and-analysers.",
+  "Without looking you cannot say that the room is ducked. You only notice that it never gets in the way. A pump you want to hear is a different aim."
+ ],
+ "faults": [
+  {
+   "hear": "fog between 200 and 500 Hz as soon as the space is up",
+   "cause": "low cut too low, or many returns together",
+   "fix": "300 to 400 Hz on the long ones, one return fewer"
+  },
+  {
+   "hear": "the room sounds like a telephone",
+   "cause": "both cuts too far in",
+   "fix": "low cut back to 200 Hz, high cut to 8 kHz, and less level instead"
+  },
+  {
+   "hear": "ticks in the tail",
+   "cause": "ducking starts or ends too sharply",
+   "fix": "round the curve, attack 3 to 10 ms, or print the tail and fade each spot"
+  },
+  {
+   "hear": "the reverb swells after each word",
+   "cause": "ducked too deep, release too short",
+   "fix": "3 dB, release 300 ms"
+  },
+  {
+   "hear": "hiss clouds after each line",
+   "cause": "esses reach the reverb",
+   "fix": "de-ess the send, high cut at 5 kHz"
+  },
+  {
+   "hear": "a real-sounding room pumps",
+   "cause": "the ducking of the part sits behind its room",
+   "fix": "duck before the reverb, or leave the room out of it"
+  },
+  {
+   "hear": "the lead got thinner",
+   "cause": "the low cut stands on the insert and cuts the dry sound too",
+   "fix": "send, or the filter inside the reverb"
+  },
+  {
+   "hear": "splash of every click",
+   "cause": "clicks and sharp attacks excite the tail",
+   "fix": "soften or low-pass the feed"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Held down by its own input",
+   "change": "A follower (a control that reads the level) on the wet amount: the louder the dry sound, the less room. Hits stay dry, the space opens between them. Set how deep it goes and how fast it comes back, so that the tail fills the pauses. Wins on loops and arps, where no kick or voice leads."
+  },
+  {
+   "name": "Duck one range",
+   "change": "A dynamic EQ on the return, fed by the voice, dips only where the words are: about 10 dB at 1 kHz and 2 dB at 2 kHz in one example. The rest of the tail runs on, so nobody hears a pump. See dynamic-eq."
+  },
+  {
+   "name": "Dip the middle only",
+   "change": "Mid and side EQ on the return: -3 dB at 1 to 3 kHz in the middle. The voice stands in a gap and the sides keep the room, see middle-and-sides."
+  },
+  {
+   "name": "Cut the audio",
+   "change": "For a printed wash behind a busy part: cut it at every kick and give each piece a short fade in. It is a ducker without a plug-in and pumps in time."
+  },
+  {
+   "name": "Reverb from the delay only",
+   "change": "Reverb fed by the delay return, cut under 400 Hz, 5 dB less near 1.5 kHz, de-essed hard, delay ducked 4 to 6 dB. Large depth, clear words."
+  },
+  {
+   "name": "Deep hall hit",
+   "change": "Take the highs off before the reverb so that it does not hiss, then cut the band that piled up behind it until only the thump is left. Small, medium and large reverb side by side give body, space and tail."
+  },
+  {
+   "name": "Sweep in front of the room",
+   "change": "An extra high-pass in front of the reverb thins the sound in a build while the tail rings on naturally. The same filter behind it would cut the tail as well."
+  },
+  {
+   "name": "Loud tail",
+   "change": "Sound, delay and reverb together into a heavy compressor or limiter: the tail rises close to the dry level and becomes part of the sound. Goes well with an echo that ducks."
+  }
+ ],
+ "notes": [
+  "In front or behind? On a send with a plain reverb both orders give exactly the same result, down to silence in a null test, against a common belief that only a cut in front keeps the lows from exciting the room. It matters when something that reacts to level stands between them (de-esser, compressor, drive), when the reverb itself distorts, when the filter moves while the tail rings, and on an insert. In doubt: repairs in front, tone behind.",
+  "Studies of finished expert mixes found returns cut near 200 Hz and 5 kHz, darker than most presets.",
+  "The famous curve with 600 Hz and 10 kHz lets you send much more before the mix clouds. The price is warmth. For a single voice with guitar it is too thin.",
+  "A shorter decay in the lows does part of the work of a low cut and keeps some body, see reverb-controls.",
+  "A reverb that belongs to an effect sound, a pad or an atmosphere may pump with everything else: then the ducker is the last thing in the channel. One that is only a natural room stays outside.",
+  "Give echoes the same care: lows out, then highs to taste. One ambient piece kept the echo between 600 and 1200 Hz so that it stayed behind everything. A low-pass on a tape-style echo also removes its small clicks before they reach the room.",
+  "Contrast helps: if the part is bright make its room dark, and the other way round. Then the two do not blur.",
+  "Dense input makes a soft tail. A static chorus and a short smearing delay before a large reverb take its hard edge off.",
+  "Without a sidechain you can draw the same move: automate the return down for each line and up in the gaps, see level-automation.",
+  "Print dry and wet to two files if the mix goes to another place. The wet one can then still get its own low cut, level and fade."
+ ],
+ "refs": [
+  {
+   "name": "Filter placement around a reverb, null test, article of 16 November 2023",
+   "url": "https://www.production-expert.com/production-expert-1/abbey-road-reverb-trick-the-filter-placement-myth",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Intelligent audio production strategies informed by best practices, AES 53rd Conference, 2014",
+   "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "reverb-sends",
+  "ducking",
+  "eq-before-or-after",
+  "vocal-space",
+  "drawn-volume-shapes",
+  "de-essing",
+  "muddy-mix",
+  "washed-out-mix"
+ ],
+ "terms": [
+  "reverb EQ",
+  "return filter",
+  "sidechain reverb",
+  "ducked delay",
+  "ducking",
+  "pumping",
+  "low cut on reverb",
+  "high cut",
+  "600 Hz 10 kHz curve",
+  "wet signal",
+  "follower",
+  "tail EQ",
+  "kick sidechain"
+ ]
+}

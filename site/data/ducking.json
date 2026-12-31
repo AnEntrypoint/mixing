@@ -1,0 +1,742 @@
+{
+ "slug": "ducking",
+ "title": "Ducking",
+ "section": "dynamics",
+ "summary": "One sound turns another one down while it plays: the voice lowers the music, the kick lowers the pads. A compressor or expander does it, listening to the first sound (the key, or sidechain input) and acting on the second.",
+ "choose": "When two parts need the same range or the same moment, and one of them matters more. First try what costs nothing: a lower fader, a shorter note, another octave, a small EQ dip (making-room-with-eq). Duck when the part should be big while the other one rests. For a pattern that never changes, a drawn curve is more exact (drawn-volume-shapes). For kick against bass see kick-and-bass-ducking. In natural music (folk, jazz, orchestra) ride the faders, or duck by no more than 1 to 2 dB.",
+ "why": "A loud sound hides what lies near it in pitch, also for about 100 ms after it and up to about 20 ms before it. What is hidden anyway can be turned down without being missed. So a dip that comes and goes inside that time frees peaks and room without being heard. Make the dip longer or deeper than the hiding and the ear hears it as a movement: pumping. That can be the groove of a whole style, or a fault. The difference is only in depth, length and whether it returns on a beat.",
+ "steps": [
+  "Name the one that wins and the one that gives way. Turn the loser up until it is a little too loud: ducking makes room, it does not balance.",
+  "Put a compressor on the part that gives way. Switch its detector to the outside input and feed it from the group that holds the winner, taken before that group's fader. Then swapping a kick sample or moving a fader never breaks it. If nothing moves, the send is probably taken after a fader that is down.",
+  "Peak detector, left and right linked, make-up off, ratio 4:1, hard knee. For a voice over a music bed use 2:1 and an average (RMS) detector.",
+  "Go too far on purpose: 12 dB or more of reduction. Now you hear whether it starts in time and comes back cleanly. A small click or lisp at the start means it comes late: use look-ahead of 2 to 5 ms or move the trigger earlier.",
+  "Set the release while it is too deep. For music in tempo, let it be back by the next eighth or sixteenth (table below). For a bed under speech 600 to 1000 ms, so that it does not jump up in each breath. Hold (time before the return begins) sets how long the gap is.",
+  "Take the depth back with the threshold or the range: 1 to 3 dB for support that nobody should notice, 3 to 6 dB for a light bounce, 6 to 12 dB for a clear groove, more for a pump as an effect.",
+  "Switch the ducker off and on at the same average level. The winner should get clearer, not louder. If the groove limps, change the release, not the depth.",
+  "Copy the same ducker to the other sustained parts and change only the depth: much on reverb and pads, less on strings and keys, none on the snare and the main drums.",
+  "Go through the song: where the winner is silent the parts must return to full level. In an intro made from a loop of the full section, take the ducking off, or it dips for a kick that is not there."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Long trigger, short trigger",
+   "basis": "worked",
+   "text": "Kick at 138 BPM, one every 435 ms, 8 dB of ducking, attack 1 ms, release 70 ms in both. If the whole kick is the key, the music is down for half of the time and the release has no room to work. With a 10 ms click as the key the same settings give it back at once.",
+   "lines": [
+    {
+     "name": "Keyed by a kick of 220 ms",
+     "points": [
+      [
+       0,
+       -3.1
+      ],
+      [
+       3,
+       -7.8
+      ],
+      [
+       10,
+       -8.0
+      ],
+      [
+       30,
+       -8.0
+      ],
+      [
+       60,
+       -8.0
+      ],
+      [
+       110,
+       -8.0
+      ],
+      [
+       160,
+       -8.0
+      ],
+      [
+       220,
+       -7.9
+      ],
+      [
+       250,
+       -5.2
+      ],
+      [
+       290,
+       -2.9
+      ],
+      [
+       340,
+       -1.4
+      ],
+      [
+       434,
+       -0.4
+      ],
+      [
+       438,
+       -7.8
+      ],
+      [
+       445,
+       -8.0
+      ],
+      [
+       465,
+       -8.0
+      ],
+      [
+       495,
+       -8.0
+      ],
+      [
+       545,
+       -8.0
+      ],
+      [
+       595,
+       -8.0
+      ],
+      [
+       655,
+       -7.9
+      ],
+      [
+       685,
+       -5.2
+      ],
+      [
+       725,
+       -2.9
+      ],
+      [
+       775,
+       -1.4
+      ],
+      [
+       869,
+       -0.4
+      ]
+     ],
+     "text": "back only just before the next kick"
+    },
+    {
+     "name": "Keyed by its click",
+     "points": [
+      [
+       0,
+       -3.1
+      ],
+      [
+       3,
+       -7.8
+      ],
+      [
+       10,
+       -7.9
+      ],
+      [
+       30,
+       -6.0
+      ],
+      [
+       60,
+       -3.9
+      ],
+      [
+       110,
+       -1.9
+      ],
+      [
+       160,
+       -0.9
+      ],
+      [
+       220,
+       -0.4
+      ],
+      [
+       250,
+       -0.3
+      ],
+      [
+       290,
+       -0.1
+      ],
+      [
+       340,
+       -0.1
+      ],
+      [
+       434,
+       -0.0
+      ],
+      [
+       438,
+       -7.8
+      ],
+      [
+       445,
+       -7.9
+      ],
+      [
+       465,
+       -6.0
+      ],
+      [
+       495,
+       -3.9
+      ],
+      [
+       545,
+       -1.9
+      ],
+      [
+       595,
+       -0.9
+      ],
+      [
+       655,
+       -0.4
+      ],
+      [
+       685,
+       -0.3
+      ],
+      [
+       725,
+       -0.1
+      ],
+      [
+       775,
+       -0.1
+      ],
+      [
+       869,
+       -0.0
+      ]
+     ],
+     "text": "nearly back after 200 ms"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Music under a speaker",
+   "basis": "worked",
+   "text": "Two phrases of 1.2 s with a pause of 0.3 s, 6 dB of ducking, attack 18 ms. The short release lets the music leap up in the pause and pushes it down again. The long one stays calm and rises only when the speaker has really stopped.",
+   "lines": [
+    {
+     "name": "Release 650 ms",
+     "points": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       30,
+       -4.9
+      ],
+      [
+       80,
+       -5.9
+      ],
+      [
+       1199,
+       -6.0
+      ],
+      [
+       1300,
+       -5.1
+      ],
+      [
+       1400,
+       -4.4
+      ],
+      [
+       1499,
+       -3.8
+      ],
+      [
+       1530,
+       -5.6
+      ],
+      [
+       1580,
+       -6.0
+      ],
+      [
+       2699,
+       -6.0
+      ],
+      [
+       2800,
+       -5.1
+      ],
+      [
+       3000,
+       -3.8
+      ],
+      [
+       3300,
+       -2.4
+      ],
+      [
+       3700,
+       -1.3
+      ],
+      [
+       4500,
+       -0.4
+      ]
+     ],
+     "text": "rises by only 2 dB in the breath"
+    },
+    {
+     "name": "Release 120 ms",
+     "points": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       30,
+       -4.9
+      ],
+      [
+       80,
+       -5.9
+      ],
+      [
+       1199,
+       -6.0
+      ],
+      [
+       1300,
+       -2.6
+      ],
+      [
+       1400,
+       -1.1
+      ],
+      [
+       1499,
+       -0.5
+      ],
+      [
+       1530,
+       -5.0
+      ],
+      [
+       1580,
+       -5.9
+      ],
+      [
+       2699,
+       -6.0
+      ],
+      [
+       2800,
+       -2.6
+      ],
+      [
+       3000,
+       -0.5
+      ],
+      [
+       3300,
+       -0.0
+      ],
+      [
+       3700,
+       -0.0
+      ],
+      [
+       4500,
+       -0.0
+      ]
+     ],
+     "text": "jumps back almost to full: it breathes"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "How deep, by part",
+   "basis": "estimate",
+   "text": "Reduction at the deepest moment, starting points. 1 to 2 dB for backing under a lead and 3 dB for backing voices are taught, the rest is ours.",
+   "rows": [
+    {
+     "name": "Loud guitars or keys under a lead voice",
+     "db": -1.5,
+     "note": "attack 15 to 20 ms, release 200 to 400 ms, better only at 1 to 4 kHz"
+    },
+    {
+     "name": "Percussion and hats under the kick",
+     "db": -2,
+     "note": "adds bounce, the snare stays out of it"
+    },
+    {
+     "name": "Backing voices under the lead",
+     "db": -3,
+     "note": "big in the gaps, small under the words"
+    },
+    {
+     "name": "Strings and keys under kick and snare",
+     "db": -3,
+     "note": "in time with the beat"
+    },
+    {
+     "name": "Pads under the kick",
+     "db": -6,
+     "note": "depth to taste, more is a style"
+    },
+    {
+     "name": "Delay return under its own voice",
+     "db": -9,
+     "note": "echo comes up in the gaps, release about 150 ms"
+    },
+    {
+     "name": "Reverb return under the drums",
+     "db": -9,
+     "note": "watch for ticks"
+    },
+    {
+     "name": "Pad as a pump effect",
+     "db": -20,
+     "note": "near silence, back on the off-beat"
+    }
+   ],
+   "unit": "dB of gain, 0 = not ducked"
+  },
+  {
+   "kind": "chain",
+   "name": "A silent click as the key",
+   "basis": "estimate",
+   "text": "Built on a copy of the kick that nobody hears. The order is taught, the numbers are ours. Never bend the audible kick for the sake of the ducker.",
+   "blocks": [
+    {
+     "name": "Copy of the kick",
+     "set": "own channel, not routed to the mix, or fader down",
+     "why": "free to be ugly"
+    },
+    {
+     "name": "Transient shaper",
+     "set": "fastest speed, attack up, sustain down",
+     "why": "the front rises above the body"
+    },
+    {
+     "name": "Gate with look-ahead",
+     "set": "threshold just under the peak, hold 0 to 5 ms",
+     "why": "only the first few ms pass"
+    },
+    {
+     "name": "Gain",
+     "set": "peak near -3 dBFS",
+     "why": "a strong signal for the detector"
+    },
+    {
+     "name": "Ducker on the part",
+     "set": "key from here, taken before the fader; hold 20 to 60 ms, release from the table",
+     "why": "hold and release alone now set the length"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Release by tempo",
+   "basis": "worked",
+   "text": "For compressors whose release number means 63 % of the way: three of them bring the gain 95 % back. If your unit's number means the full way, set the gap itself (first column, or half of it for sixteenths).",
+   "head": [
+    "Tempo",
+    "Eighth note",
+    "Release, back by the off-beat",
+    "Release, back by the first sixteenth"
+   ],
+   "rows": [
+    [
+     "90 BPM",
+     "333 ms",
+     "111 ms",
+     "56 ms"
+    ],
+    [
+     "120 BPM",
+     "250 ms",
+     "83 ms",
+     "42 ms"
+    ],
+    [
+     "128 BPM",
+     "234 ms",
+     "78 ms",
+     "39 ms"
+    ],
+    [
+     "138 BPM",
+     "217 ms",
+     "72 ms",
+     "36 ms"
+    ],
+    [
+     "145 BPM",
+     "207 ms",
+     "69 ms",
+     "34 ms"
+    ],
+    [
+     "174 BPM",
+     "172 ms",
+     "57 ms",
+     "29 ms"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Depth, not to be noticed",
+   "sweet": "1 to 3 dB",
+   "range": "0.5 to 6 dB",
+   "below": "the winner is still covered",
+   "above": "the part audibly breathes",
+   "moves": "more when both are short, up to 6 dB on a bass under the kick",
+   "basis": "several"
+  },
+  {
+   "name": "Depth, as a groove",
+   "sweet": "6 to 12 dB",
+   "range": "4 dB to silence",
+   "below": "sounds like a mistake, neither still nor moving",
+   "above": "holes, the part loses its body",
+   "moves": "house and slow techno take most",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack",
+   "sweet": "as fast as it goes without a click, 0.5 to 5 ms",
+   "range": "0.1 to 20 ms",
+   "below": "crackle on low notes",
+   "above": "the winner's front is covered",
+   "moves": "15 to 20 ms for a bed under a voice",
+   "basis": "several"
+  },
+  {
+   "name": "Look-ahead, or trigger moved early",
+   "sweet": "2 to 5 ms",
+   "range": "0 to 10 ms",
+   "below": "a small click where both overlap",
+   "above": "the part ends audibly before the hit",
+   "moves": "needed when heavy processing makes the trigger late",
+   "basis": "once"
+  },
+  {
+   "name": "Release in tempo music",
+   "sweet": "a sixth of the beat, 70 to 85 ms at 120 to 145 BPM",
+   "range": "20 to 420 ms",
+   "below": "flutter, ticks",
+   "above": "the part is never back",
+   "moves": "20 to 75 ms hidden, 220 to 420 ms for a slow pump",
+   "basis": "worked"
+  },
+  {
+   "name": "Release of a bed under speech",
+   "sweet": "600 to 1000 ms",
+   "range": "300 ms to 2 s",
+   "below": "music jumps up in each breath",
+   "above": "long hole after the last word",
+   "moves": "faster for a sung lead in a dense song",
+   "basis": "several"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "4:1",
+   "range": "2:1 to 20:1",
+   "below": "takes only a share, however low the threshold",
+   "above": "no fault: depth is now set by the range alone",
+   "moves": "2:1 for a bed or an echo under a voice",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance of speech to a music bed",
+   "sweet": "10 to 15 LU",
+   "range": "4 to 20 LU",
+   "below": "words are lost, most of all for listeners who do not know the text",
+   "above": "empty, the music might as well be gone",
+   "moves": "ambience 15 to 20 LU; ordinary listeners want about 4 LU more than engineers",
+   "basis": "published"
+  },
+  {
+   "name": "Distance for instruction and hearing loss",
+   "sweet": "20 dB or more",
+   "range": "20 to 30 dB",
+   "below": "fails the web accessibility technique for this",
+   "above": "music has no use any more",
+   "moves": "or offer a version without music",
+   "basis": "published"
+  },
+  {
+   "name": "Stereo link of the ducker",
+   "sweet": "100 %",
+   "range": "80 to 100 %",
+   "below": "an off-centre snare tilts the picture",
+   "above": "cannot be higher",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Hold",
+   "sweet": "20 to 60 ms",
+   "range": "0 to 200 ms",
+   "below": "return begins under the hit",
+   "above": "gap instead of a dip",
+   "moves": "by ear, until the return grooves",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the ducker off, the winner gets harder to follow, though its fader did not move.",
+  "Hidden kind: a listener who is not told cannot say which part moves.",
+  "Pumping kind: the return lands on a beat or off-beat you can clap.",
+  "Put white noise on the ducked channel and look at it beside the kick on an oscilloscope: the gap shows exactly how long and how steep it is. Then go back to the music.",
+  "No tick on the long reverb tail, the hardest test there is."
+ ],
+ "faults": [
+  {
+   "hear": "small click or th at each hit",
+   "cause": "the dip comes a few ms late, or starts too steeply",
+   "fix": "look-ahead 2 to 5 ms, then attack 1 to 5 ms or some smoothing"
+  },
+  {
+   "hear": "everything is gone until just before the next kick",
+   "cause": "the kick's long tail holds the detector",
+   "fix": "key from a click, or high-pass the key at 150 to 1000 Hz with some look-ahead"
+  },
+  {
+   "hear": "music jumps up between words",
+   "cause": "release too short",
+   "fix": "600 ms or more, hold 200 ms"
+  },
+  {
+   "hear": "never quite silent, however low the threshold",
+   "cause": "reduction depends on how loud the key is",
+   "fix": "raise the key, use a range over 100 %, or a drawn curve"
+  },
+  {
+   "hear": "snare lost its weight",
+   "cause": "main drums are ducked too",
+   "fix": "duck only side parts: percussion, pads, effects, reverbs"
+  },
+  {
+   "hear": "the real room of an acoustic part pumps",
+   "cause": "ducker sits behind a natural reverb",
+   "fix": "put it in front of the reverb. Creative reverbs go in front of the ducker"
+  },
+  {
+   "hear": "nothing ducks any more",
+   "cause": "the key was muted, renamed or turned down",
+   "fix": "key from the group and before the fader"
+  },
+  {
+   "hear": "the part sounds chopped in the break",
+   "cause": "ducker still fires, or a printed loop still carries it",
+   "fix": "automate it off, or print the loop without it"
+  },
+  {
+   "hear": "picture swings to one side",
+   "cause": "detectors of left and right are free",
+   "fix": "link them"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Only the range that collides",
+   "change": "A moving EQ band on the losing part, keyed by the winner. The bass lowers a low shelf of the synths, the kick a bell, the voice the 2 to 4 kHz of guitars, and nothing else moves. Best in dense music. For an echo under a voice about 10 dB at 1 kHz and 2 dB at 2 kHz keep the rest of the tail whole. See dynamic-eq."
+  },
+  {
+   "name": "Moving low cut",
+   "change": "A high-pass, 12 dB per octave and no resonance, jumps up on each kick and sweeps down again. The lows of the pad make way, its top stays still. If it opens on the hit, turn the control upside down. It gives room, not punch. A pad that got weak from a fixed low cut can keep its lows this way."
+  },
+  {
+   "name": "Drawn curve fired by the drums",
+   "change": "A level follower on kick and snare starts a curve you have drawn. Timing from the drums, shape from you: works on broken beats. In a modular system a decay envelope turned upside down on the level does the same."
+  },
+  {
+   "name": "Short dummy key",
+   "change": "A muted closed hat or a click on every kick as the key. The dip is as long as your release says. Each moved kick needs a moved note."
+  },
+  {
+   "name": "Borrowed groove",
+   "change": "A part with a good rhythm, even a silent one, drives the level and a filter of a held sound. The held sound takes over its rhythm in volume and tone."
+  },
+  {
+   "name": "Without a key",
+   "change": "A compressor on the whole mix that a very loud kick pushes down makes the same pump. Works only if the kick is clearly the loudest part of the lows (pumping-and-breathing)."
+  },
+  {
+   "name": "Squash first, then pump",
+   "change": "Compress a sound with its reverb hard, then duck the make-up gain in tempo. The tail comes up in the gaps, far stronger than ducking alone."
+  },
+  {
+   "name": "Games: everything under the loudest",
+   "change": "Each sound has a level on one scale and the loudest pushes the others down by a share. At 2:1 a sound 30 over the threshold lowers the rest by 15 dB. Several loud ones do not add up. Speech and music stay out. End the push before the loud sound's own tail ends (game-audio)."
+  }
+ ],
+ "notes": [
+  "Knobs differ: on some duckers \"attack\" means how early the dip begins, not how slowly. Turn it to both ends and look.",
+  "A high-pass on the key makes the detector follow the click and not the boom. It may move the click by a fraction of a ms, a transient shaper does not (detector-filters).",
+  "Two levels work well together in dance music: a hard, exact shape on the bass, and a very soft kick-keyed dip on all background groups. The louder the final master, the more the soft one is heard as punch of the kick.",
+  "Order: ducker last on the channel, so that delay and reverb tails dip as well. Or duck the return once more (reverb-eq-and-ducking).",
+  "Every moment of reduction is music taken away. If a mix has eight duckers, too many parts want the same place: see crowded-mix.",
+  "The kept distance to speech comes from a listening test with television clips. Twelve finished documentaries measured 10 to 15 LU for music under commentary and 14 to 17 LU under dialogue. Anything within 3 LU of a listener's own choice was accepted.",
+  "A follower with a slow attack on the wet amount of an effect keeps the hits dry and lets the effect bloom between them: ducking in one more form.",
+  "Noise that goes into distortion gets restless. Send it round the distortion and duck it with the same movement as the rest."
+ ],
+ "refs": [
+  {
+   "name": "Preferred Levels for Background Ducking to Produce Esthetically Pleasing Audio for TV with Clear Speech, Journal of the Audio Engineering Society 67 (12), 2019",
+   "url": "https://salford-repository.worktribe.com/OutputFile/1488623",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "G56: Mixing audio files so that non-speech sounds are at least 20 decibels lower than the speech, W3C Techniques for WCAG",
+   "url": "https://www.w3.org/TR/WCAG-TECHS/G56.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Wwise HDR: Overview and Best Practices for Game Mixing, Audiokinetic",
+   "url": "https://www.audiokinetic.com/en/blog/wwise-hdr-overview-and-best-practices-for-game-mixing",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Auditory masking, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Auditory_masking",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "kick-and-bass-ducking",
+  "drawn-volume-shapes",
+  "reverb-eq-and-ducking",
+  "dynamic-eq",
+  "pumping-and-breathing",
+  "detector-filters",
+  "lead-and-backing",
+  "spoken-word"
+ ],
+ "terms": [
+  "sidechain",
+  "side-chain compression",
+  "key input",
+  "external sidechain",
+  "pumping",
+  "ducker",
+  "trigger",
+  "voice over music",
+  "background music level",
+  "look-ahead",
+  "ghost kick",
+  "dummy kick"
+ ]
+}

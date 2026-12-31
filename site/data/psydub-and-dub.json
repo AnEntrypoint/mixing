@@ -1,0 +1,705 @@
+{
+ "slug": "psydub-and-dub",
+ "title": "Psydub and dub",
+ "section": "styles",
+ "summary": "A complete mix plan at 90 beats a minute: a round bass leads, drums are dry and few, and the echo is an instrument that you play with sends, filters and mutes.",
+ "choose": "For slow music at 60 to 110 beats a minute built on bass, space and echo: roots dub, dub reggae, psydub, psybient with a beat, downtempo with world instruments. For echo chords over a kick on every beat see techno, for a snare on 3 and growling basses dubstep-and-bass-music, for music without a beat ambient, for the vocal song with a reggae band rock and vocal-level.",
+ "why": "At 90 a beat lasts 667 ms. Bass and drums fill perhaps a third of it, and the rest is meant to be heard as space. A chord struck once and repeated five times by an echo that gets darker each round is an event, and costs no new part. So the mix has two halves: a floor of bass and drums that never moves, high and dry, and everything else, which comes and goes by hand. The danger is that echoes feed themselves. Each round adds level and dirt, so the loop needs its own filter and its own limit.",
+ "steps": [
+  "Note the times at 90: sixteenth 167 ms, eighth triplet 222, eighth 333, quarter triplet 444, dotted eighth 500, beat 667, bar 2667. Groups: bass, drums, chops and keys, melody, world instruments, atmosphere. Returns (channels that hold only an effect): spring, long reverb, two echoes. Each return on its own fader, reachable by hand.",
+  "Bass first, since it leads: weight at 41 to 100 Hz, round top, low-pass at 500 Hz to 1 kHz, notes with rests between them. Peak equal to the kick, on a slow meter 2 to 4 dB over it. A played line takes 3 to 5 dB of compression at 4:1, attack 20 to 30 ms. In mono, dry.",
+  "Kick: short and dry, weight 70 to 100 Hz, soft click, over after 120 to 200 ms, peak -12 dBFS. In psydub it may go down to 50 to 60 Hz when the bass plays in the gaps. Duck the bass by no more than 2 to 3 dB. If they collide, move a note.",
+  "Drums: snare or rimshot 3 dB under the kick, hats 12 dB under and dull. Leave them dry in front. For edge send them, lows rolled off, through a spring reverb and mix that 12 to 18 dB under the dry kit.",
+  "Chops (short off-beat chords): low cut 200 to 300 Hz, high cut 4 to 6 kHz, 8 dB under the kick, one side. World instruments: low cut each just under its lowest note. A drone with one pitch must be on the root before you mix it. EQ doesn't repair a wrong note.",
+  "Echo: build the return as in the chain below. Own feedback only about 30 %, low cut 200 Hz, high cut 5 kHz, saturation, a limiter at -6 dBFS last. Then give that return channel a send into itself. That fader is the instrument: up, the echo grows, down, it dies.",
+  "Feed it by single hits: one chop, the last snare of four bars, one word. Open the send 10 to 20 ms before the hit and close it after. Ride the feedback down before the echo gets louder than the drums.",
+  "Add the rooms: spring 1.5 to 2.5 s for chops and snare, long dark reverb 3 to 6 s for melody and atmosphere, low cut 250 to 400 Hz. Send percussion little, drones a medium amount, struck and plucked strings most. Duck the long returns by 3 to 5 dB from the kick, slow, back within an eighth.",
+  "Put in more parts than you need, then perform. Three passes with hands on mutes, sends, filters and group faders. Bass and drums stay, the rest is muted in and out, seldom more than two guests at once. Record the returns to tracks of their own, so that a pass can be cut later.",
+  "Edit: keep the best moves, trim runaways, fade tails by hand. Then check at low volume, in mono (one speaker keeps chop and echo apart?) and on a small speaker, where the bass needs harmonics at 150 to 400 Hz."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance of the full state",
+   "basis": "estimate",
+   "text": "Peak of each part alone after its own processing. All of them play together only for a few bars. Bass and drums high and dry are taught, the numbers are ours. A thrown echo may pass the part that made it for a moment.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Bass",
+     "db": 0,
+     "note": "the lead; slow meter 2 to 4 dB over the kick"
+    },
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "-12 dBFS on the channel"
+    },
+    {
+     "name": "Snare, rimshot",
+     "db": -3,
+     "note": "dry, spring far below"
+    },
+    {
+     "name": "Voice or toasting",
+     "db": -4,
+     "note": "a phrase, then its echo"
+    },
+    {
+     "name": "Melodica, flute, lead",
+     "db": -6,
+     "note": ""
+    },
+    {
+     "name": "Chop, skank",
+     "db": -8,
+     "note": "off-beat, one side"
+    },
+    {
+     "name": "Sitar, mouth harp, struck strings",
+     "db": -8,
+     "note": "in the rests of the bass"
+    },
+    {
+     "name": "Thrown echo at its loudest",
+     "db": -8,
+     "note": "never over the drums"
+    },
+    {
+     "name": "Squelch or acid line",
+     "db": -10,
+     "note": ""
+    },
+    {
+     "name": "Hand drums",
+     "db": -10,
+     "note": "small room"
+    },
+    {
+     "name": "Hats, shaker",
+     "db": -12,
+     "note": "dull top"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -12,
+     "note": "10 to 12 LU under the whole mix"
+    },
+    {
+     "name": "Drone, pad",
+     "db": -14,
+     "note": "moves slowly"
+    },
+    {
+     "name": "Nature, tape noise",
+     "db": -20,
+     "note": "low cut 200 Hz"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above, listener in front. A dry floor in front, a deep dark space behind, and the echo that travels from one to the other.",
+   "items": [
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 8,
+     "note": "mono, dry"
+    },
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 10,
+     "note": "dry"
+    },
+    {
+     "name": "Snare",
+     "pan": 0,
+     "width": 5,
+     "depth": 16,
+     "note": "spring 12 to 18 dB lower"
+    },
+    {
+     "name": "Hats",
+     "pan": 15,
+     "width": 5,
+     "depth": 28,
+     "note": ""
+    },
+    {
+     "name": "Chop",
+     "pan": -40,
+     "width": 10,
+     "depth": 30,
+     "note": "echo returns on the other side"
+    },
+    {
+     "name": "Echo of the chop",
+     "pan": 45,
+     "width": 20,
+     "depth": 60,
+     "note": "darker with each repeat"
+    },
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 10,
+     "depth": 18,
+     "note": "echo in the gaps"
+    },
+    {
+     "name": "Melodica",
+     "pan": 25,
+     "width": 15,
+     "depth": 35,
+     "note": ""
+    },
+    {
+     "name": "Struck strings",
+     "pan": -25,
+     "width": 30,
+     "depth": 48,
+     "note": "most reverb"
+    },
+    {
+     "name": "Hand drums",
+     "pan": 50,
+     "width": 20,
+     "depth": 45,
+     "note": ""
+    },
+    {
+     "name": "Didgeridoo, drone",
+     "pan": 0,
+     "width": 45,
+     "depth": 55,
+     "note": "mono under 150 Hz"
+    },
+    {
+     "name": "Long reverb",
+     "pan": 0,
+     "width": 95,
+     "depth": 80,
+     "note": "low cut 300 Hz"
+    },
+    {
+     "name": "Nature",
+     "pan": 0,
+     "width": 100,
+     "depth": 95,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The echo you play",
+   "basis": "estimate",
+   "text": "The return that defines the style. Taught in two places in like form; delay time and duck are ours. Everything between the delay's output and its input runs again on each repeat, so small amounts add up.",
+   "blocks": [
+    {
+     "name": "Send, per hit",
+     "set": "opened by hand or automation, 0 dB for one hit",
+     "why": "only chosen moments"
+    },
+    {
+     "name": "Low cut",
+     "set": "200 Hz, 12 dB an octave",
+     "why": "no bass builds up in the loop"
+    },
+    {
+     "name": "High cut",
+     "set": "5 kHz, down to 1.5 kHz for depth",
+     "why": "each repeat darker, so farther"
+    },
+    {
+     "name": "Delay",
+     "set": "dotted eighth (500 ms), feedback 30 %",
+     "why": "dies in three repeats if you leave it"
+    },
+    {
+     "name": "Tape or tube drive",
+     "set": "1 to 3 dB, wobble under 0.3 %",
+     "why": "repeats melt together"
+    },
+    {
+     "name": "Limiter",
+     "set": "ceiling -6 dBFS",
+     "why": "a runaway stays harmless"
+    },
+    {
+     "name": "Return channel",
+     "set": "send into itself, by hand, up to full",
+     "why": "holds the echo as long as you like"
+    },
+    {
+     "name": "Duck from the voice or chop",
+     "set": "3 to 6 dB, release 150 to 300 ms",
+     "why": "steps back while the dry part plays"
+    },
+    {
+     "name": "Fader",
+     "set": "10 to 14 dB under the dry part, up for solos",
+     "why": "part of the melody"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "For a bass on A1 (55 Hz). The middle from 300 Hz to 3 kHz is left open on purpose: that is where the echoes are heard.",
+   "rows": [
+    {
+     "name": "Bass",
+     "from": 38,
+     "to": 500,
+     "core": [
+      41,
+      100
+     ],
+     "note": "round, harmonics up to 400 Hz"
+    },
+    {
+     "name": "Kick",
+     "from": 60,
+     "to": 150,
+     "core": [
+      70,
+      100
+     ],
+     "note": "short, dry"
+    },
+    {
+     "name": "Snare, rim",
+     "from": 180,
+     "to": 7000,
+     "core": [
+      200,
+      2500
+     ],
+     "note": ""
+    },
+    {
+     "name": "Chop",
+     "from": 250,
+     "to": 5000,
+     "core": [
+      400,
+      2000
+     ],
+     "note": "narrow on purpose"
+    },
+    {
+     "name": "Voice, melodica",
+     "from": 150,
+     "to": 7000,
+     "core": [
+      400,
+      3000
+     ],
+     "note": ""
+    },
+    {
+     "name": "Struck and bowed strings",
+     "from": 180,
+     "to": 8000,
+     "core": [
+      400,
+      3500
+     ],
+     "note": ""
+    },
+    {
+     "name": "Drone",
+     "from": 60,
+     "to": 1500,
+     "core": [
+      100,
+      500
+     ],
+     "note": "low cut 100 Hz while the bass plays"
+    },
+    {
+     "name": "Echoes",
+     "from": 200,
+     "to": 5000,
+     "core": [
+      400,
+      2000
+     ],
+     "note": "darker with each round"
+    },
+    {
+     "name": "Hats",
+     "from": 3000,
+     "to": 12000,
+     "core": [
+      5000,
+      9000
+     ],
+     "note": "dull"
+    },
+    {
+     "name": "Nature, noise",
+     "from": 200,
+     "to": 12000,
+     "core": [
+      1000,
+      6000
+     ],
+     "note": "bed"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How an echo lives",
+   "basis": "worked",
+   "text": "Level of each repeat against the first, one every 500 ms (dotted eighth at 90). Fall per repeat = 20 x log of the feedback: 30 % gives 10.5 dB, 50 % 6 dB. In the third line a hand lifts the send into itself for four repeats and then takes it away. A loop with saturation can run away just under 100 %.",
+   "low": -36,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Feedback 30 %",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -10.5
+      ],
+      [
+       1000,
+       -20.9
+      ],
+      [
+       1500,
+       -31.4
+      ]
+     ],
+     "text": "gone after 1.5 s"
+    },
+    {
+     "name": "Feedback 50 %",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -6.0
+      ],
+      [
+       1000,
+       -12.0
+      ],
+      [
+       1500,
+       -18.1
+      ],
+      [
+       2000,
+       -24.1
+      ],
+      [
+       2500,
+       -30.1
+      ],
+      [
+       3000,
+       -36.1
+      ]
+     ],
+     "text": "3 s"
+    },
+    {
+     "name": "Ridden by hand",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -6.0
+      ],
+      [
+       1000,
+       -6.9
+      ],
+      [
+       1500,
+       -6.9
+      ],
+      [
+       2000,
+       -6.9
+      ],
+      [
+       2500,
+       -7.9
+      ],
+      [
+       3000,
+       -13.9
+      ],
+      [
+       3500,
+       -24.3
+      ],
+      [
+       4000,
+       -34.8
+      ]
+     ],
+     "text": "held for 2.5 s, then let go"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Bass against the kick",
+   "sweet": "peak equal, slow meter 2 to 4 dB over it",
+   "range": "peak -3 to +2 dB",
+   "below": "floor missing",
+   "above": "kick is only a click",
+   "basis": "estimate",
+   "moves": "in psydub 1 dB lower, with a deeper kick"
+  },
+  {
+   "name": "Echo time",
+   "sweet": "dotted eighth (500 ms), or about 0.7 s in a triplet feel",
+   "range": "eighth to dotted quarter (333 to 1000 ms)",
+   "below": "slap, no space",
+   "above": "the thread to the hit is lost",
+   "basis": "several",
+   "moves": "triplet times at 90: 444 and 889 ms"
+  },
+  {
+   "name": "Feedback set in the delay",
+   "sweet": "about 30 %, the rest by hand",
+   "range": "20 to 60 %",
+   "below": "one dry repeat",
+   "above": "runs away as soon as the hand helps",
+   "basis": "once"
+  },
+  {
+   "name": "Repeats of a throw",
+   "sweet": "4 or 5",
+   "range": "2 to 12, more for a build",
+   "below": "no trail",
+   "above": "covers the next phrase",
+   "basis": "once"
+  },
+  {
+   "name": "Filters in the loop",
+   "sweet": "low cut 200 Hz, high cut 5 kHz",
+   "range": "100 to 500 Hz, 1.5 to 8 kHz",
+   "below": "boom and hiss grow with each round",
+   "above": "telephone, can be the aim",
+   "basis": "once"
+  },
+  {
+   "name": "Three taps of a tape echo",
+   "sweet": "36, 69 and 100 % of the longest time",
+   "range": "30 to 42 %, 60 to 75 %, 100 %",
+   "below": "repeats crowd at the start",
+   "above": "two heads sound as one",
+   "basis": "published",
+   "moves": "ratios of an old machine, its longest time 489 ms. With the longest at 500 ms: 180, 345, 500"
+  },
+  {
+   "name": "Low cut into the spring",
+   "sweet": "200 to 300 Hz",
+   "range": "150 to 500 Hz",
+   "below": "booms and jumps",
+   "above": "thin rattle",
+   "basis": "estimate",
+   "moves": "never leave lows in a spring"
+  },
+  {
+   "name": "Spring under the dry drums",
+   "sweet": "-18 to -12 dB",
+   "range": "-24 to -6 dB",
+   "below": "unheard",
+   "above": "bathroom, snare loses its front",
+   "basis": "estimate"
+  },
+  {
+   "name": "Duck of the bass from the kick",
+   "sweet": "0 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "no fault",
+   "above": "the bass stops singing",
+   "basis": "estimate",
+   "moves": "move the note first"
+  },
+  {
+   "name": "All returns against the whole mix",
+   "sweet": "-12 to -10 LU",
+   "range": "-16 to -6 LU",
+   "below": "a dry band",
+   "above": "fog, the floor is gone",
+   "basis": "estimate",
+   "moves": "wetter only while bass or drums rest"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter",
+   "sweet": "12 to 15 dB",
+   "range": "10 to 18 dB",
+   "below": "breath is gone",
+   "above": "rimshot or runaway stands alone",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, full part",
+   "sweet": "-12 to -9 LUFS short-term",
+   "range": "-16 to -8 LUFS",
+   "below": "low in a set, fine at home",
+   "above": "echoes come up to the front, no depth left",
+   "basis": "estimate",
+   "moves": "roots dub nearer -13, psydub for a floor -10"
+  }
+ ],
+ "right": [
+  "Bass and drums alone stand for two minutes without any effect.",
+  "Mute all returns: the track is bare, but still in balance. Open them: the room opens behind the drums, and the drums do not move.",
+  "No repeat is ever louder than the snare, and none has lows or hiss that the first did not.",
+  "Every guest leaves a trail, and it is gone or low when the next one enters.",
+  "The limiter in the echo loop works only during builds.",
+  "On a small speaker you can hum the bass line."
+ ],
+ "faults": [
+  {
+   "hear": "the echo explodes",
+   "cause": "total feedback past 100 %, or a resonance in the loop",
+   "fix": "limiter last in the loop, ride down earlier, take out the narrow tone"
+  },
+  {
+   "hear": "each repeat is harsher",
+   "cause": "no high cut in the loop, digital clipping",
+   "fix": "high cut 3 to 5 kHz, soft saturation, more headroom"
+  },
+  {
+   "hear": "thick, boomy cloud under the bass",
+   "cause": "lows in echo, spring or hall",
+   "fix": "low cut 200 to 400 Hz in front of every effect"
+  },
+  {
+   "hear": "it is wet and has no depth",
+   "cause": "everything has the same reverb",
+   "fix": "floor dry, echoes middle, atmosphere far (front-to-back)"
+  },
+  {
+   "hear": "the spring twangs on each drum",
+   "cause": "hard fronts hit it",
+   "fix": "feed it less, soften the fronts or roll off its top, or print one good twang"
+  },
+  {
+   "hear": "echo and chop make a mess",
+   "cause": "both busy at the same time",
+   "fix": "feed only every second or fourth chop, duck the return"
+  },
+  {
+   "hear": "the long reverb lies on top of the echo like a lid",
+   "cause": "two long spaces at once",
+   "fix": "short reverb with long echo, or long reverb with no echo"
+  },
+  {
+   "hear": "world instruments sound pasted on",
+   "cause": "dry samples from many rooms, or slightly other pitch",
+   "fix": "one common send, tune to the bass, low cut each"
+  },
+  {
+   "hear": "the performance is lively, the end is ragged",
+   "cause": "moves mixed with accidents",
+   "fix": "print returns apart and edit them after the pass"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Roots dub",
+   "change": "Played bass and kit, 70 to 80. Mute whole channels, return only single strokes. Snare through spring as an effect. Guitar chops through spring, phaser and tape echo in a row, back to the desk and fed round once more. The spring box without its reverb serves as a fuzz."
+  },
+  {
+   "name": "Psydub, 80 to 110",
+   "change": "Sliding synthetic bass with rests, sidechain a little deeper (3 to 5 dB), squelches and voices as guests, wide atmosphere, sub to 45 Hz. The drop is a return of the floor, not of loudness."
+  },
+  {
+   "name": "Group for world instruments",
+   "change": "Three small groups: drones, strings, percussion, all into one. One reverb send for them: percussion low, didgeridoo medium, struck and bowed strings full. EQ before and after the reverb, a slight drawn pump, and the return goes back into the same group, so that one fader moves players and room."
+  },
+  {
+   "name": "Dub by switches",
+   "change": "Four mute switches in front of the effects decide which sound feeds the spring, the reverb or the echo. No faders needed, moves are exact, and it works live (live-electronic-set)."
+  },
+  {
+   "name": "Two echoes that differ",
+   "change": "One at a dotted eighth, dark, left. One at a quarter triplet (444 ms), thinner, right. Feed each part to one only. Together they weave, on the same part they blur."
+  },
+  {
+   "name": "Dub techno",
+   "change": "Chords through a band-pass near 450 Hz, dotted eighth echo, short reverb, steady kick. For the numbers see techno."
+  },
+  {
+   "name": "Drawn instead of played",
+   "change": "Automation of send and feedback per hit. Exact and repeatable, a little stiff: move each point by ear, never copy the same throw twice."
+  }
+ ],
+ "notes": [
+  "Percent scales of feedback differ between tools. Count repeats: until 30 dB down it takes about 3 at 30 %, 5 at 50 %, 10 at 70 %, 16 at 80 %.",
+  "The heads of an old three-head tape echo stand at 1 to 1.9 to 2.75. They never all fall on straight note values: put the last on the beat grid and the others swing round it. That is its groove.",
+  "Echo times count from the part, not only from the tempo. If the repeats land on the snare, shorten the time by 10 to 20 ms or take a triplet value.",
+  "For sliding pitch change the time of a tape-style delay while it sounds. Small slow moves carry other parts, large ones are an effect.",
+  "When you compare with a reference, check its tuning. If it is tuned to another pitch (432 in place of 440 Hz is 32 cents lower), side by side both sound a little wrong.",
+  "Mute points work best on 2 and 4 or on the off-beat, a little before the hit.",
+  "Left for mastering: 2 to 4 dB of loudness, a ceiling, perhaps tape colour. Deep space suffers first from limiting, since the echoes rise. Runaways, boomy springs and a bass without harmonics belong here (preparing-for-mastering)."
+ ],
+ "refs": [
+  {
+   "name": "Tempo and genre, Learning Music, Ableton",
+   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Roland RE-201 Space Echo Manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/33538271334164-Roland-RE-201-Space-Echo-Manual",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "delay-as-space",
+  "throws-and-tails",
+  "reverb-types",
+  "delay-times",
+  "level-automation",
+  "front-to-back",
+  "electric-bass",
+  "live-electronic-set"
+ ],
+ "terms": [
+  "dub",
+  "psydub",
+  "psybient",
+  "dub reggae",
+  "reggae",
+  "downtempo",
+  "tape echo",
+  "spring reverb",
+  "skank",
+  "dub siren",
+  "dub delay",
+  "send into itself",
+  "90 BPM"
+ ]
+}

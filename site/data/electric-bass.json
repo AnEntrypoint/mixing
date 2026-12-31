@@ -1,0 +1,430 @@
+{
+ "slug": "electric-bass",
+ "title": "Electric bass",
+ "section": "parts",
+ "summary": "A played bass guitar is uneven by nature. Steady its level, line up the pickup signal with the amplifier, decide whether bass or kick owns the lowest octave, and give the line enough middle to be followed.",
+ "choose": "For bass guitar in rock, metal, pop, funk, soul, country, reggae and folk, and with small changes for the double bass. Programmed basses need less of this: synth-bass. If single notes are only too loud or too soft, clip gain and level rides come before any compressor.",
+ "why": "The string's fundamentals run from 41 Hz (low E) to about 260 Hz, with finger, pick and wood sound up to 3 kHz. Each note has another strength because of string, fret, hand and room, so its level wanders by 6 to 10 dB. A signal straight from the pickup (DI) is even and wide in frequency, an amplifier's speaker has a hump near 150 Hz and a deep dip around 500 Hz. That dip is what makes a bass sound finished, because voice, guitars and snare live there.",
+ "steps": [
+  "Clean the track. Cut noise between phrases, tighten the notes that miss the kick, check the tuning of long notes (timing-and-tuning). Hum: see noise-and-hum, since a notch at 50, 60 or 100 Hz weakens the notes that sit there.",
+  "If you have DI and amplifier, line them up. A microphone 15 to 30 cm from the speaker is 0.4 to 0.9 ms late. Flip the polarity of one, delay the DI until the sum is thinnest, flip back. Now it is fullest.",
+  "Even out by hand first: lower the few notes that jump out by 2 to 5 dB, raise the swallowed ones. Listen to the line at low volume and follow it without the drums.",
+  "High-pass at 25 to 35 Hz, 12 or 18 dB an octave. For a five-string (low B, 31 Hz) no higher than 25 Hz.",
+  "Compress: 2:1 to 4:1, attack 10 to 20 ms, release about 100 ms, threshold for 4 to 5 dB of gain reduction on loud notes. Listen for the start of the note: it should still thump. If it goes dull, lengthen the attack.",
+  "Shape a DI like a speaker: a wide cut around 500 Hz, a gentle shelf down from 3 kHz, a wide lift at 100 to 120 Hz. With an amplifier track you need much less: 1 to 3 dB out at 200 to 400 Hz if it clouds the guitars.",
+  "Decide who owns the bottom, with the kick playing. Either the kick is short and clicky and the bass fills 40 to 100 Hz, or the kick has the weight at 50 to 80 Hz and the bass is thinned below 60 to 80 Hz. Don't boost both in one place.",
+  "Make the line readable: +2 to 4 dB, wide, somewhere from 700 Hz to 1.5 kHz. In a wall of guitars use a driven copy of the bass, filtered to 100 Hz to 2 kHz and 8 to 14 dB under it.",
+  "Set the level with drums and voice. Raise the bass until the song stands on it, then lower it until you miss it, and stop just above. Then ride it: 1 to 3 dB up in runs and in loud choruses where the mix bus compressor holds it down.",
+  "If the kick still sinks, duck the bass by 2 to 3 dB on each kick. Play on a small speaker and in mono at the end: the line must stay."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "Bass guitar in a dense band mix",
+   "basis": "estimate",
+   "text": "Order and starting values. Times and splits are taught, the amounts on the copy are ours.",
+   "blocks": [
+    {
+     "name": "Clip gain",
+     "set": "loud notes -2 to -5 dB",
+     "why": "the compressor no longer lurches"
+    },
+    {
+     "name": "High-pass",
+     "set": "30 Hz, 12 dB an octave",
+     "why": "rumble and handling noise away"
+    },
+    {
+     "name": "Compressor",
+     "set": "3:1, attack 15 ms, release 100 ms, 4 to 5 dB",
+     "why": "a steady floor, the thump stays"
+    },
+    {
+     "name": "EQ",
+     "set": "-2 dB at 300 Hz, +3 dB at 1 kHz, both wide",
+     "why": "less cloud, more line"
+    },
+    {
+     "name": "Driven copy",
+     "set": "high-pass 250 Hz, drive, low-pass 3 kHz, 8 to 14 dB under the clean one",
+     "why": "heard between guitars and on small speakers"
+    },
+    {
+     "name": "Second compressor on the bass group",
+     "set": "4:1 or more, slow attack, 2 to 3 dB",
+     "why": "holds clean and dirty together"
+    },
+    {
+     "name": "Ducker, key: kick",
+     "set": "2 to 3 dB, attack 2 ms, release 80 ms",
+     "why": "the kick speaks, nobody hears the dip"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "From pickup to speaker, and into the mix",
+   "basis": "once",
+   "text": "The first curve is one taught recipe that gives a clean pickup signal the shape of a bass cabinet. The second is our own milder start for a bass that already comes through an amplifier.",
+   "curves": [
+    {
+     "name": "Pickup signal made to sound like a cabinet",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 110,
+       "db": 4,
+       "q": 0.3
+      },
+      {
+       "shape": "bell",
+       "hz": 500,
+       "db": -8,
+       "q": 0.2
+      },
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": -4,
+       "q": 1
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 3000,
+       "db": -3
+      }
+     ]
+    },
+    {
+     "name": "Amplifier track in a rock mix (our estimate)",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -2,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": 3,
+       "q": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "What lies where",
+   "basis": "several",
+   "text": "Bass guitar with four strings in standard tuning. Move in steps of half a decibel in the low middle.",
+   "rows": [
+    {
+     "name": "Weight",
+     "from": 41,
+     "to": 100,
+     "core": [
+      50,
+      90
+     ],
+     "note": "low E to G. Shared with the kick"
+    },
+    {
+     "name": "Warmth",
+     "from": 100,
+     "to": 300,
+     "core": [
+      100,
+      200
+     ],
+     "note": "the note on normal speakers, too much booms"
+    },
+    {
+     "name": "Cloud, character",
+     "from": 200,
+     "to": 400,
+     "core": [
+      250,
+      350
+     ],
+     "note": "thin out with guitars, keep in a trio"
+    },
+    {
+     "name": "Hollow of a cabinet",
+     "from": 400,
+     "to": 800,
+     "core": [
+      450,
+      650
+     ],
+     "note": "15 to 20 dB under the hump at 150 Hz in a real cabinet"
+    },
+    {
+     "name": "Line, growl, pick",
+     "from": 700,
+     "to": 3000,
+     "core": [
+      800,
+      1500
+     ],
+     "note": "what a small speaker plays. Metal attack 2 to 3.5 kHz"
+    },
+    {
+     "name": "Strings and frets",
+     "from": 2000,
+     "to": 7000,
+     "core": [
+      2500,
+      5000
+     ],
+     "note": "slides, clank. Lift for slap and metal, lower for soul"
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "Two ways to hold a bass",
+   "basis": "estimate",
+   "text": "Loud notes at -6 dB. The gentle start takes 4 dB from them, the charts sound about 8 dB. Quiet notes stay as they are in both.",
+   "lines": [
+    {
+     "name": "Clean start, 2:1",
+     "kind": "down",
+     "threshold": -14,
+     "ratio": 2,
+     "knee": 6
+    },
+    {
+     "name": "Very steady, 4:1",
+     "kind": "down",
+     "threshold": -17,
+     "ratio": 4,
+     "knee": 6
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "High-pass",
+   "sweet": "25 to 35 Hz, 12 to 18 dB an octave",
+   "range": "none to 60 Hz",
+   "below": "rumble eats headroom",
+   "above": "the low E loses weight",
+   "moves": "60 Hz in metal where the kick owns the bottom",
+   "basis": "several"
+  },
+  {
+   "name": "Compressor ratio and reduction",
+   "sweet": "2:1 to 4:1, 4 to 5 dB on loud notes",
+   "range": "1.5:1 to 10:1, 2 to 12 dB",
+   "below": "notes come and go",
+   "above": "flat, no groove, fret noise comes up",
+   "moves": "5:1 and about 8 dB for a very steady chart sound",
+   "basis": "several"
+  },
+  {
+   "name": "Attack",
+   "sweet": "10 to 20 ms",
+   "range": "1 to 30 ms",
+   "below": "bends the wave, thump gone",
+   "above": "the reduction misses the note's front",
+   "moves": "longer with a second stage behind",
+   "basis": "several"
+  },
+  {
+   "name": "Release",
+   "sweet": "100 ms",
+   "range": "60 to 250 ms",
+   "below": "buzz on low notes",
+   "above": "the next note starts turned down",
+   "moves": "under 100 ms only with a hold or a slow attack",
+   "basis": "several"
+  },
+  {
+   "name": "Cut in the low middle",
+   "sweet": "-1 to -3 dB at 200 to 400 Hz",
+   "range": "0 to -8 dB, centre 180 to 600 Hz",
+   "below": "cloudy with guitars",
+   "above": "hollow, the line vanishes on small speakers",
+   "moves": "little in a trio, much with doubled guitars",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift for the line",
+   "sweet": "+2 to +4 dB at 700 Hz to 1.5 kHz",
+   "range": "0 to +8 dB, 500 Hz to 3.5 kHz",
+   "below": "felt but not followed",
+   "above": "clanky, fights voice and guitars",
+   "moves": "2 to 3.5 kHz with a pick or in metal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Driven copy, level under the clean bass",
+   "sweet": "-14 to -8 dB",
+   "range": "-20 to -3 dB",
+   "below": "no gain on small speakers",
+   "above": "the bass turns into a third guitar",
+   "moves": "higher in metal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Range of the driven copy",
+   "sweet": "100 Hz to 2 kHz, metal 250 to 400 Hz up to 2 to 5 kHz",
+   "range": "80 Hz to 6.5 kHz",
+   "below": "drive blurs the kick",
+   "above": "fizz over the guitars",
+   "moves": "see parallel-distortion",
+   "basis": "once"
+  },
+  {
+   "name": "Split into two tracks",
+   "sweet": "lows under 300 Hz, highs over 400 Hz, 24 dB an octave each",
+   "range": "150 to 600 Hz",
+   "below": "effects reach the lows",
+   "above": "the clean part is too thin to carry",
+   "moves": "the gap avoids a bump where they meet",
+   "basis": "once"
+  },
+  {
+   "name": "Duck under a recorded kick",
+   "sweet": "2 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "masked beater on long notes",
+   "above": "pumping that sounds odd in band music",
+   "moves": "dance and pop with programmed drums take more",
+   "basis": "once"
+  },
+  {
+   "name": "DI against microphone",
+   "sweet": "aligned, a delay of 0.4 to 0.9 ms taken out",
+   "range": "0 to 1 ms, by ear",
+   "below": "cannot be lower",
+   "above": "thin, hollow middle, at 2 ms plainly a comb",
+   "moves": "more with a reamp loop or a slow plug-in",
+   "basis": "several"
+  },
+  {
+   "name": "Bass peak under kick peak",
+   "sweet": "2 to 5 dB",
+   "range": "0 to 10 dB",
+   "below": "kick sinks",
+   "above": "a band without a floor",
+   "moves": "small when the bass leads (funk, reggae, soul), large with a clicky kick. Judge loudness by ear, not by peak",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Every note of the line can be named at a volume at which you can talk over the music.",
+  "The loudness of single held notes differs by no more than about 3 dB from the lowest string to the 12th fret.",
+  "Kick and bass both have a clear place: mute one and the other doesn't suddenly change its tone, only its room.",
+  "The gain reduction meter returns to zero between phrases and moves with the line, not on every fret noise.",
+  "In mono and on a phone the line stays, only the weight goes."
+ ],
+ "faults": [
+  {
+   "hear": "some low notes boom, others are missing",
+   "cause": "resonance of the instrument or the room, or a compressor that reacts to the middle",
+   "fix": "lower these notes by hand, or compress only the lowest band: about 8:1, 5 ms, 80 ms, 8 to 12 dB, then bring its level back"
+  },
+  {
+   "hear": "hollow bass when DI and amplifier play together",
+   "cause": "one arrives later or is upside down",
+   "fix": "align as in step 2, polarity first"
+  },
+  {
+   "hear": "buzz on long low notes",
+   "cause": "release faster than one wave, or an attack near zero",
+   "fix": "release 100 ms or more, attack 10 ms"
+  },
+  {
+   "hear": "the bass disappears when the guitars enter",
+   "cause": "only lows, no middle, or guitars reach down to 80 Hz",
+   "fix": "lift at 1 kHz, driven copy, guitars high-passed at 80 to 120 Hz"
+  },
+  {
+   "hear": "kick and bass sound like one lump",
+   "cause": "both have their hump at 60 to 100 Hz",
+   "fix": "give one of them that place, dip the other by 3 dB, duck lightly"
+  },
+  {
+   "hear": "clank and squeal jump out",
+   "cause": "compression and a treble lift raise fret noise",
+   "fix": "a dynamic dip at 2 to 5 kHz, or lower those moments by hand"
+  },
+  {
+   "hear": "the bass drops in the chorus",
+   "cause": "the mix bus compressor holds it down by 2 to 3 dB",
+   "fix": "raise it by automation, or cut the lows from the detector (detector-filters)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two compressors",
+   "change": "First high threshold and fast attack for the peaks, second with lower threshold and slow attack for the body, on the group, up to 8:1 or 10:1 in heavy music. Each works less, the sum is steadier (serial-compression)."
+  },
+  {
+   "name": "Metal, bass above the kick",
+   "change": "Kick alone under about 90 Hz, clean bass 95 to 285 Hz, amplifier 305 to 900 Hz, edge 950 Hz to 4.5 kHz, guitars from 85 Hz. Needed for fast double kicks: a long bass note under 80 Hz would blur them. The reverse of most dance music."
+  },
+  {
+   "name": "Funk, slap",
+   "change": "Less compression at a higher threshold, attack 20 to 30 ms, a fast limiter for the pops, dip at 300 to 500 Hz, lift at 2 to 4 kHz."
+  },
+  {
+   "name": "Soul, reggae, soft pop",
+   "change": "Bass is the lead of the rhythm. Roll off from 2 to 4 kHz, keep 80 to 200 Hz, slow optical compression, bass as loud as the kick or louder."
+  },
+  {
+   "name": "Double bass",
+   "change": "Microphone and pickup aligned, high-pass at 35 to 40 Hz, 2 to 3 dB of slow compression, dip at 150 to 250 Hz for boom, 700 Hz to 3 kHz for finger and wood. In a small jazz group it may stand up to 20 % off the middle."
+  },
+  {
+   "name": "Only a pickup signal, no character",
+   "change": "Run it through an amplifier or a cabinet simulation, or use the cabinet curve above with light drive."
+  },
+  {
+   "name": "Crushed copy and added octave",
+   "change": "For modern R&B: a hard-compressed parallel path and a generated octave below, until the played bass has the size of a long drum-machine note. Works when little else is under 200 Hz."
+  }
+ ],
+ "notes": [
+  "Low cuts and low shelves push up what sits next to them. If a low boost made the bass cloudy, take 1 to 2 dB out at 200 to 400 Hz.",
+  "For small speakers look between 250 Hz and 1 kHz. More at 50 Hz changes nothing there and costs headroom.",
+  "Notes at notch frequencies: 50 Hz hits the low G (49 Hz), 60 Hz the B (62 Hz), 100 Hz the G above (98 Hz). Automate the notch: full in the rests, off while such a note sounds.",
+  "An average-reading (RMS) detector gives a steadier level than a peak detector, since plucks don't rule it.",
+  "Release and distortion, calculated for 50 Hz, 4:1 and 12 dB over the threshold: 8 % at 10 ms, 2.5 % at 50 ms, 1.3 % at 100 ms. Slower attacks help.",
+  "Chorus and width only on the upper track of a split bass, never under 150 Hz.",
+  "New strings, a changed pick or an octave played higher solve more than 6 dB of EQ. If you can record again, do.",
+  "Reverb on a bass is rare. If the instrument seems pasted on, send only the part above 300 Hz to the short room of the drums, very low."
+ ],
+ "related": [
+  "kick-and-bass",
+  "acoustic-kick",
+  "synth-bass",
+  "bass-bands",
+  "serial-compression",
+  "parallel-distortion",
+  "harmonics-for-small-speakers",
+  "latency-and-alignment"
+ ],
+ "terms": [
+  "bass guitar",
+  "DI",
+  "direct signal",
+  "reamp",
+  "slap bass",
+  "double bass",
+  "upright bass",
+  "bass amp",
+  "bass cabinet",
+  "five-string",
+  "fretless"
+ ]
+}

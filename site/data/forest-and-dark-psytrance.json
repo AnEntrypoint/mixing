@@ -1,0 +1,621 @@
+{
+ "slug": "forest-and-dark-psytrance",
+ "title": "Forest and dark psytrance",
+ "section": "styles",
+ "summary": "A mix plan at 150 beats a minute for music made of moving texture: a short punchy kick and a plain bass hold the floor, and a crowd of strange sounds is kept apart by turns, distance and firm low cuts.",
+ "choose": "For forest, night and dark psytrance at 145 to 155 beats a minute, where texture leads and tunes are rare. The same plan serves faster kinds up to about 165 if all tails get shorter. If a melody or hook leads take full-on-psytrance or goa-trance. If there is no steady beat take ambient. For distorted kicks as the main sound see techno.",
+ "why": "Without a tune the ear follows movement in the sound. That movement often comes from chance: filters, pitch and gates that jump on each sixteenth. So levels jump too, resonances land anywhere, and very low notes fill the sub without being heard. An average reading tells little here. The mixer's work is to make each texture safe (no lows, no needles, no jumps in level) and then to stage them, one near, the others far, while kick and bass stay the same for minutes.",
+ "steps": [
+  "Note the times at 150: sixteenth 100 ms, eighth 200, dotted eighth 300, beat 400, bar 1600. Groups: kick and bass, drums and percussion, textures, night lead if there is one, voices, atmosphere, returns (channels with only reverb or echo).",
+  "Kick: full click and full body, then only a short, slightly boxy stab of tail. Over after 110 to 150 ms, weight at 48 to 58 Hz, peak -12 dBFS. Leave its 150 to 300 Hz alone at first: that knock is part of the style. Take 1 to 2 dB out only if the bass loses its line.",
+  "Bass: one root, short notes in sixteenths, fixed start phase, each silent before the next. Peak 1 to 2 dB under the kick. Silent for one sixteenth (100 ms) at each kick by a drawn shape. This pair stays unchanged, so spend the time here: everything above it will be uncertain.",
+  "Print the textures (record them as audio). Ones driven by chance never play the same twice, and a mix needs something that stands still. Then cut the best bars and set each piece with clip gain so that loud jumps are gone. A limiter that catches 3 to 6 dB of the worst jumps does the rest.",
+  "Low cut on every texture: 225 to 250 Hz, 24 dB an octave, resonance off. Croaks and growls made from very low notes put energy into the sub that small speakers hide. After it, mute and open the texture group: the bass must not get smaller.",
+  "Take the needles out. A band-pass that sweeps (it lets only one narrow zone through) sounds focused and pushes sharp highs. Behind it use a high shelf of -4 to -8 dB from 7 kHz, and a moving band at 2 to 5 kHz that reacts only to peaks, 3 to 6 dB (dynamic-eq).",
+  "Stage them. One texture leads: middle or slightly aside, dry, 5 dB under the kick. One answers: 9 dB under, aside, more room. All others go to the back: -14 dB or lower, darker, wide. When the next one takes over, swap the places by 4 to 6 dB within a bar.",
+  "Odd single sounds go into holes. Place each somewhere else, 40 to 80 % out, with one or two echoes at a dotted eighth. If a shot masks the snare or the first bass note, move it by a sixteenth before you touch its level.",
+  "Space: one short dark room (0.4 to 0.6 s) near, one long dark hall (3 to 5 s) far. Both low cut 300 to 400 Hz, high cut 4 to 5 kHz. Duck the hall, the atmosphere and the texture group from the kick: hall 6 dB, textures 3 dB, back after a sixth of the beat (67 ms).",
+  "Listen for five minutes without stopping. This style tires by its middle range. If you want to turn it down, find the texture that does it and lower it at 2 to 5 kHz. Then check in mono, since wide textures can vanish there."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance while one texture leads",
+   "basis": "estimate",
+   "text": "Peak of each part alone, the kick as measure. The order of the lower half changes with each scene, the first two rows never. Numbers are ours.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "-12 dBFS on the channel"
+    },
+    {
+     "name": "Bass",
+     "db": -1.5,
+     "note": "one root, first note 2 to 6 dB softer"
+    },
+    {
+     "name": "Leading texture or night lead",
+     "db": -5,
+     "note": "near, almost dry"
+    },
+    {
+     "name": "Snare or clap",
+     "db": -7,
+     "note": "short, dark, low cut 200 Hz"
+    },
+    {
+     "name": "Croaks, odd shots",
+     "db": -8,
+     "note": "one a bar"
+    },
+    {
+     "name": "Voice, speech",
+     "db": -9,
+     "note": "mostly half hidden"
+    },
+    {
+     "name": "Second texture",
+     "db": -9,
+     "note": "answers, aside"
+    },
+    {
+     "name": "Open hat or ride",
+     "db": -10,
+     "note": "less bright than in daytime styles"
+    },
+    {
+     "name": "Metal hits",
+     "db": -10,
+     "note": "long tail in the hall"
+    },
+    {
+     "name": "Percussion",
+     "db": -11,
+     "note": "wood and skin, clipped 4 dB"
+    },
+    {
+     "name": "Closed hat",
+     "db": -13,
+     "note": ""
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -13,
+     "note": "12 to 15 LU under the whole mix"
+    },
+    {
+     "name": "Drone",
+     "db": -16,
+     "note": "up to -8 in breaks"
+    },
+    {
+     "name": "Nature, far sounds",
+     "db": -18,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "A clearing at night",
+   "basis": "estimate",
+   "text": "From above, listener in front. A narrow dry road in the middle, everything else around it at different distances. Depth keeps the crowd apart where pitch can't.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 4,
+     "note": "mono, dry"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 10,
+     "note": "mono up to 150 Hz"
+    },
+    {
+     "name": "Snare",
+     "pan": 0,
+     "width": 10,
+     "depth": 24,
+     "note": "room 0.4 s"
+    },
+    {
+     "name": "Leading texture",
+     "pan": -10,
+     "width": 40,
+     "depth": 18,
+     "note": "dry over reverb 15 dB"
+    },
+    {
+     "name": "Second texture",
+     "pan": 45,
+     "width": 25,
+     "depth": 48,
+     "note": "8 to 10 dB"
+    },
+    {
+     "name": "Night lead",
+     "pan": 0,
+     "width": 35,
+     "depth": 20,
+     "note": "two layers, middle and sides"
+    },
+    {
+     "name": "Croak",
+     "pan": -60,
+     "width": 10,
+     "depth": 40,
+     "note": "echo to the other side"
+    },
+    {
+     "name": "Wood hits",
+     "pan": 35,
+     "width": 15,
+     "depth": 42,
+     "note": "pairs"
+    },
+    {
+     "name": "Metal hit",
+     "pan": 70,
+     "width": 20,
+     "depth": 75,
+     "note": "hall, 4 s"
+    },
+    {
+     "name": "Voice",
+     "pan": -25,
+     "width": 15,
+     "depth": 66,
+     "note": "low-pass 4 kHz"
+    },
+    {
+     "name": "Drone",
+     "pan": 0,
+     "width": 80,
+     "depth": 80,
+     "note": "dark"
+    },
+    {
+     "name": "Forest, insects",
+     "pan": 0,
+     "width": 100,
+     "depth": 96,
+     "note": "low cut 400 Hz"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A texture made safe",
+   "basis": "estimate",
+   "text": "The group that defines the style. The low cut and the lowered top behind a band-pass are taught, the other blocks and all amounts are ours.",
+   "blocks": [
+    {
+     "name": "Print",
+     "set": "4 to 16 bars of the best take, peaks evened by clip gain",
+     "why": "chance stops, mixing can start"
+    },
+    {
+     "name": "Low cut",
+     "set": "240 Hz, 24 dB an octave",
+     "why": "no hidden sub, bass keeps its place"
+    },
+    {
+     "name": "Limiter or fast compressor",
+     "set": "3 to 6 dB on the worst jumps",
+     "why": "resonances and random notes at one height"
+    },
+    {
+     "name": "EQ",
+     "set": "shelf -4 to -8 dB from 7 kHz, moving band 2 to 5 kHz up to 6 dB",
+     "why": "focus without needles"
+    },
+    {
+     "name": "Drive, optional",
+     "set": "low to medium, then the low cut once more",
+     "why": "tail comes forward, dirt between the notes"
+    },
+    {
+     "name": "Duck",
+     "set": "3 dB from the kick, release 67 ms",
+     "why": "the pulse stays readable"
+    },
+    {
+     "name": "Sends",
+     "set": "short room -15 dB for the near one, hall for the far ones",
+     "why": "distance tells them apart"
+    },
+    {
+     "name": "Fader and pan",
+     "set": "lead -5, second -9, others -14 dB and lower",
+     "why": "one leads at a time"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Three textures, corrected",
+   "basis": "estimate",
+   "text": "The first two are the taught cases: a sweeping band-pass is cut low and high, a croak loses its sub. The third is a drone that leaves the middle to the leading sound. Depths are ours.",
+   "curves": [
+    {
+     "name": "Sweeping band-pass",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 240,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 3200,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 7000,
+       "db": -6
+      }
+     ]
+    },
+    {
+     "name": "Croak",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 700,
+       "db": 2,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "Drone at the back",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 150,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 900,
+       "db": -4,
+       "q": 0.7
+      },
+      {
+       "shape": "low-pass",
+       "hz": 5000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "Textures can cover everything above 250 Hz, so give each scene a plan: which zone has the leading one, and which must others leave.",
+   "rows": [
+    {
+     "name": "Kick, weight",
+     "from": 45,
+     "to": 75,
+     "core": [
+      48,
+      58
+     ],
+     "note": "short stab"
+    },
+    {
+     "name": "Bass, root and octave",
+     "from": 41,
+     "to": 120,
+     "core": [
+      45,
+      60
+     ],
+     "note": "octave jumps at phrase ends"
+    },
+    {
+     "name": "Kick, knock",
+     "from": 120,
+     "to": 350,
+     "core": [
+      150,
+      280
+     ],
+     "note": "boxy by design, keep others out"
+    },
+    {
+     "name": "Bass, upper partials",
+     "from": 120,
+     "to": 400,
+     "core": [
+      130,
+      260
+     ],
+     "note": ""
+    },
+    {
+     "name": "Leading texture",
+     "from": 300,
+     "to": 5000,
+     "core": [
+      500,
+      2500
+     ],
+     "note": "moves inside it"
+    },
+    {
+     "name": "Second texture",
+     "from": 900,
+     "to": 7000,
+     "core": [
+      1500,
+      4000
+     ],
+     "note": "or below the first, never in the same zone"
+    },
+    {
+     "name": "Percussion, wood",
+     "from": 300,
+     "to": 4000,
+     "core": [
+      500,
+      1500
+     ],
+     "note": ""
+    },
+    {
+     "name": "Kick, click",
+     "from": 1500,
+     "to": 5000,
+     "core": [
+      2000,
+      4000
+     ],
+     "note": "full"
+    },
+    {
+     "name": "Hall, drone, far sounds",
+     "from": 250,
+     "to": 4500,
+     "core": [
+      300,
+      1200
+     ],
+     "note": "dark"
+    },
+    {
+     "name": "Hats, insects",
+     "from": 5000,
+     "to": 14000,
+     "core": [
+      6500,
+      10000
+     ],
+     "note": "the only bright layer"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut on textures and croaks",
+   "sweet": "225 to 250 Hz, 24 dB an octave",
+   "range": "120 to 500 Hz",
+   "below": "unheard sub eats the headroom and the bass",
+   "above": "thin insects, no body",
+   "moves": "a texture that plays without bass may go down to 80 Hz",
+   "basis": "several"
+  },
+  {
+   "name": "Top behind a band-pass sweep",
+   "sweet": "shelf -4 to -8 dB from 7 kHz",
+   "range": "0 to -15 dB",
+   "below": "needles at each turn of the filter",
+   "above": "dull, no focus",
+   "moves": "that it should be firm is taught, the figure is ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the kick",
+   "sweet": "110 to 150 ms",
+   "range": "90 to 200 ms",
+   "below": "no body, a stick",
+   "above": "covers the first bass note",
+   "moves": "100 ms is a sixteenth at 150",
+   "basis": "estimate"
+  },
+  {
+   "name": "Leading texture under the kick, peaks",
+   "sweet": "4 to 6 dB",
+   "range": "2 to 10 dB",
+   "below": "drums sink, floor is lost",
+   "above": "a beat with wallpaper",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance from the leading to the second texture",
+   "sweet": "4 to 6 dB",
+   "range": "2 to 10 dB",
+   "below": "two leaders, nothing to follow",
+   "above": "only one creature, soon dull",
+   "moves": "more distance in depth allows less in level",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiting of random jumps",
+   "sweet": "3 to 6 dB at the worst",
+   "range": "1 to 10 dB",
+   "below": "single notes stab",
+   "above": "the movement is flattened",
+   "moves": "drawn clip gain first, limiter second",
+   "basis": "estimate"
+  },
+  {
+   "name": "Duck on hall and atmosphere",
+   "sweet": "6 dB, release 67 ms",
+   "range": "2 to 12 dB",
+   "below": "haze over the kick",
+   "above": "breathes in the foreground",
+   "moves": "textures 3 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the two rooms",
+   "sweet": "0.4 to 0.6 s and 3 to 5 s",
+   "range": "0.2 to 8 s",
+   "below": "dry strip of samples",
+   "above": "a wall of fog",
+   "moves": "at 155 and more the short one down to 0.3 s",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo on odd shots",
+   "sweet": "dotted eighth, 300 ms, 1 to 3 repeats",
+   "range": "sixteenth (100 ms) to dotted quarter (600 ms)",
+   "below": "sounds like a flam",
+   "above": "fills the next hole",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter, full part",
+   "sweet": "10 to 12 dB",
+   "range": "8 to 14 dB",
+   "below": "dense beyond repair",
+   "above": "jumps left in textures",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, full part",
+   "sweet": "-9 to -7 LUFS short-term",
+   "range": "-11 to -6 LUFS",
+   "below": "smaller than its neighbours at night",
+   "above": "texture turns to noise, ear gives up",
+   "moves": "psytrance is taught with about -8",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Mute the textures: kick and bass carry on at the same strength. Open them: the pair does not sink.",
+  "At each moment you can point to one sound that leads.",
+  "The meter of the texture group moves by less than 6 dB between its loud and soft moments within one scene.",
+  "You can listen for ten minutes at working level without wanting to turn it down.",
+  "In mono each leading texture is still there, at most 3 dB softer."
+ ],
+ "faults": [
+  {
+   "hear": "a wall of noise over a beat",
+   "cause": "all textures equally near and equally loud",
+   "fix": "one leads, one answers, the rest 5 dB lower and into the hall"
+  },
+  {
+   "hear": "the bass gets weaker when a croak or growl plays",
+   "cause": "its lowest notes lie in the sub",
+   "fix": "low cut 250 Hz, 24 dB an octave, behind any drive"
+  },
+  {
+   "hear": "single stabs of treble",
+   "cause": "resonance passes 2 to 6 kHz",
+   "fix": "shelf down behind the filter, moving band, or limit the range of the sweep"
+  },
+  {
+   "hear": "one bar is far too loud, the next too soft",
+   "cause": "chance moved filter and level together",
+   "fix": "print and level by hand, then limit 3 dB"
+  },
+  {
+   "hear": "no longer dark although all sounds are",
+   "cause": "hats and noise too bright, or everything wide",
+   "fix": "hats -2 dB, their shelf from 9 kHz down 2 to 4 dB, narrow all but the far layer"
+  },
+  {
+   "hear": "the kick is a knock without weight",
+   "cause": "the boxy stab stands above the low part",
+   "fix": "cut 2 dB at 250 Hz, or clip the body and raise the kick"
+  },
+  {
+   "hear": "mud at 200 to 500 Hz in dense scenes",
+   "cause": "knock of the kick, bass partials, halls and drones add up",
+   "fix": "halls cut at 400 Hz, drones at 200 Hz while others play"
+  },
+  {
+   "hear": "scene changes sound like cuts in a tape",
+   "cause": "rooms change with the sounds",
+   "fix": "leave the two shared rooms on all the time, only the sounds change"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Night lead in two layers",
+   "change": "Layer one: metallic, through a driven band-pass, compressed at half mix, 5 % plate with its lows cut. Layer two: wide saw with many voices and little detune, resonant high-pass, hard clipping at about 70 % mix, reverb. Balance them, dip the low mids of one where the other has them, then drive the pair by bands, add a dull echo at low mix and a second low cut, since the drive brings back what you removed."
+  },
+  {
+   "name": "Filter in front of the drive or behind it",
+   "change": "In front: the dirt changes with the sweep, acid and night colour. Behind: the sweep only opens and closes a steady sound, cleaner. Choose before you draw automation."
+  },
+  {
+   "name": "Dark but clean",
+   "change": "Hard, short night style near the plan of full-on-psytrance: snare back to -5, returns 3 dB lower, one metallic lead, no nature. Wins for large systems."
+  },
+  {
+   "name": "Deep and organic",
+   "change": "145 to 148, hall up to 6 s, textures lower by 2 dB, percussion of wood in front, hats almost gone. More distance between the rows."
+  },
+  {
+   "name": "Very fast",
+   "change": "From 155: sixteenth under 97 ms. Kick 90 to 110 ms, bass nearly all duck and very short, no long hall under the beat, echoes at an eighth. Leading texture 2 dB lower."
+  },
+  {
+   "name": "Held note, cut by a gate",
+   "change": "A volume gate (it opens and shuts in rhythm) with 5 to 10 ms edges makes a lead from one long tone. Put it behind the reverb for a dry chop, in front if the gaps should ring."
+  }
+ ],
+ "notes": [
+  "In a break textures may take the sub. Then draw the low cut: 80 Hz in the break, back to 240 Hz one bar before the kick returns.",
+  "Judge textures by peak and by short-term loudness together. A croak peaks high and sounds small, a drone the reverse.",
+  "The kick's shape decides how early the bass may return. A short stab of tail lets it back after 80 to 100 ms, a longer one after 110 to 130.",
+  "Random panning per note fills the picture for free. Keep it within 40 % each way on the leading sound, or it has no place.",
+  "Clip shots and wood hits by 4 to 8 dB. They differ so much in level that clipping glues them.",
+  "Noise from old recordings adds up in ten layers. Cut below 400 Hz and above 10 kHz on nature sounds and gate the rest.",
+  "References differ widely in tone here. Compare the low end and the 2 to 5 kHz zone with two or three finished tracks, not the whole curve.",
+  "Left for mastering: loudness, 1 to 3 dB of limiting, a wide move of 1 dB at 3 kHz if it still tires. A needle in one texture can't be removed there without dulling the snare."
+ ],
+ "related": [
+  "dynamic-eq",
+  "front-to-back",
+  "high-pass-filters",
+  "kick-and-bass-ducking",
+  "crowded-mix",
+  "full-on-psytrance",
+  "harshness",
+  "space-in-a-dense-mix"
+ ],
+ "terms": [
+  "forest psytrance",
+  "dark psy",
+  "darkpsy",
+  "night psytrance",
+  "night full-on",
+  "hi-tech psytrance",
+  "twilight psytrance",
+  "150 BPM",
+  "texture",
+  "squelch",
+  "croak"
+ ]
+}

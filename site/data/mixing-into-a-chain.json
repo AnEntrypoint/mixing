@@ -1,0 +1,403 @@
+{
+ "slug": "mixing-into-a-chain",
+ "title": "Mixing into a chain",
+ "section": "bus",
+ "summary": "Compressor, EQ or limiter are on the output from early on, and every fader move is made through them. What that changes, how to set it up so that it helps, and how to leave it again without the balance falling over.",
+ "choose": "For loud electronic music, where the push of kick and bass into the last stage is part of the sound, and for rock and pop engineers who know their bus compressor and always use the same one. Not for beginners: a heavy chain flatters the sound and hides what is wrong in the channels. Not for recorded acoustic music, where each part should be taken as clean as it is. In between lies the best habit for most: limiter loaded but off, switched on for a minute now and then.",
+ "why": "A compressor on the output answers each move. Raise the kick by 3 dB and at 2:1 it comes up by only half of that, while everything beside it goes down by the rest. You hear this at once and balance accordingly, so the finished mix fits its compressor. Added at the end the same compressor would overturn a balance that was made without it. The danger is the other side of the same coin: the balance is only right with the chain on, and loud plus dense seems better than it is.",
+ "steps": [
+  "Build a rough balance with an empty output, for the fullest section. Peaks at -10 to -6 dBFS.",
+  "Load the chain, light: a compressor with 2:1, 30 ms, automatic release, detector high-passed at 100 Hz. Set the threshold for 1 to 2 dB in the fullest section. No loudness gain. If it takes 5 dB, your levels are too hot: turn all channels down together, not the threshold up.",
+  "Behind it a limiter, switched off, with a simple ready setting. While you write or mix, its fine controls don't matter.",
+  "Lower the output of the chain until on and off are equally loud. Put the chain's bypass where you reach it with one key.",
+  "Mix. When a part won't come forward although you raise it, look at the meter: the chain is pushing back. Lower the others instead, or give the part EQ or a shorter length.",
+  "Every 20 to 30 minutes watch the reduction in the fullest section. It creeps up with every new part. Pull all channels down by the difference with one control in front of the bus, so that it returns to 1 to 2 dB.",
+  "Once an hour, and after each change to kick, bass or snare, switch the limiter on for a minute: 3 to 6 dB of drive, monitor down by the same. Does the kick keep its body? Does the snare still speak? Does the bass growl? Mend it in the channels, switch it off.",
+  "Once an hour bypass the whole chain at matched level. A small loss is right. If the mix collapses, a channel fault is being covered.",
+  "Check the step from break to full part with and without the chain. The full part is held down and the break is not, so without the chain the step is larger by the amount of reduction.",
+  "At the end: limiter and clipper off for the file that goes to mastering, the light compressor stays if you mixed through it. Then listen to that file from start to end. Send a second one with everything on as a guide."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "You raise the kick by 3 dB. What comes out?",
+   "basis": "worked",
+   "text": "At the moment of the hit, if the kick alone sets the reduction and stands over the threshold. The distance between kick and rest always grows by 3 dB. But the chain turns a lift of the kick into a drop of the rest. With a limiter the kick gets no louder at all.",
+   "head": [
+    "On the output",
+    "Kick",
+    "Everything else during the hit"
+   ],
+   "rows": [
+    [
+     "nothing",
+     "+3 dB",
+     "0 dB"
+    ],
+    [
+     "compressor 2:1",
+     "+1.5 dB",
+     "-1.5 dB"
+    ],
+    [
+     "compressor 4:1",
+     "+0.75 dB",
+     "-2.25 dB"
+    ],
+    [
+     "limiter",
+     "0 dB",
+     "-3 dB"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "When to have what on",
+   "basis": "estimate",
+   "text": "Working producers were asked about a limiter on the output while writing: some have it always on, some never, some only at the end, and several keep it loaded and switch it on for a check. The recommendations are ours.",
+   "head": [
+    "Stage",
+    "Compressor",
+    "Limiter",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Writing, open music",
+     "off",
+     "off",
+     "clean parts first"
+    ],
+    [
+     "Writing, loud electronic music",
+     "light or off",
+     "now and then, matched",
+     "bass and groove are written against it"
+    ],
+    [
+     "First balance",
+     "off",
+     "off",
+     "faders need straight answers"
+    ],
+    [
+     "Mix, chain school",
+     "on, 1 to 2 dB",
+     "off, on for tests",
+     "balance fits the glue"
+    ],
+    [
+     "Last hour",
+     "on or off, decided",
+     "on for the kick test",
+     "no surprise later"
+    ],
+    [
+     "File for mastering",
+     "on only if mixed into",
+     "off",
+     "room to work"
+    ],
+    [
+     "Listening copy",
+     "as in the mix",
+     "on, ceiling -1 dBTP",
+     "comparable for the client"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Break and drop, with and without the chain",
+   "basis": "estimate",
+   "text": "Loudness of a break and the full part that follows. The chain holds the full part by 3 dB and leaves the break alone. Take it off and the step grows from 4 to 7 dB. If the file goes out without the chain, set the break again for that.",
+   "x": "seconds",
+   "y": "LU, full part with chain = 0",
+   "low": -6,
+   "high": 4,
+   "lines": [
+    {
+     "name": "With the chain",
+     "points": [
+      [
+       0,
+       -4
+      ],
+      [
+       15.9,
+       -4
+      ],
+      [
+       16.1,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "text": "step of 4 dB"
+    },
+    {
+     "name": "Chain off",
+     "points": [
+      [
+       0,
+       -4
+      ],
+      [
+       15.9,
+       -4
+      ],
+      [
+       16.1,
+       3
+      ],
+      [
+       40,
+       3
+      ]
+     ],
+     "text": "step of 7 dB"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A chain to write into",
+   "basis": "once",
+   "text": "As one producer of electronic music runs it, each device doing very little and the whole matched to its bypass. It comes off for the final render.",
+   "blocks": [
+    {
+     "name": "Compressor",
+     "set": "detector hears only the low fundamental, very slight",
+     "why": "the rest dips under the low notes, a rounder bottom"
+    },
+    {
+     "name": "Trim",
+     "set": "back to the level before",
+     "why": "bypass stays fair"
+    },
+    {
+     "name": "Small EQ",
+     "set": "for each track, a little more low end or less mid",
+     "why": "shape"
+    },
+    {
+     "name": "Resonance tamer",
+     "set": "only around 500 Hz (elsewhere 250 Hz to 1 kHz)",
+     "why": "boxy zone"
+    },
+    {
+     "name": "Limiter, then clipper",
+     "set": "ceiling near 0 dBFS, loudness set by the gain in front",
+     "why": "shows how loud it could get"
+    },
+    {
+     "name": "Loudness meter, then gain down",
+     "set": "down to the level of the bypass, in one case 9.7 dB",
+     "why": "you hear sound, not loudness"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Reduction of the bus compressor while you mix",
+   "sweet": "1 to 2 dB in the fullest section",
+   "range": "0.5 to 4 dB",
+   "below": "you may as well leave it off",
+   "above": "faders stop answering",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1",
+   "range": "1.5:1 to 4:1",
+   "below": "little to learn from it",
+   "above": "parts can't come forward",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Level of the chain against its bypass",
+   "sweet": "equal, within 0.5 dB",
+   "range": "0 to 1 dB apart",
+   "below": "cannot be lower",
+   "above": "everything sounds good",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive of the limiter in a test",
+   "sweet": "3 to 6 dB, matched",
+   "range": "2 to 10 dB",
+   "below": "kick faults stay hidden",
+   "above": "all breaks, no hint",
+   "moves": "crush tests go further, see clip-to-zero",
+   "basis": "estimate"
+  },
+  {
+   "name": "How often to test",
+   "sweet": "once an hour for a minute",
+   "range": "every 20 min to once at the end",
+   "below": "a surprise at the end",
+   "above": "you mix into it after all",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "When to switch the chain on",
+   "sweet": "after the rough balance",
+   "range": "from the first sound to the last hour",
+   "below": "nothing to react to, thresholds never fit",
+   "above": "it overturns the balance",
+   "moves": "from the start only with a template you know",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction when the reduction has crept up",
+   "sweet": "all channels down by the excess",
+   "range": "1 to 6 dB",
+   "below": "a creeping pump",
+   "above": "you change the glue with every part",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peaks into the chain",
+   "sweet": "-10 to -6 dBFS",
+   "range": "-18 to -3 dBFS",
+   "below": "thresholds at the end of the knob",
+   "above": "always in reduction",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak level of single sounds rendered out of the session",
+   "sweet": "-3 dBFS, the same for all",
+   "range": "-6 to -0.3 dBFS",
+   "below": "uneven kit",
+   "above": "clipped later",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "With the chain bypassed at equal loudness the balance is the same mix, only looser.",
+  "A fader move of 1 dB on any side part is heard as 1 dB. On the kick it is heard as less, and you know why.",
+  "With the limiter on for a test, kick and bass still lead and the snare still speaks.",
+  "The reduction in the fullest section is the same tonight as this morning.",
+  "The file without the limiter was played from start to end, and break and drop still fit."
+ ],
+ "faults": [
+  {
+   "hear": "nothing comes forward however far you push it",
+   "cause": "the chain turns each lift into a drop of the rest",
+   "fix": "pull others down, lower all channels in front of the bus"
+  },
+  {
+   "hear": "great with the chain, thin without",
+   "cause": "loudness and density hide the balance",
+   "fix": "chain off, mend levels and low mids, then on again"
+  },
+  {
+   "hear": "the kick lost its body after mastering",
+   "cause": "never tested with a limiter",
+   "fix": "test today: clip or shorten the kick, duck the bass, 1 dB less snare"
+  },
+  {
+   "hear": "the drop is too loud against the break once the chain is off",
+   "cause": "the break was set through it",
+   "fix": "lower the full part or raise the break by the missing reduction"
+  },
+  {
+   "hear": "the chain works harder each day",
+   "cause": "new parts raise the sum",
+   "fix": "one control in front of the bus down, check the meter"
+  },
+  {
+   "hear": "EQ on the output keeps growing",
+   "cause": "you mix the whole through one tone knob",
+   "fix": "carry the move into the channels, EQ flat"
+  },
+  {
+   "hear": "mastering has nowhere to go",
+   "cause": "limiter or clipper printed",
+   "fix": "send the file without them"
+  }
+ ],
+ "variants": [
+  {
+   "name": "From the start, always the same",
+   "change": "A template with one compressor set for 2 dB when channels follow the marks in the template (mix-template). You learn its answer and never think of it. For people who mix often in one style."
+  },
+  {
+   "name": "Loaded but off",
+   "change": "The middle way and the best first habit: limiter bypassed, a minute each hour."
+  },
+  {
+   "name": "Only at the end",
+   "change": "Mix clean, then switch on what mastering will do and correct for an hour. Good for bands and recorded music."
+  },
+  {
+   "name": "Never",
+   "change": "Clean output to the last. Then at least one test before the export, or you leave the kick to chance."
+  },
+  {
+   "name": "Mix straight into the master",
+   "change": "In a small one-person production the final chain is on and the render is the release. Fast. The price: no fresh ear, and each late change moves the whole. Leave a night between, and render once without the limiter for later."
+  },
+  {
+   "name": "Write into it, take it off, begin again",
+   "change": "The chain keeps the mood up while you write. For the mix it is bypassed, and half of its EQ turns out not to be needed."
+  },
+  {
+   "name": "Listening copy only",
+   "change": "Clients expect loud copies, in rock at -7 to -6 LUFS, in rap near -9. A limiter on that copy, off for the real file. See loudness-while-mixing."
+  }
+ ],
+ "notes": [
+  "The rule to keep the output empty comes from recording bands, where each part should be caught as clean as possible. In music where loud bass and groove are composed, hearing something near the end result helps to decide. Neither is wrong if you know what the device does.",
+  "Never boost loudness on the output while writing. Leave the volume knob to do that.",
+  "Never fix on the output what belongs to one channel. A dip in the mids there also cuts kick, bass and lead.",
+  "First repair for a beginner's mix with a full output: take everything off and listen again.",
+  "The meter just before the gain match tells how loud the master could get. Read it, then forget it.",
+  "If a compressor stays on for the file to mastering, say so in the note that goes with it (preparing-for-mastering).",
+  "Chains with look-ahead delay the sound by several ms up to a tenth of a second. Take them off while anyone plays in (latency-and-alignment)."
+ ],
+ "refs": [
+  {
+   "name": "How & When To Use Mix Compression, June 1999",
+   "url": "https://www.soundonsound.com/techniques/how-when-use-mix-compression",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Crafting Loud Mixes That Sound Great",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "mix-bus-chain",
+  "limiting",
+  "clip-to-zero",
+  "level-matched-comparison",
+  "order-of-mixing",
+  "mixing-while-producing",
+  "preparing-for-mastering",
+  "lost-kick"
+ ],
+ "terms": [
+  "top-down mixing",
+  "mixing into a compressor",
+  "mixing into a limiter",
+  "master chain while mixing",
+  "bus compression",
+  "two-bus",
+  "rough master",
+  "listening copy"
+ ]
+}

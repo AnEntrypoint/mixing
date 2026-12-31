@@ -1,0 +1,408 @@
+{
+ "slug": "clip-to-zero",
+ "title": "Clip to zero",
+ "section": "dynamics",
+ "summary": "A way to build very loud mixes: many small clippers on groups instead of one hard-working limiter at the end. Each group loses its own useless tips, the sum arrives as an even block, and one control decides how loud it gets.",
+ "choose": "For electronic dance music, trap, hyperpop and modern metal, where loudness is part of the style and you finish the track yourself. Not for jazz, folk, orchestra, ballads or anything whose hits should stay taller than the rest. Not if a mastering engineer gets the file, unless that was agreed: open peaks can be cut later, cut ones never come back. If only one drum is too spiky, see clipping. If you do not know yet what is wrong with the mix, balance it first (static-mix).",
+ "why": "Peaks of different groups come at different moments. A limiter at the end answers each of them by turning down everything, so the kick loses force when the snare hits. A clipper on the snare group removes the same tip and nobody else moves. The reduction happens anyway, you choose where. And since each stage takes little, the overtones stay under the noise of the drums. The picture on the wave becomes square slowly, the ear follows later.",
+ "steps": [
+  "Finish the balance first with all clippers off, at a quiet level. Clipping does not repair a balance, it freezes it.",
+  "Sort the channels by importance, not only by instrument: kick and bass together; main snare and main hat; other percussion; main leads or voice; side synths; effects. Main drums and percussion feed one drum group, main leads and side synths one music group. See routing-and-groups.",
+  "Tie all single channels, not the groups, to one control fader. It moves everything in front of the clippers, so it changes how hard they work and not the balance. The output fader behind the clippers only changes volume. Keep these two apart.",
+  "Put a hard clipper on each subgroup and each main group, 8 times oversampling if the computer allows it, 4 if not. Choose one ceiling idea: 0 dBFS, or -6 dBFS if tools behind it are modelled on hardware. In 32-bit float both are the same mix.",
+  "Set them from the ground up. For each group lower the ceiling, or raise the gain into it, until you hear it, then go back 1 dB. Kick and bass get the least, 0 to 2 dB. Main snare and hat about 5 dB. Side percussion and side synths may take more.",
+  "Put one more clipper on the output at the ceiling. It should cut 0 to 2 dB on rare moments. Most of the time use it as a meter: it shows where groups still pile up.",
+  "Now crush it on purpose: 6 to 12 dB more into the output clipper, monitor turned down by as much. It is ugly. Listen to what steals from what: does the kick vanish on each snare, do two leads fight, is one range a solid wall? Repair that in the channels (clip, duck, 1 dB less, a wide dip in the mids). Repeat, then take the test off.",
+  "Raise the control fader in steps of 0.5 dB, with the loudness meter on short-term (the last 3 seconds). Match the monitor each time. Stop where the lead or the voice loses its clean edge, not where a number is reached. About -8 LUFS in the full part is common in club music.",
+  "Last comes a true peak limiter, 1 to 3 dB of work, ceiling as the target asks. For a file that goes to mastering switch off limiter and output clipper, and tell what the groups do.",
+  "Compare with the mix before clipping at equal loudness. If the old one breathes better, take 1 to 2 dB back at the control fader."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "The whole path",
+   "basis": "once",
+   "text": "From the single channel to the file. The structure and the order of who gets clipped how much are taught, in psytrance. The amounts at the ends of the chain are ours.",
+   "blocks": [
+    {
+     "name": "Single channels",
+     "set": "clean, balanced, all tied to one control fader",
+     "why": "loudness knob in front of everything"
+    },
+    {
+     "name": "Clippers on subgroups",
+     "set": "main snare and hat about 5 dB off the tips, percussion and side synths 4 to 8",
+     "why": "spikes go where they arise"
+    },
+    {
+     "name": "Clippers on main groups",
+     "set": "drums, music, effects 1 to 2 dB, kick and bass 0 to 2",
+     "why": "what adds up inside a family"
+    },
+    {
+     "name": "Output clipper",
+     "set": "ceiling 0 or -6 dBFS, 0 to 2 dB at rare moments",
+     "why": "meter and crush test"
+    },
+    {
+     "name": "Output fader",
+     "set": "as needed",
+     "why": "volume only"
+    },
+    {
+     "name": "True peak limiter",
+     "set": "1 to 3 dB, ceiling -1 dBTP for coded files, -0.3 for lossless",
+     "why": "the clipper is no safe ceiling"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "A ladder of peaks",
+   "basis": "estimate",
+   "text": "How high each group may peak after its clipper, in the fullest part. That kick and bass stay on top and side parts lowest is taught, the steps are ours. If all groups end at one height, nothing stands out.",
+   "unit": "dB peak, kick and bass group = 0",
+   "rows": [
+    {
+     "name": "Kick and bass",
+     "db": 0,
+     "note": "widest dynamics, hits the last limiter"
+    },
+    {
+     "name": "Main snare, main hat",
+     "db": -3,
+     "note": "seems equally loud after losing its tips"
+    },
+    {
+     "name": "Main lead or voice",
+     "db": -4,
+     "note": "voice: catch it with limiting, not clipping"
+    },
+    {
+     "name": "Side percussion",
+     "db": -8,
+     "note": "flat and dense, sounds louder than it reads"
+    },
+    {
+     "name": "Side synths",
+     "db": -9,
+     "note": ""
+    },
+    {
+     "name": "Effects, pads",
+     "db": -10,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Three ways to the same drive",
+   "basis": "measured",
+   "text": "One dance piece of ours with open peaks. The limiter alone gives least for each dB, the clipper most, but its true peak runs 0.6 to 2.9 dB over the set ceiling. Half and half ends between, with a safe peak and the limiter working only 3.7 to 7 dB instead of 6 to 12.",
+   "x": "dB that the peaks are pushed over the ceiling",
+   "y": "LUFS",
+   "low": -14,
+   "high": -7,
+   "lines": [
+    {
+     "name": "Limiter alone",
+     "points": [
+      [
+       4,
+       -13.1
+      ],
+      [
+       6,
+       -12.2
+      ],
+      [
+       8,
+       -11.5
+      ],
+      [
+       10,
+       -10.8
+      ],
+      [
+       12,
+       -10.1
+      ]
+     ],
+     "text": "-13.1 to -10.1 LUFS"
+    },
+    {
+     "name": "Half clipped, half limited",
+     "points": [
+      [
+       6,
+       -11.8
+      ],
+      [
+       8,
+       -10.9
+      ],
+      [
+       10,
+       -10.0
+      ],
+      [
+       12,
+       -9.0
+      ]
+     ],
+     "text": "-11.8 to -9.0 LUFS"
+    },
+    {
+     "name": "Clipper alone",
+     "points": [
+      [
+       4,
+       -12.1
+      ],
+      [
+       6,
+       -10.3
+      ],
+      [
+       8,
+       -8.7
+      ],
+      [
+       10,
+       -7.3
+      ]
+     ],
+     "text": "-12.1 to -7.3 LUFS"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What the crush test tells",
+   "basis": "estimate",
+   "text": "With 6 to 12 dB too much at the output. The first two are taught, the others follow the same logic.",
+   "head": [
+    "You hear",
+    "It means",
+    "Do in the channels"
+   ],
+   "rows": [
+    [
+     "Kick loses force on each snare",
+     "snare tip and kick add up",
+     "clip or duck the snare, start it a few ms later"
+    ],
+    [
+     "Two leads tear when together",
+     "same range, same moment",
+     "duck one, or part them with EQ"
+    ],
+    [
+     "A wall of mids",
+     "lead group too full at 300 Hz to 2 kHz",
+     "wide dip of 1 to 3 dB, which wins loudness too"
+    ],
+    [
+     "Everything growls with the bass",
+     "low end too high, or notes too long",
+     "bass 1 dB down, shorter tail"
+    ],
+    [
+     "Hats turn to sand",
+     "top too high, no oversampling",
+     "1 to 2 dB down, 8 times"
+    ],
+    [
+     "Nothing sticks out, all breaks alike",
+     "good",
+     "take the test off"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Loudness in the full part",
+   "sweet": "about -8 LUFS short-term, club music",
+   "range": "-12 to -6 LUFS",
+   "below": "you could have used one limiter",
+   "above": "leads lose their edge, kick turns square",
+   "moves": "quieter for open styles and voices",
+   "basis": "several"
+  },
+  {
+   "name": "Work of each clipper",
+   "sweet": "1 to 3 dB",
+   "range": "0.5 to 5 dB, side percussion 8",
+   "below": "no effect in the sum",
+   "above": "each group sounds small by itself",
+   "moves": "more on noise, less on tones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Off main snare and hat",
+   "sweet": "about 5 dB",
+   "range": "1 to 8 dB",
+   "below": "they poke the last limiter",
+   "above": "soft front, the groove flattens",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Off kick and bass",
+   "sweet": "0 to 2 dB",
+   "range": "0 to 3 dB",
+   "below": "no fault",
+   "above": "the engine of the track weakens",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clippers in a row",
+   "sweet": "3: subgroup, group, output",
+   "range": "2 to 4",
+   "below": "back to one hard worker",
+   "above": "delay and overtones add up",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Output clipper in normal use",
+   "sweet": "0 to 2 dB, now and then",
+   "range": "0 to 4 dB",
+   "below": "no fault",
+   "above": "you hear it on chords",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling",
+   "sweet": "0 dBFS, or -6 dBFS before tools modelled on hardware",
+   "range": "any, the same everywhere",
+   "below": "only the level changes in float",
+   "above": "over 0 dBFS the converter clips once more",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Step of the control fader",
+   "sweet": "0.5 dB",
+   "range": "0.2 to 1 dB",
+   "below": "no fault",
+   "above": "you jump past the good place",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Extra drive for the crush test",
+   "sweet": "6 to 12 dB",
+   "range": "4 to 15 dB",
+   "below": "faults stay hidden",
+   "above": "only noise, nothing to read",
+   "moves": "monitor down by the same",
+   "basis": "estimate"
+  },
+  {
+   "name": "Work left for the last limiter",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "you may have cut more than needed",
+   "above": "the groups were not tamed",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The needle of the last limiter moves steadily with the kick, not in jumps at odd moments.",
+  "At equal loudness the clipped mix holds the kick at the same force with and without the snare.",
+  "Move the control fader by 1 dB: the loudness changes by nearly 1 LU and the balance stays.",
+  "The leads are as clean as before at low volume.",
+  "On an oscilloscope the kick is still a wave with slightly flat ends, not a block."
+ ],
+ "faults": [
+  {
+   "hear": "small, flat, everything in one row",
+   "cause": "all groups are clipped as hard as each other",
+   "fix": "give kick and bass 2 dB less work, lower the ceiling of side groups"
+  },
+  {
+   "hear": "fizz over the whole mix",
+   "cause": "many stages without oversampling, or clipped cymbals",
+   "fix": "4 to 8 times on the drum and hat groups, cymbals on a path of their own"
+  },
+  {
+   "hear": "the bass growls on long notes",
+   "cause": "it is clipped by the group of kick and bass",
+   "fix": "clip the kick alone, then join them"
+  },
+  {
+   "hear": "the balance changes when you push",
+   "cause": "the control fader also moves the groups, or some channels are not tied to it",
+   "fix": "only single channels on it, all of them"
+  },
+  {
+   "hear": "louder, but the kick is gone",
+   "cause": "snare and percussion still take the room at the hit",
+   "fix": "crush test again, duck the percussion by the kick by 2 to 4 dB"
+  },
+  {
+   "hear": "it reads -6 LUFS and tires after a minute",
+   "cause": "you followed the number",
+   "fix": "2 dB back at the control fader, compare after a pause"
+  },
+  {
+   "hear": "the peak meter shows overs after the clipper",
+   "cause": "the wave between samples",
+   "fix": "true peak limiter last, never a clipper last"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Gain into one fixed ceiling",
+   "change": "The strict school: every channel and group has its clipper at 0 dBFS, and loudness is set only by the gain into it. Clear to run, heavy on the computer, and it tempts you to push everything."
+  },
+  {
+   "name": "Clip a little, press the sum",
+   "change": "With many layers leave most channels alone, take a little off kick, snare and bass, and let the rest of the loudness come at the end. Less work, less control. Good up to about -10 LUFS (our estimate)."
+  },
+  {
+   "name": "Clip on channels only",
+   "change": "No group clippers. Best for recorded drums: 2 to 4 dB on snare and toms, 1 to 2 on the kick. It keeps the groups open."
+  },
+  {
+   "name": "Limiters instead",
+   "change": "On voices, basses and pads put a limiter with 1 to 2 dB of work in place of the clipper."
+  }
+ ],
+ "notes": [
+  "Each step seems like nothing on its own. The sum is large. On our dance test piece 2 to 6 dB off the tips of each group let the last limiter work 7.3 instead of 10.5 dB for the same -10 LUFS.",
+  "Two groups that hit together may add up to 6 dB more than each alone. That is what the clippers on the main groups and on the output are for.",
+  "Sounds that poke out break at once while you mix, so you mend them long before the end. That is the best side effect of the method.",
+  "Limits show EQ faults too. When all is near the ceiling, a lead group with too many mids eats the room of the rest. Mending that makes the mix louder and cleaner.",
+  "Loudness is no goal by itself. Services turn a -8 LUFS file down to about -14, where it plays as loud as an open one, only flatter. Clubs and DJs are the reason to do it. See mixes-for-club-and-stream and loudness-while-mixing.",
+  "The mastering guide covers clipping and limiting of the finished stereo file."
+ ],
+ "related": [
+  "clipping",
+  "limiting",
+  "routing-and-groups",
+  "peaks-and-average-level",
+  "mix-bus-chain",
+  "quiet-mix",
+  "loudness-while-mixing",
+  "full-on-psytrance"
+ ],
+ "terms": [
+  "CTZ",
+  "loud mix",
+  "clipper on groups",
+  "staged clipping",
+  "VCA fader",
+  "loudness",
+  "LUFS",
+  "peak control",
+  "cascaded clipping",
+  "pre-clip gain"
+ ]
+}

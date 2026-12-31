@@ -1,0 +1,672 @@
+{
+ "slug": "electronic-kick",
+ "title": "Electronic kick",
+ "section": "parts",
+ "summary": "A kick from a synth, a drum machine or a sample: one low tone that falls fast in pitch, with a click in front. How to choose it, shape it by time instead of by EQ, balance click and thump, and set it in the mix.",
+ "choose": "For house, techno, trance, trap, drum and bass, pop, synthwave, lo-fi, and for any sample used in place of a drum. For a recorded bass drum with microphones, spill and rumble see acoustic-kick. If the kick is right alone and gone in the mix, start with lost-kick. If it fights the bass, start with kick-and-bass. Building one from nothing belongs to the sound design guide. If a sample needs more than three processors, change the sample.",
+ "why": "The pitch of the kick falls from several hundred Hz to about 50 in under 100 ms. So time and frequency are the same thing here: the first milliseconds are the click, the middle is the punch, the end is the sub. Shorten the end and you remove boom. Fade in the start and you remove click. Dip the middle and you remove chest. A volume shape does all this without turning the phase, while a low cut bends the wave and delays its lows. What carries a kick in a full mix is the thump, but what the ear finds first is the click. If the click is much taller than the thump, the peak meter is full and the kick is still small.",
+ "steps": [
+  "Choose with the bass and one busy part playing, at equal peak level. Try ten samples before you process one. Prefer plain ones: a kick with noise, reverb and heavy squashing baked in is hard to fit.",
+  "Look at one hit on an oscilloscope or in the editor. Read three things: height of the click against the body, where the tail ends, and the length of the last waves (20 ms is 50 Hz).",
+  "Set the length with the volume shape. End it by one to two sixteenths, at most half a beat, so that the bass has room. Listen for the moment at which it turns from boom to punch.",
+  "Round the first spike. If the very first instant stands out, pull it down with a tiny fade of 0.5 to 2 ms, zoomed in. Stop while the click is still there. Longer fades take the punch.",
+  "Balance click and body. Within 0 to 4 dB of each other is healthy, 10 dB is a fault. Too much click: clip it down to the body (clipping) or turn the click layer down. Too little: add a very short click sample, 10 to 18 dB under the peak of the kick, instead of more treble EQ.",
+  "Tune the tail to the bass if the two overlap (tuning-the-low-end). Then loop kick and bass and fit length and phase.",
+  "EQ last and little, in the full mix. A wide dip of 2 to 4 dB at 250 to 400 Hz if it sounds like cardboard. A lift of 1 to 3 dB at 2.5 to 4 kHz if it gets lost. A wide dip of 2 dB at 6 to 8 kHz if it is sharp instead of punchy. Small narrow dips at the partials of the bass. No low cut unless the analyser shows something below the note.",
+  "Put it at a peak of about -12 dBFS in the middle of the picture and build the mix around it. Clip 1 to 3 dB off its tips so that it doesn't steer the bus.",
+  "Print it: render one hit at mix level and use that audio everywhere, fills too. Every hit is then the same, and the fit with the bass stays."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Parts of a dance kick",
+   "basis": "estimate",
+   "text": "A house or trance kick with its tail near 50 Hz. In drum and bass and trap the weight moves up to 80 to 100 Hz. The useful click at 1 to 5 kHz is taught in several places, the other ends are partly ours.",
+   "rows": [
+    {
+     "name": "Weight, tail",
+     "from": 40,
+     "to": 70,
+     "core": [
+      45,
+      60
+     ],
+     "note": "length decides how much of it there is"
+    },
+    {
+     "name": "Punch",
+     "from": 80,
+     "to": 160,
+     "core": [
+      90,
+      130
+     ],
+     "note": "the hit in the chest, played by all mid-size speakers. Meets the bass here"
+    },
+    {
+     "name": "Box",
+     "from": 200,
+     "to": 600,
+     "core": [
+      250,
+      400
+     ],
+     "note": "cardboard, in the way of nearly everything"
+    },
+    {
+     "name": "Knock",
+     "from": 600,
+     "to": 1500,
+     "note": "wood, what a small speaker plays"
+    },
+    {
+     "name": "Click",
+     "from": 1000,
+     "to": 5000,
+     "core": [
+      2500,
+      4000
+     ],
+     "note": "finds the way through a dense mix"
+    },
+    {
+     "name": "Edge",
+     "from": 6000,
+     "to": 12000,
+     "note": "sharp more than punchy, belongs to the hats"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Volume shape by style",
+   "basis": "estimate",
+   "text": "Outline of the level over one hit. The shapes are taught for these styles, the exact values are ours. The tight one has click, body and tail in balance. The progressive one has a clear click, a dip where the body would be and a long tail. The round one has hardly any click and swells into a chesty middle.",
+   "low": -40,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Tight, fast dance music",
+     "points": [
+      [
+       0,
+       -3
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       40,
+       -2
+      ],
+      [
+       80,
+       -8
+      ],
+      [
+       110,
+       -18
+      ],
+      [
+       140,
+       -40
+      ]
+     ],
+     "text": "gone after 140 ms"
+    },
+    {
+     "name": "Progressive",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       -1
+      ],
+      [
+       25,
+       -8
+      ],
+      [
+       60,
+       -6
+      ],
+      [
+       150,
+       -8
+      ],
+      [
+       205,
+       -15
+      ],
+      [
+       245,
+       -40
+      ]
+     ],
+     "text": "about half a beat"
+    },
+    {
+     "name": "Round, minimal and deep",
+     "points": [
+      [
+       0,
+       -20
+      ],
+      [
+       12,
+       -7
+      ],
+      [
+       40,
+       0
+      ],
+      [
+       100,
+       -4
+      ],
+      [
+       160,
+       -15
+      ],
+      [
+       220,
+       -40
+      ]
+     ],
+     "text": "no click, chest"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How the pitch falls",
+   "basis": "estimate",
+   "text": "A measured techno kick fell about two octaves in 80 to 100 ms, its first wave lasted 6 ms. The first line follows that. A fast fall gives a click, a slow one a tom or a laser. Pitch that never settles cannot be tuned. The other two lines are ours.",
+   "y": "Hz",
+   "low": 0,
+   "high": 300,
+   "lines": [
+    {
+     "name": "House, techno, trance",
+     "points": [
+      [
+       0,
+       260
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       6,
+       160
+      ],
+      [
+       10,
+       135
+      ],
+      [
+       20,
+       105
+      ],
+      [
+       40,
+       76
+      ],
+      [
+       60,
+       62
+      ],
+      [
+       80,
+       54
+      ],
+      [
+       95,
+       50
+      ],
+      [
+       220,
+       50
+      ]
+     ],
+     "text": "flat at 50 Hz from 95 ms"
+    },
+    {
+     "name": "Drum and bass, dubstep",
+     "points": [
+      [
+       0,
+       300
+      ],
+      [
+       4,
+       220
+      ],
+      [
+       10,
+       160
+      ],
+      [
+       20,
+       120
+      ],
+      [
+       35,
+       98
+      ],
+      [
+       50,
+       90
+      ],
+      [
+       110,
+       88
+      ]
+     ],
+     "text": "stops at 90 Hz, short"
+    },
+    {
+     "name": "808 type",
+     "points": [
+      [
+       0,
+       150
+      ],
+      [
+       5,
+       90
+      ],
+      [
+       12,
+       62
+      ],
+      [
+       25,
+       50
+      ],
+      [
+       50,
+       46
+      ],
+      [
+       220,
+       45
+      ]
+     ],
+     "text": "settles at once, long tone"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Two usual corrections",
+   "basis": "estimate",
+   "text": "Starting curves, to be set in the full mix. First line: a dance kick that owns the bottom. Second line: a kick above a long sub bass, where the bottom belongs to the bass. The places are taught, the depths are ours.",
+   "curves": [
+    {
+     "name": "Kick owns the bottom",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 2700,
+       "db": 2,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 7000,
+       "db": -2,
+       "q": 0.7
+      }
+     ]
+    },
+    {
+     "name": "Kick above an 808 or sub",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 45,
+       "db": -8
+      },
+      {
+       "shape": "bell",
+       "hz": 95,
+       "db": 2,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": 2,
+       "q": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "By style",
+   "basis": "estimate",
+   "text": "Weight for house, drum and bass and trap, and the long and short shapes of trance styles are taught, the rest is our judgement.",
+   "head": [
+    "Style",
+    "Weight",
+    "Length",
+    "Click",
+    "Watch for"
+   ],
+   "rows": [
+    [
+     "House, deep house",
+     "45 to 60 Hz",
+     "150 to 230 ms",
+     "soft to medium",
+     "one low lift is enough"
+    ],
+    [
+     "Techno",
+     "45 to 60 Hz",
+     "120 to 250 ms, or with rumble behind",
+     "dark, top rolled off",
+     "rumble on its own lane"
+    ],
+    [
+     "Psytrance, full-on",
+     "45 to 55 Hz",
+     "90 to 140 ms",
+     "clear, 2 to 5 kHz",
+     "ends before the bass"
+    ],
+    [
+     "Progressive trance",
+     "45 to 55 Hz",
+     "200 to 260 ms",
+     "strong",
+     "first bass note"
+    ],
+    [
+     "Drum and bass, dubstep",
+     "80 to 110 Hz",
+     "60 to 120 ms",
+     "hard",
+     "sub back before the snare"
+    ],
+    [
+     "Trap, drill",
+     "80 to 150 Hz over the 808. Drill 45 to 70 Hz",
+     "80 to 150 ms",
+     "hard knock",
+     "who owns the bottom"
+    ],
+    [
+     "Pop",
+     "55 to 80 Hz",
+     "100 to 180 ms",
+     "clear, 3 to 5 kHz",
+     "voice at 200 to 400 Hz"
+    ],
+    [
+     "Synthwave",
+     "60 to 80 Hz",
+     "120 to 200 ms",
+     "medium, short gated room",
+     "bass carries the drive"
+    ],
+    [
+     "Lo-fi, boom bap",
+     "60 to 90 Hz",
+     "100 to 200 ms",
+     "dull, under 3 kHz",
+     "keep the dirt, tame the box"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Peak of the click against the body",
+   "sweet": "0 to 3 dB higher",
+   "range": "equal to 6 dB higher",
+   "below": "dull, gets lost among bright parts",
+   "above": "peak meter full, thump missing",
+   "moves": "more in dense, bright mixes",
+   "basis": "once"
+  },
+  {
+   "name": "Weight",
+   "sweet": "45 to 60 Hz, 80 to 100 Hz above a sub bass",
+   "range": "40 to 110 Hz",
+   "below": "felt only on big systems",
+   "above": "small, boxy",
+   "moves": "style decides",
+   "basis": "several"
+  },
+  {
+   "name": "Length",
+   "sweet": "one to two sixteenths",
+   "range": "60 ms to half a beat",
+   "below": "a tick",
+   "above": "covers the bass, slows the groove",
+   "moves": "longer in slow, sparse and progressive styles",
+   "basis": "several"
+  },
+  {
+   "name": "Fall in pitch to the tail",
+   "sweet": "40 to 100 ms",
+   "range": "20 to 150 ms",
+   "below": "dry knock",
+   "above": "sounds like a tom or a laser",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "none",
+   "range": "none to 30 Hz, 12 dB per octave",
+   "below": "no fault",
+   "above": "tail and body shrink against the click",
+   "moves": "above an 808 a shelf or cut at 40 to 60 Hz is right",
+   "basis": "several"
+  },
+  {
+   "name": "Main range of the click",
+   "sweet": "1 to 5 kHz, bite near 2.5 to 3 kHz",
+   "range": "800 Hz to 8 kHz",
+   "below": "knocks but does not cut through",
+   "above": "sharp, tires the ear, joins the hats",
+   "moves": "techno and lo-fi lower",
+   "basis": "several"
+  },
+  {
+   "name": "Dip in the box range",
+   "sweet": "2 to 4 dB at 250 to 400 Hz, Q about 1",
+   "range": "1 to 6 dB, up to 600 Hz",
+   "below": "cardboard",
+   "above": "hollow, no body on small speakers",
+   "moves": "one published techno recipe: 3 dB at 500 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Taken off the tips by a clipper",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "tips steer the bus",
+   "above": "square, small",
+   "moves": "about 5 dB if the click stands 10 dB over the body",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor, if any",
+   "sweet": "4:1, attack 3 to 4 ms, release 150 to 200 ms, 3 to 4 dB",
+   "range": "2:1 to 6:1, attack 1 to 30 ms, 1 to 6 dB",
+   "below": "under 1 ms of attack: front gone",
+   "above": "click grows, body shrinks",
+   "moves": "the longer the attack, the more click",
+   "basis": "published"
+  },
+  {
+   "name": "Fade-in of the low layer in a layered kick",
+   "sweet": "25 to 30 ms",
+   "range": "5 to 40 ms",
+   "below": "lows add to the click, messy start",
+   "above": "hole in the middle",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Added click sample against the kick, peak",
+   "sweet": "10 to 18 dB under",
+   "range": "6 to 24 dB under",
+   "below": "not heard",
+   "above": "two sounds",
+   "moves": "a click without low content, or it cancels",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At low volume you hear where each kick is, at high volume you feel it, and it never hurts.",
+  "On the wave the body is about as tall as the click.",
+  "Muting the kick takes away weight and pulse, not half of the mix's treble.",
+  "With bass playing, the peak of the pair is that of the kick, within 1 dB.",
+  "On a phone there is still a knock for each beat.",
+  "Every hit in the song has the same shape and peak, except in fills."
+ ],
+ "faults": [
+  {
+   "hear": "peaks high on the meter, sounds small",
+   "cause": "click 6 dB or more above the body",
+   "fix": "clip to the height of the body, then raise the kick by what you won"
+  },
+  {
+   "hear": "compression made it clickier",
+   "cause": "the attack lets the front pass and the body is pulled down",
+   "fix": "clipper for level, compressor only for shape. Or less than 3 dB"
+  },
+  {
+   "hear": "boomy",
+   "cause": "tail too long, not too loud",
+   "fix": "shorter volume shape. EQ only if one pitch rings"
+  },
+  {
+   "hear": "soft and late after a low cut",
+   "cause": "a steep filter delays the lows: 11.5 ms at 50 Hz for 48 dB per octave at 30 Hz",
+   "fix": "gentler, or none"
+  },
+  {
+   "hear": "too clicky with only the bass, right in the mix",
+   "cause": "you judge it bare",
+   "fix": "leave it. Decide the top only with everything playing"
+  },
+  {
+   "hear": "layered kick is hollow",
+   "cause": "bodies of two samples cancel",
+   "fix": "one layer for each moment, flip polarity, shift by 0.1 to 5 ms, or low-cut all but one"
+  },
+  {
+   "hear": "every hit sounds different",
+   "cause": "free-running oscillator",
+   "fix": "fixed start phase, or print one good hit"
+  },
+  {
+   "hear": "loses its hit after the limiter",
+   "cause": "limiter works on spikes, body gets shaved",
+   "fix": "less limiting, round the first spike, more room for the pair"
+  },
+  {
+   "hear": "drop feels weak",
+   "cause": "a reversed kick or a dense roll right before it",
+   "fix": "leave a tiny gap, or use a reversed bass note. Take lows out of the rolling kicks, not out of the first one after them"
+  },
+  {
+   "hear": "soft thump before the hit",
+   "cause": "linear-phase EQ or split rings ahead",
+   "fix": "normal phase on kicks"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Three layers, three jobs",
+   "change": "Click, punch and low tone, one sound for each moment. The low tone fades in over 25 to 30 ms, so it doesn't add to the hit. The punch (an octave higher) starts at once and is short. The click is a sample cut off after 5 to 20 ms. Low-cut the click at 500 Hz and the punch at 70. Set levels until it is nearly right, then EQ and compress. Compressor: long attack on the low layer, short on the punch."
+  },
+  {
+   "name": "Joined in time instead of stacked",
+   "change": "Cut click, body and tail from different kicks and set them one behind the other. At each seam the wave must go on in the same direction. Shift the next piece until it does. No cancelling, and each piece can be swapped."
+  },
+  {
+   "name": "Boom and click on one crossfader",
+   "change": "Two layers, the boom with a slightly slower start. One control sets the ratio, and you come back to it when the bass is in."
+  },
+  {
+   "name": "Clip first, then give the hit back",
+   "change": "For hard styles: clip deeply for tone, lay a short dry click over it, clip again at the same ceiling. More punch at the same peak."
+  },
+  {
+   "name": "Rumble behind a dry kick",
+   "change": "A copy into a fully wet reverb, shifted by an eighth, low-passed, ducked by the dry kick. The dry lane stays untouched. Full recipe on techno."
+  },
+  {
+   "name": "Small gap after the click",
+   "change": "Dip the volume by 2 to 4 dB for a few ms between click and body. The click stands apart and seems louder without a higher peak."
+  },
+  {
+   "name": "Limiter for rolls",
+   "change": "Rolls in sixteenths and faster pile up energy. A limiter with 1 to 3 dB of reduction keeps them even. Give rolls their own channel with the lows cut and a rising velocity."
+  }
+ ],
+ "notes": [
+  "A low cut in front of a compressor can still be right: if the kick holds energy below its note, the compressor would answer to that. Look first.",
+  "Tone changes come after the compressor or clipper once those are set. In front they change how hard it works (eq-before-or-after).",
+  "A lift and a cut around the same low frequency, as passive-type equalizers do, thickens a thin kick: more at 50 to 60 Hz, less at 120 to 200.",
+  "Alternate your kick with a trusted one on every other beat into one meter and scope. After ten minutes of one thud the ear has no judgement left, and this brings it back.",
+  "Compare kicks at equal peak to see which one gives more thump for its room, and at equal loudness to judge tone.",
+  "Several quiet kick layers add up: -7, -9 and -12 dB on three faders is one loud kick.",
+  "Solo the kick only to repair clicks and tails. Everything about level and tone is decided with the bass.",
+  "Reverb on a kick: none, or a short room of 0.2 to 0.4 s with its lows cut at 200 Hz. Gated rooms are a style of the eighties and of synthwave.",
+  "Take everything under about 240 Hz out of an intro and let it return with the first full bar: that kick feels far bigger at the same level.",
+  "5 and 6 inch speakers hide a tail that is too long. Look at the scope as well."
+ ],
+ "refs": [
+  {
+   "name": "How to mix low end in dance music, Audient",
+   "url": "https://audient.com/hi/tutorial/how-to-mix-low-end-in-dance-music/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "kick-and-bass",
+  "tuning-the-low-end",
+  "clipping",
+  "transient-shaping",
+  "lost-kick",
+  "drum-group",
+  "acoustic-kick",
+  "kick-and-bass-ducking"
+ ],
+ "terms": [
+  "kick drum",
+  "bass drum",
+  "808 kick",
+  "909",
+  "kick sample",
+  "click",
+  "punch",
+  "thump",
+  "kick EQ",
+  "kick layering",
+  "four on the floor",
+  "kick transient",
+  "kick tail"
+ ]
+}

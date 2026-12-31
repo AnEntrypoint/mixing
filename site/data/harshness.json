@@ -1,0 +1,450 @@
+{
+ "slug": "harshness",
+ "title": "Harshness",
+ "section": "eq",
+ "summary": "Harsh sound has too much between about 2 and 6 kHz, too suddenly or for too long. Find out which part does it and when, then use the mildest tool that fits: wide dip, moving band, or a change before the distortion.",
+ "choose": "Use this page for single parts and groups that hurt. For a whole mix that tires you, start at harsh-mix. If only the letter s is sharp, see de-essing. If it is one whistling tone, see resonances. If it crackles or fizzes from overload, no equalizer cures it: see clicks-and-distortion. If it hurts at every volume and with other people's music too, it is the speakers, the desk reflection or tired ears (monitoring-level, breaks-and-ear-health).",
+ "why": "The ear is most sensitive from about 2 to 5 kHz. On a loudness meter a tone at 3 kHz counts about 3 dB more than one at 1 kHz with the same peak. Screams, alarms and crying have their weight at 1 to 4 kHz, so sound there demands attention. Speech, guitar bite, snare crack and synth resonance all want this range as well. A small surplus that stays for minutes tires the listener, who then turns down. Yet the same range carries the words. So harshness is a matter of dose and time, not of a wrong frequency.",
+ "steps": [
+  "Rest your ears for five minutes and set your normal monitor level. Play a reference at the same loudness. If that hurts too, stop. Otherwise go on.",
+  "Turn up briefly, about 6 dB for ten seconds, in the fullest section. What hurts first is your suspect. Mute parts one after another until the pain is gone. First look at hats and percussion, driven guitars, resonant synths, voice, snare.",
+  "Ask when it hurts. Always: a fixed cut (step 4). Only on loud notes or words: a moving band (step 5). Only when all parts play: small cuts on several parts (step 6). Fizz behind a distortion: step 7.",
+  "Fixed: bell at 3 kHz, Q 1, -2 dB, with the full mix running. Move the centre between 2 and 6 kHz until the edge is gone and the part is still clear. Wide and shallow is better than deep: a deep cut takes the character away with the bite. If a single tone pierces, narrow it (Q 4 to 8, -3 to -5 dB).",
+  "Moving: a dynamic or multiband compressor on 2 to 5 kHz only. Ratio 3:1 to 4:1, attack 10 to 20 ms, release 50 to 100 ms. Lower the threshold until the meter shows 4 to 6 dB (2 to 3 on a group) on the hard passages and nothing on the soft ones. If it works all the time, the threshold is too low and a fixed cut is the better tool.",
+  "Many parts: keep 2 to 5 kHz for the lead. Take 1 to 3 dB there from cymbals first, then from guitars, synths and pads. In a string section or a stack of voices 1 dB each is enough, since it adds up.",
+  "Distortion: put a low-pass or a shelf behind the drive (new highs are made after any filter in front of it) and darken what goes in. For one shrill layer close the filter in that oscillator, not the filter of the whole sound.",
+  "Place the cure before delay and reverb, so that the hardness is not repeated and spread.",
+  "Check the opposite: match the loudness and bypass. If the voice lost its words or the snare its crack, take the cuts back by half. Then listen quietly. A mix that is dull when quiet was cut too far."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Kinds of hardness and where they sit",
+   "basis": "estimate",
+   "text": "Dark: the first place to look. Most of the places are taught, the borders are ours.",
+   "rows": [
+    {
+     "name": "Honk of brass, horns, small speakers",
+     "from": 1000,
+     "to": 3500,
+     "core": [
+      1000,
+      2500
+     ],
+     "note": "brass turns brighter with force: use a moving band"
+    },
+    {
+     "name": "Percussion and gritty synths piling up",
+     "from": 1200,
+     "to": 3000,
+     "core": [
+      1500,
+      2000
+     ],
+     "note": "full-range hits are the first suspects"
+    },
+    {
+     "name": "Resonant synth, acid line, FM",
+     "from": 1000,
+     "to": 6000,
+     "core": [
+      2500,
+      4000
+     ],
+     "note": "small and wide"
+    },
+    {
+     "name": "Strings, stacked",
+     "from": 1500,
+     "to": 3500,
+     "core": [
+      2000,
+      2500
+     ],
+     "note": "1 dB per section"
+    },
+    {
+     "name": "Voice, shouted or thin",
+     "from": 2000,
+     "to": 6000,
+     "core": [
+      2500,
+      5000
+     ],
+     "note": "moving band"
+    },
+    {
+     "name": "Open hat, percussion group",
+     "from": 1500,
+     "to": 6000,
+     "core": [
+      2000,
+      4500
+     ],
+     "note": "narrow, found by a sweep"
+    },
+    {
+     "name": "Sharp click of a kick",
+     "from": 3000,
+     "to": 10000,
+     "core": [
+      6000,
+      8000
+     ],
+     "note": "wide dip of 2 dB on the kick only"
+    },
+    {
+     "name": "Esses, rasp",
+     "from": 4000,
+     "to": 10000,
+     "core": [
+      5000,
+      8000
+     ],
+     "note": "see de-essing"
+    },
+    {
+     "name": "Fizz of distortion",
+     "from": 5000,
+     "to": 16000,
+     "core": [
+      7000,
+      12000
+     ],
+     "note": "low-pass, not a dip"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Three cures",
+   "basis": "estimate",
+   "text": "A resonant lead gets a shallow wide dip. A hat gets a steep low cut and one narrow dip. A driven guitar loses its fizz to a low-pass.",
+   "curves": [
+    {
+     "name": "Resonant lead",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -2.5,
+       "q": 0.9
+      }
+     ]
+    },
+    {
+     "name": "Open hat",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 500,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 3200,
+       "db": -5,
+       "q": 5
+      }
+     ]
+    },
+    {
+     "name": "Driven guitar",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3500,
+       "db": -2,
+       "q": 1.2
+      },
+      {
+       "shape": "low-pass",
+       "hz": 9000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "A band that acts only on hard passages",
+   "basis": "estimate",
+   "text": "The level inside 2 to 5 kHz, ratio 4:1. Below the threshold nothing changes, 8 dB over it 6 dB are taken off. A fixed cut of 6 dB would dull the soft phrases as well.",
+   "from": -48,
+   "lines": [
+    {
+     "name": "Band 2 to 5 kHz",
+     "kind": "down",
+     "threshold": -26,
+     "ratio": 4,
+     "knee": 6
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "When it hurts decides the tool",
+   "basis": "estimate",
+   "text": "Go down the list and take the first line that fits.",
+   "head": [
+    "You notice",
+    "Tool",
+    "Setting to begin with"
+   ],
+   "rows": [
+    [
+     "one note or one ringing tone",
+     "narrow cut",
+     "-4 dB, Q 6"
+    ],
+    [
+     "the whole part, always",
+     "wide cut",
+     "-2 dB at 3 kHz, Q 1"
+    ],
+    [
+     "loud notes and words only",
+     "moving band",
+     "2 to 5 kHz, 4:1, 15 ms, 80 ms"
+    ],
+    [
+     "the letter s only",
+     "de-esser",
+     "see de-essing"
+    ],
+    [
+     "sharp fronts of hits",
+     "soft clipper or transient tool",
+     "1 to 3 dB off the tips"
+    ],
+    [
+     "fizz behind drive",
+     "low-pass behind it",
+     "8 to 12 kHz, 12 dB per octave"
+    ],
+    [
+     "only with all parts playing",
+     "small cuts on the helpers",
+     "-1 to -2 dB at 2 to 5 kHz on three or four parts"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Fixed wide dip",
+   "sweet": "1 to 3 dB",
+   "range": "0.5 to 5 dB",
+   "below": "still hurts when loud",
+   "above": "dull, words and crack gone",
+   "moves": "a resonant synth keeps its character only with a small one",
+   "basis": "estimate"
+  },
+  {
+   "name": "Centre",
+   "sweet": "2 to 5 kHz",
+   "range": "1.5 to 8 kHz",
+   "below": "you take the body, nasal turns hollow",
+   "above": "you take air",
+   "moves": "percussion with gritty synths 1.5 to 2 kHz, resonant lines about 3 kHz",
+   "basis": "several"
+  },
+  {
+   "name": "Q of a wide dip",
+   "sweet": "0.7 to 1.5",
+   "range": "0.5 to 3",
+   "below": "the part goes duller as a whole",
+   "above": "only one edge is gone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Moving band on a voice, ratio",
+   "sweet": "4:1",
+   "range": "2:1 to 6:1",
+   "below": "hard words get through",
+   "above": "lisping, the voice jumps in tone",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Moving band, attack",
+   "sweet": "10 to 20 ms",
+   "range": "1 to 30 ms",
+   "below": "consonants go soft",
+   "above": "the first shout gets through",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Moving band, release",
+   "sweet": "50 to 100 ms",
+   "range": "30 to 250 ms",
+   "below": "flutter",
+   "above": "dull after each loud word",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Moving band, reduction",
+   "sweet": "4 to 6 dB on hard passages, none on soft ones",
+   "range": "1 to 8 dB",
+   "below": "no change",
+   "above": "lisping",
+   "moves": "2 to 3 dB on groups",
+   "basis": "once"
+  },
+  {
+   "name": "Narrow dip on an open hat",
+   "sweet": "2 to 4 kHz, 3 to 6 dB, Q 4 to 8",
+   "range": "1.5 to 8 kHz",
+   "below": "the body goes",
+   "above": "the shine goes",
+   "moves": "find it by sweep. One case lay near 4.1 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass on driven guitars",
+   "sweet": "8 to 12 kHz",
+   "range": "5 to 15 kHz",
+   "below": "blanket over the guitars",
+   "above": "fizz stays, more with each layer",
+   "moves": "on the guitar group. A cabinet falls off above 5 kHz already",
+   "basis": "several"
+  },
+  {
+   "name": "Dip on a kick click that rides over the mix",
+   "sweet": "-2 dB, wide, 6 to 8 kHz",
+   "range": "-5 to 0 dB",
+   "below": "ticks over everything",
+   "above": "kick vanishes on small speakers",
+   "moves": "its attack usually sits at 1 to 5 kHz",
+   "basis": "once"
+  },
+  {
+   "name": "Filter resonance of a synth",
+   "sweet": "up to 80 %",
+   "range": "0 to 100 %",
+   "below": "tame, no fault",
+   "above": "a hard region at 3 to 6 kHz",
+   "moves": "above 80 % watch that region with an equalizer behind it",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Turn up by 6 dB for ten seconds in the fullest section: it gets bigger, it does not sting.",
+  "At quiet level every word and the snare's crack are still there.",
+  "The moving band rests in soft passages. Its meter shows nothing there.",
+  "After 20 minutes at normal level you do not want to turn down.",
+  "Against a reference at the same loudness your 2 to 5 kHz is neither in front nor behind."
+ ],
+ "faults": [
+  {
+   "hear": "dull, and yet it still hurts",
+   "cause": "the top was turned down, the pain is at 3 kHz",
+   "fix": "shelf back to 0, wide dip at 2 to 5 kHz"
+  },
+  {
+   "hear": "the voice lisps or drops back at loud words",
+   "cause": "band too deep or too fast",
+   "fix": "ratio 3:1, 3 dB at most, attack 15 ms"
+  },
+  {
+   "hear": "hits went soft after an adaptive cut",
+   "cause": "it treats the attack as harshness",
+   "fix": "a little clipping behind it brings the density back"
+  },
+  {
+   "hear": "harsh echoes behind a smooth voice",
+   "cause": "the cure sits after the delay send",
+   "fix": "move it before, or treat the return"
+  },
+  {
+   "hear": "harsh although nothing is strong at 3 kHz",
+   "cause": "digital overload, folded frequencies or a clipped sample",
+   "fix": "see aliasing-and-oversampling and clicks-and-distortion"
+  },
+  {
+   "hear": "harsh only in mono or on small speakers",
+   "cause": "both play mainly the middle range",
+   "fix": "1 to 2 dB less at 2 to 4 kHz on the loudest helper, not on the lead"
+  },
+  {
+   "hear": "fizz comes back when the filter opens",
+   "cause": "the drive makes new highs after the filter",
+   "fix": "quiet low-pass without resonance at the end of the chain"
+  },
+  {
+   "hear": "the more low end is added the harsher it seems next day",
+   "cause": "you balanced a hard middle with bass",
+   "fix": "cut the middle, take the lift back"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Softer source",
+   "change": "Darker strings, another cymbal, a softer pick, a microphone without presence peak, a ribbon microphone for brass and hard voices. A peak at 2 to 6 kHz in the microphone makes brass and thin voices hard: correct that first."
+  },
+  {
+   "name": "In front of the drive",
+   "change": "Filter before the distortion, or a slow, light chorus before it. The chorus wins for short notes, because its delayed copies give each note a tail for the drive to work on."
+  },
+  {
+   "name": "A little saturation and then a filter",
+   "change": "An ugly fizz from hard-edged waves and FM can turn into a smooth edge. Works where less modulation alone did not."
+  },
+  {
+   "name": "Lift before, cut after",
+   "change": "Raise a range before a saturator and lower it by the same amount behind it: more density there without more level. Turned round it protects a range from the drive: lower 2 to 5 kHz before, restore it after. See eq-before-or-after."
+  },
+  {
+   "name": "Own moving band",
+   "change": "A bell on the harsh tone, its gain pulled down by an envelope follower on the same sound. Attack and release can be fitted to the movement of the part."
+  },
+  {
+   "name": "Less level",
+   "change": "Two hats 1 dB lower hurt less than any filter helps. Try it first."
+  }
+ ],
+ "notes": [
+  "Narrow band-pass sweeps on FM or driven leads hurt most while they pass 1 to 5 kHz, although the level stays the same. Lower the level or the resonance on that part of the way, or limit the sweep.",
+  "FM lines throw energy all over the spectrum from step to step. An equalizer or a band-pass behind them is normal and no sign of a bad patch. Judge the loudest random hit, not an average one.",
+  "Resonators and combs collect in the middle range. A wide dip there, or a darker tilt, before more reverb.",
+  "From cymbals take the piercing tones and leave the air. Percussion groups deserve the most care: very different attacks meet one compressor there, which lifts what rings.",
+  "Orchestra: harshness of strings at 2 to 2.5 kHz, bow noise at 7.5 to 10 kHz. Brass: honk 1 to 3.5 kHz, rasp 6 to 8, shrill 8 to 12. Muting a player's loudest notes by riding is often better than a filter.",
+  "Techno and metal live from some hardness. Set the edge with the monitors at a moderate level, then test loud and short.",
+  "Myth: harsh means too much treble. Mostly it means too much upper middle, often together with too little top or too little body.",
+  "Once you know of a harsh tone you hear it each time. That is a sign that it should go, if the tone was in the plain sound and not only under a lifted band."
+ ],
+ "related": [
+  "harsh-mix",
+  "resonances",
+  "dynamic-eq",
+  "de-essing",
+  "eq-by-ear",
+  "hats-and-cymbals",
+  "hearing-and-loudness",
+  "saturation"
+ ],
+ "terms": [
+  "harsh",
+  "shrill",
+  "piercing",
+  "brittle",
+  "strident",
+  "fizz",
+  "upper mids",
+  "presence",
+  "ear fatigue",
+  "edge",
+  "2 kHz",
+  "3 kHz",
+  "4 kHz"
+ ]
+}

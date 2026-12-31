@@ -1,0 +1,337 @@
+{
+ "slug": "preparing-for-mastering",
+ "title": "Preparing the mix for mastering",
+ "section": "handover",
+ "summary": "What the file for the mastering engineer looks like: 24-bit or 32-bit float at the rate of the project, no loudness limiter on it, nothing cut off at the ends, and a short note that says what is meant.",
+ "choose": "When final-checks is done and nothing more will be moved. The same file serves an engineer, a mastering service and your own mastering session a week later. If you find that the mix falls apart without the limiter, it isn't ready: go to clip-to-zero or group-compression first. What happens to the file afterwards is in the mastering guide.",
+ "why": "A limiter on the output cuts the peaks for good. Turning such a file down gives back level, not shape. Mastering tools react to those peaks and to the finest detail below them, so both have to be there. Everything else on the list guards against accidents: a file at another rate, a room correction printed into it, a tail that stops short.",
+ "steps": [
+  "Save the project under a new version name. From here on nothing in the mix changes.",
+  "Go through the output channel. Off: limiter, loudness clipper, room correction, reference and meter tools that change the sound, dither. Stays: a light compressor, EQ or colour that you mixed through from early on.",
+  "Play the loudest part and read the peak meter. Between -6 and -3 dBFS is an easy target, anything under 0 is fine. Read it with the limiter off, or the meter shows only the limiter.",
+  "Too hot? Turn down behind the output chain, or at its last output knob. If you pull the groups down in front of a bus compressor, it works less and the mix changes. With an empty output, all group faders linked do as well.",
+  "Listen to it once like that, at a higher monitor level. It is quieter than you are used to and must still hold together.",
+  "Set the range: 2 seconds before the first sound, and the end 1 to 2 seconds after the last echo has died. Don't draw a fade that you are not sure of. Describe it in the note.",
+  "Export stereo WAV or AIFF, the rate of the project, 32-bit float without dither, or 24-bit. No normalising, no conversion. See exporting-the-mix.",
+  "If you listened through a limiter while mixing, export a second file with it. Put reference in its name. It shows the engineer what you and the client have in your ears.",
+  "Export the small variants while the project is open: voice or lead 0.5 dB up, 0.5 dB down, and a version without voice.",
+  "Load the file into an empty session and hear all of it, start and end included. Then send it with a note of ten lines at most."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "The output channel on the last day",
+   "basis": "several",
+   "text": "What comes off and what may stay. That the working limiter is off for the render is taught by several, the rest is common practice.",
+   "blocks": [
+    {
+     "name": "Bus compressor",
+     "set": "stays, if you mixed through it: 2:1, 1 to 2 dB",
+     "why": "taking it off changes the balance"
+    },
+    {
+     "name": "Wide EQ or colour",
+     "set": "stays, if it beats its bypass",
+     "why": "part of the sound"
+    },
+    {
+     "name": "Clipper for loudness",
+     "set": "off",
+     "why": "it only cuts peaks that mastering needs"
+    },
+    {
+     "name": "Limiter",
+     "set": "off, on only for the reference file",
+     "why": "can't be undone afterwards"
+    },
+    {
+     "name": "Room correction, meters",
+     "set": "off, or on a listening path behind the output",
+     "why": "made for your room only"
+    },
+    {
+     "name": "Dither",
+     "set": "off",
+     "why": "the file is float or 24-bit"
+    },
+    {
+     "name": "Level",
+     "set": "loudest peak -6 to -3 dBFS",
+     "why": "comfortable, no condition"
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "Turning down is not the same as opening up",
+   "basis": "worked",
+   "text": "A mix pushed 6 dB into a limiter and then lowered by 6 dB has the same quiet passages as the open mix, but everything over -6 dB is a flat top. The peak meter reads a harmless -6 dBFS, and the shape is gone.",
+   "from": -30,
+   "lines": [
+    {
+     "name": "No limiter",
+     "kind": "down",
+     "threshold": 0,
+     "ratio": 1
+    },
+    {
+     "name": "Limited, then 6 dB down",
+     "kind": "limit",
+     "threshold": -6,
+     "ratio": 20
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "The note that goes with it",
+   "basis": "estimate",
+   "text": "Short beats complete. The two lines on intent and faults save the most rounds.",
+   "head": [
+    "Line",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Title, version, length",
+     "song title, mix 07, 6:42"
+    ],
+    [
+     "Tempo, key, rate, word length",
+     "142 BPM, F minor, 48 kHz, 32-bit float"
+    ],
+    [
+     "References",
+     "two finished tracks, and what you like about each"
+    ],
+    [
+     "Loud or open",
+     "sound before loudness, mostly for listening at home"
+    ],
+    [
+     "On purpose",
+     "the middle is thin in the break, the intro is dull"
+    ],
+    [
+     "Known faults",
+     "slightly sharp hat at 3:10"
+    ],
+    [
+     "Where it will be heard",
+     "streaming and own sets"
+    ],
+    [
+     "Fades, order, gaps",
+     "fade from 6:20 to the end, straight line"
+    ],
+    [
+     "Files",
+     "mix, reference with limiter, voice +0.5 and -0.5 dB, without voice"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Highest peak of the file",
+   "sweet": "-6 to -3 dBFS",
+   "range": "-18 to -0.1 dBFS, over 0 only in float",
+   "below": "no fault, only quiet",
+   "above": "clipped in a 24-bit file",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Loudness limiter on the output",
+   "sweet": "off",
+   "range": "off, or single peaks under 1 dB",
+   "below": "cannot be lower",
+   "above": "flat tops that nobody can open again",
+   "moves": "a second file with it as a reference",
+   "basis": "several"
+  },
+  {
+   "name": "Word length",
+   "sweet": "32-bit float, or 24-bit",
+   "range": "24-bit to 64-bit float",
+   "below": "16-bit: noise and rounding come up with the loudness",
+   "above": "larger files, no gain",
+   "moves": "some places take no float: then 24-bit",
+   "basis": "several"
+  },
+  {
+   "name": "Sample rate",
+   "sweet": "that of the project",
+   "range": "44.1 to 96 kHz, never converted for the hand-over",
+   "below": "converted down: peaks and top end change a little",
+   "above": "converted up: a larger file with nothing new in it",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Dither",
+   "sweet": "none on float",
+   "range": "none, or once at 24-bit",
+   "below": "cannot be lower",
+   "above": "twice: needless hiss",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Loudest passage, short-term",
+   "sweet": "-18 to -16 LUFS is usual, no condition",
+   "range": "-24 to -12 LUFS",
+   "below": "no harm, the engineer turns it up",
+   "above": "the peaks are probably gone already",
+   "moves": "dense dance and metal mixes higher",
+   "basis": "once"
+  },
+  {
+   "name": "Before the first sound",
+   "sweet": "2 seconds",
+   "range": "0.2 to 5 seconds",
+   "below": "the first kick may be cut or softened",
+   "above": "no harm",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "After the last echo",
+   "sweet": "1 to 2 seconds",
+   "range": "0.5 to 5 seconds",
+   "below": "the tail stops short",
+   "above": "no harm",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain that a limiter could add with little reduction",
+   "sweet": "6 to 7 dB or more",
+   "range": "3 to 10 dB",
+   "below": "single peaks are still too high",
+   "above": "already dense",
+   "moves": "loud electronic music",
+   "basis": "once"
+  },
+  {
+   "name": "Voice or lead variants",
+   "sweet": "+0.5 and -0.5 dB, and without voice",
+   "range": "none to +1 and -1 dB",
+   "below": "a new round for a small wish",
+   "above": "too much to choose from",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The meter of the file reads under 0 dBFS, and the highest peaks have different heights. A row of equal ones means something still cuts.",
+  "The file and the project cancel when one is turned over in polarity, apart from random modulation.",
+  "The file has the length and the rate of the project.",
+  "The last echo ends in silence before the file does.",
+  "A stranger could tell from the note what must not be changed."
+ ],
+ "faults": [
+  {
+   "hear": "the mix loses its hold when the limiter goes off",
+   "cause": "the limiter did the work of the groups",
+   "fix": "hold drums and basses in their groups by 1 to 3 dB, then check again"
+  },
+  {
+   "hear": "meter reads -6 dBFS, the wave has flat tops",
+   "cause": "limited or clipped first, turned down afterwards",
+   "fix": "find the device, on a group too, and export again. Clipping that is meant as sound stays, and is named in the note"
+  },
+  {
+   "hear": "thinner or duller than in the project",
+   "cause": "room or headphone correction was printed",
+   "fix": "put it on a listening path (room-correction)"
+  },
+  {
+   "hear": "noise comes up between words in the master",
+   "cause": "each compressor lifts it, and the master once more",
+   "fix": "gate or expand noisy tracks at the start of their chain (noise-and-hum)"
+  },
+  {
+   "hear": "the first kick is soft",
+   "cause": "the export began right on it",
+   "fix": "start 2 seconds earlier"
+  },
+  {
+   "hear": "a limiter in the test moves although the peak meter shows room",
+   "cause": "a click too short for the meter",
+   "fix": "look at a display that draws peaks over time, shorten the click"
+  },
+  {
+   "hear": "the engineer changed what you loved",
+   "cause": "nobody told them",
+   "fix": "write what is on purpose, name references"
+  }
+ ],
+ "variants": [
+  {
+   "name": "With and without the bus chain",
+   "change": "Unsure whether your compressor helps? Send both. The plain file is the one to work on, the other shows the aim."
+  },
+  {
+   "name": "Write through a chain, then start clean",
+   "change": "In loud electronic music many write with clipper and limiter on so that it sounds finished, peaks near -1 dB. At the end it all goes off, the plain mix is printed, and the master is built anew with more care. Some of the old EQ often proves needless."
+  },
+  {
+   "name": "No chain, only a preview",
+   "change": "Read once how loud the track would get through a test chain with a loudness meter, bring the level back to that of the plain mix, switch it off for the render."
+  },
+  {
+   "name": "Mix and master in one project",
+   "change": "Possible when clipping and limiting are part of the sound. Print the plain mix all the same. It is the only way back when a service asks for another version."
+  },
+  {
+   "name": "Stems",
+   "change": "Only when a part is known to be wrong and can't be mended. One engineer's advice is to give none away: correct the mix. See stem-mixing."
+  }
+ ],
+ "notes": [
+  "Advice on peaks differs from -6 to just under 0, and it does not matter: in 24-bit nothing is lost at -6, and the engineer turns it to taste. The number exists to keep people from leaning on a limiter.",
+  "Loudness is no condition either. Engineers ask for mixes at -18 to -16 LUFS in the loudest part, or say no louder than -15 dB on average. Both only mean: leave the peaks alone.",
+  "Before the last export lay the averaged curve of your fullest part over that of finished tracks. A mix can seem balanced by itself and only show its bumps there (tonal-balance).",
+  "Kick and bass together near -12 dBFS on their channel leave room for the rest and end in about this place, see gain-staging.",
+  "A compressed file such as an MP3 is no basis for a master. If it is all that is left, say so."
+ ],
+ "refs": [
+  {
+   "name": "Dithering and noise shaping, limiter manual",
+   "url": "https://www.fabfilter.com/help/pro-l/using/dithering",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Apple Digital Masters, Apple, April 2021 (native rate, no upsampling)",
+   "url": "https://apple.com/itunes/docs/apple-digital-masters.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Ian Shepherd: Loudness & Dynamics, Sound On Sound (level of mixes sent in)",
+   "url": "https://www.soundonsound.com/techniques/ian-shepherd-loudness-dynamics",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "exporting-the-mix",
+  "what-mastering-can-fix",
+  "final-checks",
+  "mix-bus-chain",
+  "gain-staging",
+  "sample-rate-and-bit-depth",
+  "loudness-while-mixing",
+  "stem-mixing"
+ ],
+ "terms": [
+  "premaster",
+  "pre-master",
+  "headroom",
+  "mix down for mastering",
+  "-6 dB",
+  "hand over",
+  "delivery",
+  "mastering notes",
+  "limiter off"
+ ]
+}

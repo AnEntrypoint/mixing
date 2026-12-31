@@ -1,0 +1,396 @@
+{
+ "slug": "revisions-and-recall",
+ "title": "Revisions and recall",
+ "section": "bus",
+ "summary": "How to change a mix after it was called done, for yourself or a client, without losing what was good: versions, one clear list, small changes proved against the old file, and a project that still opens in two years.",
+ "choose": "From the first version that you like. Before that, save as usual and don't slow down. When the wishes concern the song itself, such as a new part or another tempo, that is not a revision: agree on a new round of work. If the same point comes back a third time, stop changing and ask what the person really hears.",
+ "why": "A mix is hundreds of small settings that lean on each other. Turning a few knobs back by hand rarely brings you to the place you came from, so the good state has to be stored, not remembered. And a new version always seems better for a while because it is new. Only the old file beside it, at the same loudness, tells whether it is.",
+ "steps": [
+  "Give every version a number and never write over one: song_mix01, song_mix02. Save the project and the exported file under the same name on the same day. Never use the word final.",
+  "When a mix is good, freeze that state: save the project, store a mixer snapshot if your program has one, export the file. Render tracks with much automation first, because some snapshots overwrite automation when recalled.",
+  "Collect all wishes for one round in one list before you open anything. Each line: time, sound, what is wrong, how much. One person speaks for the group. Ask back where a word is vague. The table below gives first tries.",
+  "Sort: things that contradict each other go back to the client, song changes are set apart, the rest goes from large to small. A voice moved by 1 dB can settle three other lines.",
+  "Open the project and prove that it still plays the same. Export it again without any change and subtract the old file. Random modulation leaves something, everything else should cancel. If it doesn't, find out first which device or sample is missing.",
+  "Make one change at a time. Store the setting as A, copy it to B, change B, switch between them while the whole mix plays. The winner becomes the new A. If a change made the part louder, match the level first.",
+  "Keep to the list, 0.5 to 1 dB for a level, 1 to 2 dB for a tone. If someone asked for more voice, also try 0.5 dB less of what covers it.",
+  "Export with the same range, format and output chain as before. Subtract the old version from the new: only the changed parts may be heard. This finds the track that was left muted.",
+  "Send it with the list and one line per point: done, tried and left, or question. Bring the listening copy to the same loudness as the last one, or loudness will decide.",
+  "After the approval, archive. Everything in the second table goes into one folder. Copy it to a second disk."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "What they say and what to try first",
+   "basis": "estimate",
+   "text": "Starting points only. Try the first, ask back if it doesn't hit.",
+   "head": [
+    "They say",
+    "First try",
+    "Then"
+   ],
+   "rows": [
+    [
+     "voice too low",
+     "what covers it 1 dB down at 2 to 4 kHz",
+     "voice +0.5 to +1 dB"
+    ],
+    [
+     "voice too loud",
+     "voice -0.5 to -1 dB",
+     "less compression, so that it sinks into the band between lines"
+    ],
+    [
+     "muddy",
+     "music groups -1 to -2 dB at 200 to 400 Hz",
+     "shorter reverb, higher low cuts on returns"
+    ],
+    [
+     "harsh, hurts",
+     "the loudest sound at 2 to 5 kHz -1 to -2 dB",
+     "de-esser or dynamic EQ on it"
+    ],
+    [
+     "no punch",
+     "longer attack on the drum group, 20 to 30 ms",
+     "lower bass and pads by 1 dB around the hits"
+    ],
+    [
+     "too dry",
+     "more early room or a short echo, 1 to 2 dB on the return",
+     "longer pre-delay, not a longer tail"
+    ],
+    [
+     "too much reverb",
+     "returns -2 dB",
+     "shorter decay"
+    ],
+    [
+     "make it bigger",
+     "verse 1 dB lower, more width in the chorus",
+     "bass or kick +0.5 dB"
+    ],
+    [
+     "warmer",
+     "a shelf of -1 dB from 8 kHz on the bright groups",
+     "+1 dB at 150 to 250 Hz on voice or guitars"
+    ],
+    [
+     "not as loud as other tracks",
+     "send a listening copy at the same loudness",
+     "see quiet-mix"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What is left when you subtract the old mix",
+   "basis": "worked",
+   "text": "Old version inverted against the new one. The line shows how far under its own level the changed part is heard. A part raised by 1 dB stays as a copy of itself 18 dB down. All other parts must be gone.",
+   "x": "change of the part, dB",
+   "y": "rest under the part, dB",
+   "low": -32,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Raised",
+     "points": [
+      [
+       0.25,
+       -30.7
+      ],
+      [
+       0.5,
+       -24.5
+      ],
+      [
+       1,
+       -18.3
+      ],
+      [
+       1.5,
+       -14.5
+      ],
+      [
+       2,
+       -11.7
+      ],
+      [
+       3,
+       -7.7
+      ]
+     ],
+     "text": "-24.5 dB at 0.5, -18.3 dB at 1"
+    },
+    {
+     "name": "Lowered",
+     "points": [
+      [
+       0.25,
+       -30.9
+      ],
+      [
+       0.5,
+       -25.0
+      ],
+      [
+       1,
+       -19.3
+      ],
+      [
+       1.5,
+       -16.0
+      ],
+      [
+       2,
+       -13.7
+      ],
+      [
+       3,
+       -10.7
+      ]
+     ],
+     "text": "-25 dB at 0.5, -19.3 dB at 1"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What to keep so that it opens in two years",
+   "basis": "estimate",
+   "text": "Programs, devices and licences go away. Audio files stay.",
+   "head": [
+    "Keep",
+    "Form",
+    "Saves you when"
+   ],
+   "rows": [
+    [
+     "Project with all audio collected into its folder",
+     "the last version and each one that was sent",
+     "a sample disk is gone"
+    ],
+    [
+     "Every track printed from bar 1",
+     "24-bit or 32-bit float, with its effects",
+     "a device or the whole program no longer runs"
+    ],
+    [
+     "The same tracks dry",
+     "for voices, guitars and synths",
+     "another space or tone is wanted"
+    ],
+    [
+     "Group stems and the plain mix",
+     "without the output chain",
+     "a version without voice, a film cut, a live set"
+    ],
+    [
+     "Notes and parts as MIDI, presets saved to files",
+     "with the name and version of the device",
+     "a line must be played again"
+    ],
+    [
+     "Text file",
+     "tempo, key, sample rate, tuning, programs and versions, what is on the output",
+     "someone else opens it"
+    ],
+    [
+     "Photos of outside gear",
+     "each knob, plus the level of a 1 kHz test tone through it",
+     "a hardware pass must be repeated"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Rounds of changes",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "wishes stay open",
+   "above": "the track loses its drive and turns into someone else's",
+   "moves": "agree on the number before you begin",
+   "basis": "estimate"
+  },
+  {
+   "name": "Points in one round",
+   "sweet": "up to 10",
+   "range": "1 to 15",
+   "below": "rounds multiply",
+   "above": "the mix is not agreed on at all",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Changes at a time while comparing",
+   "sweet": "1",
+   "range": "1 to 3 that belong together",
+   "below": "no fault",
+   "above": "you can't say which one helped",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Level change of a part",
+   "sweet": "0.5 to 1 dB",
+   "range": "0.3 to 2 dB",
+   "below": "nobody hears it",
+   "above": "everything around it has to follow",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level match of old and new version",
+   "sweet": "within 0.2 dB",
+   "range": "within 0.5 dB",
+   "below": "no fault",
+   "above": "the louder one wins",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Versions kept",
+   "sweet": "every one that was sent, and each day's last",
+   "range": "from 2 to all",
+   "below": "no way back",
+   "above": "only disk space, if the names are clear",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Safe slots while tuning a device",
+   "sweet": "2: good state and trial",
+   "range": "2 to 4",
+   "below": "overcooked and lost",
+   "above": "you forget which was which",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Time for one step",
+   "sweet": "half an hour for two leads, an hour for a kick",
+   "range": "10 minutes to 2 hours",
+   "below": "no time to hear it",
+   "above": "corrections that nobody notices",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Voice versions sent along",
+   "sweet": "+0.5 and -0.5 dB, and one without voice",
+   "range": "none to +1 and -1 dB",
+   "below": "one more round for a tiny wish",
+   "above": "nobody wants to choose among eight files",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The new file minus the old one leaves only what was on the list.",
+  "You can put any earlier version back within a minute.",
+  "The client's next message is shorter than the last.",
+  "At equal loudness the new version wins after a pause, not only at once.",
+  "The project opens with no message about a missing file or device."
+ ],
+ "faults": [
+  {
+   "hear": "it was better last week",
+   "cause": "changes piled up with no stored state",
+   "fix": "load the old version, carry over only the points that were asked for"
+  },
+  {
+   "hear": "the recalled mix sounds different",
+   "cause": "a device was updated, a sample is missing, or a modulation starts at another point",
+   "fix": "subtract the old file, find the part that stays, use the older mode of the device or the printed track"
+  },
+  {
+   "hear": "automation is gone after a snapshot",
+   "cause": "the snapshot stored fixed values over it",
+   "fix": "go back to the saved project, render automated tracks before you use snapshots"
+  },
+  {
+   "hear": "one fix, and now the snare is too loud",
+   "cause": "what you moved was masking it or leaning on it",
+   "fix": "listen to the whole after each change, correct the neighbour by half as much"
+  },
+  {
+   "hear": "no difference between A and B",
+   "cause": "the device is bypassed or its mix knob stands at zero",
+   "fix": "turn a control to its extreme once"
+  },
+  {
+   "hear": "old EQ numbers sound wrong in another EQ",
+   "cause": "makers define width (Q) differently",
+   "fix": "copy centre and gain, match the width by ear or with an analyser"
+  },
+  {
+   "hear": "the client prefers the rough mix",
+   "cause": "it was louder, or its balance had something",
+   "fix": "match the loudness, put the rough mix on a track beside yours and find out what it is"
+  },
+  {
+   "hear": "the momentum is gone after four rounds",
+   "cause": "both sides correct details of taste",
+   "fix": "agree on three last points, take the rest into the next track"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Printed tracks as the project",
+   "change": "Render everything before the undecided phase begins. What is left to judge is level, EQ and space, nothing can be lost by an update, and the session opens anywhere. You give up small changes to the sounds themselves."
+  },
+  {
+   "name": "A and B inside the mix",
+   "change": "Two copies of a chain in parallel with a switch between them. Good for one EQ on percussion or a whole voice chain. Loop the section and jump between the two."
+  },
+  {
+   "name": "Screen shared, live",
+   "change": "The client sits in on the last round over a good stream, and you make the moves while they speak. Ends in an hour what takes a week of messages. Only for level and tone."
+  },
+  {
+   "name": "Second mix from zero",
+   "change": "When two rounds did not help. Load the printed tracks without any settings and make a fresh balance in an hour. Keep the better one."
+  },
+  {
+   "name": "Plain tools",
+   "change": "Work with what comes with your program and use a special device only for a colour that you want. Projects then open complete after years and with other people. Print the tracks where you made an exception."
+  }
+ ],
+ "notes": [
+  "An older version of a device can distort in a way on which the sound was built, and a cleaner update removes it. Look for a legacy mode, or print the part before you update.",
+  "The history of a mixer is for small steps back in one sitting. It can be gone after you reopen the project. A saved snapshot or project is for whole states.",
+  "Some makers measure the width of an EQ bell 3 dB under its peak, others at half of its gain, some change method at 6 dB. A quick test: a bell at 1 kHz of one octave, read the gain at 707 Hz.",
+  "What a client calls a fault may be your choice. Say so once, with the reason, then do as they ask. It is their song.",
+  "Try mixing tricks on the stems of an old track, not on the song in hand.",
+  "A finding that comes too late, such as a bit less at 260 Hz in the bass, goes on a list for the next mix.",
+  "Rounds with a mastering engineer follow the same rules. If the master shows a fault in the mix, send a new mix that differs only in that point (what-mastering-can-fix)."
+ ],
+ "refs": [
+  {
+   "name": "Why DSP boxes set the same way differ, RaneNote 167, Rane",
+   "url": "https://ranecommercial.com/legacy/note167.html",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "level-matched-comparison",
+  "final-checks",
+  "session-preparation",
+  "mix-template",
+  "exporting-the-mix",
+  "order-of-mixing",
+  "stem-mixing"
+ ],
+ "terms": [
+  "mix revisions",
+  "recall",
+  "versions",
+  "client feedback",
+  "mix notes",
+  "archive",
+  "snapshot",
+  "A/B",
+  "undo",
+  "backup"
+ ]
+}

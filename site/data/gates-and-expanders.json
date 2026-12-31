@@ -1,0 +1,541 @@
+{
+ "slug": "gates-and-expanders",
+ "title": "Gates and expanders",
+ "section": "dynamics",
+ "summary": "Both turn down what lies below a threshold. An expander makes the quiet part quieter by a ratio, a gate shuts it nearly off. They clean the gaps between wanted sounds, and they can cut rhythm into a held one.",
+ "choose": "For many clear hits or words with rubbish between them: toms, snare, kick, speech, a noisy amp, a tail that should end in time. When there are only a few gaps, cut and fade by hand (clean-up-and-editing): it is exact and has no threshold. For steady hiss or hum under the sound neither helps, since a gate only cleans the gaps: see noise-and-hum. Leave the gate out when the part has soft notes near the level of the noise, or when the spill between the hits is half of the drum sound.",
+ "why": "Compression turns down what is above a threshold, expansion what is below: every dB below becomes 2 dB at 1:2, 10 dB at 1:10. From about 1:10 on it acts as a gate. The noise under a loud sound is hidden by that sound (masking), so it only gives itself away in the gaps, and there the gate removes it. That matters more the harder you process afterwards: compression with make-up and distortion raise everything quiet, so noise that was harmless ends up as loud as the words.",
+ "steps": [
+  "Place it first in the chain, before compression, distortion and reverb, and before any filter that moves. The threshold fits one level only: a sweeping filter in front would change that level all the time.",
+  "Loop a piece that holds only the unwanted sound: the room, the hum, the spill of the other drums. Raise the threshold until nothing opens the gate any more.",
+  "Widen the loop to the whole take. Look for single louder noises that still open it and go up another 1 to 2 dB. Then listen for lost word ends and soft hits: if some are gone, you are too high. The threshold belongs halfway between the loudest rubbish and the softest wanted sound.",
+  "If these two are too close, help the detector (what the gate listens to), not the threshold. Filter its input so that it hears mostly the wanted sound: for a snare low-pass it at 3 kHz, for toms cut the lows below 80 to 100 Hz so that the kick stays out.",
+  "Set how fast it opens (attack): as fast as it goes without a click, 0.1 to 1 ms for drums, 1 to 5 ms for speech, 5 to 20 ms for singing. If the front of the hit is missing, use look-ahead of 1 to 5 ms or feed the detector a copy that is 5 to 10 ms early.",
+  "Set hold (stays open after the level has fallen) and release (how fast it closes). Drums: hold 40 to 100 ms, release 80 to 200 ms. Speech: hold 50 to 100 ms, release 100 to 300 ms. Turn release up until you no longer hear the closing, and stop before the next noise comes through.",
+  "Set the depth (range). Start with 10 to 15 dB, not with full silence. Go deeper only if the leftover still disturbs in the full mix.",
+  "If it chatters (opens and closes many times), add hold or hysteresis (closes at a lower level than it opens) of 3 to 6 dB.",
+  "Now play the whole mix. Bypass the gate: if nobody would notice the difference there, take it off. If you do notice, listen for sudden holes in the air of the track."
+ ],
+ "charts": [
+  {
+   "kind": "level",
+   "name": "From expander to gate",
+   "basis": "worked",
+   "text": "Threshold at -40 dB. A noise at -50 dB comes out at -55, -60 or, with the gate, far below the chart. Above the threshold nothing changes. The lower the ratio, the less one hears the switching.",
+   "from": -72,
+   "lines": [
+    {
+     "name": "Mild expander",
+     "kind": "expand",
+     "threshold": -40,
+     "ratio": 1.5,
+     "knee": 6
+    },
+    {
+     "name": "Expander",
+     "kind": "expand",
+     "threshold": -40,
+     "ratio": 2,
+     "knee": 6
+    },
+    {
+     "name": "Gate",
+     "kind": "expand",
+     "threshold": -40,
+     "ratio": 12,
+     "knee": 0
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Two gates on a snare",
+   "basis": "estimate",
+   "text": "Gain of the gate, hits at 0 and 500 ms, each above the threshold for 60 ms. The soft one waits 40 ms, then closes over 150 ms and leaves the spill 12 dB down. The hard one snaps shut and leaves a hole: right for an effect, wrong for a natural kit.",
+   "lines": [
+    {
+     "name": "12 dB deep, hold 40 ms, release 150 ms",
+     "points": [
+      [
+       0,
+       -2.3
+      ],
+      [
+       1,
+       -0.1
+      ],
+      [
+       2,
+       -0.0
+      ],
+      [
+       60,
+       -0.0
+      ],
+      [
+       100,
+       -0.0
+      ],
+      [
+       150,
+       -4.0
+      ],
+      [
+       200,
+       -8.0
+      ],
+      [
+       250,
+       -12
+      ],
+      [
+       499.5,
+       -12
+      ],
+      [
+       501,
+       -0.1
+      ],
+      [
+       502,
+       -0.0
+      ],
+      [
+       560,
+       -0.0
+      ],
+      [
+       600,
+       -0.0
+      ],
+      [
+       650,
+       -4.0
+      ],
+      [
+       700,
+       -8.0
+      ],
+      [
+       750,
+       -12
+      ],
+      [
+       999,
+       -12
+      ]
+     ],
+     "text": "nobody hears it work"
+    },
+    {
+     "name": "40 dB deep, no hold, release 10 ms",
+     "points": [
+      [
+       0,
+       -7.6
+      ],
+      [
+       1,
+       -0.3
+      ],
+      [
+       2,
+       -0.0
+      ],
+      [
+       60,
+       -2.0
+      ],
+      [
+       65,
+       -22.0
+      ],
+      [
+       70,
+       -40
+      ],
+      [
+       499.5,
+       -40
+      ],
+      [
+       501,
+       -0.3
+      ],
+      [
+       502,
+       -0.0
+      ],
+      [
+       560,
+       -2.0
+      ],
+      [
+       565,
+       -22.0
+      ],
+      [
+       570,
+       -40
+      ],
+      [
+       999,
+       -40
+      ]
+     ],
+     "text": "cuts the ring, the cymbals drop out with it"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "What the detector should hear",
+   "basis": "estimate",
+   "text": "Filter the detector, not the sound. The upper limits for snare and kick are taught, the lower ones are ours.",
+   "rows": [
+    {
+     "name": "Kick",
+     "from": 40,
+     "to": 2500,
+     "core": [
+      50,
+      120
+     ],
+     "note": "upper filter at 2 to 3 kHz keeps cymbals out"
+    },
+    {
+     "name": "Snare",
+     "from": 150,
+     "to": 3000,
+     "core": [
+      180,
+      400
+     ],
+     "note": "most hi-hat energy lies over 5 kHz, the kick under 120 Hz"
+    },
+    {
+     "name": "Rack tom",
+     "from": 100,
+     "to": 1500,
+     "core": [
+      110,
+      250
+     ],
+     "note": "kick and cymbals both out"
+    },
+    {
+     "name": "Floor tom",
+     "from": 70,
+     "to": 1000,
+     "core": [
+      75,
+      150
+     ],
+     "note": "nearest to the kick: needs the most care"
+    },
+    {
+     "name": "Speech",
+     "from": 150,
+     "to": 6000,
+     "core": [
+      200,
+      3000
+     ],
+     "note": "rumble and plosives cannot open it"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where to start, by job",
+   "basis": "estimate",
+   "text": "Starting points. The threshold is always found by ear, as in steps 2 and 3. Detector filters are in the chart above.",
+   "head": [
+    "Job",
+    "Type",
+    "Attack",
+    "Hold",
+    "Release",
+    "Depth"
+   ],
+   "rows": [
+    [
+     "Kick, recorded",
+     "gate",
+     "0.1 to 1 ms",
+     "50 to 100 ms",
+     "80 to 150 ms",
+     "10 to 20 dB"
+    ],
+    [
+     "Snare, recorded",
+     "gate or 1:2 to 1:4",
+     "0.1 to 1 ms",
+     "40 to 100 ms",
+     "100 to 200 ms",
+     "6 to 12 dB"
+    ],
+    [
+     "Toms",
+     "gate, or cut by hand",
+     "0.5 to 2 ms",
+     "100 to 200 ms",
+     "200 to 500 ms",
+     "15 to 30 dB"
+    ],
+    [
+     "Speech, dry room",
+     "gate",
+     "1 to 5 ms",
+     "50 to 100 ms",
+     "100 to 300 ms",
+     "10 to 20 dB"
+    ],
+    [
+     "Speech with loud background",
+     "expander 1:1.5 to 1:2",
+     "1 to 5 ms",
+     "50 to 100 ms",
+     "200 to 400 ms",
+     "6 to 10 dB"
+    ],
+    [
+     "Sung lead",
+     "expander 1:1.5 to 1:2",
+     "5 to 20 ms",
+     "50 to 150 ms",
+     "200 to 500 ms",
+     "6 to 10 dB"
+    ],
+    [
+     "Distorted guitar, stops",
+     "gate, key from the clean signal",
+     "0.5 to 2 ms",
+     "10 to 40 ms",
+     "30 to 100 ms",
+     "30 to 60 dB"
+    ],
+    [
+     "Drum loop, drier",
+     "expander 1:1.5 to 1:3",
+     "0.5 to 3 ms",
+     "0 to 20 ms",
+     "50 to 120 ms",
+     "3 to 10 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Threshold on speech",
+   "sweet": "about -40 dBFS, between the noise and the softest word end",
+   "range": "-60 to -30 dBFS",
+   "below": "noise opens the gate",
+   "above": "word ends and soft words vanish",
+   "moves": "goes with the level of the take: measure both",
+   "basis": "published"
+  },
+  {
+   "name": "Threshold on drums",
+   "sweet": "6 to 10 dB under the softest wanted hit",
+   "range": "1 dB over the loudest spill to 3 dB under that hit",
+   "below": "other drums open it",
+   "above": "ghost notes are gone",
+   "moves": "filter the detector if the space is less than 6 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Expander ratio",
+   "sweet": "1:1.5 to 1:2",
+   "range": "1:1.2 to 1:4",
+   "below": "nothing to hear",
+   "above": "acts as a gate, switching becomes audible",
+   "moves": "higher for percussion that should be tight",
+   "basis": "estimate"
+  },
+  {
+   "name": "Depth (range)",
+   "sweet": "10 to 15 dB",
+   "range": "3 to 60 dB, or full",
+   "below": "the rubbish is still there",
+   "above": "holes: the air of the room is switched on and off",
+   "moves": "full silence only for effects, distortion to come, and parts deep inside a dense track",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack",
+   "sweet": "drums 0.1 to 1 ms, speech 1 to 5 ms",
+   "range": "0.02 to 20 ms",
+   "below": "a tick as it opens, most on low notes",
+   "above": "front of the hit or the consonant is missing",
+   "moves": "longer for legato and singing",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hold",
+   "sweet": "40 to 100 ms",
+   "range": "0 to 300 ms",
+   "below": "chatters on tails and low notes",
+   "above": "lets the next noise through",
+   "moves": "toms 100 to 200 ms, tight stops 10 to 40 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "100 to 200 ms",
+   "range": "10 ms to 1 s",
+   "below": "tails chopped off",
+   "above": "spill rides on every tail",
+   "moves": "as long as the sound rings by itself",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detector low-pass on a snare",
+   "sweet": "3 kHz",
+   "range": "1.5 to 5 kHz",
+   "below": "soft hits do not open it",
+   "above": "hi-hat opens it",
+   "moves": "kick 2 to 3 kHz",
+   "basis": "once"
+  },
+  {
+   "name": "Earlier copy of the track as the key",
+   "sweet": "10 ms early",
+   "range": "0 to 15 ms",
+   "below": "the click of the hit is shaved",
+   "above": "spill is heard before the hit",
+   "moves": "built-in look-ahead: 1 to 5 ms is enough",
+   "basis": "once"
+  },
+  {
+   "name": "Hysteresis",
+   "sweet": "3 to 6 dB",
+   "range": "0 to 10 dB",
+   "below": "flutter around the threshold",
+   "above": "stays open too long",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "In the full mix you cannot point to the moment it closes. Alone, a little may be heard.",
+  "Every wanted hit and word is there. Compare the take with and without from start to end, once, without looping.",
+  "The softest ghost note opens the gate, the loudest hi-hat does not: watch the open light while both play.",
+  "The first 5 ms of a hit have the same peak on the meter with and without the gate, within 1 dB.",
+  "After the later compressor and distortion the gaps are still quiet."
+ ],
+ "faults": [
+  {
+   "hear": "words start late or lose their first letter",
+   "cause": "opens too slowly or too late",
+   "fix": "attack 1 ms, look-ahead 2 to 5 ms, threshold 3 dB lower"
+  },
+  {
+   "hear": "chattering, stuttering tail",
+   "cause": "level swings around the threshold",
+   "fix": "hold 50 ms or more, hysteresis 4 dB, longer release"
+  },
+  {
+   "hear": "noise jumps on and off with each word",
+   "cause": "too much depth over a loud background",
+   "fix": "expander at 1:1.5, 6 to 10 dB depth, or steady room noise laid under it"
+  },
+  {
+   "hear": "ticks on bass or toms",
+   "cause": "opens or closes within one wave",
+   "fix": "attack 2 to 5 ms, release over 50 ms"
+  },
+  {
+   "hear": "the kit sounds small and choked",
+   "cause": "the spill was part of the sound",
+   "fix": "half the depth on snare, no gate on the kick, use overheads-and-rooms"
+  },
+  {
+   "hear": "the tail of the drum is cut short",
+   "cause": "hold and release too short",
+   "fix": "longer release: a cut tail is more obvious than a little spill"
+  },
+  {
+   "hear": "stereo picture jumps",
+   "cause": "left and right open separately",
+   "fix": "link the two channels"
+  },
+  {
+   "hear": "works on one word, not on the next",
+   "cause": "one threshold for a take of wild level",
+   "fix": "even out the clips first, then gate"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Rhythm gate at the very end",
+   "change": "A step gate in tempo behind delay and reverb cuts dry sound and tail together and ties a formless texture to the groove. In front of the reverb the tail would fill the gaps again. Mix 60 to 90 % so that some of the held tone stays. See drawn-volume-shapes."
+  },
+  {
+   "name": "Expander after the reverb",
+   "change": "When delay and reverb have filled the gaps of a chopped part, a 1:2 expander bends the quiet part down without cutting it. The notes stand apart again and the tail stays. Then light compression."
+  },
+  {
+   "name": "Gate as an upside-down ducker",
+   "change": "In front of the reverb: a gate that lowers instead of opening, its detector high-passed at 7 kHz, attack and release 1 ms, hold 50 ms, depth 20 dB. Each ess is kept out of the reverb while the dry voice stays untouched. See de-essing."
+  },
+  {
+   "name": "Click for a trigger",
+   "change": "A gate with look-ahead, threshold just under the peak of a kick and hold at zero, cuts the first few ms out of a silent copy. That click then drives the duckers. See ducking."
+  },
+  {
+   "name": "Keyed by another part",
+   "change": "A held synth or sub tone goes through a gate that the kick or a rhythm guitar opens. With a sine at 40 to 60 Hz under a recorded kick this adds a low end that ends in time (acoustic-kick)."
+  },
+  {
+   "name": "Before a resonator or a long echo",
+   "change": "Gate or expand hard, so that only the peaks excite it. Everything between them would build a constant hum. It sounds overdone alone and right behind the effect."
+  },
+  {
+   "name": "Speech sample from a film",
+   "change": "Gate just over the loudest background, then distortion, then heavy compression, then a filter if you like. Without the gate the music behind the speaker becomes as loud as the words."
+  }
+ ],
+ "notes": [
+  "What sounds together with the wanted part cannot be gated away. In a track it is hidden by the other parts. So judge a gated sample with the music running, not alone.",
+  "Gate for speech, hum between phrases and hard stops. Expander for drums, synths and anything musical: some sound always stays, so there is no sudden hole. An expander also shortens a room and stresses attacks.",
+  "A drum gate that is set perfectly in the verse fails on the soft fill. Automate the threshold or bypass it there. For toms, which play a few times in a song, cutting by hand is faster and better.",
+  "Noise adds up over channels: ten with the same amount of unrelated noise are 10 dB louder than one. Cleaning each track first pays off on the mix bus.",
+  "A transient shaper with less sustain shortens tails too, needs no threshold and treats soft and loud hits alike (transient-shaping). Try it first when there is no real noise.",
+  "Gates need a threshold in dBFS at that spot: changing the gain before them means setting them again.",
+  "The famous big snare that stops suddenly is a gate on the room or reverb, keyed by the dry snare. See gated-and-reverse-reverb."
+ ],
+ "refs": [
+  {
+   "name": "A Guide to Audio Processing and FX for Podcasting, RODE, 21 March 2022",
+   "url": "https://rode.com/en/about/news-info/a-guide-to-audio-processing-and-fx-for-podcasting",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "clean-up-and-editing",
+  "noise-and-hum",
+  "detector-filters",
+  "transient-shaping",
+  "gated-and-reverse-reverb",
+  "ducking",
+  "toms",
+  "vocal-clean-up"
+ ],
+ "terms": [
+  "noise gate",
+  "gate",
+  "expander",
+  "downward expansion",
+  "range",
+  "hold",
+  "hysteresis",
+  "key input",
+  "chatter",
+  "trance gate",
+  "spill",
+  "bleed",
+  "rhythmic gate"
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "slug": "peaks-and-average-level",
+ "title": "Peaks and average level",
+ "section": "basics",
+ "summary": "Peaks decide when a file is full, the average decides how loud it seems. The gap between the two, the crest factor, says how punchy or how dense a sound is and how loud it can become before it breaks.",
+ "choose": "Use it when a mix is full on the meter but quiet to the ear, when a drum peaks high and still sounds small, and before you decide between clipping, limiting and compressing. If a part is simply too soft and there is room, move its fader. Final loudness for release belongs to the mastering guide. The mix only has to arrive without useless peaks.",
+ "why": "A meter for peaks shows the single highest value, the ear adds up energy over about 200 ms. A click of 2 ms may stand 10 dB over everything and add no loudness, yet it takes all the headroom (the free room under full scale). When peaks of several parts fall on the same moment they add too. So a mix becomes loud not by pushing the average up, but by taking away peaks that carry nothing, on the part that makes them.",
+ "steps": [
+  "Put two meters on the output: true peak, and loudness with short-term reading (average over 3 seconds, in LUFS). Play the loudest section. Peak minus loudness is the peak-to-loudness ratio: 12 to 16 dB is usual for a mix without anything on the output.",
+  "Find who makes the peaks. Watch the peak meter and mute one group at a time. The group whose mute lowers the peak by more than 2 dB is the one to work on. It is mostly kick and snare, sometimes a single bass note.",
+  "Look at the kick alone, zoomed in so that one hit fills the screen. Click and body should reach about the same height, at most 4 dB apart. If the click stands 10 dB higher, lower or shorten the click: the body is what carries.",
+  "Measure kick, bass, and both together. If the pair peaks 2 dB or more above the kick alone, the first bass note adds to the tail of the kick. Shorten the tail, move the note, turn or duck it (kick-and-bass). Faders do not solve it.",
+  "Take the useless tips off single parts, not off the sum: a clipper on kick or snare, 2 to 4 dB off the highest hits, then raise the part by what you won. Listen at matched loudness: if you hear crackle or the front goes soft, take 1 dB less.",
+  "Look at the shape of long sounds. If a bass or voice reaches 3 dB further up than down, a limiter works on one side only. A gentle phase turn or removing an offset (a wave that does not sit around zero) evens it out.",
+  "Put a limiter that only shows overs on the output while you work, with its gain at zero. If it works more than 2 to 3 dB, or jumps at irregular moments, go back to step 2. A mix with tamed tips moves it steadily and can be driven further, even when it was the louder one to begin with.",
+  "Check the average against the peaks again. Without a limiter a dense mix ends near 10 to 13 dB of crest factor, an open one near 13 to 16."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Crest factor by material",
+   "basis": "once",
+   "text": "Peak minus average level (RMS). High values: short hits, much air between. Low values: dense, sustained or limited. Gathered from an engineer's guide, the middle of each range is shown.",
+   "unit": "dB, peak minus RMS",
+   "rows": [
+    {
+     "name": "Raw drums",
+     "db": 17,
+     "note": "16 to 18"
+    },
+    {
+     "name": "Mix, open passage",
+     "db": 13.5,
+     "note": "12 to 15. Over 15 there are loose hits"
+    },
+    {
+     "name": "Mix, full passage",
+     "db": 10.5,
+     "note": "9 to 12. Under 9 little is left for mastering"
+    },
+    {
+     "name": "Finished record, usual",
+     "db": 10,
+     "note": "8 to 12"
+    },
+    {
+     "name": "Soft strings, pads",
+     "db": 7,
+     "note": "6 to 8"
+    },
+    {
+     "name": "Loud pop and dance record",
+     "db": 4,
+     "note": "3 to 5"
+    },
+    {
+     "name": "Sine tone",
+     "db": 3,
+     "note": "by arithmetic. Some meters call this 0"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Two kicks with the same peak",
+   "basis": "estimate",
+   "text": "Height of the wave over time. Both peak at -2 dBFS, so the meter shows the same. In the faulty one the body sits 10 dB under the click and vanishes in the mix. That the two should be about equal is taught, the shapes are ours.",
+   "y": "dBFS",
+   "lines": [
+    {
+     "name": "Healthy: body as high as click",
+     "points": [
+      [0, -40], [0.5, -2], [3, -6], [8, -4], [15, -2], [60, -4], [100, -8], [150, -16], [200, -28], [250, -40]
+     ],
+     "text": "body at -2 dBFS"
+    },
+    {
+     "name": "Faulty: click on top",
+     "points": [
+      [0, -40], [0.5, -2], [3, -8], [8, -14], [15, -12], [60, -14], [100, -18], [150, -26], [200, -38], [250, -40]
+     ],
+     "text": "body at -12 dBFS"
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "What clipping takes from a drum",
+   "basis": "worked",
+   "text": "Everything over -5 dBFS is cut flat, everything below stays as it was. If only the click reaches higher, the peak falls 5 dB and the loudness hardly at all. The soft version begins to bend 3 dB earlier.",
+   "from": -24,
+   "lines": [
+    {
+     "name": "Hard clip",
+     "kind": "clip",
+     "threshold": -5
+    },
+    {
+     "name": "Soft clip",
+     "kind": "clip",
+     "threshold": -5,
+     "knee": 6
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Which meter for which question",
+   "basis": "published",
+   "text": "No single figure describes a mix. Read at least one from the peak side and one from the average side.",
+   "head": [
+    "Reading",
+    "Window",
+    "Answers",
+    "Misses"
+   ],
+   "rows": [
+    [
+     "Sample peak",
+     "one sample",
+     "am I over full scale in the file",
+     "peaks between samples, up to 3 dB more in the extreme case"
+    ],
+    [
+     "True peak, dBTP",
+     "calculated between samples",
+     "will a converter or a coder distort",
+     "can still read a few tenths low"
+    ],
+    [
+     "VU needle",
+     "about 300 ms",
+     "body of bass, voice, pads: near 0 VU, set to -18 or -20 dBFS",
+     "drum hits. A snare at 0 VU may already peak near full scale"
+    ],
+    [
+     "Momentary, LUFS",
+     "0.4 s",
+     "loudness of a hit or word",
+     "the section"
+    ],
+    [
+     "Short-term, LUFS",
+     "3 s",
+     "loudness of a drop or chorus",
+     "single words"
+    ],
+    [
+     "Integrated, LUFS",
+     "the whole piece, quiet parts left out",
+     "how a service will turn it",
+     "how loud the drop is"
+    ],
+    [
+     "Loudness range, LU",
+     "the whole piece",
+     "distance between quiet and loud sections",
+     "punch of single hits"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Kick: click against body, peaks",
+   "sweet": "0 to 4 dB apart",
+   "range": "click up to 6 dB higher",
+   "below": "no front, the kick is lost on small speakers",
+   "above": "at 10 dB the body is buried and headroom wasted",
+   "moves": "the same check holds for snare and toms",
+   "basis": "once"
+  },
+  {
+   "name": "Kick and bass together against the kick alone",
+   "sweet": "no higher",
+   "range": "equal to 2 dB higher",
+   "below": "not possible when both are heard, unless one ducks",
+   "above": "a whole mix can lose 4 dB of headroom to one bass note",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Crest factor of an unlimited mix, full passage",
+   "sweet": "10 to 13 dB",
+   "range": "8 to 16 dB",
+   "below": "flat, nothing left for mastering",
+   "above": "loose hits, will need heavy limiting",
+   "moves": "higher for jazz, acoustic and score, lower for dense metal and dance",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tips off a single drum",
+   "sweet": "2 to 4 dB",
+   "range": "1 to 6 dB",
+   "below": "nothing won",
+   "above": "crackle, dull front, small sound",
+   "moves": "more on noisy snares, less on clean low kicks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peaks of the mix before any output processing",
+   "sweet": "-10 to -6 dBFS",
+   "range": "-18 to -3 dBFS",
+   "below": "no harm in a 24 bit or float file",
+   "above": "no room, devices that model gear distort",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling for a listening copy",
+   "sweet": "-1 dBTP",
+   "range": "-2 to -0.1 dBTP",
+   "below": "a little quieter",
+   "above": "distortion after conversion to small file formats",
+   "moves": "-0.1 to -0.2 dBTP is taught for uncompressed files",
+   "basis": "estimate"
+  },
+  {
+   "name": "Safety limiter while mixing",
+   "sweet": "0 to 2 dB at the loudest hits",
+   "range": "off to 3 dB",
+   "below": "single overs may clip, harmless while working",
+   "above": "you mix into a hidden brake and cannot judge the drums",
+   "moves": "use none when you prepare for mastering",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak-to-loudness ratio of hit records",
+   "sweet": "9.3 LU since 2010",
+   "range": "8 to 13 LU",
+   "below": "no punch",
+   "above": "quieter than its neighbours at equal peak",
+   "moves": "12.6 LU was the mean in 1990, choose by the era you aim for",
+   "basis": "published"
+  },
+  {
+   "name": "Height above and below the zero line",
+   "sweet": "within 1 dB",
+   "range": "0 to 3 dB apart",
+   "below": "cannot be lower than even",
+   "above": "a limiter hits one side first, you lose 1 to 2 dB",
+   "moves": "voices and brass are uneven by nature",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The peak meter moves evenly with the beat, and no single hit stands more than 2 dB over its neighbours.",
+  "Turned up by 6 dB into a limiter for a test, the meter of the limiter moves in the rhythm of the drums and does not jump at odd moments.",
+  "After clipping a drum and raising it again, the peak is where it was, the drum is louder, and at matched loudness you do not hear the clipper.",
+  "The kick can be followed at very low volume. That is body, not click.",
+  "Short-term loudness of the loudest section is within 1 LU each time that section returns, unless you want it to grow."
+ ],
+ "faults": [
+  {
+   "hear": "the meter is full, the mix is quiet",
+   "cause": "a few high tips, mostly kick and snare, or too much sub",
+   "fix": "clip or shape at those parts, less below 50 Hz, see quiet-mix"
+  },
+  {
+   "hear": "the kick peaks at -2 and is not heard",
+   "cause": "its click makes the peak, the body lies 10 to 20 dB lower",
+   "fix": "lower or shorten the click, then raise the whole kick, see lost-kick"
+  },
+  {
+   "hear": "a limiter on the output pumps although each part looks calm",
+   "cause": "parts peak at different moments and each one triggers it",
+   "fix": "tame the tips on the groups first"
+  },
+  {
+   "hear": "dull, small drums",
+   "cause": "clipped or limited too far",
+   "fix": "less, or a softer knee, see flat-mix"
+  },
+  {
+   "hear": "distortion only on some players or after upload",
+   "cause": "true peak above 0 although samples stay below",
+   "fix": "ceiling at -1 dBTP, measured with a true-peak meter"
+  },
+  {
+   "hear": "a filter or phase tool made the peak go up",
+   "cause": "it moved the harmonics so that they now meet",
+   "fix": "normal. Measure after the last filter, not before"
+  },
+  {
+   "hear": "the gain reduction display jumps at odd moments",
+   "cause": "a resonance or low rumble triggers it",
+   "fix": "clean that part, see resonances"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clip",
+   "change": "Cuts tips shorter than about 3 ms without moving anything else. Wins on drums and percussion. See clip-to-zero, for the settings see clipping."
+  },
+  {
+   "name": "Limit",
+   "change": "Turns the sound down around the tip. Wins on voices, bass and whole mixes, where clipping would be heard as crackle. See limiting."
+  },
+  {
+   "name": "Shape",
+   "change": "A transient shaper or a shorter attack envelope lowers the front by 2 to 6 dB with no distortion. Wins when the front itself is too much. See transient-shaping."
+  },
+  {
+   "name": "Spread the phase",
+   "change": "A bass whose harmonics all peak at the same moment has a needless tip. Slightly different start phases keep the loudness and lower the peak, by about 3 dB in one worked case. Compare at matched level, the tone changes too."
+  },
+  {
+   "name": "Rearrange",
+   "change": "Move the bass note off the tail of the kick, or one of two hits off the beat. Free headroom, no processing."
+  }
+ ],
+ "notes": [
+  "Clipping by itself does not make anything louder. In one worked example it lowered the peaks of a drum loop by 3 dB with unchanged loudness. The gain comes only when you use the free room.",
+  "Clip where one part makes the peak. On one test piece, taking 2 to 6 dB off the tips of each group saved the final limiter about 3 dB of gain reduction at the same loudness. Splitting a whole mix into bands and clipping them brought only 0.4 dB in one published case.",
+  "On test audio a gentle phase turn lowered the true peak of a voice-like part by 1.8 dB and of a lopsided bass by 0.9 dB with loudness unchanged, but raised that of an even kick by 0.5 dB. So use it only on uneven waves.",
+  "A band split at 120 Hz with nothing done in the bands raised the true peak of three test mixes by 0.3 to 1.35 dB. Processing can cost headroom without being heard.",
+  "\"Dynamic\" has two meanings. Crest factor is punch, loudness range is the distance between sections. Records of the 1990s and 2000s lost about 3 dB of crest factor, while the range between sections stayed. Judge both.",
+  "In a study of 120 yearly hits the mean loudness went from -12.5 LUFS in 1990 to -8 in 2010 and -8.8 in 2020. A sound of the eighties or nineties needs more open peaks and less sub.",
+  "Integrated loudness leaves out silence below -70 LUFS and everything more than 10 LU under the average of the rest. A long quiet intro hardly lowers the figure, a moderately quiet verse does. To judge a drop, read short-term.",
+  "Peaks between samples: a tone at a quarter of the sample rate can rise 3 dB over its highest sample, at a sixth 1.25, at an eighth 0.7. Clipped and heavily limited treble is the usual cause. Inside the program it does no harm.",
+  "If the balance is right but the peak is too high, link all groups and pull them down together. Watch out when a limiter sits on the output: it hides the real peak.",
+  "One school ties the meter to the ear: a fixed speaker level, and an average target of 20, 14 or 12 dB under full scale depending on the style. Mix by ear at that fixed knob and headroom follows by itself. See monitoring-level.",
+  "Averages differ between meters because each uses its own window and weighting. Compare readings from the same meter only."
+ ],
+ "refs": [
+  {
+   "name": "Rec. ITU-R BS.1770-6, loudness and true-peak measurement, ITU",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU R 128 v5.0, loudness normalisation, November 2023",
+   "url": "https://tech-qual.ebu.ch/files/live/sites/tech/files/shared/r/r128v5_0.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "From Data to Hits, study of 120 songs, Bulletin of the Transilvania University of Brasov, 2025",
+   "url": "https://webbut.unitbv.ro/index.php/Series_VIII/article/download/11335/6760/20717",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Overload in signal conversion, 2003",
+   "url": "https://cdn.mediavalet.com/aunsw/musictribe/2_NUqQYNUUWwJY6ZM2wn8w/RQNWR1o9v0S7uLbTbCNagg/Original/nielsen_lund_2003_overload.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Dynamic range and the loudness war, study of released records",
+   "url": "https://www.soundonsound.com/sound-advice/dynamic-range-loudness-war",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "VU meters: virtually useless or very useful?",
+   "url": "https://www.soundonsound.com/sound-advice/vu-meters-virtually-useless-or-very-useful",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "clipping",
+  "limiting",
+  "clip-to-zero",
+  "meters-and-analysers",
+  "quiet-mix",
+  "decibels",
+  "transient-shaping",
+  "loudness-while-mixing"
+ ],
+ "terms": [
+  "crest factor",
+  "RMS",
+  "peak",
+  "true peak",
+  "headroom",
+  "PLR",
+  "dynamic range",
+  "LUFS",
+  "VU",
+  "loudness range",
+  "inter-sample peak",
+  "transient",
+  "punch"
+ ]
+}

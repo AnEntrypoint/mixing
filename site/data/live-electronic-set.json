@@ -1,0 +1,451 @@
+{
+ "slug": "live-electronic-set",
+ "title": "Live electronic set",
+ "section": "stage",
+ "summary": "Levels, parts and controls for a set played with a computer, machines or both: few well-prepared parts, headroom for the hardware, knobs that cannot get too loud, and a limiter that only catches accidents.",
+ "choose": "When you want to change the music while it plays: rebalance for the room, stretch a part that works, play a synth over it. If the set is planned anyway and nothing is played, finished tracks through a DJ mixer sound better, are safer and let you react to the floor (dj-levels). Headphones on a loud stage hardly allow a mix judgement, so all fine mixing must be done at home.",
+ "why": "A finished master fills the whole level range. A synth on top of it has no place, so it is either lost or clips the output. Parts that are limited but not mastered leave that place, and keep more difference between loud and soft over the set. The second reason is the hands: there are two of them, in the dark, with adrenaline. Every control whose end stop is a safe value is one worry less.",
+ "steps": [
+  "Decide what you will really play or change, and split only that. Four parts carry a set: kick and bass, percussion, leads, effects. At most eight, since controllers come in banks of eight. Everything else is grouped and exported as one.",
+  "Render the parts from the finished mix in one pass each, all from the same start, with the group effects on but without processing on the mix output. Ducking from the kick stays printed in each part. Added together at 0 dB they must be the mix again (stem-mixing).",
+  "Put a limiter on each part that takes 1 to 3 dB off the highest peaks, no more. Then level the songs, not the parts: the loudest passage of every song within 1 LU of the others. The balance inside a song stays as you mixed it. Leave the sum of all parts peaking at about -6 dBFS.",
+  "Lay out every song in the same order on the same faders: drums, bass, leads, voices, effects. Where kick and bass are one part, put it first.",
+  "Build the controls so that the top is the right level. A volume knob goes from about -30 dB to 0 dB, never above, and sits after the channel fader, which you don't touch. EQ knobs only cut. One EQ band takes away about 16 dB, two of the same in a row about 32, which is a real cut. A third brings audible phase trouble.",
+  "Give each machine its own input: kick or stable low source alone, percussion in one mono input, wide sounds and reverbs on stereo inputs. Sweep every filter and every level to its loudest place, and set the input so that this peaks at -6 dBFS. Behind an analogue mixer put a compressor as a stopper: ratio infinite, threshold just under the converter's full scale. Try it at home: some boxes sound harsh in this role.",
+  "Put reverb and echo on sends, with their returns on channels of their own. Then you can mute the dry part and let the tail ring, or throw one hit into the echo. Low cut on the returns at 200 to 300 Hz.",
+  "Set up the cue: a pre-fader send (taken before the volume) to a second output with headphones. So the next song or the open synth is heard before the room hears it.",
+  "On the output a limiter with its ceiling at -1 dBFS. With the full set running it works at 0 to 2 dB in the loudest moments. Have an EQ and a compressor there too, switched off, in case the room asks for them.",
+  "At the soundcheck put all faders at 0 dB and set the balance with the gains, on the loudest song. From then on 0 dB is home, and 2 dB upward are left for the one moment something must step out. Walk the floor. In a hall that rings, shorten kick tail and bass notes and lower the effect sends instead of turning up."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "From the parts to the desk",
+   "basis": "estimate",
+   "text": "The blocks are taught, most of the numbers are ours.",
+   "blocks": [
+    {
+     "name": "Four to eight parts",
+     "set": "rendered from the mix, limited by 1 to 3 dB, sum at -6 dBFS peak",
+     "why": "room for what you play"
+    },
+    {
+     "name": "EQ, cut only",
+     "set": "two low bands in a row, 0 to -32 dB",
+     "why": "a real cut, and flat at the top"
+    },
+    {
+     "name": "Volume knob",
+     "set": "-30 to 0 dB",
+     "why": "full is never too loud"
+    },
+    {
+     "name": "Hardware inputs",
+     "set": "loudest sweep at -6 dBFS, stopper in front",
+     "why": "the converter must not clip"
+    },
+    {
+     "name": "Effect returns",
+     "set": "own channels, low cut 250 Hz, 10 dB or more under the dry",
+     "why": "tails can ring alone"
+    },
+    {
+     "name": "Output",
+     "set": "EQ and compressor off, limiter at -1 dBFS",
+     "why": "net for accidents"
+    },
+    {
+     "name": "Desk or DJ mixer",
+     "set": "line input, their meter at its nominal mark",
+     "why": "the house sets the loudness"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Room in front of the limiter",
+   "basis": "estimate",
+   "text": "Peaks while the loudest song plays. A finished master at the same place peaks at -1 or higher and leaves nothing.",
+   "unit": "dBFS peak at the output",
+   "rows": [
+    {
+     "name": "Limiter ceiling",
+     "db": -1,
+     "note": "reached by accidents and the biggest moments"
+    },
+    {
+     "name": "Parts and hardware together",
+     "db": -3,
+     "note": "the loudest passage"
+    },
+    {
+     "name": "All parts",
+     "db": -6,
+     "note": "as rendered"
+    },
+    {
+     "name": "Kick and bass part",
+     "db": -7,
+     "note": "carries the peak"
+    },
+    {
+     "name": "Hardware synth",
+     "db": -12,
+     "note": "its loudest sweep at -6"
+    },
+    {
+     "name": "Leads part",
+     "db": -13,
+     "note": ""
+    },
+    {
+     "name": "Percussion part",
+     "db": -13,
+     "note": ""
+    },
+    {
+     "name": "Effects part",
+     "db": -18,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "One EQ is not a cut",
+   "basis": "estimate",
+   "text": "Low knob fully down. One band leaves the bass audible under the other song. Two in a row, or a steep filter, take it away. 16 dB is the depth told of a common three-band EQ, corner chosen by us.",
+   "curves": [
+    {
+     "name": "One band, -16 dB",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 200,
+       "db": -16
+      }
+     ]
+    },
+    {
+     "name": "Two in a row, -32 dB",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 200,
+       "db": -16
+      },
+      {
+       "shape": "low-shelf",
+       "hz": 200,
+       "db": -16
+      }
+     ]
+    },
+    {
+     "name": "Filter, 24 dB an octave",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "One knob from full to space",
+   "basis": "estimate",
+   "text": "A knob for builds and breaks on a group. The idea is taught in several forms, the values are ours. The mix comes in within the first tenth of the way, so that at zero nothing touches the sound. Turned back at once it lands dry on the downbeat.",
+   "head": [
+    "Knob",
+    "Effect mix",
+    "High-pass",
+    "Reverb send",
+    "Echo feedback (synths)"
+   ],
+   "rows": [
+    [
+     "0 %",
+     "0 %, bypassed",
+     "off",
+     "none",
+     "0 %"
+    ],
+    [
+     "10 %",
+     "100 %",
+     "40 Hz",
+     "-24 dB",
+     "10 %"
+    ],
+    [
+     "50 %",
+     "100 %",
+     "200 Hz",
+     "-14 dB",
+     "35 %"
+    ],
+    [
+     "80 %",
+     "100 %",
+     "500 Hz",
+     "-9 dB",
+     "55 %"
+    ],
+    [
+     "100 %",
+     "100 %",
+     "1 kHz",
+     "-6 dB",
+     "65 %"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Number of parts",
+   "sweet": "4",
+   "range": "2 to 8",
+   "below": "you can only turn everything up or down",
+   "above": "hands and eyes can't follow",
+   "moves": "more for a band of players than for one",
+   "basis": "several"
+  },
+  {
+   "name": "Limiting on each part",
+   "sweet": "1 to 3 dB off the peaks",
+   "range": "0 to 6 dB",
+   "below": "one snare sets the level of the set",
+   "above": "flat, no place for the live parts",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak of all parts together",
+   "sweet": "about -6 dBFS",
+   "range": "-12 to -3 dBFS",
+   "below": "desk gain and hiss go up",
+   "above": "hardware pushes the limiter at once",
+   "moves": "lower with loud hardware",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference between songs, loudest passages",
+   "sweet": "within 1 LU",
+   "range": "within 3 LU",
+   "below": "cannot be lower",
+   "above": "you ride the output all night",
+   "moves": "a quiet song may stay quiet on purpose",
+   "basis": "estimate"
+  },
+  {
+   "name": "Volume knob",
+   "sweet": "-30 to 0 dB",
+   "range": "-60 to 0 dB",
+   "below": "never quite gone",
+   "above": "over 0 dB: clips, and creeps up during the set",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of an EQ knob",
+   "sweet": "-32 dB, two bands in a row",
+   "range": "-60 to -16 dB",
+   "below": "three or more in a row turn phase audibly",
+   "above": "the bass stays audible",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Loudest sweep of a hardware input",
+   "sweet": "-6 dBFS peak",
+   "range": "-18 to -3 dBFS",
+   "below": "hiss",
+   "above": "the converter clips, for ever",
+   "moves": "resonant filters need more room",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stopper behind the hardware",
+   "sweet": "ratio infinite, threshold just under full scale",
+   "range": "threshold -6 to 0 dB",
+   "below": "flattens normal playing",
+   "above": "too late, converter already clips",
+   "moves": "test the sound at home",
+   "basis": "once"
+  },
+  {
+   "name": "Work of the output limiter",
+   "sweet": "0 to 2 dB at the loudest hits",
+   "range": "0 to 4 dB",
+   "below": "no fault",
+   "above": "flat kick, pumping",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fader at the start of the show, and the way up",
+   "sweet": "0 dB, with 2 dB upward for one special moment",
+   "range": "-5 to +3 dB",
+   "below": "small moves jump",
+   "above": "the limiter eats it, and no way up is left",
+   "moves": "gains made the balance; back to 0 afterwards",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut on effect returns",
+   "sweet": "200 to 300 Hz",
+   "range": "100 to 600 Hz",
+   "below": "halls turn to mud",
+   "above": "only hiss",
+   "moves": "open it on purpose in breaks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay from pad to ear",
+   "sweet": "under 10 ms",
+   "range": "2 to 20 ms",
+   "below": "crackles from a buffer too small",
+   "above": "you play late",
+   "moves": "blend on a hardware mixer if the computer is slower",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Turn every knob to its maximum at once: louder than you like, but the output meter stays under full scale.",
+  "Play the first minute of each song one after another: you never reach for the volume.",
+  "With one synth playing over the fullest passage you hear it and the kick does not change.",
+  "Mute the dry leads: their tail rings on and dies away.",
+  "In mono at the desk nothing important goes missing.",
+  "A recording of the whole rehearsal needs no volume changes."
+ ],
+ "faults": [
+  {
+   "hear": "a finished track with squeaks on top",
+   "cause": "a stereo master runs and a synth plays over it",
+   "fix": "parts instead of the file, and synth sounds fitted in pitch, brightness and level to the song (sounds-that-fit)"
+  },
+  {
+   "hear": "it gets louder all night until it clips",
+   "cause": "knobs go above 0 dB and you add instead of taking away",
+   "fix": "ceilings on all knobs. Need more bass? Lower the others"
+  },
+  {
+   "hear": "sudden very loud tone",
+   "cause": "filter sweep near its own resonance, or +6 dB on a channel fader",
+   "fix": "stopper behind the machine, knobs that end at 0 dB, limiter at the output"
+  },
+  {
+   "hear": "thin hum or a missing low end though the sweep is at zero",
+   "cause": "the filter is still in the path",
+   "fix": "make zero a real bypass, or let the effect's mix rise in the first tenth of the knob"
+  },
+  {
+   "hear": "the tail is cut when the part stops",
+   "cause": "the effect sits as an insert behind the mute",
+   "fix": "move it to a send with a channel of its own"
+  },
+  {
+   "hear": "one song sounds small and old",
+   "cause": "mixed earlier, worse",
+   "fix": "mix it again or leave it out. The best one sets the measure for all"
+  },
+  {
+   "hear": "boom in the empty hall",
+   "cause": "room rings in the lows",
+   "fix": "shorter kick and bass, less send. People take up treble, not the boom"
+  },
+  {
+   "hear": "two kicks knock or go hollow in a blend",
+   "cause": "their bodies are out of phase",
+   "fix": "shift one song by a few ms, or swap lows at once (dj-levels)"
+  },
+  {
+   "hear": "rebalancing makes ducking wrong",
+   "cause": "ducker works from a kick that is now lower",
+   "fix": "print the ducking into the parts"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Machines only",
+   "change": "Mixer as instrument. Stable output of a sound for the lows, its wild output on a second channel. About five voices are enough texture. All into one stopper, then the desk. Wins on small stages, and no two nights are alike."
+  },
+  {
+   "name": "Parts plus one or two synths",
+   "change": "The common middle: a safe structure runs, kick and bass apart, the melody of one song can lie over the next. You stretch a passage when people like it."
+  },
+  {
+   "name": "Two stereo channels into a DJ mixer",
+   "change": "Send song A and song B from two outputs and blend on hardware. Direct under the hands, no computer delay, and the house knows it."
+  },
+  {
+   "name": "Finished masters in clips",
+   "change": "Allowed when nothing is played over them. Set them lower than unmastered parts, by ear, since they are denser, often by 4 to 8 dB. Never raise them."
+  },
+  {
+   "name": "Mute switches as effect throws",
+   "change": "Four switches: dry, echo, reverb, free. Tap for a single hit into the echo, latch to keep it there. The fastest way to move things without a screen."
+  },
+  {
+   "name": "Stutter on demand",
+   "change": "A repeater runs all the time on drums and synths at 0 % mix. A knob brings it in for some beats: a break where the song has none. Leave the effects part out, it is busy enough."
+  },
+  {
+   "name": "Loopers and pedals",
+   "change": "For ambient or played music: foot switch for the loop, expression pedal on a filter. Keep the hands free."
+  }
+ ],
+ "notes": [
+  "Mastering every part is much work and gains little. Without it the set has a bit less punch than the record, and more movement.",
+  "When something fails, move slowly. A jump is heard as a fault, a slow fade as intention. Keep one long simple song loaded on a second device.",
+  "Keep all controls on one page: volumes, cuts, three effect knobs. Cutoff, echo send and reverb send are enough to play a whole breakdown. Give one half of a controller to clips, the other to effects.",
+  "Reverb on kick and bass is wrong as a constant and right as an event of a few bars, before everything stops dry.",
+  "To change tempo by a few percent, let the pitch move with it, as a record player does. Stretching at fixed pitch blurs the kick.",
+  "No stereo widening on the bass: two stacks of subs already make holes across the floor, near 70 and 100 Hz when they stand 3.7 m apart (low-end-in-mono).",
+  "Good rooms for loud music ring 0.6 to 1.2 s. If yours rings longer in the lows, choose the songs with short bass first.",
+  "Behind a club mixer there can be nearly 20 dB between its normal mark and its end. If the system distorts with a tame meter, ask the house to lower the output, don't lower your parts.",
+  "Recording a jam from one output through a hard compressor gives a memory, not a mix. Record the inputs apart if anything shall come of it.",
+  "Take: adapter for each socket, a direct box with transformer against hum, spare cable, plugs for the ears."
+ ],
+ "refs": [
+  {
+   "name": "Suitable reverberation times for halls for rock and pop music, Journal of the Acoustical Society of America, 2010",
+   "url": "https://backend.orbit.dtu.dk/ws/files/4463173/Thompson.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "DJM-V10-LF operating instructions, Pioneer DJ (output level)",
+   "url": "https://www.adorama.com/col/productManuals/PIDJMV10LF.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "dj-levels",
+  "live-sound-basics",
+  "stem-mixing",
+  "limiting",
+  "gain-staging",
+  "routing-and-groups",
+  "sounds-that-fit",
+  "throws-and-tails"
+ ],
+ "terms": [
+  "live set",
+  "live act",
+  "live PA",
+  "stems on stage",
+  "hardware set",
+  "modular live",
+  "controller mapping",
+  "macro knob",
+  "safety limiter",
+  "backing track",
+  "clip launching",
+  "jam",
+  "headroom live"
+ ]
+}

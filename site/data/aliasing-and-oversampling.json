@@ -1,0 +1,391 @@
+{
+ "slug": "aliasing-and-oversampling",
+ "title": "Aliasing and oversampling",
+ "section": "basics",
+ "summary": "Distortion makes overtones. Those above half the sample rate cannot be stored and come back as false tones that don't belong to the note. Oversampling lets a tool work at a multiple of the rate, so that they can be filtered off first.",
+ "choose": "Switch oversampling on where a tool bends the wave: clippers, saturators, distortion, fast limiters and very fast compressors, above all on bright sounds. Leave it off for equalizers, reverbs, delays and slow compressors, which make next to no new overtones. If the sound is meant to be gritty and cheap, folded tones are part of it and nothing needs repair.",
+ "why": "Any level-bending curve adds multiples of what goes in. At 48 kHz only frequencies up to 24 kHz exist. A multiple at 25 kHz is mirrored to 23, one at 35 to 13, one at 45 to 3. Real overtones move with the note, the mirrored ones move against it, so the ear hears them as dirt or as a whistle. At 4 times the rate there is room up to 96 kHz: most of the overtones land there and a filter removes them before the return to 48. What is still higher folds, but overtones get weaker the higher they are.",
+ "steps": [
+  "List the tools in the project that bend the wave: clipper, saturator, tape or tube model, distortion, bit and rate reducers, limiter, compressors with attack under about 1 ms. Everything else can wait.",
+  "Find out what each one does. Put it on an empty channel, feed a sine that glides from 1 to 15 kHz at -6 dBFS and drive the tool as in the mix. Watch an analyser: lines that fall while the tone rises are aliasing.",
+  "Set the oversampling to 2 times and look again, then 4, then 8. Stop where the falling lines lie 60 dB or more under the tone. Hard clipping needs 8, a soft curve is clean at 2 to 4.",
+  "Listen in the mix, not to the test tone. Solo a bright lead, hats or a sung \"s\" through the tool and switch between off and 4 times at the same level. Aliasing sounds like fine sand, a dull haze over the highs, or a second pitch moving the wrong way. If you hear no difference, leave it at 2.",
+  "Spend the computing where it pays: high on the few tools on the mix bus and on bright groups, low or off on kick, sub and bass, whose strong overtones end below 20 kHz.",
+  "For bright material into heavy drive, put a low-pass at 10 to 14 kHz in front of the distortion. Overtones of what is not there cannot fold. Bring the air back afterwards with a shelf or from the clean copy.",
+  "If the project stutters, set the tools to low oversampling while you work and to 8 or 16 times for the export only. Export once both ways and compare at the same level before you trust it.",
+  "Check anything that runs beside a dry copy after you change oversampling. It can add delay or turn the phase near the top, and the sum becomes hollow (latency-and-alignment)."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Where overtones go at 48 kHz",
+   "basis": "worked",
+   "text": "A tone glides from 1 to 15 kHz and is distorted. Its 3rd overtone rises with it up to 24 kHz, reached at a tone of 8 kHz, then runs back down. The 5th turns already at 4.8 kHz and reaches zero at 9.6. Every falling stretch is a false tone.",
+   "x": "tone, kHz",
+   "y": "overtone lands at, kHz",
+   "low": 0,
+   "high": 25,
+   "lines": [
+    {
+     "name": "The tone itself",
+     "points": [
+      [1, 1],
+      [15, 15]
+     ]
+    },
+    {
+     "name": "3rd overtone",
+     "points": [
+      [1, 3.0],
+      [8.0, 24.0],
+      [15, 3.0]
+     ]
+    },
+    {
+     "name": "5th overtone",
+     "points": [
+      [1, 5.0],
+      [4.8, 24.0],
+      [9.6, 0.0],
+      [14.4, 24.0],
+      [15, 21.0]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Loudest false tone of a clipper",
+   "basis": "measured",
+   "text": "A 5 kHz tone pushed 6 dB into a hard clipper at 48 kHz: strongest false tone below 20 kHz. Each doubling of the rate takes off about 12 dB. A soft curve with a 6 dB knee (a rounded corner) starts at -41 and is already at -63.5 with 2 times and -93 with 4.",
+   "unit": "dB against the 5 kHz tone",
+   "rows": [
+    {
+     "name": "No oversampling",
+     "db": -32,
+     "note": "clearly heard on bright, sparse sounds"
+    },
+    {
+     "name": "2 times",
+     "db": -46.5,
+     "note": "heard on gliding tones"
+    },
+    {
+     "name": "4 times",
+     "db": -57.5,
+     "note": "hidden in a full mix"
+    },
+    {
+     "name": "8 times",
+     "db": -69,
+     "note": "enough for nearly everything"
+    },
+    {
+     "name": "16 times",
+     "db": -81,
+     "note": "for the final export, if at all"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "The same clipped 5 kHz tone at three rates",
+   "basis": "worked",
+   "text": "A clipped wave has odd overtones. At 96 kHz those shown stay where they belong, which is why a high project rate also helps tools without oversampling.",
+   "head": [
+    "Overtone",
+    "True place",
+    "At 44.1 kHz",
+    "At 48 kHz",
+    "At 96 kHz"
+   ],
+   "rows": [
+    [
+     "3rd",
+     "15 kHz",
+     "15 kHz",
+     "15 kHz",
+     "15 kHz"
+    ],
+    [
+     "5th",
+     "25 kHz",
+     "19.1 kHz, false",
+     "23 kHz, false",
+     "25 kHz"
+    ],
+    [
+     "7th",
+     "35 kHz",
+     "9.1 kHz, false",
+     "13 kHz, false",
+     "35 kHz"
+    ],
+    [
+     "9th",
+     "45 kHz",
+     "0.9 kHz, false",
+     "3 kHz, false",
+     "45 kHz"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where to spend it",
+   "basis": "estimate",
+   "text": "A starting list for a mix at 44.1 or 48 kHz. The values for clippers and limiters are taught and studied, the rest is ours.",
+   "head": [
+    "Tool",
+    "While mixing",
+    "For the export",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Hard clipper on drums or the mix",
+     "4 to 8 times",
+     "8 to 16 times",
+     "sharp corners make the longest row of overtones"
+    ],
+    [
+     "Soft saturation, tape or tube model",
+     "2 to 4 times",
+     "4 times",
+     "rounded curves fade out quickly"
+    ],
+    [
+     "Distortion on a bright lead or guitar",
+     "4 to 8 times",
+     "8 times",
+     "strong drive on high notes is the worst case"
+    ],
+    [
+     "Limiter on the mix",
+     "4 times",
+     "8 times",
+     "fast gain moves count as distortion too"
+    ],
+    [
+     "Compressor with attack under 1 ms",
+     "2 to 4 times",
+     "4 times",
+     "only when it moves many dB"
+    ],
+    [
+     "Compressor on a bus, attack 10 ms or more",
+     "off",
+     "off",
+     "nothing to gain"
+    ],
+    [
+     "Drive on sub and bass",
+     "off or 2 times",
+     "2 to 4 times",
+     "overtones have mostly died away before 20 kHz"
+    ],
+    [
+     "Equalizer, reverb, delay",
+     "off",
+     "off",
+     "no new overtones; the squeeze near the top is another matter (sample-rate-and-bit-depth)"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Oversampling of a hard clipper",
+   "sweet": "8 times",
+   "range": "2 to 16 times",
+   "below": "sand over cymbals and leads",
+   "above": "load and delay for nothing you hear",
+   "moves": "lower at a project rate of 96 kHz",
+   "basis": "published"
+  },
+  {
+   "name": "Oversampling of soft saturation",
+   "sweet": "2 to 4 times",
+   "range": "off to 8 times",
+   "below": "haze on bright sounds only",
+   "above": "no gain",
+   "moves": "more drive needs more",
+   "basis": "measured"
+  },
+  {
+   "name": "Oversampling of a limiter on the whole mix",
+   "sweet": "4 to 8 times",
+   "range": "2 to 32 times",
+   "below": "grit when it works hard",
+   "above": "slight ringing before hits, heavy load",
+   "moves": "16 and 32 for offline export only",
+   "basis": "published"
+  },
+  {
+   "name": "Oversampling of a fast compressor",
+   "sweet": "2 to 4 times",
+   "range": "off to 8 times",
+   "below": "rough tops at short attack and release",
+   "above": "no gain",
+   "moves": "off when attack is over 5 ms",
+   "basis": "published"
+  },
+  {
+   "name": "False tone against the real one",
+   "sweet": "-60 dB or lower",
+   "range": "-40 dB or lower",
+   "below": "cannot be too low",
+   "above": "a second pitch or grit in solo and in sparse mixes",
+   "moves": "dense loud music hides -45, a solo flute doesn't",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass in front of heavy drive",
+   "sweet": "10 to 14 kHz, 12 dB an octave",
+   "range": "5 to 18 kHz",
+   "below": "the sound gets dull and closed",
+   "above": "folding stays as it was",
+   "moves": "lower for rate reducers and fuzz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass with a rate reducer",
+   "sweet": "at half the new rate",
+   "range": "a quarter of the rate to off",
+   "below": "muffled",
+   "above": "harsh tearing, wanted at times",
+   "moves": "move both controls together",
+   "basis": "once"
+  },
+  {
+   "name": "Attack that counts as fast",
+   "sweet": "under 1 ms",
+   "range": "0.01 to 5 ms",
+   "below": "acts almost as a clipper",
+   "above": "no aliasing worth care",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling left after an oversampled clipper",
+   "sweet": "1 dB plus a true peak limiter",
+   "range": "0.5 to 3 dB",
+   "below": "peaks stand over the set ceiling",
+   "above": "loudness given away",
+   "moves": "harder clipping needs more",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The gliding test tone shows only lines that rise with it, down to 60 dB under the tone.",
+  "In solo a glide up on the bright lead has no second pitch running down.",
+  "Switching oversampling off on a bright group makes it a little sandier at equal level. If it makes no difference, you may keep it off.",
+  "The project plays without dropouts at your working setting, and the export at the high setting has the same balance as the working one."
+ ],
+ "faults": [
+  {
+   "hear": "a whistle that goes down when the melody goes up",
+   "cause": "strong drive on high notes without oversampling",
+   "fix": "4 to 8 times, less drive, or a low-pass at 10 kHz in front"
+  },
+  {
+   "hear": "cymbals and hats like sand or like a bad encoder",
+   "cause": "a clipper on the drum group folds their highs",
+   "fix": "8 times, or clip kick and snare without the cymbals (clipping)"
+  },
+  {
+   "hear": "the voice's \"s\" gets rough after saturation",
+   "cause": "noise-like highs into a bending curve",
+   "fix": "de-ess before the saturator, and 4 times oversampling"
+  },
+  {
+   "hear": "hollow top when the driven copy joins the dry one",
+   "cause": "the filters of the oversampling delay the copy or turn its phase",
+   "fix": "use the tool's own mix knob, or send the dry sound through the same tool with no drive"
+  },
+  {
+   "hear": "peaks above the clipper's ceiling",
+   "cause": "the filter that ends the oversampling rounds the flat tops and they swing over",
+   "fix": "leave 1 dB, let a true peak limiter follow (limiting)"
+  },
+  {
+   "hear": "the computer stutters after you switched it on everywhere",
+   "cause": "the load rises about as the factor",
+   "fix": "off on equalizers, slow compressors and basses, 2 times while working, high for export"
+  },
+  {
+   "hear": "attacks look soft and have a small ripple in front",
+   "cause": "linear phase filters in oversampling and in the tool itself add up",
+   "fix": "choose one: oversampling, or linear phase"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Run the whole project at 96 kHz",
+   "change": "Every tool gets twice the room at once. Good when many of your tools bend the wave and have no switch of their own. Costs twice the load everywhere, also where it does nothing."
+  },
+  {
+   "name": "Print the part",
+   "change": "Render the driven part at the highest setting and switch the tool off. No load, no surprise at export. Keep the clean original muted beside it."
+  },
+  {
+   "name": "Tools with built-in correction",
+   "change": "Some clippers and saturators calculate the curve so that little folds in the first place, often named anti-derivative or antialiased. With them 2 times does what 8 does elsewhere. The gliding tone tells you."
+  },
+  {
+   "name": "Aliasing as a colour",
+   "change": "A rate reducer at 8 to 16 kHz for old samplers, video game sounds and torn leads. Close a low-pass together with the rate for the softer version, move the rate alone for the harsh one (lo-fi)."
+  }
+ ],
+ "notes": [
+  "Synthesizers alias too: simple saw and square waves on high notes, fast frequency modulation, ring modulation, and samples played far above their pitch. A project rate of 96 kHz or an oversampling switch in the instrument cures it, a mixing tool can't. Once false tones are printed, no filter takes them out.",
+  "Myth: more is always better. Past the point where false tones lie under the music, each step costs load, delay and one more filter near 20 kHz. On most channels nobody can pick 8 from 16 times.",
+  "Myth: oversampling makes a tool sound analogue. It only removes false tones. A gritty tool may even lose the bite you chose it for, so decide by ear.",
+  "With a clipper at 8 times oversampling the true peak stood 0.6 dB over the ceiling when 2 dB were clipped, and 1.3 to 2 dB over with 8 dB.",
+  "Oversampling with linear phase filters delays by up to a few milliseconds. The program makes up for it in the mix, but not while you play or sing through the tool.",
+  "On the mix bus there are only a few tools and one stereo signal, so use their highest setting that runs. Expect a small difference, most of it when a limiter works hard.",
+  "For work in several frequency bands with linear phase, one common choice is no oversampling at all: attacks stay firmer. That is a taste for clean compression of sounds made in the computer and does not carry over to clippers."
+ ],
+ "refs": [
+  {
+   "name": "Oversampling for nonlinear waveshaping, JAES, 2019",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/34665796/ELEC_Kahles2019_Oversampling_JAES.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Oversampling, limiter manual",
+   "url": "https://www.fabfilter.com/help/pro-l/using/oversampling",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Oversampling, compressor manual",
+   "url": "https://www.fabfilter.com/help/pro-c/using/oversampling",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "sample-rate-and-bit-depth",
+  "clipping",
+  "saturation",
+  "limiting",
+  "latency-and-alignment",
+  "linear-phase-eq",
+  "parallel-distortion",
+  "lo-fi"
+ ],
+ "terms": [
+  "aliasing",
+  "foldback",
+  "oversampling",
+  "2x",
+  "4x",
+  "8x",
+  "Nyquist",
+  "antialiasing",
+  "inharmonic",
+  "digital harshness",
+  "bitcrusher",
+  "sample rate reduction",
+  "upsampling"
+ ]
+}

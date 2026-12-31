@@ -1,0 +1,427 @@
+{
+ "slug": "eq-shapes",
+ "title": "EQ shapes: bell, shelf, filter, notch",
+ "section": "eq",
+ "summary": "An equalizer changes the level of chosen frequencies. It has only a handful of shapes, and each does one kind of job: remove an end, tilt an end, raise or lower a region, or take out one tone.",
+ "choose": "Read this before you turn anything: with the right shape one or two bands do the work, with the wrong one five do not. To find out where to turn, go to eq-by-ear and frequency-map. An equalizer cannot help when a part is only too loud (move the fader), when it is loud only now and then (dynamic-eq), or when a frequency is not in the sound at all: then add harmonics (saturation) or choose another sound (sounds-that-fit).",
+ "why": "A band multiplies some frequencies and leaves the others. Every ordinary band also shifts the timing (phase) of the frequencies around it a little, and a narrow band keeps ringing at its own tone after the sound has stopped, the longer the narrower and the lower it is. So a wide, small move sounds like a different tone colour, a narrow, large one sounds like a device. Linear-phase equalizers keep the phase but pay with delay and with ringing before each hit. No equalizer is free of cost, which is the reason to use few bands.",
+ "steps": [
+  "Name the job in one sentence before you touch a band. \"There is rubbish under the sound\": high-pass. \"The whole top is too much\": high shelf. \"This region is too full\": bell. \"One tone whistles\": narrow bell or notch. If you cannot name it, do nothing yet.",
+  "High-pass or low-pass (removes everything under or over a corner): start with 12 dB per octave and no peak at the corner, Q 0.7. Move the corner until you hear the part change, then go back a little. If too much still leaks through, take 24 dB per octave rather than a higher corner. See high-pass-filters.",
+  "Shelf (raises or lowers everything beyond a corner by the same amount): loop the part with the full mix, set -3 dB at 4 kHz for a top that is too loud, then move the gain slowly up and down, then the corner, then the gain once more. Stop where it sounds best. A shelf turned down keeps some of the range, a filter throws it all away, so try the shelf first.",
+  "Bell (a hump or dip around a centre): start with Q 1, which is about 1.4 octaves wide. Q is the narrowness: 0.5 is a hill, 10 is a needle. Set 6 dB, move the centre until the change is where you want it, then bring the gain back to 1 to 4 dB.",
+  "Then set the width. For tone, open it (Q 0.5 to 1.5) until you no longer hear a separate coloured spot. For a fault, close it (Q 3 to 10) until only the fault is caught and the rest of the sound stays the same.",
+  "Before a wide shelf up, try a small bell on the range that is missing. If hats lack stick sound at 6 kHz, a bell there is enough and leaves the hiss at 12 kHz where it was.",
+  "Leave the phase mode on minimum phase (the ordinary mode, often called zero latency or natural). Change to linear phase only when the equalized copy is mixed with an untouched copy of itself, see linear-phase-eq.",
+  "Look at the path from the track to the output and count the filters that do the same job. Cut once, where it is needed. The same 12 dB per octave cut at 30 Hz on track, group and mix bus is 9 dB down at 30 Hz, not 3.",
+  "Match the output level and switch the equalizer off and on (level-matched-comparison). Then switch off one band at a time. Any band that you do not miss is removed."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "The four shapes",
+   "basis": "worked",
+   "text": "A filter falls without end, a shelf levels out, a bell returns to zero on both sides. In a real channel you would rarely need all of them.",
+   "curves": [
+    {
+     "name": "High-pass and low-pass",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 120,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 12000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Low and high shelf",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 150,
+       "db": -4
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 5000,
+       "db": 4
+      }
+     ]
+    },
+    {
+     "name": "Bell, wide and narrow",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 400,
+       "db": -4,
+       "q": 0.8
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -8,
+       "q": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "One gain, three widths",
+   "basis": "worked",
+   "text": "All three are +6 dB at 1 kHz. At 500 Hz, one octave away, the wide one still gives 3 dB, the middle one 0.6 dB, the narrow one nothing. The width decides how much of the sound you change, not only the gain.",
+   "curves": [
+    {
+     "name": "Q 0.7",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": 6,
+       "q": 0.7
+      }
+     ]
+    },
+    {
+     "name": "Q 2",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": 6,
+       "q": 2
+      }
+     ]
+    },
+    {
+     "name": "Q 8",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 1000,
+       "db": 6,
+       "q": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Lift and cut at once in the lows",
+   "basis": "estimate",
+   "text": "A passive tube-type equalizer can lift and cut at the same low setting. The two curves lie a little apart, so they do not cancel: a lift under 80 Hz and a dip of 3 dB around 150 to 250 Hz remain. That it works this way is taught, the amounts are ours. Two bands of any equalizer do the same.",
+   "curves": [
+    {
+     "name": "Sum of both",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 60,
+       "db": 5
+      },
+      {
+       "shape": "bell",
+       "hz": 180,
+       "db": -3.5,
+       "q": 0.7
+      }
+     ]
+    },
+    {
+     "name": "The lift alone",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 60,
+       "db": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Q in octaves, and what it is for",
+   "basis": "published",
+   "text": "The first two columns are arithmetic from a manufacturer's note, the last one is practice. A semitone is 1/12 octave, about Q 17.",
+   "head": [
+    "Q",
+    "Width",
+    "Use"
+   ],
+   "rows": [
+    [
+     "0.5",
+     "2.5 octaves",
+     "tilt a whole region"
+    ],
+    [
+     "0.67",
+     "2 octaves",
+     "warmth, presence, scoops"
+    ],
+    [
+     "1",
+     "1.4 octaves",
+     "first choice for tone"
+    ],
+    [
+     "1.41",
+     "1 octave",
+     "one zone of an instrument"
+    ],
+    [
+     "2.87",
+     "1/2 octave",
+     "box, honk, a small hump"
+    ],
+    [
+     "4.3",
+     "1/3 octave",
+     "a cluster of ringing tones"
+    ],
+    [
+     "8.65",
+     "1/6 octave",
+     "one ringing tone that moves a little"
+    ],
+    [
+     "20 to 30",
+     "0.07 to 0.05 octave",
+     "mains hum and steady whistles only. Misses any note that bends"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Q for tone",
+   "sweet": "0.5 to 1.5",
+   "range": "0.3 to 3",
+   "below": "the move acts on everything, like a level change",
+   "above": "the change sticks out as a coloured spot",
+   "moves": "wider for lifts than for cuts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Q for a fault",
+   "sweet": "3 to 10",
+   "range": "2 to 20",
+   "below": "healthy neighbours go with it",
+   "above": "the tone slips past the notch, ringing gets longer",
+   "moves": "lower Q when the fault is a cluster of tones, see resonances",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain of a tone move",
+   "sweet": "1 to 4 dB",
+   "range": "0.5 to 8 dB",
+   "below": "nobody hears it",
+   "above": "the sound turns into another one. Go back to the source",
+   "moves": "larger on single recorded tracks, smaller on groups",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain of a high shelf down",
+   "sweet": "-4 to -2 dB",
+   "range": "-10 to -1 dB",
+   "below": "no change",
+   "above": "dull, attack gone",
+   "moves": "lets the body of drums come forward",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slope of a filter for tone",
+   "sweet": "12 to 18 dB per octave",
+   "range": "6 to 24",
+   "below": "the end you wanted gone stays audible",
+   "above": "the edge is heard as a filter",
+   "moves": "18 is the middle way on a synth's low-pass: 24 takes the top away too fast, 12 stays open",
+   "basis": "several"
+  },
+  {
+   "name": "Slope of a filter for cleaning",
+   "sweet": "24 to 48 dB per octave",
+   "range": "18 to 48",
+   "below": "rumble leaks through",
+   "above": "hits blur, the filter rings",
+   "moves": "only with the corner well under the lowest note",
+   "basis": "several"
+  },
+  {
+   "name": "Peak at the corner of a cleaning filter",
+   "sweet": "none, Q 0.7",
+   "range": "0.5 to 1",
+   "below": "soft corner that starts early",
+   "above": "a hump exactly where you wanted less",
+   "moves": "higher only as an effect you want to hear",
+   "basis": "several"
+  },
+  {
+   "name": "Highest centre for a plain digital bell at 44.1 kHz",
+   "sweet": "up to 8 kHz",
+   "range": "up to 12 kHz",
+   "below": "nothing wrong",
+   "above": "narrower and harder than drawn, see the notes",
+   "moves": "12 to 20 kHz is fine with an analogue-matched or oversampled equalizer",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bands on one part",
+   "sweet": "1 to 3",
+   "range": "0 to 6",
+   "below": "the fault stays",
+   "above": "phasey, lifeless. The sound or its level is wrong",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay of a linear-phase mode at 44.1 kHz",
+   "sweet": "70 ms, the lowest setting of one well-known equalizer",
+   "range": "70 to 1509 ms",
+   "below": "low frequencies are treated less exactly",
+   "above": "cannot be played live, long swell before hits",
+   "moves": "higher resolution costs more delay",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "Bypass at equal loudness: the fault comes back, and nothing else that you liked goes away.",
+  "You can say what each band does in one short sentence.",
+  "With the gain of a tone band doubled you hear clearly what it does, with the set gain you hear only a better part.",
+  "Peak level hardly changes from small moves. In our measurements on full mixes a shelf of +2 dB from 12 kHz raised peaks by up to 0.5 dB, a bell of -2 dB at 250 Hz lowered loudness by 0.5 to 0.7 LU.",
+  "When only one of two related channels is equalized (two microphones, two layers), their mono sum has not become thinner."
+ ],
+ "faults": [
+  {
+   "hear": "a hump just above the low cut",
+   "cause": "the filter has a peak at its corner",
+   "fix": "set its Q to 0.7, or its shape to Butterworth"
+  },
+  {
+   "hear": "hits are soft or have a tail with a pitch",
+   "cause": "narrow or steep bands that ring",
+   "fix": "slope down to 12 or 24 dB, Q under 5, cut in the patch or sample instead. If it must stay, a little more attack and less sustain, see transient-shaping"
+  },
+  {
+   "hear": "a small swell before each hit",
+   "cause": "linear phase with high Q or steep slope",
+   "fix": "minimum phase"
+  },
+  {
+   "hear": "a lift at the top sounds brittle",
+   "cause": "a digital bell squeezed near half the sample rate",
+   "fix": "wider Q, a shelf from lower down, oversampling, or an equalizer that corrects this"
+  },
+  {
+   "hear": "thin when two microphones or layers play together",
+   "cause": "the equalizer turned the phase of one of them",
+   "fix": "same equalizer on both, or do it on their group. See phase-and-polarity"
+  },
+  {
+   "hear": "the same numbers sound different in another equalizer",
+   "cause": "makers measure the width differently",
+   "fix": "match by ear or with an analyser, never by Q number"
+  },
+  {
+   "hear": "the bass has become another bass",
+   "cause": "wide, deep cuts under 500 Hz",
+   "fix": "undo them. If it needs that much, change the patch or the player's sound"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clean equalizer",
+   "change": "For repairs, for the low end and for anything narrow. It should do exactly what the curve shows."
+  },
+  {
+   "name": "Equalizer with colour",
+   "change": "A passive tube type or a console type: few, wide, fixed points and some added harmonics. Wins for a hump in kick, sub or bass and for a silky top. Turn it up less than you think: it lifts more than it seems. Then shift the low cut until both together give the hump you want."
+  },
+  {
+   "name": "Moving or resonant filter",
+   "change": "A sound design tool for sweeps, vowels and atmosphere. For corrections, movement and colour are a fault. At 95 % wet a little of the dry sound stays, so the part never vanishes in a sweep, at the price of a phaser-like tone. For a clean sweep 100 %."
+  },
+  {
+   "name": "Middle and sides apart",
+   "change": "Lift the top on the sides only, low-cut only the sides, notch the middle only where a ring sits there, dip the middle of a reverb return around a voice. See middle-and-sides."
+  },
+  {
+   "name": "Very wide curves on a dry bass guitar",
+   "change": "To make a direct signal sound like a cabinet: up to -8 dB at 500 Hz with Q 0.2, -4 dB at 1 kHz, -3 dB shelf from 3 kHz, +4 dB at 100 to 120 Hz with Q 0.3. A cabinet has 500 Hz 15 to 20 dB under its peak near 150 Hz, a direct signal only 5 to 6 dB."
+  },
+  {
+   "name": "In the oscillator instead",
+   "change": "With a synth, take a harmonic out of the wave or open the filter less. No ringing, no phase shift, and it follows the note. Wins whenever you still have the patch."
+  }
+ ],
+ "notes": [
+  "Bells in series add up in dB, so their order does not matter between themselves. Band-pass filters in series cut each other and leave almost nothing. To keep two bands, run them side by side (parallel) and add them.",
+  "To bring a range forward, lower the range just under it by 2 dB before you lift anything. It costs no headroom.",
+  "Cut or lift? In a minimum-phase equalizer +3 dB and -3 dB at the same place are exact mirrors. Cutting is preferred only because a lift makes the part louder and fools you, and because it uses headroom. Lift when something good is too weak.",
+  "Numbers for the squeeze at the top: +6 dB, Q 1 at 12 kHz should still give 3.5 dB at 18 kHz. A plain digital bell gives 0.8 dB at 44.1 kHz and 3.0 at 96 kHz.",
+  "Do not repair phase with an equalizer. Each band turns the phase again. Go back to the timing or the source.",
+  "Before a frequency shifter, which makes low body muddy, a low shelf down keeps more weight than a low cut. Set the shelf where the body turns ugly with the shift turned up, then go back to the normal shift.",
+  "In a squelch or an effect, broad lifts at 1 to 10 kHz sound like a sheet of plastic, thin ones like a throat or a hollow body. Below 1 kHz use small cuts: broad ones take too much of the structure.",
+  "To learn what an equalizer or filter really does, put an analyser before and after it and look at level and phase. Then you can copy a curve into another tool.",
+  "No narrow notches on a full mix or on parts that change notes: the note moves and the notch misses it."
+ ],
+ "refs": [
+  {
+   "name": "Bandwidth in octaves versus Q in bandpass filters, manufacturer's note 170",
+   "url": "https://www.ranecommercial.com/legacy/note170.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Why DSP boxes set the same way differ, manufacturer's note 167",
+   "url": "https://ranecommercial.com/legacy/note167.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Parametric EQ filters, chapter by S. J. Orfanidis, Rutgers University",
+   "url": "https://www.ece.rutgers.edu/~orfanidi/ece345/EQfilt.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Processing mode, manual of an equalizer",
+   "url": "https://www.fabfilter.com/help/pro-q/using/processingmode",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "eq-by-ear",
+  "high-pass-filters",
+  "resonances",
+  "linear-phase-eq",
+  "dynamic-eq",
+  "air-and-brightness",
+  "frequency-map"
+ ],
+ "terms": [
+  "equalizer",
+  "parametric EQ",
+  "graphic EQ",
+  "bell",
+  "peaking filter",
+  "shelf",
+  "shelving",
+  "notch",
+  "band-pass",
+  "Q factor",
+  "bandwidth",
+  "slope",
+  "dB per octave",
+  "minimum phase",
+  "cramping",
+  "tilt EQ",
+  "passive EQ"
+ ]
+}

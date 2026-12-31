@@ -1,0 +1,363 @@
+{
+ "slug": "order-of-mixing",
+ "title": "Order of mixing",
+ "section": "prepare",
+ "summary": "What to do first, what next and when to stop. An order that keeps each decision from being undone by the following one.",
+ "choose": "For every mix, and above all when you go in circles, polish one sound for an hour or never finish. The order is a rail, not a law: when something plainly bothers you, fix it. Not for the writing phase, where only rough moves make sense, see mixing-while-producing.",
+ "why": "Every change shifts how all other parts are heard. Cut the lows of a synth and the snare jumps out, since it was only hidden. So work from what moves most to what moves least: routing, balance, large EQ, dynamics, space, small rides. Fine work done early is aimed at neighbours that will still change. And one kind of decision at a time keeps the ear on one question.",
+ "steps": [
+  "Prepare as a separate job: tidy, route, repair, level. See session-preparation. When you begin to mix, writing is over. New ideas go on a list, or you will do half of both.",
+  "Listen to the rough mix and two references once, without touching anything. Write three lines: what the song is about, what must be in front, what is wrong. That list decides what you work on.",
+  "Loop the fullest section. Balance with faders and panning only, anchor first (kick and bass, or the voice), then the next most important part. Give it 20 to 40 minutes. See static-mix. Most of the mix is made here. Inside a layered sound do the same first: level the layers against each other until it is nearly right, only then treat them.",
+  "Set the low end: timing, phase and level of kick and bass, ducking if the style wants it. Every later choice rests on it.",
+  "Correct with EQ: low cuts, ringing tones, too much low mid. Take the part that disturbs most first. For each sound go fault, room, taste: remove what is bad, remove what covers others, then shape. Leave wrong levels for a later pass, the cut often solves them. After each large cut listen round again, since it uncovers the next problem.",
+  "Rest for 10 minutes. Then compare with the references at matched level and go back to the EQ once if needed.",
+  "Dynamics only where a part jumps, sinks or lacks shape. Then colour, if a sound still lacks body or edge. Match the level each time. A compressor changes how loud a part seems, so set its fader again afterwards.",
+  "Space and width: reverbs, echoes, panning refined, widening. Check mono after every widening move.",
+  "Now the song: walk through all sections, from the fullest back to the thin ones. Thin sections need not match the full curve, a track can't start at full energy. Automate levels, sends and mutes. See level-automation and levels-across-sections.",
+  "Last levels with only the groups in view, moves of 0.5 to 1 dB. Check quietly, in mono, on small speakers, on headphones. Sleep. The next day write down at most five points, do them, and export. See final-checks."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "One mix, stage by stage",
+   "basis": "estimate",
+   "text": "The order with times for a song of about 50 tracks. The stages are taught, the times are ours. Don't reopen a finished stage, apart from EQ after the first comparison.",
+   "blocks": [
+    {
+     "name": "1 Prepare",
+     "set": "45 min",
+     "why": "no searching later"
+    },
+    {
+     "name": "2 Listen and plan",
+     "set": "15 min",
+     "why": "you know what the song needs"
+    },
+    {
+     "name": "3 Balance",
+     "set": "faders and pan, 30 min",
+     "why": "shows which parts need work at all"
+    },
+    {
+     "name": "4 Low end",
+     "set": "kick and bass, 30 min",
+     "why": "the floor under every other choice"
+    },
+    {
+     "name": "5 EQ",
+     "set": "faults, then room, 60 min",
+     "why": "clears what covers what"
+    },
+    {
+     "name": "6 Rest, compare",
+     "set": "10 min, two references",
+     "why": "resets the ear"
+    },
+    {
+     "name": "7 Dynamics and colour",
+     "set": "45 min",
+     "why": "evens and shapes what is left"
+    },
+    {
+     "name": "8 Space and width",
+     "set": "45 min",
+     "why": "depth on a clean base"
+    },
+    {
+     "name": "9 Automation",
+     "set": "60 min",
+     "why": "turns a loop into a song"
+    },
+    {
+     "name": "10 Last levels, checks",
+     "set": "30 min, next day",
+     "why": "small moves with a fresh ear"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Moves get smaller",
+   "basis": "estimate",
+   "text": "The largest fader or EQ move that should still be needed in each pass. If you still make 4 dB moves in the last pass, an earlier stage isn't finished. If you make 0.5 dB moves in the first, you work too fine too early.",
+   "x": "pass",
+   "y": "largest move, dB",
+   "lines": [
+    {
+     "name": "Largest move",
+     "points": [
+      [
+       1,
+       12
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       1.5
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       6,
+       0.5
+      ]
+     ],
+     "text": "12 dB in the first balance, 0.5 dB at the end"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Balance first or levels last",
+   "basis": "estimate",
+   "text": "Both are taught. They fit different starting points.",
+   "head": [
+    "You have",
+    "Order",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Recorded tracks, or files from others",
+     "balance first, then EQ, dynamics, space, rides",
+     "nothing is balanced yet, and the balance shows what needs work"
+    ],
+    [
+     "Your own finished electronic track",
+     "routing, low end, EQ, dynamics, width, mono, then levels last",
+     "the writing already made a balance, corrections change how loud parts seem"
+    ],
+    [
+     "A voice over a finished beat",
+     "voice level and EQ, dip in the beat, space, rides",
+     "one balance only"
+    ],
+    [
+     "Finished groups from someone",
+     "levels, group EQ, output, rides",
+     "the details are printed"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Rest between two stages",
+   "sweet": "5 to 10 min",
+   "range": "2 min to a night",
+   "below": "the ear adapts: you add treble and level",
+   "above": "you lose the thread",
+   "moves": "longer after loud listening",
+   "basis": "once"
+  },
+  {
+   "name": "Rest after loud work",
+   "sweet": "10 min each hour in quiet",
+   "range": "5 to 20 min",
+   "below": "tired hearing, choices stop changing anything",
+   "above": "none",
+   "moves": "more often over 85 dB",
+   "basis": "published"
+  },
+  {
+   "name": "First balance with faders and pan only",
+   "sweet": "20 to 40 min",
+   "range": "10 to 60 min",
+   "below": "you EQ what was only too loud",
+   "above": "polishing in circles",
+   "moves": "number of tracks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time on one sound",
+   "sweet": "up to 5 min",
+   "range": "1 to 20 min",
+   "below": "only first impressions",
+   "above": "you forget the song",
+   "moves": "the lead may have 30 min or more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Solo listening",
+   "sweet": "under 20 % of the time",
+   "range": "0 to 40 %",
+   "below": "small faults stay hidden",
+   "above": "parts sound good alone and don't fit",
+   "moves": "more while repairing",
+   "basis": "estimate"
+  },
+  {
+   "name": "Section to work in",
+   "sweet": "the fullest part of the song",
+   "range": "chorus, drop or last refrain",
+   "below": "later parts overflow",
+   "above": "none",
+   "moves": "for quiet songs the part with the most voices",
+   "basis": "several"
+  },
+  {
+   "name": "Hours in one day on one mix",
+   "sweet": "3 to 5",
+   "range": "1 to 8",
+   "below": "no overview",
+   "above": "choices of a tired ear",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Points on the last day's list",
+   "sweet": "3 to 5",
+   "range": "0 to 10",
+   "below": "no fault",
+   "above": "the mix isn't ready for the last day",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressors by default",
+   "sweet": "0 per channel, add for a reason",
+   "range": "any number with a reason",
+   "below": "loose parts, if one was needed",
+   "above": "flat and tired",
+   "moves": "more for voices and played bass",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "Bypassing any single stage makes the mix worse, and you can say how.",
+  "The balance alone already sounds like the song.",
+  "Each pass takes less time and smaller moves than the one before.",
+  "After a night the first thing you notice is the song.",
+  "Switching to a reference and back is a change of music, not of quality."
+ ],
+ "faults": [
+  {
+   "hear": "you go in circles",
+   "cause": "several open questions at once",
+   "fix": "one kind of decision per pass, tick off, save a version"
+  },
+  {
+   "hear": "every fix brings a new problem",
+   "cause": "that is normal: a covered part comes out",
+   "fix": "go round again after each large cut, never repair on the output"
+  },
+  {
+   "hear": "it is good in the loop and weak as a song",
+   "cause": "all work was done on 8 bars",
+   "fix": "walk through all sections, automate"
+  },
+  {
+   "hear": "endless care about phase or some setting",
+   "cause": "a fault you read about, not one you hear",
+   "fix": "carry on, search for a cure only when something bothers you"
+  },
+  {
+   "hear": "everything is processed and small",
+   "cause": "a chain put on each channel by habit",
+   "fix": "bypass all, keep only what is missed"
+  },
+  {
+   "hear": "harsh at the end of a long day",
+   "cause": "tired ears",
+   "fix": "rest, lower level, judge the top end in the morning"
+  },
+  {
+   "hear": "a snare suddenly seems too loud",
+   "cause": "a synth that covered it was cut",
+   "fix": "lower the snare, or leave it: that is what you wanted"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Most important first",
+   "change": "Place the lead sounds, then fit the rest around them by deduction. Good for songs with a voice and for crowded tracks."
+  },
+  {
+   "name": "From the ground up",
+   "change": "Kick, bass, drums, music, leads. Good for dance music. Bring the lead in early all the same, or no room is left for it."
+  },
+  {
+   "name": "All faders up",
+   "change": "Start with everything playing and repair what disturbs most. Fast, for sessions that were recorded well or nearly mixed while writing."
+  },
+  {
+   "name": "Family by family over days",
+   "change": "Synths today, percussion tomorrow, low end with rested ears on the third day. Always with the other families playing."
+  },
+  {
+   "name": "Two rounds",
+   "change": "Balance, rough EQ, rough space in an hour. Then the same round with care. Keeps the whole in view, and you may find that the first round was enough."
+  },
+  {
+   "name": "Into a running output chain",
+   "change": "In loud electronic music a compressor or limiter on the output may be on from the start, because loudness is part of the writing. For recorded bands leave it off or very light, see mixing-into-a-chain."
+  },
+  {
+   "name": "Finish from groups",
+   "change": "When project or computer is full, print 7 or 8 groups and finish in an empty session, see stem-mixing. Fewer channels, more attention to each."
+  },
+  {
+   "name": "Markers while it runs",
+   "change": "Play the whole song, screen off or eyes away, and press the marker key only when a sound pokes out. On the second pass write its frequency into the marker's name. You get about ten small entries. Tick them off in order, but listen to each place again first: equal numbers are mostly one sound, and an earlier cut may have cured it. Wins for a track that is nearly mixed."
+  },
+  {
+   "name": "Kick and bass last",
+   "change": "In your own dance track start with a ready kick and a plain bass as stand-ins, build the rest, then give the pair its final form. An hour of polishing alone gives a pair with nothing to fit to. Wins while the parts are still changing."
+  }
+ ],
+ "notes": [
+  "Solo finds a fault, the mix decides. Hear in the mix that something pokes out, solo it to find what, repair, go back. A plain part may sound dull alone and groove in the track.",
+  "Give each step a time and stop when it is over: under a limit a sound is good enough or it isn't. Try out new tricks on parts of an old song, not on the one you want to finish.",
+  "A rule such as \"always compress the bass\" helps a beginner to listen for compression. Later ask what it is for and try the opposite.",
+  "The habit of a compressor and EQ on every channel comes from live desks, where safety counts. In a computer use none, one or several, as the sound asks.",
+  "A quick test at the end of the EQ stage: drive a loop hard into a limiter so that all quiet harsh tones come up. Correct the EQ before the limiter until even the ruined loop doesn't hurt, then remove limiter and gain.",
+  "Keep the repair EQ at the start of the channel and a second, gentle one at the end for its seat in the mix. Then you always know which one to open. See eq-before-or-after.",
+  "A sampled bass: phase, attack and band levels before sampling, fine EQ against that track's kick after it, then a last look at phase and timing.",
+  "With a mix-template in which drums and bass are half ready, more attention is left for leads and voices, where most mixes fail.",
+  "Mix one track with only a plain EQ, a compressor and a gate per channel. It shows which tools you really need.",
+  "There is no number for tired ears. The signs: you keep adding treble, louder seems needed, choices change nothing. See breaks-and-ear-health.",
+  "Decide the octaves of the parts while writing, see sounds-that-fit. It saves more mixing time than any order.",
+  "Before the fine, undecided part begins, print tracks with much automation. Then only level, EQ and space are left to judge, and no snapshot can spoil them.",
+  "References belong to finishing, not to searching for sounds. Rebuilding a track you love teaches levels and layout better than a bought project.",
+  "A mix that is nearly there still takes a session or two: transitions between sections first, then fine levels."
+ ],
+ "refs": [
+  {
+   "name": "Deafness and hearing loss: safe listening, World Health Organization, questions and answers",
+   "url": "https://who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "session-preparation",
+  "static-mix",
+  "what-a-mix-does",
+  "mixing-while-producing",
+  "final-checks",
+  "levels-across-sections",
+  "mixing-into-a-chain",
+  "breaks-and-ear-health"
+ ],
+ "terms": [
+  "workflow",
+  "mix order",
+  "where to start",
+  "static mix",
+  "top-down",
+  "bottom-up",
+  "finishing",
+  "mixing steps",
+  "checklist",
+  "getting stuck"
+ ]
+}

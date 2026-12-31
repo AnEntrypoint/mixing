@@ -1,0 +1,604 @@
+{
+ "slug": "serial-compression",
+ "title": "Serial compression",
+ "section": "dynamics",
+ "summary": "Two or more compressors in a row, each doing a small share. The slow one levels phrases, the fast one catches single peaks, and neither is heard working.",
+ "choose": "When one compressor cannot do the job without being heard: a voice or a bass with both wandering phrases and sudden peaks, and drums that pass through track, group and mix. Take one compressor if 3 dB are enough. If the phrases differ by more than 6 to 10 dB, level the clips or ride the fader first (level-rides), since no chain makes up for that well. Programmed parts with even notes need neither.",
+ "why": "A single compressor has one set of times. Fast enough for a shout, it flutters on the phrase. Slow enough for the phrase, it lets the shout pass. Two stages split that up. Each takes a few dB, so each works near its threshold, where the change in gain is small and slow to be noticed. The side effects also stay small at each step: spill and breath rise a little instead of a lot. But the reductions add up, and above both thresholds the ratios multiply.",
+ "steps": [
+  "Level the clips so that no phrase is more than about 6 dB away from its neighbours. Do the corrective EQ now.",
+  "First stage, the leveller: ratio 2:1, soft knee, attack 20 to 60 ms, release 300 to 700 ms or automatic. Lower the threshold until loud phrases show 2 to 4 dB and quiet ones about none. The needle should lean in and out slowly, not jump.",
+  "Match the output of this stage to its input by ear. Otherwise the next threshold sees another level each time you change something here.",
+  "Second stage, the catcher: ratio 4:1 to 6:1, attack 1 to 5 ms, release 50 to 100 ms. Set the threshold so high that it moves only on single words or hits, by 2 to 4 dB. Between them it rests at zero.",
+  "Listen to each with the other in bypass, then to both. Then swap the order: with peaks first, the leveller is not dragged down by single shouts; with levelling first, the catcher gets an even feed. Keep the better one.",
+  "Add up what both show on the loudest moment. Over 8 to 10 dB on a natural part is too much: raise a threshold or go back to step 1.",
+  "Put delay and reverb behind the compressors, or on sends. In front of them, echoes and tails are pulled up with every pause.",
+  "Compare the chain with bypass and with one compressor at equal loudness. If one does it, take one."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "A lead voice in two stages",
+   "basis": "estimate",
+   "text": "The split is taught, slow and gentle first, faster and firmer second. The exact figures are ours.",
+   "blocks": [
+    {
+     "name": "Clip levels",
+     "set": "phrases within 6 dB of each other",
+     "why": "no compressor should have to do this"
+    },
+    {
+     "name": "EQ",
+     "set": "high-pass 80 to 100 Hz, ring and mud cut",
+     "why": "thumps do not trigger anything"
+    },
+    {
+     "name": "Leveller",
+     "set": "2:1, knee 6 to 10 dB, attack 60 ms, release 700 ms, 2 to 4 dB",
+     "why": "phrase against phrase"
+    },
+    {
+     "name": "Catcher",
+     "set": "4:1, attack 2 ms, release 80 ms, 2 to 4 dB on single words",
+     "why": "shouts and hard consonants"
+    },
+    {
+     "name": "Make-up",
+     "set": "output as loud as the input",
+     "why": "fair comparison"
+    },
+    {
+     "name": "Sends",
+     "set": "reverb and delay",
+     "why": "the tails are not compressed"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Who does what in a phrase",
+   "basis": "worked",
+   "text": "Gain of the two stages on a made-up phrase: quiet words, loud words from 0.8 to 2.4 s, a shout at 1.3 s and one raised word at 2.9 s. The leveller leans in over the loud part, the catcher only touches the shout. One fast compressor doing all of it (6:1) jumps with every word and takes 13 dB on the shout.",
+   "lines": [
+    {
+     "name": "Leveller, 2:1, 60 and 700 ms",
+     "points": [
+      [
+       0,
+       -0.0
+      ],
+      [
+       170,
+       -0.4
+      ],
+      [
+       400,
+       -0.4
+      ],
+      [
+       790,
+       -0.4
+      ],
+      [
+       850,
+       -2.4
+      ],
+      [
+       920,
+       -3.5
+      ],
+      [
+       1000,
+       -3.3
+      ],
+      [
+       1170,
+       -4.0
+      ],
+      [
+       1299,
+       -3.8
+      ],
+      [
+       1310,
+       -4.5
+      ],
+      [
+       1378,
+       -6.9
+      ],
+      [
+       1420,
+       -6.7
+      ],
+      [
+       1500,
+       -6.1
+      ],
+      [
+       1680,
+       -5.6
+      ],
+      [
+       1920,
+       -4.8
+      ],
+      [
+       2170,
+       -4.3
+      ],
+      [
+       2390,
+       -4.0
+      ],
+      [
+       2500,
+       -3.5
+      ],
+      [
+       2700,
+       -2.7
+      ],
+      [
+       2899,
+       -2.1
+      ],
+      [
+       2910,
+       -2.4
+      ],
+      [
+       2978,
+       -2.7
+      ],
+      [
+       3050,
+       -2.4
+      ],
+      [
+       3180,
+       -2.1
+      ],
+      [
+       3400,
+       -1.6
+      ],
+      [
+       3590,
+       -1.3
+      ]
+     ],
+     "text": "slow, about 4 dB on the loud words"
+    },
+    {
+     "name": "Catcher, 4:1, 2 and 80 ms",
+     "points": [
+      [
+       0,
+       -0.0
+      ],
+      [
+       170,
+       -0.0
+      ],
+      [
+       400,
+       -0.0
+      ],
+      [
+       790,
+       -0.0
+      ],
+      [
+       850,
+       -1.0
+      ],
+      [
+       920,
+       -0.4
+      ],
+      [
+       1000,
+       -0.2
+      ],
+      [
+       1170,
+       -0.0
+      ],
+      [
+       1299,
+       -0.0
+      ],
+      [
+       1310,
+       -4.6
+      ],
+      [
+       1378,
+       -3.9
+      ],
+      [
+       1420,
+       -2.3
+      ],
+      [
+       1500,
+       -0.8
+      ],
+      [
+       1680,
+       -0.1
+      ],
+      [
+       1920,
+       -0.0
+      ],
+      [
+       2170,
+       -0.0
+      ],
+      [
+       2390,
+       -0.0
+      ],
+      [
+       2500,
+       -0.0
+      ],
+      [
+       2700,
+       -0.0
+      ],
+      [
+       2899,
+       -0.0
+      ],
+      [
+       2910,
+       -0.3
+      ],
+      [
+       2978,
+       -0.1
+      ],
+      [
+       3050,
+       -0.1
+      ],
+      [
+       3180,
+       -0.0
+      ],
+      [
+       3400,
+       -0.0
+      ],
+      [
+       3590,
+       -0.0
+      ]
+     ],
+     "text": "rests, then up to 5 dB for a moment"
+    },
+    {
+     "name": "One compressor, 6:1, 2 and 80 ms",
+     "points": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       170,
+       -0.6
+      ],
+      [
+       400,
+       -0.6
+      ],
+      [
+       790,
+       -0.6
+      ],
+      [
+       850,
+       -6.7
+      ],
+      [
+       920,
+       -6.7
+      ],
+      [
+       1000,
+       -4.3
+      ],
+      [
+       1170,
+       -6.7
+      ],
+      [
+       1299,
+       -6.7
+      ],
+      [
+       1310,
+       -13.3
+      ],
+      [
+       1378,
+       -13.3
+      ],
+      [
+       1420,
+       -10.7
+      ],
+      [
+       1500,
+       -5.2
+      ],
+      [
+       1680,
+       -6.6
+      ],
+      [
+       1920,
+       -6.7
+      ],
+      [
+       2170,
+       -6.7
+      ],
+      [
+       2390,
+       -6.7
+      ],
+      [
+       2500,
+       -2.0
+      ],
+      [
+       2700,
+       -0.6
+      ],
+      [
+       2899,
+       -0.6
+      ],
+      [
+       2910,
+       -6.6
+      ],
+      [
+       2978,
+       -3.6
+      ],
+      [
+       3050,
+       -1.8
+      ],
+      [
+       3180,
+       -0.8
+      ],
+      [
+       3400,
+       -0.6
+      ],
+      [
+       3590,
+       -0.6
+      ]
+     ],
+     "text": "busy all the time, 13 dB at most"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Recorded drums in small steps",
+   "basis": "once",
+   "text": "Instead of one heavy stage. The first row is taught with figures, the others as \"a little\"; their figures are ours. The sum on a snare hit is about 8 dB, and nobody hears a compressor.",
+   "head": [
+    "Where",
+    "Reduction",
+    "Ratio",
+    "Times"
+   ],
+   "rows": [
+    [
+     "Close track (kick, snare)",
+     "3 to 4 dB",
+     "4:1",
+     "attack 10 ms, release 80 to 150 ms"
+    ],
+    [
+     "Group of the close tracks",
+     "1 to 2 dB",
+     "2:1 to 3:1",
+     "attack 20 ms, release 100 ms"
+    ],
+    [
+     "Whole drum group with overheads and rooms",
+     "1 to 2 dB",
+     "2:1",
+     "attack 30 ms, release automatic"
+    ],
+    [
+     "Mix",
+     "0.5 to 1.5 dB",
+     "1.5:1 to 2:1",
+     "attack 30 ms, release automatic"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Reduction for each stage",
+   "sweet": "2 to 4 dB",
+   "range": "0.5 to 6 dB",
+   "below": "the stage can go",
+   "above": "that stage is heard, the point is lost",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Number of stages, track to mix",
+   "sweet": "2 to 3",
+   "range": "1 to 5",
+   "below": "one stage has to do it all",
+   "above": "small losses of life add up, nobody knows which one does it",
+   "moves": "count groups and the mix too",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio of the leveller",
+   "sweet": "2:1",
+   "range": "1.5:1 to 3:1",
+   "below": "too weak to level",
+   "above": "phrases sound pinned",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Times of the leveller",
+   "sweet": "attack 20 to 60 ms, release 300 to 700 ms",
+   "range": "10 to 100 ms, 200 ms to 3 s",
+   "below": "works on syllables, like the second stage",
+   "above": "phrase ends stay low",
+   "moves": "optical types do this by themselves",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio of the catcher",
+   "sweet": "4:1 to 6:1",
+   "range": "3:1 to 20:1",
+   "below": "peaks still jump",
+   "above": "hard, spitting words",
+   "moves": "a limiter in extreme cases",
+   "basis": "estimate"
+  },
+  {
+   "name": "Times of the catcher",
+   "sweet": "attack 1 to 5 ms, release 50 to 100 ms",
+   "range": "0.1 to 10 ms, 30 to 200 ms",
+   "below": "clicks and crackle",
+   "above": "misses what it is there for",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance of the two thresholds, at matched level",
+   "sweet": "the catcher 4 to 8 dB higher",
+   "range": "2 to 12 dB",
+   "below": "both work at once, the ratios multiply",
+   "above": "the catcher never moves",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sum on the loudest moment, natural sound",
+   "sweet": "4 to 8 dB",
+   "range": "2 to 12 dB",
+   "below": "one compressor would do",
+   "above": "dense, breathy, tiring",
+   "moves": "heavy bass and rock voices more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass body stage in heavy music",
+   "sweet": "8:1 to 10:1 with slow attack and a lower threshold",
+   "range": "4:1 to 10:1",
+   "below": "the bass still wanders between notes",
+   "above": "a flat line without fingers",
+   "moves": "a fast stage for the peaks sits before it",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The slow needle leans with the phrase, the fast one rests and only flicks.",
+  "With either one in bypass you hear what is missing: phrases drift, or single words poke out.",
+  "Breaths and room at the pauses rose by no more than 3 to 4 dB against bypass.",
+  "At low volume every word or note can be followed, and the part still has louder and softer moments."
+ ],
+ "faults": [
+  {
+   "hear": "pressed and lifeless, though each stage shows little",
+   "cause": "all stages work on the same moments",
+   "fix": "add up the reductions, spread the thresholds, remove one stage"
+  },
+  {
+   "hear": "the second compressor works all the time",
+   "cause": "the first one's output is too loud",
+   "fix": "match the output, raise the second threshold"
+  },
+  {
+   "hear": "levels flutter",
+   "cause": "both stages have like, short times",
+   "fix": "one slow, one fast"
+  },
+  {
+   "hear": "echoes get as loud as the voice",
+   "cause": "delay before the compressor",
+   "fix": "delay behind it or on a send"
+  },
+  {
+   "hear": "hiss and spill grow after each hit",
+   "cause": "too much in one place on a recorded kit",
+   "fix": "3 to 4 dB there, the rest on group and mix"
+  },
+  {
+   "hear": "changing one knob upsets everything after it",
+   "cause": "thresholds downstream see a new level",
+   "fix": "keep each output matched, set the chain from the front"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Peaks first",
+   "change": "A fast transistor type, 2 to 4 dB on single peaks, then a slow optical type, 2 to 4 dB on phrases. The usual pair. Wins with wild singers, since a shout does not hold the optical type down for seconds."
+  },
+  {
+   "name": "Levelling first",
+   "change": "Slow then fast. Wins with calm singers and spoken-word, where the drift is the problem."
+  },
+  {
+   "name": "Heavy bass",
+   "change": "First stage with high threshold and fast attack for the peaks, second on the bass group with lower threshold and slow attack for the body, 8:1 to 10:1. If only low notes are uneven, compress the lowest band before that: about 8:1, 5 ms, 80 ms, 8 to 12 dB, then restore its level."
+  },
+  {
+   "name": "Clipper or limiter as the first stage",
+   "change": "For drums: take 1 to 3 dB off the tips, then compress gently. The compressor no longer reacts to tips you do not hear (clipping)."
+  },
+  {
+   "name": "Riding before compressing",
+   "change": "An automatic rider, or automation by hand, keeps the feed even, so the compressor always works alike. Good for live bass, guitar and voice. On a finished electronic mix it does harm: breaks and returns are meant to differ in level."
+  }
+ ],
+ "notes": [
+  "Arithmetic: over both thresholds 2:1 followed by 4:1 acts like 8:1. Reductions in dB simply add.",
+  "Compressor straight behind anything that makes wild level jumps: stutter effects, moving formant and band-pass filters. Then the delay, so that the repeats are even as well. For a designed hit the order distortion, compressor, delay is a good start.",
+  "The mix and the master compress too. Leave them something to do: a voice with 10 dB taken off gets another 2 from the group and the mix.",
+  "Order of advice differs: some name the slow stage first, some only the pair. There is no rule, step 5 decides.",
+  "Every stage that models hardware brings its own noise and colour, so three of them add up. Use a clean one where you need only control."
+ ],
+ "refs": [],
+ "related": [
+  "compressor-controls",
+  "compressor-types",
+  "vocal-compression",
+  "electric-bass",
+  "drum-group",
+  "level-rides",
+  "group-compression",
+  "parallel-compression"
+ ],
+ "terms": [
+  "two compressors in a row",
+  "compression in stages",
+  "leveller",
+  "peak catcher",
+  "double compression",
+  "series compression",
+  "cascade"
+ ]
+}

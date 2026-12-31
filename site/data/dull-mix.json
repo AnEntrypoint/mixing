@@ -1,0 +1,319 @@
+{
+ "slug": "dull-mix",
+ "title": "Dull mix",
+ "section": "faults",
+ "summary": "The mix sounds as if behind a curtain. Either nothing plays in the top, or something in the low middle or a loud bright moment makes it seem dark, or it was taken away by low-passes and drive.",
+ "choose": "Come here when a finished track beside yours opens a window. If it is dark but also lumpy, start with muddy-mix: that is the more common cause. If it is bright and still lifeless, flat-mix.",
+ "why": "Dark is a comparison, not a property. The ear takes the balance it has heard for an hour as normal, so a missing top goes unnoticed until another track plays. And it weighs regions against each other: a hump at 250 Hz makes a sound top seem dull, and a hissing riser makes the drop behind it seem dark. An equalizer can only lift what is there. If no instrument plays above 8 kHz, a shelf raises noise.",
+ "steps": [
+  "Play 20 seconds of a finished track of the same kind at the same loudness, then yours. Rested ears, no loud work before. If both are dull, it is the speakers: tweeters below ear height, turned away, or a room full of curtains. Test on headphones.",
+  "Test the low middle before the top. Bell of -3 dB at 300 Hz, Q 0.8, on the mix bus for ten seconds. If the mix opens, the top was never missing: take the bell off and go to muddy-mix.",
+  "High-pass the whole mix at 8 kHz and turn up. What plays there? Nothing or only hiss: the arrangement has no top. Add a part that lives there (ride, shaker, a top loop, a noise layer on the snare or hat) or let an existing one through. Something is there but low: raise that part by 1 to 2 dB.",
+  "Look for what closed it. Bypass, one after another at matched level: low-passes, tape and tube drive, de-essers, resonance tools, the limiter. A de-esser or adaptive tool that works all the time is the usual find. Set it to act only on the hard moments.",
+  "Listen to the hits. If they are dull rather than the tone, a compressor swallows the fronts: attack 10 to 30 ms instead of 1, or less reduction. A clipper that takes more than 5 dB off hats and snare does the same.",
+  "Dull only after a build: turn the riser or noise sweep down by 3 dB, then 6. If the drop now seems bright, the sweep was too loud. Do not answer with yet another sweep.",
+  "Now lift, by name. Words, picks and sticks unclear: +1 to +2 dB at 2 to 5 kHz on the lead part. Clear but closed: shelf from 10 kHz, +1 to +3 dB on the lead, and -1 to -3 dB on pads and backing. De-ess first.",
+  "Everything right and still a shade dark: a very wide lift of 0.5 to 2 dB on the whole mix, from 10 kHz up. Compare at equal loudness, once loud, once soft, and again tomorrow morning."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "Two tests come before any lift: another track, and the low middle.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Finished track at equal loudness",
+     "it is dull here too",
+     "speakers, seat or tired ears",
+     "tweeters to ear height, break, headphones"
+    ],
+    [
+     "Bell -3 dB at 300 Hz on the sum, for a test",
+     "the mix opens",
+     "low middle covers the top",
+     "muddy-mix"
+    ],
+    [
+     "High-pass at 8 kHz, listen to the rest",
+     "nearly silent",
+     "no part plays there",
+     "ride, shaker, top loop, noise layer"
+    ],
+    [
+     "The same",
+     "parts are there, softly",
+     "level",
+     "those parts +1 to +2 dB"
+    ],
+    [
+     "Filters, drive, de-essers bypassed",
+     "it opens",
+     "one of them works all the time",
+     "higher threshold or corner, less drive"
+    ],
+    [
+     "Compressors on drums bypassed",
+     "the hits come back",
+     "attack too short",
+     "10 to 30 ms, less reduction"
+    ],
+    [
+     "Riser or sweep 3 to 6 dB lower",
+     "the drop seems bright",
+     "contrast",
+     "leave it lower"
+    ],
+    [
+     "Lead alone against a finished lead",
+     "darker",
+     "dull recording or patch",
+     "+1 to +2 dB at 2 to 5 kHz, then a shelf from 10 kHz"
+    ],
+    [
+     "Export against the session",
+     "the file is duller",
+     "low bit rate, or a rate change",
+     "compare a lossless file (exporting-the-mix)"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Two mixes that both sound dull",
+   "basis": "estimate",
+   "text": "Zero is a finished track. The first lacks 4 dB from 6 kHz up and needs a part or a lift there. The second has a normal top and 4 dB too much around 280 Hz. By ear both are called dull. Only the cut helps the second.",
+   "curves": [
+    {
+     "name": "Top is missing",
+     "bands": [
+      {
+       "shape": "high-shelf",
+       "hz": 6000,
+       "db": -4
+      }
+     ]
+    },
+    {
+     "name": "Low middle covers it",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 280,
+       "db": 4,
+       "q": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "A riser that spoils the drop",
+   "basis": "estimate",
+   "text": "Level of the region above 5 kHz against the same region in the drop. In the first case the ear has got used to 6 dB more hiss when the drop begins.",
+   "unit": "dB against the drop, above 5 kHz only",
+   "rows": [
+    {
+     "name": "Riser, last bar, too loud",
+     "db": 6,
+     "note": "the drop seems dark"
+    },
+    {
+     "name": "Riser, last bar, lowered",
+     "db": 1,
+     "note": "the drop seems open"
+    },
+    {
+     "name": "Drop",
+     "db": 0,
+     "note": "the same in both cases"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Your mix against a reference, above 6 kHz",
+   "sweet": "within 2 dB",
+   "range": "-3 to +3 dB, averaged over the section",
+   "below": "a curtain: here the fault begins",
+   "above": "hissing, tiring",
+   "moves": "jazz, folk, dub and lo-fi darker by habit",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fall of the spectrum, 100 Hz to 4 kHz",
+   "sweet": "-5 dB per octave",
+   "range": "-6 to -3 dB per octave",
+   "below": "dark, closed",
+   "above": "thin, tiring",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Lift of presence on the lead",
+   "sweet": "+1 to +2 dB at 2 to 5 kHz",
+   "range": "0 to +4 dB",
+   "below": "words stay blurred",
+   "above": "hard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Air shelf on the lead",
+   "sweet": "+1 to +3 dB from 10 kHz",
+   "range": "0 to +6 dB",
+   "below": "no change",
+   "above": "lisping, hiss",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift of the whole mix, very wide",
+   "sweet": "+0.5 to +2 dB from 10 kHz up",
+   "range": "0 to +4 dB",
+   "below": "no change",
+   "above": "glassy",
+   "moves": "last step only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Highs of a riser over those of the drop",
+   "sweet": "0 to +2 dB",
+   "range": "-6 to +6 dB",
+   "below": "the rise is weak",
+   "above": "the drop seems dull",
+   "moves": "shorter sweeps may be louder",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack of a compressor on drums that should stay bright",
+   "sweet": "10 to 30 ms",
+   "range": "5 to 80 ms",
+   "below": "fronts go, dull",
+   "above": "the peaks pass untouched",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass on helping parts",
+   "sweet": "8 to 12 kHz, 6 to 12 dB an octave",
+   "range": "5 to 16 kHz",
+   "below": "the sum closes when many have it",
+   "above": "no gain",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass on drums for a worn sound",
+   "sweet": "gentle, from about 3 kHz",
+   "range": "2 to 8 kHz",
+   "below": "a blanket",
+   "above": "no colour",
+   "moves": "6 to 12 dB an octave: a steep one sounds like a telephone",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "After a finished track yours does not seem to close.",
+  "High-passed at 8 kHz you hear a rhythm and breath, no steady hiss.",
+  "Esses are no louder than the vowels beside them.",
+  "The first bar of the drop is at least as open as the last bar of the build.",
+  "Next morning, softly, it is still right."
+ ],
+ "faults": [
+  {
+   "hear": "bright now, but not clearer",
+   "cause": "air was lifted, presence or low middle is the trouble",
+   "fix": "shelf back, -2 dB at 300 Hz, +1 dB at 3 kHz on the lead"
+  },
+  {
+   "hear": "more and more risers, everything hisses",
+   "cause": "each one makes the next part dull",
+   "fix": "lower all of them by 3 to 6 dB"
+  },
+  {
+   "hear": "only noise came up",
+   "cause": "no part plays there",
+   "fix": "add a sound with real top"
+  },
+  {
+   "hear": "a low-pass for a vintage colour made mud",
+   "cause": "one filter on the whole mix",
+   "fix": "filter kick and samples, low-cut the hats, keep some top on its own quiet channel"
+  },
+  {
+   "hear": "dull after saturation",
+   "cause": "drive rounds the top, about 1 dB down above 6 kHz when driven hard",
+   "fix": "less drive, or a shelf of +1 dB behind it"
+  },
+  {
+   "hear": "all your mixes come out dull elsewhere",
+   "cause": "your speakers or room are too bright",
+   "fix": "tweeter trim down by 1 to 2 dB, absorb the side walls"
+  },
+  {
+   "hear": "drums dull only in full parts",
+   "cause": "the limiter eats the fronts",
+   "fix": "less limiting, tame the tips before it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Overtones instead of EQ",
+   "change": "Light saturation of the band above 3 kHz, or an exciter 15 to 20 dB under the part, makes new top where a recording has none. High-pass it at 3 kHz."
+  },
+  {
+   "name": "Layer",
+   "change": "A quiet bright sample exactly on a dull snare or hat, 10 to 18 dB under it. Wins over +8 dB of shelf."
+  },
+  {
+   "name": "Darken the rest",
+   "change": "Shelf of -2 dB from 8 kHz on pads, guitars and returns. The lead seems brighter though nothing was lifted."
+  },
+  {
+   "name": "Keep it dark on purpose",
+   "change": "Lo-fi, dub, warm jazz: darken part by part, never with one low-pass on the sum. Keep saturation between 100 Hz and 10 kHz, darken the reverb, and let one quiet thing with top remain, for instance crackle on its own channel."
+  }
+ ],
+ "notes": [
+  "A hat or ride does more than any shelf. In many styles the top is one or two parts.",
+  "Judge the top at one fixed level. Quiet listening takes both ends away.",
+  "After a concert or loud session wait until the next day: hearing near 4 kHz is dulled for hours and you will add too much.",
+  "A full master is often 1 to 2 dB brighter than its mix. Compare with this in mind when the reference is a finished record."
+ ],
+ "refs": [
+  {
+   "name": "Spectral Characteristics of Popular Commercial Recordings 1950 to 2010, AES convention paper, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "air-and-brightness",
+  "muddy-mix",
+  "tonal-balance",
+  "hats-and-cymbals",
+  "reference-tracks",
+  "attack-and-release",
+  "risers-and-impacts",
+  "lo-fi"
+ ],
+ "terms": [
+  "dull",
+  "dark",
+  "no air",
+  "closed",
+  "muffled",
+  "lifeless top",
+  "blanket",
+  "no sparkle"
+ ]
+}

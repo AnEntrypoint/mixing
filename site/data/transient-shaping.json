@@ -1,0 +1,584 @@
+{
+ "slug": "transient-shaping",
+ "title": "Transient shaping",
+ "section": "dynamics",
+ "summary": "A transient is the short burst at the start of a sound. A transient shaper turns that start, and separately the tail, up or down, with no threshold: soft and loud hits change alike.",
+ "choose": "When a drum, pluck or bass needs more or less click, or a longer or shorter tail, and its level is otherwise fine. If the hits are uneven in level, a compressor does that job (attack-and-release). If only the tip is too high, clip it (clipping). If you own the sound, change its envelope in the synth or sampler first: that is cleaner than any repair. Do not use it on a whole mix, where the first kick after a break would leap out.",
+ "why": "The tool follows the level twice, once fast and once slowly. Where the fast one is ahead, a hit begins: that difference drives the attack gain. Where the slow one is ahead, the sound is dying away: that drives the sustain gain. Since it is a difference, the absolute level does not matter and there is no threshold. The ear takes the first 5 to 30 ms as how hard and how near something is, and the rest as body, room and length. So a few dB there move a part forward or back more than the same dB on its fader.",
+ "steps": [
+  "Decide who owns the hits. In most drum-driven music kick and bass, or kick and snare, have the strongest fronts and everything else supports them. If everything clicks, nothing does. In a crowded mix it is often right to take attack away from three parts and add none.",
+  "Loop the part with the drums. Put the shaper last on its channel, behind EQ and compressor, but before a clipper.",
+  "Turn attack to its full plus and then to its full minus and listen to what it moves. Set the speed (how long a start lasts, if there is such a knob) so that only the click or crack is touched: fast for a hi-hat, medium for a snare, slower for a bass or a tom.",
+  "Go back to zero and add or take 2 to 4 dB. Stop when the hit is just clear in the mix. If it begins to tick like a second sound, take half away.",
+  "Do the same with sustain. Minus 3 to 6 dB shortens a ringing snare or a roomy loop, plus 2 to 4 dB lengthens a dry kick or lifts the room of a kit. At plus, listen for hiss and cymbals that rise between the hits.",
+  "Watch the peak meter while you compare. A shaper adds gain: 3 dB more attack is up to 3 dB more peak on that channel. Lower its output until bypass and shaper read the same loudness, then decide. Without that the louder one always wins.",
+  "If the new peaks bother what comes after, let a clipper with 1 to 2 dB of work behind it take them off.",
+  "Check the first hit after each pause. It is the one that sticks out when a shaper is too strong."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "One snare hit, three settings",
+   "basis": "estimate",
+   "text": "Level of a hit over time, drawn as an ideal curve. The second is higher for the first 10 ms, then falls away: its tail is 9 dB lower at 150 ms. The third is a snare that shares its beat with a kick: soft start, fuller body.",
+   "low": -48,
+   "high": 6,
+   "lines": [
+    {
+     "name": "Dry",
+     "points": [
+      [
+       0,
+       -24.0
+      ],
+      [
+       1,
+       -0.7
+      ],
+      [
+       3,
+       -2.2
+      ],
+      [
+       5,
+       -3.7
+      ],
+      [
+       8,
+       -5.7
+      ],
+      [
+       12,
+       -8.1
+      ],
+      [
+       16,
+       -10.2
+      ],
+      [
+       20,
+       -12.0
+      ],
+      [
+       30,
+       -15.4
+      ],
+      [
+       40,
+       -17.9
+      ],
+      [
+       60,
+       -21.8
+      ],
+      [
+       80,
+       -25.3
+      ],
+      [
+       110,
+       -30.5
+      ],
+      [
+       150,
+       -37.3
+      ],
+      [
+       200,
+       -45.9
+      ]
+     ],
+     "text": "as recorded"
+    },
+    {
+     "name": "Attack +6 dB, sustain -10 dB",
+     "points": [
+      [
+       0,
+       -18.0
+      ],
+      [
+       1,
+       4.6
+      ],
+      [
+       3,
+       1.9
+      ],
+      [
+       5,
+       -0.5
+      ],
+      [
+       8,
+       -3.9
+      ],
+      [
+       12,
+       -7.7
+      ],
+      [
+       16,
+       -11.0
+      ],
+      [
+       20,
+       -13.7
+      ],
+      [
+       30,
+       -18.9
+      ],
+      [
+       40,
+       -22.6
+      ],
+      [
+       60,
+       -28.1
+      ],
+      [
+       80,
+       -32.7
+      ],
+      [
+       110,
+       -38.9
+      ],
+      [
+       150,
+       -46.5
+      ],
+      [
+       200,
+       -55.5
+      ]
+     ],
+     "text": "dry and hard"
+    },
+    {
+     "name": "Attack -6 dB, sustain +4 dB",
+     "points": [
+      [
+       0,
+       -30.0
+      ],
+      [
+       1,
+       -6.2
+      ],
+      [
+       3,
+       -6.7
+      ],
+      [
+       5,
+       -7.3
+      ],
+      [
+       8,
+       -8.3
+      ],
+      [
+       12,
+       -9.6
+      ],
+      [
+       16,
+       -10.8
+      ],
+      [
+       20,
+       -12.0
+      ],
+      [
+       30,
+       -14.4
+      ],
+      [
+       40,
+       -16.2
+      ],
+      [
+       60,
+       -19.3
+      ],
+      [
+       80,
+       -22.4
+      ],
+      [
+       110,
+       -27.1
+      ],
+      [
+       150,
+       -33.6
+      ],
+      [
+       200,
+       -42.0
+      ]
+     ],
+     "text": "round and long"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where to start, by part",
+   "basis": "estimate",
+   "text": "Our starting points, in dB as such a tool's knobs read. Then correct by ear in the full mix and match the level.",
+   "head": [
+    "Part",
+    "Attack",
+    "Sustain",
+    "What it is for"
+   ],
+   "rows": [
+    [
+     "Kick, dull",
+     "+2 to +4",
+     "0",
+     "beater and click come through"
+    ],
+    [
+     "Kick, too short",
+     "0",
+     "+2 to +4",
+     "weight without a low boost"
+    ],
+    [
+     "Snare, lost",
+     "+3 to +5",
+     "0",
+     "crack over the guitars"
+    ],
+    [
+     "Snare on top of a kick (club music)",
+     "-3 to -6",
+     "+2 to +4",
+     "leaves the click to the kick, spares the limiter"
+    ],
+    [
+     "Toms that ring",
+     "+2",
+     "-4 to -8",
+     "shorter without a gate"
+    ],
+    [
+     "Overheads or room microphones",
+     "-3 to -6",
+     "0 to +4",
+     "air and size, no second attack behind the close microphones"
+    ],
+    [
+     "Drum loop, too wet",
+     "+1 to +3",
+     "-3 to -8",
+     "takes the room back"
+    ],
+    [
+     "Loop squashed flat",
+     "+3 to +6",
+     "0",
+     "gives some front back"
+    ],
+    [
+     "Legato bass",
+     "+1 to +3",
+     "-3 to -6",
+     "gaps open between the notes"
+    ],
+    [
+     "Picked acoustic guitar behind a voice",
+     "-2 to -4",
+     "0 to +2",
+     "less pick, more chord"
+    ],
+    [
+     "Piano too percussive",
+     "-2 to -4",
+     "0 to +2",
+     "hammers go back"
+    ],
+    [
+     "Wide synth that crowds the percussion",
+     "-4 to -8 on the sides only",
+     "+2 to +4 on the sides",
+     "turns the sides into a pad, the rhythm stays in the middle"
+    ]
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Shaping a bass in three bands",
+   "basis": "estimate",
+   "text": "The two split points are taught for a fast electronic bass, the amounts are ours. The lowest split stays above 450 Hz: at 225 Hz the bass changes audibly before anything is set.",
+   "rows": [
+    {
+     "name": "Low",
+     "from": 30,
+     "to": 450,
+     "note": "attack +1 to +3 dB moves the punch downwards, a little more sustain, then this band's output down by what it gained"
+    },
+    {
+     "name": "Middle",
+     "from": 450,
+     "to": 3000,
+     "note": "attack +2 to +4 dB: the note can be followed on small speakers"
+    },
+    {
+     "name": "Top",
+     "from": 3000,
+     "to": 16000,
+     "note": "attack +2 to +5 dB: a plucked click"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Dirt of clipping, with the hit still there",
+   "basis": "estimate",
+   "text": "For a snare or a drum group. The order is taught, the numbers are ours. The clipper cuts the exaggerated front, the expander lifts the hit again.",
+   "blocks": [
+    {
+     "name": "Transient shaper",
+     "set": "attack +8 to +12 dB, speed by ear",
+     "why": "a front made only to be clipped, its speed colours the result"
+    },
+    {
+     "name": "Clipper or saturator",
+     "set": "4 to 8 dB off the tips",
+     "why": "adds the crunch"
+    },
+    {
+     "name": "Upward expander",
+     "set": "above a threshold 6 dB under the peaks 1:1.5, up to +4 dB",
+     "why": "louder gets louder again: the flatness goes"
+    },
+    {
+     "name": "Clipper",
+     "set": "catches 1 to 3 dB",
+     "why": "the rebuilt peaks can jump wildly"
+    },
+    {
+     "name": "Output",
+     "set": "matched to bypass",
+     "why": "else you only judge loudness"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Attack, up",
+   "sweet": "+2 to +4 dB",
+   "range": "+1 to +8 dB",
+   "below": "no difference in the mix",
+   "above": "hits turn into ticks, and the next clipper eats them",
+   "moves": "more on squashed samples",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack, down",
+   "sweet": "-3 to -6 dB",
+   "range": "-1 to -12 dB",
+   "below": "still pokes",
+   "above": "dull, seems late, sinks behind the others",
+   "moves": "strong only when another sound hits at the same moment",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sustain, up",
+   "sweet": "+2 to +4 dB",
+   "range": "+1 to +10 dB",
+   "below": "nothing to hear",
+   "above": "hiss, room and cymbals pump between the hits",
+   "moves": "more on close, dry samples",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sustain, down",
+   "sweet": "-3 to -6 dB",
+   "range": "-2 to -20 dB",
+   "below": "still rings",
+   "above": "papery, cut off, no note left",
+   "moves": "to the end as an effect",
+   "basis": "estimate"
+  },
+  {
+   "name": "What the classic tool offers",
+   "sweet": "attack -15 to +15 dB, sustain -24 to +24 dB",
+   "range": "the same",
+   "below": "knob at zero: nothing",
+   "above": "most of the way is meant for effects",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Rise of the mix peak from +4 dB on a snare",
+   "sweet": "0.5 to 1 dB",
+   "range": "0 to 4 dB",
+   "below": "the snare is not the loudest moment",
+   "above": "the snare alone makes the peak",
+   "moves": "full 4 dB when it stands alone",
+   "basis": "published"
+  },
+  {
+   "name": "Lowest split of a multiband shaper on a bass",
+   "sweet": "above 450 Hz",
+   "range": "400 to 600 Hz",
+   "below": "changes the bass before you turn a knob",
+   "above": "fundamental and growl move together",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Output of one band after more attack",
+   "sweet": "down by what it rose, here about 3 dB",
+   "range": "1 to 6 dB down",
+   "below": "you compare loudness",
+   "above": "band goes missing",
+   "moves": "read the meter with the band off and on",
+   "basis": "once"
+  },
+  {
+   "name": "Compressor in its place: attack",
+   "sweet": "5 to 10 ms to spare the click, 20 to 30 ms for a whole crack",
+   "range": "5 to 80 ms",
+   "below": "the hit is flattened",
+   "above": "tail is hardly lowered",
+   "moves": "with 6 dB or more of reduction and make-up",
+   "basis": "once"
+  },
+  {
+   "name": "Fade-in on a hit that shares its beat",
+   "sweet": "1 to 3 ms",
+   "range": "0.2 to 8 ms",
+   "below": "still clicks on top of the kick",
+   "above": "half the drum is gone",
+   "moves": "try the curve as well as the length",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness the part is easier to find at low volume, and nothing ticks at high volume.",
+  "The peak of the group rose by no more than 1 to 2 dB, or the clipper behind it takes just that.",
+  "Mute the shaped part: the kick does not get clearer. If it does, that part still has too much front.",
+  "The first hit after a pause is as loud as the others.",
+  "Between the hits the noise is no louder than before."
+ ],
+ "faults": [
+  {
+   "hear": "clicky, tiring, like a typewriter",
+   "cause": "attack boosted on too many parts",
+   "fix": "keep it on one or two, take it down on the rest"
+  },
+  {
+   "hear": "limiter or clipper works harder, mix gets smaller",
+   "cause": "new peaks",
+   "fix": "half the boost, or clip 1 to 2 dB right behind the shaper"
+  },
+  {
+   "hear": "cymbals hiss up between the hits",
+   "cause": "sustain up on tracks with spill",
+   "fix": "shape the clean samples only, or gate first (gates-and-expanders)"
+  },
+  {
+   "hear": "still no punch with attack fully up",
+   "cause": "the range that carries punch is missing, or it sits too high",
+   "fix": "fix the patch or the sample, or shape the low band alone"
+  },
+  {
+   "hear": "bass out of step with the kick after a multiband shaper",
+   "cause": "its splits delay the lows",
+   "fix": "split above 450 Hz, align again (kick-and-bass-phase)"
+  },
+  {
+   "hear": "drums far away though loud",
+   "cause": "attack taken off the wrong part, or a compressor with 1 ms attack",
+   "fix": "longer compressor attack first, shaper second"
+  },
+  {
+   "hear": "soft drum after a sharp filter",
+   "cause": "steep or narrow filters ring and blur the hit",
+   "fix": "gentler slope (48 dB an octave or less), or attack up and sustain down behind it"
+  },
+  {
+   "hear": "the first kick after the break jumps out",
+   "cause": "shaper or bent compressor curve on the whole mix",
+   "fix": "move it to the single tracks"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Compressor as shaper",
+   "change": "Low threshold, 4:1 or more, attack long enough for the front to pass, release about the length of the note, then make-up. The front stands taller, the body is scooped out. This even gives a flat tone a start. It is the reverse of a synth envelope, where more attack is softer. It reacts to level, a shaper does not."
+  },
+  {
+   "name": "Two lanes, hit and tail",
+   "change": "Two parallel copies with the same shaper: on one sustain fully down, on the other attack fully down, both at the same speed setting, or they leave gaps. Now dry the hit and widen, tune or drown only the tail (parallel-compression)."
+  },
+  {
+   "name": "Middle hard, sides soft",
+   "change": "For a wide percussive synth: attack up and sustain down in the middle, attack down on the sides, plus an EQ dip there where the percussion lives. The sides hold the tone, the middle the rhythm. In mono only the middle is left, so it must carry the part alone (middle-and-sides)."
+  },
+  {
+   "name": "A short fade",
+   "change": "For samples: a fade-in of a fraction of a ms takes only the tip. A tiny change is plainly heard. If the hit gets weak before the click is gone, do half with the fade and half with an all-pass filter chain that spreads the click over a few ms."
+  },
+  {
+   "name": "New front from another layer",
+   "change": "A lead or detuned pad with no clear start gets a layer of noise or a click with the same rhythm: no sustain, short decay, everything under 1 to 2 kHz cut. Raise it until the notes have a start. Only when the part is really lost: on a sound that already plucks it just adds peaks."
+  },
+  {
+   "name": "Drawn curve behind a reverb",
+   "change": "A fully wet, splashy hit gets its front back from a volume curve behind the reverb with a short peak at the hit (drawn-volume-shapes)."
+  },
+  {
+   "name": "Accent in the patch",
+   "change": "A second, much shorter and smaller envelope on the same filter gives a bass note a small accent and leaves its core alone. Do this before any shaper."
+  }
+ ],
+ "notes": [
+  "Myth: compression flattens hits. With a slow attack it makes them stand out. A kick that turned all click and no body was often only compressed too hard.",
+  "The order for a bass without punch: first the patch, then a shaper in bands, then a drawn volume curve if it is audio already. Small doses of each add up.",
+  "A snare that falls on the kick needs no click of its own: the kick masks it, and it only sets off the limiter. Soften it by ear until the limiter moves a little less on the snare than on the open hat. Ghost hits and snares that stand alone keep theirs.",
+  "In a resonant electronic kick the first instant of the sweep is often the highest peak. Round it by a hair in the volume shape, before any compressor sees it.",
+  "Several drum samples from different places: level each one, send them to one group, then light compression and a little shaping there make them one kit (group-compression).",
+  "Kick sweeps start at about 8 kHz or lower, the sparkle of hats lies above. A clash of those two fronts is rare and needs no treatment.",
+  "Band enhancers for bass are often no more than five bands with a gain, a width and a shaper on the raised band only. With an EQ and a shaper you can build the same.",
+  "The maker of the first tool of this kind advises against it on whole mixes."
+ ],
+ "refs": [
+  {
+   "name": "SPL Transient Designer Manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/33538335681428-SPL-Transient-Designer-Manual",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "attack-and-release",
+  "clipping",
+  "drawn-volume-shapes",
+  "gates-and-expanders",
+  "drum-group",
+  "snare-and-clap",
+  "middle-and-sides",
+  "group-compression"
+ ],
+ "terms": [
+  "transient shaper",
+  "transient designer",
+  "attack and sustain",
+  "punch",
+  "click",
+  "crack",
+  "envelope shaper",
+  "multiband transient shaper",
+  "snap",
+  "tail",
+  "upward expander"
+ ]
+}

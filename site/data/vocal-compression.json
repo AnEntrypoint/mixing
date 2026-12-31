@@ -1,0 +1,789 @@
+{
+ "slug": "vocal-compression",
+ "title": "Compression of a voice",
+ "section": "voice",
+ "summary": "Holding a sung, spoken or rapped voice at one distance from the listener: how much gain reduction, how fast, in how many stages, and how to set it by ear.",
+ "choose": "For almost every voice in a full arrangement, since singing moves by 15 to 25 dB and a dense mix leaves room for 5 to 8. Level the clips first when phrases differ by more than 6 dB (level-rides): no compressor does that without being heard. Leave it at 2 to 4 dB in folk, jazz and classical music, where the swells are the performance. If only esses, pops or shouted words disturb, treat those alone (de-essing, vocal-clean-up, and the moving band on vocal-eq).",
+ "why": "A compressor turns down what is over its threshold. Once the loud words are lower, the whole voice can be raised, so the soft syllables come up against the band. The ear reads that as a voice that is close and sure. The start of a word carries the consonant. An attack of some 10 ms lets it through, a very short one flattens it. The price is that all between the words rises too: breath, room, headphone spill.",
+ "steps": [
+  "Clean first: noise, pops, long gaps, clips within 6 dB of each other, low cut and box cut on. All that is left in will come up by as many dB as you compress.",
+  "Set the ratio to 3:1, knee soft (6 to 10 dB, the threshold is not a hard corner), attack 10 ms, release 100 ms, detector on average (RMS) if there is a choice. Make-up gain off.",
+  "Play the loudest phrase, watch its peaks, and lower the threshold until the meter shows 4 to 6 dB there. Soft words should show 0 to 2. Never copy a threshold from another song: it depends on the level of this take.",
+  "Attack: turn it down towards 0.5 ms and listen to t, k and p. They get blunt and the voice steps back. Turn it up until the words have their edge again, mostly at 5 to 15 ms. If the edge clicks or jumps, go lower.",
+  "Release: too short and you hear flutter and hiss between syllables, too long and the word after a loud one is too quiet. Set it so that the meter comes back to near 0 in the gaps between lines, and moves with the words. 50 to 150 ms for fast text, 200 to 350 ms or automatic for long notes.",
+  "Bring the output up until it is as loud as in bypass, and switch. The voice should be easier to follow and still breathe. If it only got duller and smaller, less.",
+  "Need more than 6 dB? Add a second one instead of turning the first further. Slow and gentle for the phrases (2:1, attack 20 to 60 ms, release 300 ms and more), fast and firm for single words (4:1 or more, attack 1 to 5 ms, release 50 to 100 ms), each 2 to 4 dB. Try both orders (serial-compression).",
+  "Still thin at soft word ends? Add a parallel copy: high ratio, low threshold, 20 dB of reduction, quick times, 15 to 20 dB below the lead. De-ess that copy harder than you would the lead (parallel-compression).",
+  "Listen to what came up: breaths, room, esses. Turn breaths down by 3 to 7 dB on the clip, put a de-esser behind the compressor.",
+  "Play the song and ride what is left by hand, behind the compressor. Three rides of 1 dB beat 3 dB more compression."
+ ],
+ "charts": [
+  {
+   "kind": "level",
+   "name": "Three ways to hold a voice",
+   "basis": "worked",
+   "text": "Input against output. The gentle one leans on everything above -24 dB, the firm one takes shouts, the parallel one leaves loud words alone and lifts the softest syllables, under -40 dB, by up to 4 dB. Thresholds are for a voice with loud words near -8 dB: move them with the level of your take.",
+   "lines": [
+    {
+     "name": "Gentle, whole phrases",
+     "kind": "down",
+     "threshold": -24,
+     "ratio": 2,
+     "knee": 10
+    },
+    {
+     "name": "Firm, loud words",
+     "kind": "down",
+     "threshold": -14,
+     "ratio": 4,
+     "knee": 6
+    },
+    {
+     "name": "Parallel copy, 10:1 from -40 dB",
+     "kind": "parallel",
+     "threshold": -40,
+     "ratio": 10,
+     "knee": 6,
+     "blend": -5
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Three words and three settings",
+   "basis": "worked",
+   "text": "Calculated gain on a made-up line: a loud word from 50 to 350 ms, a soft one from 450 to 750, a shout from 850 to 1200. The fast one catches the consonant and lets go before the soft word. The middle one lets the first 5 to 10 ms through. The slow one stays down over all three and turns the soft word down as well: it levels lines, not words.",
+   "lines": [
+    {
+     "name": "Fast, 4:1, 1 and 60 ms",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       49,
+       0.0
+      ],
+      [
+       52,
+       -4.6
+      ],
+      [
+       56,
+       -5.2
+      ],
+      [
+       62,
+       -5.2
+      ],
+      [
+       70,
+       -5.2
+      ],
+      [
+       79,
+       -5.2
+      ],
+      [
+       90,
+       -4.7
+      ],
+      [
+       110,
+       -3.8
+      ],
+      [
+       150,
+       -2.7
+      ],
+      [
+       220,
+       -1.9
+      ],
+      [
+       349,
+       -1.6
+      ],
+      [
+       370,
+       -1.1
+      ],
+      [
+       400,
+       -0.7
+      ],
+      [
+       450,
+       -0.3
+      ],
+      [
+       500,
+       -0.1
+      ],
+      [
+       600,
+       0.0
+      ],
+      [
+       749,
+       0.0
+      ],
+      [
+       800,
+       0.0
+      ],
+      [
+       849,
+       0.0
+      ],
+      [
+       852,
+       -6.6
+      ],
+      [
+       856,
+       -7.5
+      ],
+      [
+       862,
+       -7.5
+      ],
+      [
+       870,
+       -7.5
+      ],
+      [
+       889,
+       -7.5
+      ],
+      [
+       910,
+       -6.4
+      ],
+      [
+       950,
+       -5.1
+      ],
+      [
+       1000,
+       -4.3
+      ],
+      [
+       1199,
+       -3.8
+      ],
+      [
+       1230,
+       -2.3
+      ],
+      [
+       1280,
+       -1.0
+      ],
+      [
+       1350,
+       -0.3
+      ],
+      [
+       1450,
+       -0.1
+      ]
+     ],
+     "text": "consonants flattened, soft word free"
+    },
+    {
+     "name": "Middle, 4:1, 10 and 120 ms",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       49,
+       0.0
+      ],
+      [
+       52,
+       -1.1
+      ],
+      [
+       56,
+       -2.7
+      ],
+      [
+       62,
+       -4.2
+      ],
+      [
+       70,
+       -5.2
+      ],
+      [
+       79,
+       -5.7
+      ],
+      [
+       90,
+       -5.4
+      ],
+      [
+       110,
+       -4.9
+      ],
+      [
+       150,
+       -4.2
+      ],
+      [
+       220,
+       -3.3
+      ],
+      [
+       349,
+       -2.6
+      ],
+      [
+       370,
+       -2.2
+      ],
+      [
+       400,
+       -1.7
+      ],
+      [
+       450,
+       -1.1
+      ],
+      [
+       500,
+       -0.8
+      ],
+      [
+       600,
+       -0.3
+      ],
+      [
+       749,
+       -0.1
+      ],
+      [
+       800,
+       -0.1
+      ],
+      [
+       849,
+       0.0
+      ],
+      [
+       852,
+       -1.6
+      ],
+      [
+       856,
+       -3.8
+      ],
+      [
+       862,
+       -5.8
+      ],
+      [
+       870,
+       -7.2
+      ],
+      [
+       889,
+       -8.1
+      ],
+      [
+       910,
+       -7.5
+      ],
+      [
+       950,
+       -6.7
+      ],
+      [
+       1000,
+       -5.9
+      ],
+      [
+       1199,
+       -4.8
+      ],
+      [
+       1230,
+       -3.7
+      ],
+      [
+       1280,
+       -2.4
+      ],
+      [
+       1350,
+       -1.4
+      ],
+      [
+       1450,
+       -0.6
+      ]
+     ],
+     "text": "edges pass, body held"
+    },
+    {
+     "name": "Slow, 2:1, 50 and 500 ms",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       49,
+       0.0
+      ],
+      [
+       52,
+       -0.2
+      ],
+      [
+       56,
+       -0.6
+      ],
+      [
+       62,
+       -1.2
+      ],
+      [
+       70,
+       -1.8
+      ],
+      [
+       79,
+       -2.4
+      ],
+      [
+       90,
+       -2.6
+      ],
+      [
+       110,
+       -2.7
+      ],
+      [
+       150,
+       -2.9
+      ],
+      [
+       220,
+       -3.0
+      ],
+      [
+       349,
+       -3.0
+      ],
+      [
+       370,
+       -2.9
+      ],
+      [
+       400,
+       -2.7
+      ],
+      [
+       450,
+       -2.5
+      ],
+      [
+       500,
+       -2.3
+      ],
+      [
+       600,
+       -1.9
+      ],
+      [
+       749,
+       -1.4
+      ],
+      [
+       800,
+       -1.3
+      ],
+      [
+       849,
+       -1.1
+      ],
+      [
+       852,
+       -1.4
+      ],
+      [
+       856,
+       -1.8
+      ],
+      [
+       862,
+       -2.4
+      ],
+      [
+       870,
+       -3.1
+      ],
+      [
+       889,
+       -4.3
+      ],
+      [
+       910,
+       -4.4
+      ],
+      [
+       950,
+       -4.5
+      ],
+      [
+       1000,
+       -4.5
+      ],
+      [
+       1199,
+       -4.5
+      ],
+      [
+       1230,
+       -4.2
+      ],
+      [
+       1280,
+       -3.8
+      ],
+      [
+       1350,
+       -3.3
+      ],
+      [
+       1450,
+       -2.7
+      ]
+     ],
+     "text": "one long lean"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A lead in a dense pop or rock song",
+   "basis": "estimate",
+   "text": "Each stage does a little. Two stages in a row, the parallel path and its level are taught, the order of the rest is ours. The whole path from the raw take stands on vocal-chain.",
+   "blocks": [
+    {
+     "name": "Clip gain",
+     "set": "phrases within 6 dB",
+     "why": "no compressor should have to do this"
+    },
+    {
+     "name": "EQ, cuts only",
+     "set": "low cut 90 Hz, -3 dB at 300 Hz",
+     "why": "lows do not drive the compressor"
+    },
+    {
+     "name": "Fast compressor",
+     "set": "4:1, attack 2 ms, release 60 ms, 2 to 4 dB on peaks",
+     "why": "catches shouts"
+    },
+    {
+     "name": "Slow compressor",
+     "set": "3:1, attack 10 ms or optical type, release automatic, 2 to 4 dB",
+     "why": "one distance for all lines"
+    },
+    {
+     "name": "De-esser",
+     "set": "3 to 6 dB on the loudest esses",
+     "why": "the stages before brought them up"
+    },
+    {
+     "name": "EQ, lifts",
+     "set": "+2 dB at 4 kHz, +2 dB from 12 kHz",
+     "why": "behind the compressor, so it is not fought"
+    },
+    {
+     "name": "Parallel copy",
+     "set": "20 dB of reduction, 15 to 20 dB under the lead",
+     "why": "soft word ends stay audible"
+    },
+    {
+     "name": "Rides",
+     "set": "0.5 to 2 dB",
+     "why": "meaning, not dynamics"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How much, by music",
+   "basis": "estimate",
+   "text": "Deepest reduction on the loud words, all stages together. Folk with 3 to 4 dB and up to 8, natural with 4 to 5, and rock with 5 to 15 dB are taught, the rest is ours.",
+   "head": [
+    "Music",
+    "Reduction",
+    "Ratio",
+    "Release"
+   ],
+   "rows": [
+    [
+     "Folk, jazz, classical song",
+     "2 to 4 dB, up to 8 on outbursts",
+     "1.5:1 to 2:1",
+     "300 ms or automatic"
+    ],
+    [
+     "Singer with guitar or piano",
+     "4 to 6 dB",
+     "3:1 to 4:1",
+     "about 150 ms"
+    ],
+    [
+     "Pop",
+     "6 to 10 dB in two stages, plus a parallel copy",
+     "2:1 to 4:1",
+     "60 to 200 ms"
+    ],
+    [
+     "Rap",
+     "5 to 10 dB",
+     "2:1, percussive delivery 4:1",
+     "about a 32nd note, 60 to 110 ms"
+    ],
+    [
+     "Rock",
+     "5 to 15 dB",
+     "4:1 to 10:1, harder knee",
+     "50 to 150 ms"
+    ],
+    [
+     "Metal screams",
+     "6 to 12 dB, little range by nature",
+     "4:1 to 8:1",
+     "50 to 100 ms"
+    ],
+    [
+     "Speech",
+     "3 to 6 dB",
+     "2:1 to 4:1",
+     "about 100 ms"
+    ],
+    [
+     "Crushed as an effect",
+     "20 dB and more",
+     "10:1 to limiting",
+     "50 ms"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Gain reduction on loud words, one stage",
+   "sweet": "3 to 5 dB",
+   "range": "1 to 8 dB",
+   "below": "the voice wanders between near and far",
+   "above": "flat, breaths as loud as words",
+   "moves": "more in rock and dense pop, less in folk and jazz",
+   "basis": "several"
+  },
+  {
+   "name": "All stages together",
+   "sweet": "4 to 10 dB",
+   "range": "2 to 15 dB",
+   "below": "soft words sink",
+   "above": "no emotion left, room and hiss in front",
+   "moves": "up to 20 dB and more only as an effect or on a parallel path",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1 to 4:1",
+   "range": "1.5:1 to 10:1",
+   "below": "does little even at low thresholds",
+   "above": "sounds clamped",
+   "moves": "second, fast stage 4:1 and up",
+   "basis": "several"
+  },
+  {
+   "name": "Attack",
+   "sweet": "1 to 15 ms, start at 10",
+   "range": "0.5 to 60 ms",
+   "below": "words blunt, voice steps back",
+   "above": "starts of words poke out, level is not held",
+   "moves": "shorter to tame, longer for edge",
+   "basis": "several"
+  },
+  {
+   "name": "Release",
+   "sweet": "50 to 350 ms, or automatic",
+   "range": "40 ms to 1 s",
+   "below": "flutter, hiss pumps between syllables",
+   "above": "the next word stays low",
+   "moves": "fast text short, long notes long",
+   "basis": "several"
+  },
+  {
+   "name": "Knee",
+   "sweet": "6 to 10 dB",
+   "range": "0 to 20 dB",
+   "below": "you hear the moment it grabs",
+   "above": "works on all words, never lets go",
+   "moves": "hard for rock as a sound",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parallel copy under the dry voice",
+   "sweet": "-20 to -15 dB with 20 dB of reduction",
+   "range": "-30 to -8 dB",
+   "below": "no difference",
+   "above": "breath, room and spill in front",
+   "moves": "lower with noisy takes",
+   "basis": "once"
+  },
+  {
+   "name": "Moving band on the lows, against changing distance",
+   "sweet": "below 300 Hz, 10 ms and 40 ms, 2 to 4 dB",
+   "range": "1 to 6 dB, up to 350 Hz",
+   "below": "close words boom",
+   "above": "times much shorter than 5 ms distort low notes",
+   "moves": "for singers who move at the microphone",
+   "basis": "once"
+  },
+  {
+   "name": "Moving band on the highs, against a turning head",
+   "sweet": "above 5 kHz, 1 ms and 1 ms",
+   "range": "1 to 4 dB",
+   "below": "words change between bright and dull",
+   "above": "acts like a second de-esser, lisping",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "At low volume you follow each word, and still hear which words the singer meant to be loud.",
+  "The meter dances with the words and comes back to about 0 at the end of each line.",
+  "At matched level t and k still have their edge, and the voice is not further away than in bypass.",
+  "The short-term loudness of the solo lead moves by 3 to 6 LU within a section, not by 10 and not by 1.",
+  "Breaths are audible and stay at least about 10 dB below the words."
+ ],
+ "faults": [
+  {
+   "hear": "the voice sounds small and far although it is loud",
+   "cause": "attack too short",
+   "fix": "10 to 20 ms, or less reduction"
+  },
+  {
+   "hear": "hiss and room swell after each word",
+   "cause": "release too short with too much reduction, noisy take",
+   "fix": "longer release, half the reduction, clean up before it (vocal-clean-up)"
+  },
+  {
+   "hear": "soft words vanish after loud ones",
+   "cause": "release too long for the text",
+   "fix": "100 ms, or a fast stage in front so that shouts do not hold the slow one down"
+  },
+  {
+   "hear": "the level drops at each p and b",
+   "cause": "low thumps push the compressor",
+   "fix": "low cut in front, or in the detector at 100 to 150 Hz (detector-filters)"
+  },
+  {
+   "hear": "crackle or roughness on low notes",
+   "cause": "attack and release under about 10 and 40 ms follow the single waves",
+   "fix": "lengthen both, or switch the detector to average"
+  },
+  {
+   "hear": "esses became sharp",
+   "cause": "the consonants slip through while the body is held",
+   "fix": "de-esser behind the compressor, attack 3 to 5 ms"
+  },
+  {
+   "hear": "meter always at 5 dB, even on soft words",
+   "cause": "threshold too low: this is only a volume knob",
+   "fix": "raise it by 5 to 10 dB"
+  },
+  {
+   "hear": "it is loud and steady, and boring",
+   "cause": "10 dB and more in one stage",
+   "fix": "two stages of 3 dB and rides by hand"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One compressor",
+   "change": "3:1, 10 ms, 100 ms, 4 to 5 dB. Enough for most demos, folk and speech. Start here always."
+  },
+  {
+   "name": "Fast type and optical type in a row",
+   "change": "A transistor type with attack under 1 ms takes single peaks, an optical type with about 10 ms and a release that starts quickly and ends slowly holds the line. The optical one is uneven by nature, some peaks pass: that is part of its charm on a single voice."
+  },
+  {
+   "name": "Slow first",
+   "change": "Levelling at 2:1 in front, catching behind. Wins with calm singers whose lines drift."
+  },
+  {
+   "name": "Two bands for a moving singer",
+   "change": "Lows under 300 Hz with 10 ms and 40 ms, highs over 5 kHz with about 1 ms for both. They even out distance and head turning, which a normal compressor hears as level (multiband-compression)."
+  },
+  {
+   "name": "Compression while recording",
+   "change": "2:1 to 3:1, 2 to 4 dB on peaks, no more, since it cannot be undone. Not needed with 24 bits and enough headroom."
+  },
+  {
+   "name": "Voice through group and mix",
+   "change": "Leave 1 to 2 dB for the group of all voices and 1 dB for the mix bus. The singer and the band then share one movement."
+  },
+  {
+   "name": "Crushed on purpose",
+   "change": "All buttons in on a transistor type or 20:1, 20 dB and more, with drive. As a doubled layer 10 to 15 dB under a cleaner lead it adds rage without costing the words."
+  }
+ ],
+ "notes": [
+  "Common first settings differ widely: attack 1 to 3 ms with a release of 250 to 350 ms, attack about 10 ms with 50 to 100 ms, or fast with half a second. All work. The first holds level, the second keeps the consonants, the third only levels phrases.",
+  "Famous fast units have knobs that run backwards: clockwise is faster. Even their slowest attack is below 1 ms, so they always touch the start of a word.",
+  "Classic optical units offer only gain and reduction. Attack is about 10 ms, half of the release takes about 60 ms, the rest 1 to 15 s, longer after long loud notes.",
+  "Put a compressor behind a pitch corrector, not in front: the corrector works more surely on the raw take, and its small level errors get evened out.",
+  "If the singer already moves back for loud notes, half of the work is done. Such takes need 3 dB, not 8.",
+  "Myth: a set number of dB is right for a voice. What is right is the number at which soft words stay and loud words still feel loud, against this band.",
+  "Doubles and backing voices take more, 6 to 10 dB, since they should not move in front of the lead (vocal-doubles, backing-vocals).",
+  "For a program: measure the loudness of each word (400 ms windows, gaps left out). Aim for a spread of 4 to 6 dB between the 10th and the 90th percentile behind all stages, and reject any setting that lowers the peak to average ratio of single words by more than about 4 dB."
+ ],
+ "refs": [
+  {
+   "name": "Manual of a classic FET compressor, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/34530260482324-1176-Classic-FET-Compressor-Manual",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Release character of a classic optical compressor, Universal Audio, June 2003",
+   "url": "https://www.uaudio.com/webzine/2003/june/text/content4.html",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "serial-compression",
+  "parallel-compression",
+  "compressor-controls",
+  "attack-and-release",
+  "level-rides",
+  "de-essing",
+  "vocal-chain",
+  "multiband-compression"
+ ],
+ "terms": [
+  "vocal compressor",
+  "levelling",
+  "leveling amplifier",
+  "two-stage compression",
+  "optical compressor",
+  "FET compressor",
+  "squashed vocal",
+  "breaths too loud",
+  "make-up gain"
+ ]
+}

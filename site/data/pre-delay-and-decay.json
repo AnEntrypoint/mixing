@@ -1,0 +1,584 @@
+{
+ "slug": "pre-delay-and-decay",
+ "title": "Pre-delay and decay against the tempo",
+ "section": "space",
+ "summary": "Two times decide whether a reverb leaves the music clear: the pause before it starts and the time until it is gone. Both can be worked out from the tempo and then corrected by ear.",
+ "choose": "Whenever a reverb blurs words, hits or fast notes, before you reach for its EQ. Leave pre-delay near zero when the reverb belongs to the sound itself (a snare ring that should run on, a pad) or when a part should sit at the back. A pause of over 100 ms is an echo with a cloud behind it: use it on purpose or take a real echo (delay-times).",
+ "why": "In a real room the reflections of a near source come late, because the walls are farther than the listener: sound travels about 0.3 m in 1 ms. So a pause tells the ear that the room is large and the source is close. It also leaves the start of each note alone, and the start carries place and words. The length is a question of gaps. A tail falls in a straight line of dB. It is only heard until it drops under the rest of the mix, so its start level counts as much as its decay time.",
+ "steps": [
+  "Work out the beat: 60000 divided by the tempo gives one quarter note in ms. At 120 beats a minute (BPM) that is 500 ms, a sixteenth 125, a thirty-second 63, a sixty-fourth 31.",
+  "Find the shortest gap that must stay clear. For a snare on 2 and 4 it is two beats, for a voice the breath between lines, for a run one note.",
+  "Set the decay first. Feed the return with the snare alone and shorten it until the tail is gone when the next snare comes, or at the latest the one after. As a number: 2 times the gap when the return is low, 1.5 times when it is loud.",
+  "Now play everything and shorten once more by about 20 %. What seemed right alone nearly always is too long in the mix.",
+  "Set the pre-delay by the attack of the sound. Start at zero, raise it slowly and listen to the start of the note: at some point it steps clear of the tail. For a voice that is mostly between 40 and 80 ms. Stop before you hear two events.",
+  "Move that value to the nearest note length, a sixty-fourth or thirty-second. The pause then falls into the groove. If the exact value sounds worse, keep your ear's value.",
+  "For a sound that swells, set the pre-delay to the time it takes to reach its peak, often about 100 ms. Otherwise the reverb is there before the note is.",
+  "Test the fullest bar and the emptiest bar. If one needs less, automate the send, not the decay. A long tail in a break and a short one in the full part are best made with two returns."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "One hit and its reverb with three pauses",
+   "basis": "estimate",
+   "text": "The dry hit falls fast. With no pause the tail covers its body, with 40 ms its end, with 90 ms it answers behind it. The tail has 1.2 s decay and starts 14 dB under the hit. Hearing also hides what comes shortly after a loud hit for up to about 100 ms, so a short pause is never heard as a hole.",
+   "low": -40,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Dry hit",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -2
+      ],
+      [
+       30,
+       -8
+      ],
+      [
+       60,
+       -18
+      ],
+      [
+       90,
+       -29
+      ],
+      [
+       120,
+       -40
+      ]
+     ],
+     "text": "gone after 120 ms"
+    },
+    {
+     "name": "Tail, pause 40 ms",
+     "points": [
+      [
+       40,
+       -40
+      ],
+      [
+       41,
+       -14
+      ],
+      [
+       50,
+       -14.5
+      ],
+      [
+       100,
+       -17.0
+      ],
+      [
+       150,
+       -19.5
+      ],
+      [
+       200,
+       -22.0
+      ],
+      [
+       250,
+       -24.5
+      ],
+      [
+       300,
+       -27.0
+      ],
+      [
+       350,
+       -29.5
+      ]
+     ],
+     "text": "body clear, still one sound"
+    },
+    {
+     "name": "Tail, pause 90 ms",
+     "points": [
+      [
+       90,
+       -40
+      ],
+      [
+       91,
+       -14
+      ],
+      [
+       100,
+       -14.5
+      ],
+      [
+       150,
+       -17.0
+      ],
+      [
+       200,
+       -19.5
+      ],
+      [
+       250,
+       -22.0
+      ],
+      [
+       300,
+       -24.5
+      ],
+      [
+       350,
+       -27.0
+      ]
+     ],
+     "text": "an answer, for voices and slow songs"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Times from the tempo",
+   "basis": "worked",
+   "text": "Gap: from one snare to the next with snares on 2 and 4. The last two columns give decay times whose audible part fits into that gap when the tail is lost in the mix after a fall of 40 dB (loud return) or 30 dB (low return). A return that is lower still allows more.",
+   "head": [
+    "BPM",
+    "Pre-delay 1/32",
+    "Pre-delay 1/16",
+    "Gap",
+    "Decay, loud return",
+    "Decay, low return"
+   ],
+   "rows": [
+    [
+     "70",
+     "107 ms",
+     "214 ms",
+     "1.71 s",
+     "2.6 s",
+     "3.4 s"
+    ],
+    [
+     "90",
+     "83 ms",
+     "167 ms",
+     "1.33 s",
+     "2.0 s",
+     "2.7 s"
+    ],
+    [
+     "100",
+     "75 ms",
+     "150 ms",
+     "1.20 s",
+     "1.8 s",
+     "2.4 s"
+    ],
+    [
+     "120",
+     "63 ms",
+     "125 ms",
+     "1.00 s",
+     "1.5 s",
+     "2.0 s"
+    ],
+    [
+     "128",
+     "59 ms",
+     "117 ms",
+     "0.94 s",
+     "1.4 s",
+     "1.9 s"
+    ],
+    [
+     "145",
+     "52 ms",
+     "103 ms",
+     "0.83 s",
+     "1.2 s",
+     "1.7 s"
+    ],
+    [
+     "174",
+     "43 ms",
+     "86 ms",
+     "0.69 s",
+     "1.0 s",
+     "1.4 s"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Long and low against short and loud",
+   "basis": "worked",
+   "text": "At 140 BPM the next snare comes after 857 ms. A 2 s tail that starts 24 dB under the snare and a 1 s tail that starts 8 dB under it drop under a mix at -40 dB at the same moment, after about 530 ms. The first gives size, the second a thick hit.",
+   "low": -60,
+   "high": 0,
+   "lines": [
+    {
+     "name": "2 s, starts at -24 dB",
+     "points": [
+      [
+       0,
+       -24.0
+      ],
+      [
+       100,
+       -27.0
+      ],
+      [
+       200,
+       -30.0
+      ],
+      [
+       300,
+       -33.0
+      ],
+      [
+       400,
+       -36.0
+      ],
+      [
+       500,
+       -39.0
+      ],
+      [
+       600,
+       -42.0
+      ],
+      [
+       700,
+       -45.0
+      ],
+      [
+       800,
+       -48.0
+      ],
+      [
+       900,
+       -51.0
+      ],
+      [
+       1000,
+       -54.0
+      ]
+     ],
+     "text": "3 dB in 100 ms"
+    },
+    {
+     "name": "1 s, starts at -8 dB",
+     "points": [
+      [
+       0,
+       -8.0
+      ],
+      [
+       100,
+       -14.0
+      ],
+      [
+       200,
+       -20.0
+      ],
+      [
+       300,
+       -26.0
+      ],
+      [
+       400,
+       -32.0
+      ],
+      [
+       500,
+       -38.0
+      ],
+      [
+       600,
+       -44.0
+      ],
+      [
+       700,
+       -50.0
+      ],
+      [
+       800,
+       -56.0
+      ]
+     ],
+     "text": "6 dB in 100 ms"
+    },
+    {
+     "name": "Rest of the mix covers from here",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       1000,
+       -40
+      ]
+     ],
+     "text": "-40 dB"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Decay that listeners preferred",
+   "basis": "published",
+   "text": "One test with six songs. Slower mostly means longer. The last song shows that the density of the parts counts more than the tempo.",
+   "head": [
+    "BPM",
+    "Decay time"
+   ],
+   "rows": [
+    [
+     "67",
+     "2.0 s"
+    ],
+    [
+     "84",
+     "0.71 s"
+    ],
+    [
+     "105",
+     "0.57 s"
+    ],
+    [
+     "120",
+     "0.40 s"
+    ],
+    [
+     "143",
+     "0.21 s"
+    ],
+    [
+     "180",
+     "0.54 s"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Pre-delay, lead voice",
+   "sweet": "40 to 100 ms",
+   "range": "0 to 125 ms",
+   "below": "voice steps back, words smear",
+   "above": "an echo, most of all in slow, sparse songs",
+   "moves": "longer with large, long reverbs, shorter with tight ones",
+   "basis": "several"
+  },
+  {
+   "name": "Pre-delay, snare",
+   "sweet": "7 to 15 ms",
+   "range": "0 to 40 ms",
+   "below": "ring and tail are one, which can be the aim",
+   "above": "a flam",
+   "moves": "shorter at high tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Pre-delay, plucks and leads in dance music",
+   "sweet": "a 1/64 to a 1/32 note, 26 to 52 ms at 145 BPM",
+   "range": "0 to 100 ms",
+   "below": "the attack dulls",
+   "above": "a wrong extra note",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pre-delay, sound that swells",
+   "sweet": "its attack time, about 100 ms for a slow one",
+   "range": "half to one and a half times the attack",
+   "below": "the opening blurs",
+   "above": "a hole behind the peak",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Pre-delay, parts at the back",
+   "sweet": "0 to 10 ms",
+   "range": "0 to 25 ms",
+   "below": "cannot be lower",
+   "above": "they step forward",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "End of the natural zone for a pause",
+   "sweet": "80 to 100 ms",
+   "range": "60 to 120 ms",
+   "below": "still a room",
+   "above": "heard as rhythm, set it to a note length",
+   "moves": "shorter for clicks, longer for strings",
+   "basis": "once"
+  },
+  {
+   "name": "Decay against the gap to the next hit",
+   "sweet": "1.5 to 2 times the gap",
+   "range": "0.5 to 3 times",
+   "below": "a dry kit with a noise on it",
+   "above": "each hit lands in the last one",
+   "moves": "1.5 with a loud return, 2 with a low one",
+   "basis": "worked"
+  },
+  {
+   "name": "Decay, voice",
+   "sweet": "under 1 s intimate, about 2 s in a ballad",
+   "range": "0.5 to 3.5 s",
+   "below": "booth",
+   "above": "lines overlap",
+   "moves": "shorter with more words",
+   "basis": "once"
+  },
+  {
+   "name": "Decay, snare and toms",
+   "sweet": "up to 1.2 s, 1.5 s as the longest",
+   "range": "0.3 to 2 s",
+   "below": "a tick",
+   "above": "covers the beat",
+   "moves": "0.5 to 0.9 s in fast heavy music",
+   "basis": "once"
+  },
+  {
+   "name": "Piano",
+   "sweet": "1 s, ballad 1.5 s or more with about 120 ms of pre-delay",
+   "range": "0.6 to 3 s",
+   "below": "a practice room",
+   "above": "runs blur",
+   "moves": "above 100 BPM both shorter",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The word or the hit is exactly as clear with the return on as with it muted.",
+  "In the bar with the most notes you can still hear silence, or the next part, between two hits of the loud drum.",
+  "Solo the return: the tail breathes with the tempo and is nearly empty when the next snare starts.",
+  "Double the pre-delay for a moment. If nothing changes, the reverb is too low to matter or too long to tell.",
+  "When the song stops, the tail ends as one gesture and not as a leftover."
+ ],
+ "faults": [
+  {
+   "hear": "words are clear in solo and smeared in the mix",
+   "cause": "no pause between word and tail",
+   "fix": "60 to 80 ms of pre-delay, decay down by a third"
+  },
+  {
+   "hear": "the voice seems to say things twice",
+   "cause": "pre-delay past 100 ms on a short reverb or in a sparse song",
+   "fix": "back to 50 ms, or lengthen the reverb and lower it"
+  },
+  {
+   "hear": "the snare loses weight from bar to bar",
+   "cause": "tails pile up",
+   "fix": "decay to the gap, see the table"
+  },
+  {
+   "hear": "fast leads turn into a cloud",
+   "cause": "decay fits the slow part of the song",
+   "fix": "two returns, short for runs, long for held notes"
+  },
+  {
+   "hear": "swelling pads or strings start blurred",
+   "cause": "the reverb is there before the peak",
+   "fix": "pre-delay to the attack time"
+  },
+  {
+   "hear": "the groove limps since the reverb is on",
+   "cause": "a pause that falls between note values",
+   "fix": "the nearest 1/64 or 1/32, or under 20 ms"
+  },
+  {
+   "hear": "too short feels dry, longer is a wash",
+   "cause": "the level is wrong, not the time",
+   "fix": "longer decay and 6 dB less level"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pause by an echo",
+   "change": "Feed the reverb from a delay return only. The room then starts one note later, for example 150 ms behind the voice, with the echo held 4 to 6 dB down while the voice sounds. Great depth and clear words."
+  },
+  {
+   "name": "Pause by ducking",
+   "change": "No pre-delay, but the return is held down while the dry sound plays and comes up in the gaps. Wins when the notes have different lengths, see reverb-eq-and-ducking."
+  },
+  {
+   "name": "Long shortened",
+   "change": "A plate of 3.5 s cut to about 1 s, with a gate or by its own decay, keeps the density of the long one. See gated-and-reverse-reverb."
+  },
+  {
+   "name": "Two returns by section",
+   "change": "One of 0.8 s for the full part, one of 3 s for the break. Send into the long one only for the last word or hit, see throws-and-tails."
+  },
+  {
+   "name": "By the walls",
+   "change": "Take the room you imagine and count: 1 ms for each 0.3 m of detour. A ceiling echo in a hall of 12 by 18 m and 6 m high comes after about 30 ms, the walls after 40 and 60 ms."
+  }
+ ],
+ "notes": [
+  "A small gap means a small room or a source far away, a large gap a large room with the source close. The reverb type settles which of the two you hear.",
+  "In great halls the first reflection comes under 20 ms after the sound in good seats, and the reverberation grows past the direct sound only after 23 to 35 ms.",
+  "The same test work found that pre-delay begins to help at about 30 to 40 ms.",
+  "Fall in dB per 100 ms is 6 divided by the decay time in seconds. Audible time is decay times fall divided by 60: after 25 dB it is 0.42 of the decay time.",
+  "Many units stop at 250 ms, which is an eighth at 120 BPM. For more put a delay in front.",
+  "Note lengths for a quarter: dotted times 1.5, triplet times 0.667. An eighth at 145 BPM is 207 ms, a dotted eighth 310 ms. More in delay-times.",
+  "Orchestral recipes with samples often lengthen the pause with distance (0, 25, 50 ms for near, middle, far). A real hall does the opposite. Both can work because level, tone and reflections carry most of the distance.",
+  "At 174 BPM the next snare comes after 0.69 s. Fast music therefore gets its size from level, early reflections and echoes in time, not from long decay.",
+  "Myth: pre-delay and decay must be locked to the grid. The gap must be clear, that is all. A synced value only makes a good first guess."
+ ],
+ "refs": [
+  {
+   "name": "User preference on artificial reverberation and delay time parameters, 2017",
+   "url": "https://core.ac.uk/download/77614849.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Intelligent audio production strategies informed by best practices, AES 53rd Conference, 2014",
+   "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Concert hall acoustics: 25 years of experience, Proceedings of the Institute of Acoustics 10(2), 1988",
+   "url": "https://www.ioa.org.uk/system/files/publications/LL%20BERANEK%20CONCERT%20HALL%20ACOUSTICS%2025%20YEARS%20OF%20EXPERIENCE.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The importance of the direct to reverberant ratio, Proceedings of the Institute of Acoustics 30(6), 2008",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/d_griesinger_the_importance_of_the_direct_to_reverberant_ratio_in_the_perception_of_distance_localisa.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Auditory masking, encyclopedia article",
+   "url": "https://en.wikipedia.org/wiki/Auditory_masking",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "reverb-controls",
+  "delay-times",
+  "reverb-types",
+  "vocal-space",
+  "snare-and-clap",
+  "reverb-eq-and-ducking",
+  "throws-and-tails",
+  "washed-out-mix"
+ ],
+ "terms": [
+  "pre-delay",
+  "predelay",
+  "RT60",
+  "reverb time",
+  "tempo",
+  "BPM",
+  "sixteenth",
+  "tail length",
+  "tempo sync",
+  "milliseconds",
+  "gap",
+  "smear"
+ ]
+}

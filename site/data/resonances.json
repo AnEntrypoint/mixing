@@ -1,0 +1,401 @@
+{
+ "slug": "resonances",
+ "title": "Resonances and ringing tones",
+ "section": "eq",
+ "summary": "A resonance is a narrow range that sounds longer or louder than its neighbours: a ring in a snare, a whistle in a cymbal, a note of the bass that booms. Found and lowered by the right amount, everything near it becomes audible again.",
+ "choose": "Use it when one tone keeps drawing your ear, or when percussion has a haze over it although each sample seemed fine. Leave tones alone that you find only by lifting them: every sound has resonances, they are its character. If a whole range is too full, use a wide cut (mud-and-boxiness, harshness). If the tone booms only at your desk, it is the room (room-modes). If you can still change the sound, change the sound.",
+ "why": "Everything that vibrates (drum shell, string, body, mouth, room, filter) stores some frequencies longer than others. One loud partial pulls the attention and hides what lies near it, mostly above it. In a single sound it hardly matters. In ten layered samples ten small whistles make a veil. A narrow cut lowers just that partial, and the ear gets the rest back. The same cut can hurt: too deep or too many, and the sound loses what made it recognizable.",
+ "steps": [
+  "Start from a complaint, not from a search. Play the part in the mix and wait for the tone that bothers you. Hum it. If nothing bothers you, go on to the next part.",
+  "Solo the part, turn the monitors down by 10 dB and loop a stretch in which the tone occurs. If the sound has random or moving steps, let them run.",
+  "Set a bell to +8 dB, Q 8 and sweep slowly through the area. If your equalizer can solo a band, use that. Where the sound turns into a whistle or a distorted sine, stop.",
+  "Now change the width: open Q to 1.5, close it to 15. If it gets worse when opened, the trouble is a cluster of neighbours and needs a wider cut. If it is worst when narrow, it is one line.",
+  "Set the band to 0 dB, listen, then pull it down until the tone sits level with the rest: usually 3 to 6 dB, Q 4 to 8. Widen Q a little at the end so that the edges are soft.",
+  "Bypass off and on. Is the tone you complained about really gone? If some is left, search one octave above and one below the find. Ears often name the wrong octave, and partners of a resonance sit at related partials.",
+  "Ask whether it is always there. On every note at the same pitch: a fixed cut is right. Only on some notes, words or loud hits: use a dynamic band (dynamic-eq) or ride the level.",
+  "Stop after two or three cuts per sound. Take a pause of a minute, then judge in the mix at equal loudness. The right result is hard to point at: the sound is only calmer.",
+  "Put the cut before compressor, drive, delay and reverb. Otherwise the ring is squeezed up, multiplied and echoed. After heavy processing listen again, since middle frequencies have built up."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "One line or a cluster",
+   "basis": "estimate",
+   "text": "Two cuts of about the same strength for two kinds of trouble. The narrow one leaves the neighbours alone. The wider one is for tones that only hurt together.",
+   "curves": [
+    {
+     "name": "One line at 2.1 kHz",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 2100,
+       "db": -5,
+       "q": 8
+      }
+     ]
+    },
+    {
+     "name": "Cluster around 4 kHz",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 4000,
+       "db": -4,
+       "q": 2.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Why a fixed cut fails on a moving bass",
+   "basis": "worked",
+   "text": "Partials in Hz. A narrow cut at 165 Hz hits the 4th partial of E1 and the 3rd of A1, and none of G1 or D2. The tone changes from note to note. Lower the partial in the synth, or use an equalizer that follows the note.",
+   "head": [
+    "Note",
+    "1st",
+    "2nd",
+    "3rd",
+    "4th",
+    "5th"
+   ],
+   "rows": [
+    [
+     "E1",
+     "41",
+     "82",
+     "124",
+     "165",
+     "206"
+    ],
+    [
+     "G1",
+     "49",
+     "98",
+     "147",
+     "196",
+     "245"
+    ],
+    [
+     "A1",
+     "55",
+     "110",
+     "165",
+     "220",
+     "275"
+    ],
+    [
+     "D2",
+     "73",
+     "147",
+     "220",
+     "294",
+     "367"
+    ]
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Where rings tend to sit",
+   "basis": "estimate",
+   "text": "Areas to sweep first. Some borders are taught, others are common practice.",
+   "rows": [
+    {
+     "name": "Bass, one partial",
+     "from": 150,
+     "to": 400,
+     "core": [
+      200,
+      300
+     ],
+     "note": "often felt as a wrong note"
+    },
+    {
+     "name": "Toms, kick shell",
+     "from": 80,
+     "to": 500,
+     "core": [
+      150,
+      350
+     ],
+     "note": "tune or gate first"
+    },
+    {
+     "name": "Snare",
+     "from": 250,
+     "to": 3000,
+     "core": [
+      400,
+      1200
+     ],
+     "note": "often two narrow tones, sometimes near 2 kHz"
+    },
+    {
+     "name": "Nasal synth or guitar",
+     "from": 700,
+     "to": 1500,
+     "core": [
+      800,
+      1200
+     ],
+     "note": "one case lay at 925 Hz"
+    },
+    {
+     "name": "Voice, single notes",
+     "from": 1000,
+     "to": 8000,
+     "core": [
+      3000,
+      8000
+     ],
+     "note": "lower for classically trained singers"
+    },
+    {
+     "name": "Open hat, percussion",
+     "from": 1500,
+     "to": 6000,
+     "core": [
+      2000,
+      4500
+     ],
+     "note": "pierces first in the sum"
+    },
+    {
+     "name": "Ride, crash",
+     "from": 400,
+     "to": 8000,
+     "core": [
+      2500,
+      7000
+     ],
+     "note": "many close lines"
+    },
+    {
+     "name": "Resonant filters, combs",
+     "from": 800,
+     "to": 6000,
+     "core": [
+      1000,
+      5000
+     ],
+     "note": "hurts most while the filter passes here"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Cleaning a ride so that only air remains",
+   "basis": "estimate",
+   "text": "The order is taught, the values are ours. Use it when the ride should shimmer and the notes come from other parts.",
+   "blocks": [
+    {
+     "name": "High-pass",
+     "set": "300 to 500 Hz, 12 dB per octave",
+     "why": "hidden low end from the model, the microphone or the preamp"
+    },
+    {
+     "name": "Narrow cut",
+     "set": "-5 dB, Q 8 on the sine-like tone",
+     "why": "found with a narrow lift"
+    },
+    {
+     "name": "Wider cut",
+     "set": "-3 dB, Q 2.5 on the cluster",
+     "why": "found only with Q opened"
+    },
+    {
+     "name": "Compare",
+     "set": "bypass in the full mix",
+     "why": "only the ringing is gone, not the stick"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Depth of the cut",
+   "sweet": "3 to 6 dB",
+   "range": "1 to 12 dB",
+   "below": "the tone still sticks out",
+   "above": "a hole. The note or the drum loses its name",
+   "moves": "deeper when very narrow",
+   "basis": "estimate"
+  },
+  {
+   "name": "Q for one ringing line",
+   "sweet": "4 to 10",
+   "range": "3 to 20",
+   "below": "neighbours are lost",
+   "above": "the tone wanders out of the notch",
+   "moves": "a tone that bends by a semitone needs Q 8 or less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Q for a cluster",
+   "sweet": "1.5 to 3",
+   "range": "1 to 4",
+   "below": "tone colour changes",
+   "above": "some of the lines stay",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Q for hum and steady whistles",
+   "sweet": "20 to 30",
+   "range": "10 to 60",
+   "below": "music goes with it",
+   "above": "misses a drifting tone",
+   "moves": "number of partials: as few as you can, see noise-and-hum",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cuts on one sound",
+   "sweet": "1 to 3",
+   "range": "0 to 5",
+   "below": "fine, if nothing bothers you",
+   "above": "hollow, phasey, and the source is wrong",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance to the next place to search",
+   "sweet": "1 octave up or down",
+   "range": "0.5 to 2 octaves",
+   "below": "you find the same tone again",
+   "above": "likely another fault, treat it on its own",
+   "moves": "the 2nd and 3rd partials are common partners",
+   "basis": "once"
+  },
+  {
+   "name": "Range to search on a voice",
+   "sweet": "3 to 8 kHz",
+   "range": "1 to 10 kHz",
+   "below": "you are in the vowels, use a dynamic cut",
+   "above": "you are in the esses, see de-essing",
+   "moves": "high notes of women from about A4: nearly all energy lies in one partial, use a cut that follows the note",
+   "basis": "once"
+  },
+  {
+   "name": "Range to search on an open hat",
+   "sweet": "2 to 4 kHz",
+   "range": "1.5 to 8 kHz",
+   "below": "you cut the body",
+   "above": "you cut the shine",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Reduction of an automatic resonance suppressor",
+   "sweet": "1 to 3 dB on average",
+   "range": "up to 6 dB at the peaks",
+   "below": "no effect",
+   "above": "soft hits, lisping, a dull blanket",
+   "moves": "limit it to the range that needs it",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The tone no longer comes back to your mind while the mix plays.",
+  "Bypass in the mix: with the cuts off, one sound calls for attention. With them on, you hear more of the others.",
+  "The drum, word or note is still the same one, only calmer.",
+  "Listen to what is removed (cut inverted, or the difference signal): a whistle, not music.",
+  "Hard squash test: the part through a limiter with 10 dB of drive no longer shrieks."
+ ],
+ "faults": [
+  {
+   "hear": "the sound is lifeless after the cleaning",
+   "cause": "too many or too deep cuts, made in solo",
+   "fix": "half the depth, fewer bands"
+  },
+  {
+   "hear": "the tone is quieter but still there",
+   "cause": "an octave partner, or it is in another part",
+   "fix": "search an octave up and down, then mute parts"
+  },
+  {
+   "hear": "hits have a tail with a pitch",
+   "cause": "narrow bands and steep filters ring themselves",
+   "fix": "Q under 5, slope at most 24 dB, or cut in the sample"
+  },
+  {
+   "hear": "one bass note thin, the next one fat",
+   "cause": "a fixed cut on a moving part",
+   "fix": "lower that partial in the oscillator, or make the band dynamic"
+  },
+  {
+   "hear": "snares and percussion went soft",
+   "cause": "an automatic suppressor treats the attack as a resonance",
+   "fix": "slower attack, less depth, or a little clipping after it to bring the density back"
+  },
+  {
+   "hear": "piercing highs after a spectral or pitch effect",
+   "cause": "snapping noise to a scale leaves whistling tones",
+   "fix": "a dynamic resonance cut behind it, and automate the wet amount down when the part turns rhythmic"
+  },
+  {
+   "hear": "it whistles only in the chorus",
+   "cause": "each sample has a small ring and they add up",
+   "fix": "treat the loudest two on their own channels"
+  }
+ ],
+ "variants": [
+  {
+   "name": "In the source",
+   "change": "Tune or damp the drum, move the microphone, lower filter resonance, take one partial out of the oscillator. No side effects. Best whenever still possible."
+  },
+  {
+   "name": "Dynamic band",
+   "change": "The bell moves only when the tone exceeds a threshold. For voices, bowed and blown instruments, basses that change notes. See dynamic-eq."
+  },
+  {
+   "name": "Resonance suppressor",
+   "change": "A tool that finds narrow peaks by itself and lowers them. Good for a group in which one of several synths sometimes sticks out: a fixed cut would thin all of them. Restrict it to one range. Most of the time you want it only to cut. Tools that lift as well pull everything toward one average sound."
+  },
+  {
+   "name": "Your own dynamic band",
+   "change": "Place a bell on the tone, let an envelope follower on the same sound pull its gain down. You choose attack and release to fit the movement. Put delay and reverb after it."
+  },
+  {
+   "name": "Split a layer by its resonance",
+   "change": "Set a suppressor on a plucky layer and listen only to what it removes: that becomes the layer. The same settings, listening normally, go on the other layer, which thereby leaves the place free. Switch delay and reverb off while setting it, they confuse the detection. An experiment, worth it for stacked leads."
+  },
+  {
+   "name": "A little drive",
+   "change": "Light tube-like saturation on one band makes a rough range simpler and smoother. Try it when cuts only move the trouble."
+  }
+ ],
+ "notes": [
+  "Leave resonance to parts that should have a pitch. A useful rule for dance music: air from cymbals, some ring from claps and snares, tones from synths and bass. In jazz and acoustic music the ring of ride and snare is part of the music: cut half as much or not at all.",
+  "One partial of a bass at 200 to 300 Hz can carry a major third over the root (the 5th partial does). In a minor key it rubs. Taking it down 2 to 4 dB clears more than its size suggests.",
+  "Combs and resonators in a row build up at single pitches very fast. Lower the level between the stages and put a limiter last. A wide dip in the middle, or a darker tilt, before any more reverb.",
+  "A narrow band rings by itself: a lift of Q 10 at 100 Hz takes around 0.2 s to die away, at 1 kHz around 20 ms. In the lows that is longer than a sixteenth note.",
+  "A number from someone else (700 Hz, 2149 Hz) is right for that one hit. Hearing plus analyser gives yours.",
+  "Protect your ears during the search. A lifted resonance at 3 kHz on headphones can be painful at a normal level.",
+  "Vowels are resonances too. A fixed deep cut in a voice between 300 Hz and 3 kHz takes the clearness out of some vowels. Prefer dynamic and shallow."
+ ],
+ "related": [
+  "eq-by-ear",
+  "dynamic-eq",
+  "harshness",
+  "mud-and-boxiness",
+  "room-modes",
+  "noise-and-hum",
+  "de-essing",
+  "snare-and-clap"
+ ],
+ "terms": [
+  "ringing",
+  "ring",
+  "whistle",
+  "notch",
+  "resonance suppressor",
+  "sweep",
+  "formant",
+  "room mode",
+  "spectral dynamics",
+  "honk",
+  "partial",
+  "overtone"
+ ]
+}

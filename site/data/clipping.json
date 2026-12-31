@@ -1,0 +1,536 @@
+{
+ "slug": "clipping",
+ "title": "Clipping",
+ "section": "dynamics",
+ "summary": "A clipper cuts everything over a set level flat, at once, and touches nothing below it. On short hits that removes useless tips and wins room. On long or low sounds it is plain distortion.",
+ "choose": "For single tips that are much higher than the body of the sound: snares, claps, hats, percussion, the click of a kick, glitches. Also as an audible effect. Not on a bare sub, a piano, a voice or a pad, where the flat top is heard as crackle: take limiting there, or ride the level. If the whole front is too loud and not only its tip, shorten the front instead (transient-shaping). For the method that puts a clipper on every group see clip-to-zero.",
+ "why": "A clipper has no attack and no release. A tip of half a millisecond is gone and the sound around it stays at its level, while a limiter would turn down everything for some time. The price is new overtones. The ear needs time to notice them: a flat top on a noisy hit lasts a few hundredths of a millisecond, on a 50 Hz wave three milliseconds. Noise hides the new tones, a pure tone shows each one. Clipping alone does not make anything louder. It lowers the peak at nearly the same loudness, and the gain comes when you use the free room.",
+ "steps": [
+  "Look at the wave of the part, zoomed in until one hit fills the screen, on a display that shows this one channel. Find two levels: the highest tip and the peak of the body behind it. If they are less than 2 dB apart, there is nothing to clip.",
+  "Put the clipper after EQ and compression of that part. A filter behind a clipper turns the wave again and brings part of the peaks back. Switch oversampling to 8 times for a hard clip (the tool then works at a higher rate, so that fewer false tones arise).",
+  "Choose hard clipping (nothing happens until the edge) to begin with. Lower the threshold to the peak of the body or up to 1 dB above it. A soft clipper bends earlier, by the width of its knee: set it higher by that width. Example: body at -10 dBFS, knee 3 dB, threshold -7 dBFS.",
+  "Go on 2 dB too far and listen to what breaks: on drums the front turns into a dull slap, on low notes you hear buzz. Then go back until you no longer hear it, and 1 dB more.",
+  "Match the loudness and switch on and off. The part should sound the same with a peak that is 2 to 5 dB lower. If the clipper raises the level by itself, take that off first.",
+  "Now use the room: raise the part by what you won, or leave it and enjoy a calmer mix bus. A kick that lost 4.5 dB of click may go up by 4.5 dB and peaks as before.",
+  "Check the shape again. The body must still have its curve, only the click may be flat. Listen to the lowest note, the loudest hit and the bare section.",
+  "If the hit now lacks a start, dip the volume a little between click and body, or lay a short dry click over it and clip once more at the same ceiling."
+ ],
+ "charts": [
+  {
+   "kind": "level",
+   "name": "Hard and soft",
+   "basis": "worked",
+   "text": "All three end at -6 dB. The hard one leaves everything under -6 dB alone. With 6 dB of knee the bend starts at -9, with 12 dB at -12: the body gets coloured as well, so a soft clipper is half a saturator.",
+   "from": -24,
+   "lines": [
+    {
+     "name": "Hard",
+     "kind": "clip",
+     "threshold": -6
+    },
+    {
+     "name": "Knee 6 dB",
+     "kind": "clip",
+     "threshold": -6,
+     "knee": 6
+    },
+    {
+     "name": "Knee 12 dB",
+     "kind": "clip",
+     "threshold": -6,
+     "knee": 12
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A kick with too much click",
+   "basis": "estimate",
+   "text": "Height of the wave over time. The three levels are taught: click near 0, body at -10 dBFS, a soft clip that leaves 4.5 dB between them. Then 4.5 dB of gain. The peak is where it was and the body is 4.5 dB louder. The shape in between is ours.",
+   "y": "dBFS",
+   "low": -40,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Before",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       0.5,
+       -0.5
+      ],
+      [
+       3,
+       -9
+      ],
+      [
+       8,
+       -14
+      ],
+      [
+       20,
+       -10
+      ],
+      [
+       60,
+       -11
+      ],
+      [
+       110,
+       -16
+      ],
+      [
+       160,
+       -26
+      ],
+      [
+       210,
+       -40
+      ]
+     ],
+     "text": "click -0.5, body -10 dBFS"
+    },
+    {
+     "name": "Clipped",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       0.4,
+       -5.5
+      ],
+      [
+       1.6,
+       -5.5
+      ],
+      [
+       3,
+       -9
+      ],
+      [
+       8,
+       -14
+      ],
+      [
+       20,
+       -10
+      ],
+      [
+       60,
+       -11
+      ],
+      [
+       110,
+       -16
+      ],
+      [
+       160,
+       -26
+      ],
+      [
+       210,
+       -40
+      ]
+     ],
+     "text": "click -5.5, body -10 dBFS"
+    },
+    {
+     "name": "Raised by 4.5 dB",
+     "points": [
+      [
+       0,
+       -35.5
+      ],
+      [
+       0.4,
+       -1
+      ],
+      [
+       1.6,
+       -1
+      ],
+      [
+       3,
+       -4.5
+      ],
+      [
+       8,
+       -9.5
+      ],
+      [
+       20,
+       -5.5
+      ],
+      [
+       60,
+       -6.5
+      ],
+      [
+       110,
+       -11.5
+      ],
+      [
+       160,
+       -21.5
+      ],
+      [
+       210,
+       -35.5
+      ]
+     ],
+     "text": "click -1, body -5.5 dBFS"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Why lows show it and highs hide it",
+   "basis": "worked",
+   "text": "A pure tone, hard clipped. The flat part of each half wave gets shorter as the tone gets higher, the distortion is the same. An old rule says that up to 1 ms is not noticed if it is rare. A bass is over that at once, a hat never.",
+   "head": [
+    "Cut off",
+    "Distortion",
+    "Flat at 50 Hz",
+    "at 200 Hz",
+    "at 1 kHz",
+    "at 5 kHz"
+   ],
+   "rows": [
+    [
+     "1 dB",
+     "4.6 %",
+     "3.0 ms",
+     "0.75 ms",
+     "0.15 ms",
+     "0.03 ms"
+    ],
+    [
+     "2 dB",
+     "9 %",
+     "4.2 ms",
+     "1.0 ms",
+     "0.21 ms",
+     "0.04 ms"
+    ],
+    [
+     "3 dB",
+     "13 %",
+     "5.0 ms",
+     "1.2 ms",
+     "0.25 ms",
+     "0.05 ms"
+    ],
+    [
+     "6 dB",
+     "23 %",
+     "6.7 ms",
+     "1.7 ms",
+     "0.33 ms",
+     "0.07 ms"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How much, by part",
+   "basis": "estimate",
+   "text": "Off the highest hits, at matched loudness. The order is taught: kick and bass least, main snare and hat clearly more, side percussion most. The figure for main snare and hat is taught too, the others are ours.",
+   "head": [
+    "Part",
+    "Off the tips",
+    "Type",
+    "Stop when"
+   ],
+   "rows": [
+    [
+     "Kick",
+     "1 to 3 dB, a faulty click 5",
+     "hard, or soft set higher",
+     "the body gets corners"
+    ],
+    [
+     "Main snare, clap, main hat",
+     "about 5 dB",
+     "hard",
+     "the front turns into a slap"
+    ],
+    [
+     "Side percussion, loops",
+     "4 to 8 dB",
+     "hard or soft",
+     "it comes in front of the main hits"
+    ],
+    [
+     "Glitches, noise hits",
+     "4 to 12 dB",
+     "hard",
+     "pitch or character changes"
+    ],
+    [
+     "Drum group",
+     "1 to 3 dB",
+     "hard",
+     "cymbals tear on the kick"
+    ],
+    [
+     "Distorted guitars",
+     "0 to 2 dB",
+     "soft",
+     "chug gets fizzy"
+    ],
+    [
+     "Synth bass, rich",
+     "0 to 1 dB",
+     "soft",
+     "low notes buzz"
+    ],
+    [
+     "Voice, piano, pads, bare sub",
+     "0 dB",
+     "none",
+     "first crackle"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Threshold on a clicky kick, hard clip",
+   "sweet": "at the peak of the body, or 1 dB above",
+   "range": "body peak to 4 dB above it",
+   "below": "the low wave gets corners: buzz",
+   "above": "the click stays",
+   "moves": "read it from the wave, not from the meter",
+   "basis": "once"
+  },
+  {
+   "name": "The same with a soft clip",
+   "sweet": "body peak plus the knee, 2.5 to 3 dB",
+   "range": "plus 1 to plus 6 dB",
+   "below": "the body is bent too",
+   "above": "only the highest hits are caught",
+   "moves": "every tool has another knee: test it with a slow rise in level",
+   "basis": "once"
+  },
+  {
+   "name": "Off the tips of main snare and hat",
+   "sweet": "about 5 dB",
+   "range": "1 to 8 dB",
+   "below": "no room won",
+   "above": "dull slap, no front",
+   "moves": "less in open music and with real drums: 2 to 3 dB",
+   "basis": "once"
+  },
+  {
+   "name": "Off the tips of the kick",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "tips steer the bus",
+   "above": "squared, small",
+   "moves": "5 dB if a click stands 10 dB over the body",
+   "basis": "estimate"
+  },
+  {
+   "name": "Off a side percussion group",
+   "sweet": "4 to 8 dB",
+   "range": "1 to 12 dB",
+   "below": "spikes hide the main hits",
+   "above": "flat wall, tiring",
+   "moves": "more when the hits differ widely, it ties them together",
+   "basis": "estimate"
+  },
+  {
+   "name": "Off tonal parts",
+   "sweet": "0 to 1 dB",
+   "range": "0 to 2 dB",
+   "below": "no fault",
+   "above": "crackle on each loud note",
+   "moves": "rich and dirty sounds bear more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a flat top",
+   "sweet": "under 1 ms if rare, under 0.2 ms if frequent",
+   "range": "up to 3 ms as an effect",
+   "below": "no fault",
+   "above": "heard as distortion",
+   "moves": "longer is hidden by noise",
+   "basis": "once"
+  },
+  {
+   "name": "Ceiling for a percussion group",
+   "sweet": "where its usual hits peak, for example -6 dBFS",
+   "range": "2 dB above to 6 dB below that",
+   "below": "the whole groove gets rough",
+   "above": "only rare hits are touched",
+   "moves": "then by ear",
+   "basis": "once"
+  },
+  {
+   "name": "Oversampling",
+   "sweet": "8 times for hard, 4 times for soft",
+   "range": "2 to 16 times",
+   "below": "false tones: at 5 kHz only 32 dB under the tone without it",
+   "above": "more load and delay, nothing to hear",
+   "moves": "bright material needs it most, a kick hardly",
+   "basis": "measured"
+  },
+  {
+   "name": "Room between a clipper and full scale at the output",
+   "sweet": "1 to 3 dB, or a true peak limiter behind it",
+   "range": "0.6 to 3 dB",
+   "below": "the real wave goes over",
+   "above": "loudness given away",
+   "moves": "the harder the clip, the more the filter overshoots",
+   "basis": "measured"
+  }
+ ],
+ "right": [
+  "At equal loudness you can't pick out the clipped version on speakers, but the peak meter reads 2 to 5 dB less.",
+  "Hearing only the difference (dry minus clipped) you get short dry ticks. If you can tell a melody, you are too deep.",
+  "The gain reduction on the mix bus no longer jumps on this part.",
+  "On the wave the low body is round, the click alone has a flat top.",
+  "The part sits as loud as before with its fader where it was, and the bus has more room."
+ ],
+ "faults": [
+  {
+   "hear": "buzz or crackle on low notes",
+   "cause": "the body is cut, not the tip",
+   "fix": "raise the threshold to the body peak, or split: clip only above 200 Hz"
+  },
+  {
+   "hear": "hits have become a dull slap",
+   "cause": "front and body are the same height now",
+   "fix": "2 dB less, or a small dip in volume between click and body, or a dry click layered on top and clipped to the same peak"
+  },
+  {
+   "hear": "hats sound like sand, a whistle runs against a rising tone",
+   "cause": "false tones from clipping without oversampling",
+   "fix": "8 times oversampling, less treble in front (aliasing-and-oversampling)"
+  },
+  {
+   "hear": "one voice in the group suffers",
+   "cause": "the clipper on the group acts on the loudest one",
+   "fix": "clip that channel alone and leave the group"
+  },
+  {
+   "hear": "it seems bigger, but only until the levels match",
+   "cause": "you heard loudness",
+   "fix": "match, decide again"
+  },
+  {
+   "hear": "peaks are back after the next tool",
+   "cause": "a filter, a high-pass or a band split turned the wave",
+   "fix": "move the clipper behind it"
+  },
+  {
+   "hear": "the file reads over 0 on a true peak meter although the ceiling was -0.3",
+   "cause": "the wave between the samples is higher",
+   "fix": "limit true peaks after it (limiting), or lower the ceiling by 1 to 3 dB"
+  },
+  {
+   "hear": "harsh, but you like the dirt",
+   "cause": "all of the sound goes through",
+   "fix": "mix the dry sound back in instead of clipping less"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clip, then rebuild the hit",
+   "change": "A transient shaper with an extreme attack, a clipper that cuts this attack, an expander that makes everything over a threshold louder again, and a last clipper as a guard. You get the dirt of clipping and keep the hit. Small changes at the shaper then change the snare a lot."
+  },
+  {
+   "name": "Soften first, clip second",
+   "change": "A dynamic EQ holds a sharp upper middle on a snare and makes the hit too tame. A clipper behind it gives the density back: lower on the meter, louder to the ear."
+  },
+  {
+   "name": "Snare on top of a kick",
+   "change": "If the snare always falls on a kick, fade its first few milliseconds in and let the kick supply the front. Then clip it, and draw a dip of about 3 dB into its volume at the hit. The pair peaks lower at almost the same loudness (snare-and-clap)."
+  },
+  {
+   "name": "Octave jumps in a bass line",
+   "change": "The high notes sound louder than the low ones. Put a hard ceiling just above the peaks of the low notes: they pass untouched, the high ones are cut to the same height and get an edge. Good in sparse mixes. Velocity does it without the edge."
+  },
+  {
+   "name": "Treble before a soft clip",
+   "change": "A high shelf of 2 to 6 dB in front of it, the same amount out behind it: more bite for the same cut. See eq-before-or-after."
+  },
+  {
+   "name": "In front of effects",
+   "change": "Glitches and random hits upset echoes and reverbs. A clipper before the effect, or before and after, keeps them in line. On noise-like sounds next to nothing is lost."
+  },
+  {
+   "name": "In a resonance path",
+   "change": "A filter whose resonance is moved at random now and then screams. A clipper right behind it turns that scream into grit and protects speakers and ears."
+  },
+  {
+   "name": "Limiter with no look-ahead",
+   "change": "Under 0.1 ms of look-ahead a limiter acts almost as a clipper: loud and gritty. Useful if you have no clipper."
+  }
+ ],
+ "notes": [
+  "Clipper, saturator, very fast limiter and very fast compressor are one family. They flatten the tip and differ in how early they begin and how long they hold.",
+  "Where to clip first: at the part that makes the peak. In one published example a drum loop lost 3 dB of peak with unchanged loudness, while clipping a whole mix in bands brought 0.4 dB.",
+  "On our test music hard clipping reached about -12 LUFS with 4 dB cut, a limiter alone needed 6 dB for it. But the true peak stood 0.6 to 2.9 dB over the ceiling that was set, because the filter of the oversampling rounds the corners upward. A clipper on an output is no safe ceiling.",
+  "A cut of 1 dB on a pure tone already puts the 3rd overtone at -29 dB, clear to hear. That is why a bare sub gets none. See the growth curve in saturation.",
+  "A sharp true peak meter can still read up to 0.7 dB low at 4 times oversampling with very high tones. With dense hats leave half a dB more.",
+  "Bit reduction flattens a snare in a similar way and adds level. Take 3 dB off behind it, and use it on single channels only.",
+  "Peaks over 0 dBFS inside a modern program are not clipping. Nothing is cut until a converter or a file with whole numbers comes. The fault page is clicks-and-distortion.",
+  "Rock and metal take the same trick on snare and toms, 2 to 4 dB. Jazz, folk and orchestra do without."
+ ],
+ "refs": [
+  {
+   "name": "What's the best way to clip my drums?, question and answer, July 2015",
+   "url": "https://www.soundonsound.com/sound-advice/q-whats-best-way-clip-my-drums",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Advanced Compression Techniques Part 1, December 2000 (length of an overload)",
+   "url": "https://www.soundonsound.com/techniques/advanced-compression-techniques-part-1",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Clipping in mixing explained, October 2024",
+   "url": "https://www.izotope.com/en/learn/clipping-in-mixing",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Recommendation ITU-R BS.1770-6, true peak measurement",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Oversampling for nonlinear waveshaping, Journal of the Audio Engineering Society, 2019",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/34665796/ELEC_Kahles2019_Oversampling_JAES.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "clip-to-zero",
+  "limiting",
+  "saturation",
+  "peaks-and-average-level",
+  "aliasing-and-oversampling",
+  "electronic-kick",
+  "snare-and-clap",
+  "clicks-and-distortion"
+ ],
+ "terms": [
+  "clipper",
+  "hard clip",
+  "soft clip",
+  "ceiling",
+  "peak shaving",
+  "flat top",
+  "overs",
+  "inter-sample peaks",
+  "knee",
+  "headroom",
+  "tips"
+ ]
+}

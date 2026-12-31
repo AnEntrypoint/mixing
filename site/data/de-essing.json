@@ -1,0 +1,561 @@
+{
+ "slug": "de-essing",
+ "title": "De-essing",
+ "section": "dynamics",
+ "summary": "Turning down the sharp s, sh, z and t sounds of a voice for just the moment they last. A de-esser is a compressor that listens to the ess range only.",
+ "choose": "When single consonants spit while the vowels are fine. If the whole voice is sharp, that is a tone problem: use a wide EQ dip or a moving band at 2 to 5 kHz (harshness, vocal-eq). If only five words in a song spit, turn those five esses down by hand. Before anything else ask what made them sharp: a boosted top, a bright microphone, fast compression, or a bright reverb. The same tool also takes pick noise off an acoustic guitar and spit off a hi-hat.",
+ "why": "An ess is noise, not a note: a burst of 50 to 200 ms with nearly all of its energy above 4 kHz, where the ear is very sensitive. Its peak on the meter is often lower than that of the vowels, so a normal compressor does not catch it. It does the reverse: it turns the vowels down, make-up lifts everything, and the esses end louder against the words. Air boosts and saturation add more. So the detector must hear only the esses, and it must act and let go within one of them.",
+ "steps": [
+  "Listen to the voice in the mix at a normal level and mark the words that spit. Is it all esses, or a few? For a few, cut the clip at each ess and lower it by 3 to 6 dB with 5 ms fades. Done, and nothing else is touched.",
+  "Else put the de-esser behind the compressor and the bright EQ, since those make the esses. If the compressor itself jumps at each ess, put a light one in front of it as well.",
+  "Find the range. Use the listen or solo function of the detector and sweep: the ess is loudest between 5 and 10 kHz for most voices, around 4 to 7 kHz for deep ones, 6 to 10 kHz for high ones. Take the spot where the esses leap out most against the vowels. Set the band about one octave wide.",
+  "Choose what is turned down. Only the band (split) keeps the vowels full: normal choice for sung leads. The whole voice (wide) sounds more natural when the reduction is small and the esses stand alone, as in speech.",
+  "Times: attack 0.5 to 2 ms, release 30 to 80 ms. The reduction must be gone when the vowel begins.",
+  "Lower the threshold until the loudest esses lose 3 to 6 dB and the vowels nothing. Watch the meter: it should jump on s, sh and t, and stand still on a held vowel.",
+  "Go on until the singer begins to lisp, then go back 2 dB. That is the limit of this stage. If more is needed, use two stages with 3 dB each, or treat the worst words by hand.",
+  "Turn the voice up and listen on headphones or a small bright speaker, then again in the full mix. An ess that is right alone can be missing in the mix, and the words with it.",
+  "De-ess the copies harder than the lead: doubles, backing voices, the parallel compressed copy, and what is sent to reverb and delay."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "What the detector hears, what the voice loses",
+   "basis": "estimate",
+   "text": "The first curve belongs to the detector alone and is never heard. The other two are what the voice loses while an ess lasts. Between the esses they are flat. The detector boost is taught, the two cuts are ours.",
+   "curves": [
+    {
+     "name": "Detector",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 7000,
+       "db": 8,
+       "q": 1.4
+      }
+     ]
+    },
+    {
+     "name": "Voice, one band",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 7000,
+       "db": -5,
+       "q": 1.4
+      }
+     ]
+    },
+    {
+     "name": "Voice, everything above the split",
+     "bands": [
+      {
+       "shape": "high-shelf",
+       "hz": 5000,
+       "db": -5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "One ess of 120 ms",
+   "basis": "worked",
+   "text": "Gain in the ess range, the ess lasts from 100 to 220 ms, 6 dB wanted. The slow setting comes too late and still holds the next vowel down by 4 dB when the ess has been over for 80 ms.",
+   "x": "ms",
+   "y": "gain, dB",
+   "low": -7,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Attack 1 ms, release 40 ms",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       99,
+       0.0
+      ],
+      [
+       101,
+       -4.7
+      ],
+      [
+       102,
+       -5.5
+      ],
+      [
+       105,
+       -6.0
+      ],
+      [
+       110,
+       -6.0
+      ],
+      [
+       120,
+       -6.0
+      ],
+      [
+       140,
+       -6.0
+      ],
+      [
+       160,
+       -6.0
+      ],
+      [
+       180,
+       -6.0
+      ],
+      [
+       200,
+       -6.0
+      ],
+      [
+       219,
+       -6.0
+      ],
+      [
+       225,
+       -5.2
+      ],
+      [
+       230,
+       -4.6
+      ],
+      [
+       240,
+       -3.6
+      ],
+      [
+       260,
+       -2.2
+      ],
+      [
+       280,
+       -1.3
+      ],
+      [
+       300,
+       -0.8
+      ],
+      [
+       330,
+       -0.4
+      ],
+      [
+       360,
+       -0.2
+      ],
+      [
+       400,
+       -0.1
+      ]
+     ],
+     "text": "the first ms slips by, then the ess is held and let go"
+    },
+    {
+     "name": "Attack 20 ms, release 200 ms",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       99,
+       0.0
+      ],
+      [
+       101,
+       -0.4
+      ],
+      [
+       102,
+       -0.7
+      ],
+      [
+       105,
+       -1.4
+      ],
+      [
+       110,
+       -2.5
+      ],
+      [
+       120,
+       -3.8
+      ],
+      [
+       140,
+       -5.2
+      ],
+      [
+       160,
+       -5.7
+      ],
+      [
+       180,
+       -5.9
+      ],
+      [
+       200,
+       -6.0
+      ],
+      [
+       219,
+       -6.0
+      ],
+      [
+       225,
+       -5.8
+      ],
+      [
+       230,
+       -5.7
+      ],
+      [
+       240,
+       -5.4
+      ],
+      [
+       260,
+       -4.9
+      ],
+      [
+       280,
+       -4.4
+      ],
+      [
+       300,
+       -4.0
+      ],
+      [
+       330,
+       -3.4
+      ],
+      [
+       360,
+       -3.0
+      ],
+      [
+       400,
+       -2.4
+      ]
+     ],
+     "text": "spits, then dulls the vowel"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Where consonants lie",
+   "basis": "estimate",
+   "text": "Rough ranges to begin the search. They differ from singer to singer and with the microphone, so sweep.",
+   "rows": [
+    {
+     "name": "sh, ch",
+     "from": 2000,
+     "to": 7000,
+     "core": [
+      2500,
+      5000
+     ],
+     "note": "lower than s: a de-esser at 8 kHz misses it"
+    },
+    {
+     "name": "s, z, deep voice",
+     "from": 3500,
+     "to": 10000,
+     "core": [
+      4000,
+      7000
+     ],
+     "note": ""
+    },
+    {
+     "name": "s, z, high voice",
+     "from": 5000,
+     "to": 13000,
+     "core": [
+      6000,
+      10000
+     ],
+     "note": ""
+    },
+    {
+     "name": "t, k clicks",
+     "from": 2000,
+     "to": 12000,
+     "core": [
+      3000,
+      8000
+     ],
+     "note": "only 10 to 30 ms long: mostly leave them, they carry the words"
+    },
+    {
+     "name": "Pick on strings",
+     "from": 4000,
+     "to": 12000,
+     "core": [
+      5000,
+      10000
+     ],
+     "note": "fast release"
+    },
+    {
+     "name": "Breath",
+     "from": 1000,
+     "to": 12000,
+     "core": [
+      2000,
+      8000
+     ],
+     "note": "turn it down by hand, not with this tool"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How hard on which path",
+   "basis": "estimate",
+   "text": "Reduction on the loudest esses. That everything beside the lead can take far more is taught, the numbers are ours. Limit for the lead: the first lisp.",
+   "head": [
+    "Path",
+    "Reduction",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Lead, sung",
+     "3 to 6 dB",
+     "the words must stay clear"
+    ],
+    [
+     "Speech",
+     "2 to 5 dB",
+     "dry and exposed: a lisp is heard at once"
+    ],
+    [
+     "Rap, close and bright",
+     "4 to 8 dB, in two stages",
+     "heavy compression brings esses up"
+    ],
+    [
+     "Doubles",
+     "6 to 10 dB",
+     "several esses a few ms apart sound like hiss"
+    ],
+    [
+     "Stacks of backing voices",
+     "8 to 12 dB, or a low-pass at 8 to 10 kHz",
+     "the lead brings the consonants"
+    ],
+    [
+     "Parallel compressed copy",
+     "6 to 12 dB",
+     "it lifts exactly these"
+    ],
+    [
+     "Send to reverb and delay",
+     "10 to 20 dB",
+     "keeps splashes out of the tail"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Centre of the detector",
+   "sweet": "5 to 10 kHz, mostly near 7 kHz",
+   "range": "3.5 to 12 kHz",
+   "below": "vowels and consonants like t set it off, the voice dulls",
+   "above": "esses pass, only air is taken",
+   "moves": "lower for deep voices and for sh",
+   "basis": "once"
+  },
+  {
+   "name": "Boost of the detector, if you build it from a compressor",
+   "sweet": "6 to 10 dB, about one octave wide",
+   "range": "6 to 15 dB, or a high-pass at 5 kHz",
+   "below": "vowels trigger it",
+   "above": "nothing wrong, threshold just sits elsewhere",
+   "moves": "the detector only, not the voice",
+   "basis": "several"
+  },
+  {
+   "name": "Reduction on the lead",
+   "sweet": "3 to 6 dB",
+   "range": "1 to 10 dB",
+   "below": "still spits",
+   "above": "lisp, words get unclear",
+   "moves": "more on bright microphones and after hard compression",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction in front of a reverb",
+   "sweet": "10 to 20 dB",
+   "range": "6 dB to full",
+   "below": "bright splashes in the tail",
+   "above": "no fault, the dry voice has the esses",
+   "moves": "20 dB with an upside-down gate",
+   "basis": "once"
+  },
+  {
+   "name": "Attack",
+   "sweet": "0.5 to 2 ms",
+   "range": "0.1 to 5 ms",
+   "below": "crackle at the lowest settings",
+   "above": "the ess begins with a spit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "30 to 80 ms",
+   "range": "15 to 150 ms",
+   "below": "flutter inside the ess",
+   "above": "start of the vowel is dull",
+   "moves": "shorter for fast rap",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "3:1 to 6:1",
+   "range": "2:1 to 10:1",
+   "below": "loud esses stay loud",
+   "above": "all esses sound alike",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Split point, when only the top is lowered",
+   "sweet": "4 to 6 kHz",
+   "range": "3 to 8 kHz",
+   "below": "presence of the words dips each time",
+   "above": "sh and low esses stay",
+   "moves": "just under the lowest ess of this voice",
+   "basis": "estimate"
+  },
+  {
+   "name": "Esses turned down by hand",
+   "sweet": "-3 to -6 dB",
+   "range": "-10 to -1 dB",
+   "below": "not heard",
+   "above": "lisp",
+   "moves": "fades of 5 ms at both ends",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You understand each word, and no s makes you blink when you turn it up by 6 dB.",
+  "The meter moves on esses only. On a held vowel it rests at 0 dB.",
+  "Play only what the tool takes away: short hisses, no pieces of words.",
+  "On earphones and a small bright speaker the esses are as loud as the vowels around them, not louder.",
+  "The reverb tail after an s is as dark as after a vowel."
+ ],
+ "faults": [
+  {
+   "hear": "the singer lisps",
+   "cause": "too much, or the band sits too low",
+   "fix": "2 dB less, then centre 1 kHz higher"
+  },
+  {
+   "hear": "the whole voice gets dull",
+   "cause": "threshold so low that vowels trigger it, or wrong centre",
+   "fix": "detector higher, threshold up, narrower band"
+  },
+  {
+   "hear": "esses still sharp although the meter moves",
+   "cause": "centre misses them, or an exciter or reverb behind it makes new ones",
+   "fix": "sweep again, move the de-esser behind that effect"
+  },
+  {
+   "hear": "esses are back after mastering or loud playback",
+   "cause": "later compression and limiting lift them",
+   "fix": "1 to 2 dB more now, and listen through the loud version"
+  },
+  {
+   "hear": "hissy cloud around stacked voices",
+   "cause": "each voice has its own ess at its own moment",
+   "fix": "cut the esses out of all but one, or de-ess hard"
+  },
+  {
+   "hear": "bright splash after each s",
+   "cause": "the reverb or delay got the ess",
+   "fix": "de-ess the send, not the lead (vocal-space)"
+  },
+  {
+   "hear": "cymbals dip with the voice",
+   "cause": "de-esser on a finished mix",
+   "fix": "treat the voice track, or limit it to the middle"
+  }
+ ],
+ "variants": [
+  {
+   "name": "By hand",
+   "change": "Find the esses by eye: dense, thin, fuzzy blocks without the regular waves of a vowel. Lower each by 3 to 6 dB. The cleanest way, and it goes before all processing, so the compressor also behaves."
+  },
+  {
+   "name": "Built from a compressor",
+   "change": "Compressor on the voice, detector fed with a copy that is boosted by 6 to 10 dB at 7 kHz or high-passed at 5 kHz. Attack 1 ms, release 50 ms, 4:1. It lowers the whole voice for the moment. See detector-filters."
+  },
+  {
+   "name": "Moving EQ band",
+   "change": "A bell at the ess, Q 1 to 2, up to 6 dB down, with its own threshold. Finer than a one-knob tool, and two bands can hold sh and s apart. See dynamic-eq."
+  },
+  {
+   "name": "Out of the reverb",
+   "change": "A gate turned round in front of the reverb: detector high-passed at 7 kHz, attack and release 1 ms, hold 50 ms, it pulls the feed down by 20 dB while an ess lasts. The dry voice is not touched."
+  },
+  {
+   "name": "Two light stages",
+   "change": "3 dB before the compressor, 3 dB after the bright EQ. Less audible than 6 dB in one place."
+  },
+  {
+   "name": "Guitar and hats",
+   "change": "Pick noise lies over 5 kHz: centre 5 to 10 kHz, fast release, 2 to 4 dB. Finger squeaks: turn that one spot down a few dB and leave the soft ones, or the player sounds like a machine. Bright hats: 2 to 4 dB at 8 to 10 kHz."
+  },
+  {
+   "name": "A sweeping filter that bites",
+   "change": "A fixed cut fails when the sharp spot moves on. A quick one-band de-esser at the spot where it hurts acts only as the sweep passes."
+  },
+  {
+   "name": "Vocoder and robot voices",
+   "change": "S and t turn into noise bursts. Turn the balance from noise to tone until the burst is gone and the words can just be understood. Do it again for each new voice."
+  }
+ ],
+ "notes": [
+  "Prevent it: microphone 15 to 25 cm away and turned 10 to 20 degrees off the mouth, a darker microphone for a sharp singer, the air boost 2 dB smaller.",
+  "Set the threshold against the voice you have, by watching its peaks. A number from another song means nothing here, and a level change in front of the de-esser means setting it again.",
+  "The detector's centre is personal. A wrong one dulls vowels and leaves the esses.",
+  "Listening in solo at high level makes everyone de-ess too much. The mix covers part of it, cymbals most of all.",
+  "Doubled words: let the backing singers leave out the last s and t, or cut them. One singer closes the word for all (vocal-doubles)."
+ ],
+ "refs": [],
+ "related": [
+  "vocal-chain",
+  "vocal-compression",
+  "harshness",
+  "dynamic-eq",
+  "detector-filters",
+  "vocal-space",
+  "vocal-doubles",
+  "acoustic-guitar"
+ ],
+ "terms": [
+  "de-esser",
+  "sibilance",
+  "esses",
+  "s sounds",
+  "split band",
+  "wideband",
+  "lisp",
+  "spitting",
+  "sharp consonants",
+  "ess",
+  "pick noise"
+ ]
+}

@@ -1,0 +1,534 @@
+{
+ "slug": "panning",
+ "title": "Panning",
+ "section": "stereo",
+ "summary": "Placing parts between left and right by level: what stays in the middle, what goes out and how far, how both sides stay equal in weight, and what a listener outside the sweet spot or with one speaker still gets.",
+ "choose": "After the rough levels and before EQ, for every mix. It costs no headroom and no tone. It is not a repair for two parts that fight in the same register: in mono and across a room they still fight. Then move one by octave, rhythm or EQ first (making-room-with-eq). For making one sound broader, instead of placing it, see stereo-width.",
+ "why": "If one speaker plays a sound louder, the ear hears it nearer to that side. A few dB are enough. Parts in different places mask each other less, and the picture gives the listener something to hold on to. But only two places are truly fixed, the speakers themselves. Everything between is an illusion for someone sitting in the middle. Move a hand's width or two sideways and the middle slides to the nearer speaker.",
+ "steps": [
+  "Check the pan law of the program (how far a sound is turned down in the middle) and leave it for the whole project. If nothing speaks for another, take -4.5 dB: small errors on two speakers and in mono. -3 dB is even on speakers.",
+  "Put kick, bass, lead voice and snare in the middle. They carry most of the energy and must reach every listener.",
+  "Pair the rest. For each part that goes left find one of similar weight, register and activity for the right: two guitars, hats against shaker, keys against percussion. Start with hard left and hard right for doubled parts.",
+  "Place single supporting parts about half way, 30 to 70 %, the opposite partner likewise. If you can't say where a part sits, the picture is crowded there: change the register or thin it, don't just pan harder.",
+  "Pan small accents with the groove running: call on one side, answer on the other. Not in a row from left to right.",
+  "Follow the pitch: the lower, the closer to the middle. Under about 200 Hz stay in the centre, hats and high percussion may go out to the edge.",
+  "Pan the dry sound before its reverb and delay. The room then stays where it is and the source moves inside it. A sound at the side gets a little of its reverb or echo on the other side, so that no ear is left empty.",
+  "Check the balance: turn the monitors down, close your eyes. Does the picture lean? Compare the loudness of left and right over the whole song. More than 1 dB apart deserves a second look.",
+  "Listen in mono. Parts at the sides drop by up to 3 dB against the middle. If one disappears, raise it 1 to 2 dB or move it inwards."
+ ],
+ "charts": [
+  {
+   "kind": "field",
+   "name": "A band with voice",
+   "basis": "estimate",
+   "text": "A normal starting picture for pop and rock. The low, loud and most important parts in the middle, pairs outside, small parts in the gaps between.",
+   "items": [
+    {
+     "name": "Lead voice",
+     "pan": 0,
+     "width": 6,
+     "depth": 8,
+     "note": "middle"
+    },
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 6,
+     "depth": 20,
+     "note": "middle"
+    },
+    {
+     "name": "Snare",
+     "pan": 4,
+     "width": 10,
+     "depth": 30,
+     "note": "middle or a touch off"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 8,
+     "depth": 40,
+     "note": "middle"
+    },
+    {
+     "name": "Hats",
+     "pan": 40,
+     "width": 8,
+     "depth": 50,
+     "note": "where the overheads show them"
+    },
+    {
+     "name": "Percussion",
+     "pan": -45,
+     "width": 10,
+     "depth": 58,
+     "note": "answers the hats"
+    },
+    {
+     "name": "Guitar left",
+     "pan": -95,
+     "width": 8,
+     "depth": 38,
+     "note": "first take"
+    },
+    {
+     "name": "Guitar right",
+     "pan": 95,
+     "width": 8,
+     "depth": 38,
+     "note": "second take, other tone"
+    },
+    {
+     "name": "Piano",
+     "pan": -20,
+     "width": 55,
+     "depth": 72,
+     "note": "low notes near the middle"
+    },
+    {
+     "name": "Backing voices",
+     "pan": 0,
+     "width": 85,
+     "depth": 82,
+     "note": "pairs at 50 to 80 %"
+    },
+    {
+     "name": "Overheads",
+     "pan": 0,
+     "width": 75,
+     "depth": 92,
+     "note": "70 to 100 % out"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Level difference and place heard",
+   "basis": "published",
+   "text": "Speakers at 60 degrees. 3 dB between the channels already move the sound a quarter of the way out, 6.5 dB half way, 18 dB fully. Beyond that the knob changes only what is left in the far speaker.",
+   "x": "dB between left and right",
+   "y": "% of the way out",
+   "low": 0,
+   "high": 105,
+   "lines": [
+    {
+     "name": "Place heard",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       25
+      ],
+      [
+       6.5,
+       50
+      ],
+      [
+       11,
+       75
+      ],
+      [
+       18,
+       100
+      ],
+      [
+       24,
+       100
+      ]
+     ],
+     "text": "0 to 100 % of the way to one speaker"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What the knob really does",
+   "basis": "worked",
+   "text": "For a pan control with a -3 dB law. The place comes from the curve above. The last tenth of the way is hardly heard as movement.",
+   "head": [
+    "Knob",
+    "Difference",
+    "Place heard"
+   ],
+   "rows": [
+    [
+     "10 %",
+     "1.4 dB",
+     "about 11 % out"
+    ],
+    [
+     "25 %",
+     "3.5 dB",
+     "about 29 % out"
+    ],
+    [
+     "50 %",
+     "7.7 dB",
+     "about 56 % out"
+    ],
+    [
+     "75 %",
+     "14.0 dB",
+     "about 86 % out"
+    ],
+    [
+     "90 %",
+     "22.1 dB",
+     "about 100 % out"
+    ],
+    [
+     "100 %",
+     "other side silent",
+     "in the speaker"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Pan laws",
+   "basis": "worked",
+   "text": "How a sound in the middle compares with the same sound hard at one side, at the same fader.",
+   "head": [
+    "Middle turned down by",
+    "On two speakers",
+    "Summed to mono",
+    "Use"
+   ],
+   "rows": [
+    [
+     "0 dB",
+     "3 dB louder in the middle",
+     "6 dB louder in the middle",
+     "balance controls, avoid for moving sounds"
+    ],
+    [
+     "-3 dB",
+     "equal",
+     "3 dB louder in the middle",
+     "even movement on speakers"
+    ],
+    [
+     "-4.5 dB",
+     "1.5 dB quieter in the middle",
+     "1.5 dB louder in the middle",
+     "small error in both, the choice if unsure"
+    ],
+    [
+     "-6 dB",
+     "3 dB quieter in the middle",
+     "equal",
+     "when mono counts most"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Seats in an orchestra",
+   "basis": "once",
+   "text": "A common start, seen from the hall. Nobody sits fully at one side. In a pop song with strings bring the basses to the middle.",
+   "head": [
+    "Section",
+    "Place"
+   ],
+   "rows": [
+    [
+     "First violins",
+     "half left"
+    ],
+    [
+     "Second violins",
+     "a little less left"
+    ],
+    [
+     "Violas",
+     "middle to just right"
+    ],
+    [
+     "Cellos",
+     "just under half right"
+    ],
+    [
+     "Double basses",
+     "half right"
+    ],
+    [
+     "Horns",
+     "a third left"
+    ],
+    [
+     "Trumpets",
+     "a third right"
+    ],
+    [
+     "Trombones",
+     "half right"
+    ],
+    [
+     "Flutes, clarinets",
+     "just left"
+    ],
+    [
+     "Oboes, bassoons",
+     "just right"
+    ],
+    [
+     "Timpani",
+     "middle or left"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Kick, bass, lead voice, snare",
+   "sweet": "middle",
+   "range": "0 to 10 % off",
+   "below": "cannot be lower",
+   "above": "energy leans to one speaker, weak in the other",
+   "moves": "a jazz trio may put the bass 20 % to one side",
+   "basis": "published"
+  },
+  {
+   "name": "Content under about 200 Hz",
+   "sweet": "middle",
+   "range": "up to 20 % out for acoustic music",
+   "below": "cannot be lower",
+   "above": "one woofer works alone, less level possible in a club",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Two takes of the same guitar",
+   "sweet": "90 to 100 % left and right",
+   "range": "60 to 100 %",
+   "below": "they stick together and mask the voice",
+   "above": "cannot be higher",
+   "moves": "a second pair slightly inside",
+   "basis": "several"
+  },
+  {
+   "name": "Single supporting part",
+   "sweet": "30 to 70 % out",
+   "range": "20 to 100 %",
+   "below": "crowds the middle",
+   "above": "alone in one ear on headphones",
+   "moves": "always with a partner opposite",
+   "basis": "estimate"
+  },
+  {
+   "name": "A touch of spread for extra hats and ghost hits",
+   "sweet": "10 to 20 %",
+   "range": "5 to 35 %",
+   "below": "not noticed",
+   "above": "stands out as a part of its own",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Overheads of a drum kit",
+   "sweet": "70 to 100 % out, 50 % in a small jazz group",
+   "range": "40 to 100 %",
+   "below": "kit narrow, cymbals in the snare",
+   "above": "kit as wide as the stage",
+   "moves": "narrower for small acoustic groups",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference between left and right over a song",
+   "sweet": "under 1 dB",
+   "range": "0 to 2 dB",
+   "below": "cannot be lower",
+   "above": "the picture leans",
+   "moves": "short passages may lean further",
+   "basis": "published"
+  },
+  {
+   "name": "Pan law",
+   "sweet": "-4.5 dB if unsure",
+   "range": "-6 to -3 dB",
+   "below": "middle sinks on speakers during movement",
+   "above": "middle too loud in mono",
+   "moves": "-3 dB for music heard on two speakers, -6 dB when mono counts most. Never change it in a running project (session-preparation)",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of a moving pan",
+   "sweet": "about 50 % to both sides, base in the middle",
+   "range": "10 to 100 %",
+   "below": "felt as a slight shimmer",
+   "above": "dizzy on headphones, gone from one speaker",
+   "moves": "full jumps only on short accents",
+   "basis": "once"
+  },
+  {
+   "name": "Speed of a slow drift",
+   "sweet": "one cycle in 4 to 10 s",
+   "range": "2 to 30 s",
+   "below": "flutter, tremolo at one ear",
+   "above": "no movement noticed",
+   "moves": "fast steps are locked to sixteenths instead",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With closed eyes you can point at every part that matters.",
+  "Turning one speaker off leaves a song that still makes sense: voice, beat, bass and chords are all there.",
+  "Left and right read within 1 dB in long-term loudness.",
+  "In mono nothing essential is lost, and the parts are still told apart by register and rhythm.",
+  "Muting any part doesn't make the picture tilt.",
+  "Swap left and right: it should feel mirrored, not broken. If it suddenly seems balanced, it wasn't."
+ ],
+ "faults": [
+  {
+   "hear": "panning seems to do nothing",
+   "cause": "parts overlap in register, so nobody can tell where they are",
+   "fix": "separate the registers first. After that a movement of 10 % is plain"
+  },
+  {
+   "hear": "the picture leans to one side",
+   "cause": "a dense or bright part has no partner",
+   "fix": "find a counterpart, or take it inwards. Bright parts weigh more than the meter says"
+  },
+  {
+   "hear": "a part is gone on a phone or in a shop",
+   "cause": "it was hard at one side and is 3 dB lower in mono, or that speaker is elsewhere",
+   "fix": "move it to 60 %, send some echo to the other side, give it its own register"
+  },
+  {
+   "hear": "tiring on headphones",
+   "cause": "loud parts in one ear only",
+   "fix": "pull hard pans to about 90 %, add a little opposite reverb"
+  },
+  {
+   "hear": "the snare pulls to the side though its pan is centred",
+   "cause": "the overheads are not equally far from it: 1.5 ms is enough",
+   "fix": "shift one overhead until the hits coincide, or lower the overheads"
+  },
+  {
+   "hear": "close drum tracks blur the kit",
+   "cause": "close tracks panned elsewhere than the overheads show them",
+   "fix": "set the overheads first, then pan each close track until moving its fader no longer shifts the picture"
+  },
+  {
+   "hear": "the whole room swings with the sound",
+   "cause": "the pan sits after the reverb",
+   "fix": "pan before it"
+  },
+  {
+   "hear": "levels all changed after opening the session elsewhere",
+   "cause": "another pan law",
+   "fix": "set the same law, up to 3 dB between middle and sides otherwise"
+  },
+  {
+   "hear": "a stereo sound loses half of itself when panned",
+   "cause": "a balance control only turns one side down",
+   "fix": "use a pan with two controls or one that narrows and shifts the picture"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Only left, middle, right",
+   "change": "Every part either centred or fully out. Clear, sturdy, the same for everyone in the room. Needs pairs, and something of each side part at the other side by echo or reverb. Best for rock, punk and dense modern mixes."
+  },
+  {
+   "name": "Continuous picture",
+   "change": "All places used, as on a stage. For jazz, folk, orchestra. Best from a good seat."
+  },
+  {
+   "name": "Leaning fields",
+   "change": "Two wide synths: narrow each a little, shift one to the right and one to the left so that each still reaches about 25 % past the middle. Clearer than two full-width sounds on top of each other."
+  },
+  {
+   "name": "Panning as an event",
+   "change": "Hold a part in the middle for most of a bar, throw a few hits left, right, left, and come back. The contrast is heard, a constant movement is not."
+  },
+  {
+   "name": "Steps in time",
+   "change": "A stepped random or drawn shape at sixteenths, in step with the rhythm gate, gives each hit its own fixed place. Sounds like several players. A smooth cycle sounds like one swinging source."
+  },
+  {
+   "name": "Opposed pair",
+   "change": "Two layers, one movement, opposite signs. They circle and the balance stays even. With two separate movements they would now and then meet on one side."
+  },
+  {
+   "name": "Side with distance",
+   "change": "Tie the pan to the reverb: at the far point 3 to 6 dB quieter, a little darker and wetter, at the near point dry. A sound seems to circle the listener, on speakers too."
+  },
+  {
+   "name": "Panning by time",
+   "change": "A copy 0.2 to 0.8 ms later on one side shifts the picture as well. It fails on held high notes and combs in mono. Use level to place (haas-and-micro-delay)."
+  }
+ ],
+ "notes": [
+  "In measured mixes panning grew wider from about 50 Hz up to 400 Hz and stayed level above. So the middle is for lows, not only for the lead.",
+  "About a third of panning choices in studied professional work are hard left or right. Fear of the edges is not needed.",
+  "Myth: nobody can tell where low notes come from. In tests people could, down to about 60 Hz with tones and lower with noise. Centred bass is about headroom, clubs, records and single speakers, not about deaf ears.",
+  "The middle is fragile: about 34 cm off the axis gives the nearer speaker a lead of 1 ms, and a centred sound jumps into it. Nothing essential may depend on an exact place between the speakers.",
+  "Drums are panned from the audience's view (hats on the right for a right-handed player) or the drummer's. Both are fine. Stay with one, and match the toms to it.",
+  "In a small jazz group everyone stands on one stage: piano across the left with its high strings a little right, bass 20 % to the right, solos raised by 1 to 2 dB, not moved.",
+  "Percussion in four groups can go one left and three right, two and two, or the reverse. A different low cut for each group separates them a second time.",
+  "In psychedelic and ambient music slow separate movement of each voice brings a still texture to life better than another part. Leave the bass out of it. Set the rate in Hz, not in beats, if it should not become part of the groove.",
+  "Don't move a finished stereo mix or a full-range loop around the room: the lows lose weight. Keep what is under 250 Hz still and move the rest.",
+  "Pan can follow playing strength or be written per note. Reduce it until you only notice when it is off.",
+  "Headphones make every pan wider than speakers do. Check the important ones on speakers, or with crossfeed (a little of each side sent to the other ear), see headphone-mixing."
+ ],
+ "refs": [
+  {
+   "name": "Calculation of the direction of phantom sources, sengpielaudio",
+   "url": "https://sengpielaudio.com/calculator-localisationcurves.htm",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Intelligent Audio Production Strategies Informed by Best Practices, Pestana and Reiss, AES 53rd Conference, 2014",
+   "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "An Analysis and Evaluation of Audio Features for Multitrack Music Mixtures, De Man, Leonard, King, Reiss, ISMIR 2014",
+   "url": "https://archives.ismir.net/ismir2014/paper/000293.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Localization Uncertainty in Time-Amplitude Stereophonic Reproduction, De Sena et al., IEEE, 2020",
+   "url": "https://arxiv.org/pdf/1907.11425",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Level and time panning of phantom images for musical sources (abstract), Lee and Rumsey, J. Audio Eng. Soc. 61(12), 2013",
+   "url": "https://pure.hud.ac.uk/en/publications/level-and-time-panning-of-phantom-images-for-musical-sources/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Subwoofer Location Sensitivity For Music Soundstage Reproduction, The Absolute Sound, 11 Sept 2025",
+   "url": "https://www.theabsolutesound.com/articles/subwoofer-location-sensitivity-for-music-soundstage-reproduction/",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "stereo-width",
+  "static-mix",
+  "mono-compatibility",
+  "low-end-in-mono",
+  "overheads-and-rooms",
+  "doubles-and-layers",
+  "headphone-mixing",
+  "narrow-mix"
+ ],
+ "terms": [
+  "pan pot",
+  "pan law",
+  "LCR",
+  "hard panning",
+  "stereo field",
+  "phantom centre",
+  "auto-pan",
+  "stereo placement",
+  "balance control",
+  "seating plan",
+  "left and right"
+ ]
+}

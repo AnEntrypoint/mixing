@@ -1,0 +1,419 @@
+{
+ "slug": "space-in-a-dense-mix",
+ "title": "Space in a dense mix",
+ "section": "space",
+ "summary": "How to keep depth and size when many parts play at once: few shared spaces, short or ducked tails, clear planes, and a total level you can measure.",
+ "choose": "When the arrangement is full and every added reverb makes it greyer. If the mix is thin, longer and louder spaces are welcome and most limits here can be relaxed. If the mix is crowded before any effect is on, reverb is not the problem: see crowded-mix and making-room-with-eq first.",
+ "why": "A tail is a quiet sound that lasts. In an open arrangement it falls into silence and is heard. In a full one it falls under other parts: it cannot be heard as space any more but still fills the frequencies and gaps, so everything loses contrast. Depth also lives from difference. If all parts are wet, none is far. A few dry parts in front make a small amount of reverb behind them sound deep.",
+ "steps": [
+  "Mute all reverbs and delays. Play the fullest section and note which parts really feel stuck on the speaker. Only those get space at first.",
+  "Give every part one of three places: front (dry or a slap), middle, back. Three planes are about what a dense mix can hold. Kick, bass, lead and snare front, most of the rest middle, pads and effects back.",
+  "Build two shared returns instead of one per track: a short bright room or plate of 0.4 to 1 s for drums and middle parts, a longer darker one of 1.5 to 2.5 s for the back and the lead. Add one synced echo. That is enough for most mixes.",
+  "Cut every return: low cut 300 to 600 Hz, high cut 5 to 8 kHz. If a return still clouds the voice, take 2 to 4 dB out around 1 to 3 kHz (reverb-eq-and-ducking).",
+  "Set the sends in steps of 2 to 3 dB. Smaller steps are not heard at medium amounts. Keep at least 6 dB between the wet-to-dry ratios of neighbouring planes.",
+  "Fit the decay to the gaps. The tail should fall by 20 dB before the same part plays again: decay time at most three times the gap. Listen for the moment of silence between hits, it has to be there.",
+  "Duck the returns by 3 to 6 dB with the kick or the lead, whichever they get in the way of. The space then shows in the gaps.",
+  "Measure. Solo all returns together in the fullest section, read the loudness, subtract the reading of the whole mix. Aim at -14 LU or less, and don't go past -9.",
+  "Automate. Take the sends down 2 to 4 dB when parts enter, up when they leave. The end of a phrase or section is where the big space belongs (throws-and-tails)."
+ ],
+ "charts": [
+  {
+   "kind": "field",
+   "name": "Three planes in a full mix",
+   "basis": "estimate",
+   "text": "Front parts are dry and narrow or paired at the sides, the back is wide, dark and wet. Wet-to-dry ratios about -20, -12 and -4 dB.",
+   "items": [
+    {
+     "name": "Kick, bass",
+     "pan": 0,
+     "width": 6,
+     "depth": 5,
+     "note": "dry"
+    },
+    {
+     "name": "Lead or voice",
+     "pan": 0,
+     "width": 10,
+     "depth": 12,
+     "note": "slap or echo, long return at -20 dB"
+    },
+    {
+     "name": "Snare",
+     "pan": 5,
+     "width": 12,
+     "depth": 20,
+     "note": "short room at -14 dB"
+    },
+    {
+     "name": "Guitar or synth L",
+     "pan": -85,
+     "width": 10,
+     "depth": 42,
+     "note": "short room at -12 dB"
+    },
+    {
+     "name": "Guitar or synth R",
+     "pan": 85,
+     "width": 10,
+     "depth": 42,
+     "note": "short room at -12 dB"
+    },
+    {
+     "name": "Percussion",
+     "pan": 45,
+     "width": 15,
+     "depth": 55,
+     "note": "short room at -12 dB"
+    },
+    {
+     "name": "Keys",
+     "pan": -35,
+     "width": 30,
+     "depth": 62,
+     "note": "short room at -10 dB"
+    },
+    {
+     "name": "Pads, choirs",
+     "pan": 0,
+     "width": 95,
+     "depth": 90,
+     "note": "long return at -4 dB, highs taken down"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Loudness of the returns in the fullest section",
+   "basis": "estimate",
+   "text": "An example that adds up to -14 LU: energies are summed, so three returns near -19 make -14. The limits -14 and -9 come from listening tests, the split is ours.",
+   "rows": [
+    {
+     "name": "All returns together",
+     "db": -14.2,
+     "note": "measured with everything else muted"
+    },
+    {
+     "name": "Echo of the lead",
+     "db": -18,
+     "note": "ducked by the lead"
+    },
+    {
+     "name": "Short room",
+     "db": -19,
+     "note": "drums, guitars, percussion"
+    },
+    {
+     "name": "Long plate or hall",
+     "db": -20,
+     "note": "pads and lead"
+    }
+   ],
+   "unit": "LU against the whole mix, 0 = the mix"
+  },
+  {
+   "kind": "table",
+   "name": "Longest decay that still leaves a gap",
+   "basis": "worked",
+   "text": "For a drop of 20 dB before the next hit: decay = 3 x gap. Shorter is always allowed. A part on running sixteenths can take almost no reverb, a snare on 2 and 4 plenty.",
+   "head": [
+    "Tempo",
+    "Snare every 2 beats",
+    "Hit on every beat",
+    "Eighths",
+    "Sixteenths"
+   ],
+   "rows": [
+    [
+     "80",
+     "4.5 s",
+     "2.2 s",
+     "1.1 s",
+     "0.6 s"
+    ],
+    [
+     "100",
+     "3.6 s",
+     "1.8 s",
+     "0.9 s",
+     "0.5 s"
+    ],
+    [
+     "120",
+     "3.0 s",
+     "1.5 s",
+     "0.8 s",
+     "0.4 s"
+    ],
+    [
+     "128",
+     "2.8 s",
+     "1.4 s",
+     "0.7 s",
+     "0.4 s"
+    ],
+    [
+     "145",
+     "2.5 s",
+     "1.2 s",
+     "0.6 s",
+     "0.3 s"
+    ],
+    [
+     "174",
+     "2.1 s",
+     "1.0 s",
+     "0.5 s",
+     "0.3 s"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "EQ of the two returns",
+   "basis": "estimate",
+   "text": "Narrow the space, not the parts. The dip leaves the words alone.",
+   "curves": [
+    {
+     "name": "Short room",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 350,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 8000,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Long plate",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 450,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 2000,
+       "db": -3,
+       "q": 0.8
+      },
+      {
+       "shape": "low-pass",
+       "hz": 6000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "All returns against the whole mix",
+   "sweet": "about -14 LU",
+   "range": "-20 to -9 LU",
+   "below": "dry, parts stick to the speakers",
+   "above": "washed out",
+   "moves": "ballads and ambient up, metal, rap and techno down",
+   "basis": "published"
+  },
+  {
+   "name": "Difference in wet-to-dry between two planes",
+   "sweet": "6 to 8 dB",
+   "range": "4 to 15 dB",
+   "below": "both seem equally far",
+   "above": "the back falls out of the mix",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of shared spaces",
+   "sweet": "2, plus one echo",
+   "range": "1 to 4",
+   "below": "every part in one room, flat",
+   "above": "no common place, mud",
+   "moves": "more only if they never sound together",
+   "basis": "once"
+  },
+  {
+   "name": "Decay of the short space",
+   "sweet": "0.4 to 1 s",
+   "range": "0.2 to 1.4 s",
+   "below": "a tone colour",
+   "above": "overlaps the next hit",
+   "moves": "three times the gap at most",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the long space",
+   "sweet": "1.5 to 2.5 s",
+   "range": "1 to 4 s",
+   "below": "no depth",
+   "above": "covers the next chord",
+   "moves": "up when it is ducked",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on returns",
+   "sweet": "300 to 600 Hz",
+   "range": "150 Hz to 1 kHz",
+   "below": "grey low mids",
+   "above": "tail without connection to the sound",
+   "moves": "lower for a voice alone, higher for many parts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix of a plate on a fast gated line",
+   "sweet": "about 5 %",
+   "range": "0 to 15 %",
+   "below": "dry, fine as well",
+   "above": "gaps fill up",
+   "moves": "low cut raised, small size",
+   "basis": "once"
+  },
+  {
+   "name": "Ducking of the returns",
+   "sweet": "3 to 6 dB",
+   "range": "1 to 12 dB",
+   "below": "front parts blur",
+   "above": "audible pumping",
+   "moves": "deeper for dance music, where it may be heard",
+   "basis": "estimate"
+  },
+  {
+   "name": "Send change when the arrangement fills",
+   "sweet": "2 to 4 dB down",
+   "range": "0 to 8 dB",
+   "below": "wash in the chorus",
+   "above": "the room vanishes suddenly",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Mute all returns in the fullest section: the mix gets smaller and flatter, but not clearer. If it gets clearer, there is too much.",
+  "You can point at three distances with closed eyes.",
+  "Reading of the soloed returns is 14 LU or more under the mix, never less than 9.",
+  "In the gap before a snare or a new phrase the level drops visibly on the meter.",
+  "Turned down until it whispers, the lead still has a place and the words stay clear."
+ ],
+ "faults": [
+  {
+   "hear": "grey, nothing stands out",
+   "cause": "every part has reverb",
+   "fix": "mute all, then return it only to the parts that miss it. Dry parts in front make the rest deep"
+  },
+  {
+   "hear": "reverb is on but not heard, and the mix is dull",
+   "cause": "tails masked by other parts",
+   "fix": "less decay and a little more level, or an echo, or a pre-delay of 20 to 60 ms so that it speaks in a gap"
+  },
+  {
+   "hear": "low mids cloud when all play",
+   "cause": "returns with too much under 400 Hz",
+   "fix": "raise the low cuts, put a last cut after all effects"
+  },
+  {
+   "hear": "it was fine in the verse and drowns in the chorus",
+   "cause": "sends fixed at one level",
+   "fix": "automate, 2 to 4 dB less with more parts"
+  },
+  {
+   "hear": "the lead sinks backwards",
+   "cause": "wet like the rest",
+   "fix": "echo in place of reverb, longer pre-delay, 6 dB drier than its neighbours"
+  },
+  {
+   "hear": "the same echo everywhere",
+   "cause": "one tempo delay on many tracks",
+   "fix": "one part keeps it, the others get a room, written repeats or nothing"
+  },
+  {
+   "hear": "the space collapses in mono",
+   "cause": "wide returns with little middle",
+   "fix": "mix in a little of a second reverb in the centre, with slightly shorter pre-delay and brighter end"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Gate or cut the tail",
+   "change": "A huge reverb cut after 150 to 300 ms: size with no tail. Best for stabs and snares in full drops (gated-and-reverse-reverb)."
+  },
+  {
+   "name": "Echo only",
+   "change": "No reverb at all on leads, one or two dark repeats. The clearest way in fast, full music (delay-as-space)."
+  },
+  {
+   "name": "Early reflections only",
+   "change": "10 to 50 ms of reflections without a tail. Takes a part off the speaker at almost no cost (early-reflections)."
+  },
+  {
+   "name": "Narrow the source, then make it wetter",
+   "change": "A part reduced to a band can carry much more effect. Full-range sounds get little."
+  },
+  {
+   "name": "One part, two effects",
+   "change": "In a sparse track a single mono line with a good delay and an equalized reverb send fills the picture. It replaces stacks of layers."
+  },
+  {
+   "name": "Space at the seams",
+   "change": "Dry while all play, large in the last bar. The tail of the old section runs softly into the new one: printed, turned down, mostly highs."
+  },
+  {
+   "name": "Side-only space",
+   "change": "The return keeps its sides and loses its middle. Kick, voice and bass stay untouched, but in mono the space is gone (middle-and-sides)."
+  }
+ ],
+ "notes": [
+  "In a study of 80 mixes every mix with reverb at -9 LU or louder was called too wet, and around -14 LU opinions changed from too much to too little. Mixes that were too wet were liked clearly less than mixes that were too dry. When in doubt, drier.",
+  "Listeners notice a change of about 2 to 3 dB in wet against dry around equal levels, and need 6 to 8 dB when a sound is already very dry or very wet.",
+  "Myth: a dense mix needs more reverb to glue it. Glue comes from parts that share the same short space and from balance. More reverb takes the edges off, which sounds like glue for a minute.",
+  "When notes drop out by chance or by arrangement, use the freed gaps: raise echo and reverb there, then cut the lows again at the end of the chain.",
+  "Heavy effects suit a pluck when only kick, bass and percussion play beside it. Add parts, and take the wet level down.",
+  "Orchestral and acoustic music is the exception: all players share one room with a long decay, and depth comes from different distances in that room, not from different rooms (orchestral-and-score).",
+  "Headphones show small amounts of reverb more clearly than speakers in a room. Set the amount on speakers, or allow 1 to 2 dB more on headphones."
+ ],
+ "refs": [
+  {
+   "name": "Perceptual Evaluation and Analysis of Reverberation in Multitrack Music Production, De Man, McNally, Reiss, J. Audio Eng. Soc. 65, 2017",
+   "url": "https://dspace.library.uvic.ca/server/api/core/bitstreams/bb2c7b52-aca8-45a1-b87f-f699d433aa31/content",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Intelligent Audio Production Strategies Informed by Best Practices, Pestana and Reiss, AES 53rd Conference, 2014",
+   "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Auditory distance perception in humans, Kolarik, Moore, Zahorik, Cirstea, Pardhan, Attention Perception & Psychophysics 78, 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744263",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "front-to-back",
+  "reverb-sends",
+  "reverb-eq-and-ducking",
+  "pre-delay-and-decay",
+  "delay-as-space",
+  "crowded-mix",
+  "washed-out-mix",
+  "early-reflections"
+ ],
+ "terms": [
+  "too much reverb",
+  "depth planes",
+  "reverb level",
+  "clean reverb",
+  "wet to dry ratio",
+  "shared reverb",
+  "reverb in a busy mix",
+  "front middle back",
+  "space in the drop"
+ ]
+}

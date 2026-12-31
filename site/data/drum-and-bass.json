@@ -1,0 +1,840 @@
+{
+ "slug": "drum-and-bass",
+ "title": "Drum and bass",
+ "section": "styles",
+ "summary": "A complete mix plan at 174 beats a minute: the sub owns the bottom, a short kick and a large snare stand above it, a break or fast top runs between, and a moving middle bass takes the place of a lead.",
+ "choose": "For music at 165 to 180 beats a minute with a snare on 2 and 4 and a bass that moves at half that speed: dancefloor, liquid, neuro, jump-up, minimal, jungle. At 140 with the snare on 3 take dubstep-and-bass-music. With a kick on every beat take techno or full-on-psytrance.",
+ "why": "It is two tempos in one. Drums run at 174, bass and chords at 87. A beat lasts only 345 ms and a snare comes every 690, so drums have to be short and exact, while the bass has time for long notes. That is why the roles of house are turned round: a kick with a long low tail would cover the sub in every bar, so the kick moves up to 80 to 100 Hz and the bass takes 40 to 50. Loudness here comes from drums that are cut clean and never overlap the bass at their fronts.",
+ "steps": [
+  "Note the times at 174: sixteenth 86 ms, eighth 172, beat 345, bar 1379. Counted at 87: eighth 345, dotted eighth 517, quarter 690. Groups: kick and snare, breaks and tops, sub, middle bass, music, voices, effects, returns (channels that hold only reverb or echo).",
+  "Sub first, since it owns the bottom: a sine or a filtered triangle, one voice, mono, root between 41 and 49 Hz (E1 to G1). Notes clearly below turn flabby on a system, clearly above they honk. Peak about 3 dB under the kick. On a slow meter under 120 Hz it reads 2 to 4 dB higher than the kick, and here that is right.",
+  "Kick: weight 80 to 100 Hz, 60 to 120 ms long, hard click at 2 to 5 kHz. Take out what it has under 50 to 60 Hz with a soft low cut. Peak -12 dBFS. It must be over before the snare, so that the sub stands alone again in between.",
+  "Snare: as loud as the kick, give or take 1 dB, since it is the main event. Body near 200 Hz, crack at 2 to 5 kHz. Layers must punch at one pitch: retune a layer, don't bend it with EQ. Low cut 120 to 150 Hz, tips clipped by about 5 dB.",
+  "Break or tops: low cut 100 to 150 Hz for a break under your own kick and snare, 250 Hz or more for hats and shakers. 7 to 10 dB under the kick. Line up its kick and snare with yours to under 1 ms, or cut those hits out of it. Ghost notes should be heard as motion, about 12 dB under.",
+  "Drum group: one bus compressor at 2:1 with the slowest attack it has (30 ms or more), release 80 to 120 ms, 2 to 3 dB at the snare. High-pass its detector (the path that only steers it) at about 190 Hz, or each kick makes the break pump. Then a clipper, 1 to 3 dB.",
+  "Duck the sub from the kick: 6 to 12 dB, back after 60 to 90 ms. If the kick lasts longer than that, key it with a short click in place of the kick. Duck the middle bass less: 2 to 4 dB on kick and snare, so that the snare keeps its body at 200 Hz.",
+  "Middle bass: low cut 120 to 150 Hz so that it never carries sub, then movement and drive as in the chain below. It is the lead of the drop, 3 to 5 dB under the kick. When it holds a long note, dip it by 2 to 3 dB at 200 Hz and at 3 kHz for the snare.",
+  "Space is small: snare room 0.4 to 0.8 s, hats up to 0.6 s, pads and voice 1.5 to 3 s with a duck of 4 to 6 dB from kick and snare. Low cut 300 Hz on all returns. Echo on voice and stabs at 345 or 517 ms sits calm behind the drums, at 172 it adds to the rush.",
+  "Check the drop in this order: drums alone, drums with sub, then middle bass, then the rest. The snare must be as loud to the ear in the fourth step as in the first. Raise it all into the group clippers and stop when the snare turns to noise. Then mono, small speaker, low volume."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the drop",
+   "basis": "estimate",
+   "text": "Peak of each part alone after its own processing. In liquid kinds voice, piano and pad rise by 2 to 4 dB and the middle bass falls by as much. The order of the first four rows follows what is taught, the numbers are ours.",
+   "unit": "dB peak, kick = 0",
+   "rows": [
+    {
+     "name": "Kick",
+     "db": 0,
+     "note": "-12 dBFS on the channel"
+    },
+    {
+     "name": "Snare",
+     "db": 0,
+     "note": "-1 to +1, the main event"
+    },
+    {
+     "name": "Sub",
+     "db": -3,
+     "note": "yet the strongest thing under 80 Hz"
+    },
+    {
+     "name": "Middle bass",
+     "db": -4,
+     "note": "the lead of the drop"
+    },
+    {
+     "name": "Voice phrase or hook",
+     "db": -6,
+     "note": "-3 in liquid kinds"
+    },
+    {
+     "name": "Stab or lead",
+     "db": -7,
+     "note": "in the gaps of the bass"
+    },
+    {
+     "name": "Break, together",
+     "db": -8,
+     "note": "-4 when it is the main drum part"
+    },
+    {
+     "name": "Ride or open hat",
+     "db": -9,
+     "note": "carries the speed"
+    },
+    {
+     "name": "Impact, riser at its end",
+     "db": -9,
+     "note": ""
+    },
+    {
+     "name": "Closed hats, shaker",
+     "db": -12,
+     "note": "accents 3 dB"
+    },
+    {
+     "name": "Ghost snares",
+     "db": -12,
+     "note": "motion, not hits"
+    },
+    {
+     "name": "Percussion",
+     "db": -13,
+     "note": "both sides"
+    },
+    {
+     "name": "Pad, atmosphere",
+     "db": -15,
+     "note": "-8 in the break"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -17,
+     "note": "15 to 17 LU under the whole mix"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above, listener in front. Sub, kick and snare form a narrow, dry column. Everything fast lies a step behind, everything wide starts above 200 Hz.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 5,
+     "note": "mono, dry"
+    },
+    {
+     "name": "Snare",
+     "pan": 0,
+     "width": 15,
+     "depth": 10,
+     "note": "room of 0.5 s, dry sound 15 dB over it"
+    },
+    {
+     "name": "Sub",
+     "pan": 0,
+     "width": 0,
+     "depth": 12,
+     "note": "one voice, mono"
+    },
+    {
+     "name": "Middle bass",
+     "pan": 0,
+     "width": 50,
+     "depth": 20,
+     "note": "wide above 200 Hz, a voice kept in the middle"
+    },
+    {
+     "name": "Break",
+     "pan": 0,
+     "width": 45,
+     "depth": 35,
+     "note": ""
+    },
+    {
+     "name": "Ride",
+     "pan": 22,
+     "width": 15,
+     "depth": 38,
+     "note": ""
+    },
+    {
+     "name": "Hats",
+     "pan": -18,
+     "width": 15,
+     "depth": 35,
+     "note": ""
+    },
+    {
+     "name": "Ghost snares",
+     "pan": -12,
+     "width": 10,
+     "depth": 40,
+     "note": ""
+    },
+    {
+     "name": "Percussion",
+     "pan": 50,
+     "width": 20,
+     "depth": 48,
+     "note": "answered at -50"
+    },
+    {
+     "name": "Stab",
+     "pan": -45,
+     "width": 25,
+     "depth": 45,
+     "note": "echo on the other side"
+    },
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 20,
+     "depth": 28,
+     "note": ""
+    },
+    {
+     "name": "Echoes",
+     "pan": 0,
+     "width": 85,
+     "depth": 65,
+     "note": "345 or 517 ms"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 100,
+     "depth": 85,
+     "note": "low cut 250 Hz"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Moving middle bass",
+   "basis": "estimate",
+   "text": "The group that defines the style, a detuned bass of the reese kind. Sine apart, voices left in the middle and movement before the drive are taught, the amounts are ours. The sub runs beside it on a channel of its own.",
+   "blocks": [
+    {
+     "name": "Two to six detuned voices",
+     "set": "5 to 20 cents, a third of them kept in the middle",
+     "why": "voices fully left and right can't beat against each other"
+    },
+    {
+     "name": "Low cut",
+     "set": "120 to 150 Hz, 24 dB an octave",
+     "why": "the sine carries the weight"
+    },
+    {
+     "name": "Movement",
+     "set": "slow phaser, comb or filter, once every 1 or 2 bars",
+     "why": "the phase motion turns into tone in the next stage"
+    },
+    {
+     "name": "Drive",
+     "set": "3 to 8 dB off the peaks, then a low cut again at 120 Hz",
+     "why": "growl, and new lows out"
+    },
+    {
+     "name": "Phase turns, optional",
+     "set": "an all-pass tool at 200 to 600 Hz, until just before it rings",
+     "why": "harmonics spread in time, the note bites without more level"
+    },
+    {
+     "name": "EQ",
+     "set": "-2 to -3 dB at 200 Hz and 3 kHz, high cut 8 to 10 kHz",
+     "why": "snare body, snare crack, hats"
+    },
+    {
+     "name": "Compressor in bands",
+     "set": "2:1, 2 to 4 dB, split above 400 Hz",
+     "why": "even while the tone moves"
+    },
+    {
+     "name": "Duck from kick and snare",
+     "set": "2 to 4 dB, back within 90 ms",
+     "why": "fronts of the drums stay free"
+    },
+    {
+     "name": "Bass group with the sub",
+     "set": "fader, 0 to 2 dB of clipping",
+     "why": "one level for the pair"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "For a sub on F1 (44 Hz). The snare body and the middle bass share 180 to 300 Hz: that is the place to settle second, right after kick against sub.",
+   "rows": [
+    {
+     "name": "Sub",
+     "from": 38,
+     "to": 80,
+     "core": [
+      41,
+      49
+     ],
+     "note": "whole bottom, mono"
+    },
+    {
+     "name": "Kick, weight",
+     "from": 70,
+     "to": 130,
+     "core": [
+      80,
+      100
+     ],
+     "note": "soft low cut at 50 to 60 Hz"
+    },
+    {
+     "name": "Snare, body",
+     "from": 160,
+     "to": 280,
+     "core": [
+      180,
+      230
+     ],
+     "note": "all layers at one pitch"
+    },
+    {
+     "name": "Middle bass",
+     "from": 130,
+     "to": 8000,
+     "core": [
+      250,
+      1500
+     ],
+     "note": "dip at 200 Hz and 3 kHz"
+    },
+    {
+     "name": "Break",
+     "from": 120,
+     "to": 14000,
+     "core": [
+      300,
+      6000
+     ],
+     "note": "own kick removed or low cut"
+    },
+    {
+     "name": "Voice, stabs",
+     "from": 200,
+     "to": 9000,
+     "core": [
+      500,
+      3500
+     ],
+     "note": "in the gaps"
+    },
+    {
+     "name": "Pad, keys",
+     "from": 250,
+     "to": 8000,
+     "core": [
+      400,
+      2500
+     ],
+     "note": ""
+    },
+    {
+     "name": "Kick, click",
+     "from": 1500,
+     "to": 6000,
+     "core": [
+      2000,
+      4500
+     ],
+     "note": ""
+    },
+    {
+     "name": "Snare, crack",
+     "from": 1500,
+     "to": 9000,
+     "core": [
+      2000,
+      5000
+     ],
+     "note": ""
+    },
+    {
+     "name": "Rides, hats",
+     "from": 3000,
+     "to": 16000,
+     "core": [
+      7000,
+      12000
+     ],
+     "note": "soft above 12 kHz"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "One bar: what gives way",
+   "basis": "estimate",
+   "text": "174 BPM, kicks at 0 and 862 ms, snares at 345 and 1034. Gain of the sub, the middle bass and the returns. The sub dips by 9 dB on kicks only and is back after 90 ms. The middle bass steps back a little for both. Depth and time of the sub are what we suggest for this style.",
+   "low": -12,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Sub",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       -9
+      ],
+      [
+       25,
+       -9
+      ],
+      [
+       55,
+       -3.5
+      ],
+      [
+       90,
+       -0.8
+      ],
+      [
+       130,
+       0
+      ],
+      [
+       862,
+       0
+      ],
+      [
+       864,
+       -9
+      ],
+      [
+       887,
+       -9
+      ],
+      [
+       917,
+       -3.5
+      ],
+      [
+       952,
+       -0.8
+      ],
+      [
+       992,
+       0
+      ],
+      [
+       1379,
+       0
+      ]
+     ],
+     "text": "9 dB, kicks only"
+    },
+    {
+     "name": "Middle bass",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       -3
+      ],
+      [
+       30,
+       -3
+      ],
+      [
+       90,
+       -0.5
+      ],
+      [
+       130,
+       0
+      ],
+      [
+       345,
+       0
+      ],
+      [
+       347,
+       -4
+      ],
+      [
+       385,
+       -4
+      ],
+      [
+       440,
+       -0.8
+      ],
+      [
+       490,
+       0
+      ],
+      [
+       862,
+       0
+      ],
+      [
+       864,
+       -3
+      ],
+      [
+       892,
+       -3
+      ],
+      [
+       952,
+       -0.5
+      ],
+      [
+       992,
+       0
+      ],
+      [
+       1034,
+       0
+      ],
+      [
+       1036,
+       -4
+      ],
+      [
+       1074,
+       -4
+      ],
+      [
+       1129,
+       -0.8
+      ],
+      [
+       1179,
+       0
+      ],
+      [
+       1379,
+       0
+      ]
+     ],
+     "text": "3 and 4 dB"
+    },
+    {
+     "name": "Returns, pads",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       -5
+      ],
+      [
+       40,
+       -5
+      ],
+      [
+       110,
+       -2
+      ],
+      [
+       200,
+       -0.5
+      ],
+      [
+       345,
+       -0.1
+      ],
+      [
+       348,
+       -6
+      ],
+      [
+       400,
+       -6
+      ],
+      [
+       480,
+       -2.2
+      ],
+      [
+       580,
+       -0.5
+      ],
+      [
+       862,
+       0
+      ],
+      [
+       865,
+       -5
+      ],
+      [
+       902,
+       -5
+      ],
+      [
+       972,
+       -2
+      ],
+      [
+       1034,
+       -0.8
+      ],
+      [
+       1037,
+       -6
+      ],
+      [
+       1089,
+       -6
+      ],
+      [
+       1169,
+       -2.2
+      ],
+      [
+       1269,
+       -0.5
+      ],
+      [
+       1379,
+       -0.1
+      ]
+     ],
+     "text": "5 and 6 dB"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Weight of the kick",
+   "sweet": "80 to 100 Hz",
+   "range": "70 to 120 Hz",
+   "below": "fights the sub",
+   "above": "a tick, or a tom",
+   "basis": "several",
+   "moves": "near 60 Hz when the bass has no sub under it"
+  },
+  {
+   "name": "Root of the sub",
+   "sweet": "41 to 49 Hz (E1 to G1)",
+   "range": "36 to 58 Hz",
+   "below": "flabby, unheard on most systems",
+   "above": "honks, not a sub",
+   "basis": "once",
+   "moves": "key and line decide"
+  },
+  {
+   "name": "Sub against the kick",
+   "sweet": "peak 2 to 4 dB under it, slow meter 2 to 4 dB over it",
+   "range": "peak 0 to 6 dB under",
+   "below": "kick disappears",
+   "above": "fast drums without a floor",
+   "basis": "estimate",
+   "moves": "long notes lower, short ones higher"
+  },
+  {
+   "name": "Snare against the kick, peak",
+   "sweet": "-1 to +1 dB",
+   "range": "-3 to +3 dB",
+   "below": "half the energy is missing",
+   "above": "a snare with something behind it",
+   "basis": "estimate",
+   "moves": "neuro and dancefloor at the top, minimal lower"
+  },
+  {
+   "name": "Duck of the sub from the kick",
+   "sweet": "6 to 12 dB, back after 60 to 90 ms",
+   "range": "3 dB to silence, 40 to 150 ms",
+   "below": "kick has no chest",
+   "above": "the bass line hiccups",
+   "basis": "estimate",
+   "moves": "less with a high, short kick"
+  },
+  {
+   "name": "Compressor on the whole kit",
+   "sweet": "slowest attack, 2 to 3 dB",
+   "range": "1 to 5 dB",
+   "below": "loose hits",
+   "above": "snare goes flat, break swells",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass in its detector",
+   "sweet": "about 190 Hz",
+   "range": "100 to 250 Hz",
+   "below": "kick makes the break pump",
+   "above": "only hats steer it",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb on the snare",
+   "sweet": "0.4 to 0.8 s, mixed low",
+   "range": "0.2 to 1.2 s",
+   "below": "a sample, not a drum",
+   "above": "runs across the next snare after 690 ms",
+   "basis": "estimate",
+   "moves": "one worked beat: 0.87 s at 11 % wet, hats 0.6 s at 24 %"
+  },
+  {
+   "name": "Echo on voice and stabs",
+   "sweet": "345 or 517 ms",
+   "range": "172 to 690 ms",
+   "below": "rushes, crowds the break",
+   "above": "loses its link",
+   "basis": "worked",
+   "moves": "both are plain values counted at 87"
+  },
+  {
+   "name": "All returns against the whole mix",
+   "sweet": "-17 to -14 LU",
+   "range": "-22 to -9 LU",
+   "below": "bare, right for neuro",
+   "above": "drums lose their front",
+   "basis": "estimate",
+   "moves": "liquid and jungle -14 to -11"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter, drop",
+   "sweet": "9 to 12 dB",
+   "range": "7 to 14 dB",
+   "below": "flat, the snare is a burst of noise",
+   "above": "snare alone steers the limiter",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, drop",
+   "sweet": "-7 to -5 LUFS short-term",
+   "range": "-10 to -3 LUFS",
+   "below": "quieter than its neighbours in a set",
+   "above": "drums and bass become one roar",
+   "basis": "estimate",
+   "moves": "-3 is reached at times in the scene; liquid -9 to -7"
+  }
+ ],
+ "right": [
+  "Drums and sub alone make a track. Muting the sub leaves the drums as clear as before, muting the drums leaves the sub steady.",
+  "Every snare of the drop sounds the same, whatever the bass plays under it.",
+  "The slow meter under 120 Hz hardly moves between the hits.",
+  "In mono the middle bass loses no more than 3 dB and keeps its movement.",
+  "On a phone: kick click, snare, ride and the growl of the bass can all be followed.",
+  "Halve the listening level: the snare is the last thing to go."
+ ],
+ "faults": [
+  {
+   "hear": "the kick can't be felt",
+   "cause": "it sits at 50 Hz under a sub of the same range",
+   "fix": "choose a kick at 80 to 100 Hz, then duck the sub by a few dB more"
+  },
+  {
+   "hear": "the snare is loud and still small",
+   "cause": "middle bass fills 180 to 300 Hz",
+   "fix": "dip the bass there, duck it 3 to 4 dB on the snare, before you raise the snare"
+  },
+  {
+   "hear": "snare layers sound like two drums",
+   "cause": "their bodies stand on different pitches",
+   "fix": "retune one, cut the lows of the other"
+  },
+  {
+   "hear": "the break breathes with each kick",
+   "cause": "kick steers the group compressor",
+   "fix": "detector high-pass at 190 Hz, or kick out of the group"
+  },
+  {
+   "hear": "low end differs from note to note",
+   "cause": "sub line leaves the range of 41 to 58 Hz, or the middle bass has lows of its own",
+   "fix": "move notes by an octave, low cut the middle bass again behind the drive"
+  },
+  {
+   "hear": "bass is wide on headphones and hollow in the club",
+   "cause": "all voices at the sides",
+   "fix": "a third of the voices in the middle, everything under 150 Hz mono"
+  },
+  {
+   "hear": "it tires after two minutes",
+   "cause": "ride, break and bass noise all at 3 to 8 kHz",
+   "fix": "one of them dark, 2 to 3 dB off the others there"
+  },
+  {
+   "hear": "drums blur at full tempo",
+   "cause": "tails: rooms, open hats, long kick",
+   "fix": "shorten envelopes first, then the reverb"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Liquid",
+   "change": "Voice, piano or pad lead, middle bass is soft or left out. Drums 2 dB lower, break brighter and softer, longer rooms (up to 1.2 s), duck on pads 4 dB. Master 2 LU lower."
+  },
+  {
+   "name": "Neuro and dancefloor",
+   "change": "Middle bass at -2 dB, printed and cut into pieces of a beat or less. Bring all pieces to one loudness before anything else. Almost no reverb, clipping on the drum group up to 4 dB."
+  },
+  {
+   "name": "Jump-up",
+   "change": "One simple, loud bass voice with a strong middle at 300 Hz to 1 kHz, sub straight below it. Break thin. The gap after the bass note is part of the hook: gate its tail."
+  },
+  {
+   "name": "Jungle",
+   "change": "The break is the lead: -2 to -4 dB against the kick, uncut down to 80 to 100 Hz, crushed copy 12 dB under. Sub long and round, few other parts, echo on the snare in fills (loops-and-breaks)."
+  },
+  {
+   "name": "Half-time",
+   "change": "Same tempo, snare on 3. Kick may be longer (150 ms) and lower (60 to 80 Hz), more space, reverbs of 1.5 s fit. See dubstep-and-bass-music."
+  },
+  {
+   "name": "Minimal and deep",
+   "change": "Sub is the melody, peak 1 dB under the kick. Drums small, 3 dB lower, one echo. The master stays at -9 to -7."
+  },
+  {
+   "name": "Break in three bands",
+   "change": "Lows from a clean kick, body from the break, top from the break or another one. Each band gets its own fader and clipper."
+  }
+ ],
+ "notes": [
+  "In tapping tests fewer than 38 % of drum and bass excerpts gave one clear tempo: people feel it at 174 and at 87. So choose per part. What belongs to the drums is timed from 174, what belongs to the bass from 87.",
+  "The length of a room is limited by the snare. After 690 ms the next one comes, and a tail that has only fallen by 20 dB by then is heard as wash.",
+  "A bass that needs more bite doesn't always need level. Turning the phase of its harmonics gives it a front like a small kick while the pitch stays. When you hear ringing before you hear bass it is too much.",
+  "With very fast hats, 86 ms apart, use release times of 30 to 60 ms, or the level never recovers.",
+  "Advice and habit differ here by several dB. One engineer holds -10 LUFS short-term to be enough for any dance style and asks for mixes at -18 to -16 in the loudest parts. As an aim for the mix neither counts.",
+  "Left for mastering: loudness, ceiling and small moves of tone. A snare that is lost in the bass, uneven bass pieces and lows at the sides belong here (preparing-for-mastering)."
+ ],
+ "refs": [
+  {
+   "name": "Tempo and genre, Learning Music, Ableton",
+   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Tempo in music, Native Instruments",
+   "url": "https://blog.native-instruments.com/tempo-in-music/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "A Crowdsourced Experiment for Tempo Estimation of Electronic Dance Music, Schreiber and Mueller, ISMIR 2018",
+   "url": "https://ismir2018.ismir.net/doc/pdfs/220_Paper.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "bass-bands",
+  "loops-and-breaks",
+  "snare-and-clap",
+  "drum-group",
+  "sub-level",
+  "clip-to-zero",
+  "synth-bass",
+  "delay-times"
+ ],
+ "terms": [
+  "drum and bass",
+  "dnb",
+  "drum'n'bass",
+  "jungle",
+  "liquid",
+  "neurofunk",
+  "jump-up",
+  "reese",
+  "breakbeat",
+  "174 BPM",
+  "rollers"
+ ]
+}

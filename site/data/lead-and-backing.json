@@ -1,0 +1,461 @@
+{
+ "slug": "lead-and-backing",
+ "title": "Lead and backing",
+ "section": "balance",
+ "summary": "Making one part lead and the rest support it. Done by level first, then by brightness, attack, width, room and by what the others leave out.",
+ "choose": "When all is clear and nothing leads, when the lead is loud and still not in front, or when backing voices, second guitars and side synths compete with it. If the lead itself is dull, out of tune or badly played, no balance will bring it forward. If two parts are meant to be equal, such as a duet or two guitars in dialogue, let them take turns instead.",
+ "why": "The ear follows what is louder, brighter, closer, drier, sharper in its start, and what changes. It gives up on what is steady, dull, wide and far. So a lead needs only some of these marks, and the backing needs to give them up. That is the cheaper way: lowering five supporting parts by 2 dB lifts the lead without a harsher tone or less headroom. Sharp attacks have a special pull. A row of plucks can take the ear from a long lead that is louder than they are.",
+ "steps": [
+  "Name one lead for each section, on paper. It can change every 8 bars, from voice to guitar to synth. Everything else gets rank 2 (carries harmony or groove) or 3 (colour). If two parts share rank 1 at one moment, change the arrangement first.",
+  "Set the lead with all others playing. Raise it until every word or note is followed at low volume, then stop. For a sung song it ends near -4 to -1 LU against the whole mix, which means about as loud as all other parts together (LU is a step of loudness, equal to 1 dB).",
+  "Now take the others down instead of raising the lead further. All of rank 2 by 1 to 2 dB, all of rank 3 by 3 dB or more. Listen for the lead stepping forward. When you begin to miss the harmony, go back by 1 dB.",
+  "Find the part that hides it. Mute rank 2 parts one by one while the lead plays. The one that frees it gets a wide cut of 2 to 3 dB where the lead has its meaning, usually 1 to 4 kHz, or moves aside by an octave. See making-room-with-eq.",
+  "Split the brightness. A shelf of +1 to +2 dB from 10 kHz on the lead, and -2 to -4 dB from the same point on the backing. Try this before you move the faders again. Listen: the lead comes closer, the backing goes behind it, levels unchanged.",
+  "Thin the backing below. High-pass stacked backing voices at 150 to 200 Hz, higher than the lead, and side synths at 200 to 400 Hz. Many chest tones add up to mud that no single voice shows.",
+  "Give places. Lead in the middle, narrow and dry, with short early sound only. Backing left and right in pairs, wider and with more room. Leave the middle empty except for kick, bass, snare and lead.",
+  "Look at the attacks. If plucks or stabs pull the ear away, lower their attack or shift their rhythm, or sharpen the start of the lead by 2 to 4 dB for that section only. Mute that extra attack when the track becomes empty.",
+  "If the backing should be big in gaps and small under words, let the lead duck it: a compressor on the backing group that listens to the lead, 2 to 3 dB of gain reduction. See ducking.",
+  "Check at a whisper, in mono, and with the lead muted. Without it the rest must sound complete but as if waiting for something. Then follow the song and pass the lead on: in its rests, raise the answering part by 1 to 3 dB. See level-rides."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "What a level against the mix means",
+   "basis": "worked",
+   "text": "One lead measured against the full mix, lead included, and what that is against all other parts together. The middle rows are where trained engineers and hit records lie.",
+   "head": [
+    "Lead against the whole mix",
+    "Lead against all the rest",
+    "How it comes over"
+   ],
+   "rows": [
+    [
+     "-1 LU",
+     "+5.9 dB",
+     "voice with a little accompaniment, speech with music"
+    ],
+    [
+     "-2 LU",
+     "+2.3 dB",
+     "clearly in front, folk, ballad, modern pop"
+    ],
+    [
+     "-3 LU",
+     "0 dB",
+     "as loud as everything else together"
+    ],
+    [
+     "-4 LU",
+     "-1.8 dB",
+     "inside the band, rock"
+    ],
+    [
+     "-5 LU",
+     "-3.3 dB",
+     "dense rock, club vocals"
+    ],
+    [
+     "-6 LU",
+     "-4.7 dB",
+     "one part among several, metal, instrumental leads"
+    ],
+    [
+     "-7 LU",
+     "-6.0 dB",
+     "words get lost, fine for a texture"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "The split between lead and backing",
+   "basis": "estimate",
+   "text": "The same tools turned in opposite directions. The low cut at 150 to 200 Hz for backing voices and the opposite moves above 10 kHz are taught, the sizes are ours.",
+   "curves": [
+    {
+     "name": "Lead voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 90,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 4500,
+       "db": 1.5,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 10000,
+       "db": 2
+      }
+     ]
+    },
+    {
+     "name": "Backing voices",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 180,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -2,
+       "q": 0.7
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 10000,
+       "db": -3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Front and support",
+   "basis": "estimate",
+   "text": "Seen from above. The lead has the middle for itself. Support stands in pairs beside and behind it.",
+   "items": [
+    {
+     "name": "Lead",
+     "pan": 0,
+     "width": 5,
+     "depth": 5,
+     "note": "dry, bright, short early sound"
+    },
+    {
+     "name": "Double of the lead",
+     "pan": 0,
+     "width": 45,
+     "depth": 15,
+     "note": "8 to 12 dB under the lead"
+    },
+    {
+     "name": "Harmony left",
+     "pan": -60,
+     "width": 10,
+     "depth": 45,
+     "note": "high-pass 180 Hz"
+    },
+    {
+     "name": "Harmony right",
+     "pan": 60,
+     "width": 10,
+     "depth": 45,
+     "note": "another take"
+    },
+    {
+     "name": "Answering part",
+     "pan": -35,
+     "width": 15,
+     "depth": 30,
+     "note": "up only in the rests of the lead"
+    },
+    {
+     "name": "Chords",
+     "pan": 0,
+     "width": 65,
+     "depth": 55,
+     "note": "dip at 1 to 4 kHz"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 90,
+     "depth": 85,
+     "note": "dull, long room"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Backing ducked by the lead",
+   "basis": "estimate",
+   "text": "Gain of the backing group over a phrase that starts at 0.3 s and ends at 2 s. It gives way by 3 dB and comes back in the gap. About 3 dB is taught, the times are ours.",
+   "x": "seconds",
+   "y": "dB, gain of the backing",
+   "lines": [
+    {
+     "name": "Backing group",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.3,
+       0
+      ],
+      [
+       0.34,
+       -3
+      ],
+      [
+       2,
+       -3
+      ],
+      [
+       2.3,
+       -1
+      ],
+      [
+       2.6,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "text": "attack 20 ms, release 250 ms"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-4 to -1 LU",
+   "range": "-7 to -1 LU",
+   "below": "words lost at low volume",
+   "above": "band sounds small, like speech over music",
+   "moves": "lower in rock, metal and club, higher in folk, ballads and speech",
+   "basis": "published"
+  },
+  {
+   "name": "Lead voice against all other parts",
+   "sweet": "0 to 2 dB higher, A-weighted average",
+   "range": "-5 to +5 dB",
+   "below": "voice inside the band",
+   "above": "accompaniment without force",
+   "moves": "records of 1946 stood at 5 dB, those since 1975 near 1 to 2 dB",
+   "basis": "published"
+  },
+  {
+   "name": "Instrumental lead against the kick",
+   "sweet": "2 to 5 LU lower",
+   "range": "0 to 8 LU lower",
+   "below": "kick loses its rank",
+   "above": "melody sinks into the pads",
+   "moves": "old goa and melodic styles at the high end, modern club styles low",
+   "basis": "estimate"
+  },
+  {
+   "name": "Backing voices, all together, under the lead",
+   "sweet": "6 to 10 LU",
+   "range": "3 to 16 LU",
+   "below": "two leads at once",
+   "above": "support not felt",
+   "moves": "gang vocals and choirs in a chorus nearer",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass on stacked backing voices",
+   "sweet": "150 to 200 Hz",
+   "range": "100 to 350 Hz",
+   "below": "chest tones pile up",
+   "above": "thin, only air left",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Shelf above 10 kHz, lead against backing",
+   "sweet": "lead +1 to +2 dB, backing -4 to -2 dB",
+   "range": "lead 0 to +4, backing -8 to 0 dB",
+   "below": "no split of front and back",
+   "above": "lead hisses, backing sounds covered",
+   "moves": "sibilant voices: less on the lead",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ducking of the backing by the lead",
+   "sweet": "about 3 dB",
+   "range": "1 to 6 dB",
+   "below": "no use",
+   "above": "backing is heard pumping",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Added attack on a lead that loses to plucks",
+   "sweet": "2 to 4 dB",
+   "range": "1 to 6 dB",
+   "below": "still pulled away",
+   "above": "clicks, peaks to be tamed later",
+   "moves": "none on leads that already pluck",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ghost layers under the front",
+   "sweet": "15 to 20 LU under the lead",
+   "range": "10 to 25 LU",
+   "below": "heard as a part of its own",
+   "above": "gone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift of an answering part in the rests",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 5 dB",
+   "below": "gap in the song",
+   "above": "answer louder than the question",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Someone who doesn't know the piece hums the lead of each section after one listen.",
+  "At a whisper the lead is the last thing left, together with the backbeat.",
+  "Mute the lead: the backing sounds full and calm, not like a second song. Mute the backing: the lead gets lonely, not clearer.",
+  "Measured alone over a chorus, a voice lies between -4 and -1 LU against the full mix.",
+  "In mono the lead stays as clear, since only the backing lives on the sides.",
+  "The lead has no more than about 3 dB of boost between 2 and 5 kHz."
+ ],
+ "faults": [
+  {
+   "hear": "loud and still not in front",
+   "cause": "too much reverb, no top, or a backing just as bright",
+   "fix": "drier, shelf of +2 dB from 10 kHz, backing duller by 3 dB"
+  },
+  {
+   "hear": "in front and shrill",
+   "cause": "clarity was forced by EQ on the lead",
+   "fix": "take the boost back, cut 2 to 3 dB at 1 to 4 kHz in what covers it"
+  },
+  {
+   "hear": "a smooth lead sinks when plucks come in",
+   "cause": "sharp starts draw the ear",
+   "fix": "change the rhythm of the plucks, soften their attack, or sharpen the lead there only"
+  },
+  {
+   "hear": "two parts fight for the front",
+   "cause": "same rank, same range, same time",
+   "fix": "let one rest, or alternate every 2 or 4 bars"
+  },
+  {
+   "hear": "the chorus gets bigger and the voice smaller",
+   "cause": "backing and guitars were raised, the voice not",
+   "fix": "voice +0.5 to +1.5 dB in the chorus, or guitars down 1 dB, see levels-across-sections"
+  },
+  {
+   "hear": "stacked voices are muddy",
+   "cause": "each has full chest tone",
+   "fix": "high-pass at 180 Hz, dip at 250 to 350 Hz on the group"
+  },
+  {
+   "hear": "backing hollow in the middle",
+   "cause": "copies of one take with small delays",
+   "fix": "use real second takes, or tune copies a few cents apart, see doubles-and-layers"
+  },
+  {
+   "hear": "every rest is empty",
+   "cause": "the answer was left at its low level",
+   "fix": "raise it by 1 to 3 dB in the rest, or place an echo there, see throws-and-tails"
+  },
+  {
+   "hear": "ear drawn to a side part for no reason",
+   "cause": "a small fault in it: late, flat, or a click, in a mix where all else is exact",
+   "fix": "repair the part, don't lower it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "By level only",
+   "change": "Faders of the others down 2 dB. Always the first try, no side effect."
+  },
+  {
+   "name": "By brightness",
+   "change": "Lead brighter, backing duller, levels as they are. Wins in dense music where no level is free."
+  },
+  {
+   "name": "By dryness",
+   "change": "Backing gets more room and a longer reverb, the lead only short early sound. Wins in slow and open music. See front-to-back."
+  },
+  {
+   "name": "By dynamic cut",
+   "change": "A dynamic EQ on the backing cuts 2 to 3 dB at 1 to 4 kHz only while the lead plays. Wins when the backing must be bright in the gaps. See dynamic-eq."
+  },
+  {
+   "name": "By change",
+   "change": "A lead that moves slowly in filter, pan or vibrato stays interesting without level. Wins in long instrumental passages."
+  },
+  {
+   "name": "By leaving out",
+   "change": "Thin the chords under the lead to two notes, or move them an octave. The best way when it is still possible."
+  },
+  {
+   "name": "Two spaces for backing voices",
+   "change": "A near, wide ambience 3 dB under your usual send level and a far one 6 dB under it for the backing, the lead only into the far one. The backing gets width, the lead stays a point."
+  }
+ ],
+ "notes": [
+  "Where the weight lies depends on the style. In modern psytrance and techno kick and bass are the front. In classic goa the low end stands lower and the melodies lead, though some pieces have a punchy bass all the same. In dub the bass is the lead. In ambient nothing leads for long.",
+  "The loudness of the voice in hits sank from about 5 dB above the band in 1946 to about 1 dB by 1975 and has stayed near 1 to 2 dB since. This was measured as A-weighted average after software had separated the voice, with an error of about 0.7 to 1.6 dB. It is not a LUFS figure, but agrees with the study of engineers: -2.7 LU against the mix works out as 0.6 dB over the rest.",
+  "A barely audible background hit in a big reverb gives air behind a dry front. If you hear it as a part, it is too loud.",
+  "Presence lies at 4 to 5 kHz, sibilance and breath at 7 to 12 kHz. Lift above and below the sibilance, not on it, see de-essing.",
+  "A simple chord with a rich tone supports better than a rich chord with a simple tone, since the ear need not follow the notes.",
+  "Details for sung leads stand on vocal-level, for stacked voices on backing-vocals.",
+  "For a program: give each part a rank per section. Compute lead against mix in LU and flag sections where it leaves the range, or where a rank 3 part comes within 6 LU of the lead."
+ ],
+ "refs": [
+  {
+   "name": "An analysis and evaluation of audio features for multitrack music mixtures, De Man, Leonard, King, Reiss, ISMIR 2014",
+   "url": "https://archives.ismir.net/ismir2014/paper/000293.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Lead-vocal level in recordings of popular music 1946 to 2020, Gerdes and Siedenburg, JASA Express Letters, April 2023",
+   "url": "https://www.geidai.ac.jp/~marui/course_enshu_2024/gerdes_siedenburg_202304.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Vocal production, Sound On Sound, February 2012",
+   "url": "https://www.soundonsound.com/techniques/vocal-production",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "How to create depth of field in your mixes, Sound On Sound, April 2025",
+   "url": "https://www.soundonsound.com/techniques/how-create-depth-field-your-mixes",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Crafting perfect pop backing vocals, Sound On Sound, January 2013",
+   "url": "https://www.soundonsound.com/techniques/crafting-perfect-pop-backing-vocals?page=2",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Using EQ, Sound On Sound, August 2001",
+   "url": "https://www.soundonsound.com/techniques/using-eq",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "static-mix",
+  "vocal-level",
+  "backing-vocals",
+  "making-room-with-eq",
+  "front-to-back",
+  "crowded-mix",
+  "buried-vocal",
+  "ducking"
+ ],
+ "terms": [
+  "foreground and background",
+  "focus",
+  "hierarchy",
+  "lead vocal level",
+  "support",
+  "call and response",
+  "ghost note",
+  "in front",
+  "presence",
+  "vocal to backing ratio"
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "slug": "phase-and-polarity",
+ "title": "Phase and polarity",
+ "section": "basics",
+ "summary": "When the same sound arrives twice, the copies help or cancel each other depending on how they line up. Polarity turns a wave upside down, delay moves it, filters turn some frequencies more than others. All three decide how layers, microphones, kick and bass add up.",
+ "choose": "Care about it whenever one source is there twice: several microphones on a drum kit, a direct bass and an amplifier, a parallel copy, layered kicks, two bass oscillators, kick and bass meeting on one beat, a stereo sound played in mono. Do not chase it on a single part that nothing else shares: turned phase alone is hardly heard above about 600 Hz. If two parts are different sounds that merely share a range, that is masking, and phase tools do not help.",
+ "why": "A wave pushes and pulls. If two equal ones push together the sum is 6 dB higher, if one pushes while the other pulls nothing is left. Between lies every other result: at a quarter of a cycle apart still +3 dB, at a third of a cycle no gain at all. A delay is a different part of a cycle for each frequency, so it cancels some and doubles others, evenly spaced like the teeth of a comb. A filter or a band split also delays some frequencies against others: it does not only change level, it changes the shape of the wave.",
+ "steps": [
+  "Find the pairs. List every place where one source reaches the mix by two paths. Put both paths in the middle and at equal level while you check, because a cancellation is deepest there.",
+  "Flip polarity first (the button with a crossed circle, or \"invert\"). Keep the position with more body and lows. This takes a second and solves the common case of a microphone under a snare or behind an amplifier. On one sound alone the button changes nothing you can hear.",
+  "On a drum kit start with overheads and room, then add one close track at a time and keep the polarity that sounds fuller. Listen to the whole kit, since a tom microphone can thin the snare. Afterwards pull each fader down once: if the drum grows, that track was cancelling.",
+  "If neither position is good, the copies are apart in time. Zoom in, line up the first clear movement, then fine-tune by ear in steps of a few samples (one sample is 0.02 ms). A quick way: flip one polarity, move the delay until the sum is thinnest, flip back.",
+  "Take care of plug-ins and loops through outboard gear. Test: same signal on both paths, processing bypassed, one inverted. It must cancel to silence, see latency-and-alignment.",
+  "Make bass repeatable. Set the start phase of each bass oscillator to a fixed value with no random part, one voice, and a volume shape that reaches zero before the next note. Record eight notes in a row and compare the waves: they must look the same.",
+  "Do the creative part before you align. Saturation, equalizing, band splits and phase effects all move the wave. When kick and bass sound as you want, line them up with each other at their shared range of 40 to 120 Hz, see kick-and-bass-phase. A kick falls in pitch, so its phase against the bass moves all the time, but in the same way at each hit. If the bass restarts equally too, one correction holds for the whole song.",
+  "Bypass what does nothing. A multiband compressor or band enhancer with all gains at zero still turns the phase around each split, and what follows (clipper, compressor) reacts to the new wave. On a bass that must meet a kick, switch it off or keep its lowest split above 450 Hz.",
+  "Finish in mono. Sum both sides and step through the parts. What drops more than about 3 dB or turns hollow has copies working against each other, see mono-compatibility."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Two equal tones added",
+   "basis": "worked",
+   "text": "The level of the sum against one tone alone, by how far apart they are in their cycle. Up to 90 degrees little is lost. Past 120 degrees two are weaker than one. The end at 180 is silence, cut off here at -24.",
+   "x": "degrees apart",
+   "y": "dB against one alone",
+   "lines": [
+    {
+     "name": "Sum",
+     "points": [[0, 6.0], [5, 6.0], [10, 6.0], [15, 5.9], [20, 5.9], [25, 5.8], [30, 5.7], [35, 5.6], [40, 5.5], [45, 5.3], [50, 5.2], [55, 5.0], [60, 4.8], [65, 4.5], [70, 4.3], [75, 4.0], [80, 3.7], [85, 3.4], [90, 3.0], [95, 2.6], [100, 2.2], [105, 1.7], [110, 1.2], [115, 0.6], [120, 0.0], [125, -0.7], [130, -1.5], [135, -2.3], [140, -3.3], [145, -4.4], [150, -5.7], [155, -7.3], [160, -9.2], [165, -11.7], [170, -15.2], [175, -21.2], [180, -24.0]],
+     "text": "+6 at 0, +3 at 90, 0 at 120, -5.7 at 150 degrees"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A copy that comes 1 ms late",
+   "basis": "worked",
+   "text": "Holes at 500 Hz and its odd multiples, lifts between them. At equal level the holes are complete (cut off at -24 here). With the copy 10 dB lower the ripple stays within -3.3 and +2.4 dB.",
+   "x": "kHz",
+   "y": "dB against the first alone",
+   "lines": [
+    {
+     "name": "Copy at equal level",
+     "points": [[0.0, 6.0], [0.1, 5.6], [0.2, 4.2], [0.3, 1.4], [0.4, -4.2], [0.44, -8.5], [0.47, -14.5], [0.5, -24.0], [0.53, -14.5], [0.56, -8.5], [0.6, -4.2], [0.7, 1.4], [0.8, 4.2], [0.9, 5.6], [1.0, 6.0], [1.1, 5.6], [1.2, 4.2], [1.3, 1.4], [1.4, -4.2], [1.44, -8.5], [1.47, -14.5], [1.5, -24.0], [1.53, -14.5], [1.56, -8.5], [1.6, -4.2], [1.7, 1.4], [1.8, 4.2], [1.9, 5.6], [2.0, 6.0], [2.1, 5.6], [2.2, 4.2], [2.3, 1.4], [2.4, -4.2], [2.44, -8.5], [2.47, -14.5], [2.5, -24.0], [2.53, -14.5], [2.56, -8.5], [2.6, -4.2], [2.7, 1.4], [2.8, 4.2], [2.9, 5.6], [3.0, 6.0]],
+     "text": "+6 dB to silence, hollow"
+    },
+    {
+     "name": "Copy 10 dB lower",
+     "points": [[0.0, 2.4], [0.1, 2.1], [0.2, 1.1], [0.3, -0.4], [0.4, -2.3], [0.5, -3.3], [0.6, -2.3], [0.7, -0.4], [0.8, 1.1], [0.9, 2.1], [1.0, 2.4], [1.1, 2.1], [1.2, 1.1], [1.3, -0.4], [1.4, -2.3], [1.5, -3.3], [1.6, -2.3], [1.7, -0.4], [1.8, 1.1], [1.9, 2.1], [2.0, 2.4], [2.1, 2.1], [2.2, 1.1], [2.3, -0.4], [2.4, -2.3], [2.5, -3.3], [2.6, -2.3], [2.7, -0.4], [2.8, 1.1], [2.9, 2.1], [3.0, 2.4]],
+     "text": "-3.3 to +2.4 dB, a slight colour"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Delay, first hole, distance",
+   "basis": "worked",
+   "text": "First cancelled frequency is 500 divided by the delay in ms. Further holes follow every 1000 divided by the delay.",
+   "head": [
+    "Delay",
+    "At 48 kHz",
+    "Path in air",
+    "First hole",
+    "What you hear at equal level"
+   ],
+   "rows": [
+    [
+     "0.1 ms",
+     "5 samples",
+     "3 cm",
+     "5 kHz",
+     "dull or lispy top"
+    ],
+    [
+     "0.3 ms",
+     "14 samples",
+     "10 cm",
+     "1.7 kHz",
+     "nasal"
+    ],
+    [
+     "0.5 ms",
+     "24 samples",
+     "17 cm",
+     "1 kHz",
+     "hollow, bite gone"
+    ],
+    [
+     "1 ms",
+     "48 samples",
+     "34 cm",
+     "500 Hz",
+     "thin, like a pipe"
+    ],
+    [
+     "1.3 ms",
+     "64 samples, a common plug-in delay",
+     "46 cm",
+     "375 Hz",
+     "boxed, weak body"
+    ],
+    [
+     "2 ms",
+     "96 samples",
+     "69 cm",
+     "250 Hz",
+     "no warmth"
+    ],
+    [
+     "5 ms",
+     "240 samples",
+     "1.7 m",
+     "100 Hz",
+     "bass weak, metallic"
+    ],
+    [
+     "10 ms",
+     "480 samples",
+     "3.4 m",
+     "50 Hz",
+     "kick loses weight, short room"
+    ],
+    [
+     "over 25 ms",
+     "1200 samples",
+     "over 8.6 m",
+     "under 20 Hz",
+     "a separate repeat"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How far an idle band split turns the lows",
+   "basis": "worked",
+   "text": "A split of 24 dB per octave whose bands add up flat, with nothing done in the bands. Read off your bass note: a split at 88 Hz turns 80 Hz by about 165 degrees, a split at 450 Hz turns it by about 29. Each further unit in the row adds its own turn.",
+   "x": "Hz",
+   "y": "turned by, degrees",
+   "lines": [
+    {
+     "name": "Split at 88 Hz",
+     "points": [[20, -37], [40, -78], [60, -122], [80, -165], [100, -201], [120, -228], [140, -248], [160, -264], [180, -275], [200, -285], [220, -292], [240, -298], [260, -303], [280, -307], [320, -314], [360, -320], [400, -324], [440, -327], [480, -330], [520, -332], [560, -334], [600, -336]]
+    },
+    {
+     "name": "Split at 225 Hz",
+     "points": [[20, -14], [40, -29], [60, -44], [80, -60], [100, -76], [120, -93], [140, -110], [160, -128], [180, -145], [200, -161], [220, -176], [240, -190], [260, -203], [280, -215], [320, -234], [360, -249], [400, -261], [440, -271], [480, -279], [520, -286], [560, -292], [600, -297]]
+    },
+    {
+     "name": "Split at 450 Hz",
+     "points": [[20, -7], [40, -14], [60, -22], [80, -29], [100, -37], [120, -44], [140, -52], [160, -60], [180, -68], [200, -76], [220, -85], [240, -93], [260, -102], [280, -110], [320, -128], [360, -145], [400, -161], [440, -176], [480, -190], [520, -203], [560, -215], [600, -225]]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Kick and bass at their shared frequency",
+   "sweet": "0 to 60 degrees apart",
+   "range": "0 to 90 degrees",
+   "below": "cannot be lower than in step",
+   "above": "past 120 degrees both together are weaker than one alone",
+   "moves": "with a loud kick tail 75 to 90 works best (kick-and-bass-phase); 90 degrees are 5 ms at 50 Hz, 2.5 ms at 100 Hz",
+   "basis": "worked"
+  },
+  {
+   "name": "Start phase of a bass oscillator",
+   "sweet": "fixed, no random part",
+   "range": "fixed, up to about 90 degrees from zero to taste",
+   "below": "a start from zero hides some attack",
+   "above": "each note has another level and another punch",
+   "moves": "leave it random on pads and leads that should live",
+   "basis": "several"
+  },
+  {
+   "name": "Delay between two copies in one place",
+   "sweet": "0 samples",
+   "range": "0 to 0.02 ms",
+   "below": "cannot be lower, but either copy may be the late one",
+   "above": "hole in the top end, then in the middle",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Level of a late copy that may stay",
+   "sweet": "10 to 15 dB under",
+   "range": "6 to 20 dB under",
+   "below": "colour and hollowness: +3.5 and -6 dB at 6 dB under",
+   "above": "nothing to hear any more",
+   "moves": "can be higher when the tone differs a lot",
+   "basis": "worked"
+  },
+  {
+   "name": "Lowest split of a multiband on bass",
+   "sweet": "above 450 Hz",
+   "range": "400 to 600 Hz",
+   "below": "the wave of the bass changes, also with that band bypassed",
+   "above": "body and grit are no longer in one band",
+   "moves": "lower only when you want the turned sound",
+   "basis": "once"
+  },
+  {
+   "name": "Idle multibands in a row on a dance bass, for tone",
+   "sweet": "1 to 3",
+   "range": "0 to 5",
+   "below": "the plain wave, flabbier and with higher peaks",
+   "above": "wobbly, the lows drag behind the click",
+   "moves": "a style habit of psytrance. Then align the kick again",
+   "basis": "once"
+  },
+  {
+   "name": "Distance between two microphones on two sources",
+   "sweet": "3 times the distance to each source",
+   "range": "2 to 5 times",
+   "below": "spill combs",
+   "above": "more room in the sound",
+   "moves": "no cure for two microphones on one drum",
+   "basis": "published"
+  },
+  {
+   "name": "Overheads moved earlier to meet the snare",
+   "sweet": "2 to 3 ms in metal",
+   "range": "0 to 6 ms, sound needs 2.9 ms per metre",
+   "below": "snare front blurred, but large",
+   "above": "small, hard, dry kit",
+   "moves": "jazz and rooms: polarity only",
+   "basis": "once"
+  },
+  {
+   "name": "Phase of an amplifier against a direct bass",
+   "sweet": "aligned, then a few samples late to taste",
+   "range": "0 to 0.9 ms",
+   "below": "amplifier ahead of the direct sound: the same combs",
+   "above": "a microphone at 15 to 30 cm is 0.4 to 0.9 ms late, combs in the middle",
+   "moves": "more delay through a loop or plug-in",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "With both paths on, the part is fuller than with either alone. Muting one never makes it bigger.",
+  "Kick and bass together peak no higher than expected and the low end keeps the same size on each beat of the bar.",
+  "Eight bass notes in a row have the same wave on an oscilloscope (a display of the wave over time) and the same peak within 0.3 dB.",
+  "A correlation meter (+1 means both sides are the same, -1 means they are opposite) stays above 0 for the whole mix and near +1 below 120 Hz. Read it by band while you equalize middle and sides: only the range that lost its middle falls under 0.",
+  "In mono no part turns hollow and no drum loses its body.",
+  "Null test of parallel paths: silence, or at least 60 dB under the signal."
+ ],
+ "faults": [
+  {
+   "hear": "the snare or kick got thinner when a second microphone came in",
+   "cause": "opposite polarity",
+   "fix": "flip one, keep the fuller"
+  },
+  {
+   "hear": "layered kicks sound hollow, double or as if they knock",
+   "cause": "their bodies push at different moments",
+   "fix": "move one by up to a few ms until the knock is gone, or let one do the click and one the body: keep the body lower while the click sounds, and join them where the wave continues in its direction"
+  },
+  {
+   "hear": "bass level jumps from note to note",
+   "cause": "random start phase, or two low oscillators drifting against each other",
+   "fix": "fix the phase, use one oscillator below 100 Hz"
+  },
+  {
+   "hear": "adding a sub makes the low end smaller",
+   "cause": "sub and bass cancel at the fundamental",
+   "fix": "flip or shift the sub until it adds"
+  },
+  {
+   "hear": "the bass wanders since a full-range lead came in",
+   "cause": "low rests of the lead add and cancel with the bass in turn",
+   "fix": "low cut on the lead at 150 Hz or higher"
+  },
+  {
+   "hear": "hollow, moving sound at half mix of a filter or multiband compressor",
+   "cause": "the wet copy is turned against the dry one",
+   "fix": "full wet, a phase-true mode, or leave the filter still while mixed"
+  },
+  {
+   "hear": "kick and bass lost their fit after a small equalizer move",
+   "cause": "an ordinary equalizer turns phase around the band it changes",
+   "fix": "tone first, alignment last, or check the pair again after each move"
+  },
+  {
+   "hear": "a stereo sound disappears in mono",
+   "cause": "its two sides are opposite copies, widened by delay or inversion",
+   "fix": "less width, more middle, see haas-and-micro-delay"
+  },
+  {
+   "hear": "the kick's tail and the bass smear after several band effects",
+   "cause": "each split and filter rings after the note",
+   "fix": "fewer of them, or print the sound and end it with a new volume shape"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Polarity button",
+   "change": "Free, instant, no side effects. Always first."
+  },
+  {
+   "name": "Shift in time",
+   "change": "Samples or ms. Best when one source has two paths of different length. It aligns all frequencies at once."
+  },
+  {
+   "name": "Phase rotator",
+   "change": "An all-pass filter: it turns phase around one frequency and leaves level alone. The attack and the groove stay where they are, a delay moves both a little. The knob covers 90 degrees each way, the polarity switch the other half. Best when copies fit in the lows but not in the middle."
+  },
+  {
+   "name": "Repair at the source",
+   "change": "Reset the oscillator phase, pick another sample, or print one cycle and rebuild the sound from it. Wins over any repair plug-in, because each corrective band turns phase again."
+  },
+  {
+   "name": "Undo a band split",
+   "change": "An equalizer with free phase: two all-pass bands at exactly the split points, turned the opposite way. The wave returns to its shape. It costs a long delay (over 700 ms in one worked case) so print the result. It also works while the bands compress, as long as the split points stay still."
+  },
+  {
+   "name": "Undo with an impulse",
+   "change": "Record the idle effect's impulse response (its answer to one click), reverse it in time and load it in a convolver behind the effect. Fails as soon as a split point moves."
+  },
+  {
+   "name": "Leave it apart",
+   "change": "On a drum kit the untouched delays give a larger picture and longer hits, aligned ones give a harder, smaller, drier one. Both are right. If an aligned kit shrinks, put part of the delay back."
+  }
+ ],
+ "notes": [
+  "Polarity is not phase and neither is reversing. Polarity turns the whole wave upside down at once. A 180 degree turn at one frequency is only the same as that for a steady tone. Playing backwards mirrors time.",
+  "Splitting a sound yourself: use pairs of 24 dB per octave whose bands sit at -6 dB at the crossing (Linkwitz-Riley type), they add up flat. The Butterworth type sits at -3 dB there and gives a bump of 3 dB with 24 dB slopes. At 12 dB per octave one band has to be inverted.",
+  "Turning phase on purpose is a sound design tool, like distortion. It spreads the harmonics so that they do not peak together: the same loudness with a lower peak, and a tighter, crisper bass. Most of what a band enhancer at default settings adds to a bass is this. A kick then clashes with one harmonic instead of many, but if that one is the fundamental, nothing is won. Aligning is a separate job afterwards.",
+  "One idle split is hardly heard, five in a row are: highs come first, lows later. In the extreme it turns into a downward sweep.",
+  "To avoid a split, build the bass from separate oscillators for fundamental, harmonics 2 to 3 and the rest. Each part has its own fader and nothing is turned. In a synth with drawable partials: copy one the fundamental, copy two the next five, copy three the rest. Lead the sub round the synth's filter as well, or the filter's movement turns it.",
+  "Each clean-up has its price. Ordinary filters turn phase, linear phase filters ring before the hit and add delay, chains of all-pass filters smear in time. Take the price you cannot hear on this sound, see linear-phase-eq. Some equalizers let you choose the kind for each band.",
+  "It is said that a kick whose first movement pushes the speaker outwards is felt as stronger. It depends on every device up to the speaker, so try both with the invert switch and trust the result, not the rule.",
+  "A copy less than 1 ms late moves the sound toward the earlier side, from about 1 ms on the ear hears one event at the place of the first. That is width, but in mono it is still a comb.",
+  "Phase alone neither makes nor ruins a piece. Knowing it finds a fault when the low end does not add up. If the coloured version is the one you like and it survives mono, keep it.",
+  "Before or after aligning a pair, change tone with tools that keep phase, or align again: an ordinary equalizer turns phase around its band. While it moves, that turning is heard as flanging, fine for a growling bass, wrong for clean tone.",
+  "Look as well as listen: an effect that works while set to zero shows on an oscilloscope and an analyser, not in its window.",
+  "Very short bass notes: a saw that rises shows its whole wave in the first cycle, a falling one needs about one and a half, and seems to have less punch. Try the inverted saw with a fixed start in the pattern itself. On held notes both sound the same. Taught once, so trust the comparison."
+ ],
+ "refs": [
+  {
+   "name": "Recording drums part 5, phase cancellation, microphone maker, 12 May 2015",
+   "url": "https://www.shure.com/en-US/insights/recording-drums-part-5-phase-cancellation",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Linkwitz-Riley crossovers: a primer, crossover maker's note 160",
+   "url": "https://www.ranecommercial.com/legacy/note160.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The precedence effect in sound localization, JARO 16, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310855",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "kick-and-bass-phase",
+  "latency-and-alignment",
+  "mono-compatibility",
+  "overheads-and-rooms",
+  "linear-phase-eq",
+  "multiband-compression",
+  "haas-and-micro-delay",
+  "thin-mix"
+ ],
+ "terms": [
+  "polarity",
+  "invert",
+  "phase cancellation",
+  "comb filter",
+  "all-pass",
+  "crossover",
+  "out of phase",
+  "time alignment",
+  "null test",
+  "correlation",
+  "phase rotation",
+  "disperser",
+  "3 to 1 rule"
+ ]
+}

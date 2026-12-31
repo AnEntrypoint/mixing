@@ -1,0 +1,871 @@
+{
+ "slug": "acoustic-guitar",
+ "title": "Acoustic guitar",
+ "section": "parts",
+ "summary": "An acoustic guitar can be the whole band under a voice, or a rhythm part that is almost only picks and strings. Decide which first: it settles low cut, compression, place and space.",
+ "choose": "For steel and nylon guitars, strummed or picked, and with small changes for ukulele, mandolin, banjo and bouzouki. When it plays alone or with one voice, change little. When it joins drums, bass and electric guitars, cut it down to rhythm. If the recording booms, or quacks from a pickup, look for a better microphone track or another take before you EQ: repair here has narrow limits.",
+ "why": "Two resonances of the body, the air in the hole near 100 Hz and the top near 200 Hz, make single notes boom. The microphone in front of the hole hears them most. The pick is a click of a few milliseconds above 5 kHz, far louder at its peak than the ringing string. So the part has high peaks and a modest body, and it is mostly heard by its attack once other instruments cover the middle.",
+ "steps": [
+  "Decide the job. Solo or one voice: a full instrument with warmth. In a band: a rhythm part that lives above 150 Hz, close to a shaker. Everything below follows from this.",
+  "Choose the source. If there is a microphone and a pickup signal, start with the microphone alone. Add the pickup only if the part doesn't cut through, 6 to 12 dB lower, low-passed at 5 kHz, and line both up in time first.",
+  "If two microphones were used, listen in mono. If the tone hollows out, shift the later one until both waves start together, or keep one and mute the other (phase-and-polarity).",
+  "Repair by hand. Lower loud finger squeaks by 3 to 6 dB at that spot and leave the soft ones. Lower single slaps and thumb thumps the same way. A guitar without any noise sounds like a sampler.",
+  "High-pass, 12 dB an octave. Alone: 30 to 40 Hz, rumble only. With a voice: 70 to 90 Hz. In a band: go up from 100 Hz until the part gets small, then back. It mostly ends at 120 to 180 Hz.",
+  "Find the boom. Lift a bell of Q 3 by 6 dB, sweep 100 to 300 Hz while the guitar plays, stop where one note roars, and turn the lift into a cut of 2 to 3 dB. If only one or two notes boom, use a band that moves only on them (dynamic-eq).",
+  "Compress if the level wanders: 2:1 to 4:1, attack 10 to 25 ms, release 50 to 150 ms, 1 to 3 dB on loud strums. Listen to the pick: if the strumming goes limp, make the attack longer.",
+  "If the pick clicks, put a de-esser on it: 5 to 10 kHz, fast release, 2 to 4 dB. If it is dull instead, a shelf of +1 to +3 dB from 8 to 10 kHz.",
+  "Place it. With one voice: near the middle, voice on top, or 20 to 30 % aside with a little room on the other side. In a band: one take half way out against hats or keys, or two takes hard left and right.",
+  "Space last. Short reflections place it better than a long tail: a burst of about 20 ms that begins 20 ms after the sound. Raise it until you notice it, then take it back by 3 dB."
+ ],
+ "charts": [
+  {
+   "kind": "eq",
+   "name": "Three jobs, three curves",
+   "basis": "estimate",
+   "text": "Low cut and boom range are taught, the sizes of the bells are ours. The third curve sounds thin and wiry alone. That is its purpose.",
+   "curves": [
+    {
+     "name": "Alone",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 35,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 190,
+       "db": -2,
+       "q": 2
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 10000,
+       "db": 1
+      }
+     ]
+    },
+    {
+     "name": "Under one voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 80,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 200,
+       "db": -3,
+       "q": 1.5
+      },
+      {
+       "shape": "bell",
+       "hz": 3000,
+       "db": -1.5,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 10000,
+       "db": 1.5
+      }
+     ]
+    },
+    {
+     "name": "Strummed in a band",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 160,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 280,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 1100,
+       "db": -1.5,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 6000,
+       "db": 2,
+       "q": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "What the compressor does to a strum",
+   "basis": "estimate",
+   "text": "Gain over eighth notes at 120 BPM (250 ms apart), calculated for 4 dB of reduction. A fast attack takes the pick itself. A slower one has taken only 1.3 dB after 5 ms, the fast one 3.7 dB. With a very long release the gain never comes back: it is only a level control.",
+   "x": "ms",
+   "y": "gain, dB",
+   "lines": [
+    {
+     "name": "Attack 2 ms, release 100 ms",
+     "points": [
+      [
+       0,
+       -0.6
+      ],
+      [
+       5,
+       -3.72
+      ],
+      [
+       10,
+       -3.98
+      ],
+      [
+       20,
+       -4.0
+      ],
+      [
+       40,
+       -4.0
+      ],
+      [
+       60,
+       -4.0
+      ],
+      [
+       80,
+       -3.27
+      ],
+      [
+       110,
+       -2.43
+      ],
+      [
+       150,
+       -1.63
+      ],
+      [
+       200,
+       -0.99
+      ],
+      [
+       249,
+       -0.6
+      ],
+      [
+       250,
+       -0.6
+      ],
+      [
+       255,
+       -3.72
+      ],
+      [
+       260,
+       -3.98
+      ],
+      [
+       270,
+       -4.0
+      ],
+      [
+       290,
+       -4.0
+      ],
+      [
+       310,
+       -4.0
+      ],
+      [
+       330,
+       -3.27
+      ],
+      [
+       360,
+       -2.43
+      ],
+      [
+       400,
+       -1.63
+      ],
+      [
+       450,
+       -0.99
+      ],
+      [
+       499,
+       -0.6
+      ],
+      [
+       500,
+       -0.6
+      ],
+      [
+       505,
+       -3.72
+      ],
+      [
+       510,
+       -3.98
+      ],
+      [
+       520,
+       -4.0
+      ],
+      [
+       540,
+       -4.0
+      ],
+      [
+       560,
+       -4.0
+      ],
+      [
+       580,
+       -3.27
+      ],
+      [
+       610,
+       -2.43
+      ],
+      [
+       650,
+       -1.63
+      ],
+      [
+       700,
+       -0.99
+      ],
+      [
+       749,
+       -0.6
+      ]
+     ],
+     "text": "pick pressed down, limp"
+    },
+    {
+     "name": "Attack 20 ms, release 100 ms",
+     "points": [
+      [
+       0,
+       -0.57
+      ],
+      [
+       5,
+       -1.33
+      ],
+      [
+       10,
+       -1.92
+      ],
+      [
+       20,
+       -2.74
+      ],
+      [
+       40,
+       -3.54
+      ],
+      [
+       60,
+       -3.83
+      ],
+      [
+       80,
+       -3.14
+      ],
+      [
+       110,
+       -2.32
+      ],
+      [
+       150,
+       -1.56
+      ],
+      [
+       200,
+       -0.94
+      ],
+      [
+       249,
+       -0.58
+      ],
+      [
+       250,
+       -0.57
+      ],
+      [
+       255,
+       -1.33
+      ],
+      [
+       260,
+       -1.92
+      ],
+      [
+       270,
+       -2.74
+      ],
+      [
+       290,
+       -3.54
+      ],
+      [
+       310,
+       -3.83
+      ],
+      [
+       330,
+       -3.14
+      ],
+      [
+       360,
+       -2.32
+      ],
+      [
+       400,
+       -1.56
+      ],
+      [
+       450,
+       -0.94
+      ],
+      [
+       499,
+       -0.58
+      ],
+      [
+       500,
+       -0.57
+      ],
+      [
+       505,
+       -1.33
+      ],
+      [
+       510,
+       -1.92
+      ],
+      [
+       520,
+       -2.74
+      ],
+      [
+       540,
+       -3.54
+      ],
+      [
+       560,
+       -3.83
+      ],
+      [
+       580,
+       -3.14
+      ],
+      [
+       610,
+       -2.32
+      ],
+      [
+       650,
+       -1.56
+      ],
+      [
+       700,
+       -0.94
+      ],
+      [
+       749,
+       -0.58
+      ]
+     ],
+     "text": "pick stays, body held"
+    },
+    {
+     "name": "Attack 20 ms, release 1 s",
+     "points": [
+      [
+       0,
+       -3.28
+      ],
+      [
+       5,
+       -3.44
+      ],
+      [
+       10,
+       -3.56
+      ],
+      [
+       20,
+       -3.73
+      ],
+      [
+       40,
+       -3.9
+      ],
+      [
+       60,
+       -3.96
+      ],
+      [
+       80,
+       -3.89
+      ],
+      [
+       110,
+       -3.77
+      ],
+      [
+       150,
+       -3.62
+      ],
+      [
+       200,
+       -3.45
+      ],
+      [
+       249,
+       -3.28
+      ],
+      [
+       250,
+       -3.28
+      ],
+      [
+       255,
+       -3.44
+      ],
+      [
+       260,
+       -3.56
+      ],
+      [
+       270,
+       -3.73
+      ],
+      [
+       290,
+       -3.9
+      ],
+      [
+       310,
+       -3.96
+      ],
+      [
+       330,
+       -3.89
+      ],
+      [
+       360,
+       -3.77
+      ],
+      [
+       400,
+       -3.62
+      ],
+      [
+       450,
+       -3.45
+      ],
+      [
+       499,
+       -3.28
+      ],
+      [
+       500,
+       -3.28
+      ],
+      [
+       505,
+       -3.44
+      ],
+      [
+       510,
+       -3.56
+      ],
+      [
+       520,
+       -3.73
+      ],
+      [
+       540,
+       -3.9
+      ],
+      [
+       560,
+       -3.96
+      ],
+      [
+       580,
+       -3.89
+      ],
+      [
+       610,
+       -3.77
+      ],
+      [
+       650,
+       -3.62
+      ],
+      [
+       700,
+       -3.45
+      ],
+      [
+       749,
+       -3.28
+      ]
+     ],
+     "text": "steady turn-down"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Two strummed takes in a band",
+   "basis": "estimate",
+   "text": "The takes stand outside like a second pair of cymbals. With only one take, keep the left one at half way and put hats or keys against it.",
+   "items": [
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 5,
+     "depth": 6,
+     "note": "middle"
+    },
+    {
+     "name": "Kick, snare, bass",
+     "pan": 0,
+     "width": 12,
+     "depth": 18,
+     "note": "middle"
+    },
+    {
+     "name": "Strum, take 1",
+     "pan": -90,
+     "width": 8,
+     "depth": 34,
+     "note": "low cut 160 Hz"
+    },
+    {
+     "name": "Strum, take 2",
+     "pan": 90,
+     "width": 8,
+     "depth": 34,
+     "note": "other guitar, or a capo and other shapes"
+    },
+    {
+     "name": "Hats",
+     "pan": 35,
+     "width": 8,
+     "depth": 46,
+     "note": "plays between the strums"
+    },
+    {
+     "name": "Picked guitar",
+     "pan": -35,
+     "width": 12,
+     "depth": 58,
+     "note": "low cut 110 Hz, in the gaps of the voice"
+    },
+    {
+     "name": "Pad or organ",
+     "pan": 0,
+     "width": 80,
+     "depth": 78,
+     "note": "under the strings"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Guitar under a singer",
+   "basis": "estimate",
+   "text": "A light chain. The times are taught, most amounts are ours.",
+   "blocks": [
+    {
+     "name": "Clip repair",
+     "set": "squeaks and thumps -3 to -6 dB",
+     "why": "single faults need no plug-in"
+    },
+    {
+     "name": "High-pass",
+     "set": "80 Hz, 12 dB an octave",
+     "why": "thumps don't drive the compressor"
+    },
+    {
+     "name": "Bell cut",
+     "set": "-3 dB at 200 Hz, Q 1.5",
+     "why": "body boom"
+    },
+    {
+     "name": "Compressor",
+     "set": "2.5:1, attack 20 ms, release 100 ms, 1 to 3 dB",
+     "why": "strums even, pick alive"
+    },
+    {
+     "name": "Dynamic cut",
+     "set": "2 to 4 kHz, 2 dB, keyed by the voice",
+     "why": "words stay in front"
+    },
+    {
+     "name": "Send",
+     "set": "early reflections, 20 ms long, 20 ms late, narrow",
+     "why": "a place, no wash"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where the signal comes from",
+   "basis": "estimate",
+   "text": "Each source has its own usual fault. Correct that before anything else.",
+   "head": [
+    "Source",
+    "Usual fault",
+    "First move"
+   ],
+   "rows": [
+    [
+     "Microphone at the 12th fret, 20 to 30 cm",
+     "little: sometimes thin",
+     "leave it, small shelf in the lows"
+    ],
+    [
+     "Microphone at the hole",
+     "boom at 90 to 220 Hz",
+     "cut 3 to 6 dB, Q 1.5"
+    ],
+    [
+     "Two microphones, spaced",
+     "hollow in mono",
+     "line up, or keep one"
+    ],
+    [
+     "Pickup under the bridge",
+     "quack at 1 to 3 kHz, no body",
+     "-3 to -5 dB at 1.5 to 2.5 kHz, short room"
+    ],
+    [
+     "Pickup in the hole (magnetic)",
+     "electric tone, loud low strings",
+     "low shelf -3 dB, lift from 7 kHz"
+    ],
+    [
+     "Phone or camera",
+     "noise, crushed level",
+     "low cut 150 Hz, gentle noise reduction, no more compression"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "High-pass, alone",
+   "sweet": "30 to 40 Hz",
+   "range": "none to 70 Hz",
+   "below": "only rumble and steps",
+   "above": "warmth goes",
+   "moves": "nylon and low tunings at the low end",
+   "basis": "several"
+  },
+  {
+   "name": "High-pass, in a band",
+   "sweet": "120 to 180 Hz",
+   "range": "80 to 300 Hz",
+   "below": "boom in the bass range",
+   "above": "a noise in rhythm, no chord",
+   "moves": "higher for pure strumming, lower for picking",
+   "basis": "several"
+  },
+  {
+   "name": "Cut on the boom",
+   "sweet": "2 to 3 dB at 100 to 300 Hz, Q 1.5 to 3",
+   "range": "1 to 6 dB",
+   "below": "one note roars",
+   "above": "hollow, small guitar",
+   "moves": "hole microphones more",
+   "basis": "several"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1 to 4:1",
+   "range": "1.5:1 to 6:1",
+   "below": "no hold",
+   "above": "flat bed, all strums alike",
+   "moves": "5:1 and more only for a flat pop bed",
+   "basis": "several"
+  },
+  {
+   "name": "Attack",
+   "sweet": "10 to 25 ms",
+   "range": "5 to 50 ms",
+   "below": "limp strumming",
+   "above": "picks jump out",
+   "moves": "longer for picking, shorter for hard slaps",
+   "basis": "several"
+  },
+  {
+   "name": "Release",
+   "sweet": "50 to 150 ms",
+   "range": "30 ms to 1 s",
+   "below": "flutter on the ring",
+   "above": "acts as a plain level control",
+   "moves": "very long is fine on quick strumming if that is what you want",
+   "basis": "several"
+  },
+  {
+   "name": "Reduction on loud strums",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB, old pop tables 5 to 12",
+   "below": "uneven bed",
+   "above": "no life, noise and room come up",
+   "moves": "solo pieces 0 to 2",
+   "basis": "several"
+  },
+  {
+   "name": "De-esser on the pick",
+   "sweet": "2 to 4 dB at 5 to 10 kHz, release 20 to 50 ms",
+   "range": "1 to 8 dB",
+   "below": "ticks through the mix",
+   "above": "dull strings, lisping strums",
+   "moves": "nothing on nylon",
+   "basis": "once"
+  },
+  {
+   "name": "Early reflections as its room",
+   "sweet": "a burst of 20 ms, 20 ms late, 12 to 16 dB under",
+   "range": "10 to 80 ms long, 6 to 24 dB under",
+   "below": "pasted on",
+   "above": "boxy, too near a wall",
+   "moves": "add a tail of 1 to 1.5 s when it plays alone",
+   "basis": "once"
+  },
+  {
+   "name": "Level under one voice",
+   "sweet": "2 to 6 LU",
+   "range": "0 to 10 LU",
+   "below": "accompaniment leads",
+   "above": "voice stands naked",
+   "moves": "equal in instrumental lines",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With one voice: close your eyes and you hear one performer, not a voice and a separate track.",
+  "In a band: mute it and the groove loses its drive, but the bass doesn't get clearer.",
+  "No single note is more than about 3 dB louder than its neighbours on a slow scale.",
+  "The strum still has a pick at its start with the compressor on.",
+  "In mono the tone stays the same and only gets a little softer."
+ ],
+ "faults": [
+  {
+   "hear": "one low note roars",
+   "cause": "body resonance, or the microphone at the hole",
+   "fix": "2 to 4 dB, Q 3, at that note, or a moving band"
+  },
+  {
+   "hear": "honky, like a box",
+   "cause": "300 Hz and 800 Hz to 1.5 kHz too strong",
+   "fix": "cut 2 to 3 dB in each, wide"
+  },
+  {
+   "hear": "strumming sounds tired",
+   "cause": "attack too short",
+   "fix": "20 ms or more, half the reduction"
+  },
+  {
+   "hear": "ticks above everything",
+   "cause": "hard pick, bright microphone",
+   "fix": "de-esser at 5 to 10 kHz, or a softer pick in the next take"
+  },
+  {
+   "hear": "plastic, quacking tone",
+   "cause": "pickup track alone",
+   "fix": "cut 1.5 to 2.5 kHz by 3 to 5 dB, short reflections, or a microphone track"
+  },
+  {
+   "hear": "wide and hollow, thin in mono",
+   "cause": "two spaced microphones out of step",
+   "fix": "align, or use one. Then widen with a second take or a room"
+  },
+  {
+   "hear": "chords cover the words",
+   "cause": "same range of 1 to 4 kHz",
+   "fix": "dynamic cut keyed by the voice, or strum softer and higher on the neck"
+  },
+  {
+   "hear": "guitar disappears when the band enters",
+   "cause": "full tone that is now masked",
+   "fix": "no more level: higher low cut, +2 dB at 5 to 7 kHz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Second take",
+   "change": "Same part on another guitar, with a capo and other chord shapes, 90 % left and right. The widest and cleanest way for choruses."
+  },
+  {
+   "name": "High-strung layer",
+   "change": "The four low strings replaced by thin ones an octave up. Doubled with a normal guitar it gives sparkle without mud. Low cut at 250 Hz, 6 to 10 dB under the main take."
+  },
+  {
+   "name": "Reflections without a tail",
+   "change": "Mute the late part of a reverb and keep the first reflections. On this instrument it acts more like added top and body than like a room. Good when the mix has no place for a tail."
+  },
+  {
+   "name": "Two gentle stages",
+   "change": "A slow compressor for phrases (2:1, 2 dB) and a fast one for slaps (4:1, 2 ms, 2 dB). For players with a wide range (serial-compression)."
+  },
+  {
+   "name": "Parallel body",
+   "change": "A squeezed copy with its top cut at 4 kHz, 12 to 15 dB under. Holds up picked parts at low volume without dulling the pick."
+  },
+  {
+   "name": "On a stage",
+   "change": "Pickup, notch on the one note that feeds back (often 100 to 250 Hz), low cut at 100 Hz or more, a cover on the hole (feedback-and-monitors)."
+  }
+ ],
+ "notes": [
+  "The low cut of a solo guitar and of a strummed part in a pop chorus differ by two octaves. One preset for both is the most common mistake.",
+  "Automate between the jobs: many songs open with the guitar alone and add the band later. Move the low cut from 60 up to 150 Hz where the bass enters.",
+  "In one reworked song for voice and guitar the guitar got no tail at all, only the short burst of reflections. The voice alone had a plate. That keeps the guitar behind the voice without making it wet.",
+  "Presence lies at 2.5 to 5 kHz, jangle at 5 to 10 kHz, air above. With a singer lift the jangle and leave the presence.",
+  "New strings are bright for some hours only. If takes from two days don't match, a shelf of 1 to 3 dB from 6 kHz brings the older one near.",
+  "Nylon: little above 6 kHz, warm noise of nails and fingers. Low cut lower, no de-esser, attack 20 to 40 ms.",
+  "Banjo and mandolin: short, sharp, much 1 to 3 kHz. Attack 1 to 5 ms can help here, and a small room lengthens the note.",
+  "A stereo pair in front of one guitar is wide in solo and too large in a mix. Use half the width or one of the two channels."
+ ],
+ "related": [
+  "high-pass-filters",
+  "compressor-controls",
+  "de-essing",
+  "early-reflections",
+  "dynamic-eq",
+  "electric-guitars",
+  "acoustic-and-folk",
+  "doubles-and-layers"
+ ],
+ "terms": [
+  "steel string",
+  "nylon string",
+  "strumming",
+  "fingerpicking",
+  "finger squeak",
+  "pick noise",
+  "boom",
+  "piezo",
+  "pickup",
+  "Nashville tuning",
+  "high-strung",
+  "ukulele",
+  "mandolin",
+  "banjo"
+ ]
+}

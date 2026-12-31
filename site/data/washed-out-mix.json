@@ -1,0 +1,377 @@
+{
+ "slug": "washed-out-mix",
+ "title": "Washed-out mix",
+ "section": "faults",
+ "summary": "Everything swims. Attacks are soft, words run into each other and the front of the mix has moved back. Too much reverb or echo, too long, in the wrong range, or on the wrong parts.",
+ "choose": "Come here when muting the returns makes the mix clearer. If it does not, the blur has another cause: muddy-mix or crowded-mix. For ambient, dub and dream pop a wash is the style: keep one dry thing in front and use the numbers here as the outer edge.",
+ "why": "The ear judges distance by how loud the direct sound is against the room, and place by the first instant of a note. A tail that is still sounding when the next note comes covers exactly that instant. So the same amount of reverb is fine in a slow gap and a wash in a fast line. In a study of finished mixes each one whose reverb stood 9 LU or less under the whole was called too wet, and mixes judged too wet were liked less than mixes judged too dry.",
+ "steps": [
+  "Mute all reverb and delay returns for two bars of the fullest part. Clearer: the space is the fault, go on. Only smaller: the amount is right, look elsewhere.",
+  "Unmute, solo all returns together and read their loudness, then that of the whole mix. The aim is about 14 LU under it. If it is less than 9, lower all returns by the difference and listen again. That alone may be the cure.",
+  "Still wet with the returns muted? Then the reverb sits inside: presets of synths, samples with a printed tail, mix knobs on channel effects, a room in the recording, a compressor behind a reverb that lifts the tail. Switch them off one by one. Presets are the usual find.",
+  "Mute the sends of one part after another. Front parts (lead, kick, snare, bass) need the least: dry sound 15 to 20 dB over its own reverb. Middle parts 8 to 12, the back row 0 to 4. A mix in which all have the same amount has no front.",
+  "Fit the length to the gaps. Between two snares at 120 BPM lies 1 s, at 140 BPM 0.86 s. The tail should have fallen by about 20 dB when the same part plays again: decay time at most three times the gap, for a snare 0.5 to 0.9 s. Shorten until you hear a moment of rest before the next hit.",
+  "Filter the returns: low cut 200 Hz, in full mixes 250 to 400, high cut 5 to 8 kHz. If consonants still spit, -3 dB near 2 kHz.",
+  "Bring the starts out in front. Pre-delay (time before the reverb begins) of 20 to 60 ms on a lead, 40 to 100 on a voice. Or duck the return by 3 to 6 dB while the dry part sounds, release 150 to 300 ms, so that the room speaks in the gaps.",
+  "If the lead still needs size, swap its reverb for an echo in tempo, ducked by 4 to 10 dB. It leaves the starts clean.",
+  "Go through the song. Sends 2 to 4 dB down where parts enter, up where they leave. The last word or hit of a phrase may have the long tail."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "The second row is measured by you in a minute and gives the answer in numbers.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "All returns muted",
+     "clearer",
+     "too much space",
+     "go down this table"
+    ],
+    [
+     "The same",
+     "only smaller",
+     "the amount is right",
+     "muddy-mix or crowded-mix"
+    ],
+    [
+     "Returns alone against the whole mix",
+     "closer than 9 LU",
+     "too loud",
+     "down to about 14 LU under it"
+    ],
+    [
+     "Returns muted, still wet",
+     "tails remain",
+     "reverb in presets, samples or the recording",
+     "switch off, or a new dry attack"
+    ],
+    [
+     "Sends of one part muted",
+     "the front returns",
+     "that part was too wet",
+     "dry 15 to 20 dB over its reverb"
+    ],
+    [
+     "Stop the music",
+     "tail longer than the gap to the next hit",
+     "decay too long",
+     "at most three gaps long"
+    ],
+    [
+     "Low cut on the returns to 400 Hz",
+     "clearer, still deep",
+     "lows in the tail",
+     "keep 250 to 400 Hz"
+    ],
+    [
+     "Pre-delay 40 ms, or ducking",
+     "words and hits step out",
+     "tails cover the starts",
+     "keep it"
+    ],
+    [
+     "Compressor behind the reverb bypassed",
+     "dry again",
+     "it lifts the tail to the note",
+     "put it in front, or leave it out"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A snare and its tail at 120 BPM",
+   "basis": "worked",
+   "text": "Snare on 2 and 4, so one second between hits. Level of the reverb against the dry hit. The long loud tail is only 24 dB down when the next snare comes and never lets go. The short one is out of the way after half of the gap.",
+   "lines": [
+    {
+     "name": "Decay 2.5 s, 12 dB under",
+     "points": [
+      [
+       0,
+       -12
+      ],
+      [
+       999,
+       -36
+      ],
+      [
+       1000,
+       -12
+      ],
+      [
+       2000,
+       -36
+      ]
+     ],
+     "text": "gap filled"
+    },
+    {
+     "name": "Decay 0.8 s, 18 dB under",
+     "points": [
+      [
+       0,
+       -18
+      ],
+      [
+       560,
+       -60
+      ],
+      [
+       999,
+       -60
+      ],
+      [
+       1000,
+       -18
+      ],
+      [
+       1560,
+       -60
+      ],
+      [
+       2000,
+       -60
+      ]
+     ],
+     "text": "gap open"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Returns against the whole mix, before and after",
+   "basis": "estimate",
+   "text": "Loudness in the fullest part. The line between too wet and good comes from the study named below, the split between returns is ours.",
+   "unit": "LU against the whole mix",
+   "rows": [
+    {
+     "name": "Whole mix",
+     "db": 0,
+     "note": ""
+    },
+    {
+     "name": "Before: all returns together",
+     "db": -7,
+     "note": "too wet for nearly every listener"
+    },
+    {
+     "name": "After: all returns together",
+     "db": -14,
+     "note": "the aim"
+    },
+    {
+     "name": "After: long reverb",
+     "db": -17,
+     "note": "back row and lead, ducked"
+    },
+    {
+     "name": "After: echo of the lead",
+     "db": -19,
+     "note": "ducked by the lead"
+    },
+    {
+     "name": "After: short room",
+     "db": -21,
+     "note": "drums and middle parts"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "All returns against the whole mix",
+   "sweet": "about -14 LU",
+   "range": "-20 to -9 LU",
+   "below": "dry, parts stick to the speakers",
+   "above": "washed out: here the fault begins",
+   "moves": "ballads and ambient up, rap, metal and techno down",
+   "basis": "published"
+  },
+  {
+   "name": "Dry sound over its own reverb, front parts",
+   "sweet": "15 to 20 dB",
+   "range": "8 to 26 dB",
+   "below": "it moves back",
+   "above": "pasted on",
+   "moves": "voice in a ballad 10 to 14",
+   "basis": "estimate"
+  },
+  {
+   "name": "The same, back row",
+   "sweet": "0 to 4 dB",
+   "range": "-6 to +8 dB",
+   "below": "a cloud without a start",
+   "above": "it comes forward",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay against the gap to the next hit of the same part",
+   "sweet": "up to 2 times the gap",
+   "range": "0.5 to 3 times",
+   "below": "a tone colour, hardly a room",
+   "above": "the tail never ends",
+   "moves": "longer when the return is quiet or ducked",
+   "basis": "worked"
+  },
+  {
+   "name": "Low cut on returns",
+   "sweet": "200 Hz, 250 to 400 Hz in full mixes",
+   "range": "100 to 600 Hz",
+   "below": "fog",
+   "above": "thin hiss",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "High cut on returns",
+   "sweet": "5 to 8 kHz",
+   "range": "2 to 12 kHz",
+   "below": "a cushion",
+   "above": "spray behind every ess",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Pre-delay on a lead or voice",
+   "sweet": "40 to 100 ms, faster lines 20 to 60",
+   "range": "0 to 125 ms",
+   "below": "the tail sticks to the start",
+   "above": "a separate echo",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Return ducked by its dry part",
+   "sweet": "3 to 6 dB, release 150 to 300 ms",
+   "range": "2 to 12 dB",
+   "below": "no change",
+   "above": "the room jumps up after each word",
+   "moves": "echo 4 to 10 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sends in the fullest part against the emptiest",
+   "sweet": "2 to 4 dB lower",
+   "range": "0 to 8 dB lower",
+   "below": "wash in the chorus",
+   "above": "the room vanishes",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Muting the returns makes the mix smaller and not clearer.",
+  "Soloed returns read 10 to 16 LU under the mix in the fullest part.",
+  "Stop the music at any place: the tail has gone within about a second in fast music, two in slow.",
+  "Each word and each pick has a start you can hear at low volume.",
+  "You can still point at something that is dry."
+ ],
+ "faults": [
+  {
+   "hear": "dry now, but lifeless",
+   "cause": "all space went at once",
+   "fix": "one short room for the middle row, 10 to 12 dB under the dry parts"
+  },
+  {
+   "hear": "the lead is a printed file full of reverb",
+   "cause": "the start of the notes is smeared",
+   "fix": "a second layer on the same rhythm: noise only, decay 20 to 60 ms, high-passed at 3 kHz, just loud enough to mark the starts. Or a transient shaper with sustain at -3 to -6 dB"
+  },
+  {
+   "hear": "clear verse, drowned chorus",
+   "cause": "sends at one level",
+   "fix": "automate, 2 to 4 dB less"
+  },
+  {
+   "hear": "distorted unison lead fogs the bass",
+   "cause": "its tail carries lows",
+   "fix": "low cut on the return at 300 to 500 Hz, with a small peak at the corner if it should stay audible"
+  },
+  {
+   "hear": "quick lines turn to mush",
+   "cause": "echo and reverb on running sixteenths",
+   "fix": "dry, or a room under 0.4 s"
+  },
+  {
+   "hear": "returns are low, yet the mix is far away",
+   "cause": "the starts are soft, not the tails loud",
+   "fix": "slower compressor attack, more edge at 1 to 6 kHz"
+  },
+  {
+   "hear": "two sounds disappear when plucks come in",
+   "cause": "their starts are smeared and the plucks draw the ear",
+   "fix": "less delay on them, thin the plucks"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wet but near",
+   "change": "A very wet sound keeps its place if its start comes first and its range from 1 to 6 kHz stays clean: long pre-delay, ducked return, dry attack. In a concert hall most seats get 10 dB more room than direct sound and one can still point at the players."
+  },
+  {
+   "name": "One room fewer",
+   "change": "Two shared returns plus one echo for the whole song instead of an effect on each track. Often 3 dB less wash without a single send being changed."
+  },
+  {
+   "name": "Gate the tail",
+   "change": "A gated or reversed reverb gives size without a rest in the gap (gated-and-reverse-reverb)."
+  },
+  {
+   "name": "Wash as a style",
+   "change": "Compressor behind delay and reverb, low cut rising: the tail comes up to the note. Use it on one part, and keep drums and bass dry."
+  }
+ ],
+ "notes": [
+  "You hear less of a tail than its decay time says: with the return 20 dB under the hit, about a third to a half of the set time.",
+  "An earlier test found -9 LU best for single settings, the later study of whole mixes found about -14 as the point between too much and too little. Work between the two and lean to the dry end.",
+  "Folk and acoustic records with a cloudy first version mostly got better with less, and one real plate in place of several digital rooms.",
+  "Headphones make small tails easy to hear, speakers in a live room hide them. Decide on speakers, check on both."
+ ],
+ "refs": [
+  {
+   "name": "Perceptual evaluation and analysis of reverberation in multitrack music production, Journal of the Audio Engineering Society 65, 2017",
+   "url": "https://dspace.library.uvic.ca/server/api/core/bitstreams/bb2c7b52-aca8-45a1-b87f-f699d433aa31/content",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Intelligent audio production strategies informed by best practices, AES 53rd Conference, 2014",
+   "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The effects of early reflections on proximity, localization and loudness, Proceedings of the Institute of Acoustics 37(3), 2015",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/d_griesinger_the_effects_of_early_reflections_on_proximity_localization_and_loudness.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "reverb-sends",
+  "space-in-a-dense-mix",
+  "pre-delay-and-decay",
+  "reverb-eq-and-ducking",
+  "front-to-back",
+  "vocal-space",
+  "delay-as-space",
+  "muddy-mix"
+ ],
+ "terms": [
+  "washed out",
+  "too much reverb",
+  "too wet",
+  "blurry",
+  "drowned",
+  "distant",
+  "swimming",
+  "no attack",
+  "smeared"
+ ]
+}

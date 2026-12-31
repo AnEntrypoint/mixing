@@ -1,0 +1,714 @@
+{
+ "slug": "pop",
+ "title": "Pop",
+ "section": "styles",
+ "summary": "A complete mix plan for a sung song with modern drums: the voice first and loudest, a kick and bass that move, wide support that dips under the words, and a chorus that opens.",
+ "choose": "For songs in which a tune and its words are the point, over programmed or mixed drums, mostly at 90 to 130 beats a minute. When guitars are the wall of sound take rock, when the voice raps take hip-hop-and-trap, when it is one singer and one instrument take acoustic-and-folk, when the floor comes first take house-and-garage. If you only get the voice and a finished beat, see voice-over-a-finished-beat.",
+ "why": "Listeners follow a voice before anything else, and pop is mixed for small speakers, cars and earphones, where only the middle is sure to arrive. So the voice is held at one distance from the first word to the last, and all other parts are arranged around the 1 to 5 kHz in which words live. The rest of the work is contrast: verse narrow and near, chorus wide and full. Loudness is high in this music, so it is built up in single channels and parallel copies, not pressed out of the sum at the end.",
+ "steps": [
+  "Prepare: comp, tune and level the voice, clean its gaps (vocal-chain has the whole path). Groups: drums, bass, music, lead voice, backing voices, effects. Times at 120: beat 500 ms, eighth 250, dotted eighth 375, bar 2000.",
+  "Loop the last chorus. Bring in the voice alone at -12 dBFS peak and leave it. Then drums until snare and voice stand in one row, then bass, then chords. Others are built under the voice, never against it.",
+  "Kick and bass: decide which is in front. Kick forward with the bass thinned to make room, some sub left in it, is the usual present form. Kick weight 50 to 80 Hz, bass peak 1 to 3 dB under it, a dip of 3 to 6 dB on a held synth bass at each kick, back by the off-beat. If the bass has several layers, treat them as one track: a dynamic cut at 70 Hz of 2 to 4 dB holds the notes that swell.",
+  "Loudness of the voice from a second path: send the lead to a copy with about 20 dB of gain reduction and bring it up 15 to 20 dB under the lead. Soft syllables come up, loud ones hardly move. Do the same with drums: 12 to 15 dB of reduction, 12 to 15 dB under. You should miss them when muted and not hear them when on.",
+  "Room for the words: a dynamic cut (it works only while the voice sounds) on keys and guitars, 2 to 3 dB, wide, at about 900 Hz and at 2 kHz, and in very bright synths at 3 to 4 kHz. Listen to the voice: it steps forward without its fader.",
+  "Width: doubles 30 % each side, harmonies 50 to 100 %, chords in pairs at 50 to 80 %. Verse at about half of that. Nothing below 120 to 150 Hz is wide.",
+  "Space, less than you think: echo at an eighth or a quarter, low cut 300 to 400 Hz, ducked by the voice by 4 to 10 dB. A plate of 1.2 to 2.4 s with 60 to 100 ms of pre-delay (the gap before it begins), 15 to 20 dB under, with a de-esser in front of it. In a very dense song echoes alone do it.",
+  "Chorus: voice +0.5 to +1.5 dB, drum copies up by 2 dB, room microphones or a long clap room up, pads and stacks in, bass an octave fuller. Take 1 dB out of everything in the last bar before it. If the chorus still doesn't open, make the verse smaller.",
+  "Bus: 2:1, attack 10 to 30 ms, release automatic, 1 to 2 dB. Voice partly past it. Ride the level into it by no more than 1 dB between sections, or the compressor changes its character.",
+  "Check at a whisper: voice, snare, bass line. Then mono, phone, earphones, and the song from start to end once without stopping. Compare with two songs of this year at equal loudness."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the last chorus",
+   "basis": "estimate",
+   "text": "Each part alone on a loudness meter, against the lead voice. With all of them the voice lies about 3 LU under the whole mix. what-a-mix-does shows a general song in which the voice stands deeper in the band. In a verse with half the parts the same fader gives -2 to -1.5.",
+   "unit": "LU against the lead voice, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Lead voice",
+     "db": 0,
+     "note": "about -3 LU against the whole mix"
+    },
+    {
+     "name": "All drums together",
+     "db": -3.5,
+     "note": "kick and snare about -7 each"
+    },
+    {
+     "name": "Bass",
+     "db": -8,
+     "note": "reads low on this meter, peak 1 to 3 dB under the kick"
+    },
+    {
+     "name": "Backing voices",
+     "db": -9,
+     "note": "one wide wall"
+    },
+    {
+     "name": "Main chords: keys, guitar",
+     "db": -10,
+     "note": "-6 to -8 in a verse with little else"
+    },
+    {
+     "name": "Doubles of the lead",
+     "db": -10,
+     "note": "30 % left and right"
+    },
+    {
+     "name": "Reverbs and echoes, together",
+     "db": -13,
+     "note": "about 16 under the whole mix"
+    },
+    {
+     "name": "Second chords, arp",
+     "db": -14,
+     "note": "one idea, not three"
+    },
+    {
+     "name": "Hook sound, answer",
+     "db": -14,
+     "note": "-5 when the voice rests"
+    },
+    {
+     "name": "Pad, strings",
+     "db": -16,
+     "note": "chorus only"
+    },
+    {
+     "name": "Percussion, shaker",
+     "db": -17,
+     "note": "one side, against the hat"
+    },
+    {
+     "name": "Effects, risers",
+     "db": -19,
+     "note": "edges of sections"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places in the chorus",
+   "basis": "estimate",
+   "text": "From above. Only four things in the middle. In the verse draw the wide items in to about half.",
+   "items": [
+    {
+     "name": "Lead voice",
+     "pan": 0,
+     "width": 5,
+     "depth": 4,
+     "note": "bright, dry, echo behind it"
+    },
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 14,
+     "note": "mono"
+    },
+    {
+     "name": "Snare, clap",
+     "pan": 0,
+     "width": 20,
+     "depth": 18,
+     "note": "clap layers a little wide"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 5,
+     "depth": 22,
+     "note": "mono below 120 Hz"
+    },
+    {
+     "name": "Doubles",
+     "pan": 0,
+     "width": 35,
+     "depth": 16,
+     "note": "two takes, dull"
+    },
+    {
+     "name": "Harmonies left",
+     "pan": -75,
+     "width": 10,
+     "depth": 42,
+     "note": "two takes"
+    },
+    {
+     "name": "Harmonies right",
+     "pan": 75,
+     "width": 10,
+     "depth": 42,
+     "note": "two takes"
+    },
+    {
+     "name": "Keys",
+     "pan": -50,
+     "width": 20,
+     "depth": 40,
+     "note": "against the guitar"
+    },
+    {
+     "name": "Guitar",
+     "pan": 50,
+     "width": 15,
+     "depth": 40,
+     "note": "like brightness"
+    },
+    {
+     "name": "Hook sound",
+     "pan": 25,
+     "width": 25,
+     "depth": 26,
+     "note": "comes to the middle when the voice rests"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 95,
+     "depth": 82,
+     "note": "chorus only"
+    },
+    {
+     "name": "Plate and echo",
+     "pan": 0,
+     "width": 85,
+     "depth": 72,
+     "note": "in the gaps"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The voice group",
+   "basis": "estimate",
+   "text": "The lead channel, its copy and its space. The heavy copy, the de-esser in front of the reverb and small wet amounts are taught, the exact values are starting points.",
+   "blocks": [
+    {
+     "name": "Clip gain and tuning",
+     "set": "phrases within 6 dB, single notes corrected",
+     "why": "compressors work less"
+    },
+    {
+     "name": "EQ, cuts",
+     "set": "low cut 90 to 110 Hz, -2 to -3 dB at 250 to 400 Hz",
+     "why": "clear below"
+    },
+    {
+     "name": "Two compressors",
+     "set": "4:1 fast, then 2:1 to 3:1 slow, 3 to 5 dB each",
+     "why": "6 to 10 dB in all"
+    },
+    {
+     "name": "De-esser",
+     "set": "3 to 6 dB near 7 kHz",
+     "why": "before the lifts are too much"
+    },
+    {
+     "name": "EQ, lifts",
+     "set": "+2 dB at 4 kHz, +2 dB from 12 kHz",
+     "why": "words and air"
+    },
+    {
+     "name": "Heavy copy",
+     "set": "8:1 or more, 20 dB of reduction, -3 dB at 300 Hz, 15 to 20 dB under",
+     "why": "soft syllables stay with you"
+    },
+    {
+     "name": "Echo",
+     "set": "eighth, 300 Hz to 5 kHz, ducked 4 to 10 dB",
+     "why": "size without fog"
+    },
+    {
+     "name": "Plate",
+     "set": "de-esser first, pre-delay 80 ms, 1.8 s, 15 to 20 dB under",
+     "why": "depth"
+    },
+    {
+     "name": "Rides",
+     "set": "0.5 to 2 dB, chorus +1",
+     "why": "meaning"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "The voice has the largest share. Others keep their body and give up a slice where the words are.",
+   "rows": [
+    {
+     "name": "Kick",
+     "from": 45,
+     "to": 120,
+     "core": [
+      50,
+      80
+     ],
+     "note": "click 3 to 5 kHz"
+    },
+    {
+     "name": "Bass",
+     "from": 41,
+     "to": 700,
+     "core": [
+      70,
+      200
+     ],
+     "note": "a little thinner than alone, tone at 500 to 700 Hz"
+    },
+    {
+     "name": "Snare, clap",
+     "from": 150,
+     "to": 10000,
+     "core": [
+      180,
+      250
+     ],
+     "note": "and crack at 2 to 4 kHz"
+    },
+    {
+     "name": "Lead voice",
+     "from": 110,
+     "to": 16000,
+     "core": [
+      1000,
+      5000
+     ],
+     "note": "nothing else is loud here"
+    },
+    {
+     "name": "Keys, guitar",
+     "from": 180,
+     "to": 8000,
+     "core": [
+      300,
+      900
+     ],
+     "note": "dip at 900 Hz and 2 kHz under words"
+    },
+    {
+     "name": "Backing voices",
+     "from": 180,
+     "to": 9000,
+     "core": [
+      400,
+      2000
+     ],
+     "note": "less top than the lead"
+    },
+    {
+     "name": "Pad, strings",
+     "from": 250,
+     "to": 9000,
+     "core": [
+      400,
+      1500
+     ],
+     "note": "sides"
+    },
+    {
+     "name": "Hats, shaker",
+     "from": 500,
+     "to": 16000,
+     "core": [
+      8000,
+      12000
+     ],
+     "note": "above the esses, low in level"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Loudness over a song",
+   "basis": "estimate",
+   "text": "Short-term loudness against the last chorus, 120 beats a minute, by bars. The mix grows by about 5 LU, the voice by less than 4, so it stands further forward in the verse and is still on top in the chorus. Each chorus is a little fuller than the one before.",
+   "x": "bar",
+   "y": "LU, whole mix in the last chorus = 0",
+   "low": -14,
+   "high": 2,
+   "lines": [
+    {
+     "name": "Whole mix",
+     "points": [
+      [
+       1,
+       -7
+      ],
+      [
+       8,
+       -6.5
+      ],
+      [
+       9,
+       -5
+      ],
+      [
+       24,
+       -4.5
+      ],
+      [
+       25,
+       -3.5
+      ],
+      [
+       31,
+       -2.5
+      ],
+      [
+       32,
+       -5
+      ],
+      [
+       33,
+       -1
+      ],
+      [
+       48,
+       -1
+      ],
+      [
+       49,
+       -4
+      ],
+      [
+       64,
+       -3.5
+      ],
+      [
+       65,
+       -0.8
+      ],
+      [
+       80,
+       -0.8
+      ],
+      [
+       81,
+       -6
+      ],
+      [
+       88,
+       -3
+      ],
+      [
+       89,
+       0
+      ],
+      [
+       104,
+       0
+      ]
+     ],
+     "text": "verse -5, chorus -1, last 0"
+    },
+    {
+     "name": "Lead voice alone",
+     "points": [
+      [
+       9,
+       -6.7
+      ],
+      [
+       24,
+       -6.3
+      ],
+      [
+       25,
+       -5.3
+      ],
+      [
+       31,
+       -5
+      ],
+      [
+       32,
+       -6.8
+      ],
+      [
+       33,
+       -4
+      ],
+      [
+       48,
+       -4
+      ],
+      [
+       49,
+       -5.8
+      ],
+      [
+       64,
+       -5.5
+      ],
+      [
+       65,
+       -3.8
+      ],
+      [
+       80,
+       -3.8
+      ],
+      [
+       81,
+       -7.6
+      ],
+      [
+       88,
+       -5.2
+      ],
+      [
+       89,
+       -3.1
+      ],
+      [
+       104,
+       -3.1
+      ]
+     ],
+     "text": "about 1.7 under the mix in the verse, 3 in the chorus"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-3 to -1.5 LU",
+   "range": "-4.5 to -1 LU",
+   "below": "words need effort on a phone",
+   "above": "karaoke",
+   "moves": "a solo artist stands about 3.5 dB higher than a band. Award-nominated pop songs: 2.7 dB over all else",
+   "basis": "estimate"
+  },
+  {
+   "name": "Heavy copy of the lead under it",
+   "sweet": "15 to 20 dB, with about 20 dB of reduction",
+   "range": "10 to 30 dB",
+   "below": "flat voice, loud breaths",
+   "above": "no help",
+   "moves": "12 to 20 dB of reduction is taught more often for copies in general, see parallel-compression",
+   "basis": "once"
+  },
+  {
+   "name": "Dip in chords while the voice sounds",
+   "sweet": "2 to 3 dB at 900 Hz and 2 kHz, wide",
+   "range": "1 to 6 dB",
+   "below": "voice has to be raised",
+   "above": "chords seem to sink at each word",
+   "moves": "the places are from one hit, depth is ours",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb on the lead",
+   "sweet": "1.2 to 2.4 s, 15 to 20 dB under the dry voice",
+   "range": "0.5 to 3.5 s, 10 to 28 dB",
+   "below": "nearer or longer: voice walks back",
+   "above": "further: bare, can be right",
+   "moves": "2.4 s at 18 % and 5 to 10 % with a long gap are both found in hits",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass under the kick, peaks",
+   "sweet": "1 to 3 dB",
+   "range": "-1 to 6 dB",
+   "below": "bass covers the kick",
+   "above": "no warmth, thin verses",
+   "moves": "6 dB only with a kick that brings its own long bottom",
+   "basis": "estimate"
+  },
+  {
+   "name": "Duck of a held synth bass",
+   "sweet": "3 to 6 dB, back by the off-beat",
+   "range": "0 to 12 dB",
+   "below": "low end stands still",
+   "above": "pump, a style of its own",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bus compressor",
+   "sweet": "2:1, 1 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "no fault",
+   "above": "chorus gets smaller than the verse",
+   "moves": "a wanted pump needs 4 dB and more",
+   "basis": "several"
+  },
+  {
+   "name": "Verse under the last chorus",
+   "sweet": "3 to 6 LU short-term",
+   "range": "1 to 10 LU",
+   "below": "nothing opens",
+   "above": "verse is turned up in the car, chorus frightens",
+   "moves": "loud masters can keep this: half of the top songs had 3.7 to 6.8 LU of range",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sides under the middle, whole song",
+   "sweet": "about -8.5 LU, pop rather -8 to -6",
+   "range": "-11 to -5 LU",
+   "below": "narrow, demo-like",
+   "above": "voice weak, thin in mono",
+   "moves": "the first figure is the average of 54 hits. Pop was the widest of them, how far is our estimate",
+   "basis": "published"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter",
+   "sweet": "10 to 13 dB",
+   "range": "8 to 16 dB",
+   "below": "pressed already",
+   "above": "single snare or clap spikes: clip 3 to 5 dB",
+   "moves": "finished hits of 2010 and 2020: 9.3 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master",
+   "sweet": "about -8.3 LUFS integrated, loudest 3 s near -6",
+   "range": "-11 to -6 LUFS",
+   "below": "small beside others without levelling",
+   "above": "snare flat, voice hard",
+   "moves": "two thirds of top songs lie at -9.3 to -7.3. A quiet song may stay at -12",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "Someone who hears it once, softly, can repeat a line of the chorus.",
+  "At the change from verse to chorus the song gets wider and fuller, and the voice doesn't get smaller.",
+  "Mute the voice: a full but calm track with a hole in the middle.",
+  "The meter shows the lead 1.5 to 3 LU under the mix in every section.",
+  "In mono voice, kick, snare and bass are unchanged, the chorus gets smaller but keeps its chords.",
+  "With the bus chain bypassed at equal loudness the balance is the same. Only the last polish is missing."
+ ],
+ "faults": [
+  {
+   "hear": "voice is loud and still not clear",
+   "cause": "chords full at 1 to 3 kHz, or the voice is dull",
+   "fix": "dip in the chords first, then +1 dB at 4 kHz on the voice (buried-vocal)"
+  },
+  {
+   "hear": "chorus is no bigger than the verse",
+   "cause": "verse already has all width and all layers",
+   "fix": "verse narrower and 3 dB down, two parts muted, then open"
+  },
+  {
+   "hear": "many layers, small sound",
+   "cause": "each pad, arp and guitar covers the next",
+   "fix": "three supporting ideas at most, others muted or 6 dB lower"
+  },
+  {
+   "hear": "bright and tiring",
+   "cause": "voice, claps, synths and hats all lifted at 3 to 8 kHz",
+   "fix": "keep the lift on the voice only, -2 dB on the others (harsh-mix)"
+  },
+  {
+   "hear": "kick lost once the bass enters",
+   "cause": "both lifted at 60 Hz, no movement between them",
+   "fix": "duck, or let one own 60 Hz and the other 90 to 100"
+  },
+  {
+   "hear": "voice sounds pasted on",
+   "cause": "too dry and past the bus, no part shares its room",
+   "fix": "the same plate low on snare and keys, voice through a share of the bus"
+  },
+  {
+   "hear": "backing voices hiss",
+   "cause": "ten esses at once",
+   "fix": "low-pass 8 to 10 kHz or 8 to 12 dB of de-essing on the group"
+  },
+  {
+   "hear": "limiter makes the voice louder and the drums smaller",
+   "cause": "loudness was left to the end",
+   "fix": "clip snare and kick in their channels, copy of drums up, voice down 0.5 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pumping dance pop",
+   "change": "The bus compressor makes the pump itself: kick driven hard into it, no filter in its detector, 4 to 6 dB, release so that it is back before the next beat. It works only when the kick is clearly the loudest thing in the lows. Bass and kick may then both be lifted at 60 Hz, because the compressor keeps them apart. Layers of bass go to one track with a dynamic cut at 70 Hz."
+  },
+  {
+   "name": "Drums from bright and deep copies",
+   "change": "Kick and snare also feed two groups, one bright, one deep. Raise their share in the chorus instead of the drum fader. A room microphone may pump. The chorus grows in kind, not only in level."
+  },
+  {
+   "name": "Echo in place of reverb",
+   "change": "Hardly any reverb, eighth and quarter echoes on voice, keys and guitar. Wins in dense, fast songs."
+  },
+  {
+   "name": "Ballad",
+   "change": "Voice -2 to -1 LU, reverb 2 s and more at 10 to 14 dB under, pre-delay 80 to 100 ms, piano or guitar 5 to 7 LU under the voice, drums late in the song. Range 8 LU and more. Bus 1 dB."
+  },
+  {
+   "name": "Slow and bass-led",
+   "change": "Bass is the second voice, everything else stays above 200 Hz. Bass and guitar dip slightly at each kick, the voice has a plain old-style reverb. More on hip-hop-and-trap."
+  },
+  {
+   "name": "Whispered, very close",
+   "change": "Low cut only 70 Hz, 8 to 12 dB of compression in three stages, breaths kept, almost no room, band 3 dB lower. The master may be 2 to 3 LU quieter than others."
+  },
+  {
+   "name": "Hyper-bright, digital",
+   "change": "Voice tuned hard and an octave layered, clipped group sounds, 808 with drive, little depth. Keep one soft thing in it, or the ear closes after a minute."
+  }
+ ],
+ "notes": [
+  "Tone: the average slope of number one pop songs from 100 Hz to 10 kHz lies between hip-hop, which is brighter, and folk and jazz, which are clearly darker. The top differs by more than 10 dB between styles, so choose references from pop only.",
+  "Pop, rap and rock have the smallest gap between loud and soft moments of ten styles measured, and the strongest treble. A pop voice with 10 dB of level change sounds like a mistake there and would be normal in jazz.",
+  "Loud and lively is possible: loudness and range were hardly linked in the top songs of 2024. The loudest passage lay 2 to 4 LU over the average.",
+  "Ride before the bus compressor, not after it, when you want sections to press into it. 1 dB is plenty.",
+  "The print for mastering in one hit lay only 1 dB under the loudest approved version. If the artist knows the song with a limiter, send that version too, as a guide.",
+  "Send for mastering: main mix, voice +0.5 dB, voice -0.5 dB, instrumental, voice alone. See exporting-the-mix.",
+  "Myth: pop is loud because of the last limiter. It is loud because each part has few useless peaks, the lows are under control and the middle is full.",
+  "Left for mastering: 0.5 to 1.5 dB of tone, 2 to 4 dB of limiting, the ceiling. If the voice needs moving, it comes back to you."
+ ],
+ "refs": [
+  {
+   "name": "Lead-vocal level in recordings of popular music 1946 to 2020, Gerdes and Siedenburg, JASA Express Letters, April 2023",
+   "url": "https://www.geidai.ac.jp/~marui/course_enshu_2024/gerdes_siedenburg_202304.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Spectral Characteristics of Popular Commercial Recordings 1950 to 2010, AES convention paper, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Mastering trends in 2024, survey of 54 songs, iZotope, July 2024",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "From Data to Hits, Transilvania University of Brasov, 2025",
+   "url": "https://webbut.unitbv.ro/index.php/Series_VIII/article/download/11335/6760/20717",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Dynamic Range Across Music Genres, Kirchberger and Russo, Trends in Hearing, 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753356",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "vocal-chain",
+  "vocal-level",
+  "backing-vocals",
+  "levels-across-sections",
+  "parallel-compression",
+  "making-room-with-eq",
+  "mix-bus-chain",
+  "what-a-mix-does"
+ ],
+ "terms": [
+  "pop music",
+  "pop vocal",
+  "chart pop",
+  "dance pop",
+  "singer-songwriter pop",
+  "electropop",
+  "top 40",
+  "radio mix",
+  "indie pop"
+ ]
+}

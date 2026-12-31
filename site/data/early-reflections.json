@@ -1,0 +1,624 @@
+{
+ "slug": "early-reflections",
+ "title": "Early reflections",
+ "section": "space",
+ "summary": "The first echoes of a room, within about 80 ms. They give a dry sound a place, a body and some distance, without a tail that fills the gaps.",
+ "choose": "For dry samples, direct-recorded guitars and basses, modelled drums and close voices that seem pasted onto the mix, above all when it is too full for a tail. Also to move a part back without making it wet. Leave them off for a voice with sharp esses, for sounds recorded in a good room, and for everything that must hit straight from the front, like kick, sub and the lead of a hard dance track. For width alone use other means first (stereo-width, haas-and-micro-delay).",
+ "why": "An echo that comes within about 35 ms melts with its sound. It is not heard as an echo, but it changes body, loudness and place. Those between 10 and 50 ms say how far the source stands from us. What still rings at 50 to 160 ms and between the notes says how large the space is and surrounds us. So a sound can be made far without reverb, by strong early echoes and little tail, or near and yet spacious, by weak early echoes and more later energy. Under 10 ms the copies change the tone instead: they cancel some frequencies and lift others.",
+ "steps": [
+  "Put a reverb with separate early and late levels on a send, 100 % wet. Turn the tail fully down, so that only the first echoes are left. Without such a control take a room of the shortest decay, 0.1 to 0.3 s.",
+  "Feed it the dry part and solo the return. You should hear a short, slightly boxy double, not a room. Set size or length to 20 to 40 ms for a guitar, keys or a voice, 50 to 80 ms for drums.",
+  "Set the first echo to 5 to 20 ms after the sound with the pre-delay. Earlier colours the tone, later sounds like a big, empty room.",
+  "Cut the return under 150 to 200 Hz and take the top down from 8 to 10 kHz. Lower still for voices, since bright, tight reflections sharpen the esses.",
+  "Bring the return up from silence with the mix playing, until the part no longer seems pasted on. That is mostly 10 to 16 dB under the dry sound. At 6 dB under it the part has stepped back.",
+  "Pull the dry sound down by as much as the part got louder, then switch the return on and off. The part should gain a place and body, not level.",
+  "Fold to mono. If the tone turns hollow or nasal, change the first echo by a few ms or lower the return by 3 dB.",
+  "Add a tail only now, if at all, and only as much as the gaps can hold (pre-delay-and-decay)."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "The first 120 ms in a hall and in a small room",
+   "basis": "estimate",
+   "text": "Each peak is one echo, the sound itself stands at 0 ms. In the middle of a hall of 12 by 18 m and 6 m high the ceiling answers after about 30 ms, the walls after 40 and 60. The small room has all its strong echoes inside 25 ms. Times of the hall follow from its measures, levels and the small room are ours.",
+   "low": -36,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Hall",
+     "points": [
+      [
+       0,
+       -36
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -36
+      ],
+      [
+       30,
+       -36
+      ],
+      [
+       30,
+       -10
+      ],
+      [
+       30,
+       -36
+      ],
+      [
+       40,
+       -36
+      ],
+      [
+       40,
+       -12
+      ],
+      [
+       40,
+       -36
+      ],
+      [
+       60,
+       -36
+      ],
+      [
+       60,
+       -15
+      ],
+      [
+       60,
+       -36
+      ],
+      [
+       72,
+       -36
+      ],
+      [
+       72,
+       -17
+      ],
+      [
+       72,
+       -36
+      ],
+      [
+       88,
+       -36
+      ],
+      [
+       88,
+       -19
+      ],
+      [
+       88,
+       -36
+      ],
+      [
+       101,
+       -36
+      ],
+      [
+       101,
+       -21
+      ],
+      [
+       101,
+       -36
+      ],
+      [
+       114,
+       -36
+      ],
+      [
+       114,
+       -23
+      ],
+      [
+       114,
+       -36
+      ],
+      [
+       120,
+       -36
+      ]
+     ],
+     "text": "first echo at 30 ms: large, source close"
+    },
+    {
+     "name": "Small room",
+     "points": [
+      [
+       0,
+       -36
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -36
+      ],
+      [
+       4,
+       -36
+      ],
+      [
+       4,
+       -6
+      ],
+      [
+       4,
+       -36
+      ],
+      [
+       7,
+       -36
+      ],
+      [
+       7,
+       -8
+      ],
+      [
+       7,
+       -36
+      ],
+      [
+       9,
+       -36
+      ],
+      [
+       9,
+       -9
+      ],
+      [
+       9,
+       -36
+      ],
+      [
+       13,
+       -36
+      ],
+      [
+       13,
+       -11
+      ],
+      [
+       13,
+       -36
+      ],
+      [
+       17,
+       -36
+      ],
+      [
+       17,
+       -13
+      ],
+      [
+       17,
+       -36
+      ],
+      [
+       22,
+       -36
+      ],
+      [
+       22,
+       -15
+      ],
+      [
+       22,
+       -36
+      ],
+      [
+       27,
+       -36
+      ],
+      [
+       27,
+       -18
+      ],
+      [
+       27,
+       -36
+      ],
+      [
+       34,
+       -36
+      ],
+      [
+       34,
+       -22
+      ],
+      [
+       34,
+       -36
+      ],
+      [
+       43,
+       -36
+      ],
+      [
+       43,
+       -26
+      ],
+      [
+       43,
+       -36
+      ],
+      [
+       120,
+       -36
+      ]
+     ],
+     "text": "first echo at 4 ms: box around the sound"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What an echo does by its delay",
+   "basis": "published",
+   "text": "Borders are soft and move with the sound: clicks split earlier, strings later. The zones at 10 to 50 and 50 to 160 ms come from hall research, the first two rows are common knowledge of acoustics.",
+   "head": [
+    "After the sound",
+    "Heard as",
+    "Use"
+   ],
+   "rows": [
+    [
+     "0 to 1 ms",
+     "shift of place, comb tone",
+     "avoid"
+    ],
+    [
+     "1 to 10 ms",
+     "colour, hollow or thick, width between two sides",
+     "very low, or for a special tone"
+    ],
+    [
+     "10 to 50 ms",
+     "distance, body, still one sound",
+     "push a part back, glue samples"
+    ],
+    [
+     "50 to 100 ms",
+     "a squashed, busy drum room, single echoes on clicks",
+     "drums, handclaps"
+    ],
+    [
+     "50 to 160 ms, dense",
+     "space around the listener",
+     "late part of a reverb"
+    ],
+    [
+     "over 100 ms, alone",
+     "a second sound, gated room",
+     "rhythm, never one strong echo by accident"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Three depths with one reverb",
+   "basis": "published",
+   "text": "A recipe of a sample maker for dry orchestra samples. Share means early part against tail. It lengthens the pause with distance. A real hall shortens it, so keep the shares and the top, and try both orders for the pause.",
+   "head": [
+    "Row",
+    "Pre-delay",
+    "Share of early reflections",
+    "Top of the reverb ends at"
+   ],
+   "rows": [
+    [
+     "Near",
+     "0 ms",
+     "75 %",
+     "10 kHz"
+    ],
+    [
+     "Middle",
+     "about 25 ms",
+     "50 %",
+     "5 kHz"
+    ],
+    [
+     "Far",
+     "about 50 ms",
+     "25 %",
+     "3 kHz"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Return of early reflections",
+   "basis": "estimate",
+   "text": "For instruments and for a voice. The voice loses more top, because tight reflections make esses sharper.",
+   "curves": [
+    {
+     "name": "Instruments",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 180,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 9000,
+       "slope": 6
+      }
+     ]
+    },
+    {
+     "name": "Voice",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 200,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 6500,
+       "db": -4,
+       "q": 1
+      },
+      {
+       "shape": "low-pass",
+       "hz": 7000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Time span of the first reflections",
+   "sweet": "10 to 80 ms",
+   "range": "5 to 100 ms",
+   "below": "comb tone, a box",
+   "above": "single echoes",
+   "moves": "shorter for a small room",
+   "basis": "published"
+  },
+  {
+   "name": "Length of an early part used alone",
+   "sweet": "20 to 50 ms for a small space, 50 to 100 ms for an energetic drum room",
+   "range": "10 to 100 ms",
+   "below": "colour only",
+   "above": "sounds gated",
+   "moves": "longer for slow hits",
+   "basis": "published"
+  },
+  {
+   "name": "Length of an early part that feeds the tail",
+   "sweet": "10 to 50 ms",
+   "range": "5 to 200 ms",
+   "below": "the tail starts thin",
+   "above": "the tail blooms slowly, like a cathedral",
+   "moves": "150 ms and more for pads",
+   "basis": "published"
+  },
+  {
+   "name": "One strong single reflection",
+   "sweet": "inside 35 ms",
+   "range": "up to 80 ms",
+   "below": "comb tone under 10 ms",
+   "above": "a double image from about 80 to 100 ms",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Early reflections under the dry sound, to place it",
+   "sweet": "10 to 16 dB",
+   "range": "6 to 24 dB",
+   "below": "still pasted on",
+   "above": "boxy, the part has moved back",
+   "moves": "6 to 10 dB when you want it back",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut of the return",
+   "sweet": "150 to 200 Hz",
+   "range": "100 to 400 Hz",
+   "below": "boxy lows, thin or boomy in mono",
+   "above": "a click behind the sound",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Guitar in a song with voice",
+   "sweet": "a burst of 20 ms, starting after 20 ms, narrowed",
+   "range": "10 to 40 ms",
+   "below": "glued to the speaker",
+   "above": "a small bathroom",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bright ambience for a voice",
+   "sweet": "under 100 ms, no pause, low cut",
+   "range": "30 to 150 ms",
+   "below": "comb tone",
+   "above": "an audible room",
+   "moves": "de-ess the send firmly",
+   "basis": "once"
+  },
+  {
+   "name": "Woodwind and small brass",
+   "sweet": "about 10 ms of pre-delay on an early patch",
+   "range": "5 to 20 ms",
+   "below": "boxy",
+   "above": "too far for a small group",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Short taps as a room",
+   "sweet": "3 ms middle, 5 ms left, 7 ms right, 50 % feedback, low cut 180 Hz, 10 dB or more under the dry",
+   "range": "1 to 12 ms",
+   "below": "comb tone from 500 Hz",
+   "above": "echo in clicks",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "On and off at the same level: the part moves from the speaker into a room, and its notes are as short as before.",
+  "The gaps between the notes stay silent.",
+  "Bypass it for a minute, then switch it on: the part belongs to the others again.",
+  "In mono the tone changes only a little.",
+  "No click, rimshot or consonant is heard twice."
+ ],
+ "faults": [
+  {
+   "hear": "hollow or nasal tone",
+   "cause": "strong copies under 10 ms after the sound",
+   "fix": "first echo later than 10 ms, 4 dB lower, or uneven spacing"
+  },
+  {
+   "hear": "boxy, like a cupboard",
+   "cause": "size too small, too loud, no low cut",
+   "fix": "size up, low cut 200 Hz, dip of 3 dB at 400 to 600 Hz"
+  },
+  {
+   "hear": "esses get sharp",
+   "cause": "bright, tight reflections",
+   "fix": "high cut at 5 to 7 kHz, or none on the voice"
+  },
+  {
+   "hear": "a flutter behind claps and rims",
+   "cause": "few, evenly spaced echoes",
+   "fix": "more diffusion, uneven spacing, a larger size"
+  },
+  {
+   "hear": "the part went back though it should stay",
+   "cause": "strong energy at 10 to 50 ms",
+   "fix": "6 dB less early, let a little tail do the space"
+  },
+  {
+   "hear": "plate-like and too far",
+   "cause": "early part switched off, tail loud",
+   "fix": "some early back in, less tail"
+  },
+  {
+   "hear": "sampled orchestra blurs",
+   "cause": "the library already holds its hall",
+   "fix": "tail only, early part off"
+  },
+  {
+   "hear": "you hear nothing of it in your room",
+   "cause": "the room answers by itself and covers it",
+   "fix": "check on headphones, then at low volume on speakers"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Without a reverb unit",
+   "change": "A delay with several taps at uneven times, for instance 11, 17, 23, 31 and 41 ms, falling by 2 to 3 dB each, spread left and right, no feedback, 12 dB under the dry sound. Uneven spacing avoids one ringing tone."
+  },
+  {
+   "name": "Micro taps",
+   "change": "Three taps at 3, 5 and 7 ms with half of the signal fed back. Gives an ambience right at the source. In mono it combs from about 70 to 170 Hz on upward, so keep it low and cut its lows."
+  },
+  {
+   "name": "Sampled first echoes",
+   "change": "An impulse response of a real room, faded out after 60 to 80 ms, and a calculated tail behind it if needed, see reverb-types."
+  },
+  {
+   "name": "Move music back under speech",
+   "change": "A copy of the music stem that holds only early reflections. Blend it in while people talk: the orchestra seems about 11 m farther away at nearly the same loudness, and needs less turning down."
+  },
+  {
+   "name": "Drum room from a dry kit",
+   "change": "Early part of 60 to 90 ms, fed by snare and toms, compressed hard, low cut at 150 Hz. Energy of a room, gone before the next hit, see overheads-and-rooms."
+  },
+  {
+   "name": "Space from the patch itself",
+   "change": "A few detuned copies, a little noise and a faint release in a synth sound do the same as diffusion, and the front stays dry. For short hits. Long pads do not need it."
+  }
+ ],
+ "notes": [
+  "On acoustic guitar, overheads, digital piano or strings early reflections work more like body and a lift of the treble than like a room. Judge them against a small EQ move.",
+  "In a great hall the first seven reflections arrive within about 70 ms at a seat 26 m from the stage. Halfway to the wall the first comes after 11 ms, the second after 39 ms.",
+  "A few ms of gap says small room, or a source far away. 30 to 60 ms says large room with the source close.",
+  "Two facts seem to clash: reflections push a sound back, and near parts get the largest share of them. They fit when you look at amounts. A near part has little reverb in all, and most of that little is early. A far part has much of both.",
+  "The spacing decides on tone: the first hole of an added copy lies, in Hz, at 500 divided by its delay in ms. 3 ms gives 167 Hz, 5 ms 100 Hz, 7 ms 71 Hz.",
+  "A resonant or modelled drum also gains from a little of a big room. Cut its lows first, or they ring on.",
+  "Your own room adds reflections to all you hear, and rings 0.2 to 0.4 s even when treated well. Ambience shorter than that is masked by it on speakers, see room-treatment.",
+  "Give all parts of one group the same early pattern but different amounts. Different patterns sound like different rooms.",
+  "Myth: early reflections are a kind of stereo widening. They widen because left and right differ, and in mono that part is lost. Set them for place, and take width from panning."
+ ],
+ "refs": [
+  {
+   "name": "The importance of the direct to reverberant ratio, Proceedings of the Institute of Acoustics 30(6), 2008",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/d_griesinger_the_importance_of_the_direct_to_reverberant_ratio_in_the_perception_of_distance_localisa.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Concert hall design: new findings, Proceedings of the Institute of Acoustics 36(3), 2014",
+   "url": "https://www.ioa.org.uk/system/files/proceedings/ll_beranek_concert_hall_design_new_findings.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Concert hall acoustics: 25 years of experience, Proceedings of the Institute of Acoustics 10(2), 1988",
+   "url": "https://www.ioa.org.uk/system/files/publications/LL%20BERANEK%20CONCERT%20HALL%20ACOUSTICS%2025%20YEARS%20OF%20EXPERIENCE.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Auditorium acoustics, CCRMA, Stanford University, 1999",
+   "url": "https://ccrma.stanford.edu/CCRMA/Courses/152/auditorium_acoustics.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The early controls of a room reverb, maker's note, 18 May 2011, changed 2025",
+   "url": "https://valhalladsp.com/?p=773",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Reverberation and placement, help page of a sample library maker, 6 November 2019",
+   "url": "https://orchestraltools.helpscoutdocs.com/article/128-reverbation-and-placement",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Rec. ITU-R BS.1116-3, section 8.2.3, February 2015",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "front-to-back",
+  "reverb-controls",
+  "haas-and-micro-delay",
+  "pre-delay-and-decay",
+  "reverb-types",
+  "overheads-and-rooms",
+  "acoustic-guitar",
+  "mono-compatibility"
+ ],
+ "terms": [
+  "first reflections",
+  "ambience",
+  "room sound",
+  "ER",
+  "early late mix",
+  "comb filter",
+  "taps",
+  "small room",
+  "body",
+  "placement",
+  "pasted on",
+  "dry samples"
+ ]
+}

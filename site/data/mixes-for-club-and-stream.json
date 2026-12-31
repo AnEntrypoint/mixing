@@ -1,0 +1,455 @@
+{
+ "slug": "mixes-for-club-and-stream",
+ "title": "Mixes for club and stream",
+ "section": "handover",
+ "summary": "One mix has to work on a wall of subwoofers in mono and on a phone at whisper level. What each place does to your sound, what to check for it, and where two versions are worth the trouble.",
+ "choose": "In the last third of a mix, when you know where it will be heard. One good mix for all places is the normal case. Make a second version only when a place asks for something that harms the other: a film or cinema mix, a set of your own on a large system, a short edit. How loud each file is delivered is a matter for the mastering guide.",
+ "why": "A club splits the sound: everything under about 90 Hz comes from separate cabinets whose level the house decides, often in mono, and the DJ can take away all below 200 Hz with one knob. A phone plays little under 500 Hz and sums left and right. Streaming levels loud and soft tracks, a DJ set doesn't. So the same three things save you in both worlds: lows that are clean and in the middle, a bass line and a beat that also speak above 200 Hz, and nothing important that lives only in the sides.",
+ "steps": [
+  "Name the main place and the second one. Set a reference for each: a finished track that you know from a dance floor, and one that you know from a phone.",
+  "Lows for the club: put everything below 120 Hz in the middle, and check with the meter that left and right agree there (correlation +0.9 or more). Shift or shorten kick and bass until they don't cancel. A lift with EQ doesn't mend a cancellation (kick-and-bass-phase).",
+  "Don't add sub for the club. The house already does. Judge the lows against the reference, not against the feeling that a club needs more.",
+  "Give the kick a second leg: weight at 50 to 60 Hz comes from the subs, but the part at 100 to 120 Hz and the click come from the main speakers. A kick that lives only below 80 Hz is as loud as the house sets its subs.",
+  "Take the lows away as a DJ would: high-pass the mix at 200 Hz. Beat, hook and groove must still be understood. Then harmonics for the bass line are in place too (harmonics-for-small-speakers).",
+  "Fold to mono and play it from a phone. Leads with heavy width are the first to go. Bring them back with a dry middle layer. Nothing that the song needs stands hard on one side, for in a wide room half of the people hear only one stack.",
+  "Look for sharpness at 2 to 4 kHz and at 6 to 9 kHz at a brisk level for two minutes. What is slightly sharp at your desk hurts at 100 dB.",
+  "Check at whisper level and in noise: voice or lead, snare and bass line must stay. Long soft passages vanish in a train. If the piece lives from them, keep them and accept it.",
+  "For DJs: a start and an end of 16 to 32 bars with a plain beat, no voice, no full bass line. It can be a separate extended version, and the stream gets the short one.",
+  "Hear it on a large system before doors open, or ask someone who plays. Compare with the other tracks there, never with your desk. What is odd in every track is the room, what is odd only in yours is your mix."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "What each place plays",
+   "basis": "estimate",
+   "text": "Where the sound comes from. The reach of the club subs and the point of the DJ's low knob are published, the small devices are typical values.",
+   "rows": [
+    {
+     "name": "Club subwoofers",
+     "from": 20,
+     "to": 95,
+     "core": [
+      35,
+      85
+     ],
+     "note": "separate level, mostly mono, set by the house"
+    },
+    {
+     "name": "Club main speakers",
+     "from": 95,
+     "to": 18000,
+     "core": [
+      100,
+      12000
+     ],
+     "note": "upper part of the kick, everything else"
+    },
+    {
+     "name": "Gone when the DJ cuts the lows",
+     "from": 20,
+     "to": 200,
+     "note": "low knob turns at 180 to 200 Hz and can take all"
+    },
+    {
+     "name": "Good earphones",
+     "from": 25,
+     "to": 16000,
+     "core": [
+      40,
+      12000
+     ],
+     "note": "deep and wide, but noise from outside covers the lows"
+    },
+    {
+     "name": "Laptop",
+     "from": 200,
+     "to": 15000,
+     "core": [
+      400,
+      10000
+     ],
+     "note": "bass only by its harmonics"
+    },
+    {
+     "name": "Phone",
+     "from": 400,
+     "to": 14000,
+     "core": [
+      800,
+      8000
+     ],
+     "note": "often one speaker, both sides summed"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "The same mix in two places",
+   "basis": "estimate",
+   "text": "What a dance system tuned with a strong low lift does, and what a phone leaves. Live engineers report lifts of 4 to 6 dB below 50 to 70 Hz for rock and more for electronic music. Whoever mixes extra sub for the club gets it twice.",
+   "curves": [
+    {
+     "name": "Dance system",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 65,
+       "db": 6
+      }
+     ]
+    },
+    {
+     "name": "Phone",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 800,
+       "slope": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What becomes of the level",
+   "basis": "published",
+   "text": "Worked out from the rules that Spotify publishes: louder files are turned down, softer ones raised only as long as 1 dB of peak room is left. Only its Loud setting limits. Without levelling, as in a DJ set, a download or its web player, the file plays as it is.",
+   "head": [
+    "File",
+    "As it is",
+    "Default, -14",
+    "Quiet, -19",
+    "Loud, -11"
+   ],
+   "rows": [
+    [
+     "Loud master, -8 LUFS, peak -1 dBTP",
+     "-8",
+     "-14, peak -7",
+     "-19",
+     "-11"
+    ],
+    [
+     "Open master, -12 LUFS, peak -1 dBTP",
+     "-12",
+     "-14, peak -3",
+     "-19",
+     "-11, limited by 1 dB"
+    ],
+    [
+     "Soft piece, -20 LUFS, peak -5 dBTP",
+     "-20",
+     "-16, no more room",
+     "-19",
+     "-11, limited by several dB"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "One mix, two sets of checks",
+   "basis": "estimate",
+   "text": "Most lines serve both places.",
+   "head": [
+    "",
+    "Club",
+    "Stream and phone"
+   ],
+   "rows": [
+    [
+     "Lows",
+     "mono below 120 Hz, no added sub",
+     "bass line heard above 200 Hz"
+    ],
+    [
+     "Kick",
+     "weight at 50 to 60 Hz and a part at 100 to 120 Hz",
+     "click or tone at 1 to 4 kHz"
+    ],
+    [
+     "Tails in the lows",
+     "short, the room adds its own; open air is dry",
+     "may be longer"
+    ],
+    [
+     "Width",
+     "no lead that lives only in the sides",
+     "the same"
+    ],
+    [
+     "Top end",
+     "sharp hats hurt at 100 dB",
+     "coding dulls and swirls cymbals"
+    ],
+    [
+     "Contrast",
+     "long breaks work, everybody listens",
+     "very soft passages are lost in noise"
+    ],
+    [
+     "Start",
+     "16 to 32 bars of beat",
+     "the song begins within 5 to 15 seconds"
+    ],
+    [
+     "Level",
+     "its own loudness counts against its neighbours",
+     "levelled, peaks count more"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Mono below",
+   "sweet": "120 Hz",
+   "range": "90 to 150 Hz",
+   "below": "side bass lost or patchy on the floor",
+   "above": "the bass range gets narrow",
+   "moves": "higher where the bass itself is wide",
+   "basis": "several"
+  },
+  {
+   "name": "Correlation below 120 Hz",
+   "sweet": "+0.9 to +1",
+   "range": "+0.5 to +1",
+   "below": "lows cancel in mono",
+   "above": "cannot be higher",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift of the lows for the club",
+   "sweet": "0 dB against the reference",
+   "range": "-1 to +1 dB",
+   "below": "thin where the house adds none",
+   "above": "booms, limiters of the system work, no kick left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Second leg of the kick",
+   "sweet": "100 to 120 Hz, a few dB under the weight",
+   "range": "90 to 150 Hz",
+   "below": "weight depends on the house's subs",
+   "above": "knocks, bass covered",
+   "moves": "80 to 110 Hz is the weight itself in drum and bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Test cut in place of the DJ's knob",
+   "sweet": "200 Hz, 24 dB an octave",
+   "range": "180 to 250 Hz",
+   "below": "lows still help",
+   "above": "you judge a radio",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Plain beat at start and end, extended version",
+   "sweet": "16 to 32 bars",
+   "range": "8 to 64 bars",
+   "below": "hard to mix in",
+   "above": "people wait",
+   "moves": "fast styles count in 32",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loss of the whole mix in mono",
+   "sweet": "0.1 to 1 LU",
+   "range": "up to 1.5 LU",
+   "below": "no width",
+   "above": "parts vanish in mono rooms and on phones",
+   "moves": "a single wide supporting part up to 3 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of a club master, techno",
+   "sweet": "-8 to -6 LUFS",
+   "range": "-12 to -5 LUFS",
+   "below": "the DJ has to add gain",
+   "above": "dull on the big system, which limits again",
+   "moves": "each style has its own zone",
+   "basis": "once"
+  },
+  {
+   "name": "Own-set version",
+   "sweet": "2 to 3 dB more peak at the same average level",
+   "range": "up to 5 dB",
+   "below": "no difference",
+   "above": "sticks out or hits the system's limiter",
+   "moves": "only with the engineer informed",
+   "basis": "estimate"
+  },
+  {
+   "name": "File for the booth",
+   "sweet": "AIFF or WAV, 44.1 or 48 kHz, 16 or 24-bit",
+   "range": "no 32-bit float, no 96 kHz, FLAC only on newer players",
+   "below": "a coded file under 256 kbit/s sounds rough on a large system",
+   "above": "the player may refuse it",
+   "moves": "",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "With everything below 200 Hz gone you still know which track it is.",
+  "From a phone in mono you can sing the bass line and the hook.",
+  "Beside two tracks of the style the lows are neither louder nor softer, on headphones and on a large system.",
+  "After two minutes at a brisk level nothing hurts.",
+  "The same file needs no apology in either place."
+ ],
+ "faults": [
+  {
+   "hear": "huge at home, booming in the club",
+   "cause": "sub was added for the club and the house added it again",
+   "fix": "back to the level of the reference (sub-level)"
+  },
+  {
+   "hear": "the kick is gone on one system",
+   "cause": "it lives only below 80 Hz, or it cancels with the bass in mono",
+   "fix": "part at 100 to 120 Hz, check phase in mono (lost-kick)"
+  },
+  {
+   "hear": "bass strong here, missing two steps further",
+   "cause": "subs on the left and right cancel in places, and stereo bass adds more holes",
+   "fix": "mono lows. The rest is the room's doing"
+  },
+  {
+   "hear": "the lead vanishes on the phone",
+   "cause": "width made by delay or opposite phase",
+   "fix": "a dry layer in the middle, less width (mono-compatibility)"
+  },
+  {
+   "hear": "loud file, small on the big system",
+   "cause": "it was flattened, and the system's limiter flattens it again",
+   "fix": "2 to 3 dB more peak"
+  },
+  {
+   "hear": "quieter than its neighbours on a service",
+   "cause": "a long low rumble or single peaks leave no room to raise it",
+   "fix": "tame the peaks, clean the lows (loudness-while-mixing)"
+  },
+  {
+   "hear": "cymbals swirl and crackle online",
+   "cause": "coding, with peaks close to full scale and a very bright top",
+   "fix": "peak at -2 dBTP, 1 dB less above 10 kHz, upload lossless"
+  },
+  {
+   "hear": "the low end turns to mud in a hall",
+   "cause": "long low tails meet the room's own reverb",
+   "fix": "low cut on returns at 200 Hz or more, shorter kick and bass"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One mix",
+   "change": "Built for the club, checked on the phone. Works for nearly all music that has a beat, and saves a second round of checks."
+  },
+  {
+   "name": "Two edits of one mix",
+   "change": "Same sound, other form: an extended version for DJs, a short one for listening. The difference is arrangement, the mix stays untouched. The arrangement guide covers it."
+  },
+  {
+   "name": "Aim at the floor alone",
+   "change": "Some makers of festival music ignore service figures altogether: their music is played at events, where the desk sets the level. Their aim is finished tracks of the same kind. Good if few people will stream it."
+  },
+  {
+   "name": "Separate mix for the cinema",
+   "change": "A film version keeps heavy sub and the full distance between soft and loud. For an album, heard at home and on earbuds, both are reduced in a mix of their own."
+  },
+  {
+   "name": "Club version from groups",
+   "change": "Lower the reverb of bass and drums by 2 dB, tighten the lows, leave the rest. An hour of work when the first test on a large system was too wet."
+  }
+ ],
+ "notes": [
+  "Many clubs sum the signal to mono or feed the subs in mono, others don't. Prepare for mono and enjoy stereo.",
+  "A large lift of the DJ's low knob, up to 6 dB, uses up all the headroom. It is no substitute for lows that fit.",
+  "Subs 6 m apart leave deep gaps across the floor, at 3.7 m the gaps lie at 70 and 100 Hz while 40 Hz stays even, side by side they cover evenly. That is why the same bass is judged so differently from place to place.",
+  "The best teacher is the floor: watch which sounds and changes people react to, and take that home.",
+  "Six minutes take about 63 MB as WAV or AIFF, 35 to 40 as FLAC, 14 as MP3 at 320 kbit/s. A DJ shop's magazine calls MP3 at 128 to 192 kbit/s unfit for a club. Effects and a second coding in a set make it worse.",
+  "What a distributor names for a large DJ shop: WAV, at least 44.1 kHz, 16 or 24-bit, peaks under 0 dBFS, no loudness figure.",
+  "Services ask for headroom because of their encoders: 1 dB, or 2 for loud files. The gain of the stream itself does no harm.",
+  "Loudness of charting dance music: -8.3 LUFS on average over the song, -6.1 in the loudest passage. The one with the longest break had the lowest average, not the weakest drop."
+ ],
+ "refs": [
+  {
+   "name": "Loudness normalization on Spotify, Spotify for Artists",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Dance subwoofer F221, product page, Funktion-One (20 to 85 Hz)",
+   "url": "https://www.funktion-one.com/product/f221",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Night club system, design library, Biamp (crossover at 95 Hz)",
+   "url": "https://support.biamp.com/Design_Library/Hospitality/Night_club_system_with_Tesira_and_Community_audio",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Xone:96 user guide, Allen & Heath (EQ corner points)",
+   "url": "https://support.allen-heath.com/hc/en-gb/articles/43053562464017-Xone-96-User-Guide",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "DJM-V10-LF operating instructions, Pioneer DJ",
+   "url": "https://www.adorama.com/col/productManuals/PIDJMV10LF.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "File formats of DJ players, compiled from manuals",
+   "url": "https://github.com/joeselway/Pioneer-DJ-File-Formats",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Flat or tilted? Approaches to system tuning, ProSoundWeb",
+   "url": "https://www.prosoundweb.com/flat-or-tilted-a-variety-of-approaches-to-the-system-tuning-process/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Bass in its place, Sound On Sound (spacing of subs)",
+   "url": "https://www.soundonsound.com/techniques/bass-place",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "What is the best audio format for DJs?, Beatportal",
+   "url": "https://www.beatportal.com/articles/798615-what-is-the-best-audio-format-for-djs",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Beatport requirements, LabelGrid Help",
+   "url": "https://help.labelgrid.com/en/distribution/beatport-requirements/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Analysis of ten charting dance songs, iZotope",
+   "url": "https://www.izotope.com/en/learn/dance-electronic-analysis",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "low-end-in-mono",
+  "small-speaker-check",
+  "translation",
+  "loudness-while-mixing",
+  "dj-levels",
+  "sub-level",
+  "kick-and-bass-phase",
+  "exporting-the-mix"
+ ],
+ "terms": [
+  "club mix",
+  "festival system",
+  "phone speaker",
+  "streaming",
+  "extended mix",
+  "DJ friendly",
+  "PA",
+  "mono club",
+  "big system",
+  "normalisation"
+ ]
+}

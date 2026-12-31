@@ -1,0 +1,465 @@
+{
+ "slug": "rap-vocals",
+ "title": "Rap vocals",
+ "section": "voice",
+ "summary": "A rapped voice in front of a heavy beat: close, dry, even and sharp in its rhythm, with doubles on the key words and ad-libs beside it.",
+ "choose": "For rap, trap, drill and grime, for spoken hooks, and for any voice whose rhythm counts more than its pitch. A melodic, tuned lead over a trap beat is half sung: take the times of vocal-compression and the space of vocal-space, and the low cut and doubles from here. If you have the beat only as one stereo file, read voice-over-a-finished-beat as well.",
+ "why": "Rap packs up to ten syllables into a second, and the listener wants all of them over a beat whose sub and hats fill both ends of the range. So the voice lives in the middle: little chest, clear consonants, hardly any tail. A short release lets the compressor recover between syllables, which makes the voice even and also gives it drive. Reverb would fill the gaps in which the rhythm of the words lies.",
+ "steps": [
+  "Edit first. Cut the gaps between lines, keep breaths that belong to the flow and lower them by 3 to 6 dB, take out the rest. Level lines and single words on the clip to within 4 to 6 dB. Check words that lie behind the beat by accident, but leave a laid-back flow as it is.",
+  "Low cut: start at 100 Hz, 18 dB an octave, and raise it with the beat running until the voice gets small, then go back a little. Over a beat with a long low bass it may end at 130 Hz and higher. Listen for the sub: it should get firmer when the voice comes in, not softer.",
+  "Clear the middle: -2 to -4 dB near 500 Hz against the box, wide. Body lies at 300 to 600 Hz too, so stop when it turns nasal or thin.",
+  "Compress in two steps. First 4:1, attack 1 to 5 ms, 2 to 4 dB on peaks. Then 2:1, attack 10 ms, 3 to 5 dB on nearly each word. Release about a 32nd note of the tempo, 60 to 110 ms (table below). Listen: the voice should lean on the beat, each syllable at the same distance.",
+  "De-ess firmly, and in two or three light stages rather than one hard one: 2 to 4 dB in front of the bright EQ, 2 to 4 dB behind it, by hand on the worst words.",
+  "Presence. If the voice is buried, +1 to +3 dB at 1 to 1.5 kHz brings it forward on small speakers. +1 to +3 dB at 3 to 5 kHz gives edge. Air from 10 kHz, +1 to +3 dB. Check each against the hats: if both hiss, lower the hats.",
+  "A little drive: tube or tape, 1 to 3 dB off the peaks. It thickens a dry voice better than reverb does.",
+  "Level. Raise the lead until each word can be followed at a whisper. It ends near -3 to -1.5 LU against the whole mix, 808 or bass included (LU is a step of 1 dB on a loudness meter).",
+  "Place doubles on the last words of lines and on punch lines, 6 to 10 dB under, compressed harder. Ad-libs go to the sides at 40 to 80 %, band-passed from 300 Hz to 3 kHz, with more echo than the lead.",
+  "Space last. Verse: next to none. Short ambience or a room at a few percent, felt and not heard. An eighth or sixteenth echo, cut below 400 Hz and above 4 kHz, ducked by the lead, so that it fills only the gaps. More in the hook."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "A rap lead over a heavy beat",
+   "basis": "estimate",
+   "text": "Order and split are ours. Taught are the ratio, the short release, the dip near 500 Hz, the firm de-essing in several stages and the filtered, ducked echo.",
+   "blocks": [
+    {
+     "name": "Clip gain",
+     "set": "lines within 4 to 6 dB, breaths -3 to -6 dB",
+     "why": "even before any tool works"
+    },
+    {
+     "name": "EQ, cuts",
+     "set": "low cut 120 Hz at 18 dB an octave, -3 dB at 500 Hz, Q 1",
+     "why": "the sub belongs to the beat"
+    },
+    {
+     "name": "De-esser 1",
+     "set": "2 to 4 dB",
+     "why": "the compressor no longer jumps on esses"
+    },
+    {
+     "name": "Fast compressor",
+     "set": "4:1, attack 2 ms, release 60 ms, 2 to 4 dB",
+     "why": "peaks"
+    },
+    {
+     "name": "Second compressor",
+     "set": "2:1, attack 10 ms, release a 32nd note, 3 to 5 dB",
+     "why": "one distance, drive"
+    },
+    {
+     "name": "Drive",
+     "set": "1 to 3 dB off the peaks",
+     "why": "density without a tail"
+    },
+    {
+     "name": "EQ, lifts",
+     "set": "+2 dB at 1.2 kHz or 4 kHz, +2 dB from 11 kHz",
+     "why": "edge and air"
+    },
+    {
+     "name": "De-esser 2",
+     "set": "2 to 4 dB",
+     "why": "what the lifts brought up"
+    },
+    {
+     "name": "Sends",
+     "set": "room very low, echo ducked by 6 to 10 dB",
+     "why": "space only in the gaps"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Lead, double and ad-lib",
+   "basis": "estimate",
+   "text": "Three shapes, three places. The band-pass from 300 Hz to 3 kHz for ad-libs is taught as an example, and so is the dip near 500 Hz.",
+   "curves": [
+    {
+     "name": "Lead",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 120,
+       "slope": 18
+      },
+      {
+       "shape": "bell",
+       "hz": 500,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 1250,
+       "db": 1.5,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 4000,
+       "db": 1.5,
+       "q": 0.9
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 11000,
+       "db": 2
+      }
+     ]
+    },
+    {
+     "name": "Double",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 180,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 500,
+       "db": -3,
+       "q": 1
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 8000,
+       "db": -3
+      }
+     ]
+    },
+    {
+     "name": "Ad-lib",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 300,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 3000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Lead, doubles, ad-libs",
+   "basis": "estimate",
+   "text": "Seen from above. The middle belongs to the lead, kick, snare and sub. All else of the voice stands aside.",
+   "items": [
+    {
+     "name": "Lead",
+     "pan": 0,
+     "width": 4,
+     "depth": 4,
+     "note": "dry, all through"
+    },
+    {
+     "name": "Double, key words",
+     "pan": 0,
+     "width": 8,
+     "depth": 22,
+     "note": "6 to 10 dB under"
+    },
+    {
+     "name": "Hook double left",
+     "pan": -35,
+     "width": 8,
+     "depth": 34,
+     "note": "own take"
+    },
+    {
+     "name": "Hook double right",
+     "pan": 35,
+     "width": 8,
+     "depth": 34,
+     "note": "own take"
+    },
+    {
+     "name": "Ad-lib left",
+     "pan": -70,
+     "width": 8,
+     "depth": 50,
+     "note": "band-pass, echo"
+    },
+    {
+     "name": "Ad-lib right",
+     "pan": 70,
+     "width": 8,
+     "depth": 50,
+     "note": "answers the left one"
+    },
+    {
+     "name": "Echo of the lead",
+     "pan": 0,
+     "width": 80,
+     "depth": 82,
+     "note": "ducked, 400 Hz to 4 kHz"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Times from the tempo",
+   "basis": "worked",
+   "text": "A 32nd note is 7500 divided by the beats per minute. Trap counted at 140 feels like 70: the voice then mostly follows the faster count.",
+   "head": [
+    "BPM",
+    "32nd, release",
+    "Sixteenth, echo",
+    "Eighth, echo"
+   ],
+   "rows": [
+    [
+     "70",
+     "107 ms",
+     "214 ms",
+     "429 ms"
+    ],
+    [
+     "80",
+     "94 ms",
+     "188 ms",
+     "375 ms"
+    ],
+    [
+     "90",
+     "83 ms",
+     "167 ms",
+     "333 ms"
+    ],
+    [
+     "100",
+     "75 ms",
+     "150 ms",
+     "300 ms"
+    ],
+    [
+     "120",
+     "63 ms",
+     "125 ms",
+     "250 ms"
+    ],
+    [
+     "140",
+     "54 ms",
+     "107 ms",
+     "214 ms"
+    ],
+    [
+     "150",
+     "50 ms",
+     "100 ms",
+     "200 ms"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Lead against the whole mix",
+   "sweet": "-3 to -1.5 LU",
+   "range": "-5 to -1 LU",
+   "below": "words sink under the hats and the bass",
+   "above": "the beat turns into a backing track",
+   "moves": "boom bap and drill lower, storytelling higher",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "100 to 150 Hz, 18 dB an octave",
+   "range": "80 to 275 Hz",
+   "below": "the chest pushes the sub around",
+   "above": "thin, no authority",
+   "moves": "130 to 275 Hz is taught, the high end only over very full beats. A bare verse stands lower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip against the box",
+   "sweet": "-2 to -4 dB near 500 Hz",
+   "range": "0 to -6 dB, 300 to 700 Hz",
+   "below": "as from a wardrobe",
+   "above": "hollow, only bite left",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Presence of a buried voice",
+   "sweet": "+1 to +3 dB at 1 to 1.5 kHz",
+   "range": "0 to +5 dB",
+   "below": "lost on phones",
+   "above": "honks",
+   "moves": "if 3 to 5 kHz is already full of hats and snare",
+   "basis": "once"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "1.5:1 to 2:1 smooth, 4:1 percussive",
+   "range": "1.5:1 to 8:1",
+   "below": "words come and go",
+   "above": "clamped",
+   "moves": "by delivery",
+   "basis": "once"
+  },
+  {
+   "name": "Release",
+   "sweet": "a 32nd note, 50 to 110 ms",
+   "range": "40 to 200 ms",
+   "below": "rough, breath pumps",
+   "above": "the next syllables stay down",
+   "moves": "fast flow shorter",
+   "basis": "once"
+  },
+  {
+   "name": "Reduction, all stages",
+   "sweet": "5 to 10 dB",
+   "range": "3 to 15 dB",
+   "below": "moves in and out",
+   "above": "flat, breath as loud as words",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "De-essing",
+   "sweet": "4 to 8 dB in two or three stages",
+   "range": "2 to 12 dB",
+   "below": "spits over the hats",
+   "above": "lisp",
+   "moves": "close and bright microphones need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb on the verse",
+   "sweet": "about 1 % wet, or 20 to 30 dB under the lead",
+   "range": "none to 15 dB under",
+   "below": "fine: dry is a style",
+   "above": "the flow blurs, the voice steps back",
+   "moves": "hook 5 to 10 dB more",
+   "basis": "once"
+  },
+  {
+   "name": "Ad-libs under the lead",
+   "sweet": "4 to 8 dB",
+   "range": "0 to 14 dB",
+   "below": "talk over the lead",
+   "above": "no answer to be heard",
+   "moves": "in gaps they may be nearly as loud",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At a whisper the text can be written down after two hearings.",
+  "The kick and the sub don't get smaller when the voice enters.",
+  "The head nods to the voice alone, with the beat muted.",
+  "Ad-libs are heard as other places, not as mistakes of the lead.",
+  "The solo lead moves by no more than 3 to 4 LU of short-term loudness within a verse."
+ ],
+ "faults": [
+  {
+   "hear": "words sink when the bass note hits",
+   "cause": "the bass has strong overtones at 200 to 800 Hz, or the bus compressor pulls the voice down",
+   "fix": "moving dip of 2 to 3 dB in the bass at 200 to 500 Hz while the voice sounds, voice routed past the drum and bass bus"
+  },
+  {
+   "hear": "sharp and tiring on headphones",
+   "cause": "close bright microphone, hard compression, air lift",
+   "fix": "air lift out, two light de-essers, dip of 2 dB at 3 to 4 kHz"
+  },
+  {
+   "hear": "thin and annoying",
+   "cause": "low cut near 200 Hz over a sparse beat",
+   "fix": "down to 100 Hz, +1.5 dB at 180 to 250 Hz"
+  },
+  {
+   "hear": "sounds pasted on the beat",
+   "cause": "no shared room, no shared tone",
+   "fix": "short room of the snare very low on the voice, a little tape on the whole mix"
+  },
+  {
+   "hear": "breathless, no pause",
+   "cause": "all breaths cut",
+   "fix": "bring back every second one at -4 dB"
+  },
+  {
+   "hear": "the end of each line is lost",
+   "cause": "the singer runs out of air",
+   "fix": "lift the last word by 2 to 3 dB, double it"
+  },
+  {
+   "hear": "ad-libs fight the punch line",
+   "cause": "same place and same time",
+   "fix": "move them half a beat later, to one side, band-pass"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Boom bap, storytelling",
+   "change": "2:1, 4 to 6 dB, low cut 90 to 110 Hz, no doubles but on rhymes, one slap at 90 ms very low. The voice of a person in a room."
+  },
+  {
+   "name": "Trap, melodic",
+   "change": "Fast pitch correction in front of all, 6 to 10 dB of compression, air +3 dB, eighth echo and a plate of 1.5 s at -15 dB, stacks in the hook (backing-vocals)."
+  },
+  {
+   "name": "Drill, grime, aggressive",
+   "change": "4:1 and more, 8 to 12 dB, tube or transistor drive, dry. Doubles on whole lines at 8 dB under."
+  },
+  {
+   "name": "Telephone break",
+   "change": "The lead through the ad-lib filter for two or four bars before the drop, then full range again. The return feels twice as large."
+  },
+  {
+   "name": "Hook wider than the verse",
+   "change": "Two doubles at 30 to 40 %, a stack of two harmonies, 5 dB more echo. The lead stays at the same fader."
+  },
+  {
+   "name": "Dry and very close",
+   "change": "No reverb at all, 10 to 20 ms of early reflections, 2 dB of drive. Wins when the beat is already wet."
+  }
+ ],
+ "notes": [
+  "Award-nominated rap songs from 1990 to 2020 have the voice about 3.2 dB above everything else on average, the second highest of the five styles studied. That is about -1.7 LU against the whole mix.",
+  "Work at the microphone saves hours: 10 to 15 cm away behind a pop screen, slightly off the axis, in a dead corner. Closer adds bass that you then cut again.",
+  "The hi-hat is the usual enemy of the consonants. 2 dB less hat, or a dip in it at 6 to 9 kHz, beats another lift on the voice.",
+  "Doubled words must match within about 15 ms, since rap consonants are hard: beyond that they stutter (vocal-doubles).",
+  "Punch in lines so that the breath belongs to the next line, not the last.",
+  "Myth: a rap voice must be cut at 200 Hz. Over a full beat perhaps, but many men have their fundamental at 90 to 150 Hz, and over a bare beat that is where the weight comes from.",
+  "For a program: the times of the table follow from the tempo. Mute all sends in the verse by default and automate them up in gaps longer than an eighth note."
+ ],
+ "refs": [
+  {
+   "name": "Lead-vocal level in recordings of popular music 1946 to 2020, Gerdes and Siedenburg, JASA Express Letters, April 2023",
+   "url": "https://www.geidai.ac.jp/~marui/course_enshu_2024/gerdes_siedenburg_202304.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "hip-hop-and-trap",
+  "vocal-chain",
+  "vocal-compression",
+  "vocal-doubles",
+  "voice-over-a-finished-beat",
+  "de-essing",
+  "delay-times",
+  "sub-level"
+ ],
+ "terms": [
+  "rap mixing",
+  "MC",
+  "ad-libs",
+  "adlibs",
+  "punch-ins",
+  "808 and vocal",
+  "trap vocals",
+  "drill vocals",
+  "hook",
+  "telephone effect"
+ ]
+}

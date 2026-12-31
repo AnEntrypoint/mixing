@@ -1,0 +1,474 @@
+{
+ "slug": "vocal-doubles",
+ "title": "Doubling a voice",
+ "section": "voice",
+ "summary": "A second performance, or an artificial copy, of the same line under the lead: for thickness in the middle or width at the sides, and what each kind costs in mono.",
+ "choose": "When a lead is right in tone and level but thin or small, mostly in choruses and hooks. Take a real second take whenever the singer is there. Take an artificial copy when there is only one take. Leave it out in intimate verses, spoken word and wherever one person should speak to one listener. If the lead is weak, double it only after it has been fixed: a double makes a voice bigger, not better.",
+ "why": "Two takes never match exactly. The small differences in time and pitch are heard as size, and because they keep changing no fixed holes appear. A copied take shifted by a fixed time is something else: it adds to the original in a regular pattern of peaks and holes (comb filter). A little detune makes these holes move, which hides them but does not remove them. Up to about 40 ms the ear hears speech as one event, beyond that as an echo.",
+ "steps": [
+  "Choose the places. The hook, the last line of a verse, single words that need weight. A double through the whole song is a sound of its own, and then a chorus needs another step up.",
+  "Get the takes. The singer does the line again with the lead in one ear, softer and with less expression. Two for width, one for thickness.",
+  "Tidy them against the lead: starts of words within 10 to 30 ms, ends of words cut so that only the lead says the last s, t or k. Take breaths out of the doubles or line up just one.",
+  "Thin them: low cut 150 to 200 Hz, a shelf of -3 dB from 8 to 10 kHz, de-esser at 6 to 10 dB. In solo it may lisp.",
+  "Compress them harder than the lead, 4:1 to 8:1, 6 to 10 dB, so that they hold still behind it.",
+  "Place them. One double in the middle for thickness. Two doubles at 30 % left and right for width that leaves the lead clear, further out for a big chorus.",
+  "Bring them up from silence. Somewhere the lead gets bigger, a little further two people sing. Stop just before that. It lies 3 to 10 dB under the lead, each.",
+  "Listen in mono, at the word starts and on long vowels. If the lead turns hollow or its level falls by more than 1 dB, take the double down, or change its time.",
+  "Automate: off or 6 dB lower in the verse, up in the hook. The step makes the chorus grow without a fader on the lead."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "What a copy does to the lead in mono",
+   "basis": "worked",
+   "text": "A shifted copy of the same take adds at some frequencies and takes away at others. The higher the copy, the deeper the holes. At 10 dB under the lead the holes are 3.3 dB deep and hardly noticed, at 3 dB under they are 10.7 dB deep and the voice sounds hollow. A second real take behaves better, since its holes keep moving.",
+   "x": "copy against the lead, dB",
+   "y": "dB",
+   "low": -20,
+   "high": 8,
+   "lines": [
+    {
+     "name": "Peaks",
+     "points": [
+      [
+       -24,
+       0.5
+      ],
+      [
+       -20,
+       0.8
+      ],
+      [
+       -15,
+       1.4
+      ],
+      [
+       -12,
+       1.9
+      ],
+      [
+       -10,
+       2.4
+      ],
+      [
+       -8,
+       2.9
+      ],
+      [
+       -6,
+       3.5
+      ],
+      [
+       -4,
+       4.2
+      ],
+      [
+       -3,
+       4.6
+      ],
+      [
+       -2,
+       5.1
+      ],
+      [
+       -1,
+       5.5
+      ]
+     ],
+     "text": "up to +6 dB"
+    },
+    {
+     "name": "Holes",
+     "points": [
+      [
+       -24,
+       -0.6
+      ],
+      [
+       -20,
+       -0.9
+      ],
+      [
+       -15,
+       -1.7
+      ],
+      [
+       -12,
+       -2.5
+      ],
+      [
+       -10,
+       -3.3
+      ],
+      [
+       -8,
+       -4.4
+      ],
+      [
+       -6,
+       -6.0
+      ],
+      [
+       -4,
+       -8.7
+      ],
+      [
+       -3,
+       -10.7
+      ],
+      [
+       -2,
+       -13.7
+      ],
+      [
+       -1,
+       -19.3
+      ]
+     ],
+     "text": "first at 1000 / (2 x delay in ms) Hz, then at each odd multiple"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Verse and hook",
+   "basis": "estimate",
+   "text": "Seen from above. The verse has only the lead and perhaps a pinch of the middle double. In the hook the pair at the sides comes in. The 30 % is taught, a second pair further out is ours.",
+   "items": [
+    {
+     "name": "Lead",
+     "pan": 0,
+     "width": 5,
+     "depth": 5,
+     "note": "never moves"
+    },
+    {
+     "name": "Middle double",
+     "pan": 0,
+     "width": 10,
+     "depth": 28,
+     "note": "8 to 10 dB under, hook lines"
+    },
+    {
+     "name": "Double left",
+     "pan": -30,
+     "width": 8,
+     "depth": 44,
+     "note": "6 dB under"
+    },
+    {
+     "name": "Double right",
+     "pan": 30,
+     "width": 8,
+     "depth": 44,
+     "note": "another take, 6 dB under"
+    },
+    {
+     "name": "Wide pair left, last hook",
+     "pan": -80,
+     "width": 8,
+     "depth": 70,
+     "note": "10 dB under, darker"
+    },
+    {
+     "name": "Wide pair right, last hook",
+     "pan": 80,
+     "width": 8,
+     "depth": 70,
+     "note": "10 dB under, darker"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Artificial doubles compared",
+   "basis": "several",
+   "text": "Taught settings side by side, and how they behave. All go under the lead and are checked in mono.",
+   "head": [
+    "Kind",
+    "Detune",
+    "Delay",
+    "Sound",
+    "In mono"
+   ],
+   "rows": [
+    [
+     "Close copy",
+     "5 to 7 cents",
+     "a few ms",
+     "gentle thickening",
+     "combs, keep it 10 dB under"
+    ],
+    [
+     "Late copy",
+     "a few cents",
+     "20 to 50 ms",
+     "two people, nearly an echo on t and k",
+     "better, first holes lie very low"
+    ],
+    [
+     "Swept copy",
+     "15 to 30 cents down",
+     "3 to 15 ms, moving slowly",
+     "towards chorus",
+     "moving holes"
+    ],
+    [
+     "Wide pair",
+     "5 to 15 cents, one up, one down",
+     "10 to 40 ms, not equal",
+     "wide, lead stays in the middle",
+     "moving holes, beats on long notes"
+    ],
+    [
+     "One phrase copied across",
+     "none",
+     "20 to 35 ms",
+     "a repair for a bad take",
+     "fine for a phrase, dull for a song"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The channel of the doubles",
+   "basis": "estimate",
+   "text": "Both takes run through one group. More of everything than on the lead, except level. Compression at 8:1, a cut under 400 Hz and 3 dB less above 5.5 kHz are taught for one song with guitar, where the doubles were meant as a shadow.",
+   "blocks": [
+    {
+     "name": "Edits",
+     "set": "last consonants and breaths out",
+     "why": "one voice closes the word"
+    },
+    {
+     "name": "Low cut",
+     "set": "180 Hz, up to 400 Hz for a shadow",
+     "why": "one chest is enough"
+    },
+    {
+     "name": "Compressor",
+     "set": "6:1, attack 3 ms, release 80 ms, 6 to 10 dB",
+     "why": "stays behind the lead"
+    },
+    {
+     "name": "De-esser",
+     "set": "6 to 10 dB",
+     "why": "no double esses"
+    },
+    {
+     "name": "Shelf",
+     "set": "-3 dB from 8 kHz",
+     "why": "the lead stays the brightest"
+    },
+    {
+     "name": "Pan and level",
+     "set": "30 % left and right, -6 dB each",
+     "why": "bigger, not two people"
+    },
+    {
+     "name": "Send",
+     "set": "same reverb as the lead, 3 dB more",
+     "why": "one place, a step behind"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Double under the lead",
+   "sweet": "3 to 10 dB",
+   "range": "3 to 20 dB",
+   "below": "two people, the lead loses its face",
+   "above": "no difference",
+   "moves": "closest in the hook, 8 to 12 in quiet parts",
+   "basis": "once"
+  },
+  {
+   "name": "Place",
+   "sweet": "middle for thickness, 30 % left and right for width",
+   "range": "0 to 100 %",
+   "below": "can crowd the lead at a high level",
+   "above": "with only one double the picture tips over",
+   "moves": "wide only with two takes",
+   "basis": "once"
+  },
+  {
+   "name": "Start against the lead",
+   "sweet": "10 to 30 ms",
+   "range": "0 to 40 ms",
+   "below": "turns into a static copy",
+   "above": "an echo on hard consonants",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detune of an artificial copy",
+   "sweet": "5 to 15 cents",
+   "range": "3 to 30 cents",
+   "below": "comb filter without movement",
+   "above": "chorus effect, sour on long notes",
+   "moves": "above about 10 cents long notes beat: 10 cents at 1 kHz is 6 times a second",
+   "basis": "several"
+  },
+  {
+   "name": "Delay of an artificial copy",
+   "sweet": "10 to 30 ms",
+   "range": "3 to 50 ms",
+   "below": "hollow",
+   "above": "a slap",
+   "moves": "shorter for rap and hard consonants",
+   "basis": "several"
+  },
+  {
+   "name": "Pitch pair under the dry lead",
+   "sweet": "3 to 6 dB for an open effect, 8 to 12 to stay unnoticed",
+   "range": "3 to 20 dB",
+   "below": "seasick lead",
+   "above": "nothing to hear",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Emergency copy of a phrase",
+   "sweet": "20 to 35 ms late, 6 dB or more under",
+   "range": "15 to 60 ms",
+   "below": "comb",
+   "above": "slap",
+   "moves": "one phrase, not a song",
+   "basis": "once"
+  },
+  {
+   "name": "Compression of the doubles",
+   "sweet": "6 to 10 dB",
+   "range": "3 to 15 dB",
+   "below": "words of the double jump out",
+   "above": "breath and room in front",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "De-essing of the doubles",
+   "sweet": "6 to 10 dB",
+   "range": "4 to 15 dB",
+   "below": "esses twice",
+   "above": "no fault in the mix",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Mute the double: the lead shrinks. Unmute it: you hear one singer, not two.",
+  "In mono the lead keeps its tone and loses less than 1 dB.",
+  "No t, k or s is heard twice.",
+  "The chorus feels larger while the meter of the voice group rises by only 0.5 to 2 dB."
+ ],
+ "faults": [
+  {
+   "hear": "two singers instead of one",
+   "cause": "double too loud or too expressive",
+   "fix": "3 dB lower, more compression, choose the flatter take"
+  },
+  {
+   "hear": "hollow, as through a pipe",
+   "cause": "copy of the same take under 10 ms late, or too loud",
+   "fix": "real take, or 20 to 30 ms and 10 dB under"
+  },
+  {
+   "hear": "machine-gun consonants",
+   "cause": "takes 40 ms or more apart",
+   "fix": "move the words, cut the last consonants of the double"
+  },
+  {
+   "hear": "esses smear to both sides",
+   "cause": "no de-essing on the doubles",
+   "fix": "8 to 10 dB, or low-pass at 8 kHz"
+  },
+  {
+   "hear": "wide on headphones, gone on the phone",
+   "cause": "pitch pair or delay cancels in mono",
+   "fix": "add a middle double of a real take, lower the pair (mono-compatibility)"
+  },
+  {
+   "hear": "out of tune on long vowels",
+   "cause": "30 cents or more, or a take with vibrato against the lead",
+   "fix": "10 cents or less, end long vowels of the double early"
+  },
+  {
+   "hear": "the chorus is no larger than the verse",
+   "cause": "doubles run all the time",
+   "fix": "take them out of the verse"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two real takes at the sides",
+   "change": "The best result for hooks in pop, rock and rap. The lead stays alone in the middle."
+  },
+  {
+   "name": "One in the middle, low",
+   "change": "6 to 10 dB under. The voice of many ballads and older records. Nothing changes in mono."
+  },
+  {
+   "name": "Whispered double",
+   "change": "The same words whispered, low cut 500 Hz, 12 to 18 dB under. Adds breath and closeness without pitch problems."
+  },
+  {
+   "name": "Tuned hard against the lead",
+   "change": "The double set to exact pitch, the lead natural. The small distance between them makes the thickness. Low in level."
+  },
+  {
+   "name": "Octave below",
+   "change": "Sung or shifted, dry and in the middle, 12 to 15 dB under. Weight for single words."
+  },
+  {
+   "name": "Voice with the colour of a synth",
+   "change": "A spectral vocoder (it shapes one sound with the harmonics of another) on the voice, fed by the lead synths before their fader. Set it up with the reverb off. The copy carries the chord tones and sits in them. Move only the upper band for a light touch."
+  },
+  {
+   "name": "Dirty double",
+   "change": "A copy through drive, band-passed from 300 Hz to 4 kHz, 14 to 20 dB under (parallel-distortion). Edge instead of width."
+  }
+ ],
+ "notes": [
+  "Up to what time a copy melts with the first depends on the sound: speech and singing up to about 40 ms, clicks 5 ms. So a delay that thickens a sung line splits a hard rap consonant (haas-and-micro-delay).",
+  "Artificial doubles are cleanest behind the compressor and de-esser of the lead: then the copy is already even.",
+  "Doubling hides small faults in tuning, since the ear hears an average. It also blurs words. Three takes blur more than two.",
+  "Don't tune the double and the lead with the same fast setting: they become the same, and the size is gone.",
+  "Send less of an artificial pair into reverb, more of a real one. A detuned pair with reverb becomes a pad.",
+  "Four takes and more of one line are a stack: see backing-vocals.",
+  "Myth: a double must be lined up perfectly. Lined up to the sample and tuned to the cent, two takes are one take, 6 dB louder."
+ ],
+ "refs": [
+  {
+   "name": "Recording and mixing background vocals, manufacturer's guide, February 2022",
+   "url": "https://hub.yamaha.com/proaudio/recording/recording-and-mixing-background-vocals",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The precedence effect in sound localization, JARO 16, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310855",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "doubles-and-layers",
+  "backing-vocals",
+  "haas-and-micro-delay",
+  "modulation-for-width",
+  "mono-compatibility",
+  "de-essing",
+  "timing-and-tuning",
+  "levels-across-sections"
+ ],
+ "terms": [
+  "double tracking",
+  "ADT",
+  "artificial double tracking",
+  "vocal doubler",
+  "detune",
+  "micro pitch",
+  "widened vocal",
+  "stacked lead",
+  "whisper track"
+ ]
+}

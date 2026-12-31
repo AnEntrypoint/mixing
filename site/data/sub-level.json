@@ -1,0 +1,422 @@
+{
+ "slug": "sub-level",
+ "title": "How much sub",
+ "section": "lowend",
+ "summary": "The lowest octave and a half, about 30 to 80 Hz, is felt more than heard, eats most of the headroom, and is wrong in more home mixes than anything else. Here is how to set its amount without trusting your room.",
+ "choose": "For any mix with energy below 80 Hz: kick, bass, 808, organ, deep synths, drones, sound effects. Spend the least time on it in folk, jazz and spoken word, where a low cut on the few rumbling parts is all it takes. If the problem is one booming note or range see boomy-mix, if the bass vanishes on small speakers see harmonics-for-small-speakers. If kick and bass fight, do kick-and-bass first.",
+ "why": "The ear is weak down here: at a normal level a 40 Hz tone needs about 25 dB more sound pressure than a 1 kHz tone to seem equally loud. So you turn it up, and the peaks fill with something that hardly counts as loudness. A loudness meter discounts it too (first chart). Rooms make it worse: in a small untreated one single low notes swing by up to 20 dB from place to place. And duration counts: a low note that lasts longer sounds louder and leaves no gap for the next one. That is why a clean low end is made with length first, level second and EQ last.",
+ "steps": [
+  "Learn what you can hear. Play sine tones at 30, 40, 50, 60, 80 and 100 Hz at the same level. Where a tone booms or vanishes, your speakers or room lie, and there you need headphones, an analyser and references. Speakers with 5 or 6 inch cones fade under about 50 Hz.",
+  "Find who is down there. Low-pass the mix bus at 100 Hz for a moment and mute part by part. Don't guess: solo each one, since the surplus is often in the bass when you blame the kick.",
+  "Leave one owner, or two that take turns (kick-and-bass). Give everything else a low cut. In a chord only the root note gets the sub. Growls, impacts and effect tones often carry a hidden sine at the root: cut it.",
+  "Set the length before the level. Shorten the decay or sustain of the lowest layer until each note stops before the next one or the kick. Punch stays, rumble goes. Only then judge how loud it is.",
+  "Set the level at a moderate listening volume, 73 to 80 dB SPL. Turn the bass down until you miss it, then up until it just carries, and stop there. In a kick-led style each kick should push slightly harder than the bass around 50 to 60 Hz.",
+  "Compare with two or three finished tracks of the same style at equal loudness, with the 100 Hz low-pass on for both. Correct in steps of 1 dB, first with the fader of the part, then with EQ if only one stretch is wrong.",
+  "Look at an analyser with slow averaging: the lowest hump should be as tall against the 100 to 300 Hz range as in the reference, within 2 to 3 dB. Below the lowest note the curve must fall away.",
+  "Play it on something small. If the bass line is gone, add overtones, not sub. Then hear it in the car or on headphones: if the kick swallows the rest there, take 1 to 2 dB off.",
+  "Stop at good enough. A target that asks for 0.1 to 0.3 dB is noise. Come back after the bus compressor is set, since it changes the balance of the lows."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "What a low tone counts for on a loudness meter",
+   "basis": "measured",
+   "text": "Sine tones of the same peak level, read in LUFS against 1 kHz. A 40 Hz sub fills the peak meter as much as a tone at 1 kHz and counts 6.3 dB less. So a mix with too much sub measures quiet although its peaks are full.",
+   "unit": "LU against 1 kHz at the same peak",
+   "rows": [
+    {
+     "name": "3 kHz",
+     "db": 3.1
+    },
+    {
+     "name": "1 kHz",
+     "db": 0
+    },
+    {
+     "name": "200 Hz",
+     "db": -1.0
+    },
+    {
+     "name": "100 Hz",
+     "db": -1.8,
+     "note": "low notes of guitar and piano"
+    },
+    {
+     "name": "80 Hz",
+     "db": -2.4
+    },
+    {
+     "name": "60 Hz",
+     "db": -3.6,
+     "note": "body of a rock kick"
+    },
+    {
+     "name": "50 Hz",
+     "db": -4.6,
+     "note": "dance kick, bass on G1"
+    },
+    {
+     "name": "40 Hz",
+     "db": -6.3,
+     "note": "bass on E1"
+    },
+    {
+     "name": "30 Hz",
+     "db": -9.0,
+     "note": "lowest 808 notes"
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Share of the lowest range by kind of music",
+   "basis": "estimate",
+   "text": "Energy below 80 Hz against the energy of the whole mix. A study of 1501 mixes, mostly rock, found about 4 % (-14 dB), with a smaller group near 7 % (-11.5 dB). The other rows are ours: use them as an order, not as targets.",
+   "unit": "dB, energy under 80 Hz against the whole",
+   "rows": [
+    {
+     "name": "Trap, dubstep, drum and bass",
+     "db": -3,
+     "note": "the bass is the main voice"
+    },
+    {
+     "name": "Techno, trance, house",
+     "db": -5
+    },
+    {
+     "name": "Pop with programmed drums",
+     "db": -9
+    },
+    {
+     "name": "Rock and metal",
+     "db": -14,
+     "note": "4 % in the study"
+    },
+    {
+     "name": "Jazz with double bass",
+     "db": -16
+    },
+    {
+     "name": "Folk, singer and guitar",
+     "db": -22,
+     "note": "more is usually rumble"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Lift below, dip above",
+   "basis": "estimate",
+   "text": "A passive-type equalizer can lift and cut around the same low frequency at once. The curves don't cancel: the bottom rises by 3 dB at 40 Hz and the range from 140 to 250 Hz sinks by about 2. Rounder and deeper without mud. Two bands of any EQ do the same. The trick is taught, the amounts are ours.",
+   "curves": [
+    {
+     "name": "Kick and bass group, or the bass alone",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 50,
+       "db": 5
+      },
+      {
+       "shape": "bell",
+       "hz": 180,
+       "db": -2.5,
+       "q": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What filters take from single notes",
+   "basis": "worked",
+   "text": "Level of the lowest partial after common filters. A low cut hits each note by a different amount, so a moving line gets uneven. A steep low-pass on a sine layer makes high notes fade instead of climbing into the mids.",
+   "head": [
+    "Note",
+    "Low cut 30 Hz, 12 dB per octave",
+    "Low cut 40 Hz, 24 dB per octave",
+    "Low-pass 55 Hz, 24 dB per octave",
+    "Low-pass 80 Hz, 24 dB per octave"
+   ],
+   "rows": [
+    [
+     "C1, 33 Hz",
+     "-2.3 dB",
+     "-7.8 dB",
+     "-0.1 dB",
+     "0 dB"
+    ],
+    [
+     "E1, 41 Hz",
+     "-1.1 dB",
+     "-2.5 dB",
+     "-0.4 dB",
+     "0 dB"
+    ],
+    [
+     "G1, 49 Hz",
+     "-0.6 dB",
+     "-0.8 dB",
+     "-1.5 dB",
+     "-0.1 dB"
+    ],
+    [
+     "A1, 55 Hz",
+     "-0.4 dB",
+     "-0.3 dB",
+     "-3 dB",
+     "-0.2 dB"
+    ],
+    [
+     "C2, 65 Hz",
+     "-0.2 dB",
+     "-0.1 dB",
+     "-6.8 dB",
+     "-0.8 dB"
+    ],
+    [
+     "E2, 82 Hz",
+     "-0.1 dB",
+     "0 dB",
+     "-14 dB",
+     "-3.5 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Fundamental of the sub",
+   "sweet": "40 to 55 Hz",
+   "range": "30 to 73 Hz",
+   "below": "many systems play little of it, no pitch",
+   "above": "a bass, no longer a sub",
+   "moves": "the key decides, see tuning-the-low-end",
+   "basis": "several"
+  },
+  {
+   "name": "Kick against bass at 50 to 60 Hz, slow meter",
+   "sweet": "kick 1 to 2 dB higher in kick-led styles",
+   "range": "4 dB lower to 4 dB higher",
+   "below": "the beat does not push",
+   "above": "bass sounds missing",
+   "moves": "bass 2 to 4 dB higher in trap, dubstep, drum and bass, dub",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step when you correct",
+   "sweet": "1 dB",
+   "range": "0.5 to 3 dB",
+   "below": "nobody hears it",
+   "above": "you jump over the right spot",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut under kick and bass",
+   "sweet": "none if the analyser shows nothing, else 20 to 30 Hz at 12 dB per octave",
+   "range": "none to 35 Hz",
+   "below": "harmless, or rumble in the headroom",
+   "above": "the note itself fades",
+   "moves": "30 Hz for a four-string bass, lower for five strings",
+   "basis": "several"
+  },
+  {
+   "name": "Low-pass on a pure sub layer",
+   "sweet": "60 to 90 Hz, 24 dB per octave",
+   "range": "50 to 150 Hz",
+   "below": "upper notes vanish",
+   "above": "overlaps with the next layer",
+   "moves": "about 1.5 times the highest note it should carry",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the sub part",
+   "sweet": "half to three quarters of the note",
+   "range": "a third to full length",
+   "below": "weak, only a knock",
+   "above": "notes and kick run into each other",
+   "moves": "shorter the more notes there are per beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor release on a sub",
+   "sweet": "100 ms or more",
+   "range": "50 ms to 1 s",
+   "below": "distortion: 2.5 % at 50 ms, 8 % at 10 ms for a 50 Hz tone",
+   "above": "level never recovers",
+   "moves": "or a hold of at least half a wave, 10 ms at 50 Hz",
+   "basis": "worked"
+  },
+  {
+   "name": "Share of energy under 80 Hz in rock",
+   "sweet": "about 4 %",
+   "range": "2.5 to 7 %",
+   "below": "thin",
+   "above": "boomy, limiter works on the lows only",
+   "moves": "far more in bass music",
+   "basis": "published"
+  },
+  {
+   "name": "Range that club subwoofers play",
+   "sweet": "20 to 85 or 95 Hz",
+   "range": "10 Hz more or less at the top",
+   "below": "cut by the system's own filter, so 15 Hz brings nothing",
+   "above": "played by the main cabinets, whatever the sub level",
+   "moves": "the house sets their level, so don't add a club lift of your own",
+   "basis": "published"
+  },
+  {
+   "name": "Distance from the reference you may ignore below 80 Hz",
+   "sweet": "2 to 3 dB",
+   "range": "up to 4 dB",
+   "below": "you copy its key",
+   "above": "heard as another balance",
+   "moves": "key and kick decide",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With a low-pass at 100 Hz on the mix bus the bottom has rhythm: gaps between the notes, not a drone.",
+  "Turn the sub layer off: the mix loses size, not melody or groove. Turn it on: the peak meter rises by no more than 2 to 3 dB.",
+  "The bass line is equally strong on its lowest and highest note.",
+  "At low listening volume the bass is still there, only smaller.",
+  "The limiter or bus compressor does not work on each bass note.",
+  "In the car the voice or lead still leads."
+ ],
+ "faults": [
+  {
+   "hear": "mix is quiet, but the peaks are full",
+   "cause": "sub eats the headroom",
+   "fix": "shorter notes, 1 to 3 dB less below 60 Hz"
+  },
+  {
+   "hear": "rumble that no cut removes",
+   "cause": "sub part of the notes too long",
+   "fix": "shorter decay on kick and bass. A steeper filter only turns the note down"
+  },
+  {
+   "hear": "some notes boom, others vanish",
+   "cause": "your room, or real level differences",
+   "fix": "check on headphones and a scope. Only if it shows there too, level the notes"
+  },
+  {
+   "hear": "sub present on some hits, gone on others",
+   "cause": "a sine layered on a saw with free phase",
+   "fix": "fixed phase, or take the lowest partial out of the saw. A saw needs no second sub"
+  },
+  {
+   "hear": "low end is weak and the analyser shows a lot",
+   "cause": "it is too low: under 40 Hz",
+   "fix": "an octave up, or play the line around 45 to 60 Hz"
+  },
+  {
+   "hear": "bass sounds distorted after a compressor",
+   "cause": "fast release bends each wave",
+   "fix": "release 100 ms or more, or a hold"
+  },
+  {
+   "hear": "off-beat sub notes are too loud",
+   "cause": "the notes on the kick are ducked, these are not",
+   "fix": "1 to 3 dB less on them"
+  },
+  {
+   "hear": "perfect at home, too much everywhere else",
+   "cause": "room or small speakers swallow the lows, you added them",
+   "fix": "references, headphones, room-modes"
+  }
+ ],
+ "variants": [
+  {
+   "name": "More sub without a sub layer",
+   "change": "Raise the lowest partial at the source, or lift the band under the second partial with a tone tool. It moves with the notes and needs no lining up. Try this before you build a second layer."
+  },
+  {
+   "name": "Own path for the sub",
+   "change": "The sine goes straight to the output, past filter, drive, chorus and reverb. The upper layers may do what they like. See bass-bands."
+  },
+  {
+   "name": "A little drive on the sub",
+   "change": "1 to 3 dB off the peaks adds overtones at 3 times the note, so that it speaks beside the kit. For anything stronger use a copy with its lows cut."
+  },
+  {
+   "name": "Work an octave higher",
+   "change": "Without a subwoofer write the line and draw its level curve one octave up, where you can hear it, then put it back and check the join with the kick at the true pitch."
+  },
+  {
+   "name": "No middle bass at all",
+   "change": "In minimal and hypnotic techno sub and kick are the whole low end. Then synths may start near 100 Hz instead of 250 and sound deeper."
+  },
+  {
+   "name": "Beatless music",
+   "change": "Stacked drones build up below 80 Hz and no kick covers it. Keep one of them down there, low-cut the rest at 80 to 120 Hz, and look at the level over minutes, not bars (ambient)."
+  },
+  {
+   "name": "Subwoofer in a studio",
+   "change": "It extends the main speakers at the same level, not louder. The 10 dB lift belongs to the effects channel of cinema sound. Crossover, place and polarity are in speaker-placement."
+  }
+ ],
+ "notes": [
+  "Myth: more sub makes a mix bigger. Size comes from the contrast of low and silent, and from the range of 80 to 200 Hz, which every system plays.",
+  "A general target curve or automatic tool often misses that club music needs more here. Use references of the style.",
+  "Boost with care below 50 Hz: 3 dB more there is 3 dB less for everything else.",
+  "Turning down the group of kick and bass is the first answer when the low end is too much. EQ changes its colour, a fader does not.",
+  "For a final correction of a decibel at 40 Hz a linear-phase EQ keeps the join of kick and bass. Check the note starts for a soft swell. Better still, do it at the source.",
+  "Live systems already carry more low end than your studio, by 4 to 6 dB in rock and more in dance music. Don't mix that in.",
+  "In film and games the bass belongs in the main channels, the effects channel gets a copy at most, since many systems drop it.",
+  "Low tones do have a direction, down to about 60 Hz in tests without a room. Mono sub is a matter of clubs, headroom and vinyl, see low-end-in-mono.",
+  "On our test music 4 dB less kick and bass saved the limiter only 0.6 to 0.8 dB at the same loudness: turning the lows down is no trick for loudness, taming the peaks of the sources gave 3 dB."
+ ],
+ "refs": [
+  {
+   "name": "Variation in Multitrack Mixes: Analysis of Low-level Audio Signal Features, Journal of the Audio Engineering Society 64 (7/8), 2016",
+   "url": "https://salford-repository.worktribe.com/OutputFile/1493955",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "F124 product page, range of a dance subwoofer, Funktion-One",
+   "url": "https://funktion-one.com/product/f124/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Night club system design, crossover at 95 Hz, Biamp",
+   "url": "https://support.biamp.com/Design_Library/Hospitality/Night_club_system_with_Tesira_and_Community_audio",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "ISO 226:2003, equal-loudness contours, preview",
+   "url": "https://cdn.standards.iteh.ai/samples/34222/d93363dbdafa470aab734f04d091065b/ISO-226-2003.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU Tech 3343, level of the effects channel",
+   "url": "https://tech.ebu.ch/docs/tech/tech3343.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "kick-and-bass",
+  "bass-bands",
+  "tuning-the-low-end",
+  "harmonics-for-small-speakers",
+  "boomy-mix",
+  "room-modes",
+  "low-end-in-mono",
+  "reference-tracks"
+ ],
+ "terms": [
+  "sub bass",
+  "subwoofer",
+  "808",
+  "low end amount",
+  "bass level",
+  "rumble",
+  "LFE",
+  "headroom",
+  "infrasonic",
+  "too much bass",
+  "not enough bass",
+  "sine bass"
+ ]
+}

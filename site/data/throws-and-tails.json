@@ -1,0 +1,568 @@
+{
+ "slug": "throws-and-tails",
+ "title": "Throws and tails",
+ "section": "space",
+ "summary": "Sending one word, hit or last note into a long echo or reverb, letting it ring over the gap, and ending the tail exactly when you want.",
+ "choose": "When a phrase ends in a hole, when a section change needs a bridge, when one word or hit should stand out, and in dub styles as the main instrument of the mix. Not as a constant effect: a throw lives from the dry sound around it. If a part needs room all the time, use delay-as-space or reverb-sends.",
+ "why": "A long tail on every note covers the next note. A tail on one chosen note has the gap to itself, so it can be loud, long and wide without costing clarity. The trick is to open and close what goes INTO the effect. What is already inside rings on by itself, and nothing else gets in. Turning the mix of the effect up instead brings in everything it has heard before, and turning it down cuts the tail off.",
+ "steps": [
+  "Make a return for throws only, apart from the constant echo: delay at a quarter or dotted eighth, 100 % wet, feedback 40 to 60 %, low cut 300 Hz, high cut 5 kHz. Behind it a limiter, and after that a send into a long reverb if you like.",
+  "Set the send of the part to off. Find the words or hits: the last word before a gap, the last snare of eight bars, the last note before a break. One throw every four or eight bars is plenty.",
+  "Draw the send as a block, off, on, off. Open it 10 to 20 ms before the word and close it right after, before the next sound. The full level (0 dB) is the normal value here, since it is only one moment.",
+  "Listen to the return alone: only that word may be there. A trace of the word before means the block opens too early.",
+  "Set the return with the track playing. The first repeat should be 6 to 10 dB under the dry word, clear enough to be followed. Check that the last audible repeat ends before the next phrase, or is at least 20 dB under it.",
+  "Ride the tail if it should build: feedback up towards 90 % while the gap lasts, then down to 30 % one or two beats before the next section. Keep a hand or a second line of automation ready that pulls it to zero.",
+  "Print long tails to audio. Then cut the end, fade it, filter it, reverse it, and take out everything under 300 to 500 Hz.",
+  "Make room for the drums that return: duck the printed tail on each kick by 6 to 12 dB, or cut it at each kick and give every piece a short fade-in of 10 to 30 ms."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "One throw at 120 beats a minute",
+   "basis": "worked",
+   "text": "A word falls on 0. The send is open only from -20 to 400 ms. The echoes come every quarter (500 ms) and lose 6 dB each at 50 % feedback. The next phrase starts at 4000 ms, by then the last repeat is over 40 dB down. Echo level against the dry word is our choice, the spacing and the drop are arithmetic.",
+   "low": -60,
+   "high": 3,
+   "lines": [
+    {
+     "name": "Dry word",
+     "points": [
+      [
+       -20,
+       -60
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       -6
+      ],
+      [
+       420,
+       -60
+      ]
+     ],
+     "text": "heard once"
+    },
+    {
+     "name": "Echoes",
+     "points": [
+      [
+       500,
+       -60
+      ],
+      [
+       500,
+       -8.0
+      ],
+      [
+       620,
+       -60
+      ],
+      [
+       1000,
+       -60
+      ],
+      [
+       1000,
+       -14.0
+      ],
+      [
+       1120,
+       -60
+      ],
+      [
+       1500,
+       -60
+      ],
+      [
+       1500,
+       -20.0
+      ],
+      [
+       1620,
+       -60
+      ],
+      [
+       2000,
+       -60
+      ],
+      [
+       2000,
+       -26.1
+      ],
+      [
+       2120,
+       -60
+      ],
+      [
+       2500,
+       -60
+      ],
+      [
+       2500,
+       -32.1
+      ],
+      [
+       2620,
+       -60
+      ],
+      [
+       3000,
+       -60
+      ],
+      [
+       3000,
+       -38.1
+      ],
+      [
+       3120,
+       -60
+      ],
+      [
+       3500,
+       -60
+      ],
+      [
+       3500,
+       -44.1
+      ],
+      [
+       3620,
+       -60
+      ],
+      [
+       4000,
+       -60
+      ],
+      [
+       4000,
+       -50.1
+      ],
+      [
+       4120,
+       -60
+      ]
+     ],
+     "text": "-8, -14, -20, -26 dB ..."
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Riding the feedback",
+   "basis": "worked",
+   "text": "Level of the repeats when the feedback stays at 90 %, and when it is pulled down to 30 % after the eighth. At 90 % each repeat loses only 0.9 dB, so the tail holds for bars. The pull ends it within three repeats.",
+   "x": "repeats",
+   "y": "dB",
+   "low": -55,
+   "high": 2,
+   "lines": [
+    {
+     "name": "Feedback stays at 90 %",
+     "points": [
+      [
+       0,
+       -0.0
+      ],
+      [
+       1,
+       -0.9
+      ],
+      [
+       2,
+       -1.8
+      ],
+      [
+       3,
+       -2.7
+      ],
+      [
+       4,
+       -3.7
+      ],
+      [
+       5,
+       -4.6
+      ],
+      [
+       6,
+       -5.5
+      ],
+      [
+       7,
+       -6.4
+      ],
+      [
+       8,
+       -7.3
+      ],
+      [
+       9,
+       -8.2
+      ],
+      [
+       10,
+       -9.2
+      ],
+      [
+       11,
+       -10.1
+      ],
+      [
+       12,
+       -11.0
+      ]
+     ],
+     "text": "11 dB down after twelve repeats"
+    },
+    {
+     "name": "Pulled to 30 % after eight",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       -0.9
+      ],
+      [
+       2,
+       -1.8
+      ],
+      [
+       3,
+       -2.7
+      ],
+      [
+       4,
+       -3.7
+      ],
+      [
+       5,
+       -4.6
+      ],
+      [
+       6,
+       -5.5
+      ],
+      [
+       7,
+       -6.4
+      ],
+      [
+       8,
+       -7.3
+      ],
+      [
+       9,
+       -17.8
+      ],
+      [
+       10,
+       -28.2
+      ],
+      [
+       11,
+       -38.7
+      ],
+      [
+       12,
+       -49.2
+      ]
+     ],
+     "text": "28 dB down after two more repeats"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A return for throws",
+   "basis": "estimate",
+   "text": "Filters in the loop, the limiter and the control over what goes in are taught. Levels are starting points.",
+   "blocks": [
+    {
+     "name": "Send",
+     "set": "off, opened to 0 dB for one word or hit",
+     "why": "only that moment enters"
+    },
+    {
+     "name": "Low cut",
+     "set": "300 Hz",
+     "why": "no swelling low mids"
+    },
+    {
+     "name": "Delay",
+     "set": "quarter, 50 % feedback, high cut 5 kHz and light saturation in the loop",
+     "why": "each repeat darker, softer"
+    },
+    {
+     "name": "Limiter",
+     "set": "ceiling -6 dBFS",
+     "why": "catches the feedback if it grows"
+    },
+    {
+     "name": "Reverb",
+     "set": "decay 3 to 5 s, send at -12 dB",
+     "why": "ties the repeats together"
+    },
+    {
+     "name": "Ducker",
+     "set": "6 dB, keyed by the lead, release 200 ms",
+     "why": "steps back if the lead comes in early"
+    },
+    {
+     "name": "Return fader",
+     "set": "first repeat 6 to 10 dB under the dry word",
+     "why": "plain, not louder than the word"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Which throw for which place",
+   "basis": "estimate",
+   "text": "Starting points for all styles.",
+   "head": [
+    "Place",
+    "Effect",
+    "Length"
+   ],
+   "rows": [
+    [
+     "Last word of a line",
+     "quarter echo, 3 to 4 repeats",
+     "until the next line"
+    ],
+    [
+     "Last word before the chorus",
+     "half note echo into reverb",
+     "one bar, cut at the downbeat"
+    ],
+    [
+     "Snare before a break",
+     "long reverb, decay 3 to 6 s, low cut 400 Hz",
+     "two to four bars"
+    ],
+    [
+     "One hit of a drum loop",
+     "dotted eighth echo, dark",
+     "two beats"
+    ],
+    [
+     "Chord stab in dub",
+     "dotted eighth or triplet, feedback ridden by hand",
+     "as long as you hold it"
+    ],
+    [
+     "Lead at the end of a section",
+     "wet copy faded in, dry faded out",
+     "the last 2 to 8 bars"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Send during the throw",
+   "sweet": "0 dB",
+   "range": "-10 to +6 dB",
+   "below": "the echo starts faint",
+   "above": "effect distorts, throw louder than the word",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Send opens before the hit",
+   "sweet": "10 to 20 ms",
+   "range": "0 to 50 ms",
+   "below": "the start of the word is cut off",
+   "above": "catches the end of the word before",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "First repeat under the dry word",
+   "sweet": "6 to 10 dB",
+   "range": "3 to 20 dB",
+   "below": "a second singer",
+   "above": "nobody notices the throw",
+   "moves": "lower where the gap is short",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback of a throw",
+   "sweet": "40 to 60 %",
+   "range": "20 to 75 %",
+   "below": "one or two echoes",
+   "above": "runs into the next phrase",
+   "moves": "count the beats of the gap: at 50 % 40 dB take seven repeats",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback to hold a wash",
+   "sweet": "about 95 %, for the gap only",
+   "range": "80 to 100 %",
+   "below": "dies before the change",
+   "above": "grows without end",
+   "moves": "with saturation in the loop start lower",
+   "basis": "once"
+  },
+  {
+   "name": "Ceiling of the safety limiter",
+   "sweet": "-6 dBFS",
+   "range": "-20 to -3 dBFS",
+   "below": "the build has no room to grow",
+   "above": "a runaway hurts ears and speakers",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut on the tail",
+   "sweet": "300 to 500 Hz",
+   "range": "200 Hz to 1 kHz",
+   "below": "cloud under the returning bass",
+   "above": "only hiss is left",
+   "moves": "higher when kick and bass come back under it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail ducked on each kick",
+   "sweet": "6 to 12 dB",
+   "range": "3 dB to full silence",
+   "below": "kick loses its front",
+   "above": "hard chopping (can be wanted)",
+   "moves": "deeper in fast dense styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Send into itself (dub)",
+   "sweet": "own feedback about 30 %, the rest by hand",
+   "range": "0 to 100 % in total",
+   "below": "no build",
+   "above": "runaway",
+   "moves": "with EQ and limiter in that loop",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Between throws the return meter falls to silence.",
+  "The word before and the word after are dry.",
+  "At the downbeat of the new section the tail is gone or has only highs, and the first kick hits as hard as without it (mute the return and compare).",
+  "Count the throws of the whole song. If you can predict each one, take half of them out."
+ ],
+ "faults": [
+  {
+   "hear": "old sound comes in with the throw",
+   "cause": "the mix of an insert was automated: its memory holds everything before",
+   "fix": "automate the send, or a gain in front of an effect at 100 % wet"
+  },
+  {
+   "hear": "the tail is chopped when the block ends",
+   "cause": "the output was closed instead of the input",
+   "fix": "leave the return open, close only the send"
+  },
+  {
+   "hear": "echo and dry phrase phase and blur",
+   "cause": "the whole phrase goes in",
+   "fix": "open the send only for the last word or hit"
+  },
+  {
+   "hear": "sudden howl",
+   "cause": "feedback at or over 100 %, or a resonance in the loop",
+   "fix": "limiter in place before you play, feedback to zero, less resonance"
+  },
+  {
+   "hear": "harsh repeats after some rounds",
+   "cause": "treble adds up in the loop",
+   "fix": "high cut inside the loop, softer saturation"
+  },
+  {
+   "hear": "the drop feels small",
+   "cause": "tail with lows still ringing over it",
+   "fix": "feedback down one or two beats earlier, cut the tail at the downbeat, low cut 500 Hz"
+  },
+  {
+   "hear": "the repeat that matters falls beside the beat",
+   "cause": "a pitched or accelerating tail",
+   "fix": "print it and shift the clip until the most important repeat falls on the beat. With ping-pong choose the one heard loudest"
+  },
+  {
+   "hear": "cut pieces drag bits of the earlier sound along",
+   "cause": "the effect was printed with the source",
+   "fix": "print dry, put delay and reverb on the audio track or on the group"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wet copy beside the dry part",
+   "change": "Duplicate the track, make the copy fully wet, automate both freely: dry sinks, wet rises, or they swell in turn. Needed when the source has its own filter or fade, which on a send would also change what the reverb hears. The copy can be silent for most of the part and dissolve it only at the end."
+  },
+  {
+   "name": "Two stages of wash",
+   "change": "Fully wet reverb, a moving filter, then a second milder reverb partly mixed, a little delay at the end. Only the first stage has to be at 100 % wet. Print it, turn it down, keep mostly highs. Good for the last bars before a change."
+  },
+  {
+   "name": "One control, several curves",
+   "change": "Delay mix, feedback and reverb rise over the whole way, a low cut behind them starts only near the end, a compressor over all comes in last and holds the dry note down so that the space steps forward. At zero everything is off. For live sets and quick transitions."
+  },
+  {
+   "name": "Played by hand",
+   "change": "Give each part a button that opens its send only while pressed. One hit goes into the echo, the rest stays dry. Record the moves, keep the good ones. See psydub-and-dub."
+  },
+  {
+   "name": "Insert that behaves like a send",
+   "change": "A dry path beside one or more effect paths, each with a gain BEFORE the effect. Automate that gain. The tail rings on, and the effect is included when the track is printed."
+  },
+  {
+   "name": "Pre-fader send",
+   "change": "A send taken before the fader: pull the dry sound down and only its space remains. For the start of a break."
+  },
+  {
+   "name": "Tails as material",
+   "change": "Ring out one word or pad chord into a huge reverb, print, reverse, cut and fade. Reversed tails become swells into the next section (gated-and-reverse-reverb, risers-and-impacts)."
+  },
+  {
+   "name": "Echo by editing",
+   "change": "Copy the last syllable or slice to where the repeats should be, each 4 to 6 dB quieter and darker. Exact, and it stops when you say so."
+  }
+ ],
+ "notes": [
+  "Repeats and percent: at 30 % three repeats fall by 30 dB, at 50 % five, at 70 % ten, at 80 % sixteen, at 90 % thirty-three. Times the note value this gives the length of the tail.",
+  "Let the old section ring softly into the new one, and on the way back the new one into the old. Neither stands alone and the change feels smooth. Clean both tails first.",
+  "A classic dub echo: about 0.7 s, in a triplet feel against the beat, four or five repeats, the return with a send into itself. Bass and drums stay high and dry, everything else comes and goes.",
+  "Sweep the high cut of the loop while the tail rings: only long tails show it. If you also move the delay time, bring it back to the synced value before the next phrase.",
+  "With sparse leads the feedback may go well up and the saturation down. There is nothing to cover.",
+  "Decide what should stop with a cut: effects before a chopper or an edit stop with it, effects after it ring on.",
+  "Keep the original synth or voice track switched off, not deleted, when you print, so that there is a way back.",
+  "Random slow movement of the send level gives changing depth without drawing anything. For ambient parts.",
+  "A reversed swell set to a whole bar needs its note a bar early. See gated-and-reverse-reverb for the lengths."
+ ],
+ "related": [
+  "delay-times",
+  "delay-as-space",
+  "gated-and-reverse-reverb",
+  "level-automation",
+  "risers-and-impacts",
+  "psydub-and-dub",
+  "vocal-space",
+  "reverb-eq-and-ducking"
+ ],
+ "terms": [
+  "delay throw",
+  "reverb throw",
+  "echo throw",
+  "dub send",
+  "feedback ride",
+  "tail",
+  "wash",
+  "transition",
+  "send automation",
+  "runaway feedback",
+  "freeze",
+  "ring out"
+ ]
+}

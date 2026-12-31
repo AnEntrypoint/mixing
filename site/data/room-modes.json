@@ -1,0 +1,507 @@
+{
+ "slug": "room-modes",
+ "title": "Room modes and bass in a small room",
+ "section": "listening",
+ "summary": "Between two walls some bass notes ring and pile up, and at other places in the room the same notes are missing. Below about 200 Hz a small room decides what you hear, not the speakers.",
+ "choose": "Read this when bass is right at your desk and wrong everywhere else, when moving your head changes the kick, or when several people name the same low note in several of your mixes. Then measure the room at that note before you change how you equalize. If you mix on headphones only, you can skip it.",
+ "why": "A sound whose half wavelength fits between two walls is thrown back in step with itself and builds up: that is a room mode, a standing wave. For two walls L metres apart it starts at 172 / L Hz and returns at every multiple. The pressure is highest at the walls and zero at fixed places between, so the same note is far too loud on the sofa and gone at the desk. It also rings on after the source has stopped, which smears fast bass lines. High up the modes lie so close together that they even out. In a small room they stand apart up to 200 Hz and more, so each one is heard by itself.",
+ "steps": [
+  "Measure length, width and height in metres. Divide 172 by each and note the result with its double and triple. A room of 4 x 3 x 2.5 m gives 43, 86, 129 Hz, then 57, 114, 172, then 69, 137, 206. Those are your suspects.",
+  "Mark where two suspects fall within 5 % of each other: that note will be the worst. Rooms with two equal sides, or one side double another, have such pairs.",
+  "Play a slow sine sweep from 20 to 200 Hz, about a minute long, at the level of quiet speech, from both speakers. Sit still and write down each note that swells and each that vanishes. Then compare with your list.",
+  "Better: measure. A small measuring microphone at head height, pointing up, and a free room measuring program. Take left alone, right alone, and both, at the seat and at 4 more points within 30 cm. Look at 1/12 octave smoothing and at the waterfall, the picture that shows how long each note rings.",
+  "Move the chair in steps of 20 to 30 cm along the middle line of the room, starting at 38 % of the length, and sweep again at each place. Keep the evenest one, never the loudest. Stay off the middle of the room and more than 1 m from the back wall.",
+  "Then move the speakers by 10 cm at a time, or the subwoofer (put it on your chair, play a bass line, crawl along the walls and set it down where the bass is evenest).",
+  "Take out what still rings with depth: absorbers of 15 cm and more in corners and on the back wall (room-treatment).",
+  "Only now cut the 2 or 3 highest peaks that are left by 3 to 6 dB with a narrow filter in the monitor path. Leave the holes alone (room-correction).",
+  "Write down what remains, for example \"86 Hz 5 dB too strong, 57 Hz missing\". Put the note beside the screen and check those places against a reference, on headphones and on an analyser in each mix."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "How loud a mode is along the room",
+   "basis": "worked",
+   "text": "0 % and 100 % are the two walls, 0 dB is the level at the wall. In the exact middle the first and third modes vanish and the second is at its full level. At 38 % the first is 9 dB down, the second 3 and the third 1: no hole, no peak.",
+   "x": "% of the room length",
+   "y": "dB",
+   "low": -24,
+   "high": 0,
+   "lines": [
+    {
+     "name": "First mode, 43 Hz in 4 m",
+     "points": [
+      [0.0, 0.0],
+      [2.5, -0.0],
+      [5.0, -0.1],
+      [7.5, -0.2],
+      [10.0, -0.4],
+      [12.5, -0.7],
+      [15.0, -1.0],
+      [17.5, -1.4],
+      [20.0, -1.8],
+      [22.5, -2.4],
+      [25.0, -3.0],
+      [27.5, -3.7],
+      [30.0, -4.6],
+      [32.5, -5.6],
+      [35.0, -6.9],
+      [37.5, -8.3],
+      [40.0, -10.2],
+      [42.5, -12.6],
+      [45.0, -16.1],
+      [47.5, -22.1],
+      [50.0, -24],
+      [52.5, -22.1],
+      [55.0, -16.1],
+      [57.5, -12.6],
+      [60.0, -10.2],
+      [62.5, -8.3],
+      [65.0, -6.9],
+      [67.5, -5.6],
+      [70.0, -4.6],
+      [72.5, -3.7],
+      [75.0, -3.0],
+      [77.5, -2.4],
+      [80.0, -1.8],
+      [82.5, -1.4],
+      [85.0, -1.0],
+      [87.5, -0.7],
+      [90.0, -0.4],
+      [92.5, -0.2],
+      [95.0, -0.1],
+      [97.5, -0.0],
+      [100.0, 0.0]
+     ]
+    },
+    {
+     "name": "Second, 86 Hz",
+     "points": [
+      [0.0, 0.0],
+      [2.5, -0.1],
+      [5.0, -0.4],
+      [7.5, -1.0],
+      [10.0, -1.8],
+      [12.5, -3.0],
+      [15.0, -4.6],
+      [17.5, -6.9],
+      [20.0, -10.2],
+      [22.5, -16.1],
+      [25.0, -24],
+      [27.5, -16.1],
+      [30.0, -10.2],
+      [32.5, -6.9],
+      [35.0, -4.6],
+      [37.5, -3.0],
+      [40.0, -1.8],
+      [42.5, -1.0],
+      [45.0, -0.4],
+      [47.5, -0.1],
+      [50.0, 0.0],
+      [52.5, -0.1],
+      [55.0, -0.4],
+      [57.5, -1.0],
+      [60.0, -1.8],
+      [62.5, -3.0],
+      [65.0, -4.6],
+      [67.5, -6.9],
+      [70.0, -10.2],
+      [72.5, -16.1],
+      [75.0, -24],
+      [77.5, -16.1],
+      [80.0, -10.2],
+      [82.5, -6.9],
+      [85.0, -4.6],
+      [87.5, -3.0],
+      [90.0, -1.8],
+      [92.5, -1.0],
+      [95.0, -0.4],
+      [97.5, -0.1],
+      [100.0, 0.0]
+     ]
+    },
+    {
+     "name": "Third, 129 Hz",
+     "points": [
+      [0.0, 0.0],
+      [2.5, -0.2],
+      [5.0, -1.0],
+      [7.5, -2.4],
+      [10.0, -4.6],
+      [12.5, -8.3],
+      [15.0, -16.1],
+      [17.5, -22.1],
+      [20.0, -10.2],
+      [22.5, -5.6],
+      [25.0, -3.0],
+      [27.5, -1.4],
+      [30.0, -0.4],
+      [32.5, -0.0],
+      [35.0, -0.1],
+      [37.5, -0.7],
+      [40.0, -1.8],
+      [42.5, -3.7],
+      [45.0, -6.9],
+      [47.5, -12.6],
+      [50.0, -24],
+      [52.5, -12.6],
+      [55.0, -6.9],
+      [57.5, -3.7],
+      [60.0, -1.8],
+      [62.5, -0.7],
+      [65.0, -0.1],
+      [67.5, -0.0],
+      [70.0, -0.4],
+      [72.5, -1.4],
+      [75.0, -3.0],
+      [77.5, -5.6],
+      [80.0, -10.2],
+      [82.5, -22.1],
+      [85.0, -16.1],
+      [87.5, -8.3],
+      [90.0, -4.6],
+      [92.5, -2.4],
+      [95.0, -1.0],
+      [97.5, -0.2],
+      [100.0, 0.0]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "First modes by distance between walls",
+   "basis": "worked",
+   "text": "Speed of sound 343 m/s. The note is the nearest one of the scale, so you know which bass note to distrust.",
+   "head": [
+    "Distance",
+    "First",
+    "Second",
+    "Third",
+    "Nearest note of the first"
+   ],
+   "rows": [
+    [
+     "2.4 m",
+     "71 Hz",
+     "143 Hz",
+     "214 Hz",
+     "between C sharp and D (69 and 73 Hz)"
+    ],
+    [
+     "2.5 m",
+     "69 Hz",
+     "137 Hz",
+     "206 Hz",
+     "C sharp"
+    ],
+    [
+     "3 m",
+     "57 Hz",
+     "114 Hz",
+     "172 Hz",
+     "A sharp"
+    ],
+    [
+     "3.5 m",
+     "49 Hz",
+     "98 Hz",
+     "147 Hz",
+     "G"
+    ],
+    [
+     "4 m",
+     "43 Hz",
+     "86 Hz",
+     "129 Hz",
+     "F"
+    ],
+    [
+     "5 m",
+     "34 Hz",
+     "69 Hz",
+     "103 Hz",
+     "C sharp"
+    ],
+    [
+     "6 m",
+     "29 Hz",
+     "57 Hz",
+     "86 Hz",
+     "A sharp"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "One room, two chairs",
+   "basis": "estimate",
+   "text": "What a flat speaker may become in a room of 4 x 3 x 2.5 m. In the middle of the length 43 Hz is missing and 86 Hz booms. At 38 %, with thick absorbers, about 4 dB of error is left. The shapes are typical, not measured.",
+   "curves": [
+    {
+     "name": "Chair in the middle, bare room",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 43,
+       "db": -14,
+       "q": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 57,
+       "db": -5,
+       "q": 6
+      },
+      {
+       "shape": "bell",
+       "hz": 86,
+       "db": 9,
+       "q": 5
+      },
+      {
+       "shape": "bell",
+       "hz": 129,
+       "db": -8,
+       "q": 6
+      },
+      {
+       "shape": "bell",
+       "hz": 172,
+       "db": 5,
+       "q": 7
+      }
+     ]
+    },
+    {
+     "name": "Chair at 38 %, treated",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 43,
+       "db": -4,
+       "q": 3
+      },
+      {
+       "shape": "bell",
+       "hz": 86,
+       "db": 3.5,
+       "q": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 129,
+       "db": 2,
+       "q": 5
+      },
+      {
+       "shape": "bell",
+       "hz": 172,
+       "db": -2,
+       "q": 5
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Range where single modes rule",
+   "sweet": "below 200 Hz in 30 m3",
+   "range": "245 Hz in 20 m3, 140 Hz in 60 m3",
+   "below": "no such range is too low",
+   "above": "above it walls and desk matter more than modes",
+   "moves": "shorter reverberation and larger volume lower it",
+   "basis": "published"
+  },
+  {
+   "name": "Level swing at the seat, 40 to 200 Hz",
+   "sweet": "10 dB from lowest to highest, or less",
+   "range": "up to 15 dB",
+   "below": "cannot be too even",
+   "above": "each bass note has its own loudness, mixes fail elsewhere",
+   "moves": "untreated small rooms reach 20 dB and more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chair along the length",
+   "sweet": "33 to 40 %",
+   "range": "28 to 45 %",
+   "below": "desk bounce, too near the front wall",
+   "above": "near 50 % the first mode is gone, near 100 % all modes are at full level",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Step when you search for the place",
+   "sweet": "20 to 30 cm",
+   "range": "10 to 50 cm",
+   "below": "no difference to hear",
+   "above": "you jump over the good place",
+   "moves": "finer above 100 Hz",
+   "basis": "once"
+  },
+  {
+   "name": "Ringing below 100 Hz (time to fall by 60 dB)",
+   "sweet": "under 0.4 s",
+   "range": "0.2 to 0.6 s",
+   "below": "no fault",
+   "above": "bass notes run together, kick seems long",
+   "moves": "fast music needs less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cut on a remaining peak",
+   "sweet": "3 to 6 dB, Q 4 to 8",
+   "range": "1 to 9 dB, Q 2 to 12",
+   "below": "the boom stays",
+   "above": "a hole opens for each other place in the room",
+   "moves": "as narrow as the peak is in the measurement",
+   "basis": "estimate"
+  },
+  {
+   "name": "Boost into a narrow hole",
+   "sweet": "0 dB",
+   "range": "0 to 2 dB",
+   "below": "right as it is",
+   "above": "amplifier and driver work twice as hard for each 3 dB and the hole stays",
+   "moves": "a wide shallow sag from 100 to 300 Hz may take 2 to 3",
+   "basis": "published"
+  },
+  {
+   "name": "Smoothing when you read the curve",
+   "sweet": "1/12 octave",
+   "range": "1/24 to 1/6 octave",
+   "below": "so many spikes that you treat noise",
+   "above": "1/3 octave hides the holes",
+   "moves": "1/3 is right for tone above 500 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room sides against whole-number ratios (1:1, 1:2)",
+   "sweet": "more than 5 % away",
+   "range": "more than 3 % away",
+   "below": "modes of two sides stack to one loud note",
+   "above": "no fault",
+   "moves": "decides which room to take, not how to repair it",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "A chromatic bass line of even notes from 40 to 120 Hz sounds about as loud on each note.",
+  "Leaning 30 cm forward or back changes the bass a little, not from full to nothing.",
+  "Short kicks end when they end. There is no hum after them that stays on one pitch.",
+  "The curves of left and right, one speaker at a time, stay within 5 dB of each other below 200 Hz.",
+  "Mixes come back from cars, clubs and other rooms without the same low note being named again."
+ ],
+ "faults": [
+  {
+   "hear": "one bass note jumps out, always the same",
+   "cause": "it sits on a mode and you sit at its peak",
+   "fix": "move the chair, then absorb, then a narrow cut in the monitor path"
+  },
+  {
+   "hear": "one bass note is not there, however loud you make it",
+   "cause": "you or the speaker sit in its hole",
+   "fix": "move by 20 to 50 cm; never lift it in the mix"
+  },
+  {
+   "hear": "others name a problem at 100 Hz in all your mixes",
+   "cause": "your room hides or exaggerates it, often differently left and right",
+   "fix": "measure each side alone, treat the harder wall more"
+  },
+  {
+   "hear": "bass is huge at the door and thin at the desk",
+   "cause": "all modes are at full level at the walls",
+   "fix": "judge at the seat only, or walk to the door on purpose for a second opinion on the sub"
+  },
+  {
+   "hear": "the kick seems to have a long tail",
+   "cause": "the room rings, not the kick",
+   "fix": "look at its wave, listen on headphones, add depth in the corners"
+  },
+  {
+   "hear": "correction made the curve flat and the bass still sounds wrong",
+   "cause": "the level is evened at one point, the ringing and the holes stay",
+   "fix": "treat first, correct after"
+  },
+  {
+   "hear": "the bass is even but the picture leans in the lows",
+   "cause": "one side wall is hard, the other light or open",
+   "fix": "more absorption on the hard side"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Work around it",
+   "change": "No treatment possible: set the level of sub and kick by comparison with two references on the analyser, check on headphones and in a car, and leave the lowest octave to those checks. Wins in rented rooms."
+  },
+  {
+   "name": "Two or four subwoofers",
+   "change": "Placed at opposite walls or at quarter points they push the first modes in opposite ways and cancel them. The best cure for uneven bass over a wider area, no cure for ringing above their range."
+  },
+  {
+   "name": "Tuned absorbers",
+   "change": "A box with a panel or a slot tuned to one mode takes out 40 to 80 Hz in a depth of 15 to 30 cm, where plain wool would need over 1 m. Needs an exact measurement."
+  },
+  {
+   "name": "Choose another room",
+   "change": "Larger volume wins always. Of equal volumes take the one with three different sides. Proportions near 1 : 2.2 : 3 (height, width, length) hold up well for 50 to 200 m3; the older favourites do worse once walls are a few cm off."
+  }
+ ],
+ "notes": [
+  "Bass that is the same in both speakers doesn't excite the first mode between the side walls if the speakers stand symmetrically, and a chair on the middle line sits in its zero as well. So that note can be weak at the desk with nothing wrong.",
+  "An open door or a plasterboard wall lets bass out, a concrete wall throws it back. That is why two rooms of one size behave differently, and why left and right can differ in one room.",
+  "A real room of 4.4 x 4.3 m showed swings of about 20 dB below 150 Hz, worst at 60 and 120. No equalizing decision on a sub made in there can be trusted without a second source.",
+  "Myth: a sub note cannot develop in a small room because the wave is longer than the room. It does, headphones and cars prove it. Below the first mode the pressure simply rises and falls everywhere at once.",
+  "Myth: foam in the corners is a bass trap. Foam of 5 cm does nothing at 60 Hz.",
+  "Myth: a room correction program removes modes. It lowers the peaks at one place. A lower peak does ring less loudly, but a hole stays a hole.",
+  "Tuning kick and bass to the key also decides which modes of a room they hit. In your own room this misleads: a note that sings at your desk need not do so in a club (tuning-the-low-end).",
+  "Ear first, then the picture: the analyser is most useful in the range where you know the room lies (meters-and-analysers)."
+ ],
+ "refs": [
+  {
+   "name": "Optimal modal spacing and density for critical listening, AES 125, 2008",
+   "url": "https://salford-repository.worktribe.com/OutputFile/1501578",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Room sizing for studios, University of Salford",
+   "url": "https://hub.salford.ac.uk/sirc-acoustics/?p=592",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Why dips are not corrected, maker's support page",
+   "url": "https://support.genelec.com/hc/en-us/articles/360014218839-Why-does-GLM-not-fix-dips-on-frequency-response",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Treating a new control room, magazine article",
+   "url": "https://www.soundonsound.com/techniques/treating-new-control-room",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "room-treatment",
+  "speaker-placement",
+  "room-correction",
+  "sub-level",
+  "translation",
+  "headphone-mixing",
+  "meters-and-analysers",
+  "boomy-mix"
+ ],
+ "terms": [
+  "standing waves",
+  "modes",
+  "room resonance",
+  "bass null",
+  "boominess",
+  "Schroeder frequency",
+  "waterfall",
+  "subwoofer crawl",
+  "38 percent rule",
+  "room ratio",
+  "bass trap"
+ ]
+}

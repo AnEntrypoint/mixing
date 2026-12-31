@@ -1,0 +1,453 @@
+{
+ "slug": "drum-group",
+ "title": "The drum group",
+ "section": "parts",
+ "summary": "All drums on one channel: how to balance them inside, what to put on the sum, and how to split them into two or three groups so that the main hits stay in front.",
+ "choose": "Whenever more than three or four drum channels play together: a recorded kit, a programmed kit, a dance track with percussion. One fader then moves the whole beat, and one compressor or clipper can tie it. Don't use the group to repair a single drum: a ringing hat or a soft kick is treated on its own channel first (see snare-and-clap, hats-and-cymbals, acoustic-kick, electronic-kick). If the drums already sound like one kit at matched level, a group with nothing on it but a fader is a complete solution.",
+ "why": "Drum hits come from different samples or microphones, each with its own front, tail and room. A shared processor answers every hit in the same way and so gives all of them a common envelope. A shared room and a shared harmonic colour do the same for the ear. The danger is the same mechanism: the loudest hit, mostly the kick, decides what happens to all the others.",
+ "steps": [
+  "Sort the channels. Recorded kit: one group for the close microphones, one for the overheads, one for rooms and effects, all three into one drum group. Dance music: kick apart (it goes with the bass), main hits (snare or clap, open hat, crash) in one group, everything else (loops, fills, second snares, shakers) in a second or third.",
+  "Recorded kit only: start with overheads and rooms, then add one close microphone at a time and flip its polarity (turn the wave upside down). Keep the position with more body. Test at the end: pull a fader down. If the drums get bigger, that channel was cancelling (phase-and-polarity). Then pan each close microphone to the place where its drum stands in the overheads. If the picture shifts when you move the fader, the pan is wrong.",
+  "Balance with faders and note lengths only, no processing. Start low and bring parts up. Kick first, then snare, hat, the rest. Shorten the tails of samples until none runs across the next snare. Use the table below as a start.",
+  "Clean each channel: a low cut with its own corner for each drum, since a snare may keep more than a hat. Take single ringing tones out there too. A drum that sounds thin alone after that is fine if the whole track sounds complete.",
+  "Now the group. Equalizer first, for what all hits share: at most 1 to 3 dB. Listen for harshness that only appears when all of them play, mostly at 2 to 6 kHz, and for boxiness at 300 to 500 Hz.",
+  "Compressor: 2:1, attack 10 to 30 ms, release from 80 ms up but recovered before the next main hit, 2 to 4 dB at the loudest hits. Exaggerate first to find the times (group-compression shows how). If the kick pulls everything down, high-pass the detector (the path that only steers the compressor) at about 200 Hz: the sound itself is not filtered.",
+  "If hits still stick out, put a clipper behind it that touches only the tips, 1 to 3 dB. Clip the secondary group harder, 4 to 8 dB. The main hits then stand above it at the same fader.",
+  "For more body or dirt, feed a parallel copy (a send, a second path beside the dry sound) and blend it in until you just miss it when muted: a compressed copy 12 to 15 dB under the dry drums, a distorted one 10 to 18 dB under. Bring the return back into the drum group, so that one fader still holds everything.",
+  "Match the level of the group to bypass, listen to the whole track with bass, and change only the group fader. Each time the kick loses force under a snare or percussion hit, clip, duck or lower the secondary group instead of raising the kick."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "Drum group in a dance track",
+   "basis": "estimate",
+   "text": "The main group, kick apart. Compressor values are taught, the EQ and clip amounts are ours.",
+   "blocks": [
+    {
+     "name": "EQ",
+     "set": "bell -2 dB at 400 Hz, Q 1; ring at 2 to 6 kHz only if one is there",
+     "why": "what all hits share, before the compressor reacts to it"
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1, attack 20 ms, release 100 ms, detector cut 200 Hz, 2 to 3 dB",
+     "why": "common envelope, fronts pass"
+    },
+    {
+     "name": "Clipper",
+     "set": "1 to 3 dB off the tips",
+     "why": "headroom without duller hits"
+    },
+    {
+     "name": "Ducker, keyed by the kick",
+     "set": "1 to 2 dB, back after 80 ms",
+     "why": "the kick keeps the first word"
+    },
+    {
+     "name": "Return of the parallel copy",
+     "set": "12 to 15 dB under the dry",
+     "why": "body between the hits"
+    },
+    {
+     "name": "Trim",
+     "set": "as loud as bypass",
+     "why": "fair comparison"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Two group curves",
+   "basis": "estimate",
+   "text": "A recorded kit with its kick inside, and a group of small percussion and hats without the kick. The second has its low cut at 250 Hz and a dip where a ring sat in one worked case.",
+   "curves": [
+    {
+     "name": "Recorded kit",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 30,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 400,
+       "db": -2,
+       "q": 0.9
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 1.5
+      }
+     ]
+    },
+    {
+     "name": "Hats and percussion",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 4080,
+       "db": -6.5,
+       "q": 1.7
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 8000,
+       "db": -1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Balance inside the group, to begin with",
+   "basis": "estimate",
+   "text": "Peaks against the kick in dB. Set these, then trust the ear: a peak meter underrates sustained parts and overrates clicks. In jazz the overheads carry the kit and the close microphones only help.",
+   "head": [
+    "Part",
+    "Rock, pop",
+    "House, techno",
+    "Hip-hop, trap",
+    "Jazz"
+   ],
+   "rows": [
+    [
+     "Kick",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "Snare or clap",
+     "-1 to +1",
+     "-6 to -4",
+     "-4 to -1",
+     "+1 to +4"
+    ],
+    [
+     "Toms",
+     "-4 to -1",
+     "-10 to -6",
+     "rare",
+     "-1 to +2"
+    ],
+    [
+     "Closed hat",
+     "-14 to -10",
+     "-14 to -10",
+     "-14 to -9",
+     "in the overheads"
+    ],
+    [
+     "Open hat, ride",
+     "in the overheads",
+     "-10 to -7",
+     "-12 to -9",
+     "in the overheads"
+    ],
+    [
+     "Overheads or crash",
+     "-8 to -4",
+     "-12 to -8",
+     "-14 to -10",
+     "0 to +3"
+    ],
+    [
+     "Room, effects",
+     "-14 to -8",
+     "-18 to -12",
+     "-20 to -14",
+     "-10 to -5"
+    ],
+    [
+     "Percussion and loops",
+     "-14 to -10",
+     "-12 to -10",
+     "-15 to -10",
+     "-10 to -6"
+    ]
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "A recorded kit from above",
+   "basis": "estimate",
+   "text": "Seen by the listener, hat on the right. Mirror it if you want the drummer's view, but keep one view in every microphone.",
+   "items": [
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 12,
+     "note": "close microphone, no room of its own"
+    },
+    {
+     "name": "Snare",
+     "pan": -5,
+     "width": 10,
+     "depth": 20,
+     "note": "a little off the middle if the overheads show it there"
+    },
+    {
+     "name": "Hat",
+     "pan": 35,
+     "width": 5,
+     "depth": 35,
+     "note": "mostly from the overheads"
+    },
+    {
+     "name": "High tom",
+     "pan": 20,
+     "width": 10,
+     "depth": 30,
+     "note": "where the overheads place it"
+    },
+    {
+     "name": "Floor tom",
+     "pan": -40,
+     "width": 10,
+     "depth": 32,
+     "note": "same"
+    },
+    {
+     "name": "Overheads",
+     "pan": 0,
+     "width": 80,
+     "depth": 45,
+     "note": "70 to 100 % out; 50 % in a small jazz group"
+    },
+    {
+     "name": "Rooms",
+     "pan": 0,
+     "width": 100,
+     "depth": 80,
+     "note": "wide, 8 to 14 dB under the kick"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Gain reduction for glue",
+   "sweet": "2 to 4 dB at the loudest hits",
+   "range": "0.5 to 6 dB",
+   "below": "hits stay separate files",
+   "above": "snare goes flat, cymbals swell, hats no longer ring out",
+   "moves": "less if a bus compressor follows",
+   "basis": "several"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1",
+   "range": "1.2:1 to 4:1",
+   "below": "nothing to hear",
+   "above": "kick shaped, fronts gone",
+   "moves": "4:1 for firm rock and metal drums",
+   "basis": "several"
+  },
+  {
+   "name": "Attack",
+   "sweet": "10 to 30 ms",
+   "range": "3 to 60 ms",
+   "below": "hits lose their front",
+   "above": "only the tails are lowered, hits stand out more",
+   "moves": "shorter for ragged percussion",
+   "basis": "several"
+  },
+  {
+   "name": "Release",
+   "sweet": "80 to 200 ms, back before the next main hit",
+   "range": "40 to 400 ms",
+   "below": "flutter, distorted lows",
+   "above": "the group stays down and the beat sags",
+   "moves": "tempo: 120 ms is one sixteenth at 125 beats a minute",
+   "basis": "several"
+  },
+  {
+   "name": "Detector high-pass",
+   "sweet": "about 200 Hz",
+   "range": "none to 300 Hz",
+   "below": "the kick makes the whole kit pump",
+   "above": "only hats steer it, snare peaks escape",
+   "moves": "just under the body of the snare; none if the pump is wanted",
+   "basis": "several"
+  },
+  {
+   "name": "Pump as an effect",
+   "sweet": "6 to 8 dB with 4:1 or more",
+   "range": "5 to 12 dB",
+   "below": "sounds like a mistake rather than a move",
+   "above": "drums gasp, cymbals roar",
+   "moves": "release so that it is back on the beat",
+   "basis": "once"
+  },
+  {
+   "name": "Compressed parallel copy",
+   "sweet": "-15 to -12 dB under the dry in loud moments",
+   "range": "-30 to -6 dB",
+   "below": "no difference",
+   "above": "flat drums, noisy cymbals",
+   "moves": "keep overheads and hats out of the send",
+   "basis": "several"
+  },
+  {
+   "name": "Distorted parallel copy",
+   "sweet": "-18 to -10 dB under the dry",
+   "range": "-30 to -3 dB",
+   "below": "no difference",
+   "above": "fizz, nasty clicks",
+   "moves": "snare full send, ghost snare less, closed hat a hint, open hat and crash none",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on a group of hats and percussion",
+   "sweet": "250 Hz",
+   "range": "100 to 400 Hz",
+   "below": "rumble and boom under kick and bass",
+   "above": "snare and hand drums turn to paper",
+   "moves": "set each channel first, the group cut is the coarse way",
+   "basis": "once"
+  },
+  {
+   "name": "Clipping, main group",
+   "sweet": "1 to 3 dB off the tips",
+   "range": "0 to 5 dB",
+   "below": "spikes use up the headroom",
+   "above": "snare and hat turn to noise",
+   "moves": "secondary group 4 to 8 dB; on their own channels main snare and hat bear about 5 dB (clipping has the details)",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix peak gained by +4 dB of attack on a snare",
+   "sweet": "0.5 to 1 dB in the song",
+   "range": "0 to 4 dB",
+   "below": "cannot be less",
+   "above": "hits become clicks that the next clipper removes",
+   "moves": "full 4 dB if it plays alone",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "With the group muted and opened again, the beat appears as one player or one machine, not as a list of samples.",
+  "At matched level, compressor on and off: the hits stand closer together with it, the snare still cracks, open hats still ring to their end.",
+  "The reduction meter returns to or near zero before each main hit. On steady hats it may never reach zero; then go by the groove.",
+  "Solo kick, bass and drums: on every snare the kick and bass keep their weight, and the peak of all three rises no more than 2 dB over kick and bass.",
+  "At very low volume you can still follow kick, snare and hat."
+ ],
+ "faults": [
+  {
+   "hear": "the drums pump with every kick",
+   "cause": "the kick steers the shared compressor",
+   "fix": "detector high-pass at 200 Hz, or take the kick out of the group; without such a filter, a 12 dB low shelf cut before the compressor and exactly the same boost after it"
+  },
+  {
+   "hear": "the snare is flat, hats are dull",
+   "cause": "attack too short or too much reduction",
+   "fix": "attack 20 to 30 ms, half the reduction, then go back between the extreme and the dry sound"
+  },
+  {
+   "hear": "the backbeat gets lost in the fullest part",
+   "cause": "main and secondary hits share one group",
+   "fix": "split them, turn the secondary group down 2 to 3 dB, duck and clip it harder"
+  },
+  {
+   "hear": "cymbals hiss and swell",
+   "cause": "overheads run through the compressed copy or a heavy group compressor",
+   "fix": "send kick, snare and toms only; spread the work over several light stages"
+  },
+  {
+   "hear": "a drum gets thinner when another microphone comes in",
+   "cause": "polarity or a small delay between them",
+   "fix": "step 2; if neither polarity is good, shift the track by fractions of a millisecond or use a phase rotator"
+  },
+  {
+   "hear": "dirty tails smear the groove",
+   "cause": "drive lifts the quiet decay, so drums get longer",
+   "fix": "shorten the samples after setting the drive, or gate the distorted return in rhythm"
+  },
+  {
+   "hear": "the group EQ asks for more bass",
+   "cause": "an automatic tool takes a percussion group for a full mix",
+   "fix": "limit the tool to the range in which the group lives (matching-and-automatic-eq)"
+  },
+  {
+   "hear": "drums sound right alone and weak in the track",
+   "cause": "processed in solo",
+   "fix": "set level and EQ with the bass running, check in three stages: alone, group, whole track"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Many small steps",
+   "change": "Instead of one heavy stage: 3 to 4 dB on a close channel, 1 to 2 dB on the group of close channels, 1 to 2 dB on the whole kit, a touch on the mix bus. Each side effect stays small, above all swelling cymbal spill. Wins on recorded kits."
+  },
+  {
+   "name": "Detail lift",
+   "change": "1.2:1 with a very low threshold, 3 to 4 dB. Ghost notes come up, nothing sounds compressed. Good for jazz, folk and brushes."
+  },
+  {
+   "name": "Drive the middle only",
+   "change": "Saturate the middle signal and leave the sides clean. Rooms and reverbs live mostly in the sides, and driving them is what makes a loop muddy. Take boom out and push the snare's mids ahead of the drive. The centre gets louder, so match the level."
+  },
+  {
+   "name": "Parallel lane with its own EQ",
+   "change": "Send the group before its fader to a return: slight distortion, a tube type compressor driven hard, then an EQ that takes the highs down. Bring it up until energy comes but no clicky front. In bare passages it fills the percussion, and the drums don't change when the main parts enter. A mix knob cannot do that, since it has no EQ for the wet part."
+  },
+  {
+   "name": "Unity at the source",
+   "change": "Give kick, snare and also the bass the same short click, or one shared room of 0.3 to 0.6 s, and vary the rest: noise and a little reverb on the snare, a dry kick. They seem to come from one place without a group compressor. If they become too alike, change the level or tone of the click."
+  },
+  {
+   "name": "Transient shaper instead",
+   "change": "+2 to +4 dB attack, -3 to -6 dB sustain on the group dries a roomy kit and works the same on soft and loud hits, since it has no threshold (transient-shaping)."
+  },
+  {
+   "name": "A second drum group for a guest section",
+   "change": "If one part of a song has another character, send its kick and snare to a group of their own with rougher processing. With a shared chain both sections would sound alike."
+  }
+ ],
+ "notes": [
+  "Order of work: level and length, then EQ, then compression, then colour. Effects on a wrong balance repair the wrong thing.",
+  "Listen to what the compressor takes away (difference or delta monitor). If you like the removed part, there are three answers: less mix, another detector filter, or adding that removed signal as a layer of its own.",
+  "Very fast drums (165 to 180 beats a minute): the slowest attack, 2 to 3 dB, detector cut near 190 Hz, snare room under 0.7 s. At 174 the next backbeat comes after 690 ms, and any longer tail runs through it.",
+  "Metal cuts far higher than other styles: snare 110 to 170 Hz, rooms 80 to 250 Hz, ride 400 Hz, overheads up to 550 Hz. In rock and jazz the overheads carry the whole kit and get a gentle low cut or none (overheads-and-rooms).",
+  "A gentle parallel copy (2:1, threshold 40 dB under the peaks) lifts detail; a hard one (4:1 up to limiting) adds dirt. More in parallel-compression.",
+  "The main drum channel (kick and snare together) is a better trigger for ducking pads and reverbs than the kick alone: both hits get room at once (see ducking).",
+  "Layers of a snare should punch at one pitch. Retune the layer rather than adding EQ.",
+  "Keep latency equal on dry and parallel path, or the sum combs. The test is in parallel-compression."
+ ],
+ "refs": [
+  {
+   "name": "Transient Designer manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/33538335681428-SPL-Transient-Designer-Manual",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "group-compression",
+  "parallel-compression",
+  "percussion",
+  "overheads-and-rooms",
+  "snare-and-clap",
+  "kick-and-bass",
+  "clipping",
+  "routing-and-groups"
+ ],
+ "terms": [
+  "drum bus",
+  "drum buss",
+  "drum glue",
+  "kit",
+  "drum stem",
+  "main and secondary percussion",
+  "drum submix"
+ ]
+}

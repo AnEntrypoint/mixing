@@ -1,0 +1,509 @@
+{
+ "slug": "stereo-width",
+ "title": "Stereo width",
+ "section": "stereo",
+ "summary": "Making a sound or a whole mix broader: which parts deserve it, from which frequency up, by which method, how much, and how to be sure that it survives in mono.",
+ "choose": "When a part is broad by nature (pad, choir, strings, chords, room, effect) but sits narrow, or when the middle is so full that the lead has no air. Not for kick, sub, bass foundation or the lead voice itself. If the whole mix feels narrow, first make some parts narrower and give pairs their places (panning, narrow-mix): width is contrast. The limits on the finished stereo file belong to the mastering guide.",
+ "why": "The ear hears width when left and right carry the same kind of sound but differ in detail: other pitch, time, phase, tone or notes. Two equal copies panned apart are still one sound in the middle. Everything that is equal on both sides is called middle, everything that differs is side. In one speaker only the middle is left. So every method has a price: what is wide by difference gets quieter, or hollow, when the sides are added up. The low end feels that most, because its waves are long and a small shift moves the whole tone sideways.",
+ "steps": [
+  "Rank the parts. Middle: kick, sub, bass, snare, lead. A little wide: main synths, guitars as a pair, keys. Widest: pads, choirs, atmospheres, effects, returns. Only two or three parts may be really wide at once.",
+  "Get the part right in mono first. Fold it to one channel, set level and EQ, then open it again. When both sides move, faults are hard to judge.",
+  "Choose the method by what you have. Two takes: pan them apart. A synth: spread voices, partials or filters inside it. A finished mono file: side-only reverb or echo, mirrored EQ, a widener. A stereo file that is wide in the wrong place: EQ on the side signal.",
+  "Set the lower limit. Everything below 120 to 150 Hz stays equal on both sides, for basses and stabs too. Use the tool's own limit, or split the part into a low and a high layer. Play different notes: the low tone must not walk from side to side.",
+  "Raise the amount from zero while the whole mix plays, until the part opens, then take a quarter back. Lower its fader by 0.5 to 1 dB, since wide sounds louder and would win for that alone.",
+  "Press mono. The part may get quieter by 1 to 3 dB, it may not get hollow, thin or vanish. If it does, less amount, a higher limit or another method.",
+  "Look at two displays: a correlation meter (+1 = both sides equal, 0 = unrelated, -1 = opposite) on the part and on the mix, and one that shows stereo spread by frequency. Lows should be a line, the spread may grow upwards.",
+  "Go through every section, not only the fullest one, once in stereo and once in mono.",
+  "Move the width with the song: narrower while two parts share the space, open when one of them leaves or the chorus arrives."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "How wide at which pitch",
+   "basis": "estimate",
+   "text": "The rule that lows stay in the middle and width grows upwards is taught and seen in studies. The limits between the rows are ours.",
+   "rows": [
+    {
+     "name": "Middle only",
+     "from": 20,
+     "to": 120,
+     "note": "kick, sub, foundation of the bass"
+    },
+    {
+     "name": "Narrow",
+     "from": 120,
+     "to": 300,
+     "note": "body of bass, snare, voice, up to a quarter of the width"
+    },
+    {
+     "name": "Medium",
+     "from": 300,
+     "to": 2000,
+     "core": [
+      500,
+      1500
+     ],
+     "note": "guitars, keys, chords. Too wide here sounds hollow"
+    },
+    {
+     "name": "Wide",
+     "from": 2000,
+     "to": 8000,
+     "note": "pads, doubles, percussion, echoes"
+    },
+    {
+     "name": "Widest",
+     "from": 8000,
+     "to": 18000,
+     "note": "air, cymbals, reverb. Phase trouble is hardly heard here"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Methods and what mono leaves of them",
+   "basis": "estimate",
+   "text": "The behaviour in mono follows from adding left and right. The advice on use is taught or practice.",
+   "head": [
+    "Method",
+    "How",
+    "In mono",
+    "Use it for"
+   ],
+   "rows": [
+    [
+     "Two real takes",
+     "one hard left, one hard right",
+     "full, slightly quieter",
+     "guitars, backing voices, percussion"
+    ],
+    [
+     "Echo or reverb at the sides",
+     "dry in the middle, 100 % wet return outside",
+     "dry untouched",
+     "leads, voices, anything important"
+    ],
+    [
+     "Added side only",
+     "a delayed or chorused copy, as it is on the left, inverted on the right",
+     "the copy cancels, the dry sound remains",
+     "mono synths and samples"
+    ],
+    [
+     "Different partials per side",
+     "odd harmonics left, even right, or alternate bands",
+     "sum is the original",
+     "basses, growls, clean steady width"
+    ],
+    [
+     "Mirrored EQ",
+     "boost left where right is cut",
+     "nearly flat, up to 0.5 dB at 3 dB of EQ",
+     "mono keys, guitars, noise"
+    ],
+    [
+     "Pitch pair",
+     "one copy 5 to 15 cents up, one down, about 10 ms late",
+     "small holes that keep moving",
+     "voices, synths, solos"
+    ],
+    [
+     "Widener from all-pass filters",
+     "each frequency leans to one side",
+     "depends: compare with bypass",
+     "pads, effects, tops of percussion"
+    ],
+    [
+     "One side late by 5 to 35 ms",
+     "plain delay",
+     "fixed holes, 3 to 4 dB quieter",
+     "parts you can afford to lose"
+    ],
+    [
+     "One side inverted",
+     "polarity switch",
+     "gone",
+     "never"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Mirrored EQ on two copies",
+   "basis": "estimate",
+   "text": "The same mono part twice, left and right. Below 200 Hz both are equal. Added up, the two curves nearly flatten: 0.5 dB too much at the centres with 3 dB, but 2 dB with 6 dB.",
+   "curves": [
+    {
+     "name": "Left",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": 3,
+       "q": 1.6
+      },
+      {
+       "shape": "bell",
+       "hz": 800,
+       "db": -3,
+       "q": 1.6
+      },
+      {
+       "shape": "bell",
+       "hz": 2000,
+       "db": 3,
+       "q": 1.6
+      },
+      {
+       "shape": "bell",
+       "hz": 5000,
+       "db": -3,
+       "q": 1.6
+      }
+     ]
+    },
+    {
+     "name": "Right",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -3,
+       "q": 1.6
+      },
+      {
+       "shape": "bell",
+       "hz": 800,
+       "db": 3,
+       "q": 1.6
+      },
+      {
+       "shape": "bell",
+       "hz": 2000,
+       "db": -3,
+       "q": 1.6
+      },
+      {
+       "shape": "bell",
+       "hz": 5000,
+       "db": 3,
+       "q": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Loudness lost in mono when the sides go up",
+   "basis": "measured",
+   "text": "Our own two test pieces. Dance: drums, bass and lead mostly in the middle. Quiet: wide pads and bells. Raising the sides of a wide piece by 6 dB costs nearly 3 LU for everyone who hears mono. Correlation fell from 0.93 to 0.74 and from 0.74 to 0.25.",
+   "x": "sides raised by, dB",
+   "y": "LU lost in mono",
+   "low": 0,
+   "high": 3,
+   "lines": [
+    {
+     "name": "Dance piece",
+     "points": [
+      [
+       0,
+       0.2
+      ],
+      [
+       2,
+       0.4
+      ],
+      [
+       4,
+       0.6
+      ],
+      [
+       6,
+       0.9
+      ]
+     ],
+     "text": "0.2 to 0.9 LU"
+    },
+    {
+     "name": "Quiet wide piece",
+     "points": [
+      [
+       0,
+       0.85
+      ],
+      [
+       2,
+       1.3
+      ],
+      [
+       4,
+       1.9
+      ],
+      [
+       6,
+       2.7
+      ]
+     ],
+     "text": "0.85 to 2.7 LU"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A wide bass with a still foundation",
+   "basis": "estimate",
+   "text": "Three layers instead of one effect over everything. Split and spread without strong detune are taught, corner values partly ours.",
+   "blocks": [
+    {
+     "name": "Sub layer",
+     "set": "sine, one voice, middle, up to 120 Hz",
+     "why": "stands still on every note"
+    },
+    {
+     "name": "Body layer",
+     "set": "harmonics 2 and 3, low cut 120 Hz, middle, saturation if wanted",
+     "why": "readable in mono"
+    },
+    {
+     "name": "Top layer",
+     "set": "harmonics from the 4th up, two voices, detune almost zero, 10 to 50 % left and right",
+     "why": "width without beating"
+    },
+    {
+     "name": "Group",
+     "set": "one filter and one ducker for all three",
+     "why": "moves as one instrument"
+    },
+    {
+     "name": "Check",
+     "set": "switch the top layer to mono, change notes",
+     "why": "level nearly the same, no walking lows"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Sides under the middle, whole song",
+   "sweet": "-8.5 LU on average",
+   "range": "-11 to -6 LU",
+   "below": "narrower than most released songs",
+   "above": "wider than most, weak in mono",
+   "moves": "pop wide, hip-hop and rap narrow",
+   "basis": "published"
+  },
+  {
+   "name": "Width begins at",
+   "sweet": "120 to 150 Hz",
+   "range": "100 to 600 Hz",
+   "below": "lows wander with the notes, one woofer works alone",
+   "above": "only the hiss is wide",
+   "moves": "higher for percussion (by ear, until the middle is firm), about 550 Hz for a delay-type widener on a bass",
+   "basis": "several"
+  },
+  {
+   "name": "Raising the side signal of a part or mix",
+   "sweet": "0 to +2 dB",
+   "range": "-6 to +4 dB",
+   "below": "flat, close to mono",
+   "above": "hollow middle, sound outside the speakers",
+   "moves": "at +3 dB a hard left sound leaks inverted to the right at -15 dB, at +6 dB at -9.5 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch pair",
+   "sweet": "5 to 15 cents up and down",
+   "range": "3 to 20 cents",
+   "below": "no width",
+   "above": "out of tune, beats on long notes",
+   "moves": "held tuned material at the low end",
+   "basis": "once"
+  },
+  {
+   "name": "Level of such a pair under the dry middle",
+   "sweet": "-6 to -3 dB",
+   "range": "-15 to 0 dB",
+   "below": "not noticed",
+   "above": "the middle goes soft",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Widener on one part in the mix",
+   "sweet": "about half of its scale",
+   "range": "10 to 100 %",
+   "below": "nothing",
+   "above": "unnatural, no longer the original sound",
+   "moves": "less on sounds already in stereo. Scales differ between tools",
+   "basis": "once"
+  },
+  {
+   "name": "Two layers sharing one lead",
+   "sweet": "centre layer about 60 % width, side layer about 130 % with its middle lowered",
+   "range": "20 to 160 %",
+   "below": "both sit on top of each other",
+   "above": "side layer without any middle sounds flat and artificial",
+   "moves": "never take the middle of the side layer to zero",
+   "basis": "once"
+  },
+  {
+   "name": "Spread of split partials",
+   "sweet": "10 % each way for a hint, 50 % for wide",
+   "range": "5 to 100 %",
+   "below": "not heard",
+   "above": "lopsided on headphones",
+   "moves": "little is enough on a finished bass",
+   "basis": "once"
+  },
+  {
+   "name": "Correlation of the whole mix",
+   "sweet": "+0.3 to +0.9, never long under 0",
+   "range": "0 to +1",
+   "below": "parts cancel in mono",
+   "above": "nearly mono",
+   "moves": "read it per group too: a loud kick in the middle hides a pad out of phase",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the part muted the mix gets narrower, with it on the lead and the kick are as firm as before.",
+  "In mono every part is still there, at most 1 to 3 dB quieter, with the same tone.",
+  "In bypass at matched loudness you still prefer the wide version.",
+  "Bass notes one after another stay in one place, on the scope a vertical line.",
+  "The song has narrow moments. The widest place is where it should feel largest."
+ ],
+ "faults": [
+  {
+   "hear": "everything is wide and it still feels small",
+   "cause": "no contrast",
+   "fix": "take half of the parts back to the middle or to single places. A dry mono bass makes the synths around it seem wider"
+  },
+  {
+   "hear": "a hollow, phasey middle",
+   "cause": "a widener over the full range, or on a sound already wide",
+   "fix": "raise its lower limit, halve the amount, or take it off"
+  },
+  {
+   "hear": "the bass walks from side to side",
+   "cause": "widening reaches under about 120 Hz",
+   "fix": "lower limit, or widen only a high layer"
+  },
+  {
+   "hear": "a part vanishes in mono",
+   "cause": "width made by delay or inversion, middle too low",
+   "fix": "another method, or raise the middle of that part by 2 to 3 dB"
+  },
+  {
+   "hear": "one range is too wide, the rest is fine",
+   "cause": "a plain width control narrows all of it",
+   "fix": "EQ on the side signal: a dip of 2 to 6 dB only there. Then a small overall reduction"
+  },
+  {
+   "hear": "fat unison chords blur the mix",
+   "cause": "many detuned voices in several parts",
+   "fix": "single voice for fast and cutting parts, unison only where little else plays"
+  },
+  {
+   "hear": "wide and louder, so it seemed better",
+   "cause": "loudness",
+   "fix": "match the level and choose again (level-matched-comparison)"
+  },
+  {
+   "hear": "low side signal appears after adding an effect",
+   "cause": "reverb or delay with lows",
+   "fix": "low cut on the return at 200 to 400 Hz"
+  },
+  {
+   "hear": "no width although two copies are panned apart",
+   "cause": "both copies are equal",
+   "fix": "change something: tone, time, pitch, or a new take"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Inside a synth",
+   "change": "Fan out the stacked voices over filter, wave position or phase instead of pitch. The tuning stays firm and the low end clean. Or one filter for each side with a small offset between their cutoffs, moving in related but not equal cycles."
+  },
+  {
+   "name": "Side reverb behind the hits",
+   "change": "Reverb and chorus only on the side signal, ducked by the hit itself. The strikes stay dry, the space opens between them. Wins on drum loops. A small mix is enough."
+  },
+  {
+   "name": "Middle and sides shaped in opposite ways",
+   "change": "Middle: more attack, less sustain. Sides: softer attack, more sustain. The two layers of one sound come apart (middle-and-sides)."
+  },
+  {
+   "name": "Two pads, two widths",
+   "change": "One nearly all side, one with more middle and slightly narrower. Both stay audible without EQ."
+  },
+  {
+   "name": "Width as an event",
+   "change": "Hold a pattern narrow and off the middle while its partner plays, open it fully when the partner stops. The same notes seem deeper. Good in breaks and choruses."
+  },
+  {
+   "name": "By bands",
+   "change": "A tool with several bands widens the top and leaves the rest. On a group rather than on the mix."
+  },
+  {
+   "name": "More side out of the middle",
+   "change": "Beside the untouched sound add a quiet, widened copy of its middle. Subtle, for sounds that are wide already but weak outside."
+  },
+  {
+   "name": "Tiny pitch and time tools",
+   "change": "Short delays, chorus and micro-pitch have their own pages: haas-and-micro-delay and modulation-for-width. Real doubles: doubles-and-layers."
+  }
+ ],
+ "notes": [
+  "Myth: wide means professional. In 54 successful songs half lay between -10.9 and -6 LU for the sides against the middle. Many strong mixes are narrower than people think, and seem wide through contrast.",
+  "How to read that number: listen to the difference signal (left minus right, halved) and to the sum (halved), measure both over the song and subtract.",
+  "A sound hard at one side has equal middle and side. If the side of the whole mix is as strong as its middle, the mix leans to one side or is incoherent.",
+  "One side delayed by 12 ms on our test music cost 3.3 to 3.8 LU in mono and brought the correlation under -0.2. No delay time avoids it.",
+  "A widener deserves trust only after this test: widen, fold to mono, compare with bypass. The best ones give back exactly the dry sound.",
+  "Decorrelation filters (same spectrum, other fine timing) suit pads, noise and reverb returns. On drums they smear the hits over 15 to 30 ms.",
+  "Percussion: raise the lower limit of the widener until the middle is solid again. Air spreads, hits stay.",
+  "Samples of synth hits often hide a lot of low end. Look at the spectrum before widening.",
+  "Drum overheads and piano pairs may be too wide as recorded: everything under 150 Hz to mono and the rest at 75 % is a tried setting for a piano.",
+  "A bus compressor or limiter with unlinked sides makes the picture wider and denser, but the middle leans away at each one-sided hit. 50 to 90 % link is the compromise, full link for ducking.",
+  "Making widening decisions on headphones leads to too little contrast on speakers. Check on both.",
+  "To widen only the space: feed the reverb from a copy shifted 3 to 6 cents up on one side and as much down on the other. The dry sound stays as it was and safe in mono.",
+  "Scenes differ. A low but positive correlation, near 0.1, is a habit in some club music, while rock mixes vary little in width. Read a few references of the same kind before you set a target.",
+  "Raising the sides also raises peaks: on the test pieces +2 dB of side gave 0.3 to 0.6 dB more true peak."
+ ],
+ "refs": [
+  {
+   "name": "Mastering trends in 2024, iZotope, July 2024",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "An Open Source Stereo Widening Plugin, Orchisama Das, DAFx24, 2024",
+   "url": "https://dafx.de/paper-archive/2024/papers/DAFx24_paper_92.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "panning",
+  "mono-compatibility",
+  "middle-and-sides",
+  "haas-and-micro-delay",
+  "modulation-for-width",
+  "doubles-and-layers",
+  "low-end-in-mono",
+  "narrow-mix"
+ ],
+ "terms": [
+  "widening",
+  "stereo widener",
+  "side signal",
+  "correlation meter",
+  "unison spread",
+  "stereo image",
+  "decorrelation",
+  "mono-safe width",
+  "wide bass",
+  "stereo spread",
+  "imager",
+  "mid side width"
+ ]
+}

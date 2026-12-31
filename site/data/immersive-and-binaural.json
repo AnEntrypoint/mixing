@@ -1,0 +1,555 @@
+{
+ "slug": "immersive-and-binaural",
+ "title": "Immersive and binaural",
+ "section": "stereo",
+ "summary": "Mixing around and above the listener: speaker layouts, beds and objects, what goes where, headphone rendering, loudness and delivery. And the small brother: moving or three-dimensional sound inside an ordinary stereo file.",
+ "choose": "Go immersive when a service, label, film or game asks for it, or when the music has many layers that a stereo picture cannot hold. You need the multitracks or stems made from them. Finish the stereo mix first: it is what most people hear, and the balance carries over. For sound around the head in a stereo song use binaural placement or slow movement on a few parts, not on the whole mix. If only width is missing, stereo-width is enough.",
+ "why": "With two speakers everything is placed on a line. More speakers put real sources at the sides, behind and above, so parts mask each other less and need less EQ and compression. Object formats store a sound with its coordinates, and the player at home works out which speaker plays it. On headphones a renderer imitates what head and ears do: a sound from the side reaches the far ear up to 0.66 ms later, quieter and duller, and the outer ear colours it by height. The imitation uses an average head, so it fits some people well and others badly. That is why the tone changes and why front and back are easily confused.",
+ "steps": [
+  "Print stems from the finished stereo mix or open its session: drums, bass, lead voice, backing voices, guitars, keys, pads, effects, each with its own processing, starting at the same sample. Take the mix bus processing off. Do not split a finished stereo file, services refuse that.",
+  "Set the session to 48 kHz (or 96), 24 bit, and choose the monitoring: speakers in 7.1.4 (seven around, one low effect channel, four above) or headphones with a binaural renderer.",
+  "Build the front first. Lead voice, kick, snare, bass, hook: in the front left, centre and right, at the balance of the stereo mix. The song must work with these alone.",
+  "Bass and kick go into the front speakers at full range. Send at most a copy to the low effect channel, low-passed at 120 Hz, 6 to 10 dB lower. Muting that channel may not hurt the song.",
+  "Open to the sides and back: backing voices, doubles, pads, percussion answers, reverb. Above: air, high pads, room, single effects. Put still parts on a speaker position, not half way between two that are far apart.",
+  "Decide bed or object. Bed (fixed channels): groups that need one compressor, rooms, drums. Object (a mono sound with coordinates): what moves, or must sit at an exact point. Move little: one or two slow paths at a time.",
+  "Give each bed channel and object its headphone distance: off or near for lead, kick and bass, middle for backing voices, far for pads, rears and tops. Listen on headphones after each change, since it alters tone.",
+  "Measure. Integrated loudness at most -18 LKFS, true peak at most -1 dBTP. If it is too loud, turn everything down. Do not press objects with limiters.",
+  "Check the folds: 5.1, stereo, mono and both kinds of headphone rendering. Parts from behind and above may sink: raise them 1 to 2 dB or bring them forward.",
+  "Play it beside the stereo version at equal loudness. The hook, the words and the drums must be as strong. Export with exactly the same length as the stereo file."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Where the speakers stand",
+   "basis": "published",
+   "text": "Angles from the front, the same to left and right. Between 45 and 85 degrees and behind 150 there is no speaker: slow pans jump there.",
+   "head": [
+    "Speaker",
+    "5.1",
+    "7.1.4",
+    "Height"
+   ],
+   "rows": [
+    [
+     "Front left and right",
+     "30",
+     "30 to 45",
+     "ear level"
+    ],
+    [
+     "Centre",
+     "0",
+     "0",
+     "ear level"
+    ],
+    [
+     "Sides",
+     "none",
+     "85 to 110",
+     "ear level"
+    ],
+    [
+     "Rear or surround",
+     "100 to 120",
+     "120 to 150",
+     "ear level"
+    ],
+    [
+     "Front tops",
+     "none",
+     "30 to 45",
+     "30 to 55 degrees up"
+    ],
+    [
+     "Rear tops",
+     "none",
+     "100 to 150",
+     "30 to 55 degrees up"
+    ]
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "A song placed around the listener",
+   "basis": "estimate",
+   "text": "Seen from above. Front of the picture is the front stage, back is behind you. The rule front for the core, around for the rest is taught, the exact places are ours.",
+   "items": [
+    {
+     "name": "Lead voice",
+     "pan": 0,
+     "width": 8,
+     "depth": 4,
+     "note": "front centre plus a little left and right, headphone distance off or near"
+    },
+    {
+     "name": "Kick, snare, bass",
+     "pan": 0,
+     "width": 16,
+     "depth": 14,
+     "note": "front, off or near"
+    },
+    {
+     "name": "Guitars",
+     "pan": 0,
+     "width": 70,
+     "depth": 26,
+     "note": "front left and right to the sides"
+    },
+    {
+     "name": "Backing voices left",
+     "pan": -85,
+     "width": 12,
+     "depth": 48,
+     "note": "sides, middle distance"
+    },
+    {
+     "name": "Backing voices right",
+     "pan": 85,
+     "width": 12,
+     "depth": 48,
+     "note": "sides, middle distance"
+    },
+    {
+     "name": "Percussion",
+     "pan": 72,
+     "width": 8,
+     "depth": 66,
+     "note": "between side and rear speaker, single hits"
+    },
+    {
+     "name": "Pads",
+     "pan": 0,
+     "width": 90,
+     "depth": 78,
+     "note": "sides, rears and tops, far"
+    },
+    {
+     "name": "Room and echoes",
+     "pan": 0,
+     "width": 100,
+     "depth": 94,
+     "note": "rears and tops, 3 to 6 dB under the front room"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How much later the far ear hears it",
+   "basis": "worked",
+   "text": "For a round head of 17.5 cm. Straight ahead both ears hear it at once, from the side the far one is 0.66 ms late. For tones below about 1.5 kHz the brain reads place mostly from this, above it from level and colour.",
+   "x": "angle to the side, degrees",
+   "y": "ms",
+   "low": 0,
+   "high": 0.7,
+   "lines": [
+    {
+     "name": "Delay between the ears",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       10,
+       0.09
+      ],
+      [
+       20,
+       0.18
+      ],
+      [
+       30,
+       0.26
+      ],
+      [
+       40,
+       0.34
+      ],
+      [
+       50,
+       0.42
+      ],
+      [
+       60,
+       0.49
+      ],
+      [
+       70,
+       0.55
+      ],
+      [
+       80,
+       0.61
+      ],
+      [
+       90,
+       0.66
+      ]
+     ],
+     "text": "0 to 0.66 ms"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Headphone distance for each part",
+   "basis": "estimate",
+   "text": "Every bed channel and object carries one of four settings. It cannot be automated: for a change use a second object. Lead, kick, bass, backing voices and pads as taught, the other rows are ours.",
+   "head": [
+    "Part",
+    "Setting",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Lead voice, dry",
+     "off or near",
+     "keeps tone and presence"
+    ],
+    [
+     "Kick, bass, sub",
+     "off",
+     "keeps punch, the renderer would thin it"
+    ],
+    [
+     "Snare, front of the bed",
+     "near",
+     "close, slightly outside the head"
+    ],
+    [
+     "Guitars, keys",
+     "near or middle",
+     "in front, some air"
+    ],
+    [
+     "Backing voices",
+     "middle or far",
+     "around the lead"
+    ],
+    [
+     "Pads, atmospheres",
+     "far",
+     "size, soft tone is welcome"
+    ],
+    [
+     "Rears and tops of the bed",
+     "far",
+     "distance is their job"
+    ]
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Movement in a stereo file that still works on speakers",
+   "basis": "estimate",
+   "text": "For one part, a break or a calm track. Order and split point are taught in one case, rates and shares are ours.",
+   "blocks": [
+    {
+     "name": "Low band",
+     "set": "up to 250 Hz: no pan, no reverb",
+     "why": "weight and mono stay whole"
+    },
+    {
+     "name": "Middle band",
+     "set": "250 Hz to 4 kHz: slow auto-pan, 0.05 to 0.15 Hz, middle taken out of the moving part, 30 % mix",
+     "why": "the edges travel, hits and lead stand"
+    },
+    {
+     "name": "High band",
+     "set": "above 4 kHz: the same, 40 % mix",
+     "why": "the ear follows movement best here"
+    },
+    {
+     "name": "Room",
+     "set": "short, 0.3 to 0.6 s, middle and high band only, 10 to 20 %",
+     "why": "more room and less level = farther away"
+    },
+    {
+     "name": "Mono check",
+     "set": "the full song must remain",
+     "why": "only the movement may go"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness of the immersive master",
+   "sweet": "-18 LKFS",
+   "range": "-23 to -18 LKFS",
+   "below": "much quieter than its neighbours",
+   "above": "refused at delivery",
+   "moves": "a ceiling, not a goal to push into",
+   "basis": "published"
+  },
+  {
+   "name": "True peak of the immersive master",
+   "sweet": "-1 dBTP",
+   "range": "-6 to -1 dBTP",
+   "below": "no fault",
+   "above": "refused at delivery",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Sample rate and depth",
+   "sweet": "48 kHz, 24 bit",
+   "range": "48 or 96 kHz",
+   "below": "44.1 is not accepted",
+   "above": "96 is turned into 48 by the service",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Length against the stereo version",
+   "sweet": "equal",
+   "range": "within 50 ms",
+   "below": "refused, or versions jump when switched",
+   "above": "refused, or versions jump when switched",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Monitoring layout for music",
+   "sweet": "7.1.4",
+   "range": "5.1.4 to 9.1.6, headphones for a start",
+   "below": "no proof of height and rear",
+   "above": "more speakers, same rules",
+   "moves": "often quoted, not confirmed by us: at least 50 cubic metres of room, tops from 2.4 m up",
+   "basis": "once"
+  },
+  {
+   "name": "Monitor level for each speaker",
+   "sweet": "77 dB SPL in a small room",
+   "range": "75 to 85 dB SPL",
+   "below": "lows judged too weak",
+   "above": "tiring in a small room",
+   "moves": "85 in large rooms. Pink noise, band-limited",
+   "basis": "once"
+  },
+  {
+   "name": "Elements in the final file",
+   "sweet": "up to 118 objects beside a 10 channel bed",
+   "range": "10 to 128 in all",
+   "below": "nothing placed",
+   "above": "not possible",
+   "moves": "home playback may merge them into 32 groups, some headphones in games allow 16: don't rely on hundreds of paths",
+   "basis": "published"
+  },
+  {
+   "name": "Size of an object",
+   "sweet": "0 to 15",
+   "range": "0 to 18 on the usual scale",
+   "below": "a point",
+   "above": "phasey, blurred",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Copy of the lows in the effect channel",
+   "sweet": "-10 to -6 dB under the front, below 120 Hz",
+   "range": "none to -3 dB",
+   "below": "none is no fault",
+   "above": "boom on large systems, bass missing where the channel is dropped",
+   "moves": "film effects may live there, music not",
+   "basis": "estimate"
+  },
+  {
+   "name": "Movement starts above",
+   "sweet": "about 250 Hz",
+   "range": "150 to 400 Hz",
+   "below": "lows vanish and sway",
+   "above": "only hiss moves",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Slow path of a moving part",
+   "sweet": "10 to 30 seconds a turn",
+   "range": "4 to 60 seconds",
+   "below": "nervous, dizzy",
+   "above": "not noticed",
+   "moves": "one event per section may be faster",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Close your eyes: the singer and the drums stand in front of you, not all around.",
+  "Folded to stereo it sounds like a good stereo mix, at most 1 to 2 dB different in any part.",
+  "Sides, rears and tops muted: the song still works. Fronts muted: only the world around it remains.",
+  "On headphones the voice has the same tone as in the stereo version.",
+  "The meter over the whole song reads -18 LKFS or a little lower, true peak under -1 dBTP.",
+  "In mono nothing important has gone."
+ ],
+ "faults": [
+  {
+   "hear": "voice hollow, dull or distant on headphones",
+   "cause": "binaural distance on a dry lead",
+   "fix": "set it off or near, room as its own object"
+  },
+  {
+   "hear": "drums lost their punch",
+   "cause": "kick and snare rendered or spread over many speakers",
+   "fix": "off, front speakers only"
+  },
+  {
+   "hear": "great on my headphones, too roomy on the service",
+   "cause": "the service makes its own headphone version and ignores near, middle and far",
+   "fix": "check with that renderer too, choose settings that hold in both"
+  },
+  {
+   "hear": "the bass is gone on some systems",
+   "cause": "it was only in the low effect channel",
+   "fix": "full range in the fronts, the channel only as an extra"
+  },
+  {
+   "hear": "backing voices sink in the stereo fold",
+   "cause": "rears and tops are turned down there",
+   "fix": "+1 to +2 dB, or move them to the sides"
+  },
+  {
+   "hear": "a pan jumps from front to side",
+   "cause": "no speaker between 45 and 85 degrees",
+   "fix": "pass it quickly, or keep to one zone"
+  },
+  {
+   "hear": "group compressor on objects has no hold",
+   "cause": "objects are added only later, in the renderer",
+   "fix": "compress in a bed, or compress each part before"
+  },
+  {
+   "hear": "too quiet beside a loud stereo song",
+   "cause": "the ceiling is -18, the headphone version lands near -16",
+   "fix": "leave it. Limiters on every object cost life and win nothing"
+  },
+  {
+   "hear": "a turning stereo song sounds thin and phasey",
+   "cause": "the whole mix, lows included, is panned and put in reverb",
+   "fix": "split off everything under 250 Hz, move only a few parts"
+  },
+  {
+   "hear": "sounds in front seem to be behind or inside the head",
+   "cause": "the average head of the renderer does not fit, no head movement",
+   "fix": "add a little room, avoid the exact front and back for effects, move them slightly"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Speakers first",
+   "change": "The truest for place and level. Headphones as a check. Wins for film, games and serious catalogues."
+  },
+  {
+   "name": "Headphones first",
+   "change": "Cheap and close to how most people hear it. Use two renderers and book an hour in a speaker room before delivery."
+  },
+  {
+   "name": "Object bed",
+   "change": "A bed holds at most 7.1.2. For 7.1.4 or 9.1.6 park still objects at the missing speaker places and treat them as channels."
+  },
+  {
+   "name": "Binaural parts in a stereo song",
+   "change": "Render single effects, percussion or a whisper with a binaural panner, leave the core normal. Strong on headphones, a light colour on speakers. Check mono: the delay between the ears combs from about 750 Hz up."
+  },
+  {
+   "name": "Turning mix",
+   "change": "A finished stereo file slowly panned with reverb in step, sold under names with a number and a D. It is only auto-pan and room. As an effect fine, for clubs and speakers not."
+  },
+  {
+   "name": "Two-microphone head recording",
+   "change": "Real ears or a dummy head for atmospheres and field recordings. Keep it untouched, no widener, high-pass at 80 to 120 Hz."
+  },
+  {
+   "name": "Film and stage",
+   "change": "Speech owns the centre. Spread the score to left, right and surrounds and keep solo lines between 1 and 4 kHz out of the centre while people talk, see orchestral-and-score."
+  },
+  {
+   "name": "Games",
+   "change": "The engine places sounds while playing. Deliver dry mono sources and stereo or surround beds, see game-audio."
+  }
+ ],
+ "notes": [
+  "Myth: immersive means that things fly around. Most good mixes stand still. The gain is room for the parts.",
+  "Myth: the low effect channel is the subwoofer. It is an extra channel up to about 120 Hz. A subwoofer gets the lows of all channels as well.",
+  "The same steady low note from many speakers makes peaks and holes that change when you move your head. One more reason to keep the bass in front.",
+  "Head tracking, where the picture stays in place as you turn, is done by the player and is not part of a printed headphone file.",
+  "To check on a phone: print the binaural version and play it with the phone's own spatial processing switched off, else it is processed twice.",
+  "Stereo songs may sound louder than immersive ones when the listener has loudness matching off. That is the design of the services.",
+  "The headphone version is often about 2 dB louder than the speaker one. A stereo stream at -14 LUFS is then still 2 dB above it.",
+  "Small rooms: speakers at different distances need delay and level trim, 2.9 ms for each metre.",
+  "Use less compression than in stereo. Parts no longer have to fight for one spot, and the loudness limit leaves room for peaks."
+ ],
+ "refs": [
+  {
+   "name": "Apple Video and Audio Asset Guide, immersive audio",
+   "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/itcf946aaace.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Rec. ITU-R BS.2051-1, June 2017",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2051-1-201706-S!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Content Creation Quick Start 2024, Dolby",
+   "url": "https://professional.dolby.com/siteassets/pdfs/nofind/content-creation-quick-start_2024-v1-.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Atmos basics, Dolby Games",
+   "url": "https://games.dolby.com/atmos/documentation/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Advanced tips and tricks for mixing Dolby Atmos music, 7 July 2021",
+   "url": "https://www.avid.com/resource-center/advanced-tips-and-tricks-for-mixing-dolby-atmos-music",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Best practices for Dolby Atmos mixing, 8 January 2026",
+   "url": "https://vintageking.com/blog/best-practices-dolby-atmos-mixing/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Setting up an Atmos mixing room",
+   "url": "https://www.soundonsound.com/techniques/setting-atmos-mixing-room",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Listen to a binaural spatial audio mix on iPhone and other devices, Apple Support",
+   "url": "https://support.apple.com/en-au/105041",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "If music in Apple Music sounds quiet, Apple Support",
+   "url": "https://support.apple.com/109331",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "headphone-mixing",
+  "stereo-width",
+  "mono-compatibility",
+  "front-to-back",
+  "speaker-placement",
+  "stem-mixing",
+  "orchestral-and-score",
+  "game-audio"
+ ],
+ "terms": [
+  "Dolby Atmos",
+  "spatial audio",
+  "binaural",
+  "7.1.4",
+  "5.1",
+  "surround",
+  "objects and beds",
+  "LFE",
+  "head tracking",
+  "HRTF",
+  "8D audio",
+  "ADM BWF",
+  "3D audio",
+  "height channels",
+  "renderer"
+ ]
+}

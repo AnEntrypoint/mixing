@@ -1,0 +1,351 @@
+{
+ "slug": "eq-before-or-after",
+ "title": "EQ before or after",
+ "section": "eq",
+ "summary": "Where an equalizer stands decides what it does. In front of a compressor, a distortion or a reverb it chooses what they react to. Behind them it only sets the tone. Repairs go in front, seating goes behind.",
+ "choose": "Think about the order whenever something that reacts to level stands in the chain: compressor, limiter, gate, clipper, saturation, distortion, de-esser. With only linear things in the chain (EQ, delay, a plain reverb, volume) the order makes no difference to the tone, so put them where it is handy. If you need two equalizers that do opposite things at the same place, first ask whether one of them can go.",
+ "why": "A compressor follows whatever is loudest, also a sub you do not hear or one ringing tone. Remove it first and the same threshold catches the real hits. A distortion makes overtones out of what enters, mostly out of the strongest part, and fills ranges you had just cut. A reverb turns every click and every low thump into a tail. After these stages an equalizer meets a finished signal: it can lift or lower without changing how anything reacts.",
+ "steps": [
+  "Put a first equalizer at the very start of the channel. Use an insert that you can move, since the fixed channel EQ of many programs sits in one place only. Find out where that is: behind the inserts in some, before them in others.",
+  "In the first one only repair: low cut just under the lowest note, ringing tones out by 2 to 6 dB with a narrow bell (Q 4 to 8, Q is the narrowness), a bump at 200 to 400 Hz down. No beauty here.",
+  "Now set the compressor or limiter. Switch the first equalizer off and on while you watch gain reduction. If it falls by several dB with the EQ on, the compressor was working on rubbish.",
+  "If a compressor grabs the wrong part, use the EQ before it as a steering wheel: lower what should not trigger it by 2 to 3 dB. Listen to what is removed alone (delta). It should be the loose, floppy rest and not the good part. If you do not want to change the tone, filter only the detector instead (detector-filters).",
+  "In front of a distortion cut the lows, starting at 100 to 200 Hz, and raise a bit what should bite, 2 to 4 dB at 1 to 3 kHz. Listen for mud going away and for chords that stay readable. The deep part goes around the distortion on a clean path.",
+  "Behind the distortion put a second equalizer: low cut again, because distortion makes new low difference tones, 1 to 3 dB out where it piled up, often near 200 Hz, and a low-pass at 8 to 12 kHz against fizz.",
+  "In front of a delay or reverb take the lows out at 150 to 300 Hz and any click you do not want to hear twenty times. If the effect sits in the channel itself, add one more low cut behind it, since long echoes fill the low middle again.",
+  "Last in the chain comes the seating equalizer: wide moves of 1 to 2 dB while the full mix plays. Missing mids in a compressed kick are added here, not in front, because a lift in front would change the threshold you have just found.",
+  "After adding any stage go back one step and check the tone. If you must change the first equalizer later, read the gain reduction again."
+ ],
+ "charts": [
+  {
+   "kind": "chain",
+   "name": "One channel, two equalizers",
+   "basis": "estimate",
+   "text": "The order that suits most parts. The jobs and their order are taught, the values are starting points of ours. Leave out what the part does not need.",
+   "blocks": [
+    {
+     "name": "Repair EQ",
+     "set": "low cut under the lowest note, 1 or 2 narrow cuts of 2 to 6 dB",
+     "why": "nothing hidden drives the next stages"
+    },
+    {
+     "name": "Compressor",
+     "set": "2 to 4 dB of gain reduction",
+     "why": "now reacts to the part you hear"
+    },
+    {
+     "name": "EQ into the drive",
+     "set": "low cut 120 Hz, +2 dB at 2 kHz",
+     "why": "chooses what gets dirty"
+    },
+    {
+     "name": "Saturation",
+     "set": "to taste, level matched",
+     "why": "overtones from the middle, not from the sub"
+    },
+    {
+     "name": "Seating EQ",
+     "set": "1 to 2 dB, wide, low-pass 10 kHz if it fizzes",
+     "why": "places the part in the mix"
+    },
+    {
+     "name": "Send to reverb and delay",
+     "set": "their own low cut at 200 Hz first",
+     "why": "no boom in the tail"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Lift before the drive, take back after it",
+   "basis": "estimate",
+   "text": "Two curves that cancel each other. Between them stands a saturator. The balance stays, but the overtones come mostly from the lifted range. Turned round (cut the lows before, restore them after) it keeps a bass from growling. The trick is taught, the figures are ours.",
+   "curves": [
+    {
+     "name": "Before the saturator",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 150,
+       "db": -6
+      },
+      {
+       "shape": "bell",
+       "hz": 1800,
+       "db": 5,
+       "q": 0.8
+      }
+     ]
+    },
+    {
+     "name": "After the saturator",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 150,
+       "db": 6
+      },
+      {
+       "shape": "bell",
+       "hz": 1800,
+       "db": -5,
+       "q": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "A hidden sub and a threshold",
+   "basis": "worked",
+   "text": "The part you hear peaks at -14 dBFS, an unheard rumble at -6. Together they peak near -3. Threshold as given, ratio 4:1, hard knee. Without the low cut the compressor crushes a part that did not need it.",
+   "head": [
+    "Threshold",
+    "With rumble, peak -3 dBFS",
+    "After the low cut, peak -14 dBFS"
+   ],
+   "rows": [
+    [
+     "-12 dB",
+     "6.7 dB gain reduction",
+     "none"
+    ],
+    [
+     "-18 dB",
+     "11.2 dB",
+     "3 dB"
+    ],
+    [
+     "-24 dB",
+     "15.7 dB",
+     "7.5 dB"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What is left of a 6 dB lift made before a compressor",
+   "basis": "worked",
+   "text": "For a range that itself drives the compressor, above the threshold, in steady state. Everything else in the part goes down by the missing amount. Behind the compressor all 6 dB stay.",
+   "head": [
+    "Ratio",
+    "Lift that remains",
+    "The rest goes down by"
+   ],
+   "rows": [
+    [
+     "2:1",
+     "3 dB",
+     "3 dB"
+    ],
+    [
+     "4:1",
+     "1.5 dB",
+     "4.5 dB"
+    ],
+    [
+     "8:1",
+     "0.75 dB",
+     "5.25 dB"
+    ],
+    [
+     "Limiter",
+     "0 dB",
+     "6 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Low cut in front of dynamics",
+   "sweet": "0.8 to 0.95 of the lowest note",
+   "range": "none to 2 times the lowest note",
+   "below": "rumble triggers the threshold",
+   "above": "thin, and the compressor hears only the click",
+   "moves": "for a detector-only cut go higher, 80 to 150 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Narrow repair cuts in front",
+   "sweet": "2 to 6 dB, Q 4 to 8",
+   "range": "1 to 12 dB, Q 2 to 12",
+   "below": "the ring still pumps",
+   "above": "hollow",
+   "moves": "more than three: change the sound",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut in front of distortion",
+   "sweet": "100 to 200 Hz",
+   "range": "60 to 500 Hz",
+   "below": "mud, everything pumps with the bass",
+   "above": "thin fizz without body",
+   "moves": "higher for squelches and clicks, 24 dB an octave if a sub plays elsewhere",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift in front of distortion",
+   "sweet": "2 to 6 dB at 1 to 3 kHz",
+   "range": "0 to 12 dB, also as a resonant bump",
+   "below": "soft, general dirt",
+   "above": "a whistle that sweeps like a second filter",
+   "moves": "a moving bump is an effect of its own",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass behind distortion",
+   "sweet": "8 to 12 kHz, no resonance",
+   "range": "4 to 16 kHz",
+   "below": "dull",
+   "above": "fizz",
+   "moves": "lower for bass, 3 to 6 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut in front of reverb or delay",
+   "sweet": "150 to 300 Hz",
+   "range": "80 to 600 Hz",
+   "below": "boom under the tail",
+   "above": "thin, small room",
+   "moves": "higher in dense music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Seating moves at the end",
+   "sweet": "1 to 2 dB, Q under 1.5",
+   "range": "0.5 to 4 dB",
+   "below": "no difference",
+   "above": "the repair belongs in front, or the fader is wrong",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference in gain reduction that proves the first EQ",
+   "sweet": "2 dB or more less",
+   "range": "0.5 to 10 dB",
+   "below": "the compressor did not care: order is free",
+   "above": "the low cut took wanted lows",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Threshold in a test with a kick",
+   "sweet": "-12 dB, cleaned kick needs far less reduction",
+   "range": "-20 to -6 dB",
+   "below": "flat kick",
+   "above": "only the click is touched",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Switching the first equalizer off makes the compressor work harder or pump.",
+  "What the compressor removes, heard alone, is peaks of the part and not rumble or one ringing note.",
+  "Behind the distortion there is no more energy below its low cut than you want. Watch the analyser while you mute the clean low path.",
+  "You know for each equalizer in the chain in one word what it is for. Two with the same word: remove one.",
+  "Changing the last equalizer by 2 dB does not move any gain reduction meter."
+ ],
+ "faults": [
+  {
+   "hear": "the compressor pumps though the part is even",
+   "cause": "hidden sub or a ringing tone",
+   "fix": "low cut and narrow cut in front"
+  },
+  {
+   "hear": "a lift in front of the compressor brings nothing",
+   "cause": "the compressor turns it down again",
+   "fix": "lift behind it"
+  },
+  {
+   "hear": "distortion turns everything to mud",
+   "cause": "lows go into it",
+   "fix": "low cut at 150 Hz in front, clean bass beside it"
+  },
+  {
+   "hear": "what you cut is back after the drive",
+   "cause": "new overtones fill the gap",
+   "fix": "cut again behind it. The first cut still matters, it decides what is made"
+  },
+  {
+   "hear": "low rumble after distorting a mid band",
+   "cause": "difference tones between the notes",
+   "fix": "the same band filter in front and behind"
+  },
+  {
+   "hear": "the threshold is wrong since yesterday",
+   "cause": "someone changed the first EQ",
+   "fix": "set the threshold again, keep later tone moves behind the compressor"
+  },
+  {
+   "hear": "low middle fills up though each sound is dry and clean",
+   "cause": "echoes and reverb in the channel",
+   "fix": "one more low cut at the very end"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Compressor first, then EQ",
+   "change": "On a voice or bass with a good tone and large jumps in level. The compressor hears the natural sound, and large lifts for colour stay untouched behind it. A low cut still goes in front."
+  },
+  {
+   "name": "EQ on the detector only",
+   "change": "The part keeps its tone, the compressor alone hears the filtered version. Wins when the lows are wanted but should not steer."
+  },
+  {
+   "name": "Clean, colour, clean",
+   "change": "Narrow digital EQ in front, a compressor or a broad equalizer with colour in the middle, a wide clean one behind. Common on voices."
+  },
+  {
+   "name": "Shelf instead of a cut",
+   "change": "In front of a tool that shifts or distorts, a low shelf of -9 to -6 dB leaves some weight where a low cut takes all of it. Find the place by pushing the effect until the lows turn ugly, set the shelf, go back to normal."
+  },
+  {
+   "name": "Envelope before EQ",
+   "change": "A kick that booms is mended by a shorter volume shape, not by a deep low cut. The tail goes, the full front stays. EQ is left for small moves. See electronic-kick."
+  },
+  {
+   "name": "Two rounds around printing",
+   "change": "For a bass that will be sampled: shape it (transient, bands, phase) before you print, fit it to this kick with fine EQ after. Then check timing once more."
+  }
+ ],
+ "notes": [
+  "Myth: an EQ in front of a reverb sounds different from the same EQ behind it. With a reverb whose sound does not wander, on a send of its own, both give the same result, down to silence in a null test. With a modulated one no two passes are alike anyway. It does matter when a compressor or drive stands in between, when the reverb sits as an insert, because then the EQ behind also cuts the dry sound, and when the reverb itself saturates.",
+  "A high shelf in front of a soft clipper gives extra bite: the added top is rounded off instead of standing out.",
+  "Multiband compression brings a click and more top. Take 1 to 2 dB of highs away afterwards.",
+  "An equalizer goes on nearly every channel, a compressor only where you can name the reason. A typical reason: a synth that gets louder as its filter opens. Loop the place where it begins to feel too loud, set the threshold there, then the ratio.",
+  "A resonant filter that is to sweep: take the lowest lows out before it, or the resonance throws bursts into the low end.",
+  "A percussion group, as an example of repair in front: bell of -6.5 dB at 4 kHz with Q 1.7, soft shelf down from 8 kHz, low cut at 250 Hz, then light seating at the end. It was right for one bright set of loops, not a recipe.",
+  "Each process costs something, most plainly in the lows (phase, ringing). A good order is also a short one."
+ ],
+ "refs": [
+  {
+   "name": "Filter placement around a reverb, null test, article of 16 November 2023",
+   "url": "https://www.production-expert.com/production-expert-1/abbey-road-reverb-trick-the-filter-placement-myth",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "compressor-controls",
+  "detector-filters",
+  "saturation",
+  "reverb-eq-and-ducking",
+  "gain-staging",
+  "high-pass-filters",
+  "order-of-mixing",
+  "de-essing"
+ ],
+ "terms": [
+  "order of effects",
+  "signal chain",
+  "pre EQ",
+  "post EQ",
+  "corrective EQ",
+  "insert order",
+  "pre-emphasis",
+  "de-emphasis",
+  "EQ into compression",
+  "plugin order"
+ ]
+}

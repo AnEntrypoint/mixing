@@ -1,0 +1,451 @@
+{
+ "slug": "tonal-balance",
+ "title": "Tonal balance",
+ "section": "eq",
+ "summary": "How much low end, middle and top the whole mix has against each other. What finished music looks like on an analyser, how far styles differ, and how to repair a tilt in the parts and not on the sum.",
+ "choose": "Check it once when the static mix stands (static-mix), again near the end, and whenever the mix sounds good at your desk and wrong elsewhere. Do it in the fullest section. Not while you choose sounds, and not as a goal of its own: a mix can lie exactly on an average curve and still have a hidden voice. If one part is the trouble, go to that part. The last half decibel on the finished file is the mastering guide's job.",
+ "why": "Finished music falls towards the top: each octave holds less than the one below it. Listeners are used to that slope, and speakers and rooms are built around it. Leave it by several dB over an octave or more and the ear says boomy, muddy, harsh or dull before it hears any part. But the ear adapts within minutes. After hours in a bass-heavy mix a normal one seems thin. So a stored curve or a finished track is a better judge late in the day than memory.",
+ "steps": [
+  "Find the fullest part of the piece and loop 20 to 30 seconds of it. Rest your ears for five minutes first.",
+  "Play a finished track of the same style at the same loudness, then yours. Say in one word how yours differs: dark, sharp, boomy, hollow, boxy, thin. Write it down before you look at anything.",
+  "Now look. Set the analyser to a tilt of 4.5 dB per octave and its slowest average (meters-and-analysers). Lay your curve over that of the finished track, or of three. Look only at stretches an octave wide or more that are off by over 3 dB. Ignore single teeth.",
+  "Begin with the usual suspects: too much at 200 to 400 Hz, too much at 2 to 4 kHz, too much or too little below 80 Hz. After some mixes you know your own two habits. Look there first.",
+  "Test the cure on the mix bus (the channel everything runs through) with one very wide bell or shelf, 1 to 2 dB. If it helps, you know the direction. Then switch it off again.",
+  "Find who causes it. Mute groups one after another and watch the place on the curve. Usually one or two channels fill it.",
+  "Repair there, level first: turn that group down or up by 0.5 to 1 dB. Only when just a part of its range is wrong, use EQ on it, 1 to 3 dB. A wide lift on the sum would also raise what you did not mean, such as percussion in the middle range.",
+  "Match the loudness and compare again with the finished track, by ear.",
+  "Go through the thinner sections. They need not match the curve. An intro without bass and top is meant to be so. Check only that nothing hurts or booms there.",
+  "Listen the next day at low volume before you do any more."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Slope by style, 772 number one singles",
+   "basis": "published",
+   "text": "The studied figure is the slope from 100 Hz to 10 kHz on logarithmic axes, nearer to zero is brighter. The column in dB is our conversion of it. Songs from 1950 to 2010, so recent ones may have more low end.",
+   "head": [
+    "Style",
+    "Slope in the study",
+    "About, dB per octave",
+    "So"
+   ],
+   "rows": [
+    [
+     "Electronic",
+     "-0.75",
+     "-4.5",
+     "brightest"
+    ],
+    [
+     "Disco",
+     "-0.80",
+     "-4.8",
+     "bright"
+    ],
+    [
+     "Hip-hop",
+     "-0.81",
+     "-4.9",
+     "bright top over a very strong low end"
+    ],
+    [
+     "Pop",
+     "-0.94",
+     "-5.7",
+     "the middle of the field"
+    ],
+    [
+     "Rock",
+     "-0.98",
+     "-5.9",
+     "close to pop"
+    ],
+    [
+     "Soul and R&B",
+     "-1.03",
+     "-6.2",
+     "warmer"
+    ],
+    [
+     "Folk",
+     "-1.18",
+     "-7.1",
+     "dark"
+    ],
+    [
+     "Jazz",
+     "-1.29",
+     "-7.8",
+     "darkest"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "The same slopes, seen from pop",
+   "basis": "worked",
+   "text": "Turned around 1 kHz: how much more or less an average record of another style has than pop. At 10 kHz electronic music and jazz are nearly 11 dB apart. This is why a reference from another style misleads most in the treble.",
+   "x": "octaves from 1 kHz, 3.3 is 10 kHz",
+   "y": "dB against pop",
+   "low": -8,
+   "high": 8,
+   "lines": [
+    {
+     "name": "Electronic",
+     "points": [
+      [
+       -3.3,
+       -3.8
+      ],
+      [
+       3.3,
+       3.8
+      ]
+     ],
+     "text": "+3.8 dB at 10 kHz"
+    },
+    {
+     "name": "Folk",
+     "points": [
+      [
+       -3.3,
+       4.8
+      ],
+      [
+       3.3,
+       -4.8
+      ]
+     ],
+     "text": "-4.8 dB at 10 kHz"
+    },
+    {
+     "name": "Jazz",
+     "points": [
+      [
+       -3.3,
+       7
+      ],
+      [
+       3.3,
+       -7
+      ]
+     ],
+     "text": "-7 dB at 10 kHz"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Three crooked mixes",
+   "basis": "estimate",
+   "text": "Drawn against a well balanced mix, which would be the zero line. Each is only 3 to 4 dB off, spread over an octave or two, and each is heard at once.",
+   "curves": [
+    {
+     "name": "Muddy and dull",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 280,
+       "db": 4,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 6000,
+       "db": -3
+      }
+     ]
+    },
+    {
+     "name": "Harsh",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 3200,
+       "db": 4,
+       "q": 0.9
+      },
+      {
+       "shape": "low-shelf",
+       "hz": 120,
+       "db": -2
+      }
+     ]
+    },
+    {
+     "name": "Hollow, a smile gone too far",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 90,
+       "db": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 700,
+       "db": -5,
+       "q": 0.6
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 9000,
+       "db": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "What a wide move on the whole mix does to its loudness",
+   "basis": "measured",
+   "text": "On two pieces of test music. The low middle costs most loudness, the top next to none. Match levels before you judge a cut at 250 Hz: it is half a decibel quieter and will lose unfairly.",
+   "head": [
+    "Move",
+    "Loudness changes by"
+   ],
+   "rows": [
+    [
+     "+1 dB low shelf at 60 Hz",
+     "+0.12 to +0.19 LU"
+    ],
+    [
+     "+1 dB low shelf at 100 Hz",
+     "+0.20 to +0.34 LU"
+    ],
+    [
+     "-2 dB bell at 250 Hz, Q 0.8",
+     "-0.66 to -0.49 LU"
+    ],
+    [
+     "+1 dB bell at 3 kHz, Q 0.8",
+     "+0.09 to +0.17 LU"
+    ],
+    [
+     "+1 dB shelf from 8 kHz",
+     "0.0 to +0.08 LU, peak up to +0.25 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Slope of a full mix, 100 Hz to 4 kHz",
+   "sweet": "-5 dB per octave",
+   "range": "-6 to -3 dB per octave",
+   "below": "dark, closed",
+   "above": "thin, tiring",
+   "moves": "jazz, folk and dub darker, electronic music brighter",
+   "basis": "published"
+  },
+  {
+   "name": "Below the lowest octave",
+   "sweet": "falls off sharply under 60 Hz",
+   "range": "under 30 to 80 Hz",
+   "below": "sub with no use, fills the meter",
+   "above": "no weight",
+   "moves": "lower in hip-hop, bass music and club music, higher in folk and rock",
+   "basis": "published"
+  },
+  {
+   "name": "Dip above kick and bass in dance music",
+   "sweet": "200 to 300 Hz",
+   "range": "150 to 800 Hz",
+   "below": "boxed, bass not clear",
+   "above": "thin on small speakers",
+   "moves": "shallow, 1 to 3 dB. A low pad there is a choice you make on purpose",
+   "basis": "several"
+  },
+  {
+   "name": "Dip where the ear is most sensitive, dance music",
+   "sweet": "about 3 kHz, within 2 to 6 kHz",
+   "range": "0 to 4 dB deep",
+   "below": "hurts when loud",
+   "above": "voices and snares lose their words and crack",
+   "moves": "mixes with a voice keep more",
+   "basis": "several"
+  },
+  {
+   "name": "Bump that keeps a scooped mix present",
+   "sweet": "narrow, small, about 1 kHz",
+   "range": "0 to 2 dB",
+   "below": "hollow",
+   "above": "honk",
+   "moves": "only when both dips are deep",
+   "basis": "once"
+  },
+  {
+   "name": "Distance from the reference you may ignore",
+   "sweet": "2 to 3 dB over an octave",
+   "range": "1 to 5 dB",
+   "below": "you copy a track",
+   "above": "listeners notice",
+   "moves": "wider in the sub, where key and kick decide",
+   "basis": "estimate"
+  },
+  {
+   "name": "Test EQ on the mix bus",
+   "sweet": "1 to 2 dB, Q 0.5 to 0.8",
+   "range": "0.5 to 4 dB",
+   "below": "you hear no direction",
+   "above": "the parts are wrong, not the sum",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "First step on a group",
+   "sweet": "fader, 0.5 to 1 dB",
+   "range": "0.1 to 3 dB",
+   "below": "nobody hears it",
+   "above": "the balance of parts tips over",
+   "moves": "EQ only if part of its range is wrong",
+   "basis": "estimate"
+  },
+  {
+   "name": "Energy below 80 Hz in rock mixes",
+   "sweet": "about 4 % of the total",
+   "range": "2.5 to 7 %",
+   "below": "light",
+   "above": "heavy, eats headroom",
+   "moves": "much more in club music",
+   "basis": "published"
+  },
+  {
+   "name": "Left against right over the whole song",
+   "sweet": "within 0.8 dB",
+   "range": "0 to 1 dB",
+   "below": "cannot be lower",
+   "above": "one side pulls",
+   "moves": "",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "Switching between yours and three finished tracks at equal loudness, yours is not the darkest and not the sharpest.",
+  "On an analyser tilted by 4.5 dB per octave the curve is roughly level from 60 Hz to 10 kHz, a little lower towards the end. No stretch of an octave stands out by more than 3 dB, apart from kick and bass in club music.",
+  "It sounds balanced very soft and rather loud, not only at one level.",
+  "The test EQ on the mix bus makes it worse in every direction you try.",
+  "Nothing on the mix bus has to be bent by more than 1 dB."
+ ],
+ "faults": [
+  {
+   "hear": "boomy here, thin elsewhere",
+   "cause": "your room, not the mix",
+   "fix": "check on headphones and see room-modes before you touch the lows"
+  },
+  {
+   "hear": "boxy though every part is fine alone",
+   "cause": "each has some warmth at 200 to 500 Hz and it adds up without anyone noticing",
+   "fix": "take 1 to 3 dB there from the less important ones, see mud-and-boxiness"
+  },
+  {
+   "hear": "hollow, impressive for a minute",
+   "cause": "lows and top were raised against a middle left low",
+   "fix": "lower both by 2 dB, bring the mids of voice, snare and synths up"
+  },
+  {
+   "hear": "sharp at volume",
+   "cause": "a pile at 2 to 5 kHz",
+   "fix": "level of the harshest part first, see harsh-mix"
+  },
+  {
+   "hear": "EQ on the sum helped the synths and spoiled the drums",
+   "cause": "a sum EQ moves everything in the band",
+   "fix": "take it off, do the same on the synth group"
+  },
+  {
+   "hear": "the drop is right, the intro is dull or shrill",
+   "cause": "one setting for the sum has to serve both",
+   "fix": "right in the full part comes first, then automate the channels of the intro"
+  },
+  {
+   "hear": "it matches the curve and still sounds wrong",
+   "cause": "the average hides moments, and it knows nothing of who sings",
+   "fix": "back to level and masking (static-mix, masking)"
+  },
+  {
+   "hear": "you keep chasing tenths",
+   "cause": "tool too fine, ears tired",
+   "fix": "stop. Under 0.5 dB nobody hears it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "By ear with noise",
+   "change": "Raise each part against pink noise until it can just be heard. Gives a rough even balance without any reference, see balance-with-pink-noise."
+  },
+  {
+   "name": "A corridor of finished tracks",
+   "change": "Hold the highest value at each frequency for the kick and bass part and for the fullest part of several tracks. Laid over each other they form a corridor. Bring yours into it, kick against kick, hats against hats. Fast and strong for club music. See reference-tracks."
+  },
+  {
+   "name": "By stages",
+   "change": "Kick and bass first, then light percussion, all drums, everything. Compare each stage with the same stage of the other track. A wrong part shows where it enters."
+  },
+  {
+   "name": "Tool with a target curve",
+   "change": "Shows at once how far you are from a style. Read it, repair in the parts, see matching-and-automatic-eq. Built-in targets are often made for songs with a voice and ask an instrumental track for mids it should not have. A target made from three tracks of your own kind is better."
+  },
+  {
+   "name": "Tilt",
+   "change": "If the whole mix is simply too dark or too bright, tilt the mix bus by 0.5 dB each way around 1 kHz and leave it. An honest shortcut when every part is right."
+  }
+ ],
+ "notes": [
+  "What a display shows depends on its tilt. Pink noise falls by 3 dB per octave without tilt, lies flat at 3 and rises by 1.5 at 4.5. A hit record falls by 5, by 2 or by 0.5. Compare only pictures with one tilt.",
+  "Flat on an untilted analyser is white noise: painfully bright. Flat like pink noise is still too bright for most music, by about 2 dB per octave.",
+  "Myth: professionals mix to a smile curve. Two shallow dips are a habit of dance music. Rock, folk, jazz and film music keep their low middle, and any mix without the range from 500 Hz to 2 kHz vanishes on a phone.",
+  "A cut in one range equals a lift of all others. Decide by what is easier and safer: cutting costs headroom nothing.",
+  "In a study of 1501 mixes of ten songs, mostly rock, mixers differed first in loudness, then in brightness (18 % of all variation), then in bass (8 %). The balance point of the energy lay near 3.5 kHz by the measure used there, hardly ever under 2 kHz. Brightness is where you have the most freedom and the most risk.",
+  "In the study of hits the low end was the only range in which styles differed beyond doubt. The strongest low peak of hip-hop stood 5 dB over electronic music and 8 dB over pop and rock.",
+  "Multiband and many-band spectral compressors change tone as well as level. If the feel is right and one end is eaten, tilt threshold or amount a little across all bands instead of redoing each band. Compressing and lifting band after band again and again ends loud and muddy.",
+  "Spectral tone tools offer a resolution. Higher is not better everywhere: in the lows it may ring, on voices it usually helps. Try both ends.",
+  "A mix that is full means: every range is used up to what it bears, not every range is loud at every moment. If nothing can go up without harm, stop."
+ ],
+ "refs": [
+  {
+   "name": "Spectral Characteristics of Popular Commercial Recordings 1950 to 2010, AES convention paper, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Variation in Multitrack Mixes, Journal of the AES, 2016",
+   "url": "https://salford-repository.worktribe.com/OutputFile/1493955",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Intelligent Audio Production Strategies Informed by Best Practices, AES conference paper, 2014",
+   "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Analyzer, equalizer manual",
+   "url": "https://fabfilter.com/help/pro-q/using/analyzer",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "reference-tracks",
+  "frequency-map",
+  "meters-and-analysers",
+  "balance-with-pink-noise",
+  "matching-and-automatic-eq",
+  "mud-and-boxiness",
+  "air-and-brightness",
+  "translation"
+ ],
+ "terms": [
+  "frequency balance",
+  "spectral balance",
+  "slope",
+  "tilt",
+  "pink noise",
+  "spectrum",
+  "reference curve",
+  "smile curve",
+  "dark mix",
+  "bright mix",
+  "target curve",
+  "4.5 dB per octave"
+ ]
+}

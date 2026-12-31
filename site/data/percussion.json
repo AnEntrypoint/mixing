@@ -1,0 +1,519 @@
+{
+ "slug": "percussion",
+ "title": "Percussion",
+ "section": "parts",
+ "summary": "Shakers, tambourines, congas, djembes, claves, clicks and all the small hits around the main drums: how loud, in which range, on which side and how near, so that they move the track without covering it.",
+ "choose": "For every hit that is not kick, main snare or main hat. If the groove feels weak, first ask whether the main hits are too quiet or too many parts play at once (crowded-mix): percussion is a supporting part and cannot repair a weak beat. For finished loops see loops-and-breaks, for hats hats-and-cymbals, for toms see toms.",
+ "why": "Small percussion consists of short fronts with little loudness. A few such hits cost peak level but add motion, since the ear follows onsets. Many of them share the range from 1 to 8 kHz with voice, snare and lead, so each needs a place of its own: another range, another side, another moment. Two hits that share neither range nor side nor moment hardly mask each other.",
+ "steps": [
+  "Make groups by role: main accents, and background (shakers, ghost hits, fills, loops). They need different processing, and limiting one should not change the other. Turn all of it down at the start: ready samples come in too loud.",
+  "Look at each sound on an analyser while it plays. Hand drums, wood hits and even shakers often carry lows you don't notice. Set a low cut for each one with the bass running: shaker 200 to 400 Hz, tambourine 250 to 500 Hz, conga 70 to 120 Hz, djembe 50 to 80 Hz if its bass note is wanted, otherwise 150 to 250 Hz. Raise it until the hit loses body, then go back a little.",
+  "Give each hit its band. Turn on a band-pass or a low cut and move it to where the hit is strongest. For snare-like or clap-like sounds take only the low cut, and rarely put a low-pass on small percussion: a hit without lows and without highs has nothing left in the mix.",
+  "Find rings. Sweep a narrow boost (Q 8) slowly from 1 to 8 kHz with that sound alone, cut what whistles by 3 to 6 dB, and turn the boost off again. One harmless whistle in one sample becomes a sharp tone when ten samples play.",
+  "Shorten. Reduce the length of each hit until gaps appear between them. The loop then seems faster at the same tempo and leaves room for kick and bass.",
+  "Pan with the whole groove running, at the end, not pad by pad. Hits that answer each other quickly go to opposite sides, 30 to 70 % out. Hits with low middle stay near the centre. Pan again after each change in the pattern.",
+  "Set the group fader. Bring it up until you notice the percussion as a part, then take it back 1 to 3 dB. As a figure: the group peaks about 10 to 12 dB under the kick, and kick, bass and percussion together only 1 to 2 dB above kick and bass.",
+  "Tie it together on the group: first even out hits that are far too loud on their own channels, then a compressor at 2:1 to 3:1, attack 5 to 15 ms, release 40 to 80 ms, 1 to 3 dB, or a clipper that takes the tips. Compare at matched level.",
+  "Let the kick push the background group by 2 to 6 dB (ducking), the main accents by 1 to 2 dB. Then switch all EQs of the percussion off and on together in the fullest section, to hear the sum of the many small cuts."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Where each instrument lives",
+   "basis": "estimate",
+   "text": "Full bar: the range it produces. Dark part: where to look for its character. Everything under the dark part may be cut in a full mix.",
+   "rows": [
+    {
+     "name": "Surdo, low drum",
+     "from": 45,
+     "to": 2000,
+     "core": [
+      60,
+      120
+     ],
+     "note": "shares its place with the kick: one of them must give way"
+    },
+    {
+     "name": "Djembe",
+     "from": 60,
+     "to": 8000,
+     "core": [
+      250,
+      2500
+     ],
+     "note": "bass note 60 to 90 Hz, slap 1 to 4 kHz"
+    },
+    {
+     "name": "Conga",
+     "from": 90,
+     "to": 7000,
+     "core": [
+      180,
+      1200
+     ],
+     "note": "body 180 to 400 Hz, slap 2 to 5 kHz"
+    },
+    {
+     "name": "Bongo",
+     "from": 180,
+     "to": 9000,
+     "core": [
+      300,
+      2500
+     ],
+     "note": "cuts without help"
+    },
+    {
+     "name": "Wood block, claves",
+     "from": 500,
+     "to": 8000,
+     "core": [
+      1000,
+      3000
+     ],
+     "note": "nearly one tone: tune it, or it bites"
+    },
+    {
+     "name": "Cowbell",
+     "from": 450,
+     "to": 10000,
+     "core": [
+      550,
+      3500
+     ],
+     "note": "masks the voice, keep it off the middle"
+    },
+    {
+     "name": "Tambourine",
+     "from": 1500,
+     "to": 18000,
+     "core": [
+      5000,
+      12000
+     ],
+     "note": "scratches near 6 kHz"
+    },
+    {
+     "name": "Shaker, cabasa",
+     "from": 1500,
+     "to": 18000,
+     "core": [
+      4000,
+      11000
+     ],
+     "note": "shares its place with the hats"
+    },
+    {
+     "name": "Triangle, small bells",
+     "from": 1500,
+     "to": 20000,
+     "core": [
+      3000,
+      12000
+     ],
+     "note": "long ring: turn down or shorten"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Three starting curves",
+   "basis": "estimate",
+   "text": "Shaker: low cut and a wide dip where it scratches. Conga: less at 200 Hz, a little more at 350 Hz, the move of one Latin engineer. Digital click: one band and nothing else.",
+   "curves": [
+    {
+     "name": "Shaker, tambourine",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 6000,
+       "db": -3.5,
+       "q": 1.2
+      }
+     ]
+    },
+    {
+     "name": "Conga",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 80,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 200,
+       "db": -2.5,
+       "q": 1.4
+      },
+      {
+       "shape": "bell",
+       "hz": 370,
+       "db": 2,
+       "q": 1.2
+      }
+     ]
+    },
+    {
+     "name": "Digital mid hit",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 700,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 6000,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Background group in a club track",
+   "basis": "estimate",
+   "text": "Shakers, ghost hits, fills. The order is taught; amounts are ours except the direction: harder than on the main hits.",
+   "blocks": [
+    {
+     "name": "Low cut",
+     "set": "250 Hz, 12 to 24 dB an octave",
+     "why": "one point to change when the bass changes"
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1 to 3:1, 10 ms, 60 ms, 1 to 3 dB",
+     "why": "fronts move together"
+    },
+    {
+     "name": "Clipper",
+     "set": "4 to 8 dB off the tips",
+     "why": "background stays flat, main hits stand above it"
+    },
+    {
+     "name": "Ducker, keyed by the kick",
+     "set": "3 to 6 dB, back within 70 ms",
+     "why": "pumps lightly with the beat"
+    },
+    {
+     "name": "Widener",
+     "set": "only above 3 to 5 kHz, small amount",
+     "why": "air at the sides, hits stay solid"
+    },
+    {
+     "name": "Ping-pong echo",
+     "set": "own low cut 500 Hz, feedback 10 to 20 %, mix 5 to 12 %",
+     "why": "soft ghost notes in the gaps"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Four groups, four places",
+   "basis": "estimate",
+   "text": "Hits that answer each other sit opposite. The room is short; only the hand drums reach into the middle distance.",
+   "items": [
+    {
+     "name": "Main accent",
+     "pan": 0,
+     "width": 5,
+     "depth": 28,
+     "note": "clap, rim, main clave"
+    },
+    {
+     "name": "Shaker",
+     "pan": -35,
+     "width": 10,
+     "depth": 45,
+     "note": "against the hat on the other side"
+    },
+    {
+     "name": "Hat",
+     "pan": 25,
+     "width": 5,
+     "depth": 40,
+     "note": "for reference"
+    },
+    {
+     "name": "Conga or djembe",
+     "pan": 20,
+     "width": 15,
+     "depth": 48,
+     "note": "low middle stays near the centre"
+    },
+    {
+     "name": "Clicks, call",
+     "pan": -65,
+     "width": 5,
+     "depth": 50,
+     "note": "first hit of each pair"
+    },
+    {
+     "name": "Clicks, answer",
+     "pan": 65,
+     "width": 5,
+     "depth": 50,
+     "note": "second hit of each pair"
+    },
+    {
+     "name": "Bells, triangle",
+     "pan": 55,
+     "width": 10,
+     "depth": 62,
+     "note": "quiet, long"
+    },
+    {
+     "name": "Echoes",
+     "pan": 0,
+     "width": 80,
+     "depth": 70,
+     "note": "ping-pong, 20 dB under the group"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Group against the kick, peaks",
+   "sweet": "-12 to -10 dB",
+   "range": "-18 to -6 dB",
+   "below": "motion is missing when muted, but nobody hears why",
+   "above": "snare and voice lose their place",
+   "moves": "percussive styles (Latin, Afro house) at the upper end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rise of kick and bass when percussion joins, peaks",
+   "sweet": "1 to 2 dB",
+   "range": "0 to 3 dB",
+   "below": "fine",
+   "above": "kick and bass must be turned down for it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on a group of small hits",
+   "sweet": "250 Hz",
+   "range": "100 to 700 Hz",
+   "below": "mud over the harmonics of the bass",
+   "above": "only ticks remain",
+   "moves": "up to 700 Hz for tops over a warm chord part",
+   "basis": "several"
+  },
+  {
+   "name": "Dip where shakers scratch",
+   "sweet": "3 to 4 dB near 6 kHz",
+   "range": "1 to 6 dB, 4 to 9 kHz",
+   "below": "scratch stays",
+   "above": "dull, sounds like paper",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Compressor on the group, attack and release",
+   "sweet": "5 to 15 ms, 40 to 80 ms",
+   "range": "1 to 30 ms, 15 to 150 ms",
+   "below": "bump behind single hits, buzz",
+   "above": "level wobbles since it has not recovered when the next hit comes",
+   "moves": "distance of the hits: sixteenths are 125 ms apart at 120, 103 at 145",
+   "basis": "estimate"
+  },
+  {
+   "name": "To even out one recorded player",
+   "sweet": "3:1, attack 1 ms, release 100 ms, all but the softest hits caught",
+   "range": "2:1 to 10:1, release 15 to 150 ms",
+   "below": "loud slaps stick out",
+   "above": "no life, room noise comes up",
+   "moves": "fast tambourine: shorter release",
+   "basis": "once"
+  },
+  {
+   "name": "Clipping the background",
+   "sweet": "4 to 8 dB off the tips",
+   "range": "1 to 12 dB",
+   "below": "peaks fight the main hits",
+   "above": "crackle, no dynamics",
+   "moves": "more when hits differ widely: clipping makes them hang together",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ducking by the kick",
+   "sweet": "background 3 to 6 dB, main hits 1 to 2 dB",
+   "range": "0 to 12 dB",
+   "below": "kick loses force on shared beats",
+   "above": "audible gasp",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pan of hits that answer each other",
+   "sweet": "30 to 70 % out, opposite",
+   "range": "10 to 100 %",
+   "below": "all in one heap",
+   "above": "single hits fall out of the picture",
+   "moves": "clubs and phones sum to mono: keep main accents within 20 %",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lower limit of a widener",
+   "sweet": "3 to 5 kHz",
+   "range": "1 to 8 kHz",
+   "below": "middle turns hollow",
+   "above": "no effect",
+   "moves": "raise it until the hits are solid again",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb on hand drums",
+   "sweet": "plate or room up to 0.8 s, almost none above 125 beats a minute",
+   "range": "0.2 to 1.2 s",
+   "below": "glued to the speaker",
+   "above": "tail runs into the next hit",
+   "moves": "longer only in slow, open music",
+   "basis": "once"
+  },
+  {
+   "name": "Near room and far room",
+   "sweet": "normal send to the near one, 9 dB less to the middle one",
+   "range": "0 to 20 dB less",
+   "below": "too close to the voice",
+   "above": "drifts away",
+   "moves": "mono parts: pan the second send to the other side",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute the group: the track stands still, but kick, bass and lead sound the same. If they suddenly sound clearer, the group is too loud or too low in pitch.",
+  "In the fullest section you can point to the side of each figure with closed eyes.",
+  "The shaker is no louder than the hat at low volume.",
+  "The curve of the group shows no peak that stands 6 dB over its surroundings between 1 and 6 kHz.",
+  "In mono all figures remain, only their places are gone."
+ ],
+ "faults": [
+  {
+   "hear": "the drop falls apart when the percussion enters",
+   "cause": "lows of one layer sit on the second or third harmonic of the bass",
+   "fix": "mute layer by layer, low-cut all, dip the guilty one there by 2 to 4 dB"
+  },
+  {
+   "hear": "a grainy, nearly distorted bass that is clean alone",
+   "cause": "same cause: a punchy snare or clap layer in the bass's middle",
+   "fix": "step 2 for that layer"
+  },
+  {
+   "hear": "the mix grows harsh or nasal with percussion",
+   "cause": "full-range effect hits pile up at 1.5 to 2 kHz with gritty synths, or a ring near 4 kHz",
+   "fix": "EQ on each channel, thinking of the sum; band-pass the effect hits"
+  },
+  {
+   "hear": "the level of the group flutters",
+   "cause": "the compressor's release is longer than the gap between hits",
+   "fix": "shorten it, with the compressor overdone while you listen"
+  },
+  {
+   "hear": "a hit seems to be a mistake",
+   "cause": "it falls exactly with another one of similar sound",
+   "fix": "delete or move one, or change the sample"
+  },
+  {
+   "hear": "the added highs are too much with a shelf",
+   "cause": "a shelf lifts everything above",
+   "fix": "a bell on the missing range, 2 dB, Q 1"
+  },
+  {
+   "hear": "ghost hits draw attention",
+   "cause": "too sharp or too loud",
+   "fix": "less attack (2 to 5 ms fade-in), low-pass a little, 3 dB down"
+  },
+  {
+   "hear": "hits swim when a moving effect is on",
+   "cause": "the effect also moves the middle",
+   "fix": "take the middle out of its wet path, or lower its mix; leave its speed"
+  },
+  {
+   "hear": "percussion is loud on the meter but weak to hear",
+   "cause": "peaks are far above the average",
+   "fix": "judge by ear, clip or limit 2 to 3 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clip instead of compress",
+   "change": "For groups that are not central a clipper often wins: liveliness stays, volume rises at the same peak, some colour is added. Ceiling where the group normally peaks, then by ear. If the whole group suffers, clip only the worst channel."
+  },
+  {
+   "name": "Fast transistor type compressor",
+   "change": "Catches one stray hat that a clean compressor lets through, and gives the group a common, slightly aggressive front. Overdriven it adds grit. A slow valve type is wrong here: it answers uneven peaks unevenly (compressor-types)."
+  },
+  {
+   "name": "Hidden groove",
+   "change": "Upward compression in one band of a hand-drum group: raise it until room and ghost hits come up, set the release until they swell in time, then take most of it back. The pumped room is the groove (upward-compression)."
+  },
+  {
+   "name": "Four buses, four floors",
+   "change": "Split many samples into four buses, pan each differently and give each a slightly different low cut, for example 180, 250, 350 and 500 Hz. They differ in side and in lowest tone at once, and dense rhythms stay readable. Set roughly, then again when the groove plays."
+  },
+  {
+   "name": "One sample in all the gaps",
+   "change": "Fill the empty sixteenths with one softened hit: less attack, low level, perhaps a filter. It carries the motion without competing."
+  },
+  {
+   "name": "Tune it to the song",
+   "change": "A very short echo with some feedback, or a resonator, rings at a pitch: 1000 divided by the frequency in Hz gives the time in ms (9.1 ms for 110 Hz). Set it to the root on dry clicks. Print only what gains by it."
+  },
+  {
+   "name": "Volume shape in tempo",
+   "change": "A drawn gain curve on shakers and hats, 20 to 50 % deep, tightens the tails and lets the kick through. Seems small alone, decides in the mix (drawn-volume-shapes)."
+  },
+  {
+   "name": "Two or more low drums in one song",
+   "change": "Beside a surdo or big tom give the kick 100 Hz and lower the other drum near 200 Hz, or the other way round. Tune first: a narrow boost on a drum's own pitch adds punch."
+  },
+  {
+   "name": "Keep a melodic low drum",
+   "change": "Instead of cutting its lows, split at about 325 Hz and let only the lower band give way when the bass plays. It then fills the holes of a gappy bass line. Reverb goes on the top band only."
+  }
+ ],
+ "notes": [
+  "Hold reverb and echo back while building the rhythm. Printed on each layer they add up and can't be removed; a dry loop can still be placed near or far.",
+  "In a group of acoustic instruments one shared reverb often sounds more real than one for each. Hand drums get less of it, plucked strings more: rhythm stays in front.",
+  "A bit reducer takes the top away. Either give it back with an EQ behind it, or use it only as a sweep into a section.",
+  "Not every hit gains from the same distortion. Run all samples through it, keep the ones that gain, send the rest through another chain, with a limiter at the end of each, and print them.",
+  "Small sweeps in pan: hold most of the pattern still and throw only a few hits aside. For a steady moving click run the pan slowly and free of the tempo, with smooth steps so that it doesn't click. A stepped shape locked to the beat can give each sixteenth its own place.",
+  "Many small hits are easier to balance in one sampler or rack with its own faders, pans and filters. Only the sum reaches the mix, and the next song needs only new samples.",
+  "One tried chain for a tambourine: 10:1, 10 ms, 15 ms, 2 to 3 dB, then a limiter for 2 to 3 dB, then 2 to 3 dB of compression on 7 to 8 kHz only.",
+  "Foley (recorded everyday noises) works as percussion: put copies between the beats with other EQ and room.",
+  "Kick and snare should own the strong fronts. A kick's click seldom clashes with shakers, since most of its sweep lies below 8 kHz.",
+  "If a drum doesn't speak, first turn down the loud lead above it.",
+  "Whether percussion runs on through a break is a question for the arrangement guide. In the mix: a gap made by muting parts sounds bigger than one made with the fader."
+ ],
+ "related": [
+  "loops-and-breaks",
+  "hats-and-cymbals",
+  "drum-group",
+  "high-pass-filters",
+  "panning",
+  "clipping",
+  "ducking",
+  "front-to-back"
+ ],
+ "terms": [
+  "shaker",
+  "tambourine",
+  "conga",
+  "djembe",
+  "bongo",
+  "tops",
+  "ghost notes",
+  "hand drums",
+  "foley",
+  "world percussion"
+ ]
+}

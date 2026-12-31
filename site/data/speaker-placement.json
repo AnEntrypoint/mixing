@@ -1,0 +1,477 @@
+{
+ "slug": "speaker-placement",
+ "title": "Speaker placement",
+ "section": "listening",
+ "summary": "Two speakers and the head form an even triangle, the same on both sides, away from the bad spots of the room. It costs nothing and does more than a dearer pair of speakers.",
+ "choose": "Do it first in every room, before treatment, before correction software and before you buy anything. Do it again after each change of furniture. If the room gives you no symmetry at all, put the desk where left and right are at least alike up to two metres in front of you, and check on headphones (headphone-mixing).",
+ "why": "Low notes leave the speaker in all directions, bounce off the wall behind it and meet the direct sound. Where the detour is half a wave long they cancel, so the distance to the wall picks which bass note is missing. Higher up, sound bounced off side walls, desk and ceiling arrives a few milliseconds late and blurs the picture. And the middle between two speakers exists only for a head at equal distance from both: 34 cm to one side gives the near speaker a lead of 1 ms, enough to pull the voice wholly over to it.",
+ "steps": [
+  "Put the desk at a short wall, looking down the length of the room, in the middle of the width. The distance from the left speaker to the left wall must equal that on the right to within 5 cm.",
+  "Set your chair so that the head is at about 38 % of the length, counted from the wall you face: 1.5 m in a room of 4 m. Never in the exact middle and never at the back wall.",
+  "Push the speakers near the wall behind them: 5 to 20 cm between box and wall, as close as a port on the back allows. Distance counts from the front of the box, because the bounce starts there. If you can't get that close, go beyond 2 m. Between 0.7 and 1.5 m is the zone that eats kick and bass.",
+  "Make the triangle: the distance between the two tweeters (the small drivers for the highs) equals the distance from each to your head. 1 to 1.8 m per side works for small speakers. Measure with a string to within 1 cm.",
+  "Set the tweeters at ear height, about 1.2 m when seated. Turn both in until they point at your ears or just behind the head. If they must stand higher, tilt them, 15 degrees at most.",
+  "Lift them off the desk on stands or solid blocks with foam or rubber under them, and pull them to the front edge, so that the desk top is not a mirror for the sound. The desk should not hum along.",
+  "Set the switches on the back: bass down 2 to 4 dB near one wall, 4 to 6 dB in a corner or tight against the wall. Highs flat at first.",
+  "Play a mono voice. It must stand as a small point in the middle, at the height of the speakers. If it is wide or leans, check distance, level (within 0.5 dB) and polarity of the cables.",
+  "Play a slow sine sweep from 30 to 200 Hz at a moderate level and note which notes boom and which vanish. Move the chair 20 to 30 cm forward or back, then the speakers by 10 cm, and keep the evenest place, not the loudest (room-modes).",
+  "Mark the places of chair and stands on the floor."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "The hole from the wall behind the speaker",
+   "basis": "worked",
+   "text": "Direct sound plus one bounce from the wall that is 3 dB weaker. With the front of the box at 0.86 m the hole falls on 100 Hz, at 1.4 m on 61 Hz. At 0.35 m it moves up to 246 Hz, where most boxes already send less to the back, and everything under 150 Hz gains.",
+   "x": "Hz",
+   "y": "dB",
+   "low": -12,
+   "high": 6,
+   "lines": [
+    {
+     "name": "Front of the box 0.35 m from the wall",
+     "points": [
+      [20, 4.5],
+      [30, 4.5],
+      [40, 4.3],
+      [50, 4.2],
+      [60, 4.0],
+      [70, 3.7],
+      [80, 3.5],
+      [90, 3.1],
+      [100, 2.8],
+      [110, 2.4],
+      [120, 1.9],
+      [130, 1.3],
+      [140, 0.7],
+      [150, 0.1],
+      [160, -0.7],
+      [170, -1.6],
+      [180, -2.6],
+      [190, -3.7],
+      [200, -4.9],
+      [210, -6.3],
+      [220, -7.8],
+      [230, -9.3],
+      [240, -10.3],
+      [250, -10.4],
+      [260, -9.5],
+      [270, -8.0],
+      [280, -6.5],
+      [290, -5.1],
+      [300, -3.8],
+      [310, -2.7],
+      [320, -1.7]
+     ]
+    },
+    {
+     "name": "0.86 m",
+     "points": [
+      [20, 4.2],
+      [30, 3.6],
+      [40, 2.8],
+      [50, 1.7],
+      [60, 0.2],
+      [70, -1.8],
+      [80, -4.5],
+      [90, -8.0],
+      [100, -10.5],
+      [110, -8.0],
+      [120, -4.5],
+      [130, -1.8],
+      [140, 0.2],
+      [150, 1.7],
+      [160, 2.8],
+      [170, 3.6],
+      [180, 4.2],
+      [190, 4.5],
+      [200, 4.6],
+      [210, 4.5],
+      [220, 4.2],
+      [230, 3.6],
+      [240, 2.8],
+      [250, 1.7],
+      [260, 0.2],
+      [270, -1.8],
+      [280, -4.5],
+      [290, -8.0],
+      [300, -10.5],
+      [310, -8.0],
+      [320, -4.5]
+     ]
+    },
+    {
+     "name": "1.4 m",
+     "points": [
+      [20, 3.5],
+      [30, 1.9],
+      [40, -0.7],
+      [50, -4.9],
+      [60, -10.3],
+      [70, -6.5],
+      [80, -1.7],
+      [90, 1.3],
+      [100, 3.1],
+      [110, 4.1],
+      [120, 4.6],
+      [130, 4.5],
+      [140, 3.8],
+      [150, 2.4],
+      [160, 0.2],
+      [170, -3.5],
+      [180, -9.1],
+      [190, -8.3],
+      [200, -2.9],
+      [210, 0.6],
+      [220, 2.7],
+      [230, 3.9],
+      [240, 4.5],
+      [250, 4.6],
+      [260, 4.0],
+      [270, 2.9],
+      [280, 0.9],
+      [290, -2.3],
+      [300, -7.4],
+      [310, -9.8],
+      [320, -4.2]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Starting places by room length",
+   "basis": "worked",
+   "text": "Head at 38 % of the length, front of the boxes 0.35 m from the wall, triangle with equal sides. In the short room the triangle gets small, so take small speakers.",
+   "head": [
+    "Room length",
+    "Head from the front wall",
+    "Side of the triangle",
+    "Hole from the wall behind"
+   ],
+   "rows": [
+    [
+     "3 m",
+     "1.14 m",
+     "0.9 m",
+     "246 Hz"
+    ],
+    [
+     "4 m",
+     "1.52 m",
+     "1.35 m",
+     "246 Hz"
+    ],
+    [
+     "5 m",
+     "1.9 m",
+     "1.8 m",
+     "246 Hz"
+    ],
+    [
+     "6 m, speakers 0.5 m out",
+     "2.28 m",
+     "2.05 m",
+     "172 Hz"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Handing over to a subwoofer at 80 Hz",
+   "basis": "estimate",
+   "text": "Both filters fall by 24 dB an octave and each is 6 dB down at 80 Hz, so in phase they add up flat. Turned the wrong way they leave a hole at exactly this place.",
+   "curves": [
+    {
+     "name": "Main speakers",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 80,
+       "slope": 12
+      },
+      {
+       "shape": "high-pass",
+       "hz": 80,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Subwoofer",
+     "bands": [
+      {
+       "shape": "low-pass",
+       "hz": 80,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 80,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Angle between the speakers, seen from the seat",
+   "sweet": "60 degrees",
+   "range": "50 to 75 degrees",
+   "below": "narrow picture, you pan and widen too much",
+   "above": "a hole in the middle, voices get mixed too loud",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Side of the triangle, small speakers",
+   "sweet": "1 to 1.8 m",
+   "range": "0.7 to 2.5 m",
+   "below": "small head moves change everything",
+   "above": "the room is louder than the speaker",
+   "moves": "larger speakers and treated rooms 2 to 3 m",
+   "basis": "estimate"
+  },
+  {
+   "name": "Front of the box to the wall behind",
+   "sweet": "under 0.4 m",
+   "range": "0.2 to 0.6 m, or over 2 m",
+   "below": "box touches the wall, a rear port whistles",
+   "above": "a hole between 60 and 140 Hz",
+   "moves": "the closer, the more the bass switch must take off",
+   "basis": "published"
+  },
+  {
+   "name": "Head from the front wall",
+   "sweet": "38 % of the length",
+   "range": "30 to 45 %",
+   "below": "desk and wall too near, strong early bounce",
+   "above": "near half the length the lowest note vanishes",
+   "moves": "then by measurement, in steps of 20 to 30 cm",
+   "basis": "several"
+  },
+  {
+   "name": "Head to any wall",
+   "sweet": "over 1 m, better 1.5 m",
+   "range": "0.8 m and more",
+   "below": "bass swells, echoes from behind blur",
+   "above": "no fault",
+   "moves": "a thick absorber behind the head allows less",
+   "basis": "published"
+  },
+  {
+   "name": "Tweeter height",
+   "sweet": "1.2 m, ear height",
+   "range": "1 to 1.4 m",
+   "below": "dull highs, desk bounce",
+   "above": "dull highs, picture hangs above you",
+   "moves": "never at half the height of the room",
+   "basis": "published"
+  },
+  {
+   "name": "Tilt",
+   "sweet": "0 degrees",
+   "range": "0 to 15 degrees",
+   "below": "cannot be less",
+   "above": "middle range changes when you lean",
+   "moves": "aim at the ear, not over it",
+   "basis": "published"
+  },
+  {
+   "name": "Left to right: distance to head",
+   "sweet": "within 1 cm",
+   "range": "within 3 cm",
+   "below": "cannot be too equal",
+   "above": "voice leans, highs comb in mono",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Left to right: level",
+   "sweet": "within 0.5 dB",
+   "range": "within 1 dB",
+   "below": "cannot be too equal",
+   "above": "you pan against the fault",
+   "moves": "more than 2 dB pulls the middle clearly to one side",
+   "basis": "published"
+  },
+  {
+   "name": "Bass switch when close to a wall",
+   "sweet": "-2 to -4 dB",
+   "range": "0 to -6 dB",
+   "below": "boomy speakers, thin mixes",
+   "above": "thin speakers, boomy mixes",
+   "moves": "up to 6 dB of lift comes from one hard wall, a corner adds more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crossover to a subwoofer",
+   "sweet": "80 to 85 Hz",
+   "range": "60 to 110 Hz",
+   "below": "the small speakers strain",
+   "above": "the ear can point at the subwoofer",
+   "moves": "15 Hz above the point where the mains are 3 dB down",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "A mono voice is a point in the middle. Lean 30 cm to the side and it moves over; sit back and it returns.",
+  "Switch the polarity of one speaker while a mono bass plays: right is where the bass is strong and has a place.",
+  "A sweep from 30 to 200 Hz has no note that disappears and none that jumps out by more than about 6 dB. In an untreated room 10 dB is common.",
+  "Third-octave readings of left and right at the seat differ by less than 2 dB from 250 Hz to 2 kHz.",
+  "Parts panned half left in known music stand between the middle and the speaker, not in the box."
+ ],
+ "faults": [
+  {
+   "hear": "kick or bass has no weight at the seat but plenty at the door",
+   "cause": "the wall behind the speakers cancels it, or you sit in the middle of the room",
+   "fix": "boxes to under 0.4 m, chair to 38 %"
+  },
+  {
+   "hear": "everything booms",
+   "cause": "corner, wall and desk each add bass",
+   "fix": "bass switch down, out of the corner, off the desk"
+  },
+  {
+   "hear": "the voice is not in the middle",
+   "cause": "unequal distance, level or side wall",
+   "fix": "string, meter, then an absorber on the harder side"
+  },
+  {
+   "hear": "the middle is vague and bass is weak in both speakers",
+   "cause": "one cable is connected the wrong way round",
+   "fix": "swap plus and minus on one speaker"
+  },
+  {
+   "hear": "hollow voice, strange around 200 Hz to 1 kHz",
+   "cause": "desk or screen bounces the sound",
+   "fix": "speakers to the front edge, higher and tilted, desk smaller"
+  },
+  {
+   "hear": "your mixes come out too bright",
+   "cause": "the speakers are dull at the seat: aimed wrong, or blocked",
+   "fix": "aim at the ear; if it stays, raise the tweeter by 1 to 2 dB on the box. The opposite for dull mixes"
+  },
+  {
+   "hear": "the bass has a hole exactly at the crossover",
+   "cause": "the subwoofer arrives turned against the mains",
+   "fix": "flip its polarity or turn its phase, keep the fuller setting, then set its level even with the mains"
+  },
+  {
+   "hear": "a loud thump each time the gear is switched on",
+   "cause": "speakers are powered before the rest",
+   "fix": "speakers on last, off first"
+  }
+ ],
+ "variants": [
+  {
+   "name": "In the wall",
+   "change": "Large speakers built flush into the wall have no wall behind them, so no hole and even bass. The best and the most work."
+  },
+  {
+   "name": "Along the long wall",
+   "change": "In a room under 3 m deep it can be the only way. The side walls are far, which helps the picture, but the wall behind your head is near: a thick absorber there is a must."
+  },
+  {
+   "name": "Small speakers with a subwoofer",
+   "change": "Lets the mains stand where the picture is best and the bass where it is most even. Keep the subwoofer within 60 cm of a wall, so that its own hole lies above its range. Two of them, apart from each other, even out the room further."
+  },
+  {
+   "name": "A second small sealed box",
+   "change": "One-way or two-way, without a port: weak lows, but honest about timing and the middle range. Place it on the desk beside the main pair and use it as a check (small-speaker-check)."
+  },
+  {
+   "name": "Surround and height",
+   "change": "Angles from the front: 30 degrees for the front pair, 100 to 120 for the surrounds of a 5.1 set. For 7.1.4: sides 85 to 110, rears 120 to 150, heights 30 to 55 degrees up. See immersive-and-binaural."
+  }
+ ],
+ "notes": [
+  "The standard for critical listening asks for more than a home gives: speakers 2 to 3 m apart, 1 m from each wall, seat 1.5 m from side and back walls. It is written for large rooms. In a small one, 1 m from the wall puts the hole at 86 Hz. Keep the triangle and the symmetry, and go close to the wall instead.",
+  "The formula: hole in Hz = 344 / (4 x distance in metres). 0.6 m gives 143 Hz, 0.43 m gives 200.",
+  "An equalizer cannot fill this hole, since the bounce grows with the boost. Move the box (room-correction).",
+  "The 38 % rule is a guess to begin with, not a law. A third of the length works as often. Let the sweep decide.",
+  "Most listeners don't sit in the middle. Nothing important may depend on an exact place between the speakers (panning).",
+  "A good pair matches each other to 1 dB. That counts more than a perfectly flat curve: 4 dB of play from 40 Hz to 16 kHz passes the standard, 2 dB between left and right spoils your panning.",
+  "Buying: compare a few pairs of one price class in your own room, at the same level, with music you know. For a small room take small boxes with 5 to 7 inch drivers. Lows that end early are no harm if you know it and check them elsewhere; lows that ring are.",
+  "Side walls, ceiling and desk throw back a second, late copy. Where to absorb it, and how much, stands in room-treatment. The level of each speaker by room size stands in monitoring-level."
+ ],
+ "refs": [
+  {
+   "name": "Rec. ITU-R BS.1116-3, February 2015",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU Technical Review 274",
+   "url": "https://tech.ebu.ch/files/live/sites/tech/files/shared/techreview/trev_274-hoeg.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "How to place studio monitors, maker's guide",
+   "url": "https://www.genelec.com/monitor-placement",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Back-wall cancellation, maker's support page",
+   "url": "https://support.genelec.com/hc/en-us/articles/360013434539-I-am-not-getting-enough-bass-do-I-have-a-backwall-cancellation",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Small two-way monitor, manual, p. 26",
+   "url": "https://www.manualslib.com/manual/953447/Genelec-8010.html?page=26",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Where to position the subwoofer, maker's support page",
+   "url": "https://support.genelec.com/hc/en-us/articles/360013406119-Where-is-the-best-place-to-position-the-subwoofer-in-a-room",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Complete guide to bass management",
+   "url": "https://audient.com/ko/tutorial/the-complete-guide-to-bass-management/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU Tech 3343 v4, November 2023",
+   "url": "https://tech.ebu.ch/docs/tech/tech3343.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Localization uncertainty in time-amplitude stereophonic reproduction, 2020",
+   "url": "https://arxiv.org/pdf/1907.11425",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Rec. ITU-R BS.2051-1, June 2017",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2051-1-201706-S!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "room-modes",
+  "room-treatment",
+  "monitoring-level",
+  "room-correction",
+  "small-speaker-check",
+  "sub-level",
+  "translation",
+  "panning"
+ ],
+ "terms": [
+  "studio monitors",
+  "sweet spot",
+  "equilateral triangle",
+  "toe-in",
+  "nearfield",
+  "speaker boundary interference",
+  "SBIR",
+  "quarter wavelength",
+  "subwoofer",
+  "crossover",
+  "speaker stands",
+  "38 percent",
+  "desk reflection"
+ ]
+}

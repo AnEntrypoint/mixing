@@ -1,0 +1,608 @@
+{
+ "slug": "high-pass-filters",
+ "title": "High-pass filters (low cuts)",
+ "section": "eq",
+ "summary": "A high-pass removes everything below a corner frequency. Set part by part, it keeps the bottom free for kick and bass. Set by habit or in solo, it makes a mix thin and a kick soft.",
+ "choose": "For every part that has no job in the lows: voices, guitars, synths, pads, hats, effects, returns. Leave it off when the bottom is already clean, when the part is alone in the arrangement, and on a synthesized kick or sub, where nothing lies underneath that you did not put there. If the lows are only somewhat too strong, take a low shelf. If only one note booms, take a bell (resonances).",
+ "why": "Low waves are long and large. Leftovers of twenty channels, each too soft to notice, add up: twenty equal ones are 13 dB louder than one. Where two parts share the lows they add and cancel by turns, so the bass seems to change its level and wander. Loud lows also hide the quieter ranges above them. A filter turns the timing of what lies above its corner, more so the steeper it is. That is harmless on a guitar and audible on a kick.",
+ "steps": [
+  "Look before you filter. Put an analyser on the part and see whether there is anything below its lowest note. A soft ride, a tom or a noise can hold a lot of low energy that you never notice, a sampled or cleaned kick often holds none.",
+  "Find out who is down there. Mute kick and bass, put a temporary low-pass at 120 Hz on the mix bus and listen: everything you still hear rumbles under your low end. Mute part by part to find the sources. Then take the low-pass off again.",
+  "On each of these parts insert a high-pass with 12 dB per octave and no peak at the corner (Q 0.7). Begin just under the lowest note the part plays: a guitar in standard tuning at 80 Hz, a part from A3 at 180.",
+  "Let the full mix play and raise the corner slowly. When the part gets smaller or loses its texture, stop and go back by about a fifth (from 250 to 200 Hz). Do this without solo: the ear misses what was removed. Then jump between solo and full a few times.",
+  "If lows still leak through, make it steeper (24 dB per octave) before you raise the corner. If the edge can be heard as an effect, make it gentler.",
+  "Group and bus: put the filters on the single channels, since each needs another corner. One cut over a whole percussion group is the emergency way when the computer is short of power.",
+  "Put the filter first in the channel, before compressor, drive, delay and reverb, so that these do not work on rubbish. After drive, resonant filters or long reverb look again: they make new lows and need a second, low cut at the end.",
+  "Kick and bass last. If the analyser shows something under them, cut at 20 to 30 Hz with 12 dB per octave. Compare the tail and the wave before and after. If the hit gets softer or the tail shorter, take the filter out.",
+  "Go to the sparsest part of the piece. A corner that was right in the full section can sound thin there. Automate it down, or use the lower value for the whole piece."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Where the corner usually ends up",
+   "basis": "estimate",
+   "text": "Dark: a good first setting in a full mix. Light: how far it goes from open music to very dense styles. The values for synths, voice, guitar, cymbals and bass guitar are taught, the others are ours.",
+   "rows": [
+    {
+     "name": "Synthetic kick, sub",
+     "from": 20,
+     "to": 30,
+     "note": "mostly no filter at all, 20 when there is something below"
+    },
+    {
+     "name": "Bass guitar",
+     "from": 20,
+     "to": 60,
+     "core": [
+      25,
+      35
+     ],
+     "note": "five strings: 25 at most. 60 only in metal, for the kick"
+    },
+    {
+     "name": "Recorded kick",
+     "from": 20,
+     "to": 80,
+     "core": [
+      30,
+      45
+     ],
+     "note": "60 to 80 in metal"
+    },
+    {
+     "name": "Piano, keys",
+     "from": 25,
+     "to": 250,
+     "core": [
+      60,
+      120
+     ],
+     "note": "open when it plays alone"
+    },
+    {
+     "name": "Voice",
+     "from": 50,
+     "to": 180,
+     "core": [
+      80,
+      110
+     ],
+     "note": "dense metal 160. Under the lowest sung note"
+    },
+    {
+     "name": "Guitars",
+     "from": 60,
+     "to": 250,
+     "core": [
+      80,
+      120
+     ],
+     "note": "heavy guitars 65 to 105 by tuning, 200 and more in dense electronic music"
+    },
+    {
+     "name": "Toms, low percussion",
+     "from": 50,
+     "to": 180,
+     "core": [
+      60,
+      150
+     ],
+     "note": "150 to 175 when kick and bass fill all below"
+    },
+    {
+     "name": "Snare, clap",
+     "from": 70,
+     "to": 300,
+     "core": [
+      90,
+      200
+     ],
+     "note": "metal 110 to 170, dance 250 when the body comes from elsewhere"
+    },
+    {
+     "name": "Pads, atmospheres",
+     "from": 80,
+     "to": 500,
+     "core": [
+      150,
+      250
+     ],
+     "note": "lower when the pad is the bass"
+    },
+    {
+     "name": "Synths, leads",
+     "from": 100,
+     "to": 1000,
+     "core": [
+      200,
+      300
+     ],
+     "note": "100 where the bass is only sub, 1 kHz for a high line with neighbours"
+    },
+    {
+     "name": "Reverb and delay returns",
+     "from": 100,
+     "to": 600,
+     "core": [
+      200,
+      300
+     ],
+     "note": "see reverb-eq-and-ducking"
+    },
+    {
+     "name": "Overheads, cymbals",
+     "from": 100,
+     "to": 600,
+     "core": [
+      120,
+      400
+     ],
+     "note": "none or 100 at most when they carry the whole kit"
+    },
+    {
+     "name": "Hats, shakers",
+     "from": 200,
+     "to": 1500,
+     "core": [
+      300,
+      700
+     ],
+     "note": "up to where only sparkle is left, if snare and percussion give the rest"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Same corner, three slopes",
+   "basis": "worked",
+   "text": "All three are 3 dB down at 250 Hz. One octave lower, at 125 Hz, they take 12, 24 and 48 dB. The gentle one also takes 1.7 dB at 300 Hz, the steep one nearly nothing.",
+   "curves": [
+    {
+     "name": "12 dB per octave",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "24 dB per octave",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 24
+      }
+     ]
+    },
+    {
+     "name": "48 dB per octave",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 48
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How late a 30 Hz low cut makes the lows",
+   "basis": "worked",
+   "text": "Read it at the note of the kick. At 50 Hz the lows arrive 3.3, 6.1 or 11.5 ms after the click, although the level there is unchanged. That is why a steep cut under a kick makes it loose.",
+   "x": "Hz",
+   "y": "ms late",
+   "lines": [
+    {
+     "name": "12 dB per octave",
+     "text": "mild",
+     "points": [
+      [
+       20,
+       9.0
+      ],
+      [
+       25,
+       8.6
+      ],
+      [
+       30,
+       7.5
+      ],
+      [
+       35,
+       6.2
+      ],
+      [
+       40,
+       5.0
+      ],
+      [
+       45,
+       4.0
+      ],
+      [
+       50,
+       3.3
+      ],
+      [
+       60,
+       2.2
+      ],
+      [
+       70,
+       1.6
+      ],
+      [
+       80,
+       1.2
+      ],
+      [
+       100,
+       0.7
+      ],
+      [
+       120,
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "24 dB per octave",
+     "text": "heard on tight kicks",
+     "points": [
+      [
+       20,
+       18.1
+      ],
+      [
+       25,
+       20.5
+      ],
+      [
+       30,
+       19.6
+      ],
+      [
+       35,
+       15.2
+      ],
+      [
+       40,
+       10.9
+      ],
+      [
+       45,
+       8.0
+      ],
+      [
+       50,
+       6.1
+      ],
+      [
+       60,
+       4.0
+      ],
+      [
+       70,
+       2.8
+      ],
+      [
+       80,
+       2.1
+      ],
+      [
+       100,
+       1.3
+      ],
+      [
+       120,
+       0.9
+      ]
+     ]
+    },
+    {
+     "name": "48 dB per octave",
+     "text": "the tail comes after the click",
+     "points": [
+      [
+       20,
+       33.6
+      ],
+      [
+       25,
+       41.9
+      ],
+      [
+       30,
+       48.5
+      ],
+      [
+       35,
+       32.1
+      ],
+      [
+       40,
+       20.7
+      ],
+      [
+       45,
+       14.9
+      ],
+      [
+       50,
+       11.5
+      ],
+      [
+       60,
+       7.5
+      ],
+      [
+       70,
+       5.4
+      ],
+      [
+       80,
+       4.0
+      ],
+      [
+       100,
+       2.5
+      ],
+      [
+       120,
+       1.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Filter or shelf",
+   "basis": "estimate",
+   "text": "The filter empties the range, the shelf only lowers it and stops. On toms, warm pads and full guitars the shelf keeps some weight.",
+   "curves": [
+    {
+     "name": "High-pass",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 180,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Low shelf",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 180,
+       "db": -6
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Synths and leads in a full mix",
+   "sweet": "200 to 300 Hz, start at 250",
+   "range": "100 to 1000 Hz",
+   "below": "mud over the bass, wandering low end",
+   "above": "thin, the line loses power",
+   "moves": "100 where the bass is pure sub, higher for high lines and steady gritty stabs (350 to 400)",
+   "basis": "several"
+  },
+  {
+   "name": "Voice",
+   "sweet": "80 to 110 Hz",
+   "range": "50 to 180 Hz",
+   "below": "pops and stand knocks push the compressor",
+   "above": "chest gone",
+   "moves": "by the lowest sung note. Dense metal 160",
+   "basis": "several"
+  },
+  {
+   "name": "Guitars",
+   "sweet": "80 to 120 Hz",
+   "range": "60 to 250 Hz",
+   "below": "boom under the bass",
+   "above": "lo-fi and small when alone",
+   "moves": "dense mixes higher. The weight of heavy guitars comes largely from the bass",
+   "basis": "several"
+  },
+  {
+   "name": "Bass guitar",
+   "sweet": "25 to 35 Hz, 12 to 18 dB per octave",
+   "range": "none to 60 Hz",
+   "below": "harmless, or rumble",
+   "above": "the lowest note fades (41 Hz on four strings, 31 on five)",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Synthesized kick and bass",
+   "sweet": "none",
+   "range": "none to 30 Hz",
+   "below": "nothing wrong if the analyser shows nothing",
+   "above": "tail and body shrink, notes differ in weight",
+   "moves": "20 Hz is a safe upper corner for most",
+   "basis": "several"
+  },
+  {
+   "name": "Cymbal microphones and overheads",
+   "sweet": "120 to 400 Hz",
+   "range": "none to 600 Hz",
+   "below": "kick and toms blur",
+   "above": "only sizzle, shells and glue gone",
+   "moves": "decide first: whole kit or cymbals only",
+   "basis": "several"
+  },
+  {
+   "name": "Pads and atmospheres",
+   "sweet": "150 to 250 Hz",
+   "range": "80 to 500 Hz",
+   "below": "kick and bass lose their punch",
+   "above": "hiss",
+   "moves": "lower in sparse music, where the pad is the bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Before delay and reverb",
+   "sweet": "200 to 250 Hz",
+   "range": "100 to 600 Hz",
+   "below": "echoes cloud the bass",
+   "above": "echoes detach from the sound",
+   "moves": "check again after the effect",
+   "basis": "several"
+  },
+  {
+   "name": "Slope",
+   "sweet": "12 to 24 dB per octave",
+   "range": "6 to 48",
+   "below": "lows leak",
+   "above": "ringing, late lows, audible edge",
+   "moves": "48 only for rumble far below the lowest note",
+   "basis": "several"
+  },
+  {
+   "name": "Corner against the lowest note, 12 dB per octave",
+   "sweet": "0.8 to 0.95 of it. 0.5 for basses and solo parts",
+   "range": "none to 2 times",
+   "below": "rumble stays",
+   "above": "the note itself fades: 3 dB less at 1 times, 12 dB at 2 times",
+   "moves": "at 0.5 the note loses 0.3 dB, at 0.8 1.5 dB, at 0.95 2.6 dB. Go past 1 when the harmonics carry the part",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak at the corner",
+   "sweet": "none, Q 0.7",
+   "range": "0.5 to 1.2",
+   "below": "starts too early, soft",
+   "above": "a hump right above the cut",
+   "moves": "a slight peak can keep the lowest rhythm of an acid line audible",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "Bypass all high-passes of a group together at the same loudness: with them on, bass notes are even and the kick starts cleaner. No part has become small.",
+  "With a temporary low-pass at 120 Hz on the mix bus you hear kick and bass and almost nothing else.",
+  "The bass no longer changes level when the lead enters.",
+  "The kick on its own looks the same in the waveform with and without its filter.",
+  "In the thinnest section no part sounds as if it came from a telephone."
+ ],
+ "faults": [
+  {
+   "hear": "the whole mix is thin and cold",
+   "cause": "corners set in solo or by a list, too high",
+   "fix": "lower all by a third, then raise only those that bring mud back. See thin-mix"
+  },
+  {
+   "hear": "the kick lost its punch after a cut at 30 Hz",
+   "cause": "steep slope, the lows come late",
+   "fix": "12 dB per octave, or no filter"
+  },
+  {
+   "hear": "notes of the bass differ in weight",
+   "cause": "the corner is too near the lowest note",
+   "fix": "go down to half of that note's frequency, or remove the filter"
+  },
+  {
+   "hear": "a soft swell before each bass note",
+   "cause": "linear-phase filter ringing ahead, it overlaps the last note",
+   "fix": "minimum phase. If it must be linear, print the sound and cut the swell off"
+  },
+  {
+   "hear": "the lead got more nasal after the cut",
+   "cause": "peak at the corner",
+   "fix": "Q 0.7"
+  },
+  {
+   "hear": "rumble comes back although every channel is cut",
+   "cause": "drive, resonance, delay or reverb after the filter",
+   "fix": "a second cut at the end of the chain"
+  },
+  {
+   "hear": "random filter hits thump in the sub",
+   "cause": "a moving band-pass falls into the lows",
+   "fix": "less range of movement, then a cut at 200 Hz behind it"
+  },
+  {
+   "hear": "cut twice, thin without a reason",
+   "cause": "same filter on track, group and bus",
+   "fix": "keep one. Three at 30 Hz take 9 dB there and move the -3 dB point to 42 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Low shelf",
+   "change": "-3 to -8 dB in place of the filter. Wins on toms, pads, piano and anything that should stay warm."
+  },
+  {
+   "name": "Low cut in the synth",
+   "change": "High-pass the oscillators or take out the lowest harmonics. Cleanest for noise, for very low saws and for resonant sweeps, which rumble when the filter closes. Test: close the filter fully and hear almost nothing. If a low oscillator is there only to move the others, keep it and cut its lows."
+  },
+  {
+   "name": "Transpose down, then cut",
+   "change": "A stab or saw an octave lower with its lows removed is denser and grittier than the original and leaves the bottom free. Lines with a resonant filter go the other way: an octave up and a much higher cut."
+  },
+  {
+   "name": "Dynamic low cut",
+   "change": "A low band that is turned down only while the kick plays, or only when a voice comes too close. See dynamic-eq, ducking."
+  },
+  {
+   "name": "Low cut on the sides only",
+   "change": "Clears the bottom of wide parts and keeps their middle, see low-end-in-mono."
+  },
+  {
+   "name": "As a move",
+   "change": "Automate an equalizer's low cut for a subtle thinning at the end of a section, a synth-type filter for a drastic sweep. Take some lows out of the rolling kicks before a drop but leave the first one whole: the kick after it feels bigger."
+  },
+  {
+   "name": "Bass sound as an effect",
+   "change": "Cut a growling bass until only its crunchy top remains, add a large reverb: a background layer that never meets the real bass."
+  }
+ ],
+ "notes": [
+  "Should a bass always be low-cut? Teaching differs. For cutting: a system may get energy it cannot play, and a small scope can miss it. Against: a synthesized note has nothing below its fundamental, and the filter bends the wave. Both agree when you look first. If there is something, 20 to 30 Hz and gentle. If not, leave it.",
+  "A steep filter at 25 to 30 Hz is often advised. With the lowest note at 60 Hz it costs little (48 dB per octave at 25 Hz: 6 ms late at 60 Hz). With a note at 40 Hz it is 15 ms, clearly too much.",
+  "If kick and bass both need a filter, give both the same one. Then their timing shifts together, see kick-and-bass-phase.",
+  "A cut does not always win headroom. On full mixes a gentle low cut between 20 and 40 Hz changed our measured peaks by -0.7 to +0.2 dB: sometimes higher, because the wave changes shape. If the mix is clean below, the mix bus needs none.",
+  "Low notes and low cuts by style: in trap the kick gives up its bottom so that the long bass owns 30 to 60 Hz. In drill the kick keeps it and the bass gives way. Cut one, never both. In a dark techno the kick may be cut under 50 Hz and the rumble comes from its own reverb.",
+  "In trance and psytrance a common rule is: only kick and sub below 150 Hz. Folk, jazz and solo piano need no such rule.",
+  "Layered one-shots all bring a little low end. A cut near 250 Hz on each, then trim the levels of the few that stick out.",
+  "A crackle or noise layer also gets a low cut, or its rumble eats headroom unheard.",
+  "An overhead cut at 400 Hz and more also removes most of the phase trouble with the close microphones, at the price of the kit's body.",
+  "If the end of every note is muddy, let the filter of the patch close from below (high-pass) and not from above, so that notes die away in the highs.",
+  "To find a corner for a guitar: low-pass it until you can hardly recognize it. Everything below that point is not needed. Set the high-pass there."
+ ],
+ "related": [
+  "eq-shapes",
+  "eq-by-ear",
+  "sub-level",
+  "kick-and-bass",
+  "making-room-with-eq",
+  "thin-mix",
+  "low-end-in-mono",
+  "vocal-clean-up"
+ ],
+ "terms": [
+  "low cut",
+  "HPF",
+  "rumble filter",
+  "subsonic filter",
+  "roll-off",
+  "corner frequency",
+  "cutoff",
+  "slope",
+  "Butterworth",
+  "DC offset"
+ ]
+}

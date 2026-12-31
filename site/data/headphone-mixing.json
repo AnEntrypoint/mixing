@@ -1,0 +1,427 @@
+{
+ "slug": "headphone-mixing",
+ "title": "Mixing on headphones",
+ "section": "listening",
+ "summary": "Headphones take the room out of the picture. They show noise, edits and deep bass clearly, and show width, reverb and bass level wrongly. With one known pair, a fixed level and short speaker checks, a mix made on them holds up.",
+ "choose": "For late hours, travel, an untreated room, editing and for hearing below 50 Hz when your speakers are small. In a treated room with honest speakers keep the speakers for the main work and use headphones as the second opinion. Don't settle panning, reverb amount, the level of the middle or the last EQ moves on headphones alone. If you own no speakers at all, any small box for a minute is better than none (small-speaker-check).",
+ "why": "From speakers each ear hears both sides. The far side arrives about 0.3 ms later and duller, because the head is in the way. On headphones each ear gets one side only. So hard-panned parts sit at the ear, the middle sits inside the head and the whole picture seems wider than it is. There is no room to blur the sound either: a little reverb is easy to hear, and then gets lost in a real room. The bass reaches only the eardrum, not the body, and its level depends on how the cups sit.",
+ "steps": [
+  "Take one pair and stay with it. Best are large cups with open backs: a sealed cup adds pressure and bass, and can feel like extra compression. Wear them for half an hour before you buy. If they hurt after 20 to 30 minutes, your judgement will not last longer than that.",
+  "Check that the output drives them. At your working level the volume knob should stand between about a third and three quarters, with no hiss and no distortion on loud kicks. If it is at the end and still soft, use a headphone amplifier.",
+  "Put a correction curve for your model on the listening path, never on the master (room-correction shows the path), and never use the speakers' curve for it. Choose a target that copies good speakers in a good room, which holds a gentle bass lift. Match the loudness with and without the curve before you judge it.",
+  "Learn the pair. For a week play five to ten finished tracks you know from speakers, in the style you mix. Note what differs: how loud the kick feels, how sharp the voice is, how wide the sides are. Those notes are your allowances.",
+  "Set the level. Play a known track on speakers at your normal level, put the headphones on, turn the knob until both feel equally loud, and mark that spot. No speakers? Choose a level at which a long day would not tire you, and mark it. Keep the average at or under 80 dB.",
+  "Do the work that headphones do best: clicks, noise, breaths, edits, fades, resonances, timing of kick and bass, tails, delay throws. Listen for what stands still in the wrong place, since there is no room to hide it.",
+  "Set the stereo picture with allowances. Pull hard pans in to about 90 of 100, narrow very wide synth patches by a fifth or so, and set reverb 1 to 2 dB higher than feels right. Then switch a crossfeed on (it leaks a dulled copy of each side to the other ear) and see whether the picture still makes sense.",
+  "Set the bass by comparison, not by feeling. Play a finished track at matched level (reference-tracks), look at both on the same analyser, and check kick and bass in mono (low-end-in-mono).",
+  "Go to speakers, any speakers, for half a minute every half hour. Voice level, snare level, reverb amount and the last EQ moves are decided there.",
+  "Take the headphones off for 5 to 10 minutes every hour. Come back at the marked level, not louder."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "What to trust and what to correct",
+   "basis": "estimate",
+   "text": "Trust: how safe the judgement is on headphones. The allowances for pans, wide patches and reverb are taught, the numbers for the rest are ours.",
+   "head": [
+    "Judgement",
+    "Trust",
+    "What usually goes wrong",
+    "Allowance"
+   ],
+   "rows": [
+    [
+     "Clicks, noise, edits",
+     "high",
+     "you hear more than others will",
+     "ignore what is gone at speaking level on speakers"
+    ],
+    [
+     "Resonances, sharpness",
+     "good",
+     "a peak of the headphone poses as a fault of the mix",
+     "check the same tone in a finished track"
+    ],
+    [
+     "Kick and bass timing",
+     "good",
+     "none",
+     "set it here"
+    ],
+    [
+     "Bass level",
+     "low",
+     "fit and model shift it by several dB",
+     "reference and analyser decide"
+    ],
+    [
+     "Level of voice and snare",
+     "medium",
+     "the middle seems far away or too clear",
+     "check on one speaker, in mono"
+    ],
+    [
+     "Panning",
+     "low",
+     "everything is wider",
+     "90 of 100 at most"
+    ],
+    [
+     "Reverb and delay amount",
+     "low",
+     "too little is set",
+     "add 1 to 2 dB"
+    ],
+    [
+     "Compression",
+     "good, sealed cups less so",
+     "sealed cups feel compressed already",
+     "compare with bypass at equal loudness"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "A common headphone error and its correction",
+   "basis": "estimate",
+   "text": "Many models lift the range from 40 to 500 Hz by up to 4 dB and fall by about 5 dB towards 20 kHz (taught). The shape between is ours. The correction is the mirror. Measured curves of your own model replace this drawing.",
+   "curves": [
+    {
+     "name": "Error of the headphone",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 140,
+       "db": 4,
+       "q": 0.5
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 11000,
+       "db": -5
+      }
+     ]
+    },
+    {
+     "name": "Correction",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 140,
+       "db": -4,
+       "q": 0.5
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 11000,
+       "db": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The listening path",
+   "basis": "estimate",
+   "text": "A separate channel behind the master feeds the headphone output. Nothing on it gets into the render. A second channel like it, with its own curve, feeds the speakers, so both stay live and nothing has to be switched.",
+   "blocks": [
+    {
+     "name": "Listen channel",
+     "set": "fed by the master after its fader, 0 dB",
+     "why": "same level as the file"
+    },
+    {
+     "name": "Correction curve",
+     "set": "for your model, boosts up to 6 dB",
+     "why": "takes the headphone's own colour out"
+    },
+    {
+     "name": "Crossfeed, switchable",
+     "set": "700 Hz, crossed copy 4.5 to 9.5 dB under",
+     "why": "for checking pans, off for detail work"
+    },
+    {
+     "name": "Mono button",
+     "set": "on for ten seconds now and then",
+     "why": "shows what the width hides"
+    },
+    {
+     "name": "Safety limiter",
+     "set": "-6 dBFS, should never work",
+     "why": "guards the ears against accidents"
+    },
+    {
+     "name": "Headphone output",
+     "set": "knob at its mark",
+     "why": "the same loudness every day"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "A picture that works on both",
+   "basis": "estimate",
+   "text": "Placed for headphones and speakers alike. Nothing important hangs on one ear alone.",
+   "items": [
+    {
+     "name": "Kick, bass, voice",
+     "pan": 0,
+     "width": 5,
+     "depth": 8,
+     "note": "middle, no pan"
+    },
+    {
+     "name": "Guitar or synth, left",
+     "pan": -88,
+     "width": 10,
+     "depth": 35,
+     "note": "90 of 100, a short room answers on the other side"
+    },
+    {
+     "name": "Guitar or synth, right",
+     "pan": 88,
+     "width": 10,
+     "depth": 35,
+     "note": "its partner, different part or sound"
+    },
+    {
+     "name": "Hats",
+     "pan": 30,
+     "width": 10,
+     "depth": 25,
+     "note": "a small offset is enough"
+    },
+    {
+     "name": "Pad",
+     "pan": 0,
+     "width": 75,
+     "depth": 70,
+     "note": "width turned down from 100 %"
+    },
+    {
+     "name": "Reverb",
+     "pan": 0,
+     "width": 85,
+     "depth": 95,
+     "note": "1 to 2 dB more than it seems to need"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Listening level, average",
+   "sweet": "up to 80 dB for 40 hours a week",
+   "range": "60 to 85 dB (85 dB for 12.5 hours a week)",
+   "below": "bass and top seem weak, you add too much of both",
+   "above": "ears tire and shift, later harm to hearing",
+   "moves": "lower for long days",
+   "basis": "published"
+  },
+  {
+   "name": "Hard pans",
+   "sweet": "about 90 of 100",
+   "range": "70 to 100",
+   "below": "picture gets small on speakers",
+   "above": "part hangs on one ear, tiring on headphones",
+   "moves": "100 is fine when a partner plays on the other side",
+   "basis": "once"
+  },
+  {
+   "name": "Width of very wide patches",
+   "sweet": "75 to 90 %",
+   "range": "50 to 100 %",
+   "below": "pad turns narrow and flat",
+   "above": "hollow, weak in mono",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb, against what feels right",
+   "sweet": "+1 to +2 dB",
+   "range": "0 to +3 dB",
+   "below": "dry on speakers",
+   "above": "washed out in a live room",
+   "moves": "less with short, bright reverbs that already show",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crossfeed: level of the crossed copy",
+   "sweet": "-6 to -4.5 dB, low-pass at 700 Hz",
+   "range": "-9.5 to -4.5 dB, 650 to 700 Hz",
+   "below": "hardly a change",
+   "above": "narrow, dull middle",
+   "moves": "-4.5 dB is like speakers at 30 degrees, 3 m away",
+   "basis": "published"
+  },
+  {
+   "name": "Largest boost of the correction",
+   "sweet": "0 to 6 dB",
+   "range": "0 to 12 dB",
+   "below": "a dip in the model stays, which is harmless",
+   "above": "output gets much softer or distorts, peaks turn up where your fit differs",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass lift in the target, below 100 Hz",
+   "sweet": "3 to 6 dB over flat",
+   "range": "0 to 8 dB",
+   "below": "you mix too much bass",
+   "above": "you mix too little bass",
+   "moves": "keep one value for good, taste differs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time before a pause",
+   "sweet": "30 to 50 minutes",
+   "range": "15 minutes to 2 hours",
+   "below": "work is cut to pieces",
+   "above": "you stop hearing what is wrong and turn up",
+   "moves": "shorter with tight or sealed cups",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speaker check",
+   "sweet": "30 seconds every 30 minutes",
+   "range": "every 15 minutes to once a day",
+   "below": "you never leave the errors of either",
+   "above": "width, reverb and voice level drift",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Output impedance of the amplifier",
+   "sweet": "up to 4 ohms with 32 ohm headphones",
+   "range": "0 to 33 ohms",
+   "below": "no fault",
+   "above": "bass hump of about 3 dB on pairs whose impedance rises to 80 ohms in the lows, and less level",
+   "moves": "250 ohm pairs hardly care about it but need more voltage",
+   "basis": "worked"
+  }
+ ],
+ "right": [
+  "After switching to speakers at the same loudness the voice, snare and kick keep their order. Nothing needs more than 1 to 2 dB.",
+  "With crossfeed on the parts move inward, but none disappears or jumps.",
+  "In mono every part can still be named.",
+  "A finished track of the same style, at matched level, sounds neither duller nor thinner than yours.",
+  "The next morning, on the marked level, you don't want to change the bass."
+ ],
+ "faults": [
+  {
+   "hear": "too dry on speakers",
+   "cause": "reverb was set where it was just audible on headphones",
+   "fix": "add 1 to 2 dB to the sends, or a slightly longer decay"
+  },
+  {
+   "hear": "voice too loud or too soft on speakers",
+   "cause": "the middle sits in the head and is hard to rate",
+   "fix": "set voice and snare on one speaker in mono"
+  },
+  {
+   "hear": "bass changes every time you put them on",
+   "cause": "the cushions seal differently, glasses or hair leak bass",
+   "fix": "seat them the same way, press lightly to test, change worn pads"
+  },
+  {
+   "hear": "mix is dull elsewhere",
+   "cause": "a bright headphone or listening too loud",
+   "fix": "correction curve on, lower level, compare with a finished track"
+  },
+  {
+   "hear": "mix has far too much bass",
+   "cause": "open headphone with little sub, no feeling in the body",
+   "fix": "reference on the analyser, target with a bass lift, then trust the comparison"
+  },
+  {
+   "hear": "a part is gone in the kitchen",
+   "cause": "it lived on phase tricks and on one ear",
+   "fix": "narrow it, give it its own register, check mono (mono-compatibility)"
+  },
+  {
+   "hear": "the export sounds odd or soft",
+   "cause": "correction or crossfeed was printed in the file",
+   "fix": "put them on the listening path only, render again"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Open backs",
+   "change": "Nearest to speakers, some sound leaks between the sides and out. For mixing. Useless next to a microphone."
+  },
+  {
+   "name": "Sealed backs",
+   "change": "For recording and noisy places. Expect more bass and a denser feeling. A tight DJ pair is a good second reference for club music: it is what the DJ hears."
+  },
+  {
+   "name": "Two pairs",
+   "change": "Main pair corrected, second pair as it comes. A fault heard on both belongs to the mix."
+  },
+  {
+   "name": "Virtual room",
+   "change": "A binaural room simulation in place of plain crossfeed: speakers and reflections of a room, sometimes with head tracking. Wins for panning and reverb if it suits your ears. Try it for a week, keep it at one setting."
+  },
+  {
+   "name": "Mixing for headphones only",
+   "change": "For binaural and immersive work each object has a distance: off, near, mid or far. Kick, bass and dry voice off or near, pads far. See immersive-and-binaural."
+  }
+ ],
+ "notes": [
+  "In listening tests 64 % of people preferred a headphone that copies good speakers in a good room plus some bass. 21 % wanted less bass than that. If you belong to the second group, lower the bass shelf once and leave it there.",
+  "In a blind comparison of 31 models with 130 listeners, the one tuned to that target won against 28 of the others. Price tells little.",
+  "Impedance says nothing about quality. High impedance needs more voltage, so it stays soft on a weak output.",
+  "There is no agreed way to calibrate headphones in dB at the ear. The European broadcasters advise matching them to speakers by ear. So the mark on the knob is the best tool you have.",
+  "It is a myth that no good mix can be made on headphones. What fails is an unknown pair, a moving level and no comparison.",
+  "Turn down before you sweep a boosted EQ band in search of a resonance. On headphones it can hurt.",
+  "The far ear hears a speaker at 30 degrees about 0.26 ms later than the near one (head radius 8.75 cm). Crossfeed copies this and the duller tone, not the room."
+ ],
+ "refs": [
+  {
+   "name": "Deafness and hearing loss: safe listening, WHO, questions and answers",
+   "url": "https://who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Harman target research, Acoustics Today, spring 2022, page 66",
+   "url": "https://acousticstoday.org/issues/2022AT/Spring2022/files/basic-html/page66.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The science behind the reference response of studio headphones, Harman Professional",
+   "url": "https://pro.harman.com/insights/akg/defining-the-standard-the-science-behind-akg-reference-response-studio-headphones/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Bauer stereophonic-to-binaural DSP, documentation of the presets",
+   "url": "https://bs2b.sourceforge.net/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "EBU Tech 3343, version 4, EBU",
+   "url": "https://tech.ebu.ch/docs/tech/tech3343.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "room-correction",
+  "small-speaker-check",
+  "reference-tracks",
+  "breaks-and-ear-health",
+  "panning",
+  "reverb-sends",
+  "mono-compatibility",
+  "translation"
+ ],
+ "terms": [
+  "headphones",
+  "open back",
+  "closed back",
+  "crossfeed",
+  "headphone correction",
+  "Harman target",
+  "in-head localisation",
+  "impedance",
+  "binaural room"
+ ]
+}

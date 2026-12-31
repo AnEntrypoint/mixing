@@ -1,0 +1,502 @@
+{
+ "slug": "compressor-types",
+ "title": "Compressor types",
+ "section": "dynamics",
+ "summary": "Clean digital, VCA, FET, tube and optical compressors differ in how fast they react, how softly they begin and what they add. Pick one by what it must do to the hit, not by its name.",
+ "choose": "Start with the plain compressor of your program: clean, no tone of its own, usable on nearly anything. Reach for a modelled type when you want its speed or its colour, for instance a fast one for peaks on percussion or a slow one to carry a voice. Repairs belong to clean tools: a coloured one stamps its sound on a problem and makes it worse. Do not buy or swap types to solve a wrong threshold.",
+ "why": "Hardware built its gain control from different parts, and each part has its own speed. A transistor reacts within a fraction of a millisecond, a lamp with a light sensor needs time and forgets slowly, a tube glides into reduction. Where the detector listens matters too. A feedback design reads its own output: it corrects itself, sounds smooth, and its times are less exact. A feed-forward design reads the input: exact, tight, more obvious, and able to look ahead. The added harmonics come on top and grow with level. Most of the rest is attack, release and knee, which a clean compressor can copy.",
+ "steps": [
+  "Name the job: level a phrase, catch single peaks, tie a group together, add weight, or crush for effect.",
+  "Read the row of the table below and take one type. If two fit, take the clean one.",
+  "Check the controls before you trust them. On fast transistor types a higher number usually means faster, on some copies it is turned round. Turn the knob to both ends on a drum and listen.",
+  "Feed it the level it was built for. Models of hardware expect about -18 dBFS on average (gain-staging). Many have a fixed threshold: you push the sound into it with the input knob and turn the output down by the same amount.",
+  "Crush first: 15 dB or more of reduction at equal loudness. Now its way of treating the hit and its colour are plain (hearing-compression). Do the same with a second type and keep the one that does more of what you named.",
+  "Take it back to the amount you need, usually 2 to 5 dB, slow tube types 1 to 3 dB.",
+  "Compare at equal loudness with the plain compressor set to like times. If you cannot tell them apart in the mix, keep the plain one: it costs less power and hides nothing."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "The types side by side",
+   "basis": "estimate",
+   "text": "The times of the fast transistor and the optical type come from their makers. Its use on drums, percussion and voices, of VCA types on groups and of slow tube types on whole mixes is taught in several places. The remaining cells are ours.",
+   "head": [
+    "Type",
+    "Attack",
+    "Release",
+    "Begins",
+    "Adds",
+    "Best on",
+    "Poor on"
+   ],
+   "rows": [
+    [
+     "Clean digital",
+     "any, exact",
+     "any, exact",
+     "as set",
+     "nothing",
+     "repairs, anything",
+     "when you want colour"
+    ],
+    [
+     "VCA (voltage controlled)",
+     "0.1 to 30 ms, exact",
+     "0.1 to 1.2 s, often automatic",
+     "hard to medium",
+     "a little firmness",
+     "drum groups, kick and bass together, the mix",
+     "soft, open solo parts"
+    ],
+    [
+     "FET (transistor)",
+     "0.02 to 0.8 ms",
+     "50 ms to 1.1 s",
+     "fairly hard",
+     "grit, some noise",
+     "percussion, snares, rooms, forward voices, busy piano",
+     "anything that must stay unshaped"
+    ],
+    [
+     "Tube, variable gain",
+     "0.2 to 30 ms, acts slow",
+     "0.3 s to several seconds",
+     "very soft",
+     "harmonics, body",
+     "whole mix, strings, thin leads",
+     "drum groups with high peaks"
+    ],
+    [
+     "Optical",
+     "about 10 ms",
+     "half in 60 ms, the rest 1 to 15 s",
+     "soft",
+     "warmth",
+     "voices, bass, sparse piano",
+     "single drum hits, final peak control"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How three types let go",
+   "basis": "estimate",
+   "text": "Gain after a long loud note with 6 dB of reduction. The optical curve follows its maker's figures (half back after about 60 ms, the rest within seconds, here with a middle value). The other two are typical settings.",
+   "lines": [
+    {
+     "name": "Fast transistor, 60 ms",
+     "points": [
+      [
+       0,
+       -6.0
+      ],
+      [
+       20,
+       -4.3
+      ],
+      [
+       40,
+       -3.1
+      ],
+      [
+       60,
+       -2.2
+      ],
+      [
+       100,
+       -1.1
+      ],
+      [
+       150,
+       -0.5
+      ],
+      [
+       200,
+       -0.2
+      ],
+      [
+       300,
+       -0.0
+      ],
+      [
+       400,
+       -0.0
+      ],
+      [
+       600,
+       -0.0
+      ],
+      [
+       800,
+       -0.0
+      ],
+      [
+       1000,
+       -0.0
+      ],
+      [
+       1500,
+       -0.0
+      ],
+      [
+       2000,
+       -0.0
+      ]
+     ],
+     "text": "back at once, ready for the next hit"
+    },
+    {
+     "name": "Bus type, 300 ms",
+     "points": [
+      [
+       0,
+       -6.0
+      ],
+      [
+       20,
+       -5.6
+      ],
+      [
+       40,
+       -5.3
+      ],
+      [
+       60,
+       -4.9
+      ],
+      [
+       100,
+       -4.3
+      ],
+      [
+       150,
+       -3.6
+      ],
+      [
+       200,
+       -3.1
+      ],
+      [
+       300,
+       -2.2
+      ],
+      [
+       400,
+       -1.6
+      ],
+      [
+       600,
+       -0.8
+      ],
+      [
+       800,
+       -0.4
+      ],
+      [
+       1000,
+       -0.2
+      ],
+      [
+       1500,
+       -0.0
+      ],
+      [
+       2000,
+       -0.0
+      ]
+     ],
+     "text": "breathes with the beat"
+    },
+    {
+     "name": "Optical",
+     "points": [
+      [
+       0,
+       -6.0
+      ],
+      [
+       20,
+       -4.0
+      ],
+      [
+       40,
+       -3.3
+      ],
+      [
+       60,
+       -3.0
+      ],
+      [
+       100,
+       -2.7
+      ],
+      [
+       150,
+       -2.6
+      ],
+      [
+       200,
+       -2.5
+      ],
+      [
+       300,
+       -2.2
+      ],
+      [
+       400,
+       -2.0
+      ],
+      [
+       600,
+       -1.6
+      ],
+      [
+       800,
+       -1.3
+      ],
+      [
+       1000,
+       -1.1
+      ],
+      [
+       1500,
+       -0.7
+      ],
+      [
+       2000,
+       -0.4
+      ]
+     ],
+     "text": "quick first half, then a long memory: smooth over phrases"
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "How softly they begin",
+   "basis": "estimate",
+   "text": "Typical curves. The hard one does nothing until its threshold, the very soft one is already working 12 dB earlier and gets firmer the louder it is: that is why it can stay on a whole mix unnoticed.",
+   "from": -48,
+   "lines": [
+    {
+     "name": "Fast transistor",
+     "kind": "down",
+     "threshold": -20,
+     "ratio": 4,
+     "knee": 2
+    },
+    {
+     "name": "Bus type",
+     "kind": "down",
+     "threshold": -20,
+     "ratio": 2,
+     "knee": 8
+    },
+    {
+     "name": "Slow tube",
+     "kind": "down",
+     "threshold": -20,
+     "ratio": 4,
+     "knee": 24
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "FET attack",
+   "sweet": "0.02 to 0.8 ms, the whole knob",
+   "range": "the same",
+   "below": "crackle on low notes at the fast end",
+   "above": "its slowest is still under 1 ms: it always touches the front of a hit",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "FET release",
+   "sweet": "50 to 1,100 ms, the whole knob",
+   "range": "50 to 1,100 ms",
+   "below": "distortion on bass at the fast end",
+   "above": "pushes the part back",
+   "moves": "adapts to the sound whatever the knob says",
+   "basis": "published"
+  },
+  {
+   "name": "FET, all ratio buttons in",
+   "sweet": "acts like 12:1 to 20:1 with heavy distortion",
+   "range": "as an effect only",
+   "below": "its other ratios sound cleaner",
+   "above": "dirt covers the part",
+   "moves": "rooms, bass, dirty voices, usually mixed with the dry sound",
+   "basis": "published"
+  },
+  {
+   "name": "Optical attack",
+   "sweet": "about 10 ms, fixed",
+   "range": "fixed",
+   "below": "cannot be shorter",
+   "above": "too slow for a drum hit",
+   "moves": "changes with the sound",
+   "basis": "published"
+  },
+  {
+   "name": "Optical release",
+   "sweet": "half after about 60 ms, the rest within 1 to 15 s",
+   "range": "fixed",
+   "below": "cannot be shorter",
+   "above": "after a shout the next words stay low",
+   "moves": "longer after loud, long notes",
+   "basis": "published"
+  },
+  {
+   "name": "Reduction in an optical type",
+   "sweet": "3 to 6 dB on loud phrases",
+   "range": "1 to 10 dB",
+   "below": "no levelling",
+   "above": "dull and far away",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "VCA on a group",
+   "sweet": "2:1, attack 10 to 30 ms, release automatic or 100 to 300 ms, 1 to 3 dB",
+   "range": "1.5:1 to 4:1, up to 6 dB",
+   "below": "no glue",
+   "above": "the group pumps",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bus type on the mix",
+   "sweet": "2:1",
+   "range": "1.5:1 to 4:1",
+   "below": "no tie between the parts",
+   "above": "the groove flattens",
+   "moves": "see mix-bus-chain",
+   "basis": "once"
+  },
+  {
+   "name": "Slow tube type on a mix or a group",
+   "sweet": "1 to 3 dB",
+   "range": "0.5 to 5 dB",
+   "below": "only its colour",
+   "above": "thick, dull, uneven on high peaks",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can say what this type does here that the plain one did not.",
+  "At equal loudness the hit has the edge, the body or the calm you named in step 1.",
+  "With an optical type the voice stays in one place through a whole phrase, and the word after a shout is not swallowed.",
+  "With a fast type the one hat or snare that stuck out no longer does, and the rest is hardly touched.",
+  "Low mids and highs have not changed more than you wanted: check with bypass at equal level."
+ ],
+ "faults": [
+  {
+   "hear": "you asked for a fast attack and got a slow one",
+   "cause": "the knob runs backwards",
+   "fix": "listen at both ends of the knob, then set it"
+  },
+  {
+   "hear": "some peaks are caught, others pass",
+   "cause": "an optical or slow tube type on short hits",
+   "fix": "a fast type, a clipper or a limiter for peaks, the slow one after it"
+  },
+  {
+   "hear": "muddy low mids",
+   "cause": "a coloured type adds harmonics to a part that is already thick",
+   "fix": "clean type, or cut 200 to 400 Hz behind it"
+  },
+  {
+   "hear": "harsh, noisy",
+   "cause": "a fast transistor type driven too hard",
+   "fix": "input down 3 to 6 dB, output up"
+  },
+  {
+   "hear": "a drum group swings unevenly",
+   "cause": "a slow tube type cannot follow high peaks",
+   "fix": "VCA or clean, or take the peaks off first"
+  },
+  {
+   "hear": "colour, but hardly any compression",
+   "cause": "input too low for a fixed threshold",
+   "fix": "more input, less output"
+  },
+  {
+   "hear": "the repair made it worse",
+   "cause": "a character compressor used for correction",
+   "fix": "clean type, small amounts"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Fast before slow",
+   "change": "A transistor type takes single peaks, an optical type levels the phrase behind it, 2 to 4 dB each. The usual pair on a voice. Try the other order too, see serial-compression."
+  },
+  {
+   "name": "Multiband, up and down at once",
+   "change": "Pushes loud parts down and quiet ones up in three bands. Sharp and distorted on drums, pleasant on synths, always recognised. An effect, see upward-compression."
+  },
+  {
+   "name": "Middle and side with an old two-channel type",
+   "change": "Put a middle and side encoder before it and a decoder behind it. The left controls then act on the middle, the right ones on the sides (middle-and-sides)."
+  },
+  {
+   "name": "Copy a type with a plain compressor",
+   "change": "Fast transistor: attack 0.2 ms, release 80 ms, ratio 4:1, a trace of saturation behind it. Optical: attack 10 ms, automatic release, ratio 3:1, knee 15 dB, RMS detector. Slow tube: attack 20 ms, release 500 ms, ratio 2:1, knee 24 dB, soft saturation."
+  }
+ ],
+ "notes": [
+  "The type matters less than its times. Names of old boxes are no reason to choose one.",
+  "Where advice disagrees: feed-forward designs are recommended for drums, bass and limiting, feedback designs for voices, groups and the mix. Yet the classic fast transistor type is a feedback design and lives on drums. Both hold: speed decides on drums, the detector only adds smoothness.",
+  "A tube model can also be aggressive and bright when it is driven and set fast, good for tired percussion or the slap of a synth. The advice to keep tubes away from peaky drum groups is about the slow, variable-gain kind.",
+  "Bus types on kick and bass together tie their starts into one, and take some of the plastic edge off a synthetic bass.",
+  "Optical types often have only two knobs, gain and peak reduction. The rest follows the sound. Its ratio is about 4:1, or far higher in its limit position.",
+  "All-buttons mode is nearly limiting and yet lets some peaks through, so a percussion group stays lively in it.",
+  "Slow tube types work on electronic music too: transients stay even when too much is taken off.",
+  "Models add noise and hum on purpose. Many let you switch that off (noise-and-hum)."
+ ],
+ "refs": [
+  {
+   "name": "1176 Classic FET Compressor Manual, Universal Audio",
+   "url": "https://help.uaudio.com/hc/en-us/articles/34530260482324-1176-Classic-FET-Compressor-Manual",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "The release character of the LA-2A, Universal Audio, June 2003",
+   "url": "https://www.uaudio.com/webzine/2003/june/text/content4.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Digital Dynamic Range Compressor Design: A Tutorial and Analysis, Journal of the Audio Engineering Society, 2012",
+   "url": "https://www.academia.edu/31481096/Digital_Dynamic_Range_Compressor_Design_A_Tutorial_and_Analysis",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "compressor-controls",
+  "attack-and-release",
+  "serial-compression",
+  "hearing-compression",
+  "group-compression",
+  "mix-bus-chain",
+  "tape-and-console-colour",
+  "vocal-compression"
+ ],
+ "terms": [
+  "VCA",
+  "FET",
+  "vari-mu",
+  "optical compressor",
+  "opto",
+  "tube compressor",
+  "bus compressor",
+  "feedback",
+  "feed-forward",
+  "all buttons",
+  "stock compressor",
+  "character",
+  "vintage compressor"
+ ]
+}

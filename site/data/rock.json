@@ -1,0 +1,700 @@
+{
+ "slug": "rock",
+ "title": "Rock",
+ "section": "styles",
+ "summary": "A complete mix plan for a band with drums, bass, guitars and a singer: kit, bass and voice hold the middle, guitars hold the sides, and the chorus grows by rides of rooms and guitars.",
+ "choose": "For bands played by hand: rock, indie, alternative, punk, garage, classic and hard rock. With down-tuned walls of distortion and fast double kicks take metal. With programmed drums and a voice far in front take pop, with acoustic instruments and little or no kit acoustic-and-folk.",
+ "why": "Every part of a rock band fills the middle: snare, guitars, voice and the top of the bass all live between 200 Hz and 5 kHz. Distorted guitars are there all the time and at one level, so within an hour they take over if nobody holds them down. The plan therefore sorts by place before anything else: hits and words in the middle, sustained chords at the edges. Power is mostly contrast: a chorus sounds big because the verse was smaller.",
+ "steps": [
+  "Make groups: close drums, overheads, rooms, all three into one drum group; bass; rhythm guitars; lead guitar and keys; lead voice; backing voices; two or three returns (channels that hold only reverb or echo). Mark who leads in each section.",
+  "Drums first, from the outside in. Overheads alone at 70 to 100 % width, then rooms, then kick, snare and toms one by one. Flip the polarity of each once (turn the wave upside down) and keep the side with more body. If a drum gets bigger when you pull its fader down, it was cancelling: move it by samples until the lows add (overheads-and-rooms).",
+  "Balance the kit: snare peaks within 1 dB of the kick, toms 1 to 4 dB under, overheads 4 to 8 dB under. Snare low cut 80 to 100 Hz. Kick: weight at 60 to 90 Hz, 3 to 6 dB out at 250 to 450 Hz, click at 3 to 5 kHz. Listen at low volume: if you can follow the kick there, it has enough click.",
+  "Bass: low cut 30 Hz, compress 4 to 5 dB at 3:1, peaks 2 to 5 dB under the kick. Usual split: the kick is short and heavy at 60 to 90 Hz, the bass fills 50 to 100 Hz between its hits. If the kick is to stand well forward, thin the bass at 60 to 90 Hz. For a line that can be heard, lift 700 Hz to 1.5 kHz or add a driven copy 8 to 14 dB under.",
+  "Guitars: two real takes at 90 to 100 % left and right. Low cut 80 to 120 Hz, top closed from 8 to 12 kHz, 2 to 3 dB out near 300 Hz if chords are thick. Bring the group up from silence until the chords carry the song, then take 1 dB back. In solo they sound thin. With the bass they sound whole.",
+  "Voice into the running band. It ends 2.5 to 4 LU under the whole mix (LU is a step of loudness, equal to 1 dB), so nearly as loud as all the rest together. If words sink, first take 2 to 3 dB out of the guitars at 2 to 4 kHz, best only while there is singing, then raise the voice by 0.5 dB.",
+  "Dynamics in small steps: 3 to 5 dB on the snare, 6 to 10 dB on the loudest kicks, 2 to 4 dB on the drum group at 2:1 to 4:1. Then a crushed copy of kick, snare and toms without cymbals, 12 to 15 dB under the dry kit. Raise it until you miss it when muted, then back 1 to 2 dB.",
+  "Space: the recorded room is the reverb of the kit. For the voice a slap (one short repeat, 80 to 120 ms) and an eighth echo, plus a low plate of 1 to 1.5 s if the song has gaps. Lead guitar: quarter or dotted eighth echo 12 to 18 dB under. Low cut 250 Hz on all returns. Bass stays dry.",
+  "Now make the song grow. From verse to chorus: rooms +2 to 6 dB, guitars +1 to 2 dB, second pair in, voice +0.5 to 1.5 dB, crushed copy +1 to 3 dB. Listen across the change without touching the monitor.",
+  "Bus compressor last or from the very start, but decide: 2:1, attack 30 ms or slower, automatic release, up to 3 dB at the loudest hits. Compare at matched level. If guitars rise while snare hits get smaller, take half. Then mono, small speaker, whisper level."
+ ],
+ "charts": [
+  {
+   "kind": "levels",
+   "name": "Balance in the chorus",
+   "basis": "estimate",
+   "text": "Each part alone, measured with a loudness meter over a full chorus, against the lead voice. Added up, the voice lies about 3.5 LU under the whole mix. Kick and bass read low on such a meter because it counts lows less.",
+   "unit": "LU against the lead voice, short-term loudness of each part alone",
+   "rows": [
+    {
+     "name": "Lead voice",
+     "db": 0,
+     "note": "2.5 to 4 LU under the whole mix"
+    },
+    {
+     "name": "All drums together",
+     "db": -3,
+     "note": "the sum of the drum rows below"
+    },
+    {
+     "name": "Rhythm guitars, outer pair",
+     "db": -4.5,
+     "note": "2 to 5 under the voice"
+    },
+    {
+     "name": "Snare",
+     "db": -7,
+     "note": "peaks as high as the kick"
+    },
+    {
+     "name": "Bass",
+     "db": -8,
+     "note": "peaks 2 to 5 dB under the kick"
+    },
+    {
+     "name": "Kick",
+     "db": -9,
+     "note": "highest peak together with the snare"
+    },
+    {
+     "name": "Overheads",
+     "db": -9,
+     "note": "cymbals and kit picture"
+    },
+    {
+     "name": "Backing voices",
+     "db": -9,
+     "note": "gang shouts up to 5 under"
+    },
+    {
+     "name": "Second guitar pair",
+     "db": -11,
+     "note": "chorus only, 3 to 6 dB under the first"
+    },
+    {
+     "name": "Organ or piano",
+     "db": -12,
+     "note": "2 dB up where nobody sings"
+    },
+    {
+     "name": "Reverbs and echoes together",
+     "db": -13,
+     "note": "16 LU under the whole mix, the rooms do the rest"
+    },
+    {
+     "name": "Room microphones",
+     "db": -15,
+     "note": "12 dB under the kit, 2 to 6 less in the verse"
+    }
+   ]
+  },
+  {
+   "kind": "field",
+   "name": "Places",
+   "basis": "estimate",
+   "text": "From above, listener in front, drums as the audience sees them. The middle has five tenants and no guitars. The lead guitar moves in only when nobody sings.",
+   "items": [
+    {
+     "name": "Voice",
+     "pan": 0,
+     "width": 5,
+     "depth": 6,
+     "note": "middle, slap instead of a long tail"
+    },
+    {
+     "name": "Kick",
+     "pan": 0,
+     "width": 0,
+     "depth": 14,
+     "note": "mono"
+    },
+    {
+     "name": "Snare",
+     "pan": -4,
+     "width": 10,
+     "depth": 20,
+     "note": "where the overheads show it"
+    },
+    {
+     "name": "Bass",
+     "pan": 0,
+     "width": 0,
+     "depth": 24,
+     "note": "mono below 120 Hz"
+    },
+    {
+     "name": "Rhythm 1",
+     "pan": -95,
+     "width": 8,
+     "depth": 30,
+     "note": "first take"
+    },
+    {
+     "name": "Rhythm 2",
+     "pan": 95,
+     "width": 8,
+     "depth": 30,
+     "note": "second take, other tone"
+    },
+    {
+     "name": "Lead guitar",
+     "pan": 15,
+     "width": 15,
+     "depth": 36,
+     "note": "up to the front in the solo"
+    },
+    {
+     "name": "Organ or piano",
+     "pan": 45,
+     "width": 30,
+     "depth": 52,
+     "note": "half way out, against the hat"
+    },
+    {
+     "name": "Hat",
+     "pan": 35,
+     "width": 5,
+     "depth": 40,
+     "note": "mostly from the overheads"
+    },
+    {
+     "name": "Overheads",
+     "pan": 0,
+     "width": 85,
+     "depth": 46,
+     "note": "70 to 100 % out"
+    },
+    {
+     "name": "Backing voices",
+     "pan": 0,
+     "width": 70,
+     "depth": 54,
+     "note": "pairs at 40 to 70 %"
+    },
+    {
+     "name": "Rooms",
+     "pan": 0,
+     "width": 100,
+     "depth": 80,
+     "note": "grows in the chorus"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "The drum group",
+   "basis": "estimate",
+   "text": "The group that carries the style. Times and ratios are taught, the amounts are mostly ours. Close tracks are cleaned before they arrive here.",
+   "blocks": [
+    {
+     "name": "Balance",
+     "set": "overheads, rooms, close tracks, polarity checked",
+     "why": "most of the sound is decided here"
+    },
+    {
+     "name": "EQ",
+     "set": "low cut 30 Hz, -2 dB at 400 Hz, Q 0.9, shelf +1.5 dB from 9 kHz",
+     "why": "box out, air in"
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1 to 4:1, attack 20 ms, release 100 to 150 ms, 2 to 4 dB, detector cut near 200 Hz",
+     "why": "one player, fronts stay"
+    },
+    {
+     "name": "Crushed copy beside it",
+     "set": "kick, snare, toms only; 8:1, attack 3 ms, release 80 ms, 12 to 20 dB; 12 to 15 dB under",
+     "why": "body between the hits"
+    },
+    {
+     "name": "One pumping room",
+     "set": "mono, 8:1 or more, 15 to 20 dB; 12 to 18 dB under, more in the chorus",
+     "why": "size and movement"
+    },
+    {
+     "name": "Clipper",
+     "set": "1 to 3 dB off the tips",
+     "why": "snare peaks no longer steer the bus"
+    },
+    {
+     "name": "Fader",
+     "set": "+0.5 to +1 dB in the last chorus",
+     "why": "lift by level"
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Who owns what",
+   "basis": "estimate",
+   "text": "For guitars in standard tuning. Where two rows overlap, one gives way: guitars to the voice, bass to the kick for the length of a hit.",
+   "rows": [
+    {
+     "name": "Bass, root",
+     "from": 41,
+     "to": 110,
+     "core": [
+      50,
+      100
+     ],
+     "note": "fills under and between the kicks"
+    },
+    {
+     "name": "Kick, weight",
+     "from": 55,
+     "to": 100,
+     "core": [
+      60,
+      90
+     ],
+     "note": "short, no tail over the next note"
+    },
+    {
+     "name": "Guitars, body",
+     "from": 90,
+     "to": 350,
+     "core": [
+      120,
+      250
+     ],
+     "note": "one take needs it, four have too much"
+    },
+    {
+     "name": "Snare, body",
+     "from": 150,
+     "to": 280,
+     "core": [
+      180,
+      240
+     ],
+     "note": "free the guitars here if it sounds small"
+    },
+    {
+     "name": "Box of everything",
+     "from": 300,
+     "to": 500,
+     "note": "first place to cut on kick, guitars and keys"
+    },
+    {
+     "name": "Bass, line",
+     "from": 700,
+     "to": 3000,
+     "core": [
+      800,
+      1500
+     ],
+     "note": "heard on a phone"
+    },
+    {
+     "name": "Guitars, bite",
+     "from": 800,
+     "to": 4000,
+     "core": [
+      1200,
+      2500
+     ],
+     "note": "dip at 2 to 4 kHz while the voice sings"
+    },
+    {
+     "name": "Voice, words",
+     "from": 1000,
+     "to": 5000,
+     "core": [
+      2000,
+      4000
+     ],
+     "note": "nobody else leads here"
+    },
+    {
+     "name": "Snare and kick, front",
+     "from": 3000,
+     "to": 6000,
+     "core": [
+      3000,
+      5000
+     ],
+     "note": "for 20 ms at a time"
+    },
+    {
+     "name": "Cymbals, air",
+     "from": 6000,
+     "to": 16000,
+     "core": [
+      8000,
+      12000
+     ],
+     "note": "shared with the breath of the voice"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How the chorus gets bigger",
+   "basis": "estimate",
+   "text": "Fader moves over verse, chorus, bare bridge and last chorus, eight bars each. That rooms are ridden by section is taught, the sizes are ours.",
+   "x": "bars",
+   "y": "dB against the verse",
+   "low": -4,
+   "high": 7,
+   "lines": [
+    {
+     "name": "Room microphones",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       7.5,
+       0
+      ],
+      [
+       8,
+       4
+      ],
+      [
+       16,
+       4
+      ],
+      [
+       16.5,
+       -3
+      ],
+      [
+       23.5,
+       -3
+      ],
+      [
+       24,
+       6
+      ],
+      [
+       32,
+       6
+      ]
+     ],
+     "text": "+4, then +6 dB"
+    },
+    {
+     "name": "Rhythm guitars",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       7.5,
+       0
+      ],
+      [
+       8,
+       1.5
+      ],
+      [
+       16,
+       1.5
+      ],
+      [
+       16.5,
+       -1
+      ],
+      [
+       23.5,
+       -1
+      ],
+      [
+       24,
+       2
+      ],
+      [
+       32,
+       2
+      ]
+     ],
+     "text": "+1.5, then +2 dB"
+    },
+    {
+     "name": "Lead voice",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       7.5,
+       0
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       16,
+       1
+      ],
+      [
+       16.5,
+       -0.5
+      ],
+      [
+       23.5,
+       -0.5
+      ],
+      [
+       24,
+       1.2
+      ],
+      [
+       32,
+       1.2
+      ]
+     ],
+     "text": "+1 dB"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Lead voice against the whole mix",
+   "sweet": "-4 to -2.5 LU",
+   "range": "-6 to -1.5 LU",
+   "below": "words go under in the chorus",
+   "above": "band shrinks behind a singer",
+   "moves": "the study below works out at -2.9. Solo artists about 2.5 dB higher than bands",
+   "basis": "published"
+  },
+  {
+   "name": "Rhythm guitar pair under the voice",
+   "sweet": "2 to 5 LU",
+   "range": "0 to 8 LU",
+   "below": "words fight with chords",
+   "above": "choruses have no force",
+   "moves": "closer in hard rock, further in indie with keys",
+   "basis": "estimate"
+  },
+  {
+   "name": "Snare peak against the kick",
+   "sweet": "-1 to +1 dB",
+   "range": "-3 to +4 dB",
+   "below": "backbeat sits behind the guitars",
+   "above": "snare solo with accompaniment",
+   "moves": "higher in old-style and garage",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass peak under the kick",
+   "sweet": "2 to 5 dB",
+   "range": "0 to 8 dB",
+   "below": "kick sinks",
+   "above": "thin floor under the guitars",
+   "moves": "large when the kick has much click",
+   "basis": "estimate"
+  },
+  {
+   "name": "Duck of a played bass under the kick",
+   "sweet": "none, or 2 to 3 dB",
+   "range": "0 to 3 dB",
+   "below": "fine if both are apart in pitch",
+   "above": "pumps, which sounds odd in band music",
+   "moves": "programmed kicks and synth bass take more",
+   "basis": "once"
+  },
+  {
+   "name": "Rooms, chorus against verse",
+   "sweet": "+2 to +6 dB",
+   "range": "0 to +8 dB",
+   "below": "chorus only gets louder, not larger",
+   "above": "kit runs away to the back wall",
+   "moves": "less when the verse already has them",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crushed copy under the dry kit",
+   "sweet": "-15 to -12 dB",
+   "range": "-20 to -8 dB",
+   "below": "not felt",
+   "above": "flat drums, noisy cymbals",
+   "moves": "keep overheads out of the send",
+   "basis": "several"
+  },
+  {
+   "name": "Bus compressor, reduction",
+   "sweet": "1 to 2 dB, 3 at the loudest hits",
+   "range": "0 to 4 dB",
+   "below": "no fault",
+   "above": "snare sinks, guitars and tails rise",
+   "moves": "slowest attack, automatic release for heavy guitars",
+   "basis": "several"
+  },
+  {
+   "name": "Slap on the voice",
+   "sweet": "80 to 120 ms, one repeat, 12 to 16 dB under",
+   "range": "60 to 150 ms",
+   "below": "thickens or combs",
+   "above": "a second singer",
+   "moves": "shorter in fast songs",
+   "basis": "several"
+  },
+  {
+   "name": "Energy below 80 Hz, share of the whole",
+   "sweet": "about 4 %",
+   "range": "2.5 to 7 %",
+   "below": "light, no weight on large speakers",
+   "above": "eats headroom, limiter works on the bass",
+   "moves": "7 % in a small group of heavier mixes",
+   "basis": "published"
+  },
+  {
+   "name": "Peak over loudness of the mix, before any limiter, chorus",
+   "sweet": "11 to 14 dB",
+   "range": "9 to 17 dB",
+   "below": "already flat",
+   "above": "single snare hits steer the limiter",
+   "moves": "higher in open, old-style mixes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished master, whole song",
+   "sweet": "-9 to -7 LUFS",
+   "range": "-14 to -5 LUFS",
+   "below": "smaller than its neighbours, fine for open music",
+   "above": "snare turns to paper, cymbals smear",
+   "moves": "classic and indie sounds -12 to -10",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "At a whisper you hear voice, snare and the movement of the bass, and the guitars only as a colour at the sides.",
+  "Mute the guitars: width and drive are gone, but voice and snare do not get clearer. If they do, trim the guitars.",
+  "Mute the bass: the guitars turn thin at once.",
+  "Going from verse to chorus at a fixed monitor level feels like a door opening. The meter shows 2 to 4 LU more, not 6.",
+  "In mono the guitars lose about 3 dB against the middle and keep their tone. The song still works.",
+  "Left and right guitars read within 1 dB over a chorus."
+ ],
+ "faults": [
+  {
+   "hear": "the guitars win and the drums get smaller by the hour",
+   "cause": "the pair was raised each time something seemed weak",
+   "fix": "guitar group down 2 dB, then raise only what you miss. Keep a note of the level from step 5"
+  },
+  {
+   "hear": "kick and bass are late and slow",
+   "cause": "kick weight near 55 Hz arrives after the click, or the bass starts early or late",
+   "fix": "low cut nearer the weight, a sample with a short tail, shift the bass by up to 8 ms against the kick. Timing does more here than level"
+  },
+  {
+   "hear": "wall of mud in the chorus",
+   "cause": "four guitars, keys and toms full at 200 to 500 Hz",
+   "fix": "cut 2 to 3 dB at 300, 400 or 500 Hz on guitars and keys, each at another spot"
+  },
+  {
+   "hear": "splashy top that tires",
+   "cause": "cymbals in overheads, rooms and in the crushed copy",
+   "fix": "send only close drums to the copy, low-pass the pumped room at 6 to 8 kHz, overheads down 1 dB"
+  },
+  {
+   "hear": "chorus louder but not bigger",
+   "cause": "verse already has all width, room and guitars",
+   "fix": "take the second pair, rooms and half of the overheads out of the verse"
+  },
+  {
+   "hear": "snare cracks alone and vanishes with the band",
+   "cause": "guitars cover 200 Hz and 3 to 5 kHz",
+   "fix": "dip the guitars there by 2 dB, clip the snare 2 to 3 dB and raise it"
+  },
+  {
+   "hear": "hole in the middle, or a side drops out in a shop",
+   "cause": "one hard-panned guitar without a partner",
+   "fix": "give it a partner of like weight, or send a little to the other side as a short delay or room"
+  },
+  {
+   "hear": "solo seems small",
+   "cause": "the lead guitar stayed at the level of a fill",
+   "fix": "up to voice level, to the middle, rhythm pair down 2 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Hard left, middle, hard right only",
+   "change": "No place in between. Two parts and a middle that never wander when the listener moves, while a part half way needs about 6.5 dB of difference and does wander. Costs 3 dB of the sides in mono at a pan law of -3 dB. Wins with one or two guitars and few tracks."
+  },
+  {
+   "name": "Kick forward, bass thin",
+   "change": "A habit from urban music: kick well in front, flab taken out of the bass but some sub left, bright and deep parallel copies of kick and snare whose share changes by section, eighth and quarter echoes in place of reverb. Wins in pop-rock."
+  },
+  {
+   "name": "Punk and garage",
+   "change": "Fewer tracks, drums narrower (50 to 70 %), guitars at 60 to 100 %, voice 4 to 5 LU under the mix, room of the band left audible, drive on the drum group."
+  },
+  {
+   "name": "Classic and blues rock",
+   "change": "One guitar left with its room on the right, organ against it. Overheads carry the kit, bass as loud as the kick, bus 1 to 2 dB, master at -12 to -10 LUFS."
+  },
+  {
+   "name": "Hard rock with keys and choirs",
+   "change": "Bus compressor from the start, never over 3 dB, a wide lift near 30 Hz that also raises 60 Hz, air near 16 kHz. Guitars and keys thinned at 300, 400 and 500 Hz. Released near -6.5 LUFS."
+  },
+  {
+   "name": "Shoegaze and post-rock",
+   "change": "Guitars lead, voice 5 to 8 LU under the whole. Long reverb on the guitars, so keep kick, snare and bass dry."
+  },
+  {
+   "name": "Electro-rock",
+   "change": "Synth bass under the band: played bass cut at 90 Hz, a steady sine or triangle sub below it with equal velocities, wide lift at 2.4 kHz so that the line speaks. Rhythm section without reverb."
+  }
+ ],
+ "notes": [
+  "In award-nominated rock songs from 1990 to 2020 the voice stood 0.2 dB over all other parts together (A-weighted). In pop it was 2.7, in metal -3.1. In rock, voice and band are equals.",
+  "A study of 1501 mixes of ten songs, mostly rock, found that they differed first in loudness, then in brightness, far less in bass, least in width. Check brightness against a reference right after loudness.",
+  "Nine charting rock and alternative songs measured -11.9 to -5.1 LUFS over the whole song, -8.1 on average, with choruses near -5.3 at the loudest. Rock is as loud as dance music today. These are masters: a mix reads 6 to 12 dB lower.",
+  "Rock records are a little darker than pop and clearly darker than electronic music. With a dance track as reference you overdo the cymbals.",
+  "Clients often expect a listening copy at -7 to -6 LUFS. Limit that copy only (preparing-for-mastering).",
+  "Among ten styles measured, rock, pop and rap have the smallest spread between loud and quiet moments. Spread that work over many small stages.",
+  "The bus compressor may take 2 to 3 dB from the bass in loud choruses. Ride it back.",
+  "Left for mastering: 1 dB of tone, 2 to 4 dB of limiting, the ceiling. Everything about balance is done here.",
+  "For a program: measure each group over the loudest chorus in LUFS, set the offsets of the chart, render, compute voice against mix, then correct guitars and not the voice until it reads -4 to -2.5 LU."
+ ],
+ "refs": [
+  {
+   "name": "Lead-vocal level in recordings of popular music 1946 to 2020, Gerdes and Siedenburg, JASA Express Letters, April 2023",
+   "url": "https://www.geidai.ac.jp/~marui/course_enshu_2024/gerdes_siedenburg_202304.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Variation in multitrack mixes, Wilson and Fazenda, Journal of the AES 64 (7/8), 2016",
+   "url": "https://salford-repository.worktribe.com/OutputFile/1493955",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Spectral characteristics of popular commercial recordings 1950 to 2010, AES 135th Convention, 2013",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Dynamic range across music genres, Kirchberger and Russo, Trends in Hearing, 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753356",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "drum-group",
+  "overheads-and-rooms",
+  "electric-guitars",
+  "electric-bass",
+  "vocal-level",
+  "levels-across-sections",
+  "mix-bus-chain",
+  "metal"
+ ],
+ "terms": [
+  "rock mix",
+  "indie",
+  "alternative",
+  "punk",
+  "hard rock",
+  "guitar band",
+  "band mix",
+  "classic rock",
+  "shoegaze"
+ ]
+}

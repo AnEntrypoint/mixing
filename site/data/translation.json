@@ -1,0 +1,369 @@
+{
+ "slug": "translation",
+ "title": "Translation: sounding right everywhere",
+ "section": "listening",
+ "summary": "A mix translates when its balance survives other rooms, speakers and levels. You get there by knowing the errors of your own place and by checking on a few systems that fail in different ways.",
+ "choose": "From the first balance to the last evening, with a full round before the export. It is a check, not a way of working: decide at your main place, look elsewhere, come back and correct. Don't chase one bad system. If your mixes go wrong elsewhere in the same way every time, stop correcting mixes and repair the listening place (room-modes, room-correction).",
+ "why": "Every place adds its own curve. A mix made against that curve carries its mirror image: a room with a hump at 100 Hz gives mixes that are thin at 100 Hz. Level does the same. At low volume the ear loses bass, so a balance set loud goes thin when quiet, and one set very quietly gets too much bass. What stays the same in all places is the middle, from about 200 Hz to 5 kHz. If the balance there is right and the extremes are moderate, the mix holds.",
+ "steps": [
+  "Know your place first. Play five finished tracks you know and write what they do here: bass too big, voice a little back, top soft. That note hangs beside the screen. Your mix should show the same oddities.",
+  "Decide the bass at one fixed moderate level, always the same. Then check it once soft and once loud.",
+  "Balance the middle first: voice or lead, snare, kick knock, bass overtones. Work there in mono for some minutes.",
+  "Mono test: sum both sides. Nothing important may vanish (mono-compatibility).",
+  "Small test: phone or filter at 400 Hz, at talking level. Bass line, beat, words and hook must be there (small-speaker-check).",
+  "Outside-the-club test: a low-pass at 100 to 120 Hz on the listening path. What is left must have the groove. Listen whether each bass note has a clear start, and whether kick and bass interlock.",
+  "Take the file along: headphones, a car, a kitchen or living room, for club music a big system if you can get one. On each, play a finished track first at the same level, then yours. Judge the difference between the two, never the system.",
+  "Write one line for each place. Don't change anything there.",
+  "Read the lines together. A complaint from two or more places is a fault of the mix. From one place only it is that place, unless a finished track doesn't have it there.",
+  "Correct at home in steps of 1 to 2 dB, one round, then take it along again. Two or three rounds are normal."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "The round and what each stop shows",
+   "basis": "estimate",
+   "text": "Four or five stops that fail in different ways tell more than ten alike.",
+   "head": [
+    "Place",
+    "What it exaggerates or lacks",
+    "Listen for"
+   ],
+   "rows": [
+    [
+     "Main speakers",
+     "your room's own errors",
+     "the difference to a finished track"
+    ],
+    [
+     "Headphones",
+     "width, detail, no room",
+     "clicks, reverb tails, hard pans"
+    ],
+    [
+     "Phone",
+     "nothing below 400 Hz or more, often mono",
+     "bass line, words, hook"
+    ],
+    [
+     "Car",
+     "strong hump between 40 and 120 Hz, road noise hides the rest",
+     "sub too long, voice lost in soft parts"
+    ],
+    [
+     "Living room, off to the side",
+     "one speaker nearer, soft top",
+     "middle parts, wide parts that go missing"
+    ],
+    [
+     "Next room, door open",
+     "only the balance",
+     "voice, snare, bass in order"
+    ],
+    [
+     "Club or rehearsal system",
+     "sub and level, mono or nearly",
+     "kick length, bass against kick, sharp leads"
+    ]
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "What softer playback takes away",
+   "basis": "published",
+   "text": "Loudness lost against 1 kHz when a mix balanced at about 80 dB is played at about 60. Worked from the published curves of equal loudness. A bass set right at one level isn't right at all levels, so choose one and stay.",
+   "unit": "dB of loudness against 1 kHz",
+   "rows": [
+    {
+     "name": "1 kHz",
+     "db": 0,
+     "note": "the measure"
+    },
+    {
+     "name": "100 Hz",
+     "db": -6,
+     "note": "body of kick and bass"
+    },
+    {
+     "name": "63 Hz",
+     "db": -7.5,
+     "note": "weight"
+    },
+    {
+     "name": "50 Hz",
+     "db": -8,
+     "note": "sub of most dance music"
+    },
+    {
+     "name": "40 Hz",
+     "db": -9,
+     "note": "low sub"
+    },
+    {
+     "name": "20 Hz",
+     "db": -10.5,
+     "note": "nothing left to hear"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Filters for two quick tests",
+   "basis": "estimate",
+   "text": "Both on the listening path only. The low one shows the groove a neighbour of the club hears, the high one what a phone leaves.",
+   "curves": [
+    {
+     "name": "Outside the club",
+     "bands": [
+      {
+       "shape": "low-pass",
+       "hz": 110,
+       "slope": 24
+      }
+     ]
+    },
+    {
+     "name": "Phone",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 400,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bands",
+   "name": "Which part travels",
+   "basis": "estimate",
+   "text": "Nearly every system plays the middle. Put what the song needs there, and let the outer ranges be a gift to those who can hear them.",
+   "rows": [
+    {
+     "name": "Everywhere",
+     "from": 300,
+     "to": 5000,
+     "core": [
+      500,
+      4000
+     ],
+     "note": "voice, snare, hook, bass overtones"
+    },
+    {
+     "name": "Most speakers",
+     "from": 100,
+     "to": 10000,
+     "core": [
+      150,
+      8000
+     ],
+     "note": "body of kick and bass, brightness"
+    },
+    {
+     "name": "Good speakers, cars",
+     "from": 50,
+     "to": 15000,
+     "core": [
+      60,
+      12000
+     ],
+     "note": "weight, air"
+    },
+    {
+     "name": "Clubs, subwoofers",
+     "from": 30,
+     "to": 16000,
+     "core": [
+      40,
+      12000
+     ],
+     "note": "sub, felt more than heard"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Places in a round",
+   "sweet": "4 to 5",
+   "range": "2 to 8",
+   "below": "one system's error rules",
+   "above": "advice contradicts itself",
+   "moves": "choose places that fail in different ways",
+   "basis": "estimate"
+  },
+  {
+   "name": "Places that must agree before you act",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "you chase single rooms",
+   "above": "real faults pass",
+   "moves": "one is enough if a finished track is fine there",
+   "basis": "estimate"
+  },
+  {
+   "name": "Size of a correction",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 3 dB",
+   "below": "nobody hears it",
+   "above": "the next place complains the other way",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass for the outside test",
+   "sweet": "100 to 120 Hz",
+   "range": "80 to 150 Hz",
+   "below": "only a hum",
+   "above": "bass overtones help, no test",
+   "moves": "slope 24 dB an octave",
+   "basis": "once"
+  },
+  {
+   "name": "Quiet check",
+   "sweet": "50 to 60 dB",
+   "range": "45 to 65 dB",
+   "below": "room noise wins",
+   "above": "no news",
+   "moves": "voice and snare must stay clear",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness lost in mono, whole mix",
+   "sweet": "0.1 to 1 LU",
+   "range": "0 to 2 LU",
+   "below": "narrow, but no fault",
+   "above": "mix shrinks in clubs and kitchens",
+   "moves": "wide ambient music at the upper end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Left against right at the seat",
+   "sweet": "within 2 dB",
+   "range": "0 to 3 dB",
+   "below": "no fault",
+   "above": "all your mixes lean to one side elsewhere",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Tweeter trim against a habit",
+   "sweet": "+1 to +2 dB if your mixes are always too bright",
+   "range": "-3 to +3 dB",
+   "below": "no change",
+   "above": "mixes turn dull",
+   "moves": "the other way for dull mixes",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "In each place your mix differs from a finished track in taste, not in balance.",
+  "The lines on your list contradict each other: slightly too much bass here, slightly too little there. That is the middle.",
+  "Quiet, normal and loud, the voice or lead keeps its place.",
+  "The second round brings fewer lines than the first, and none that is new."
+ ],
+ "faults": [
+  {
+   "hear": "boomy in the car, fine at home",
+   "cause": "your seat has a hole at 60 to 120 Hz, or the sub is too long",
+   "fix": "compare with a finished track on the analyser, shorten the bass, measure the seat"
+  },
+  {
+   "hear": "thin everywhere else",
+   "cause": "your room has a hump in the bass, or you mix loud",
+   "fix": "lower level, correction or another seat, reference before each bass decision"
+  },
+  {
+   "hear": "several people name the same frequency in several of your mixes",
+   "cause": "the listening place, not your taste",
+   "fix": "measure exactly there before you change your EQ habits"
+  },
+  {
+   "hear": "always too bright elsewhere",
+   "cause": "dull speakers, tired ears, curtains only",
+   "fix": "tweeter trim up, shorter sessions, curve above 6 kHz against a reference"
+  },
+  {
+   "hear": "the voice is lost in the kitchen",
+   "cause": "level set in the exact middle on good speakers",
+   "fix": "set the voice on one small speaker in mono (vocal-level)"
+  },
+  {
+   "hear": "bass disappears on a phone",
+   "cause": "only a fundamental",
+   "fix": "overtones between 100 and 800 Hz (harmonics-for-small-speakers)"
+  },
+  {
+   "hear": "on a big system the kick is endless",
+   "cause": "tail below 50 Hz that small speakers hide",
+   "fix": "oscilloscope, shorten the tail, play a known kick beside it"
+  },
+  {
+   "hear": "after ten corrections the mix has lost its character",
+   "cause": "you mixed for every place in turn",
+   "fix": "back to the version before, only complaints from two or more places"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two speakers in one room",
+   "change": "Main pair and a small mono box, one switch. Covers most of the round without leaving the chair."
+  },
+  {
+   "name": "Simulated places",
+   "change": "Programs that imitate cars, phones and clubs on headphones. Good for a hint, not for a verdict. A real phone is quicker."
+  },
+  {
+   "name": "The floor as teacher",
+   "change": "Play your track between others on a real system. Every rig is tuned in its own way, so judge only against the tracks before and after it. Watch which sounds people react to. One night teaches more than weeks at home."
+  },
+  {
+   "name": "Friends' systems",
+   "change": "Send the file with one question: what is too loud, what is missing? Ask people with different systems, and don't tell them your worry."
+  },
+  {
+   "name": "Curve for the blind range",
+   "change": "If your room hides the lows, set kick and bass by ear first, then lay the curve of a finished track's kick-and-bass part over yours. Close is close enough."
+  }
+ ],
+ "notes": [
+  "People who can't fix their room can still make mixes that travel. They need more stops, more references and more rounds.",
+  "After a room is evened out, old mixes reveal at the desk the faults you knew from the car. Give yourself some days with finished tracks before you trust the new sound.",
+  "The middle is safe because all players have it, and because the ear's balance between 500 Hz and 5 kHz changes by less than 1 dB with level.",
+  "A club's own sub adds what a mix at home seems to lack. Don't push the lowest octave to feel it on small speakers.",
+  "Mastering can move the whole tone by a dB or two. It can't mend a balance that is right in one room only (what-mastering-can-fix).",
+  "It is a myth that a good mix sounds the same everywhere. It sounds like a finished track sounds there."
+ ],
+ "refs": [
+  {
+   "name": "ISO 226:2003, equal-loudness-level contours, publisher's preview",
+   "url": "https://cdn.standards.iteh.ai/samples/34222/d93363dbdafa470aab734f04d091065b/ISO-226-2003.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Recommendation ITU-R BS.1116-3, ITU, February 2015",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "small-speaker-check",
+  "headphone-mixing",
+  "reference-tracks",
+  "monitoring-level",
+  "room-modes",
+  "mono-compatibility",
+  "mixes-for-club-and-stream",
+  "final-checks"
+ ],
+ "terms": [
+  "translation",
+  "car test",
+  "club system",
+  "consumer speakers",
+  "mix check",
+  "equal loudness",
+  "listening round",
+  "outside the club"
+ ]
+}

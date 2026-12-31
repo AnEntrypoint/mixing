@@ -1,0 +1,678 @@
+{
+ "slug": "limiting",
+ "title": "Limiting",
+ "section": "dynamics",
+ "summary": "A limiter is a ceiling: whatever would go over it is turned down in time, so that nothing passes. In a mix it catches stray peaks on parts, guards against accidents, and shows what a loud master will do to your kick.",
+ "choose": "On sounds whose loudest moments jump out and that would crackle in a clipper: voices, basses, resonant leads, plucks in front of an echo. As a guard behind anything that can run away: feedback, high resonance, random settings. As a test on the output. Not to make a mix loud while you mix it, and not on the output to catch one hot drum: that also turns the bass down each time, so mend the drum (clipping, transient-shaping). For steady levelling take a compressor (compressor-controls).",
+ "why": "A limiter is a compressor with a ratio so high that the output stays at the threshold. It delays the sound by a moment (look-ahead) so that the gain can fall before the peak arrives. Then it needs time to come back (release). In that time everything in the channel is quieter, also what did nothing wrong. So a limiter bends the wave much less than a clipper and moves the level much more. On a bass a fast release follows each half wave, and that is distortion again.",
+ "steps": [
+  "Name the job: catch single peaks, guard against accidents, hold a sweep at one level, or test the mix. The table shows where to start for each.",
+  "Place it last on the part if it guards or holds, in front of echo and reverb if it catches plucks, or each loud pluck is repeated loud.",
+  "Switch on the mode that holds the output at the level of the input, or lower the output by as much as you raise the input. Louder always seems better and hides the damage.",
+  "Loop the densest 8 bars. Lower the threshold until the meter shows 6 dB or more. Now set in this order: character or style first, then look-ahead, then release, then attack if there is one.",
+  "Look-ahead: start at 2 ms. Shorter is louder and grittier, longer is cleaner and softer. Listen to the first few milliseconds of the kick or the consonant.",
+  "Release: start at 100 ms or automatic. Shorten it until low notes begin to growl or the level flutters, then double the value. It should be back near zero before the next hit.",
+  "Ease off until the job is just done: 1 to 3 dB on the loudest moments. Compare on and off at equal loudness. You should hardly hear it.",
+  "If it works all the time, on every hit, or at odd moments, stop. Look for the sound that sets it off. A low rumble, a resonance or a hot click is mended at its source.",
+  "Before you export, test once: a limiter on the output, matched level, 6 to 10 dB too much. Which sound chokes the rest? In dance music kick and bass should move it most, not the snare or a sharp lead. Mend that in the channels and take the limiter off."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "What each dB into a limiter gives back",
+   "basis": "measured",
+   "text": "Two test mixes of ours with open peaks, ceiling -1 dBTP. The first 4 dB of drive give three quarters or more of themselves as loudness. From 10 to 14 dB the song gained only 0.6 LU for 4 dB. That bend is the point where the mix has to change, not the limiter.",
+   "x": "dB that the peaks are pushed over the ceiling",
+   "y": "LU louder",
+   "low": 0,
+   "high": 8,
+   "lines": [
+    {
+     "name": "Dance piece",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1.6
+      ],
+      [
+       4,
+       2.9
+      ],
+      [
+       6,
+       3.8
+      ],
+      [
+       8,
+       4.5
+      ],
+      [
+       10,
+       5.2
+      ],
+      [
+       12,
+       5.9
+      ],
+      [
+       14,
+       6.6
+      ]
+     ],
+     "text": "6.6 LU for 14 dB"
+    },
+    {
+     "name": "Song",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1.8
+      ],
+      [
+       4,
+       3.4
+      ],
+      [
+       6,
+       4.8
+      ],
+      [
+       8,
+       5.7
+      ],
+      [
+       10,
+       6.3
+      ],
+      [
+       12,
+       6.6
+      ],
+      [
+       14,
+       6.9
+      ]
+     ],
+     "text": "6.9 LU for 14 dB"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "After one hit",
+   "basis": "worked",
+   "text": "Gain after a hit that is 6 dB too high and lasts 10 ms. With a release of 300 ms the music behind it is still 3 dB down after a fifth of a second. With 30 ms it is back at once, but low notes would be bent. A release in two stages comes back fast from a short peak and keeps a small slow rest.",
+   "y": "gain, dB",
+   "low": -6.5,
+   "high": 0.5,
+   "lines": [
+    {
+     "name": "Release 30 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       0
+      ],
+      [
+       20.5,
+       -6
+      ],
+      [
+       30,
+       -6
+      ],
+      [
+       40,
+       -4.3
+      ],
+      [
+       50,
+       -3.08
+      ],
+      [
+       70,
+       -1.58
+      ],
+      [
+       90,
+       -0.81
+      ],
+      [
+       120,
+       -0.3
+      ],
+      [
+       160,
+       -0.08
+      ],
+      [
+       200,
+       -0.02
+      ],
+      [
+       260,
+       -0.0
+      ],
+      [
+       340,
+       -0.0
+      ],
+      [
+       440,
+       -0.0
+      ],
+      [
+       560,
+       -0.0
+      ],
+      [
+       700,
+       -0.0
+      ]
+     ],
+     "text": "back within 100 ms"
+    },
+    {
+     "name": "Release 300 ms",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       0
+      ],
+      [
+       20.5,
+       -6
+      ],
+      [
+       30,
+       -6
+      ],
+      [
+       40,
+       -5.8
+      ],
+      [
+       50,
+       -5.61
+      ],
+      [
+       70,
+       -5.25
+      ],
+      [
+       90,
+       -4.91
+      ],
+      [
+       120,
+       -4.44
+      ],
+      [
+       160,
+       -3.89
+      ],
+      [
+       200,
+       -3.4
+      ],
+      [
+       260,
+       -2.79
+      ],
+      [
+       340,
+       -2.13
+      ],
+      [
+       440,
+       -1.53
+      ],
+      [
+       560,
+       -1.03
+      ],
+      [
+       700,
+       -0.64
+      ]
+     ],
+     "text": "still down at the next hit"
+    },
+    {
+     "name": "Two stages, or automatic",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       0
+      ],
+      [
+       20.5,
+       -6
+      ],
+      [
+       30,
+       -6
+      ],
+      [
+       40,
+       -4.68
+      ],
+      [
+       50,
+       -3.71
+      ],
+      [
+       70,
+       -2.5
+      ],
+      [
+       90,
+       -1.84
+      ],
+      [
+       120,
+       -1.34
+      ],
+      [
+       160,
+       -1.03
+      ],
+      [
+       200,
+       -0.87
+      ],
+      [
+       260,
+       -0.7
+      ],
+      [
+       340,
+       -0.53
+      ],
+      [
+       440,
+       -0.38
+      ],
+      [
+       560,
+       -0.26
+      ],
+      [
+       700,
+       -0.16
+      ]
+     ],
+     "text": "fast, then a slow rest of 1.5 dB"
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "Limiter and strong compressor",
+   "basis": "worked",
+   "text": "Threshold -12 dB, no make-up. At full input the limiter gives out -12 dB, 10:1 gives -10.8, 4:1 gives -9. From 10:1 on people speak of limiting, but only the first is a ceiling.",
+   "from": -36,
+   "lines": [
+    {
+     "name": "Limiter",
+     "kind": "limit",
+     "threshold": -12
+    },
+    {
+     "name": "10:1",
+     "kind": "down",
+     "threshold": -12,
+     "ratio": 10
+    },
+    {
+     "name": "4:1",
+     "kind": "down",
+     "threshold": -12,
+     "ratio": 4
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where a limiter helps in a mix",
+   "basis": "estimate",
+   "text": "Starting points. The uses are taught, most of the numbers are ours. Reduction is what the meter shows at the loudest moments.",
+   "head": [
+    "Where",
+    "Reduction",
+    "Release",
+    "Why there"
+   ],
+   "rows": [
+    [
+     "Voice, after the compressor",
+     "1 to 3 dB",
+     "50 to 100 ms",
+     "single shouts and plosives"
+    ],
+    [
+     "Bass, played or synth",
+     "1 to 3 dB",
+     "100 to 200 ms",
+     "one string or one note jumps out"
+    ],
+    [
+     "Kick in fast rolls",
+     "1 to 2 dB",
+     "30 to 60 ms",
+     "overlapping hits pile up"
+    ],
+    [
+     "Kick with too much click",
+     "1 to 3 dB",
+     "20 to 40 ms",
+     "the body comes forward"
+    ],
+    [
+     "Lead with a wide filter sweep",
+     "3 to 10 dB",
+     "100 to 300 ms",
+     "threshold at its quietest point, all louder ones come down to it"
+    ],
+    [
+     "Resonant plucks, in front of the echo",
+     "2 to 6 dB",
+     "50 to 100 ms",
+     "no loud hit is repeated"
+    ],
+    [
+     "Behind echo and reverb",
+     "6 to 12 dB",
+     "100 to 300 ms",
+     "lifts the tail to the dry sound, as an effect"
+    ],
+    [
+     "Feedback, resonators, random settings",
+     "0 dB, ceiling -6 dBFS",
+     "any",
+     "protects ears and speakers"
+    ],
+    [
+     "Group",
+     "1 to 3 dB",
+     "100 ms or automatic",
+     "stray hits only"
+    ],
+    [
+     "Listening copy of the mix",
+     "3 to 6 dB, ceiling -1 dBTP",
+     "automatic",
+     "comparable with other tracks"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Reduction on parts and groups",
+   "sweet": "1 to 3 dB",
+   "range": "0.5 to 6 dB",
+   "below": "why is it there",
+   "above": "flat, the front goes, room and breath come up",
+   "moves": "as an effect up to 12 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction on a whole mix, test or listening copy",
+   "sweet": "about 3 dB at the loudest moments",
+   "range": "1 to 6 dB",
+   "below": "no harm",
+   "above": "kick softens, a boxy tone, the mix breathes",
+   "moves": "about 6 dB went unnoticed by trained listeners in one test: take it as the outer edge",
+   "basis": "several"
+  },
+  {
+   "name": "Look-ahead",
+   "sweet": "1 to 5 ms",
+   "range": "0 to 10 ms",
+   "below": "under 0.1 ms it acts as a clipper: loud, gritty",
+   "above": "front sounds softened, delay for a player",
+   "moves": "shorter for drums, longer for voices",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "about 100 ms, or automatic",
+   "range": "20 to 500 ms",
+   "below": "growl on low notes",
+   "above": "one peak holds down all that follows",
+   "moves": "shorter without bass, longer on soft music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release when sub is in it",
+   "sweet": "100 ms or more, or a hold of 10 ms at 50 Hz",
+   "range": "50 to 500 ms",
+   "below": "8 % distortion at 10 ms, 2.5 % at 50 ms on a 50 Hz tone",
+   "above": "the pull is audible",
+   "moves": "hold of half a wave: 25 ms down to 20 Hz",
+   "basis": "worked"
+  },
+  {
+   "name": "Ceiling for a listening copy",
+   "sweet": "-1 dBTP",
+   "range": "-2 to -0.1 dBTP",
+   "below": "loudness lost, no harm",
+   "above": "lossy files and cheap converters distort",
+   "moves": "-2 when it is louder than about -14 LUFS, as one large service advises",
+   "basis": "published"
+  },
+  {
+   "name": "Ceiling as a guard for feedback",
+   "sweet": "-6 dBFS",
+   "range": "-12 to 0 dBFS",
+   "below": "the effect sounds held",
+   "above": "hurts before it catches",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Stereo link",
+   "sweet": "100 %",
+   "range": "50 to 100 %, transients alone lower",
+   "below": "the middle leans at each hit",
+   "above": "one loud side ducks the other",
+   "moves": "short dips on one side go unnoticed, so only the release must stay linked",
+   "basis": "published"
+  },
+  {
+   "name": "Oversampling",
+   "sweet": "4 or 8 times",
+   "range": "2 to 8 times, more only offline",
+   "below": "false tones, peaks between samples",
+   "above": "load, delay, slight ringing before hits",
+   "moves": "off is fine on parts while you work",
+   "basis": "published"
+  },
+  {
+   "name": "True peak mode",
+   "sweet": "off on parts and groups, on for the last file",
+   "range": "on or off",
+   "below": "the real wave passes the ceiling, by up to about 2 dB on test music",
+   "above": "about 5 ms more delay",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Overdrive for the test",
+   "sweet": "6 to 10 dB, level matched",
+   "range": "4 to 15 dB",
+   "below": "no fault shows",
+   "above": "all is broken, nothing to learn",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness, with your eyes closed, you can't tell on from off, or only by a steadier level.",
+  "The meter falls at the few places you had in mind and is at zero in between.",
+  "The kick keeps its front. Listen to it first, it is the first thing that a limiter harms.",
+  "On a display with the wave before and after, only the highest tips are rounded.",
+  "In the output test the reduction pulses evenly with the kick and does not dip deeper on 2 and 4."
+ ],
+ "faults": [
+  {
+   "hear": "the bass gets quieter on each kick or snare",
+   "cause": "a hot peak on the output limiter turns down everything",
+   "fix": "clip or shorten that hit on its own channel"
+  },
+  {
+   "hear": "deeper dips on 2 and 4, the kick wobbles in tone",
+   "cause": "snare and kick strike together",
+   "fix": "fade the first milliseconds of the snare in, clip it, or duck it a little (snare-and-clap)"
+  },
+  {
+   "hear": "low notes growl",
+   "cause": "release shorter than the wave",
+   "fix": "100 ms or more, or a hold time"
+  },
+  {
+   "hear": "the level breathes after each hit",
+   "cause": "release too long, or too much reduction",
+   "fix": "automatic release, half the reduction"
+  },
+  {
+   "hear": "a click without a body is left of the kick",
+   "cause": "the limiter shaves the body and lets the click through",
+   "fix": "less limiting before you touch the kick, then longer look-ahead"
+  },
+  {
+   "hear": "only one side of the wave is cut",
+   "cause": "the sound is lopsided",
+   "fix": "remove an offset or turn the phase gently, then limit (phase-and-polarity)"
+  },
+  {
+   "hear": "it sounded great, bypassed it is thin",
+   "cause": "you listened to the limiter, for instance behind a big boost",
+   "fix": "lower the feed, judge with matched level"
+  },
+  {
+   "hear": "boxy and tired",
+   "cause": "too deep for this material, or an ill-fitting style",
+   "fix": "another style at the same reduction, or less"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Fast attack, long release",
+   "change": "Clean and safe, pumps when pushed. For voices, acoustic music."
+  },
+  {
+   "name": "Slow attack, short release",
+   "change": "Louder and more present, distorts sooner. For drums and dense music."
+  },
+  {
+   "name": "Clipper in front",
+   "change": "The clipper takes the shortest tips, the limiter the rest. Each does less and the pair is louder for the same damage. In dense dance production peaks of 6 to 12 dB over full scale are cut off like this before the last limiter. See clip-to-zero."
+  },
+  {
+   "name": "Compressor as limiter",
+   "change": "10:1 or 20:1 with a fast attack. No true ceiling, but often a nicer sound on voices and basses."
+  },
+  {
+   "name": "Limiter only for the test",
+   "change": "Loaded on the output, switched off, turned on once an hour for a minute. See mixing-into-a-chain."
+  },
+  {
+   "name": "Level before slicing",
+   "change": "To cut a sung or played take into even pieces: ceiling between the lowest and the highest note peak, then raise the whole, then cut."
+  }
+ ],
+ "notes": [
+  "How to compare two limiters: same piece, same loudness, same reduction, pushed further than you would use. Listen to the front of the kick and for boxiness.",
+  "A big number on the meter is a warning, not a verdict. Taken off one short tip, 6 dB may be unheard, 2 dB for whole bars are not.",
+  "When you leave a ready setting for your own values, change one at a time and check the kick after each.",
+  "Peak detection keeps the ceiling, average detection does not. If a compressor must catch tips, set it to peak.",
+  "Limits of a finished record, for orientation: charting rock and alternative songs measured -11.9 to -5.1 LUFS over the whole song, on average -8.1. A metal song at -6.5 LUFS was judged worse by its own engineer than the version at -16 once both played equally loud. Such figures belong to masters. A mix without a limiter reads roughly 6 to 12 dB lower, and that is right.",
+  "Limiting flattens hits, not the song. From the 1980s on records lost about 3 dB between peak and average, while the distance between verse and chorus stayed.",
+  "A true peak meter is an estimate and may read a few tenths low. Two meters can differ by 0.3 dB or more, so leave that margin.",
+  "Anything after the limiter breaks the ceiling. On test files a low cut at 20 Hz behind it raised the true peak by 0.3 to 2.4 dB, although it takes something away.",
+  "A DJ recording needs no second mastering: record with room, raise it afterwards, 1 to 3 dB of limiting (dj-levels). The mastering guide covers limiting for release."
+ ],
+ "refs": [
+  {
+   "name": "Is there more to a limiter than a compressor with an infinite ratio?, March 2026",
+   "url": "https://www.soundonsound.com/sound-advice/q-there-more-limiter-compressor-infinite-ratio",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Advanced settings, limiter manual (look-ahead, attack, release, link)",
+   "url": "https://www.fabfilter.com/help/pro-l/using/advancedsettings",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Oversampling, limiter manual",
+   "url": "https://www.fabfilter.com/help/pro-l/using/oversampling",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "True peak limiting, limiter manual",
+   "url": "https://www.fabfilter.com/help/pro-l/using/truepeaklimiting",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Loudness normalization, Spotify for Artists",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Intelligent Audio Production Strategies Informed by Best Practices, AES 53rd Conference, 2014 (peak limiting unnoticed)",
+   "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/11599/Reiss%20Intelligent%20Audio%20Production%20Strategies%202014%20Published.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "A LUFS and tonal analysis of top-charting rock and alternative songs",
+   "url": "https://www.izotope.com/community/blog/rock-alternative-analysis",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "clipping",
+  "clip-to-zero",
+  "compressor-controls",
+  "attack-and-release",
+  "peaks-and-average-level",
+  "mixing-into-a-chain",
+  "lost-kick",
+  "pumping-and-breathing"
+ ],
+ "terms": [
+  "limiter",
+  "brickwall",
+  "ceiling",
+  "look-ahead",
+  "true peak",
+  "dBTP",
+  "maximizer",
+  "safety limiter",
+  "inter-sample peaks",
+  "peak limiting",
+  "release",
+  "gain reduction"
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "slug": "kick-and-bass",
+ "title": "Kick and bass",
+ "section": "lowend",
+ "summary": "The two loudest parts of most mixes want the same octave and the same moment. This page gets them to work as one: who owns the bottom, how long each lasts, how loud each is, and what to cut.",
+ "choose": "First in every mix with drums and bass, before anything is laid on top. In dance music a loop of these two alone should already move you. In a song the voice may be the anchor, but the pair still has to be settled early, since it fills most of the room on the meter. In music without a drum kit the same questions hold for the lowest two parts, such as left hand and double bass. For the details go on to kick-and-bass-phase (lining up waves), kick-and-bass-ducking, sub-level and tuning-the-low-end.",
+ "why": "Below about 150 Hz one filter of the ear spans most of an octave, so a kick at 50 Hz and a bass at 80 Hz are not two places but nearly one. Waves there are long (20 ms at 50 Hz), and where two of them overlap they add or cancel depending on where each stands: the same two sounds can peak 5 dB higher on one beat and thin out on the next. There are only three ways out: another pitch, another moment, or one of the two gives way. Everything on this page is one of the three.",
+ "steps": [
+  "Decide who owns the bottom, by style and by what the track is about (table below). The other one gets its weight above. If both are cut the beat vanishes in a club, if neither is cut they fight.",
+  "Choose sounds that already differ. Swap the kick sample or move the bass by an octave now. Aim for main weights a fifth or an octave apart (50 and 75 to 100 Hz) if both sound at the same time. If they never overlap, they may share a pitch.",
+  "Set the lengths. The kick should be nearly gone when the first full bass note begins: a sixteenth for a rolling bass, up to half a beat for an off-beat bass. Shorten its volume shape, not its EQ. A short kick with bass filling the gap sounds as big as a long one.",
+  "Set levels with everything else muted. Kick at a peak of about -12 dBFS (full scale is 0) on its channel. Mute it, bring the bass to 1 or 2 dB below that. Now play both and read their group: it should still peak at about -12.",
+  "If the pair peaks 2 dB or more above the kick, don't reach for the faders. Look at the summed wave on an oscilloscope and find the spot: nearly always it is the kick's tail under the first bass note, or the last note's tail under the next kick. Shorten, move, line up or duck exactly there.",
+  "Now EQ, small and in pairs. Show both spectra in one display. Read the first strong overtones of the bass (2 and 3 times its note) and take 1 to 3 dB out of the kick there with a narrow bell. Then dip the bass where the kick has its punch or knock. Listen to both together: solo always prefers the uncut version.",
+  "Clear the rest away. Put a temporary low-pass at 100 to 120 Hz on the mix bus. You should hear kick, bass and next to nothing else, each bass note with a clear start, and a groove. Give every other part a low cut until that is so, then take the filter off.",
+  "Go through the whole song. Check each note of the bass against the kick, not only the root, and every slide: a glide from 60 up to 160 Hz can run into the kick's punch only at the end of the bar. Check fills, where extra kicks land on a running bass.",
+  "Group both, one fader for the pair. From here on balance everything else against this group and leave the relation inside it alone. Check on a small speaker and in mono."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Who owns the bottom",
+   "basis": "estimate",
+   "text": "Which part leads is taught for the first seven rows. The rows for rock, soul and jazz and several of the figures are ours. Weight means the range with the most energy.",
+   "head": [
+    "Style",
+    "Leads",
+    "Kick weight",
+    "Bass weight",
+    "How they share"
+   ],
+   "rows": [
+    [
+     "House, techno",
+     "kick",
+     "45 to 60 Hz",
+     "65 to 120 Hz",
+     "bass sits above, or its sub plays only between kicks"
+    ],
+    [
+     "Trance, psytrance",
+     "kick on the beat, bass between",
+     "45 to 60 Hz",
+     "40 to 55 Hz",
+     "strict turns in time, no bass on the hit"
+    ],
+    [
+     "Drum and bass",
+     "bass",
+     "80 to 100 Hz",
+     "41 to 49 Hz",
+     "short kick above the sub"
+    ],
+    [
+     "Dubstep",
+     "bass",
+     "80 to 110 Hz",
+     "30 to 60 Hz",
+     "high, short kick, quick dip of the sub"
+    ],
+    [
+     "Trap",
+     "long 808 bass",
+     "80 to 150 Hz",
+     "30 to 60 Hz",
+     "kick loses its bottom, keeps chest and click"
+    ],
+    [
+     "Drill",
+     "kick",
+     "45 to 70 Hz",
+     "35 to 60 Hz",
+     "the sliding bass gives way"
+    ],
+    [
+     "Metal, fast double kicks",
+     "kick",
+     "50 to 90 Hz",
+     "90 to 300 Hz",
+     "bass filtered under 80 to 100 Hz"
+    ],
+    [
+     "Rock and pop",
+     "kick a little",
+     "55 to 80 Hz",
+     "80 to 200 Hz",
+     "kick forward, bass thinner, or the reverse in older sounds"
+    ],
+    [
+     "Soul, funk, reggae, dub",
+     "bass",
+     "70 to 100 Hz",
+     "41 to 100 Hz",
+     "round bass below, dry short kick above"
+    ],
+    [
+     "Jazz, folk",
+     "double bass",
+     "60 to 120 Hz, soft",
+     "41 to 150 Hz",
+     "no carving, small cuts only"
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "Taking turns over one beat",
+   "basis": "estimate",
+   "text": "Level under 120 Hz, a rolling bass at 140 BPM, where a sixteenth is 107 ms. The kick has fallen by 30 dB when the first note comes, and the last note is gone before the next kick. That they alternate is taught, the exact slopes are ours.",
+   "low": -40,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Kick",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       0
+      ],
+      [
+       60,
+       -7
+      ],
+      [
+       80,
+       -15
+      ],
+      [
+       107,
+       -30
+      ],
+      [
+       125,
+       -40
+      ]
+     ],
+     "text": "falls away in its own sixteenth"
+    },
+    {
+     "name": "Bass",
+     "points": [
+      [
+       104,
+       -40
+      ],
+      [
+       110,
+       -2
+      ],
+      [
+       170,
+       -4
+      ],
+      [
+       200,
+       -12
+      ],
+      [
+       212,
+       -30
+      ],
+      [
+       217,
+       -1
+      ],
+      [
+       277,
+       -3
+      ],
+      [
+       307,
+       -12
+      ],
+      [
+       319,
+       -30
+      ],
+      [
+       324,
+       -1
+      ],
+      [
+       384,
+       -3
+      ],
+      [
+       410,
+       -16
+      ],
+      [
+       422,
+       -40
+      ]
+     ],
+     "text": "three notes, the first 1 dB softer"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Small cuts in pairs",
+   "basis": "estimate",
+   "text": "Example for a kick with its weight at 50 Hz and a house bassline on E2 (82 Hz). The kick is dipped at the first two strong partials of the bass (82 and 165 Hz). The bass is lowered where the kick lives and lifted where small speakers can play it. Another key needs other points. The method is taught, the depths are ours.",
+   "curves": [
+    {
+     "name": "Kick",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 82,
+       "db": -2,
+       "q": 4
+      },
+      {
+       "shape": "bell",
+       "hz": 165,
+       "db": -2,
+       "q": 4
+      }
+     ]
+    },
+    {
+     "name": "Bass",
+     "bands": [
+      {
+       "shape": "low-shelf",
+       "hz": 55,
+       "db": -4
+      },
+      {
+       "shape": "bell",
+       "hz": 700,
+       "db": 1.5,
+       "q": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "levels",
+   "name": "Peaks of the pair",
+   "basis": "several",
+   "text": "The test in four numbers. If the pair rises by 4 dB, those 4 dB are lost for the whole mix although nothing sounds louder.",
+   "unit": "dBFS peak, sample values, kick alone at -12",
+   "rows": [
+    {
+     "name": "Pair, overlapping",
+     "db": -8,
+     "note": "tail of the kick and first bass note add up"
+    },
+    {
+     "name": "Kick alone",
+     "db": -12,
+     "note": "the anchor"
+    },
+    {
+     "name": "Pair, fitted",
+     "db": -12,
+     "note": "no higher than the kick"
+    },
+    {
+     "name": "Bass alone",
+     "db": -13,
+     "note": "kick muted while you set it"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Kick, peak to start with",
+   "sweet": "-12 dBFS",
+   "range": "-20 to -6 dBFS",
+   "below": "nothing wrong, monitor louder",
+   "above": "no room for the rest",
+   "moves": "taught with -2 and -10 too: in floating point only the distances count",
+   "basis": "several"
+  },
+  {
+   "name": "Bass peak under the kick peak",
+   "sweet": "1 to 2 dB",
+   "range": "1 dB above it to 4 dB under. Up to 10 under a kick that is mostly click",
+   "below": "bass leads, the kick pushes less",
+   "above": "all thump, no line",
+   "moves": "fuller bass in house, dub and soul",
+   "basis": "several"
+  },
+  {
+   "name": "Pair against the kick alone, peak",
+   "sweet": "0 to 1 dB higher",
+   "range": "up to 2 dB higher",
+   "below": "cannot be much lower",
+   "above": "they add up in one spot: timing, length or phase",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Low end of the kick over that of the bass, slow (RMS) meter at 50 to 60 Hz",
+   "sweet": "1 to 2 dB, in kick-led styles",
+   "range": "3 dB under to 4 dB over",
+   "below": "the beat does not push",
+   "above": "bass seems to drop out",
+   "moves": "reverse it by 2 to 4 dB in bass-led styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance of the two main weights if both sound at once",
+   "sweet": "a fifth to an octave",
+   "range": "a fourth to two octaves",
+   "below": "they beat and cover each other",
+   "above": "a hole between them",
+   "moves": "no distance needed if they take turns",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick length",
+   "sweet": "a sixteenth to an eighth note",
+   "range": "60 ms to half a beat",
+   "below": "a tick without body",
+   "above": "first bass note is buried",
+   "moves": "longer in half-time and slow styles, shorter in fast ones",
+   "basis": "several"
+  },
+  {
+   "name": "Cuts in the kick at partials of the bass",
+   "sweet": "1 to 3 dB, Q 3 to 5",
+   "range": "0.5 to 5 dB",
+   "below": "no change",
+   "above": "kick turns hollow",
+   "moves": "4.5 dB at the overtone of the kick is one published techno value. Leave a partial alone if it carries the punch",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on everything else",
+   "sweet": "100 to 150 Hz",
+   "range": "60 to 300 Hz",
+   "below": "rumble under both, bass wanders",
+   "above": "the mix gets thin",
+   "moves": "lower in open and acoustic music, where parts share the lows",
+   "basis": "several"
+  },
+  {
+   "name": "Low-pass on the mix bus to check",
+   "sweet": "100 to 120 Hz",
+   "range": "80 to 250 Hz",
+   "below": "too little to judge",
+   "above": "mids distract again",
+   "moves": "take it off afterwards",
+   "basis": "once"
+  },
+  {
+   "name": "Compression on the pair for glue",
+   "sweet": "1 to 2 dB at 2:1, attack 20 to 30 ms",
+   "range": "0 to 3 dB",
+   "below": "no effect",
+   "above": "the kick pulls the bass down, groove shrinks",
+   "moves": "release so that it moves with the pattern",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Kick alone and kick with bass read the same peak, within 1 dB.",
+  "Every kick in the bar has the same peak. If the first is lower than the rest, a bass tail lies under the others.",
+  "Mute the bass: the kick does not suddenly seem bigger. Mute the kick: the bass has no hole that annoys.",
+  "With the 120 Hz low-pass on, you can tap both rhythms separately.",
+  "Each bass note is about equally loud when the kick plays, also the highest and lowest.",
+  "At very low volume you can still tell kick and bass apart by their upper parts."
+ ],
+ "faults": [
+  {
+   "hear": "low end big in solo, small in the mix",
+   "cause": "both fill the same octave and cancel in turn",
+   "fix": "decide who leads, shorten the other, then set levels again"
+  },
+  {
+   "hear": "the kick is louder and the mix still weak",
+   "cause": "you raised it against an overlap, so the clash grew too",
+   "fix": "make room first, then raise it by the 1 to 2 dB you won"
+  },
+  {
+   "hear": "bass level wanders though it is one note",
+   "cause": "another part with lows runs over it, or a random start phase",
+   "fix": "low cut on the other part, see kick-and-bass-phase"
+  },
+  {
+   "hear": "one spot in the bar is boomy",
+   "cause": "a bass slide or high note reaches the kick's punch at 100 to 160 Hz",
+   "fix": "dip the bass there by 2 to 4 dB, or change that note"
+  },
+  {
+   "hear": "mess in fills and rolls",
+   "cause": "extra kicks over a running bass",
+   "fix": "cut the bass at each kick and let it start again after it, or rest the bass in the roll"
+  },
+  {
+   "hear": "solid at home, hollow in the club",
+   "cause": "cancelled lows that your speakers don't show",
+   "fix": "look at the summed wave, listen in mono, shift or shorten the bass"
+  },
+  {
+   "hear": "bass is gone on a phone",
+   "cause": "nothing above 200 Hz in it",
+   "fix": "harmonics-for-small-speakers. More sub does not help"
+  },
+  {
+   "hear": "bass notes blur into a carpet",
+   "cause": "sub part of each note too long",
+   "fix": "shorten the decay of the lowest layer, see bass-bands"
+  }
+ ],
+ "variants": [
+  {
+   "name": "First note without its lowest partial",
+   "change": "The bass note right after the kick keeps its attack and mids and lacks only its fundamental. The tail of the kick supplies the low tone, the ear fills in the rest, and nothing piles up. Needs a bass with its own sub layer, or a copy with the first partial removed. Wins when a rolling line must not gallop. Then ease the ducking, or you have both faults."
+  },
+  {
+   "name": "Turns in the rhythm",
+   "change": "Write the bass so that no low note starts on a kick. Nothing to repair afterwards. Best tool of all, and free. In played music it is a matter of asking the players."
+  },
+  {
+   "name": "Sub that fades in",
+   "change": "A held sine under slow or hypnotic techno: attack of 30 to 80 ms on each note. The kick speaks first, the sub swells behind it, and the line bounces before any ducking."
+  },
+  {
+   "name": "Share a place in the top",
+   "change": "If the two alternate strictly, don't carve them apart up there. Find the upper peak of the kick, for example 10 kHz, and give the bass a small narrow lift at the same place. Both seem to stand in one room. A bass partial near the knock of the kick, raised a little, does the same lower down. Not for parts that sound together."
+  },
+  {
+   "name": "One band at a time",
+   "change": "Split the listening path (not the mix) into sub, low mids, mids and highs with a linear-phase splitter and solo one band. Balance kick against bass inside it, compare the same band of a finished track, go to the next. Slow, but it finds what full-range listening hides."
+  },
+  {
+   "name": "Upward compression of the lows",
+   "change": "On the group, only below 120 Hz: threshold between the peaks of bass and kick, about 2:1, then raise the band. Tails of both gain length. Subtle, see multiband-compression."
+  },
+  {
+   "name": "Played kit and bass guitar",
+   "change": "Kick microphone, bass direct and amplifier. Check polarity, let the bass own 80 to 200 Hz and the kick 50 to 80 Hz plus the click at 2 to 5 kHz. 2 to 3 dB of ducking at most. If the player is late or early, move notes before you equalize (acoustic-kick, electric-bass)."
+  }
+ ],
+ "notes": [
+  "Leave the lows of the pair to length and level, and use EQ from about 100 Hz upward. A cut on a fundamental only turns that note down.",
+  "Reference numbers fail when the kick is all click. A click 10 dB above the body sets the meter, and the thump sits far under the bass. Repair the kick first (electronic-kick).",
+  "Why is a famous bassline so good? Mostly fit: key, length, ducking and neighbours. Copied knob values fail in another key.",
+  "An overlap 25 dB or more below the kick can be ignored.",
+  "To hear mistakes on small speakers, put a distortion on the group for a moment. The overtones reveal late notes, dips and jumps. Take it off before you judge levels, since it flattens them.",
+  "A compressor on the group should be set too strong first, until attack and release move with the pattern, and then taken back. If you export kick and bass as separate files, leave this compressor out and put it on the pair again later: alone it would react to each and glue nothing.",
+  "A passive-type EQ lift on the pair is easily too much. Look at the spectrum while turning.",
+  "A DJ takes out all of your track below about 200 Hz while blending. The groove must still make sense from what is above, see mixes-for-club-and-stream.",
+  "Never sound two bass lines at once in a transition, also inside your own track: swap them on one beat.",
+  "Linear phase or not? For small bells both work. Steep linear-phase cuts put a soft swell in front of the hit, normal ones turn the wave and shift the fit. Do either before you line the waves up."
+ ],
+ "refs": [],
+ "related": [
+  "kick-and-bass-phase",
+  "kick-and-bass-ducking",
+  "sub-level",
+  "bass-bands",
+  "tuning-the-low-end",
+  "electronic-kick",
+  "making-room-with-eq",
+  "lost-kick"
+ ],
+ "terms": [
+  "low end",
+  "bottom",
+  "bassline",
+  "808",
+  "kick bass clash",
+  "masking in the bass",
+  "headroom",
+  "rolling bass",
+  "off-beat bass",
+  "kick and bass balance",
+  "low-end mix"
+ ]
+}

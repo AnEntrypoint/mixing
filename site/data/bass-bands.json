@@ -1,0 +1,449 @@
+{
+ "slug": "bass-bands",
+ "title": "The bass in bands",
+ "section": "lowend",
+ "summary": "Sub, body and top of a bass need different treatment. Split it into two or three layers and each gets its own level, length, drive and width, while the lowest octave stays clean, steady and in the middle.",
+ "choose": "When one setting can't suit the whole bass: the sub is right but the top too dull, the growl should be wide but the lows must stay mono, drive makes it muddy, the bass pumps because one processor answers to the sub. Start with two layers. Add a third only when the middle needs its own length or drive. Not when the bass already works: each split brings matching work. A simple mono saw with a good filter setting needs none. For a bass guitar the same idea with two or three copies is on electric-bass.",
+ "why": "A bass note is a fundamental (its lowest partial, the pitch) and a row of overtones at 2, 3, 4 times that frequency. The fundamental gives size and is what fights the kick. Partials 2 and 3 are the body, heard on small boxes. From the 4th up comes the character: buzz, pluck, vowel. Detune, chorus and drive make a fundamental waver from note to note, but make overtones richer. So protect the first and play with the rest. Splitting at the source, by choosing partials in the synth, adds up without fault. Splitting afterwards with filters turns the phase around each split point, which can spoil the fit with the kick.",
+ "steps": [
+  "Read the bass on an analyser with a keyboard under it. Note the frequency of the root, then 2, 3, 4 and 5 times that. For G1: 49, 98, 147, 196, 245 Hz.",
+  "Split at the source if you can. Layer 1: a sine at the root, nothing else. Layer 2: the original wave with its first partial removed. Same notes on both, random phase off. If your synth can't remove a partial, use two instances and filters.",
+  "For audio or a finished sound make copies. Copy 1: low-pass. Copy 2: high-pass at the same frequency, both 24 dB per octave of the Linkwitz-Riley kind (two 12 dB filters in a row). That kind adds up flat. Put the split between the first and second partial of the root, about 1.5 times its frequency. For a third band split copy 2 once more, at 400 Hz or higher.",
+  "Match first. Bring the layers to the level at which their sum equals the original bass on the analyser. Now you have the same sound, only divided. Listen to it with the kick: this is your reference.",
+  "Sub layer: mono, dry, no reverb, no chorus, no wide effect. Give it its own shorter decay, so that it ends before the next note or kick. Listen on headphones or a big system, laptops don't show it.",
+  "Body layer: here goes the drive, 1 to 3 dB off the peaks, with the output turned down to the old level. This makes the bass audible on small speakers. If it clouds the voice or keys, dip it by 2 to 4 dB at the 3rd or 4th partial: try one, then the other, keep the better.",
+  "Top layer: width, chorus, filter movement, short reverb. After any drive or phase effect put a steep high-pass, just above the root, since these make new lows. Set its level by the full mix: it decides whether the bass is found among the other parts.",
+  "Bring all layers to one group. Ducking, level rides and one last gentle filter act there on all. Only the sub gets an extra duck of its own.",
+  "Compare with the undivided bass at the same loudness. In mono the split version must not lose its middle. Shifting layers in time or phase: all by the same amount."
+ ],
+ "charts": [
+  {
+   "kind": "bands",
+   "name": "Who does what in a bass on G1",
+   "basis": "estimate",
+   "text": "Root 49 Hz. For another key move everything with the note. The division into fundamental, partials 2 and 3, and the rest is taught in several places, the ends are ours.",
+   "rows": [
+    {
+     "name": "Sub: partial 1",
+     "from": 41,
+     "to": 73,
+     "core": [
+      45,
+      60
+     ],
+     "note": "weight. Mono, dry, short"
+    },
+    {
+     "name": "Body: partials 2 and 3",
+     "from": 80,
+     "to": 200,
+     "core": [
+      95,
+      150
+     ],
+     "note": "warmth and pitch on small boxes. Light drive"
+    },
+    {
+     "name": "Low middle: partials 4 to 8",
+     "from": 190,
+     "to": 400,
+     "note": "growl or mud. First place to dip"
+    },
+    {
+     "name": "Voice of the bass",
+     "from": 400,
+     "to": 1500,
+     "core": [
+      600,
+      1200
+     ],
+     "note": "where phones play it, reads the line"
+    },
+    {
+     "name": "Bite and click",
+     "from": 1500,
+     "to": 5000,
+     "core": [
+      2000,
+      4000
+     ],
+     "note": "start of the note. Wide if you like"
+    },
+    {
+     "name": "Air and string noise",
+     "from": 5000,
+     "to": 12000,
+     "note": "mostly not needed, low-pass at 6 to 10 kHz"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "A split that adds up flat",
+   "basis": "worked",
+   "text": "Two copies of a bass on G1, split at 75 Hz, 24 dB per octave Linkwitz-Riley. Both are 6 dB down at the crossing and add up to 0. Ordinary 24 dB filters are only 3 dB down there and leave a hump of 3 dB. Three bands made the same way don't add up flat when their splits lie close: at 75 and 180 Hz a hole of 4 dB opens near 116 Hz. Split at the source for that, or keep the second split at 400 Hz or higher.",
+   "curves": [
+    {
+     "name": "Sub",
+     "bands": [
+      {
+       "shape": "low-pass",
+       "hz": 75,
+       "slope": 12
+      },
+      {
+       "shape": "low-pass",
+       "hz": 75,
+       "slope": 12
+      }
+     ]
+    },
+    {
+     "name": "Body and top",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 75,
+       "slope": 12
+      },
+      {
+       "shape": "high-pass",
+       "hz": 75,
+       "slope": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A short sub under a long body",
+   "basis": "estimate",
+   "text": "One off-beat bass note of 230 ms. With one envelope for all, the sub lasts as long as the body and runs into the kick at 234 ms. With its own decay it is 20 dB down by then and the note still sounds full length. The idea is taught, the times are ours.",
+   "low": -40,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Body and top",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       60,
+       -1
+      ],
+      [
+       180,
+       -3
+      ],
+      [
+       225,
+       -6
+      ],
+      [
+       240,
+       -40
+      ]
+     ],
+     "text": "nearly held"
+    },
+    {
+     "name": "Sub, own decay",
+     "points": [
+      [
+       0,
+       -40
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       60,
+       -1
+      ],
+      [
+       120,
+       -4
+      ],
+      [
+       170,
+       -10
+      ],
+      [
+       215,
+       -20
+      ],
+      [
+       234,
+       -40
+      ]
+     ],
+     "text": "closes early"
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "Three layers, one bass",
+   "basis": "estimate",
+   "text": "The parts and what each gets are taught in several places. The numbers are ours, for a bass around 49 Hz.",
+   "blocks": [
+    {
+     "name": "Sub",
+     "set": "sine, mono, fixed phase, no effects, decay to half or three quarters of the note",
+     "why": "clean weight"
+    },
+    {
+     "name": "Body",
+     "set": "partials 2 and 3, soft drive 1 to 3 dB, output down by what it added",
+     "why": "pitch on small speakers"
+    },
+    {
+     "name": "Top",
+     "set": "partials 4 and up, drive or chorus, width 40 to 70 %, then high-pass at 150 to 180 Hz",
+     "why": "character without mud"
+    },
+    {
+     "name": "Group",
+     "set": "one low-pass if the patch needs it, small EQ, gain to -13 dBFS peak",
+     "why": "one instrument again"
+    },
+    {
+     "name": "Ducking",
+     "set": "sub to silence on the kick, group 2 to 4 dB",
+     "why": "room for the kick, notes stay"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Number of layers",
+   "sweet": "2",
+   "range": "1 to 4",
+   "below": "one setting for all",
+   "above": "matching work, thin or phasey sum",
+   "moves": "3 when the middle needs its own length",
+   "basis": "estimate"
+  },
+  {
+   "name": "Split between sub and body",
+   "sweet": "1.5 times the root, 60 to 85 Hz",
+   "range": "60 to 150 Hz",
+   "below": "upper notes lose their fundamental to the wrong layer",
+   "above": "the 2nd partial is stuck to the sub",
+   "moves": "for a line that moves over an octave, above its highest root",
+   "basis": "estimate"
+  },
+  {
+   "name": "Split between body and top",
+   "sweet": "3.5 times the root, 150 to 230 Hz",
+   "range": "130 to 800 Hz",
+   "below": "no body layer left",
+   "above": "body gets the width and dirt of the top",
+   "moves": "between partials 3 and 4 when you split by partials. With filters 400 Hz or higher, or the sum gets a hole",
+   "basis": "several"
+  },
+  {
+   "name": "Slope of a filter split",
+   "sweet": "24 dB per octave, Linkwitz-Riley",
+   "range": "12 to 48 of the same kind",
+   "below": "layers overlap widely",
+   "above": "later lows, more ringing",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Lowest split of a multiband tool on a whole bass",
+   "sweet": "above 450 Hz",
+   "range": "400 to 600 Hz",
+   "below": "it changes the bass with nothing set, plainly at 225 Hz",
+   "above": "lows and growl are in one band",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Width of sub and everything under 120 Hz",
+   "sweet": "0 %",
+   "range": "0 to 20 %",
+   "below": "cannot be lower",
+   "above": "uneven lows in mono and in clubs",
+   "moves": "up to 150 Hz for a safe club mix",
+   "basis": "several"
+  },
+  {
+   "name": "Width of the top layer",
+   "sweet": "40 to 70 %",
+   "range": "0 to 100 %",
+   "below": "narrow bass, fine too",
+   "above": "bass falls apart in mono and leaves the middle",
+   "moves": "keep a mono share in it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive on the body",
+   "sweet": "1 to 3 dB off the peaks",
+   "range": "0 to 6 dB",
+   "below": "lost on small boxes",
+   "above": "fuzzy, covers guitars and voice",
+   "moves": "rock and drum and bass take more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip at the 3rd or 4th partial",
+   "sweet": "2 to 4 dB, Q 3 to 5",
+   "range": "1 to 6 dB",
+   "below": "still boxy",
+   "above": "hollow, line loses its pitch",
+   "moves": "follows the key: 130 to 220 Hz for most roots",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the sub against the body",
+   "sweet": "half to three quarters",
+   "range": "a third to equal",
+   "below": "weightless",
+   "above": "chunky, runs into the kick",
+   "moves": "equal in slow styles and for held notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass on the top layer behind its effects",
+   "sweet": "just above the root, 24 to 48 dB per octave",
+   "range": "up to the 3rd partial",
+   "below": "new lows fight the sub",
+   "above": "thin",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute the top: weight and pitch stay. Mute the sub: the line can still be sung.",
+  "Sum against the original at equal loudness: same weight, not a different instrument.",
+  "In mono the bass loses less than 1 dB, and nothing below 150 Hz.",
+  "The sub meter shows the same level on each note, whatever the top does.",
+  "Between two notes the sub meter falls, the body may stay up.",
+  "On a phone the rhythm and most of the pitch are there."
+ ],
+ "faults": [
+  {
+   "hear": "weaker with the split than without",
+   "cause": "layers are out of phase at the crossing, or two splits lie within an octave or so",
+   "fix": "same filter type and slope on both sides, flip one polarity if the slope is 12 dB per octave, move the splits apart"
+  },
+  {
+   "hear": "fundamental wavers left and right",
+   "cause": "detune, chorus or unison acts on partial 1",
+   "fix": "take it out of the wide layer, mono sine in its place"
+  },
+  {
+   "hear": "mud after driving the top",
+   "cause": "drive makes sum and difference tones below its band",
+   "fix": "the same high-pass again behind the drive"
+  },
+  {
+   "hear": "sounds like two instruments",
+   "cause": "levels or envelopes don't belong together, or a gap between the bands",
+   "fix": "start both at the same moment, close the gap, one gentle filter or 1 dB of compression over all"
+  },
+  {
+   "hear": "better, but only because it is louder",
+   "cause": "drive and splitting raised the mids",
+   "fix": "match the old level, compare again"
+  },
+  {
+   "hear": "some notes have no sub",
+   "cause": "the note is above the low-pass of the sub layer",
+   "fix": "let the filter follow the note, or raise it to 1.5 times the highest root"
+  },
+  {
+   "hear": "bass changed though the multiband does nothing",
+   "cause": "its lowest split turns the phase",
+   "fix": "above 450 Hz, or take it out"
+  },
+  {
+   "hear": "chunky and swollen in the finished track",
+   "cause": "the sub is as long as the body and gets lifted by later compression",
+   "fix": "shorten the sub by a third"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Only an EQ",
+   "change": "Three bells or shelves at root, 3rd partial and 1 to 2 kHz. Enough for most basses on one key. Loses when the notes move, since the points stay."
+  },
+  {
+   "name": "Multiband drive or enhancer",
+   "change": "One tool, quick, with its own gain, drive and width for each band. Splits near 95, 600, 3200 and 10,000 Hz are a much used set. It turns the phase at each split even at zero, and part of what people like about it on a synthetic bass is exactly that: a slight smear of the lows behind the click. If that is all you want, one all-pass filter does it. Line up with the kick afterwards."
+  },
+  {
+   "name": "Lift of one side",
+   "change": "To get more sub, raise only what lies below the 2nd partial. To get more bite, raise what lies above 1.2 kHz by 1 dB. It hardly shows alone but helps in a full mix."
+  },
+  {
+   "name": "Steep fixed bands inside one patch",
+   "change": "Sine with a low-pass near 55 Hz, low mids between 140 and 230 Hz, high mids from 800 Hz, click above. Leaves open space between and only four gains to mix. Good for sparse music where the bass is the lead. Move the filters with the key."
+  },
+  {
+   "name": "Two parts, not one bass",
+   "change": "Sub plays long simple notes, the middle bass its own rhythm with swing and accents. Usual in techno, where the relation of the two is the track. Lows out of the middle one, highs out of the sub, before you write."
+  },
+  {
+   "name": "Wide top that survives mono",
+   "change": "A dry mono lane and a delayed or widened lane side by side, each about 3 dB lower. The mono sum always keeps the dry one. See haas-and-micro-delay."
+  },
+  {
+   "name": "Sub on one note of a chord",
+   "change": "Only the root gets the sub layer. The other notes stay in the middle."
+  }
+ ],
+ "notes": [
+  "Levels of a rebuilt fundamental look odd: in some synths the sine has to be some 20 to 24 dB lower than its knob suggests to match the partial of a saw. Trust the analyser, not the number.",
+  "A filter that follows the pitch keeps the root of every note. A fixed one can close below the root of high notes and make them vanish.",
+  "After stronger lows the middle of a bass often seems more present, though nothing changed there. Listen again before you correct it.",
+  "Which partial rubs? The 5th is the major third of the note and sticks out in a minor key (245 Hz on G1), the 3rd is a fifth and mostly harmless. Search between 200 and 300 Hz by ear.",
+  "A shallow dip in the mix between about 200 and 400 Hz is typical of dance music and keeps the bass clear. Rock, soul and jazz fill that range on purpose.",
+  "Clean lows also help processors behind: a compressor on the top layer no longer answers to the sub.",
+  "Phase rotation by ordinary filters is heard only against another low sound. On a bass that never meets a kick, filter splits are harmless.",
+  "No compressor is needed on programmed notes: velocity sets the levels. A played bass is another matter (electric-bass).",
+  "If you like the split sound, print it to one file. Fewer things can drift before the end."
+ ],
+ "refs": [
+  {
+   "name": "Linkwitz-Riley Crossovers: A Primer, RaneNote 160",
+   "url": "https://www.ranecommercial.com/legacy/note160.html",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "kick-and-bass",
+  "sub-level",
+  "synth-bass",
+  "electric-bass",
+  "harmonics-for-small-speakers",
+  "low-end-in-mono",
+  "multiband-compression",
+  "stereo-width"
+ ],
+ "terms": [
+  "split bass",
+  "multiband bass",
+  "sub layer",
+  "mid bass",
+  "bass layers",
+  "crossover",
+  "Linkwitz-Riley",
+  "fundamental",
+  "partials",
+  "reese",
+  "bass harmonics",
+  "frequency splitting"
+ ]
+}

@@ -1,0 +1,728 @@
+{
+ "slug": "saturation",
+ "title": "Saturation",
+ "section": "colour",
+ "summary": "Gentle bending of the wave. It adds overtones that were not there, rounds peaks and makes a sound denser and closer at the same peak level. How much, where in the chain, and on what it goes wrong.",
+ "choose": "For parts that are clean but small: a sine-like bass that vanishes on small speakers, a thin synth, a dull snare, a voice that needs grip without more level. For peaks that stick out by 1 to 3 dB. Not on chords with thirds, not on a reverb return, not on a sound that is already rich or hissing: there it makes mud and sand. To remove peaks without colour take clipping, to even out loud and quiet take a compressor, to raise a range that exists take EQ. For heavy dirt under a clean sound see parallel-distortion.",
+ "why": "If the output no longer follows the input in a straight line, the wave changes shape, and a changed shape means new overtones at multiples of the note. A curve that bends both halves alike gives odd ones (3rd, 5th): dense, edgy, an octave and a fifth above. A lopsided curve adds even ones (2nd): an octave above, rounder. The ear fills in the note from its overtones, so a bass is heard where its fundamental cannot be played. Loud moments bend more than quiet ones, so level is evened out too. With two notes at once sums and differences appear, and these need not fit the key.",
+ "steps": [
+  "Decide what for: more overtones for small speakers, a denser body, softer peaks, or audible dirt. That decides the drive.",
+  "Clean what goes in. Take rumble and ringing tones out first, de-ess a voice, and turn the sound's own reverb and delay off or down. Space comes behind the drive.",
+  "Keep the lows out if the part has any: high-pass at 100 to 200 Hz in front of the saturator and the clean lows beside it, or use a tool that works in bands. Leave a bass whole only when you want its lows to growl.",
+  "Choose the type before the amount. Soft round curve for voice, bass, keys. Lopsided, tube-like for warmth. Hard clip for drums and saw-like sounds. Folding for sine-like and frequency-modulated sounds. Listen to each at the same output level.",
+  "Turn the drive up until you clearly hear it, then take it back by a third. While you do so turn the output down by as much as it gets louder. The loudness must stay the same, or you will pick the loudest.",
+  "Behind it a second equalizer: 1 to 3 dB out where it piled up, often near 200 Hz, a low cut, and a low-pass at 8 to 12 kHz if it fizzes.",
+  "Listen in the full mix. The part should be easier to follow at a lower fader. Then lower the fader by 1 to 2 dB.",
+  "Check three things: the ends of notes (quiet tails come up, so shorten the decay if a drum has grown long), chords (sour? less drive, or drive each note alone), and high notes gliding upward (a second pitch running down means switch on oversampling).",
+  "Bypass at equal loudness after a break. If it only sounds different, leave it out."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "Three curves that bend",
+   "basis": "worked",
+   "text": "What comes out for what goes in. 100 is the end of the hard clip. The straight middle is clean. Soft curves bend early and a little, the hard one not at all and then completely. The lopsided one treats the upper half harder than the lower, which gives even overtones.",
+   "x": "in, % of the curve's end",
+   "y": "out, %",
+   "low": -140,
+   "high": 140,
+   "lines": [
+    {
+     "name": "Soft",
+     "points": [
+      [
+       -200,
+       -96.4
+      ],
+      [
+       -175,
+       -94.1
+      ],
+      [
+       -150,
+       -90.5
+      ],
+      [
+       -125,
+       -84.8
+      ],
+      [
+       -100,
+       -76.2
+      ],
+      [
+       -75,
+       -63.5
+      ],
+      [
+       -50,
+       -46.2
+      ],
+      [
+       -25,
+       -24.5
+      ],
+      [
+       0,
+       0.0
+      ],
+      [
+       25,
+       24.5
+      ],
+      [
+       50,
+       46.2
+      ],
+      [
+       75,
+       63.5
+      ],
+      [
+       100,
+       76.2
+      ],
+      [
+       125,
+       84.8
+      ],
+      [
+       150,
+       90.5
+      ],
+      [
+       175,
+       94.1
+      ],
+      [
+       200,
+       96.4
+      ]
+     ],
+     "text": "odd overtones, grow with level"
+    },
+    {
+     "name": "Hard clip",
+     "points": [
+      [
+       -200,
+       -100
+      ],
+      [
+       -100,
+       -100
+      ],
+      [
+       100,
+       100
+      ],
+      [
+       200,
+       100
+      ]
+     ],
+     "text": "nothing until the edge, then a long row of odd ones"
+    },
+    {
+     "name": "Lopsided",
+     "points": [
+      [
+       -200,
+       -122.7
+      ],
+      [
+       -175,
+       -118.7
+      ],
+      [
+       -150,
+       -112.5
+      ],
+      [
+       -125,
+       -103.1
+      ],
+      [
+       -100,
+       -89.6
+      ],
+      [
+       -75,
+       -71.3
+      ],
+      [
+       -50,
+       -48.9
+      ],
+      [
+       -25,
+       -24.1
+      ],
+      [
+       0,
+       0.0
+      ],
+      [
+       25,
+       20.9
+      ],
+      [
+       50,
+       37.3
+      ],
+      [
+       75,
+       49.0
+      ],
+      [
+       100,
+       57.0
+      ],
+      [
+       125,
+       62.2
+      ],
+      [
+       150,
+       65.5
+      ],
+      [
+       175,
+       67.6
+      ],
+      [
+       200,
+       68.9
+      ]
+     ],
+     "text": "even ones too, and a shifted zero line"
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "How fast the overtones grow",
+   "basis": "worked",
+   "text": "A pure tone, its peak against the end of the curve. Below about -40 dB an overtone is hardly heard, -30 to -20 is clear colour. With the soft curve each dB of drive raises the 3rd overtone by about 2 dB, so 3 dB more drive is another sound. A hard clip goes from nothing to -29 dB within the first dB.",
+   "x": "peak of the tone against the curve's end, dB",
+   "y": "overtone against the tone, dB",
+   "low": -48,
+   "high": 0,
+   "lines": [
+    {
+     "name": "Soft, 3rd overtone",
+     "points": [
+      [
+       -12,
+       -45.7
+      ],
+      [
+       -10,
+       -41.8
+      ],
+      [
+       -8,
+       -37.9
+      ],
+      [
+       -6,
+       -34.1
+      ],
+      [
+       -4,
+       -30.4
+      ],
+      [
+       -2,
+       -26.8
+      ],
+      [
+       0,
+       -23.5
+      ],
+      [
+       2,
+       -20.4
+      ],
+      [
+       4,
+       -17.7
+      ],
+      [
+       6,
+       -15.5
+      ],
+      [
+       8,
+       -13.7
+      ],
+      [
+       10,
+       -12.3
+      ],
+      [
+       12,
+       -11.3
+      ]
+     ],
+     "text": "-46 to -11 dB"
+    },
+    {
+     "name": "Hard clip, 3rd overtone",
+     "points": [
+      [
+       0.2,
+       -48.0
+      ],
+      [
+       0.5,
+       -36.7
+      ],
+      [
+       1,
+       -28.7
+      ],
+      [
+       2,
+       -21.4
+      ],
+      [
+       3,
+       -17.8
+      ],
+      [
+       4,
+       -15.5
+      ],
+      [
+       6,
+       -12.9
+      ],
+      [
+       8,
+       -11.6
+      ],
+      [
+       10,
+       -10.8
+      ],
+      [
+       12,
+       -10.3
+      ]
+     ],
+     "text": "-29 dB at 1 dB over, -13 at 6"
+    },
+    {
+     "name": "Lopsided, 2nd overtone",
+     "points": [
+      [
+       -12,
+       -28.9
+      ],
+      [
+       -10,
+       -27.1
+      ],
+      [
+       -8,
+       -25.3
+      ],
+      [
+       -6,
+       -23.6
+      ],
+      [
+       -4,
+       -22.0
+      ],
+      [
+       -2,
+       -20.7
+      ],
+      [
+       0,
+       -19.7
+      ],
+      [
+       2,
+       -19.1
+      ],
+      [
+       4,
+       -18.9
+      ],
+      [
+       6,
+       -19.3
+      ],
+      [
+       8,
+       -20.2
+      ],
+      [
+       10,
+       -21.4
+      ],
+      [
+       12,
+       -23.0
+      ]
+     ],
+     "text": "present at any level"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Two notes in one saturator",
+   "basis": "worked",
+   "text": "Soft curve, both notes of equal level and driven firmly. Levels against each note. With half the level going in, the false notes fall by about 8 dB. This is why chords turn sour, and why a bass growls on the voice when both go through one drive.",
+   "head": [
+    "Going in",
+    "New tones",
+    "How it sounds"
+   ],
+   "rows": [
+    [
+     "A fifth, 220 and 330 Hz",
+     "110, 440, 770, 880 Hz at about -17 dB",
+     "full, in key: the power chord"
+    ],
+    [
+     "A major third, 220 and 277 Hz",
+     "163, 334, 717, 774 Hz at -17 dB",
+     "sour"
+    ],
+    [
+     "Bass 60 Hz and voice 1000 Hz",
+     "880 and 1120 Hz at -17 dB, up to -7 dB when the bass is much louder",
+     "growl on the voice at each bass note"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where to start, by material",
+   "basis": "estimate",
+   "text": "Drive is given as what the peaks lose, with the output matched afterwards. The type matters more than the last dB.",
+   "head": [
+    "Part",
+    "Type",
+    "Peaks lose",
+    "Watch"
+   ],
+   "rows": [
+    [
+     "Sub or sine bass",
+     "soft or lopsided, on a copy above 100 Hz",
+     "2 to 6 dB on the copy",
+     "low cut on the copy, polarity"
+    ],
+    [
+     "Picked or synth bass",
+     "soft, or in bands",
+     "1 to 3 dB",
+     "200 Hz piles up"
+    ],
+    [
+     "Sung voice",
+     "lopsided, tube-like",
+     "0.5 to 2 dB",
+     "esses, breath"
+    ],
+    [
+     "Kick",
+     "soft or hard, only the click",
+     "1 to 3 dB",
+     "the body must keep its round wave"
+    ],
+    [
+     "Snare, clap",
+     "hard or soft",
+     "2 to 6 dB",
+     "wires get longer"
+    ],
+    [
+     "Hats, loops",
+     "bit reduction or soft",
+     "1 to 3 dB",
+     "aliasing"
+    ],
+    [
+     "Piano, chords",
+     "soft, light",
+     "0 to 1 dB",
+     "sour thirds"
+    ],
+    [
+     "Lead synth",
+     "any, in two stages",
+     "3 to 12 dB",
+     "reverb behind it"
+    ],
+    [
+     "Drum group",
+     "soft, middle signal only",
+     "1 to 3 dB",
+     "rooms and cymbals"
+    ],
+    [
+     "Whole mix",
+     "soft",
+     "0 to 2 dB",
+     "top falls, lows rise"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Just audible distortion on full-range sound",
+   "sweet": "1 %, an overtone at -40 dB",
+   "range": "0.7 to 2 %",
+   "below": "nobody hears it",
+   "above": "clear colour from 3 % (-30 dB), dirt from 10 % (-20 dB)",
+   "moves": "2 to 4 % on piano, more in deep lows. High overtones are heard sooner",
+   "basis": "published"
+  },
+  {
+   "name": "Drive for warmth on one part",
+   "sweet": "3rd overtone at -40 to -30 dB: peaks 4 to 9 dB under the end of a soft curve",
+   "range": "-46 to -20 dB",
+   "below": "no difference",
+   "above": "grain, loss of attack",
+   "moves": "less on rich sounds, more on sine-like ones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut in front of the drive",
+   "sweet": "100 to 200 Hz",
+   "range": "60 to 500 Hz",
+   "below": "mud, pumping",
+   "above": "only fizz",
+   "moves": "steep, 24 dB an octave, when a sub plays elsewhere",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness after the drive",
+   "sweet": "the same, within 0.5 dB",
+   "range": "0 to 1 dB apart",
+   "below": "cannot be lower",
+   "above": "louder wins and you are fooled",
+   "moves": "do it at each stage",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cut behind it on a bass",
+   "sweet": "near 200 Hz",
+   "range": "150 to 350 Hz",
+   "below": "weight goes",
+   "above": "box stays",
+   "moves": "1 to 3 dB is our guess",
+   "basis": "once"
+  },
+  {
+   "name": "Low-pass behind it",
+   "sweet": "8 to 12 kHz, no resonance",
+   "range": "4 to 16 kHz",
+   "below": "dull",
+   "above": "fizz",
+   "moves": "for bass 3 to 6 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Folding on a digital lead",
+   "sweet": "about 20 dB of drive, mixed at 25 %",
+   "range": "10 to 50 % mix",
+   "below": "edges stay sharp",
+   "above": "new digital edges",
+   "moves": "here drive rounds, the mix sets how much",
+   "basis": "once"
+  },
+  {
+   "name": "Bit reduction on snare and closed hats",
+   "sweet": "sampler style, 12 bits, then -3 dB",
+   "range": "8 to 14 bits",
+   "below": "lo-fi, noise",
+   "above": "nothing happens",
+   "moves": "single channels only: on the group it spoils cymbals",
+   "basis": "once"
+  },
+  {
+   "name": "Number of stages for strong drive",
+   "sweet": "2, each with less drive and its output down",
+   "range": "1 to 3",
+   "below": "one stage at its end sounds flat",
+   "above": "noise and hiss come up",
+   "moves": "a filter between them picks what the second one gets",
+   "basis": "several"
+  },
+  {
+   "name": "Oversampling for a soft curve",
+   "sweet": "2 to 4 times",
+   "range": "off to 8 times",
+   "below": "haze on bright sounds",
+   "above": "no gain",
+   "moves": "see aliasing-and-oversampling",
+   "basis": "measured"
+  },
+  {
+   "name": "Filter against a shifted zero line, behind lopsided drive",
+   "sweet": "5 to 20 Hz",
+   "range": "off to 30 Hz",
+   "below": "headroom lost, clicks at edits",
+   "above": "turns the lows",
+   "moves": "most tools have it built in",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness the part is easier to follow in the mix, at low volume and on a phone.",
+  "You can lower its fader by 1 to 2 dB and it still holds its place.",
+  "Its peaks are 1 to 3 dB lower at the same loudness.",
+  "Alone it does not sound distorted, except where you want dirt.",
+  "Chords are as in tune as before, and nothing hisses in pauses."
+ ],
+ "faults": [
+  {
+   "hear": "mud, boom",
+   "cause": "lows went into the drive",
+   "fix": "low cut in front, clean lows beside it"
+  },
+  {
+   "hear": "chords turn sour",
+   "cause": "sums and differences of the notes",
+   "fix": "less drive, a synth that drives each voice alone, only fifths, or drive before the notes are added"
+  },
+  {
+   "hear": "a wash of dirt between the notes",
+   "cause": "reverb or delay stands in front",
+   "fix": "space behind the drive, or a second clean one last"
+  },
+  {
+   "hear": "fizz, sand on top",
+   "cause": "high overtones, or aliasing",
+   "fix": "low-pass behind it, oversampling, less high end in front"
+  },
+  {
+   "hear": "it is only louder",
+   "cause": "output not matched",
+   "fix": "turn the output down, compare again"
+  },
+  {
+   "hear": "the hit is gone",
+   "cause": "too much drive on the front",
+   "fix": "mix the clean sound back, or drive only the range above 200 Hz"
+  },
+  {
+   "hear": "the drum got longer",
+   "cause": "the quiet tail came up",
+   "fix": "shorten its decay before the drive"
+  },
+  {
+   "hear": "drum loop turns to soup",
+   "cause": "its room was driven too",
+   "fix": "drive the middle signal only, leave the sides clean"
+  },
+  {
+   "hear": "the voice growls on each bass note",
+   "cause": "both run through one saturator",
+   "fix": "drive them apart, or in bands"
+  }
+ ],
+ "variants": [
+  {
+   "name": "In bands",
+   "change": "Another kind for each range: tube-like on rough low mids to smooth them, distortion above, an amplifier sound on top, lows clean. Repairs layers that do not join. If it is wrong, change the type first and the amount after."
+  },
+  {
+   "name": "Tied to the compressor",
+   "change": "A compressor that distorts in step with its gain reduction warms only what it holds. Good on a low end that needs warmth, too much on many full mixes."
+  },
+  {
+   "name": "A lift before, the same cut behind",
+   "change": "Thickens one range and leaves the balance. See the curve in eq-before-or-after."
+  },
+  {
+   "name": "A second soft stage",
+   "change": "A soft clipper behind a crunchy stage takes the crunch off. More distortion can sound softer."
+  },
+  {
+   "name": "One voice first, wide later",
+   "change": "Drive a single oscillator and add chorus or unison behind. Thick and still clean. Chorus before the drive beats and growls: only when wanted, on single notes."
+  },
+  {
+   "name": "In the wave",
+   "change": "Raise the 3rd and 4th overtone in the oscillator itself. The cleanest way, does not react to level. Then use less saturation."
+  },
+  {
+   "name": "A filter as colour",
+   "change": "Many character filters saturate. Set as a notch at a place where the sound has nothing, you get the drive and next to no filtering."
+  },
+  {
+   "name": "Hardware",
+   "change": "A tube preamp with the input up and the output down by the same amount. Record it, keep the clean take beside it. Suits a plain one-oscillator synth."
+  },
+  {
+   "name": "Far too much, then far away",
+   "change": "For a cinematic hit: drive it much too hard, turn it down, filter it, put it in a long reverb. The harsh density turns into a distant wall."
+  }
+ ],
+ "notes": [
+  "Gain in front of the drive changes the tone, gain behind it the loudness. Keep the two apart in your head and in the project. If you make the sound richer or add a layer, lower the drive again, because more goes in.",
+  "Myth: even overtones are good and odd ones bad. A 2nd is an octave and always fits, a 3rd is a fifth higher and makes things dense. Tape and transformers give mostly the 3rd and are called warm. Amount and height matter more: the 7th and up are what hurts.",
+  "Myth: a tape or console model on every channel makes a mix analogue. At normal level tape is nearly clean, about 0.1 % at its reference. Most of the sound comes from pushing it and from its loss of highs (tape-and-console-colour).",
+  "Transformers and tape bend loud lows first and leave hats alone. To imitate it saturate only below 150 to 200 Hz, or lift the lows in front and lower them behind.",
+  "A resonant filter in front of the drive is a tone control of its own: it picks what breaks up. A sweep there sounds like a changing instrument, the same sweep behind it like a filter. Sweeps before delays let the echoes keep the old colour.",
+  "On test music a soft curve over a whole mix, at equal loudness, lowered true peak by 1.0, 1.9, 3.2 and 4.8 dB with peaks driven to -3, 0, +3 and +6 dB of the curve's end. Lows from 25 to 60 Hz rose by 0.1 to 0.5 dB, 6 to 16 kHz fell by 0.15 to 1.0. The mastering guide covers the finished file.",
+  "A squared-off low wave is heard at once, clipped highs hide well and may even sound livelier. Watch the wave of a kick: only the tip of the click should be flat.",
+  "With one drive over several layers the loudest layer gets the dirt. Lower the tone and let the noise in at full level, and the body stays clean while the noise is driven.",
+  "A little reverb or chorus in front of the drive, on purpose and at a low mix, gives a thicker, stranger tone. Low cut behind it, and a clean reverb last for the real space.",
+  "A copy at -10 dB with all the drive gives overtones about 12 dB lower than the drive on the channel itself. A simple way to a very light dose.",
+  "For an old, worn colour keep added dirt between 100 Hz and 10 kHz and treat part by part. One filter over the whole mix only makes it dull (lo-fi)."
+ ],
+ "refs": [
+  {
+   "name": "Human Hearing: Distortion Audibility Part 3, summary of listening studies",
+   "url": "https://www.audioholics.com/room-acoustics/human-hearing-distortion-audibility-part-3",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Analogue Warmth, article of February 2010",
+   "url": "https://www.soundonsound.com/techniques/analogue-warmth",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Studio tape SM 900, data sheet",
+   "url": "https://www.fullcompass.com/common/files/6782-RMGISM900.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "parallel-distortion",
+  "harmonics-for-small-speakers",
+  "tape-and-console-colour",
+  "clipping",
+  "eq-before-or-after",
+  "aliasing-and-oversampling",
+  "level-matched-comparison",
+  "synth-bass"
+ ],
+ "terms": [
+  "distortion",
+  "overdrive",
+  "harmonics",
+  "overtones",
+  "warmth",
+  "drive",
+  "tube",
+  "waveshaper",
+  "soft clip",
+  "intermodulation",
+  "THD",
+  "exciter",
+  "bitcrusher",
+  "even and odd harmonics"
+ ]
+}

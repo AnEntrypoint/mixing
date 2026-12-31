@@ -1,0 +1,374 @@
+{
+ "slug": "compressor-controls",
+ "title": "Compressor controls",
+ "section": "dynamics",
+ "summary": "A compressor turns the level down by itself when a sound gets loud. Threshold, ratio, knee, attack, release and make-up gain say when, how much, how fast, and how loud the result is.",
+ "choose": "When a part jumps in level and you cannot fix it where it starts: a voice, a played bass, a drum take, a group that should move as one. If you own the notes (a programmed bass, single drum samples), change velocity or draw the volume instead, see drawn-volume-shapes. One hit too loud is an edit, one phrase too quiet is a ride (level-rides). An overdriven guitar is already compressed by its amp. An EQ is useful on nearly every channel, a compressor only where you can name the need. No name, no compressor.",
+ "why": "The detector (the part that measures the level) compares the sound with the threshold. Over it, the gain falls so that only a part of the excess is left: at 4:1, 12 dB too much become 3 dB too much. That alone makes the sound quieter. Make-up gain then lifts everything, so quiet parts end louder than they were: that is the half of compression that is often left out, and the reason for body, but also for loud breaths, room and tails. A programmed line in even strokes gives a compressor nothing to do. A sound whose level wanders does.",
+ "steps": [
+  "Say in one sentence what is wrong: \"the voice drops at line ends\", \"the synth gets louder as its filter opens\", \"the hits are uneven\". If the cure is a fader move, a velocity or a cut, do that and stop here.",
+  "Clean before you compress. High-pass what is not needed and cut a loud ring first, so that the threshold reacts to the part you hear (eq-before-or-after). Then loop the loudest 2 to 4 bars.",
+  "Switch automatic make-up off. Set ratio to 10:1 and lower the threshold until the meter shows 10 to 15 dB of gain reduction (how far the level is turned down at this moment). Far too much on purpose: now each control is easy to hear. Turn your speakers down a little first.",
+  "Turn attack (how fast the gain falls) from long to short and listen to the first 20 ms of each hit. Stop where the hit is as sharp as you want. Try 10 ms first, 1 to 5 ms if the hit must be held, 20 to 30 ms if it must stay whole.",
+  "Turn release (how fast the gain comes back) until the needle moves with the rhythm and is close to zero before the next hit. Try 100 ms first. Details in attack-and-release.",
+  "Lower the make-up first, or the level leaps when the compressor lets go. Then bring the ratio down to 2:1 to 4:1 and raise the threshold, in turns and in small steps, until only the wanted effect is left: 2 to 5 dB of reduction on the loud moments of most parts. Leave attack and release where you found them.",
+  "Set the make-up by hand until bypass and compressor are equally loud, within 0.5 dB. Switch back and forth with your eyes closed (level-matched-comparison).",
+  "Play it in the whole mix. Keep the compressor only if the part is easier to follow or moves better. If you can hardly tell, take it off."
+ ],
+ "charts": [
+  {
+   "kind": "level",
+   "name": "Ratio",
+   "basis": "worked",
+   "text": "Threshold at -24 dB, no make-up. An input of 0 dB comes out at -12, -18 or -21.6 dB. Under the threshold nothing changes, and at 1:1 nothing would change anywhere.",
+   "lines": [
+    {
+     "name": "2:1, gentle",
+     "kind": "down",
+     "threshold": -24,
+     "ratio": 2,
+     "knee": 0
+    },
+    {
+     "name": "4:1, firm",
+     "kind": "down",
+     "threshold": -24,
+     "ratio": 4,
+     "knee": 0
+    },
+    {
+     "name": "10:1, close to a limiter",
+     "kind": "down",
+     "threshold": -24,
+     "ratio": 10,
+     "knee": 0
+    }
+   ]
+  },
+  {
+   "kind": "level",
+   "name": "Knee",
+   "basis": "worked",
+   "text": "The same threshold and ratio with a hard and a soft bend. The soft one (16 dB wide) begins 8 dB earlier and already takes 1.8 dB at the threshold. So raise the threshold by a few dB when you go from hard to soft, or you compare two amounts.",
+   "from": -42,
+   "lines": [
+    {
+     "name": "Hard knee",
+     "kind": "down",
+     "threshold": -20,
+     "ratio": 8,
+     "knee": 0
+    },
+    {
+     "name": "Soft knee",
+     "kind": "down",
+     "threshold": -20,
+     "ratio": 8,
+     "knee": 16
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Where to start, by part",
+   "basis": "once",
+   "text": "Starting points from engineers' articles, for recorded music. Voice, kick, snare, bass and acoustic guitar are taught in two or more, the others in one. The last column is what the meter shows on loud moments. Correct by ear: a time marked 5 ms means something else on the next unit.",
+   "head": [
+    "Part",
+    "Ratio",
+    "Attack",
+    "Release",
+    "Gain reduction"
+   ],
+   "rows": [
+    [
+     "Lead voice",
+     "2:1 to 5:1",
+     "1 to 10 ms",
+     "50 to 350 ms, or auto",
+     "3 to 5 dB, rock 5 to 15"
+    ],
+    [
+     "Kick, recorded",
+     "4:1 to 5:1",
+     "5 to 10 ms",
+     "50 to 100 ms",
+     "6 to 10 dB"
+    ],
+    [
+     "Snare, recorded",
+     "4:1 to 6:1",
+     "5 to 10 ms",
+     "100 to 200 ms",
+     "3 to 5 dB"
+    ],
+    [
+     "Fast percussion",
+     "3:1",
+     "1 ms",
+     "up to 100 ms, shorter for 16ths",
+     "all but the softest hits"
+    ],
+    [
+     "Electric bass",
+     "2:1 to 5:1",
+     "10 to 20 ms",
+     "about 100 ms",
+     "4 to 5 dB, chart sound 8"
+    ],
+    [
+     "Acoustic guitar",
+     "2:1 to 4:1",
+     "10 to 25 ms",
+     "50 to 150 ms, or auto",
+     "1 to 3 dB"
+    ],
+    [
+     "Piano, rhythmic",
+     "2:1",
+     "17 to 20 ms",
+     "75 to 150 ms",
+     "2 to 4 dB (ours)"
+    ],
+    [
+     "Piano, ballad",
+     "2:1",
+     "30 to 60 ms",
+     "200 to 350 ms",
+     "2 to 4 dB (ours)"
+    ],
+    [
+     "Saxophone",
+     "3:1 to 5:1",
+     "not fast",
+     "not fast",
+     "6 dB at most"
+    ],
+    [
+     "Strings",
+     "2:1 to 3:1",
+     "40 to 70 ms",
+     "300 ms or more (ours)",
+     "only the climaxes"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Threshold",
+   "sweet": "where loud moments reach the reduction you want, often 4 to 10 dB under their peaks",
+   "range": "from just under the highest peak to 20 dB under it",
+   "below": "the needle never moves",
+   "above": "the needle never returns to zero: all of it is only turned down",
+   "moves": "fits one level only: a new take or an EQ before it means setting it again",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1 to 4:1",
+   "range": "1.5:1 to 10:1",
+   "below": "works on too little to hear",
+   "above": "flat, lifeless; from 10:1 on it counts as limiting",
+   "moves": "lower on groups and soft music, higher for single peaks and as an effect",
+   "basis": "several"
+  },
+  {
+   "name": "Gain reduction on loud moments",
+   "sweet": "2 to 5 dB, recorded kick 6 to 10 dB",
+   "range": "0.5 to 15 dB",
+   "below": "ask why it is there",
+   "above": "breath, room and spill come up, the part loses shape",
+   "moves": "1 to 2 dB on a whole mix, 10 dB and more as an audible effect",
+   "basis": "several"
+  },
+  {
+   "name": "Attack",
+   "sweet": "5 to 20 ms",
+   "range": "0.1 to 80 ms",
+   "below": "dull hits, bass notes crackle",
+   "above": "short hits pass before anything happens",
+   "moves": "longer for more hit, shorter for more hold",
+   "basis": "several"
+  },
+  {
+   "name": "Release",
+   "sweet": "50 to 200 ms",
+   "range": "20 ms to 1 s",
+   "below": "flutter, distorted lows",
+   "above": "the next note starts too quiet",
+   "moves": "shorter at high tempo, longer on low notes",
+   "basis": "several"
+  },
+  {
+   "name": "Knee",
+   "sweet": "6 to 10 dB for voices and groups, 0 to 3 dB for single drums",
+   "range": "0 to 30 dB",
+   "below": "the start of reduction is heard as a step",
+   "above": "nobody can say when it works: hard to set by ear",
+   "moves": "hard while you learn, it shows more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Look-ahead (the detector hears the sound early)",
+   "sweet": "0, or about 2 ms for very sharp hits",
+   "range": "0 to 5 ms",
+   "below": "the sharpest peaks are over before the gain falls",
+   "above": "an audible dip before the hit, and delay for a player",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Detector",
+   "sweet": "peak for drums and for ducking, RMS (average) for voices, groups and the mix",
+   "range": "either on anything",
+   "below": "peak on a voice: nervous",
+   "above": "RMS on drums: single hits slip by",
+   "moves": "RMS acts like longer times, so set attack and release again",
+   "basis": "several"
+  },
+  {
+   "name": "Automatic make-up",
+   "sweet": "off",
+   "range": "off to on, then trimmed by hand",
+   "below": "nothing lost, you set one more knob",
+   "above": "you judge a loudness that moves by itself, and it is mostly too much",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Stereo link",
+   "sweet": "100 %",
+   "range": "50 to 100 %",
+   "below": "the middle wanders when one side is louder",
+   "above": "a loud guitar on the left also ducks the right",
+   "moves": "less link on a very wide group, if the picture stays still",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness the part is easier to follow at low volume, and the first 20 ms still have the shape you chose.",
+  "The needle returns to zero, or near it, several times a bar. A needle that hangs at -4 dB is a volume control.",
+  "Difference monitor (hearing only what is taken away): short ticks or loud syllables. If you hear the body of the part, the setting is too deep.",
+  "Bypassed, the part jumps out or drops away again at the same places you named in step 1.",
+  "The noise and room between the notes have not become a sound of their own."
+ ],
+ "faults": [
+  {
+   "hear": "it is louder, not better",
+   "cause": "make-up gain higher than the reduction",
+   "fix": "match the levels, decide again"
+  },
+  {
+   "hear": "flat and tired",
+   "cause": "too much reduction, or attack too short",
+   "fix": "half the reduction, attack to 15 ms"
+  },
+  {
+   "hear": "level swings with the kick or with a low rumble",
+   "cause": "lows drive the detector",
+   "fix": "cut the rumble before the compressor, or filter the detector (detector-filters)"
+  },
+  {
+   "hear": "breaths, hiss, cut-off tails suddenly loud",
+   "cause": "they were under the threshold and came up with the make-up",
+   "fix": "clean-up-and-editing first, less reduction, or longer notes that cover the gap"
+  },
+  {
+   "hear": "crackle or buzz on low notes",
+   "cause": "attack and release shorter than one wave",
+   "fix": "attack over 5 ms, release over 100 ms"
+  },
+  {
+   "hear": "turning attack up makes it less sharp",
+   "cause": "on some units a higher number means faster",
+   "fix": "turn to both ends on a drum and listen before setting it"
+  },
+  {
+   "hear": "works in the verse, crushes in the chorus",
+   "cause": "one threshold for two levels",
+   "fix": "level the clips first, or use two gentle stages (serial-compression)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "A synth that grows as its filter opens",
+   "change": "Loop the bar where it starts to feel too loud. Threshold there or a few dB lower: with the loop reading -18 dB, about -22 dB. Then raise the ratio until the rest of the rise stays put. If it sounds brutal at full strength, mix the dry sound back in, with the filter moving while you set it. The times matter little on a dense sound."
+  },
+  {
+   "name": "Threshold by eye",
+   "change": "Some compressors draw the threshold over the running wave. On a full group kick and bass look like peaks over a rounded hump: a line just above the hump touches only the places where hat, snare and kick meet. Much lower and it presses the groove itself. Then confirm by ear."
+  },
+  {
+   "name": "Maximum reduction",
+   "change": "A range control caps how far the gain may fall, say 4 to 6 dB. One wild hit is then not crushed, although the threshold is low. It is not the same as a mix control, which adds the dry sound back (parallel-compression)."
+  },
+  {
+   "name": "A loop with uneven hits",
+   "change": "Set it on the softest good part, then widen the loop bit by bit. At the first distortion ease ratio or threshold."
+  },
+  {
+   "name": "Softening instead of pumping up",
+   "change": "Last in a drum's chain, make-up off: shave 1 to 3 dB from a synthetic click so that it hits less hard."
+  }
+ ],
+ "notes": [
+  "Attack is a speed, not a waiting time. The gain begins to fall the moment the threshold is crossed. The number usually says when about two thirds of the way (63 %) are done, but some makers count to the end, which takes about five times as long. There is no standard, so never copy times between units.",
+  "Attack and release also work while the sound stays over the threshold: attack whenever the reduction grows, release whenever it shrinks.",
+  "Myth: a compressor makes peaks smaller. With a slow attack the peak passes and only the body falls, so after make-up the peak is higher than before. To take tips off, use clipping or limiting.",
+  "Myth: a preset is a good start. Whoever made it did not know your level, so at least the threshold cannot fit.",
+  "Myth: each channel needs one. That habit comes from the stage, where a compressor is a safety belt. In a program a part may have none, one or three.",
+  "Old tables ask for more reduction and longer releases (voice 0.5 s, bass 0.5 s, clean guitar 8:1 with 5 to 15 dB). Newer advice from the same places is milder. Treat the old values as an effect.",
+  "A true RMS reading needs a time window and lags. Most units smooth the squared signal instead, which acts like a peak detector with longer times.",
+  "Feedback units read their own output: smooth, times less exact, no look-ahead. Feed-forward units read the input: tight and exact. See compressor-types.",
+  "How much a style takes: in a study of a thousand recordings pop, rap and rock had the smallest distance between loud and quiet, jazz lay between, chamber music, opera and orchestra had the largest. So jazz bears less than pop, and in classical music nobody should hear it.",
+  "Crest factor (peak minus average level) shows what a part offers: raw drums 16 to 18 dB, soft strings 6 to 8 dB, a sine 3 dB. See peaks-and-average-level."
+ ],
+ "refs": [
+  {
+   "name": "Digital Dynamic Range Compressor Design: A Tutorial and Analysis, Journal of the Audio Engineering Society, 2012",
+   "url": "https://www.academia.edu/31481096/Digital_Dynamic_Range_Compressor_Design_A_Tutorial_and_Analysis",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Dynamic Range Across Music Genres and the Perception of Dynamic Compression in Hearing-Impaired Listeners, Trends in Hearing, 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753356",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Time controls, compressor manual, FabFilter",
+   "url": "https://www.fabfilter.com/help/pro-c/using/timecontrols",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Dynamics controls, compressor manual, FabFilter",
+   "url": "https://fabfilter.com/help/pro-c/using/dynamicscontrols",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "attack-and-release",
+  "hearing-compression",
+  "compressor-types",
+  "serial-compression",
+  "parallel-compression",
+  "detector-filters",
+  "level-rides",
+  "vocal-compression"
+ ],
+ "terms": [
+  "threshold",
+  "ratio",
+  "knee",
+  "make-up gain",
+  "gain reduction",
+  "look-ahead",
+  "RMS",
+  "peak detector",
+  "dynamic range compression",
+  "compressor settings",
+  "downward compression",
+  "stereo link",
+  "range"
+ ]
+}

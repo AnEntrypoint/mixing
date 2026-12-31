@@ -1,0 +1,427 @@
+{
+ "slug": "tape-and-console-colour",
+ "title": "Tape and console colour",
+ "section": "colour",
+ "summary": "What tape machines, transformers, tubes and mixing desks really add: a little distortion that starts in the loud lows, a bump at the bottom, a soft top, hiss and tiny pitch wobble. When that helps a mix, and how to get it on purpose.",
+ "choose": "When clean, programmed parts stand beside each other without belonging together, when a pad or a synth is too perfect, or when a style asks for age (lo-fi, synthwave, dub, soul). Not as a default on all channels. If a mix is dull, tape makes it duller. If you want overtones only, a plain saturator is easier to steer (saturation). If you want glue, first try a shared room or a group compressor.",
+ "why": "Old gear was built to be clean, and at normal level it is. A good studio tape makes 0.1 % distortion at its reference level. Three things give the colour. Pushed harder, the wave bends, in low notes first, because both tape and transformers run out at the bottom before they do on top. The head and the speed change the tone: a small rise at 50 to 120 Hz and a soft fall above 12 to 15 kHz. And the motor is never quite steady, so held notes float a little. The ear knows this mixture from sixty years of records.",
+ "steps": [
+  "Say which part of it you want: weight, softer top, movement, noise, or density. Then you can switch off the rest. Most models let you.",
+  "Feed the tool the level it was built for. An average of -18 dBFS is usually its 0 VU. Hotter means more bend. This one number matters more than the choice of machine (gain-staging).",
+  "Turn the input up by 6 to 10 dB and the output down by the same. Now you hear what drive does at equal loudness: hits rounder, quiet notes closer. Go back until it is just a little.",
+  "Set the speed. 15 inches a second gives more bottom bump and a softer top, 30 is cleaner with more air. 7.5 and slower is an effect.",
+  "Set wobble. For an instrument in a serious mix as low as it goes, or off. On a pad or echo a trace that you notice only when you listen to a held note.",
+  "Hiss off, unless you want it as a sound. Ten channels with hiss are 10 dB more hiss than one.",
+  "Listen to the lows after it. If the bump makes them thick, take 1 to 2 dB out near 80 to 100 Hz in front of the tool, not behind it.",
+  "Bypass at matched loudness, in the whole mix, on two or three parts together. Keep it where the parts sit closer. If you need solo and closed eyes to hear it, it costs only computer time."
+ ],
+ "charts": [
+  {
+   "kind": "time",
+   "name": "How tape bends with level",
+   "basis": "worked",
+   "text": "Third overtone of a good studio tape, from its data sheet: 0.1 % at the reference level and about 3 % at the agreed maximum, 14 dB higher. In between it grows by about 2 dB for each dB of level. An overtone at -40 dB is about the edge of hearing: on a single tone that is 10 dB over normal, on low notes earlier.",
+   "x": "level over the reference, dB",
+   "y": "3rd overtone against the tone, dB",
+   "low": -70,
+   "high": -20,
+   "lines": [
+    {
+     "name": "Studio tape, 1 kHz",
+     "points": [
+      [
+       -4,
+       -68
+      ],
+      [
+       0,
+       -60
+      ],
+      [
+       2,
+       -56
+      ],
+      [
+       4,
+       -52
+      ],
+      [
+       6,
+       -48
+      ],
+      [
+       8,
+       -43.5
+      ],
+      [
+       10,
+       -39.5
+      ],
+      [
+       12,
+       -35
+      ],
+      [
+       14,
+       -30.5
+      ]
+     ],
+     "text": "0.1 % at 0, 0.4 % at +6, about 1 % at +10, 3 % at +14 dB"
+    }
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Tone of a machine",
+   "basis": "estimate",
+   "text": "The kind of curve one meets at two speeds. Each machine differs, position and size of the bump most of all. The slow speed has its bump lower and loses more on top.",
+   "curves": [
+    {
+     "name": "15 inches a second",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 22,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 60,
+       "db": 2,
+       "q": 1.2
+      },
+      {
+       "shape": "bell",
+       "hz": 130,
+       "db": -0.8,
+       "q": 1.5
+      },
+      {
+       "shape": "low-pass",
+       "hz": 22000,
+       "slope": 6
+      }
+     ]
+    },
+    {
+     "name": "30 inches a second",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 32,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 110,
+       "db": 1.5,
+       "q": 1
+      },
+      {
+       "shape": "bell",
+       "hz": 250,
+       "db": -0.5,
+       "q": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chain",
+   "name": "A transformer from plain tools",
+   "basis": "estimate",
+   "text": "Bends loud lows and leaves the hats alone. The way is taught: lift before, lower behind. The values are ours. With a saturator that has bands, drive only the band under 150 to 200 Hz.",
+   "blocks": [
+    {
+     "name": "Low shelf",
+     "set": "+6 dB below 150 Hz",
+     "why": "lows reach the bend first"
+    },
+    {
+     "name": "Soft saturator",
+     "set": "symmetrical curve, peaks lose 1 to 2 dB, 4 times oversampling",
+     "why": "mostly 3rd overtone: 50 Hz gets 150"
+    },
+    {
+     "name": "Low shelf",
+     "set": "-6 dB below 150 Hz",
+     "why": "the balance is back, the overtones stay"
+    },
+    {
+     "name": "Output",
+     "set": "matched within 0.5 dB",
+     "why": "judge colour, not level"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Who adds what",
+   "basis": "estimate",
+   "text": "The kind of overtone is taught, the rest is common knowledge about such gear. Models exaggerate it, since nobody buys a clean one.",
+   "head": [
+    "Gear",
+    "Overtones",
+    "Tone",
+    "Good on"
+   ],
+   "rows": [
+    [
+     "Tape",
+     "mostly 3rd, lows first",
+     "bump at the bottom, soft top",
+     "drum group, bass, pads, whole mix lightly"
+    ],
+    [
+     "Transformer",
+     "3rd, in the lowest notes, also when very quiet",
+     "weight, tiny loss at both ends",
+     "kick, bass, snare"
+    ],
+    [
+     "Single tube stage",
+     "2nd in front",
+     "rounder, fuller",
+     "voice, thin synth, bass"
+    ],
+    [
+     "Push-pull tube stage",
+     "the 2nd cancels, 3rd stays",
+     "dense, firm",
+     "group, mix"
+    ],
+    [
+     "Desk channel",
+     "very little, then hard",
+     "its EQ is the real colour",
+     "drums pushed into the preamp"
+    ],
+    [
+     "Desk sum",
+     "almost nothing below overload",
+     "slight spill between sides",
+     "whole mix, if at all"
+    ],
+    [
+     "Cassette",
+     "3rd and more, uneven",
+     "loses top above 8 to 12 kHz, wobble, hiss",
+     "lo-fi loops, keys, echoes"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Average level into a model",
+   "sweet": "about -18 dBFS, equal to its 0 VU",
+   "range": "-24 to -12 dBFS",
+   "below": "clean, tone curve only",
+   "above": "thick, dull",
+   "moves": "read its manual, some take -20 or -14",
+   "basis": "several"
+  },
+  {
+   "name": "Drive over normal for audible tape",
+   "sweet": "+6 to +10 dB in, the same out",
+   "range": "0 to +14 dB",
+   "below": "only its tone curve",
+   "above": "3 % and more: crunch, lost hits",
+   "moves": "less on a whole mix",
+   "basis": "several"
+  },
+  {
+   "name": "Drive on the whole mix",
+   "sweet": "+0 to +4 dB over normal, peaks lose under 1 dB",
+   "range": "0 to +6 dB",
+   "below": "no effect",
+   "above": "lows cloud, top closes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Band for low-end colour",
+   "sweet": "below 150 to 200 Hz",
+   "range": "below 80 to 300 Hz",
+   "below": "nothing to bend",
+   "above": "voice gets rough on bass notes",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Speed",
+   "sweet": "15 for body, 30 for clean",
+   "range": "3.75 to 30 inches a second",
+   "below": "dull, wobbly: an effect",
+   "above": "little colour left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wobble (wow and flutter)",
+   "sweet": "0 to 0.05 %, under 1 cent",
+   "range": "up to 0.3 %, 5 cents, as an effect",
+   "below": "no fault",
+   "above": "seasick piano, sour chords",
+   "moves": "more on echoes and pads, none on bass and piano",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hiss",
+   "sweet": "off, or 60 dB under the music",
+   "range": "off to -45 dB",
+   "below": "no fault",
+   "above": "heard in each pause",
+   "moves": "each doubling of channels adds 3 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction of the bump, in front of the tool",
+   "sweet": "-1 to -2 dB near 80 to 100 Hz",
+   "range": "0 to -4 dB",
+   "below": "thick lows",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Top end lost",
+   "sweet": "0 to 1 dB at 10 kHz",
+   "range": "0 to 4 dB",
+   "below": "no fault",
+   "above": "dull: lift in front, never behind",
+   "moves": "a high shelf in front also drives the top",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness two or three parts seem to stand in one place, and none is duller than it should be.",
+  "The peak of the group is 1 to 2 dB lower at the same loudness.",
+  "A held note on a piano or a bass is as steady as before.",
+  "In a pause you hear nothing, or the hiss you chose.",
+  "Bypassing all models at once is a small loss. If it is a relief, take them out."
+ ],
+ "faults": [
+  {
+   "hear": "dull, thick, a blanket over the mix",
+   "cause": "a model on every channel, each with bump and top loss",
+   "fix": "one on two or three groups, none on the rest"
+  },
+  {
+   "hear": "hits have become soft",
+   "cause": "input too hot",
+   "fix": "6 dB less in, 6 dB more out"
+  },
+  {
+   "hear": "chords swim",
+   "cause": "wobble on instruments with fixed pitch",
+   "fix": "off, or only on the echo"
+  },
+  {
+   "hear": "noise in pauses",
+   "cause": "hiss or motor hum on many tracks",
+   "fix": "switch noise off, keep it on one track at most"
+  },
+  {
+   "hear": "nothing changes",
+   "cause": "fed too low",
+   "fix": "trim to -18 dBFS on average, then +6"
+  },
+  {
+   "hear": "low end boomy",
+   "cause": "bump plus transformer plus your own boost",
+   "fix": "cut in front, one model only"
+  },
+  {
+   "hear": "stereo picture narrower",
+   "cause": "crosstalk (spill between left and right) in the model",
+   "fix": "switch it off"
+  }
+ ],
+ "variants": [
+  {
+   "name": "On a group of pads and side leads",
+   "change": "All of them through one tape model: a trace of hiss and wobble, spill between the sides, soft limiting. Input +10 dB, output -10 dB. Quiet passages come forward, tone and dynamics stay."
+  },
+  {
+   "name": "Tape echo",
+   "change": "The wear sits in the repeats only. Low cut inside the delay, a trace of wobble, level low, so the echoes flutter at the sides behind a clean running line. See delay-as-space."
+  },
+  {
+   "name": "A tube preamp for a plain synth",
+   "change": "Input up, output down by the same amount. Works best on one-oscillator lines. Record it and keep the clean take beside it."
+  },
+  {
+   "name": "Age with three plain tools",
+   "change": "Drive at a low mix, a low-pass between 5 and 10 kHz, noise or crackle. Print it into the samples, so that each drum gets its own wear (lo-fi)."
+  },
+  {
+   "name": "Real tape",
+   "change": "Record, wait, play back, align by hand. Lovely and slow. Print hot for drums, 6 dB over reference, at reference for piano."
+  },
+  {
+   "name": "Same model on all channels",
+   "change": "Light settings, one click to switch them all. Only to learn what it adds. Then keep it on the parts that gain."
+  }
+ ],
+ "notes": [
+  "Myth: digital is cold and a desk adds glue by summing. Adding numbers is exact, and a real desk adds next to nothing until it is pushed. What people miss is drive, small level errors and the EQ of the desk.",
+  "Why -18: studio line level is +4 dBu. Desks clipped 18 to 20 dB above, near +22 to +24 dBu. The same room in a program means an average near -18 to -20 dBFS and peaks about -12. Digital tools with no model inside don't care, apart from thresholds.",
+  "European practice puts 0 dBu at -18 dBFS, American +4 dBu at -20. So one model may expect 4 dB more than another. If the manual is silent, send in a 1 kHz tone and raise it until the overtones show.",
+  "Tape reaches its limit 1 to 1.5 dB earlier at 10 kHz than in the middle. Hot hats get softer before the snare does. That is the famous smooth top.",
+  "Its noise lies about 76 to 80 dB under the maximum. A 16-bit file is quieter than that.",
+  "Even or odd: a lopsided curve adds the 2nd overtone and shifts the zero line, so a filter below 20 Hz should follow. See saturation for the curves.",
+  "Transformers bend a second time at very low level, by hysteresis (the metal keeps a trace of the last wave). It colours fades and tails, and hardly any model shows it.",
+  "0.1 % of wobble is 1.7 cents. That is roughly where trained ears begin to notice it on a long piano note.",
+  "To keep a lead clean and modern leave all of this low on it and put the age into what surrounds it: contrast sets it in front."
+ ],
+ "refs": [
+  {
+   "name": "Studio tape SM 900, data sheet",
+   "url": "https://www.fullcompass.com/common/files/6782-RMGISM900.pdf",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Analogue Warmth, February 2010",
+   "url": "https://www.soundonsound.com/techniques/analogue-warmth",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Digital problems, practical solutions (desk headroom)",
+   "url": "https://www.soundonsound.com/techniques/digital-problems-practical-solutions",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Recommendation ITU-R BS.1726, alignment of digital levels, 2005",
+   "url": "https://itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1726-0-200504-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "saturation",
+  "gain-staging",
+  "lo-fi",
+  "delay-as-space",
+  "parallel-distortion",
+  "mix-bus-chain",
+  "synthwave",
+  "modulation-for-width"
+ ],
+ "terms": [
+  "tape",
+  "analogue warmth",
+  "transformer",
+  "tube",
+  "console",
+  "desk",
+  "head bump",
+  "wow and flutter",
+  "hiss",
+  "VU",
+  "third harmonic",
+  "summing",
+  "tape saturation",
+  "vintage"
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "slug": "noise-and-hum",
+ "title": "Noise and hum",
+ "section": "prepare",
+ "summary": "How to find and lower hiss, mains hum, buzz and room noise without hurting the music, and when to leave them in.",
+ "choose": "When noise can be heard in gaps, quiet parts or tails of the full mix, or when a noisy track will be compressed or distorted. In dense music noise under a playing part is masked: clean only the gaps. Don't clean by habit. If the source can be recorded again, fix the cable, the pickup or the room instead, it beats every tool. A little steady noise can be wanted in ambient, dub and lo-fi.",
+ "why": "Noise is always there, but the ear notices changes more than steady states. So a noise that stops between words is worse than one that goes on softly. Every decibel of make-up gain after a compressor, and every decibel of drive, lifts the noise by the same amount, because the noise lies under the threshold. Hum is not one tone but a row of partials (single tones at whole multiples), so one cut never removes it.",
+ "steps": [
+  "Listen to the bare noise. Loop a rest on headphones, raise it by 20 dB (take the level down again before the music starts) and name it: hiss (even, high), hum (a low steady note), buzz (hum with a rasp), rumble (below 60 Hz), clicks, or a room with people and machines. Each has its own cure.",
+  "Decide in the mix. Play the full track at normal level and find the places where you still hear it. Only those need work.",
+  "Hum: look at a fine spectrum. The first line lies at 50 Hz, in North America at 60 Hz, with more at 100, 150, 200 or 120, 180, 240 Hz. Set a narrow cut on the first line, then on each next line you can see, less deep towards the top. Listen to only what is removed: if you hear notes in it, use fewer or narrower cuts.",
+  "Hiss and room: use noise reduction that learns from a sample. Give it a few hundred milliseconds of pure noise and take off 6 to 10 dB, not all of it. Stop when the sound starts to chirp or the s-sounds lisp.",
+  "Then the gaps: a gate or expander (it lowers what falls under a threshold). Loop a section with noise only and raise the threshold until nothing opens it. Then play everything and correct until soft word ends survive. Lower the gap by 10 to 20 dB, don't close it.",
+  "Set the gate's times: opens within 1 to 5 ms for speech and drums, 5 to 20 ms for singing and pads, holds 50 to 150 ms, closes in 100 to 300 ms. You should not hear it move.",
+  "Put all of this before compression, distortion and reverb. Play the chain again with those switched on and listen to the rests: that is the noise the listener gets.",
+  "Check returns and effects. A noisy echo or tape effect hisses also when nothing is sent to it. Put a mute or a gate after the effect and close it when nothing echoes.",
+  "Compare before and after at the same level in the mix. If the cleaned track sounds smaller or watery, go back half way."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "What a notch takes from the notes beside it",
+   "basis": "worked",
+   "text": "A full notch at 50 Hz with three widths (Q: higher is narrower). Bass notes next to the hum lose level. The low G suffers with any width.",
+   "head": [
+    "Note",
+    "Frequency",
+    "Q 2",
+    "Q 10",
+    "Q 30"
+   ],
+   "rows": [
+    [
+     "E",
+     "41.2 Hz",
+     "-4.2 dB",
+     "-0.3 dB",
+     "0 dB"
+    ],
+    [
+     "G",
+     "49.0 Hz",
+     "-21.9 dB",
+     "-8.5 dB",
+     "-2.3 dB"
+    ],
+    [
+     "A",
+     "55.0 Hz",
+     "-9.0 dB",
+     "-1.1 dB",
+     "-0.1 dB"
+    ],
+    [
+     "B",
+     "61.7 Hz",
+     "-3.8 dB",
+     "-0.2 dB",
+     "0 dB"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "Cuts on a 50 Hz hum",
+   "basis": "estimate",
+   "text": "Bells instead of full notches, weaker and narrower towards the top. For 60 Hz mains move all to 60, 120, 180, 240 and 300 Hz.",
+   "curves": [
+    {
+     "name": "Hum cuts",
+     "bands": [
+      {
+       "shape": "bell",
+       "hz": 50,
+       "db": -18,
+       "q": 8
+      },
+      {
+       "shape": "bell",
+       "hz": 100,
+       "db": -14,
+       "q": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 150,
+       "db": -12,
+       "q": 16
+      },
+      {
+       "shape": "bell",
+       "hz": 200,
+       "db": -8,
+       "q": 20
+      },
+      {
+       "shape": "bell",
+       "hz": 250,
+       "db": -6,
+       "q": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "time",
+   "name": "A gate that is not heard",
+   "basis": "estimate",
+   "text": "Gain over a word of 500 ms. It opens fast, holds through the soft end, then sinks slowly to -14 dB, not to silence. The hard one swallows the word end and switches the room off.",
+   "low": -62,
+   "lines": [
+    {
+     "name": "Gentle",
+     "points": [
+      [
+       0,
+       -14
+      ],
+      [
+       100,
+       -14
+      ],
+      [
+       103,
+       0
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       700,
+       0
+      ],
+      [
+       900,
+       -14
+      ],
+      [
+       1100,
+       -14
+      ]
+     ],
+     "text": "opens in 3 ms, holds 100 ms, closes in 200 ms, 14 dB deep"
+    },
+    {
+     "name": "Hard",
+     "points": [
+      [
+       0,
+       -60
+      ],
+      [
+       100,
+       -60
+      ],
+      [
+       101,
+       0
+      ],
+      [
+       520,
+       0
+      ],
+      [
+       530,
+       -60
+      ],
+      [
+       1100,
+       -60
+      ]
+     ],
+     "text": "no hold, closes in 10 ms, to silence"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "How noise adds up",
+   "basis": "worked",
+   "text": "Equal, unrelated noises add by power. Gain after the noise adds decibel for decibel.",
+   "head": [
+    "What happens",
+    "Noise rises by"
+   ],
+   "rows": [
+    [
+     "2 noisy tracks instead of 1",
+     "3 dB"
+    ],
+    [
+     "4 tracks",
+     "6 dB"
+    ],
+    [
+     "10 tracks",
+     "10 dB"
+    ],
+    [
+     "Compressor with 6 dB make-up gain",
+     "6 dB"
+    ],
+    [
+     "10 dB more drive into a distortion, soft passages",
+     "about 10 dB"
+    ],
+    [
+     "Parallel copy at equal level",
+     "up to 6 dB"
+    ]
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Noise reduction, how much",
+   "sweet": "6 to 10 dB",
+   "range": "3 to 15 dB",
+   "below": "no gain",
+   "above": "watery chirping, dull s-sounds, attacks go soft",
+   "moves": "more in dense music, less on a bare voice",
+   "basis": "several"
+  },
+  {
+   "name": "Noise sample to learn from",
+   "sweet": "200 to 500 ms of pure noise",
+   "range": "100 ms to 2 s",
+   "below": "wrong profile, uneven result",
+   "above": "rarely that much is pure noise",
+   "moves": "learn again when the noise changes",
+   "basis": "estimate"
+  },
+  {
+   "name": "First hum cut",
+   "sweet": "50 Hz, in North America 60 Hz",
+   "range": "the line you see, within 1 Hz",
+   "below": "misses the hum",
+   "above": "misses the hum",
+   "moves": "tape and old recordings drift: use a tool that follows",
+   "basis": "published"
+  },
+  {
+   "name": "Width of hum cuts",
+   "sweet": "Q 8 to 20",
+   "range": "Q 2 to 40",
+   "below": "bass notes beside the hum disappear",
+   "above": "long ringing on attacks, drifting hum slips out",
+   "moves": "narrower for the upper partials",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of hum cuts",
+   "sweet": "2 to 5",
+   "range": "1 to 8",
+   "below": "buzz stays",
+   "above": "the tone thins, notes are heard in what is removed",
+   "moves": "if more are needed it is buzz: use noise reduction",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gate threshold on speech",
+   "sweet": "about -40 dBFS, between noise and softest word end",
+   "range": "-60 to -30 dBFS",
+   "below": "noise opens it",
+   "above": "word ends vanish",
+   "moves": "follows the recording level: measure both",
+   "basis": "published"
+  },
+  {
+   "name": "Depth of the gate",
+   "sweet": "10 to 20 dB",
+   "range": "6 to 40 dB",
+   "below": "noise still moves with the voice",
+   "above": "gaps fall into a hole, more striking than soft noise",
+   "moves": "deeper in dense music, less in bare speech",
+   "basis": "estimate"
+  },
+  {
+   "name": "Closing time of the gate",
+   "sweet": "100 to 300 ms",
+   "range": "30 ms to 1 s",
+   "below": "chatter, cut tails",
+   "above": "noise rides after each word",
+   "moves": "longer for singing and rooms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wanted noise under music",
+   "sweet": "30 to 40 dB under the average of the music",
+   "range": "20 to 60 dB under",
+   "below": "no use",
+   "above": "sounds like a bad recording, tires the ear",
+   "moves": "louder in intros and lo-fi, ducked a little by the voice",
+   "basis": "estimate"
+  },
+  {
+   "name": "Background noise in the listening room",
+   "sweet": "at or under NR 10",
+   "range": "up to NR 15",
+   "below": "none",
+   "above": "hiss, tails and fades are misjudged",
+   "moves": "use closed headphones for this work in a normal home",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "In the full mix at normal level you can't say when the noise tool is on.",
+  "In a rest the noise fades down smoothly and never pumps with the voice.",
+  "What the tool removes, heard alone, is noise only: no words, no notes, no attacks.",
+  "Low notes of the bass near 50 and 100 Hz are as loud as their neighbours.",
+  "The first and last 3 seconds of the song are clean on closed headphones."
+ ],
+ "faults": [
+  {
+   "hear": "a watery, chirping veil on the voice",
+   "cause": "noise reduction too deep, or it learnt from the wrong place",
+   "fix": "6 dB, learn again from pure noise, or two light passes"
+  },
+  {
+   "hear": "hiss that breathes with each word",
+   "cause": "compressor before the clean-up, or a gate without hold",
+   "fix": "clean first, hold 100 ms, depth 10 to 14 dB"
+  },
+  {
+   "hear": "one bass note is weak",
+   "cause": "a hum cut on G (49 and 98 Hz) or near B (62 Hz)",
+   "fix": "automate the cut: full in rests, off while that note sounds"
+  },
+  {
+   "hear": "hum is gone, a rasp is left",
+   "cause": "buzz with partials up to several kHz",
+   "fix": "noise reduction trained on the buzz, not ten more notches"
+  },
+  {
+   "hear": "attacks ring after the hum cuts",
+   "cause": "cuts too narrow and deep, or linear-phase filters on drums and plucks",
+   "fix": "normal (minimum-phase) filters, Q under 20, fewer cuts"
+  },
+  {
+   "hear": "noise appears only with the distortion on",
+   "cause": "drive lifts the quiet parts",
+   "fix": "clean before it, or distort inside the computer a sound made there; judge hiss with the drive on"
+  },
+  {
+   "hear": "hiss with nothing playing",
+   "cause": "a noisy effect on a return",
+   "fix": "mute after the effect, not at the send"
+  },
+  {
+   "hear": "the attack of a struck sound went with the noise",
+   "cause": "the noise part of the hit was removed",
+   "fix": "shorten the noise with an envelope, don't delete it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Edit by hand",
+   "change": "On short parts simply cut and fade the rests, see clean-up-and-editing. No artefacts and nothing to set."
+  },
+  {
+   "name": "Two envelopes",
+   "change": "For a sampled struck sound: split it into tone and noise if your tool can, close the noise with a short decay, let the tone ring."
+  },
+  {
+   "name": "A clean twin",
+   "change": "If only the low hum is bad, cut everything below the lowest note of the part. A voice or a guitar solo rarely needs anything under 80 Hz, see high-pass-filters."
+  },
+  {
+   "name": "Cover the seam",
+   "change": "Where a gap must stay, lay a loop of the same room noise under it. Film and speech work this way: steady air instead of silence."
+  },
+  {
+   "name": "Add noise on purpose",
+   "change": "Hiss, vinyl or wind as a bed glues synthetic sounds and fills silence in ambient, dub and lo-fi. Keep it off the clean tracks, on its own channel, so that its level is a decision."
+  }
+ ],
+ "notes": [
+  "Record against noise first: closer microphone, computer out of the room, balanced cables, turn the guitar until the hum is lowest. A small lift of treble in the microphone does no harm, noise stays for ever.",
+  "A steady low note that keeps time with the mains and changes when you touch the strings or metal is a grounding or pickup fault. Repair it, don't filter it.",
+  "What plays at the same time as the noise can't be saved by a gate. In the full track it is masked, and only the gaps give it away.",
+  "Quiet, beatless music has nothing to hide behind. Remove clicks and room noise there with more care than anywhere else.",
+  "Layers of the same noisy recording, stretched or in grains, get noisier with each. Clean the source once, then multiply.",
+  "A Q of 2 to 10 is often advised for hum. That is safe on speech and guitars, but the chart above shows what it costs a bass. Repair tools offer the first line and up to seven partials with a slope that weakens the cuts towards the top, and separate depth for odd and even ones: ripple from a power supply is mostly even, hum picked up by a coil or cable mostly odd.",
+  "If a gate chatters on background music or a snare in the room, raise the threshold a little or let it listen through a band-pass around the voice, 200 Hz to 4 kHz."
+ ],
+ "refs": [
+  {
+   "name": "Notch Filter, Audacity Manual, 2 September 2026",
+   "url": "https://manual.audacityteam.org/man/notch_filter.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "De-hum, help documentation of an audio repair program, version 6",
+   "url": "https://s3.amazonaws.com/izotopedownloads/docs/rx610/en/25-de-hum/index.html",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "A Guide to Audio Processing and FX For Podcasting, RODE, 21 March 2022",
+   "url": "https://rode.com/en/about/news-info/a-guide-to-audio-processing-and-fx-for-podcasting",
+   "read": "31 Dec 2026"
+  },
+  {
+   "name": "Recommendation ITU-R BS.1116-3, listening room noise, February 2015",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "clean-up-and-editing",
+  "gates-and-expanders",
+  "vocal-clean-up",
+  "spoken-word",
+  "high-pass-filters",
+  "electric-bass",
+  "lo-fi",
+  "ambient"
+ ],
+ "terms": [
+  "hiss",
+  "mains hum",
+  "buzz",
+  "ground loop",
+  "denoise",
+  "de-hum",
+  "notch",
+  "noise floor",
+  "room tone",
+  "rumble",
+  "noise gate",
+  "noise print",
+  "crackle"
+ ]
+}

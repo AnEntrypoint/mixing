@@ -1,0 +1,369 @@
+{
+ "slug": "thin-mix",
+ "title": "Thin mix",
+ "section": "faults",
+ "summary": "The mix is clear but small and cold, with no body behind the edges. Either the range from about 100 to 400 Hz was cut away, or it cancels itself, or nothing in the music plays there.",
+ "choose": "Come here when a finished track beside yours seems to have a chest and yours only a skin. If the weight is there but the hits have no force, take flat-mix. If only the kick lacks body, lost-kick. If it is thin on a phone and right elsewhere, small-speaker-check.",
+ "why": "The ear reads size from the octave above the bass, about 100 to 400 Hz. It is also the range that everyone is told to clean, so ten sensible cuts leave a hole nobody made on purpose. The third way to lose it is addition: two copies of one sound that are a few ms apart cancel at regular distances, and with a delay of 1 to 5 ms the first hole falls right into the body. No equalizer can lift what cancels.",
+ "steps": [
+  "Set your monitor to its usual level, not quieter: at whisper level every mix loses its lows. Compare with a finished track at the same loudness, then on headphones. Thin only on your speakers: look at the distance to the wall behind them. 0.7 to 1.5 m takes the bass out of the seat, at 0.86 m near 100 Hz. If headphones agree that yours is thinner, go on.",
+  "Find the missing stretch. Put the same low-pass on both tracks, first 120 Hz, then a band from 120 to 500 Hz. Weaker in the first: kick, bass or sub are low (sub-level). Weaker in the second: go on with the next step. Equal in both: it is not thin, the top is too loud. Test: hats and cymbals 2 dB down, a shelf of -2 dB from 6 kHz. If the body is back, lower the loud parts of the top.",
+  "Bypass all low cuts and low middle dips of the mix together, at matched loudness. If the body comes back, you cut too much. Switch them on again one by one, and give one or two parts (voice, main guitar, pad or bass) theirs back. Take the rest of the dips to half their depth.",
+  "Mono for ten seconds. If the mix gets thinner and not only narrower, parts cancel. In stereo go through every pair that shares a source: two microphones on one drum, direct and amplifier bass, dry and parallel copy, kick layers. Flip the polarity of one. If the sum gets fuller, keep it. If neither way is full, one is late: move it until the attack of both starts together, to within 0.1 ms.",
+  "Mute the parts one by one with the band-pass 120 to 500 Hz on the mix bus. If the band is nearly empty with everything playing, nobody plays there. Double a part an octave lower, let the pad or the left hand come down, or let the bass speak higher with overtones at 100 to 400 Hz.",
+  "If the parts are there but small, first try their faders, 1 dB. Then a wide bell of +1 to +2 dB at 150 to 250 Hz, Q 0.7, on one or two of them, not on the sum. A little drive on bass, drums or voice fills the same range with overtones and sounds denser at equal level.",
+  "Bring the intro and the break under their own light. Parts taken from the main section lost their lows for kick and bass, so alone they are thin. Automate the low cuts down there, or add a low drone or pad that leaves when kick and bass come in.",
+  "Compare again at equal loudness, then loud and soft. The mix should be bigger, not duller. If a veil comes back, one part too many has got its warmth: see muddy-mix."
+ ],
+ "charts": [
+  {
+   "kind": "table",
+   "name": "Find the cause",
+   "basis": "estimate",
+   "text": "Room first, then your own cuts, then cancelling. Only after that is something missing.",
+   "head": [
+    "Test",
+    "If this happens",
+    "The cause is",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Headphones against speakers, with a reference",
+     "thin only on speakers",
+     "the wall behind them eats the bass, or the seat stands in a hole",
+     "closer than 0.2 m or farther than 2 m, or another seat"
+    ],
+    [
+     "Hats and cymbals 2 dB down",
+     "the body is back",
+     "top too loud",
+     "lower hats, half of all air lifts"
+    ],
+    [
+     "Low-pass 120 Hz against the reference",
+     "weaker",
+     "kick or bass low, or too deep to be heard",
+     "sub-level, or an octave up"
+    ],
+    [
+     "All low cuts and dips bypassed",
+     "body returns",
+     "too many sensible cuts",
+     "one or two parts get theirs back"
+    ],
+    [
+     "Mono",
+     "thinner, hollow",
+     "copies that cancel",
+     "less widening, other method"
+    ],
+    [
+     "Polarity of one of a pair flipped",
+     "fuller",
+     "one is upside down",
+     "keep the flip"
+    ],
+    [
+     "The same",
+     "different, never full",
+     "one is late",
+     "move it until the attacks meet"
+    ],
+    [
+     "Band 120 to 500 Hz with everything on",
+     "nearly silent",
+     "no part plays there",
+     "lower octave, pad, overtones of the bass"
+    ],
+    [
+     "Only intro or break",
+     "thin there, full in the drop",
+     "parts still carry their cuts",
+     "automate the cuts, or a low drone"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "name": "Late copies: where the holes fall",
+   "basis": "worked",
+   "text": "Two equal copies, one late by the time in the first column: holes at 1 divided by twice that time and at 3, 5, 7 times that frequency. With the late copy 10 dB lower the dips are only about 3 dB deep.",
+   "head": [
+    "Late by",
+    "Same as a path of",
+    "First hole",
+    "Next holes",
+    "What it does"
+   ],
+   "rows": [
+    [
+     "0.1 ms",
+     "3.4 cm",
+     "5 kHz",
+     "15 kHz",
+     "dull, hollow top"
+    ],
+    [
+     "0.5 ms",
+     "17 cm",
+     "1 kHz",
+     "3, 5, 7 kHz",
+     "nasal"
+    ],
+    [
+     "1 ms",
+     "34 cm",
+     "500 Hz",
+     "1.5, 2.5 kHz",
+     "boxy or empty"
+    ],
+    [
+     "1.3 ms (64 samples at 48 kHz)",
+     "46 cm",
+     "375 Hz",
+     "1.1, 1.9 kHz",
+     "thin body"
+    ],
+    [
+     "3 ms",
+     "1 m",
+     "167 Hz",
+     "500, 833 Hz",
+     "guitar and voice without chest"
+    ],
+    [
+     "5 ms",
+     "1.7 m",
+     "100 Hz",
+     "300, 500 Hz",
+     "bass and drums without weight"
+    ]
+   ]
+  },
+  {
+   "kind": "eq",
+   "name": "One guitar, cut alone and cut in the mix",
+   "basis": "estimate",
+   "text": "The first curve was made in solo to be clean and is copied on many channels in thin mixes. The second leaves the body and removes only what the bass needs.",
+   "curves": [
+    {
+     "name": "Too much",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 250,
+       "slope": 24
+      },
+      {
+       "shape": "bell",
+       "hz": 350,
+       "db": -6,
+       "q": 0.8
+      },
+      {
+       "shape": "high-shelf",
+       "hz": 6000,
+       "db": 3
+      }
+     ]
+    },
+    {
+     "name": "Enough",
+     "bands": [
+      {
+       "shape": "high-pass",
+       "hz": 100,
+       "slope": 12
+      },
+      {
+       "shape": "bell",
+       "hz": 300,
+       "db": -2,
+       "q": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "name": "Your mix against a reference, 100 to 400 Hz",
+   "sweet": "within 2 dB",
+   "range": "-3 to +3 dB, averaged over the section",
+   "below": "thin: here the fault begins",
+   "above": "veiled",
+   "moves": "club mixes have a shallow dip at 200 to 300 Hz on purpose",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts that keep their low middle",
+   "sweet": "1 to 2 in each section",
+   "range": "1 to 4",
+   "below": "nobody has a body",
+   "above": "mud",
+   "moves": "more in sparse music: all of them",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut against the lowest note of a part",
+   "sweet": "0.8 to 0.95 of it at 12 dB an octave",
+   "range": "none to 2 times",
+   "below": "no fault in itself, but rumble may stay",
+   "above": "the part gets small",
+   "moves": "0.5 for basses and solo parts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip on a helping part",
+   "sweet": "-4 to -2 dB",
+   "range": "-8 to 0 dB",
+   "below": "a hollow part, only edges",
+   "above": "no fault",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift of body on a chosen part",
+   "sweet": "+1 to +2 dB at 150 to 250 Hz, Q 0.7",
+   "range": "0 to +4 dB",
+   "below": "no change",
+   "above": "the veil comes back",
+   "moves": "rather one part by 2 than four by 1",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time between two copies of one sound",
+   "sweet": "0 ms, at most 0.1 ms",
+   "range": "0 to 0.3 ms",
+   "below": "cannot be lower",
+   "above": "first hole under 1.7 kHz, then in the body",
+   "moves": "over 25 ms it is an echo and no longer cancels in this way",
+   "basis": "worked"
+  },
+  {
+   "name": "Late copy that has to stay",
+   "sweet": "10 to 15 dB under the dry sound",
+   "range": "6 to 20 dB under",
+   "below": "a filler nobody hears",
+   "above": "dips deeper than 6 dB",
+   "moves": "",
+   "basis": "worked"
+  },
+  {
+   "name": "Speaker to the wall behind",
+   "sweet": "under 0.2 m, or over 2 m",
+   "range": "as close as its bass port allows, 5 cm, to any distance",
+   "below": "the port is blocked",
+   "above": "no fault as such: only 0.7 to 1.5 m eats kick and bass",
+   "moves": "0.86 m makes a hole near 100 Hz, 1.4 m near 61 Hz",
+   "basis": "published"
+  },
+  {
+   "name": "Overtones of the bass, copy under the bass",
+   "sweet": "-14 to -8 dB",
+   "range": "-20 to -3 dB",
+   "below": "the line has weight and no size",
+   "above": "buzz",
+   "moves": "see harmonics-for-small-speakers",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the band 120 to 500 Hz on the mix bus you hear one or two warm parts and the upper half of the bass.",
+  "Mono makes the mix narrower, not smaller in the body. Its loudness falls by at most 1 LU.",
+  "Beside the reference you no longer turn up when yours starts.",
+  "Muting the warmest part makes a gap you can name.",
+  "At low volume the mix is still more than hats and edges."
+ ],
+ "faults": [
+  {
+   "hear": "fuller, but now covered",
+   "cause": "too many parts got their warmth back",
+   "fix": "keep it for one or two, see muddy-mix"
+  },
+  {
+   "hear": "guitars with a scooped middle vanish beside the band",
+   "cause": "the hole is where the ear finds them",
+   "fix": "bring 400 Hz to 1 kHz back by half, less drive"
+  },
+  {
+   "hear": "EQ lifts at 200 Hz bring nothing",
+   "cause": "that range cancels between two copies",
+   "fix": "time and polarity first"
+  },
+  {
+   "hear": "thin only in mono",
+   "cause": "width from a delay or a widener",
+   "fix": "see mono-compatibility"
+  },
+  {
+   "hear": "a parallel path made the drums hollow",
+   "cause": "it arrives late",
+   "fix": "delay compensation, null test (latency-and-alignment)"
+  },
+  {
+   "hear": "the voice got thin after cleaning",
+   "cause": "low cut too high or box cut too deep",
+   "fix": "80 to 110 Hz, half of the cut at 300 Hz"
+  },
+  {
+   "hear": "fine in the studio, thin everywhere else",
+   "cause": "your room lifts the bass, or you mix loud",
+   "fix": "lower level, reference before each bass decision (translation)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Fill by density, not by level",
+   "change": "A parallel compressed copy, 12 to 15 dB under the dry drums, 15 to 20 under a voice, lifts the body between the hits (parallel-compression)."
+  },
+  {
+   "name": "Fill by another instrument",
+   "change": "A quiet low organ, pad or doubled bass line an octave up, 15 to 20 LU under the lead. Nobody hears it, everybody misses it."
+  },
+  {
+   "name": "Fill the sum by a hair",
+   "change": "A wide lift of 0.5 to 1 dB at 150 to 200 Hz on the mix bus. Only when all parts are right and the whole is a touch lean."
+  },
+  {
+   "name": "Leave it thin on purpose",
+   "change": "A verse with a small, narrow sound makes the chorus big. Keep it short and automate the cuts away."
+  }
+ ],
+ "notes": [
+  "Think of the range from 20 Hz to 20 kHz as a tank. A region left empty is fullness and loudness given away. That does not mean flat: a reference tells how high each region goes.",
+  "On a stage, cutting more than about seven ringing notes out of a voice hollows it. Move the microphone or the monitor instead (feedback-and-monitors).",
+  "Wrong polarity is mostly found on snare bottom against top, kick inside against outside, and direct against amplified bass.",
+  "Loud top fools you: with 3 dB less hat many a thin mix is simply right."
+ ],
+ "refs": [
+  {
+   "name": "Back-wall cancellation, maker's support page",
+   "url": "https://support.genelec.com/hc/en-us/articles/360013434539-I-am-not-getting-enough-bass-do-I-have-a-backwall-cancellation",
+   "read": "31 Dec 2026"
+  }
+ ],
+ "related": [
+  "muddy-mix",
+  "high-pass-filters",
+  "phase-and-polarity",
+  "latency-and-alignment",
+  "speaker-placement",
+  "harmonics-for-small-speakers",
+  "tonal-balance",
+  "mono-compatibility"
+ ],
+ "terms": [
+  "thin",
+  "cold",
+  "no body",
+  "no warmth",
+  "hollow",
+  "weak",
+  "lean",
+  "tinny",
+  "small sounding"
+ ]
+}
