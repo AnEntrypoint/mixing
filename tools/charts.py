@@ -46,10 +46,10 @@ def band_text(b):
 
 X0, X1, Y0, Y1 = 46, 706, 14, 246
 def frame(xt, yt, xl, yl, label, body, h=286):
-    o = [f'<svg class="plot" viewBox="0 0 720 {h}" role="img" aria-label="{e(label)}">']
+    o = [f'<svg class="plot" viewBox="0 0 736 {h + 8}" role="img" aria-label="{e(label)}">']
     for y, s, strong in yt: o.append(f'<path class="{"ax" if strong else "gr"}" d="M{X0} {y:.1f}H{X1}"/><text x="{X0 - 6}" y="{y + 4:.1f}" text-anchor="end">{e(s)}</text>')
-    for x, s in xt: o.append(f'<path class="gr" d="M{x:.1f} {Y0}V{h - 40}"/>' + (f'<text x="{x:.1f}" y="{h - 24}" text-anchor="middle">{e(s)}</text>' if s else ''))
-    o.append(f'<text class="dimt" x="{X1}" y="{h - 7}" text-anchor="end">{e(xl)}</text><text class="dimt" x="{X0}" y="{h - 7}">{e(yl)}</text>')
+    for x, s in xt: o.append(f'<path class="gr" d="M{x:.1f} {Y0}V{h - 40}"/>' + (f'<text x="{x:.1f}" y="{h - 18}" text-anchor="middle">{e(s)}</text>' if s else ''))
+    o.append(f'<text class="dimt" x="{X1}" y="{h + 2}" text-anchor="end">{e(xl)}</text><text class="dimt" x="{X0}" y="{h + 2}">{e(yl)}</text>')
     return ''.join(o) + body + '</svg>'
 
 LO, HI = math.log10(20), math.log10(20000)
@@ -101,7 +101,7 @@ def time(c):
     nice = lambda span: next(m * 10 ** k for k in range(-2, 6) for m in (1, 2, 5) if span / (m * 10 ** k) <= 8)
     sx, sy = nice(b - a), nice((hi - lo) * 1.4)
     body = ''.join(poly([(px(x), py(y)) for x, y in l['points']], i) for i, l in enumerate(c['lines']))
-    return frame([(px(k * sx), g(round(k * sx, 6))) for k in range(math.ceil(a / sx), int(b / sx + 1e-9) + 1)], [(py(k * sy), g(round(k * sy, 6)), k == 0) for k in range(math.ceil(lo / sy), int(hi / sy + 1e-9) + 1)], c.get('x', 'ms'), c.get('y', 'dB'), c['name'], body) + key([l['name'] for l in c['lines']], [l.get('text', '') or f'{g(l["points"][0][1])} to {g(min(p[1] for p in l["points"]))} {c.get("y", "dB")}' for l in c['lines']])
+    return frame([(px(k * sx), g(round(k * sx, 6))) for k in range(math.ceil(a / sx), math.floor(b / sx + 1e-9) + 1)], [(py(k * sy), g(round(k * sy, 6)), k == 0) for k in range(math.ceil(lo / sy), math.floor(hi / sy + 1e-9) + 1)], c.get('x', 'ms'), c.get('y', 'dB'), c['name'], body) + key([l['name'] for l in c['lines']], [l.get('text', '') or f'{g(l["points"][0][1])} to {g(min(p[1] for p in l["points"]))} {c.get("y", "dB")}' for l in c['lines']])
 
 def bands(c):
     n = len(c['rows']); h = 40 + 26 * n + 14; o = []
@@ -129,13 +129,24 @@ def table(c):
 
 def field(c):
     """Stereo picture from above: left to right is panning, bottom to top is front to back."""
-    px = lambda p: X0 + 20 + (p + 100) / 200 * (X1 - X0 - 40); py = lambda d: 262 - d / 100 * 226
-    o = [f'<svg class="plot" viewBox="0 0 720 316" role="img" aria-label="{e(c["name"])}"><path class="gr" d="M{px(-100)} 20V276M{px(-50)} 20V276M{px(50)} 20V276M{px(100)} 20V276"/><path class="ax" d="M{px(0)} 20V276"/>']
-    for p, s in ((-100, 'left'), (0, 'middle'), (100, 'right')): o.append(f'<text x="{px(p)}" y="294" text-anchor="{"start" if p < 0 else "end" if p else "middle"}">{s}</text>')
-    o.append(f'<text class="dimt" x="8" y="266">front</text><text class="dimt" x="8" y="26">back</text>')
-    for i, r in enumerate(sorted(c['items'], key=lambda r: -r['depth'])):
-        w = max(9, r.get('width', 0) / 200 * (X1 - X0 - 40)); x, y = px(r['pan']), py(r['depth'])
-        o.append(f'<g><title>{e(r["name"])}</title><rect class="spot" x="{x - w:.1f}" y="{y - 9:.1f}" width="{2 * w:.1f}" height="18" rx="9"/><text class="sp" x="{min(max(x, 80), 660):.1f}" y="{y + 4:.1f}" text-anchor="middle">{e(r["name"])}</text></g>')
+    px = lambda p: X0 + 20 + (p + 100) / 200 * (X1 - X0 - 40); py = lambda d: 342 - d / 100 * 306
+    items = sorted(c['items'], key=lambda r: -r['depth']); half = [len(r['name']) * 4.1 + 3 for r in items]; cx = [min(max(px(r['pan']), h), 720 - h) for r, h in zip(items, half)]
+    # names that would lie on each other move apart up and down; the table below keeps the exact depth
+    ys = [py(r['depth']) for r in items]; home = ys[:]
+    for _ in range(400):
+        ys = [y + (q - y) * .02 for y, q in zip(ys, home)]; still = True
+        for i in range(len(ys)):
+            for j in range(i + 1, len(ys)):
+                gap = 17 - (ys[j] - ys[i])
+                if abs(cx[i] - cx[j]) < half[i] + half[j] and gap > .01: ys[i] -= gap / 2; ys[j] += gap / 2; still = False
+        ys = [min(max(y, 30), 348) for y in ys]
+        if still: break
+    o = [f'<svg class="plot" viewBox="0 0 720 396" role="img" aria-label="{e(c["name"])}"><path class="gr" d="M{px(-100)} 20V356M{px(-50)} 20V356M{px(50)} 20V356M{px(100)} 20V356"/><path class="ax" d="M{px(0)} 20V356"/>']
+    for p, s in ((-100, 'left'), (0, 'middle'), (100, 'right')): o.append(f'<text x="{px(p)}" y="376" text-anchor="{"start" if p < 0 else "end" if p else "middle"}">{s}</text>')
+    o.append(f'<text class="dimt" x="8" y="346">front</text><text class="dimt" x="8" y="26">back</text>')
+    for i, r in enumerate(items):
+        w = max(9, r.get('width', 0) / 200 * (X1 - X0 - 40)); x, y = px(r['pan']), ys[i]
+        o.append(f'<g><title>{e(r["name"])}</title><rect class="spot" x="{x - w:.1f}" y="{y - 9:.1f}" width="{2 * w:.1f}" height="18" rx="9"/><text class="sp" x="{cx[i]:.1f}" y="{y + 4:.1f}" text-anchor="middle">{e(r["name"])}</text></g>')
     o.append('</svg>')
     side = lambda v: 'middle' if not v else f'{abs(v)} % {"left" if v < 0 else "right"}'
     rows = ''.join(f'<tr><th scope="row">{e(r["name"])}</th><td>{side(r["pan"])}</td><td>{r.get("width", 0)} %</td><td>{r["depth"]} %</td><td>{c["t"](r.get("note", ""))}</td></tr>' for r in c['items'])

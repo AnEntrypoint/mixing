@@ -371,7 +371,6 @@
   "For a snare-like or clap-like percussion hit use a high-pass alone and leave the top open, since that is its character. A small hit that has lost its lows and its highs has little left and vanishes in the mix.",
   "Cut or lift? In a minimum-phase equalizer +3 dB and -3 dB at the same place are exact mirrors. Cutting is preferred only because a lift makes the part louder and fools you, and because it uses headroom. Lift when something good is too weak.",
   "Numbers for the squeeze at the top: +6 dB, Q 1 at 12 kHz should still give 3.5 dB at 18 kHz. A plain digital bell gives 0.8 dB at 44.1 kHz and 3.0 at 96 kHz.",
-  "Do not repair phase with an equalizer. Each band turns the phase again. Go back to the timing or the source.",
   "Before a frequency shifter, which makes low body muddy, a low shelf down keeps more weight than a low cut. Set the shelf where the body turns ugly with the shift turned up, then go back to the normal shift.",
   "In a squelch or an effect, broad lifts at 1 to 10 kHz sound like a sheet of plastic, thin ones like a throat or a hollow body. Below 1 kHz use small cuts: broad ones take too much of the structure.",
   "To learn what an equalizer or filter really does, put an analyser before and after it and look at level and phase. Then you can copy a curve into another tool.",
