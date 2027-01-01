@@ -19,7 +19,7 @@ TITLES = {}
 PLAIN = {'lo-fi'}  # slugs that are also everyday words: they become links only after "see"
 SLUG = re.compile(r'(?<![\w-])(' + '|'.join(sorted((s for s in WHERE if '-' in s and s not in PLAIN), key=len, reverse=True)) + r')(?![\w-])')
 
-ONE = re.compile(r'(\b[Ss]ee (?:also )?)(' + '|'.join(s for s in WHERE if '-' not in s or s in PLAIN) + r')(?= (?:for|page)|[.;:)]|$)')
+ONE = re.compile(r'(\b(?:[Ss]ee(?: also)?|[Gg]o to|[Ss]tart from|[Tt]ake) )(' + '|'.join(s for s in WHERE if '-' not in s or s in PLAIN) + r')(?= (?:for|page|or|and)\b|[.,;:)]|$)')
 
 def t(s):
     """Prose: a slug named in it becomes a link with the page's title."""

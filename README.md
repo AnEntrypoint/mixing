@@ -15,4 +15,4 @@ Preview locally:
 
     python3 -m http.server -d site 8000
 
-Sister guides: [sounddesign](https://anentrypoint.github.io/sounddesign/), [arrangement](https://anentrypoint.github.io/arrangement/).
+Sister guides: [sounddesign](https://anentrypoint.github.io/sounddesign/), [arrangement](https://anentrypoint.github.io/arrangement/), [mastering](https://anentrypoint.github.io/mastering/).
